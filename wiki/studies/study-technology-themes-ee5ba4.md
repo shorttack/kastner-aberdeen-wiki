@@ -20,8 +20,8 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.75
-prescience_obs_count: 20
+prescience_mean: 2.76
+prescience_obs_count: 21
 ---
 
 # IT Technology Themes and Trends
@@ -50,6 +50,7 @@ _Published 2003, author **Peter S. Kastner**, type **topic-analysis**._
 - Executive committee now controls budget; wants high-ROI projects implementable in weeks not months `[ps=4]`
 - Real-time click tracking replacing survey/Nielsen panel methods `[ps=4]`
 - Consumers expect purchase via store, phone, web, PDA; mass customization on demand `[ps=4]`
+- CIOs seeing integration costs favoring single-vendor suites `[ps=3]`
 - Security fears, high support cost, high initial cost cited by executives `[ps=3]`
 - Commodity prices and cradle-to-grave services incompatible business models `[ps=3]`
 - Uncertain; hotspot investments hard to profit without corporate laptop adoption growth `[ps=3]`
@@ -60,4 +61,3 @@ _Published 2003, author **Peter S. Kastner**, type **topic-analysis**._
 - Several hundred thousand to several million dollars per year per affected business `[ps=0]`
 - [UNVERIFIED] `[ps=0]`
 - [UNVERIFIED] `[ps=0]`
-- CIOs seeing integration costs favoring single-vendor suites

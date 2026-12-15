@@ -20,8 +20,8 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 0.28
-prescience_obs_count: 18
+prescience_mean: 0.42
+prescience_obs_count: 19
 ---
 
 # Intel and AMD Server Benchmarks (September 2007)
@@ -41,6 +41,7 @@ _Published 2007, author **Peter S. Kastner**, type **benchmark**._
 ## Top observations
 
 - Across SQL, SAP-SD, SPECjbb, SPECint_rate_2006, and SPEC webserver 2005, Intel Xeon 7350 quad-core leads AMD Opteron 8220se dual-core on every benchmark — frequently by 1.8x to 2x — signalling Intel's quad-core lead as Barcelona launched. `[ps=5]`
+- ERP SAP-SD: Intel Xeon 7350 quad-core = 3,705 SD users — leads AMD 8220se by 78%. `[ps=3]`
 - SQL Server database: Intel Xeon 7140M dual = 318,407 (benchmark units). `[ps=0]`
 - SQL Server database: Intel Xeon 7350 quad-core = 407,079 — highest in the comparison. `[ps=0]`
 - SQL Server database: AMD Opteron 8220se dual = 262,989. `[ps=0]`
@@ -58,4 +59,3 @@ _Published 2007, author **Peter S. Kastner**, type **benchmark**._
 - Intel 5000X Chipset RAS features: DIMM sparing, Memory RAID, Memory mirroring, x4 SDDC, Memory ECC, HUB interface ECC, DMA. `[ps=0]`
 - Intel 5000P Chipset RAS features: DIMM sparing, Memory RAID, Memory mirroring, x4 SDDC, Memory ECC, HUB interface ECC, DMA (same as 5000X). `[ps=0]`
 - Intel 5000V Chipset RAS features: DIMM sparing, Memory RAID, x4 SDDC, Memory ECC, HUB interface ECC, DMA — no memory mirroring (value-tier). `[ps=0]`
-- ERP SAP-SD: Intel Xeon 7350 quad-core = 3,705 SD users — leads AMD 8220se by 78%.

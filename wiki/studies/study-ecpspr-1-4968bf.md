@@ -16,12 +16,12 @@ source_file: "ECPSPR~1.DOC"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 1.96
-prescience_obs_count: 28
+prescience_mean: 2.07
+prescience_obs_count: 30
 ---
 
 # Electronic Commerce Professional Services: 1998 Practice Summary
@@ -42,6 +42,7 @@ _Published 1998, author **Aberdeen Group**, type **other-research**._
 
 - Revenue increase via new sales channel; competitive advantage; cost reduction via process efficiency; fear of being perceived as behind the times `[ps=5]`
 - $2.6 billion in 1996 to $220+ billion by 2001 `[ps=4]`
+- $8 billion in 1997 to $327 billion in 2002 `[ps=4]`
 - IS decision-makers receive hundreds of calls yearly from professional services providers; it is a buyers market `[ps=4]`
 - Product immaturity; inexperience at professional services level; lack of standards; legacy integration issues; fear of disclosure; cost barriers `[ps=4]`
 - E-commerce systems should be considered to last at best only a few years; highly dynamic entity `[ps=4]`
@@ -52,6 +53,7 @@ _Published 1998, author **Aberdeen Group**, type **other-research**._
 - PC home penetration still less than 50% `[ps=3]`
 - $2000 to $5000 per day per consultant for strategy and process reengineering; $750 to $3000 per day for implementation and support `[ps=3]`
 - Enterprises with EDI origin generally quicker to understand internet EC due to legacy/systems integration experience `[ps=3]`
+- Fewer than 1000 employees; baby among big three EDI/VAN integrators; lead in PC-based EDI `[ps=3]`
 - Pronounced lack of skilled personnel; marketplace immaturity; solution immaturity (scalability/availability/security); real and perceived web stability concerns `[ps=3]`
 - One to two years away from one-stop shop EC implementation; today individual suppliers provide 80-90% of required functionality `[ps=2]`
 - Infrastructure skills foremost; then architectural design; then installation; then integration/customization; then EDI/security/benchmarking `[ps=2]`
@@ -63,5 +65,3 @@ _Published 1998, author **Aberdeen Group**, type **other-research**._
 - 10000+ consultants in 55 countries; $5.6B in sales `[ps=0]`
 - Running in 7000+ companies worldwide including Microsoft IBM and General Motors `[ps=0]`
 - Joint venture with Intel (Pandesic LLC) announced August 1997 to bring SAP applications to mid-range and small enterprises `[ps=0]`
-- 70% of new business internet-related in 1997; up from 50% in 1996 `[ps=0]`
-- E-commerce only 2% of revenues in 1997 `[ps=0]`

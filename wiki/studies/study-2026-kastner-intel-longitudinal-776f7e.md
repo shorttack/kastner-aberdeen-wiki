@@ -20,8 +20,8 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.1
-prescience_obs_count: 96
+prescience_mean: 2.15
+prescience_obs_count: 98
 ---
 
 # Intel Corporation Across Five Decades of the Kastner Archive: Technology Emergence, Decline, and the x86 Market Calls
@@ -45,6 +45,7 @@ _Published 2026, author **Peter S. Kastner (assembled with Perplexity Computer u
 - Economics of standardized x86 architecture plus open OS would overcome proprietary minicomputers `[ps=5]`
 - x86 servers displaced most proprietary Unix and mainframe systems `[ps=5]`
 - Intel sold XScale ARM processor business to Marvell for $600M — ARM was economic-winner in mobile despite Intel x86 dominance in server `[ps=5]`
+- Shipped 2001, two years later than 1999 Intel target `[ps=5]`
 - IA-64 never achieved mass market `[ps=5]`
 - 3.06 GHz HT P4 shipped 2002-11-14; 3.2 GHz June 2003 `[ps=5]`
 - P4 with HT became dominant Intel desktop CPU `[ps=5]`
@@ -64,4 +65,3 @@ _Published 2026, author **Peter S. Kastner (assembled with Perplexity Computer u
 - Intel discontinued Xeon Phi 2020 — NVIDIA CUDA won AI compute `[ps=5]`
 - Hardware-rooted security + remote management would become standard for enterprise PCs `[ps=5]`
 - Economics of standardized x86 architecture plus open OS would overcome proprietary minicomputers `[ps=5]`
-- Itanium will not displace x86 in server market; tracked across 17 archive observations of slippage `[ps=5]`

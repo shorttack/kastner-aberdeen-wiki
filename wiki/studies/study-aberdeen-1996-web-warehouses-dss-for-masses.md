@@ -20,8 +20,8 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.75
-prescience_obs_count: 24
+prescience_mean: 3.68
+prescience_obs_count: 25
 ---
 
 # Web Warehouses: DSS For The Masses
@@ -63,5 +63,5 @@ _Published 1996, author **Aberdeen Group**, type **market-study**._
 - NCR (infrastructure + consulting + industry templates) + MicroStrategy (ROLAP toolset) = 'warehouse-supplier synergy' model for enterprise Web DSS `[ps=3]`
 - Aberdeen: Internet will evolve into secure electronic backbone serving both intranet and business-to-business applications; decision support is the first high-impact candidate `[ps=3]`
 - HTML-based development tools need to add pop-up windows and radio bars to match GUI desktop capabilities `[ps=2]`
+- SSL security became standard by 1997; CGI replaced by ISAPI/NSAPI and FastCGI by 1997-1998; DHTML/JavaScript addressed browser limitations; all major obstacles resolved within Aberdeen's 1-2 year timeline `[ps=2]`
 - NCR has approximately 12 years experience designing, managing and implementing data warehouses in virtually every industry `[ps=0]`
-- SSL security became standard by 1997; CGI replaced by ISAPI/NSAPI and FastCGI by 1997-1998; DHTML/JavaScript addressed browser limitations; all major obstacles resolved within Aberdeen's 1-2 year timeline

@@ -20,8 +20,8 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 0.16
-prescience_obs_count: 51
+prescience_mean: 0.21
+prescience_obs_count: 52
 ---
 
 # New LIMD Technology: Speed Plus Real-World Experience
@@ -41,6 +41,7 @@ _Published 1995, author **Aberdeen Group**, type **market-study**._
 ## Top observations
 
 - Study implied that as 64-bit platforms became available, LIMD would transition from specialty to mainstream for database workloads exceeding 32-bit memory ceiling `[ps=4]`
+- Sybase System 11 and Oracle 7.x/8.x updates delivered significant memory-optimized improvements in 1996-1998. 64-bit Alpha/Oracle combination held TPC-C records. Performance improvements were confirmed but LIMD as distinct category was absorbed into mainstream RDBMS architecture by late 1990s. `[ps=3]`
 - 64-bit Unix (DEC Alpha, IBM AIX, HP-UX) became standard for enterprise RDBMS by 1998-2000. Windows 64-bit server followed later. By 2000, multi-GB main memory databases were standard for OLTP and data warehousing. SAP HANA (2011) is ultimate realization of LIMD concept with in-memory RDBMS as primary paradigm. `[ps=3]`
 - Aberdeen forecast up to order-of-magnitude performance improvements arriving over next 2 years as ISV applications were rewritten for LIMD architectures `[ps=1]`
 -  `[ps=0]`
@@ -64,4 +65,3 @@ _Published 1995, author **Aberdeen Group**, type **market-study**._
 - 286 USD-per-tpmC `[ps=0]`
 - 6 gigabytes `[ps=0]`
 - 14 gigabytes `[ps=0]`
-- 6 CPUs `[ps=0]`

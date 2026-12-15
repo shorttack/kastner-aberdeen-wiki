@@ -20,8 +20,8 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.22
-prescience_obs_count: 104
+prescience_mean: 2.24
+prescience_obs_count: 105
 ---
 
 # Chapter 7: Founding Aberdeen Group (1988-1997)

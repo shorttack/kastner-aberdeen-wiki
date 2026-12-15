@@ -20,8 +20,8 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.28
-prescience_obs_count: 32
+prescience_mean: 3.33
+prescience_obs_count: 33
 ---
 
 # Managing Customers with Next-Generation Software Applications: 1997 Edition
@@ -46,6 +46,7 @@ _Published 1997, author **Hugh Bishop, Chris Pavlic & Bill Hills (Aberdeen Group
 - Siebel peaked at ~45% CRM market share in 2002; acquired by Oracle for $5.8B in 2005; Oracle Siebel persists as legacy on-premises CRM `[ps=5]`
 - Acquired by PeopleSoft in $433M stock-for-stock deal (December 1999); PeopleSoft then acquired by Oracle ($10.3B, 2004); Vantive brand dissolved `[ps=5]`
 - Acquired by Nortel Networks for $2.1B (2000) — a networking company buying CRM; Nortel sold Clarify to Amdocs for $200M (2001), a 90% value destruction in 2 years `[ps=5]`
+- Acquired by Siebel Systems for $460M in stock (March 1998) — just 6 months after this report; Siebel gained call-center/customer-service capabilities to complement its SFA strength `[ps=5]`
 - Acquired by Peregrine Systems (2001) during Peregrine's acquisition spree; Peregrine filed bankruptcy (2002) due to accounting fraud; Remedy assets sold to BMC Software for $355M (November 2002); Remedy ARS became BMC Remedy ITSM `[ps=5]`
 - Internet represents fundamental shift in how CIS applications are architected; web transition is critical `[ps=5]`
 - Remained independent as mid-market CRM; acquired by Consona Corporation (August 2006); Consona merged with CDC Software forming Aptean (2012); Onyx brand largely faded `[ps=5]`
@@ -64,4 +65,3 @@ _Published 1997, author **Hugh Bishop, Chris Pavlic & Bill Hills (Aberdeen Group
 - CIS clearly demonstrated ability to raise revenues; user organizations using CIS pulling ahead of rivals in customer satisfaction, retention, new business development, and profitability `[ps=3]`
 - Siebel positioned as top-tier CIS vendor; expected to remain dominant SFA supplier `[ps=3]`
 - Scopus positioned as customer service/call center specialist; expected to compete in maturing CIS market `[ps=3]`
-- Vantive positioned as integrated CRM vendor; expected to grow as market consolidates `[ps=2]`

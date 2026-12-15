@@ -20,8 +20,8 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 1.73
-prescience_obs_count: 26
+prescience_mean: 1.78
+prescience_obs_count: 27
 ---
 
 # AberdeenGroup SnapShot: Snap Appliance Inc.
@@ -51,6 +51,7 @@ _Published 2003, author **Peter S. Kastner**, type **case-analysis**._
 - First Snap Servers launched by Meridian Data in 1998; Quantum acquired company in 2000 `[ps=3]`
 - Spun out of Quantum in 2002 as private company; original IPO plans shelved `[ps=3]`
 - Private company with strong product line and 130k+ installed base; positioned for growth in NAS market `[ps=3]`
+- Snap creatively covered all mid-line storage categories envisaged by Aberdeen `[ps=3]`
 - Number one, volume leading provider of NAS solutions from workgroup to enterprise `[ps=1]`
 - Founded 1994 per company facts sidebar `[ps=1]`
 - Over 130,000 NAS units installed as of October 2003 `[ps=0]`
@@ -64,4 +65,3 @@ _Published 2003, author **Peter S. Kastner**, type **case-analysis**._
 - Linux-based OS for departmental and enterprise Snap Servers; snapshots and Windows ADS support; same ease of use as workgroup SnapOS `[ps=0]`
 - Unlimited user license of DataKeeper desktop backup software for Windows clients included with every Snap Server `[ps=0]`
 - Software partners: APC, Computer Associates, Legato, PowerQuest, SyncSort, Veritas, Sun Microsystems `[ps=0]`
-- Snap Server 4500 with two Snap Disk 10 expansion arrays: up to 3TB of raw storage capacity `[ps=0]`

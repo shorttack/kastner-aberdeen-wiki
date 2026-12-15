@@ -20,8 +20,8 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.35
-prescience_obs_count: 20
+prescience_mean: 4.33
+prescience_obs_count: 21
 ---
 
 # Taming SAP R/3 With Consultant-Led Enterprise Introspection
@@ -57,7 +57,7 @@ _Published 1996, author **Aberdeen Group**, type **white-paper**._
 - Departmentally-focused Big Bang implementation: appeal to customers anxious about costs; misses opportunity for enterprise-wide process reengineering `[ps=4]`
 - Consultants can play critical role in raising and framing strategic questions but should not answer them; project team must answer proactively `[ps=4]`
 - Enterprise must assess both strategic need for change AND desire for change; executives and managers may differ on both dimensions `[ps=4]`
+- SAP R/3/ECC became dominant global ERP platform; SAP consulting became $50B+ annual industry; ASAP methodology institutionalized the introspection process Aberdeen described `[ps=4]`
 - Mismatch of R/3 implementation strategy with sought-after business improvements avoidable via early enterprise introspection `[ps=4]`
 - SAP ASAP methodology (1996), project management frameworks, and pre-implementation readiness assessments became industry standard; Aberdeen's recommendation institutionalized `[ps=3]`
 - Strategic change = enterprise-level wholesale process reengineering; Tactical change = business unit operating efficiency improvement `[ps=2]`
-- SAP R/3/ECC became dominant global ERP platform; SAP consulting became $50B+ annual industry; ASAP methodology institutionalized the introspection process Aberdeen described

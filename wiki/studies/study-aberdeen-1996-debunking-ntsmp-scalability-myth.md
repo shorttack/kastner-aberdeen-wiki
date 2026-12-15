@@ -20,8 +20,8 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.26
-prescience_obs_count: 23
+prescience_mean: 2.29
+prescience_obs_count: 24
 ---
 
 # Debunking the NT/SMP Scalability Myth
@@ -52,6 +52,7 @@ _Published 1996, author **Aberdeen Group**, type **white-paper**._
 - Performance is secondary to reliability in mission-critical environments `[ps=4]`
 - 50% (PC vendors learning) to 90% (enterprise-experienced SMP vendors) `[ps=3]`
 - NT 8-way servers that scale well are imminent; probably by early 1997 `[ps=3]`
+- Many IS managers claim today's NT tpmC >6,750 rivals computing power of their existing mainframe systems `[ps=3]`
 - <2,500 tpmC; file read/write/print activities `[ps=2]`
 - More than 100,000 NT/HA servers will have been sold by end 1998 `[ps=2]`
 - 2,454 tpmC at $242/tpmC (Compaq 4-way Intel) `[ps=0]`
@@ -63,4 +64,3 @@ _Published 1996, author **Aberdeen Group**, type **white-paper**._
 - Compaq/Microsoft exceeded 16,000 tpmC on 4-way NT by 1998; prediction verified `[ps=0]`
 - >15,000 tpmC; DEC 32-way AlphaServer, HP 48-way EPS30; up to 50,000 tpmC for heaviest OLTP `[ps=-1]`
 - NT performance clusters (two 4-way servers) will exceed 20,000 tpmC by early 1999 `[ps=-1]`
-- Many IS managers claim today's NT tpmC >6,750 rivals computing power of their existing mainframe systems

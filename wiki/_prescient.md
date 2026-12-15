@@ -17,7 +17,7 @@ tier: 1
 | [[study-2001-winning-the-enterprise-pocket-pc-will-he-pervasive-7686b2|Winning the Enterprise: Pocket PC Will Be the Pervasive Handheld Platform by 2005]] | 5 | 4.5 | 2001 |
 | [[study-2001-is-linux-domination-of-the-high-perform-computing--0d06ef|Is Linux Domination of the High-Performance-Computing (HPC) Marketplace Imminent?]] | 5 | 4.4 | 2001 |
 | [[study-seven-ways-to-prepare-for-the-economic-u-0a7d35|Seven Ways to Prepare for the Economic Upturn]] | 5 | 4.38 | 2004 |
-| [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection|Taming SAP R/3 With Consultant-Led Enterprise Introspection]] | 5 | 4.35 | 1996 |
+| [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection|Taming SAP R/3 With Consultant-Led Enterprise Introspection]] | 5 | 4.33 | 1996 |
 | [[study-respiratory-illness-could-restrict-i.t.--c3c523|Respiratory Illness Could Restrict I.T. Supply Lines]] | 5 | 4.33 | 2003 |
 | [[study-infrastructure-speech-7f6c5b|IT Infrastructure: Are We Building Chaos or Cosmos?]] | 5 | 4.33 | 1995 |
 | [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts|True Enterprise Data Knowledge Through Integrated Data Marts]] | 5 | 4.32 | 1996 |
@@ -59,10 +59,10 @@ tier: 1
 | [[study-wired-idc-tech-bucks-hack-threats-2002-e6375d|Tech Bucks Trend, Hack Threats Up]] | 5 | 3.8 | 2002 |
 | [[study-1997-object-technology-meets-demand-mana-551c84|Object Technology Meets Demand Management: IMI Pushes Towards Real Value-Chain Solutions]] | 5 | 3.75 | 1997 |
 | [[study-aberdeen-1996-object-oriented-three-tier-plus-computing|Object-Oriented Three-Tier-Plus Computing: Client-Server for Adults]] | 5 | 3.75 | 1996 |
-| [[study-aberdeen-1996-web-warehouses-dss-for-masses|Web Warehouses: DSS For The Masses]] | 5 | 3.75 | 1996 |
 | [[study-amd-industry-analyst-visionaries-64bit-2-7a191f|Industry Analyst Visionaries on 64-bit Computing]] | 5 | 3.75 | 2003 |
 | [[study-11-storage-hierarchy-presentation-e84d53|How Aberdeen Sees the Storage Pyramid Evolving]] | 5 | 3.73 | 2002 |
 | [[study-technology-news-trends-desktop-pcs-decli-7993aa|Desktop PCs in Decline as Notebooks Surge]] | 5 | 3.73 | 2004 |
+| [[study-lansa-composer-powerpoint-9f4257|LANSA Composer: Practical Business Process Integration on System i (BPI/SOA)]] | 5 | 3.71 | 2007 |
 
 ## Study-level (holistic enum = `high`)
 

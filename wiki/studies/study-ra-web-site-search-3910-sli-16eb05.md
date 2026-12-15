@@ -20,8 +20,8 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 1.32
-prescience_obs_count: 68
+prescience_mean: 1.23
+prescience_obs_count: 71
 ---
 
 # Web Site Search: Revenue in the Results — The Web Site Search Benchmark Report

@@ -20,8 +20,8 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.41
-prescience_obs_count: 44
+prescience_mean: 2.42
+prescience_obs_count: 45
 ---
 
 # Power Academy RDBMS Sales Training

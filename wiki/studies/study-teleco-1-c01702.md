@@ -20,8 +20,8 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 1.08
-prescience_obs_count: 24
+prescience_mean: 1.2
+prescience_obs_count: 25
 ---
 
 # Telecommunications: 1998 Practice Summary
@@ -42,6 +42,7 @@ _Published 1998, author **Aberdeen Group**, type **other-research**._
 
 - At crossroads; CO software upgrade revenue model threatened by IP/open platforms `[ps=4]`
 - Annual CO software upgrades disappearing; replaced by third-vendor OSS on open platforms `[ps=4]`
+- Trade barriers removed January 1 1998; ISPs and CLECs posing serious threat to incumbent PTTs `[ps=4]`
 - Formidable competitor; all competitors challenged to overcome IBM's dominant services position `[ps=4]`
 - Powerhouse in global data; extensive seamless network via SITA PTT partnerships `[ps=4]`
 - Not yet a reality; no public QoS; enterprises distrust public IP for traffic `[ps=3]`
@@ -64,4 +65,3 @@ _Published 1998, author **Aberdeen Group**, type **other-research**._
 - Solidly positioned for regional enterprise needs; leverages IBM for data; focuses on voice core `[ps=0]`
 - Strengthened by NYNEX integration; 14 east coast states; All@Once managed services since 1995 `[ps=0]`
 - PSTN: 99.9999% (53 min/year); public IP: ~95% (36.5 hr/month) `[ps=-1]`
-- Trade barriers removed January 1 1998; ISPs and CLECs posing serious threat to incumbent PTTs

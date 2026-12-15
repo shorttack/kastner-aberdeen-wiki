@@ -20,8 +20,8 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.22
-prescience_obs_count: 23
+prescience_mean: 3.17
+prescience_obs_count: 24
 ---
 
 # Pulse Check: How Intel is Scaling to Meet the Decade's Opportunities
@@ -56,6 +56,7 @@ _Published 2013, author **Peter S. Kastner**, type **topic-analysis**._
 - Atom = embedded SoCs, consumer mobile devices, tablets, soon smartphones `[ps=3]`
 - Rigid two-year tick-tock hardware model must accommodate software delivery schedules `[ps=3]`
 - ~1B processors/year TAM `[ps=2]`
+- 2B+ processors/year by end of decade `[ps=2]`
 - ~175M desktop microprocessors in 2013 `[ps=2]`
 - Haswell PCs to spark the replacement cycle `[ps=2]`
 - Atom 'soon smartphones' `[ps=2]`
@@ -63,4 +64,3 @@ _Published 2013, author **Peter S. Kastner**, type **topic-analysis**._
 - 'In the 1990s, I advised early adopters NCR and Sequent in their plans for Intel 486-based servers' `[ps=0]`
 - PC sales down almost 10% in 2013 `[ps=0]`
 - Avoton Atom SoC for micro-servers vs emerging ARM-based designs `[ps=0]`
-- 2B+ processors/year by end of decade

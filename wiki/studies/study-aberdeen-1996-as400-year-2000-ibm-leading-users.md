@@ -20,8 +20,8 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.79
-prescience_obs_count: 29
+prescience_mean: 2.8
+prescience_obs_count: 30
 ---
 
 # AS/400 and the Year 2000: IBM Leading Users Across an Unknown Chasm
@@ -58,10 +58,10 @@ _Published 1996, author **Aberdeen Group**, type **market-viewpoint**._
 - enterprise_finds_predicament_larger_every_time `[ps=4]`
 - requested_isv_compliance_statements `[ps=3]`
 - as400_as_migration_safe_haven `[ps=3]`
+- y2k_embedded_systems_chips_unexpected `[ps=3]`
 - other_hw_suppliers_unsure_reluctant_to_act `[ps=2]`
 - y2k_safe_haven_will_attract_migrations `[ps=2]`
 - published_compliant_software_list `[ps=0]`
 - recruiting_y2k_professional_service_orgs `[ps=0]`
 - 1940_to_2039 `[ps=0]`
 - publicly_released_date_calculation_algorithms `[ps=0]`
-- doing_all_that_hw_supplier_can_do `[ps=0]`

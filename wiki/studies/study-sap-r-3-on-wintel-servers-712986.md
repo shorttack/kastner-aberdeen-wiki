@@ -20,8 +20,8 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.59
-prescience_obs_count: 22
+prescience_mean: 2.65
+prescience_obs_count: 23
 ---
 
 # SAP R/3 on Wintel Servers: To NT or Not to NT...That is the Question
@@ -47,6 +47,7 @@ _Published 1997, author **Aberdeen Group**, type **benchmark**._
 - SQL Server became leading database for SAP NT deployments by 2000; closed performance gap as predicted `[ps=5]`
 - Wintel with SQL Server: 35-50% of Unix absolute throughput at 1/4 to 1/10 the cost `[ps=4]`
 - Windows 2000 Server became dominant SAP mid-range platform by 2000; NT/Wintel dominated mid-range ERP market as predicted `[ps=4]`
+- NT suitable for organizations with up to 250-500 concurrent users per data server as of Q1 1997 `[ps=4]`
 - Oracle7 current performance leader for R/3-for-NT; SQL Server rapidly narrowing gap `[ps=4]`
 - SAP SD benchmarks reflect only OLTP; real world mixes OLTP/reporting/DSS `[ps=4]`
 - Benchmarks test single R/3 module (SD); real world runs multiple concurrent modules `[ps=4]`
@@ -62,4 +63,3 @@ _Published 1997, author **Aberdeen Group**, type **benchmark**._
 - 40% of all new R/3 licenses shipped in Q4 1996 were NT `[ps=0]`
 - 27+ Standard Application Benchmarks certified; 6 Wintel; 30+ total by publication `[ps=0]`
 - Slow to make no-holds-barred commitment to NT; AS/400 roots create competitive risk `[ps=-1]`
-- NT suitable for organizations with up to 250-500 concurrent users per data server as of Q1 1997

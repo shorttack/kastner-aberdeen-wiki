@@ -20,8 +20,8 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 0.31
-prescience_obs_count: 26
+prescience_mean: 0.44
+prescience_obs_count: 27
 ---
 
 # World IT Spending 2002-2005: Timing the Recovery
@@ -41,6 +41,7 @@ _Published 2002, author **Aberdeen Group**, type **market-study**._
 ## Top observations
 
 - Global IT spending resumed growth post-2001 through 2005; magnitudes varied but recovery directionally validated `[ps=5]`
+- $1,298.7B `[ps=4]`
 - 8.6% CAGR 2002-2005 Intel servers for Medium (100-999) `[ps=3]`
 - $1,117.3B `[ps=0]`
 - $1,200.0B `[ps=0]`
@@ -64,4 +65,3 @@ _Published 2002, author **Aberdeen Group**, type **market-study**._
 - $517.7B `[ps=0]`
 - 17.4% CAGR 2002-2005 Intel servers for SMB (1-99 employees) `[ps=0]`
 - 9.5% CAGR 2002-2005 all servers for SMB `[ps=0]`
-- 12.8% CAGR 2002-2005 Intel servers for Large (1000+) `[ps=0]`

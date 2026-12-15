@@ -32,7 +32,7 @@ prescience_obs_count: 40
 - **3-year verdict:** high — 3y Rule A: mean=3.92 over 38 usable obs (0 prefiltered, 2 pending) -> high; 2 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].
 - **5-year verdict:** high — 5y Rule A: mean=4.03 over 38 usable obs (0 prefiltered, 2 pending) -> high; 2 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].
 
-> Peter S. Kastner recalls his expert-witness role in the Florida Department of Health and Rehabilitative Services (HRS) bid protest — Unisys vs. IBM/EDS — in the early 1990s. Kastner went through a box of computer paper to find the single IBM performance estimate sheet that proved the proposed mainframe plus DB2 architecture could not support the required terminal counts and average response time, and testified in the Florida Senate Chamber in Tallahassee. Although Unisys lost the bid, the IBM/EDS implementation failed catastrophically — a $200 million fiasco involving system crashes during food stamp distribution, national records for error rates, and EDS suing for $46 million in unpaid bills. The fallout helped motivate Congress to pass two pieces of Senator William Cohen's IT-procurement reform legislation — the Information Technology Management Reform Act and the Federal Acquisition Reform Act (jointly the Clinger-Cohen Act of 1996) — which remain in force today. era: 1990s; mood: reflective; trigger: Perplexity research session January 2026 on government IT procurement disasters
+> Peter S. Kastner recalls his expert-witness role in the Florida Department of Health and Rehabilitative Services (HRS) bid protest — Unisys vs. IBM/EDS — in the early 1990s. Kastner went through a box of computer paper to find the single IBM performance estimate sheet that proved the proposed mainframe plus IMS architecture could not support the required terminal counts and average response time, and testified in the Florida Senate Chamber in Tallahassee. Although Unisys lost the bid, the IBM/EDS implementation failed catastrophically — a $200 million fiasco involving system crashes during food stamp distribution, national records for error rates, and EDS suing for $46 million in unpaid bills. The fallout helped motivate Congress to pass two pieces of Senator William Cohen's IT-procurement reform legislation — the Information Technology Management Reform Act and the Federal Acquisition Reform Act (jointly the Clinger-Cohen Act of 1996) — which remain in force today. era: 1990s; mood: reflective; trigger: Perplexity research session January 2026 on government IT procurement disasters
 
 
 _Published 2026, author **Peter S. Kastner (memoir); Perplexity AI (research context)**, type **memoir**._
@@ -46,7 +46,7 @@ _Published 2026, author **Peter S. Kastner (memoir); Perplexity AI (research con
 - Government procurement relied almost exclusively on waterfall development methods; requirements frozen before development began; catastrophic for software in rapidly changing technology environments `[ps=5]`
 - Established CIO requirements, capital planning, and performance-based management in federal IT; active 30 years after passage `[ps=5]`
 - Response times eventually improved to 3-4 seconds after heroic effort and schedule changes — still slow for interactive casework `[ps=4]`
-- IBM/EDS strategy leaned on 'no one ever got fired for buying IBM' reputation; promised mainframe power and DB2 maturity could handle volume `[ps=4]`
+- IBM/EDS strategy leaned on 'no one ever got fired for buying IBM' reputation; promised mainframe power and IMS maturity could handle volume `[ps=4]`
 - FAILED: response times initially in minutes; system crashed during food stamp distribution; CPU at 95-100% capacity; national food stamp error records set `[ps=4]`
 - IBM posted losses exceeding $8 billion in 1993 as mainframe-centric business model collapsed `[ps=4]`
 - Denver DIA fully automated baggage system: 16-month opening delay, approximately $600 million cost; opened February 1995 using manual baggage handling instead `[ps=4]`
@@ -57,11 +57,11 @@ _Published 2026, author **Peter S. Kastner (memoir); Perplexity AI (research con
 - Conflict between traditional mainframe architectures and emerging demands of distributed high-performance systems in early 1990s; state stuck with underperforming system because switching mid-stream is politically and financially devastating `[ps=4]`
 - Touted as first of its kind in the world; massive centralized computer system to determine eligibility and issue welfare benefits across entire state `[ps=3]`
 - System response times initially measured in minutes — completely unacceptable for interactive welfare processing `[ps=3]`
-- Unisys proposed more distributed open architecture using BNA and DCA peer-to-peer systems arguing centralized DB2 processing would create bottleneck effect in state-wide distributed network `[ps=3]`
+- Unisys proposed more distributed open architecture using BNA and DCA peer-to-peer systems arguing centralized IMS processing would create bottleneck effect in state-wide distributed network `[ps=3]`
 - FoxMeyer Drug ($5B pharmaceutical distributor) went bankrupt 1996 after SAP R/3 ERP implementation; SAP designed for manufacturers not wholesalers; system processed only 10,000 orders/night vs 420,000 on mainframe `[ps=3]`
-- Every transaction in centralized architecture incurs: network round-trip to Tallahassee + mainframe processing time + DB2 query processing + return network transmission `[ps=3]`
+- Every transaction in centralized architecture incurs: network round-trip to Tallahassee + mainframe processing time + IMS query processing + return network transmission `[ps=3]`
 - Whether single mainframe in Tallahassee could scale to handle peak load across 1000+ sites simultaneously was a fundamental red flag in the IBM/EDS proposal `[ps=2]`
-- Went through a box of computer paper to find the single IBM performance estimate sheet that proved the mainframe + DB2 architecture could not support the required terminal counts and average response time `[ps=0]`
-- Single IBM performance estimate sheet proved that the proposed mainframe plus DB2 architecture could not support the required terminal counts and average response time `[ps=0]`
+- Went through a box of computer paper to find the single IBM performance estimate sheet that proved the mainframe + IMS architecture could not support the required terminal counts and average response time `[ps=0]`
+- Single IBM performance estimate sheet proved that the proposed mainframe plus IMS architecture could not support the required terminal counts and average response time `[ps=0]`
 - Testified as expert witness in a hearing in the Florida Senate Chamber, Tallahassee `[ps=0]`
 - Unisys lost the bid despite Kastner's testimony `[ps=0]`

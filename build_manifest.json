@@ -1,5 +1,5 @@
 {
-  "build_completed_at": "2026-12-15T15:45:20.256392+00:00",
+  "build_completed_at": "2026-12-16T22:51:18.121098+00:00",
   "phase_1": {
     "archive_masters": "/Users/scott/Desktop/Archive/aberdeen-group-archive",
     "derived": {
@@ -141,7 +141,7 @@
     ],
     "phase": 1,
     "phase_name": "load_csvs",
-    "ran_at": "2026-12-15T15:37:51.417728+00:00",
+    "ran_at": "2026-12-16T22:46:10.863612+00:00",
     "version": "v3",
     "wiki": "/Users/scott/Repos/kastner-aberdeen-wiki"
   },
@@ -149,7 +149,7 @@
     "duckdb_path": "db/kastner.duckdb",
     "phase": 2,
     "phase_name": "build_data_layer",
-    "ran_at": "2026-12-15T15:37:51.562543+00:00",
+    "ran_at": "2026-12-16T22:46:10.989815+00:00",
     "version": "v5",
     "view_rowcounts": {
       "v_codes": 1297,
@@ -217,11 +217,11 @@
     },
     "phase": 4,
     "phase_name": "generate_indices",
-    "ran_at": "2026-12-15T15:40:27.779122+00:00",
+    "ran_at": "2026-12-16T22:46:25.888181+00:00",
     "version": "v2"
   },
   "phase_5": {
-    "elapsed_sec": 291.2,
+    "elapsed_sec": 291.0,
     "model": "bge-m3",
     "pages_embedded": 10944,
     "pages_with_page_type": 10944,
@@ -229,7 +229,7 @@
     "pages_with_vector": 10944,
     "phase": 5,
     "phase_name": "embeddings",
-    "ran_at": "2026-12-15T15:45:20.129576+00:00",
+    "ran_at": "2026-12-16T22:51:18.002065+00:00",
     "schema_columns": [
       "page_path",
       "page_type",
@@ -252,6 +252,6 @@
     ],
     "phase": 6,
     "phase_name": "emit_scaffolding",
-    "ran_at": "2026-12-15T15:45:20.256267+00:00"
+    "ran_at": "2026-12-16T22:51:18.120997+00:00"
   }
 }

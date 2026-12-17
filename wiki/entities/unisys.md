@@ -42,7 +42,7 @@ prescience_obs_count: 56
 - OPUS: 8-128 Pentium processors; SVR4 Unix with Chorus microkernel; developed with Intel; suited for highest-performance requirements `[ps=3]` — [[study-aberdeen-1996-unisys-clearpath-smp-servers]]
 - Aberdeen: Unisys mission to continue moving from systems-centric to solution-centric; ClearPath SMP line to mature as enterprise platform `[ps=3]` — [[study-aberdeen-1996-unisys-clearpath-smp-servers]]
 - on-site local support: desktop/server maintenance, desk-side support, IMACs, tape exchanges `[ps=3]` — [[study-ma-unisyswipro-rs-3747-36dd33]]
-- Unisys proposed more distributed open architecture using BNA and DCA peer-to-peer systems arguing centralized DB2 processing would create bottleneck effect in state-wide distributed network `[ps=3]` — [[study-unisys-florida-hrs-expert-witness-tallah-5b4524]]
+- Unisys proposed more distributed open architecture using BNA and DCA peer-to-peer systems arguing centralized IMS processing would create bottleneck effect in state-wide distributed network `[ps=3]` — [[study-unisys-florida-hrs-expert-witness-tallah-5b4524]]
 - Unisys ES7000 set new SAP standard on Windows/Intel platform `[ps=2]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - Benchmark gorilla — systematic pursuit of industry performance records to establish credibility `[ps=2]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
 - ES7000 positioned as attractive option for high-end applications given performance and reliability `[ps=2]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]

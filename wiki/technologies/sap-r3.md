@@ -13,8 +13,8 @@ lifecycle_at_study: "mainstream"
 lifecycle_current: "evolved-to-SAP-S4HANA"
 occurrence_count: 27
 prescience_max: 5.0
-prescience_mean: 2.29
-prescience_obs_count: 119
+prescience_mean: 2.32
+prescience_obs_count: 121
 ---
 
 # SAP R/3 (mixed applications)

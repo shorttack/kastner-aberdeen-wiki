@@ -13,8 +13,8 @@ lifecycle_at_study: "mature"
 lifecycle_current: "mature"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 3.0
-prescience_obs_count: 2
+prescience_mean: 2.67
+prescience_obs_count: 3
 ---
 
 # Intel Architecture (IA)
@@ -26,4 +26,4 @@ prescience_obs_count: 2
 
 - 'Silicon gene-splicing' — application-specific IA variants `[ps=4]` — [[study-intel-pulse-check-ia-continuum-2013-3a693f]]
 - ~1B processors/year TAM `[ps=2]` — [[study-intel-pulse-check-ia-continuum-2013-3a693f]]
-- 2B+ processors/year by end of decade — [[study-intel-pulse-check-ia-continuum-2013-3a693f]]
+- 2B+ processors/year by end of decade `[ps=2]` — [[study-intel-pulse-check-ia-continuum-2013-3a693f]]

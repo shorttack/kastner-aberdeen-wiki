@@ -13,8 +13,8 @@ successor: "SAP SE (2014 rebranding)"
 years_active: "1972-present"
 occurrence_count: 49
 prescience_max: 5.0
-prescience_mean: 2.29
-prescience_obs_count: 126
+prescience_mean: 2.31
+prescience_obs_count: 127
 ---
 
 # SAP AG (later SAP SE)

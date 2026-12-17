@@ -13,8 +13,8 @@ successor: ""
 years_active: "1968-present"
 occurrence_count: 30
 prescience_max: 5.0
-prescience_mean: 2.12
-prescience_obs_count: 116
+prescience_mean: 2.16
+prescience_obs_count: 118
 ---
 
 # Intel Corporation
@@ -34,6 +34,7 @@ prescience_obs_count: 116
 - Economics of standardized x86 architecture plus open OS would overcome proprietary minicomputers `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - x86 servers displaced most proprietary Unix and mainframe systems `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Intel sold XScale ARM processor business to Marvell for $600M — ARM was economic-winner in mobile despite Intel x86 dominance in server `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
+- Shipped 2001, two years later than 1999 Intel target `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - IA-64 never achieved mass market `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - 3.06 GHz HT P4 shipped 2002-11-14; 3.2 GHz June 2003 `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - P4 with HT became dominant Intel desktop CPU `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
@@ -48,4 +49,3 @@ prescience_obs_count: 116
 - Intel abandoned MeeGo September 2011 for Tizen with Samsung `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Sofia/Broxton SoCs cancelled `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Sold to Apple $1B `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
-- Cancelled as consumer GPU December 2009; research continued `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]

@@ -14,7 +14,7 @@ years_active: "1988-2001 (original); rebranded multiple times"
 occurrence_count: 280
 prescience_max: 5.0
 prescience_mean: 1.31
-prescience_obs_count: 2127
+prescience_obs_count: 2130
 ---
 
 # Aberdeen Group / Aberdeen Laboratories

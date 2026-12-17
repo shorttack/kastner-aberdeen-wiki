@@ -13,8 +13,8 @@ successor: ""
 years_active: "1972-present"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.78
-prescience_obs_count: 36
+prescience_mean: 2.81
+prescience_obs_count: 37
 ---
 
 # SAP SE
@@ -40,7 +40,7 @@ prescience_obs_count: 36
 - Microsoft itself uses AS/400 to run its own business operations; its migration to SAP R/3 on BackOffice will be closely watched `[ps=4]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - Implementing SAP R/3 throughout an enterprise is a once-in-twenty-year project transforming operational infrastructure `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - SAP customers tell Aberdeen R/3 has more functionality than any other client-server integrated business process application `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
+- SAP R/3/ECC became dominant global ERP platform; SAP consulting became $50B+ annual industry; ASAP methodology institutionalized the introspection process Aberdeen described `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - Barriers to entry for Financials, HR, and high-end manufacturing (SAP) are huge `[ps=4]` — [[study-software-market-safegu~1-ea7453]]
 - Distribute SAP R/3 to $100M manufacturers; high barrier but large opportunity `[ps=4]` — [[study-software-market-safegu~1-ea7453]]
 - SAP promoted SOA platforms with full-page trade press campaigns by 2004-2005 `[ps=4]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
-- SAP positioned as ERP vendor beginning to integrate internet procurement capabilities; partnered with Commerce One December 1997 `[ps=3]` — [[study-1998-internet-procurement-cdc4a6]]

@@ -12,9 +12,9 @@ status: "acquired"
 successor: "Peregrine Systems (1999)"
 years_active: "1988-2004"
 occurrence_count: 2
-prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 1
+prescience_max: 3.0
+prescience_mean: 1.5
+prescience_obs_count: 2
 ---
 
 # Harbinger Corporation
@@ -24,5 +24,5 @@ prescience_obs_count: 1
 
 ## Top observations
 
+- Fewer than 1000 employees; baby among big three EDI/VAN integrators; lead in PC-based EDI `[ps=3]` — [[study-ecpspr~1-4968bf]]
 - $120M+ annualized `[ps=0]` — [[study-ecprac~1-a7d0e4]]
-- Fewer than 1000 employees; baby among big three EDI/VAN integrators; lead in PC-based EDI — [[study-ecpspr~1-4968bf]]

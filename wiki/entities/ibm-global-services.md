@@ -13,8 +13,8 @@ successor: "Kyndryl (infrastructure spin-off 2021) + IBM Consulting"
 years_active: "1991-present"
 occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 1.95
-prescience_obs_count: 22
+prescience_mean: 2.0
+prescience_obs_count: 23
 ---
 
 # IBM Global Services
@@ -36,6 +36,7 @@ prescience_obs_count: 22
 - 30% annual growth for past 4 years in customer-intimate professional services `[ps=4]` — [[study-aberdeen-1996-ibm-transformation-business-machines-information-service]]
 - Replication of implementations combined with Network Computing migration will increase revenues by >$8B/year in foreseeable future `[ps=4]` — [[study-aberdeen-1996-ibm-transformation-business-machines-information-service]]
 - Formidable competitor; all competitors challenged to overcome IBM's dominant services position `[ps=4]` — [[study-teleco~1-c01702]]
+- ~500000 AS/400-class systems installed; ~100000 Unix systems; cited as IBM enterprise computing heritage `[ps=3]` — [[study-1999pr~1-c5516b]]
 - IBM customers cite reliability as primary reason for purchasing IBM professional services; pricing secondary consideration `[ps=3]` — [[study-1999pr~1-c5516b]]
 - Some IBM customers cite inconsistent service delivery on global basis; IBM established centers-of-competency to address `[ps=3]` — [[study-1999pr~1-c5516b]]
 - Major network outsourcer taking complete control of network assets and personnel `[ps=3]` — [[study-manage~1-b299e4]]
@@ -48,4 +49,3 @@ prescience_obs_count: 22
 - $19 billion of $78 billion total IBM annual revenue `[ps=0]` — [[study-1999pr~1-c5516b]]
 - Aberdeen estimates IBM derives ~$11.5 billion annually in product support revenues `[ps=0]` — [[study-1999pr~1-c5516b]]
 - $20.1B revenue; $29B backlog; 100,000 employees (of 225,000 total IBM) `[ps=0]` — [[study-aberdeen-1996-ibm-transformation-business-machines-information-service]]
-- 100,000 at study; on-track for 110,000 by end 1996; 45% of IBM total employees `[ps=0]` — [[study-aberdeen-1996-ibm-transformation-business-machines-information-service]]

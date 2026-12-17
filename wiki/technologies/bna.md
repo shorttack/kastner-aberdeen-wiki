@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Unisys proposed more distributed open architecture using BNA and DCA peer-to-peer systems arguing centralized DB2 processing would create bottleneck effect in state-wide distributed network `[ps=3]` — [[study-unisys-florida-hrs-expert-witness-tallah-5b4524]]
+- Unisys proposed more distributed open architecture using BNA and DCA peer-to-peer systems arguing centralized IMS processing would create bottleneck effect in state-wide distributed network `[ps=3]` — [[study-unisys-florida-hrs-expert-witness-tallah-5b4524]]

@@ -11,10 +11,10 @@ vendor: "IBM Corporation"
 era: "1983-present"
 lifecycle_at_study: "industry-standard"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'IBM Db2 (rebranded from DB2) is an actively supported, commercial database product. Db2 for z/OS and Db2 for Linux/Unix/Windows both actively supported through 2027+ with extended support options.', 'source': 'https://www.ibm.com/support/pages/db2-distributed-end-support-eos-dates'}"
-occurrence_count: 11
+occurrence_count: 10
 prescience_max: 4.0
-prescience_mean: 1.45
-prescience_obs_count: 33
+prescience_mean: 1.48
+prescience_obs_count: 27
 ---
 
 # IBM DB2 / Db2
@@ -34,8 +34,6 @@ prescience_obs_count: 33
 - Kastner: IBM DB2 for TP still maturing; many customers still on IMS/CICS-VSAM `[ps=4]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - IBM gained Unix ISV market share in 1994, usually at expense of HP `[ps=4]` — [[study-jungle-6-7af8b7]]
 - DB2 for AIX 2 functionally much improved; Data Propagator for mainframe-RS6000; CICS/Ensina/Tuxedo OLTP; HACMP and SP2 scalability `[ps=4]` — [[study-jungle-6-7af8b7]]
-- IBM/EDS strategy leaned on 'no one ever got fired for buying IBM' reputation; promised mainframe power and DB2 maturity could handle volume `[ps=4]` — [[study-unisys-florida-hrs-expert-witness-tallah-5b4524]]
-- FAILED: response times initially in minutes; system crashed during food stamp distribution; CPU at 95-100% capacity; national food stamp error records set `[ps=4]` — [[study-unisys-florida-hrs-expert-witness-tallah-5b4524]]
 - IBM/EDS strategy: mainframe + DB2 can handle volume at lower perceived risk than Unix/RDBMS `[ps=3]` — [[study-2026-kastner-ibm-longitudinal]]
 - New-found competitiveness in DB2: parallel/scalable PQS and SP2; triggers/stored procs; strong proprietary replication `[ps=3]` — [[study-jungle-1-5-675c58]]
 - Good async replication in Data Propagator; no peer-peer replication `[ps=3]` — [[study-jungle-6-7af8b7]]
@@ -49,3 +47,5 @@ prescience_obs_count: 33
 -  `[ps=0]` — [[study-10ibmiss-f66945]]
 -  `[ps=0]` — [[study-10ibmiss-f66945]]
 -  `[ps=0]` — [[study-10ibmiss-f66945]]
+- 159 matching observations `[ps=0]` — [[study-2026-kastner-ibm-longitudinal]]
+- FAILED: IBM/EDS EDS mainframe implementation response times initially in minutes; corrected over 18 months `[ps=0]` — [[study-2026-kastner-ibm-longitudinal]]

@@ -13,8 +13,8 @@ successor: ""
 years_active: "1911-present"
 occurrence_count: 41
 prescience_max: 5.0
-prescience_mean: 2.21
-prescience_obs_count: 276
+prescience_mean: 2.22
+prescience_obs_count: 277
 ---
 
 # Oracle Corporation

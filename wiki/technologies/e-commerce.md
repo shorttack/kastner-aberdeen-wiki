@@ -13,8 +13,8 @@ lifecycle_at_study: "growth-1999"
 lifecycle_current: "ubiquitous"
 occurrence_count: 28
 prescience_max: 5.0
-prescience_mean: 1.04
-prescience_obs_count: 257
+prescience_mean: 1.01
+prescience_obs_count: 260
 ---
 
 # E-Commerce Infrastructure

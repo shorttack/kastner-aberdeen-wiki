@@ -13,8 +13,8 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'mature', 'notes': 'Midline (NL-SAS/SATA) disk drives for capacity storage tiers remain in active production and use. Still widely deployed in high-capacity storage arrays and cloud storage infrastructure. Competing with higher-capacity HDDs and object storage.', 'source': 'General knowledge'}"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.25
-prescience_obs_count: 16
+prescience_mean: 3.24
+prescience_obs_count: 17
 ---
 
 # Midline Disk Storage (generic tier)
@@ -41,8 +41,8 @@ prescience_obs_count: 16
 - (1) SCSI-to-tape staging, (2) fixed content long-term storage, (3) light/moderate applications with storage consolidation, (4) data replication, (5) PC client backup `[ps=4]` — [[study-snap-appliance-snapshot-2003]]
 - Aberdeen framework positions midline ATA/NAS as significant cost-saving opportunity vs FC/SCSI for non-OLTP workloads `[ps=4]` — [[study-snap-appliance-snapshot-2003]]
 - Midline (ATA/SATA) disks cost approximately 25% of FC/SCSI cost for moderate random access `[ps=3]` — [[study-computerworld-ilm-waiting-2004]]
+- Snap creatively covered all mid-line storage categories envisaged by Aberdeen `[ps=3]` — [[study-snap-appliance-snapshot-2003]]
 - Online / Midline / Nearline / Offline — four standard pools increasingly adopted by IT professionals `[ps=2]` — [[study-computerworld-ilm-waiting-2004]]
 - 'Mid-line' is the term that best fits the technology `[ps=2]` — [[study-maxtor-survey-report-5-20c-0f458e]]
 - Dell|EMC arrays with ATA drives require several FC drives for FLARE OS; rest of drives can be ATA/FC mix `[ps=0]` — [[study-dell-storage-profile-2004]]
 - SATA/midline became 85% of enterprise data at 40% of spend (Wikibon 2011). Dell's midline strategy — and Aberdeen's prediction — fully validated. `[ps=-1]` — [[study-dell-storage-profile-2004]]
-- Snap creatively covered all mid-line storage categories envisaged by Aberdeen — [[study-snap-appliance-snapshot-2003]]

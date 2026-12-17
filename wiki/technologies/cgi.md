@@ -13,8 +13,8 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'CGI (Common Gateway Interface) is technically functional and still used on some legacy servers, but has largely been replaced by FastCGI, WSGI, and modern server-side frameworks. Still supported by Apache/Nginx but not recommended for new development.', 'source': 'https://blog.apolocloud.net/cgi-common-gateway-interface-the-power/'}"
 occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 3.62
-prescience_obs_count: 8
+prescience_mean: 3.44
+prescience_obs_count: 9
 ---
 
 # Common Gateway Interface (CGI)
@@ -37,4 +37,4 @@ prescience_obs_count: 8
 - CGI positioned as current server-side scripting standard; implicitly foreshadows need for richer application servers. `[ps=4]` — [[study-ca-internet-app-dev-sales-training-1996-48db9c]]
 - CGI being replaced by ORBs and gateways `[ps=2]` — [[study-1996-electronic-commerce-25d31b]]
 - CGI is standard mechanism for web servers to communicate with applications; used for on-the-fly HTML translation and report presentation `[ps=2]` — [[study-aberdeen-1996-iq-software-www-reporting]]
-- SSL security became standard by 1997; CGI replaced by ISAPI/NSAPI and FastCGI by 1997-1998; DHTML/JavaScript addressed browser limitations; all major obstacles resolved within Aberdeen's 1-2 year timeline — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
+- SSL security became standard by 1997; CGI replaced by ISAPI/NSAPI and FastCGI by 1997-1998; DHTML/JavaScript addressed browser limitations; all major obstacles resolved within Aberdeen's 1-2 year timeline `[ps=2]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]

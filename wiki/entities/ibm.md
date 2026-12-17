@@ -14,7 +14,7 @@ years_active: "1981-2005 (PC business)"
 occurrence_count: 138
 prescience_max: 5.0
 prescience_mean: 2.05
-prescience_obs_count: 676
+prescience_obs_count: 677
 ---
 
 # IBM (International Business Machines)

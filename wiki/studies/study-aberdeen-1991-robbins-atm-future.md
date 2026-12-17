@@ -27,7 +27,7 @@ length_pages: 100
 
 # The Future of ATM (1991, missing source)
 
-> **This is a placeholder page for a missing source document.** Aberdeen Group published a ~100-page report in 1991 authored by Charles Robbins (working under Tom Willmott) arguing that ATM (Asynchronous Transfer Mode) would become the universal networking backbone and desktop standard. The report set the pin for Aberdeen's networking thesis for several years and is referenced indirectly throughout the 1995-1998 networking studies in this archive. The original PDF has not been recovered and is tracked in [`_missing_sources.csv`](https://github.com/shorttack/aberdeen-group-archive/blob/main/_missing_sources.csv) in the source archive.
+> **This is a placeholder page for a missing source document.** Aberdeen Group published a ~100-page report in 1991 authored by Charles Robbins (working under Tom Willmott) arguing that ATM (Asynchronous Transfer Mode) would become the universal networking backbone and desktop standard. The report set the pin for Aberdeen's networking thesis for several years and is referenced indirectly throughout the 1995-1998 networking studies in this archive. The original PDF has not been recovered and is tracked in [`reports/_missing_sources.csv`](https://github.com/shorttack/aberdeen-group-archive/blob/main/reports/_missing_sources.csv) in the source archive.
 
 ## What we know
 
@@ -46,7 +46,7 @@ The recovered 1995-2000 studies (see related links below) document the **shift**
 
 ## How to recover
 
-If a copy is located (Wayback Machine, ex-Aberdeen colleagues, library archives), ingest it via the standard `archival-ingest` skill and update both `_missing_sources.csv` (mark status `recovered`) and this stub page (replace with the full study page).
+If a copy is located (Wayback Machine, ex-Aberdeen colleagues, library archives), ingest it via the standard `archival-ingest` skill and update both `reports/_missing_sources.csv` (mark status `recovered`) and this stub page (replace with the full study page).
 
 ## Related (recovered) studies
 
@@ -66,4 +66,4 @@ If a copy is located (Wayback Machine, ex-Aberdeen colleagues, library archives)
 
 ---
 
-_Status: **missing source** — placeholder page generated 2026-05-26 to make the provenance gap visible to RAG and graph queries. See `_missing_sources.csv` for the canonical missing-sources registry._
+_Status: **missing source** — placeholder page generated 2026-05-26 to make the provenance gap visible to RAG and graph queries. See `reports/_missing_sources.csv` for the canonical missing-sources registry._

@@ -754,9 +754,12 @@ install. The script is at `scripts/kw_note.py` and is auto-discovered by
 `data/studies.parquet`, `data/entities.parquet`, and
 `data/technologies.parquet` — the same parquets `kw ask` retrieves from,
 so the wiki repo is self-contained for any researcher who clones it.
-If parquets are missing it falls back to CSV masters at
-`$KW_MASTERS_DIR` (default `~/Desktop/Archive/archive_masters/`). If
-neither source is reachable, every citation is flagged unresolved and the
+It reads `data/pages_manifest.parquet` first and falls back to the
+per-type parquets; it does not read the CSV masters. (Earlier versions of
+this guide said it fell back to CSV masters in
+`~/Desktop/Archive/archive_masters/`; that folder no longer exists, and the
+master CSVs live at the root of the `aberdeen-group-archive` repo.) If no
+slug index is reachable, every citation is flagged unresolved and the
 script prints a clear warning — the note still saves.
 
 ### Mental model
@@ -1515,7 +1518,9 @@ Tech pages additionally carry: `tech_id`, `category`, `vendor`, `era`,
 
 ## 13. Known limitations (v1.5.1)
 
-These are documented in `v1.5_phase1_anomalies_v1.md` in the source archive.
+These were first documented in `v1.5_phase1_anomalies_v1.md`, which was
+retired from the source archive in release v2.3.0 (December 17, 2026);
+this section is now the record.
 Items marked ✅ were resolved in v1.5.1; the rest are deferred to v1.6.
 
 1. **350/1,434 studies (24%) lack `pub_year`** — date column was empty or
@@ -1566,7 +1571,7 @@ Items marked ✅ were resolved in v1.5.1; the rest are deferred to v1.6.
 | Find citations of an entity | DuckDB or Obsidian Graph | 9, 36 |
 | Build a vendor history | DuckDB longitudinal slice | 31 |
 | Understand methodology vocabulary | DuckDB `v_codes` | 38-41 |
-| Get the actual numbers right | Always read `v1.5_phase1_anomalies_v1.md` first | §13 |
+| Get the actual numbers right | Read §13 Known limitations first | §13 |
 
 ---
 

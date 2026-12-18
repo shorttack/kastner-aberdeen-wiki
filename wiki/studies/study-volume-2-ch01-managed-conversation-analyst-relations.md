@@ -12,7 +12,7 @@ pub_year: 2026
 type: "memoir"
 subject_domain: "memoir/volume-2"
 methodology: "oral-history"
-source_file: "Kastner Memoir/volume-2-ch01-managed-conversation-analyst-relations/source/original_text.md"
+source_file: "kastner-memoir/volume-2-ch01-managed-conversation-analyst-relations/source/original_text.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"

@@ -1,3 +1,9 @@
 *.tmp
 .obsidian/workspace*
 .DS_Store
+
+# Added 2026-12-17: keep backups out of the wiki repo
+*.bak
+*.bak_*
+*.bak-*
+commit_msg_*.txt

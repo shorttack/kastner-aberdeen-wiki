@@ -64,7 +64,7 @@
       "_master_tech_studies.csv": {
         "cols": 2,
         "file": "_master_tech_studies.csv",
-        "rows": 5507
+        "rows": 5508
       },
       "_master_technologies.csv": {
         "cols": 8,
@@ -131,7 +131,7 @@
       {
         "cols": 2,
         "name": "tech_studies",
-        "rows": 5507
+        "rows": 5508
       },
       {
         "cols": 16,
@@ -141,7 +141,7 @@
     ],
     "phase": 1,
     "phase_name": "load_csvs",
-    "ran_at": "2026-12-17T13:51:27.940852+00:00",
+    "ran_at": "2026-12-20T19:51:05.309383+00:00",
     "version": "v3",
     "wiki": "/Users/scott/Repos/kastner-aberdeen-wiki"
   },
@@ -149,7 +149,7 @@
     "duckdb_path": "db/kastner.duckdb",
     "phase": 2,
     "phase_name": "build_data_layer",
-    "ran_at": "2026-12-17T13:51:28.067148+00:00",
+    "ran_at": "2026-12-20T19:51:05.466120+00:00",
     "version": "v5",
     "view_rowcounts": {
       "v_codes": 1297,
@@ -179,7 +179,7 @@
       "v_studies_with_high_prescience": 913,
       "v_studies_with_prescience": 1335,
       "v_studies_with_sh_verdicts": 798,
-      "v_tech_studies": 5507,
+      "v_tech_studies": 5508,
       "v_technologies": 4401,
       "v_technologies_by_lifecycle": 4401,
       "v_technology_category_codes": 8,

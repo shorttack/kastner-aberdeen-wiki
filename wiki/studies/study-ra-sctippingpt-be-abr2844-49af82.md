@@ -7,8 +7,8 @@ tier: 1
 source_csv: "_master_studies.csv"
 study_id: "ra-sctippingpt-be-abr2844-49af82"
 author: "Aberdeen Group"
-date: "1988-01-01"
-pub_year: 1988
+date: "2006-01-01"
+pub_year: 2006
 type: "topic-analysis"
 subject_domain: "supply-chain"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -29,7 +29,7 @@ prescience_obs_count: 3
 > This study analyzes The On-Demand Tipping Point in Supply Chain using Aberdeen Group research material and prepared extraction artifacts.
 
 
-_Published 1988, author **Aberdeen Group**, type **topic-analysis**._
+_Published 2006, author **Aberdeen Group**, type **topic-analysis**._
 
 
 ## Top observations

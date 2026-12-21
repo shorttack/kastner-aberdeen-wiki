@@ -10,7 +10,7 @@ author: "Date Withdrawn"
 date: "2000-01-01"
 pub_year: 2000
 type: "benchmark"
-subject_domain: "ERP"
+subject_domain: "transaction-processing-benchmarks"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "TPC-C results.pdf"
 license: "CC-BY-4.0"

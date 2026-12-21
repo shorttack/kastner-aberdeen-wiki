@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2003-03-31"
 pub_year: 2003
 type: "vendor-snapshot"
-subject_domain: "ERP"
+subject_domain: "information-security"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "netscreensnapshot.pdf"
 license: "CC-BY-4.0"

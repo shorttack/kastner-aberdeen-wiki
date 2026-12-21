@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "unipresssnapshot-fb7211"
 author: "Aberdeen Group"
-date: "1983-01-01"
-pub_year: 1983
+date: "2003-01-01"
+pub_year: 2003
 type: "vendor-snapshot"
 subject_domain: "CRM"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -29,7 +29,7 @@ prescience_obs_count: 1
 > A one-page Aberdeen Group vendor snapshot on UniPress Software, maker of the FootPrints Web-based service desk and customer problem management application. It covers the company's products, target markets, customer base (including BHP Petroleum, Charles Schwab, IBM), and leadership as of 2003.
 
 
-_Published 1983, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2003, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations

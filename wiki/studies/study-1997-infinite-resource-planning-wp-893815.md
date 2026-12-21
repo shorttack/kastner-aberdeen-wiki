@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1997-05-01"
 pub_year: 1997
 type: "Executive White Paper"
-subject_domain: "Enterprise Resource Planning"
+subject_domain: "ERP"
 methodology: "Analyst research; vendor interviews; market observation"
 source_file: "1997 Infinite Resource Planning wp.pdf"
 license: "CC-BY-4.0"

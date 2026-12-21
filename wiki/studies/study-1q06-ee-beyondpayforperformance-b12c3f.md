@@ -10,7 +10,7 @@ author: "Katherine Jones / Aberdeen Group"
 date: "2006-01-01"
 pub_year: 2006
 type: "benchmark"
-subject_domain: "ERP"
+subject_domain: "human-capital-management"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "1q06-ee-beyondpayforperformance.pdf"
 license: "CC-BY-4.0"

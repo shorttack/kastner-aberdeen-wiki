@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1996-01-12"
 pub_year: 1996
 type: "market-study"
-subject_domain: "ERP-client-server-workflow"
+subject_domain: "ERP"
 methodology: "industry-analysis, competitive-profiling, expert-opinion"
 source_file: "1996 Lawson Software Delivers the Desktop and Workflow Combination One-Two-Punch pvp.pdf"
 license: "CC-BY-4.0"

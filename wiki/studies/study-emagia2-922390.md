@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1998-01-01"
 pub_year: 1998
 type: "vendor-snapshot"
-subject_domain: "ERP"
+subject_domain: "enterprise-financial-management-software"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "emagia2.pdf"
 license: "CC-BY-4.0"

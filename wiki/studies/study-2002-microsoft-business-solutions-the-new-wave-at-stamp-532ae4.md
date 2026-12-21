@@ -10,7 +10,7 @@ author: "Katherine Jones"
 date: "2002-10-01"
 pub_year: 2002
 type: "market-study"
-subject_domain: "ERP-SME"
+subject_domain: "ERP"
 methodology: "industry-analysis"
 source_file: "2002 Microsoft Business Solutions - The New Wave at Stampede.pdf"
 license: "CC-BY-4.0"

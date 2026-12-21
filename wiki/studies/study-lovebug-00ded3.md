@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2000-05-04"
 pub_year: 2000
 type: "market-study"
-subject_domain: "ERP"
+subject_domain: "information-security"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "lovebug.pdf"
 license: "CC-BY-4.0"

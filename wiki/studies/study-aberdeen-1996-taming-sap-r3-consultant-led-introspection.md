@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1996-05-24"
 pub_year: 1996
 type: "white-paper"
-subject_domain: "ERP-implementation"
+subject_domain: "ERP"
 methodology: "industry-analysis, field-research, expert-opinion"
 source_file: "1996 Taming SAP R3 With Consultant-Led Enterprise Introspection pr.pdf"
 license: "CC-BY-4.0"

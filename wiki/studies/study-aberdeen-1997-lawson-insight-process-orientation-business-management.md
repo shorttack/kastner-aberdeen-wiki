@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1997-05-01"
 pub_year: 1997
 type: "white-paper"
-subject_domain: "enterprise-business-applications"
+subject_domain: "ERP"
 methodology: "competitive-profiling, industry-analysis, field-research"
 source_file: "1997 app bpm Lawson Insight_ Where Process-Orientati...s A Difference For Business Management pr.pdf"
 license: "CC-BY-4.0"

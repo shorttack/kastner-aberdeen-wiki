@@ -19,7 +19,7 @@ pass_a_v2_added: true
 
 ## What Pass A v2 produced
 
-| Metric | Pass A v1 (commit 7e052957) | Pass A v2 (commit 7f0dad1c) |
+| Metric | Pass A v1 (commit 5044e660) | Pass A v2 (commit 4461ed78) |
 |---|---:|---:|
 | Master observations | 19,408 | **19,694** (+286 from 3 new studies) |
 | REVIEW markers cleared | 56 | 0 (none remained) |
@@ -96,7 +96,7 @@ WHERE verification_method = 'outcome-linkage'
 
 ## Provenance
 
-- Archive commit: `7f0dad1c` on `shorttack/aberdeen-group-archive` `main`
+- Archive commit: `4461ed78` on `shorttack/aberdeen-group-archive` `main`
 - DOI: `10.5281/zenodo.20245076`
 - Method: no LLM, no external evidence; pure structural verification
 - All writes used `csv.QUOTE_ALL`; v18 validation gate passed on all new studies

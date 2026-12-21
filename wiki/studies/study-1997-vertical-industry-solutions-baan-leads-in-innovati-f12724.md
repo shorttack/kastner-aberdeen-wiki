@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1997-07-01"
 pub_year: 1997
 type: "market-study"
-subject_domain: "enterprise-resource-planning"
+subject_domain: "ERP"
 methodology: "industry-analysis,competitive-profiling,benchmarking,expert-opinion"
 source_file: "1997 Vertical Industry Solutions_ Baan Leads In Innovation mvp.pdf"
 license: "CC-BY-4.0"

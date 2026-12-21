@@ -10,7 +10,7 @@ author: "Peter S. Kastner, Aberdeen Group"
 date: "2006-05"
 pub_year: 2006
 type: "employer-record"
-subject_domain: "Enterprise Application Integration/SOA"
+subject_domain: "ERP"
 methodology: "Survey benchmark (online survey + telephone interviews; Jan-Mar 2006; Aberdeen PACE methodology; Aberdeen Competitive Framework)"
 source_file: "source/_raw_text.txt"
 license: "CC-BY-4.0"

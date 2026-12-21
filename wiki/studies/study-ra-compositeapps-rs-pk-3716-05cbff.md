@@ -7,10 +7,10 @@ tier: 1
 source_csv: "_master_studies.csv"
 study_id: "ra-compositeapps-rs-pk-3716-05cbff"
 author: "Aberdeen Group"
-date: "2006-01-01"
+date: "2006-12-01"
 pub_year: 2006
 type: "benchmark"
-subject_domain: "CRM"
+subject_domain: "SOA-enterprise-integration"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "ra_compositeapps_rs-pk_3716.pdf"
 license: "CC-BY-4.0"

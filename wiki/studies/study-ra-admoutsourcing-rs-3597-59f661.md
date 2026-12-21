@@ -7,10 +7,10 @@ tier: 1
 source_csv: "_master_studies.csv"
 study_id: "ra-admoutsourcing-rs-3597-59f661"
 author: "Aberdeen Group"
-date: "1988-01-01"
-pub_year: 1988
+date: "2006-01-01"
+pub_year: 2006
 type: "benchmark"
-subject_domain: "ERP"
+subject_domain: "IT-professional-services"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "ra_admoutsourcing_rs_3597.pdf"
 license: "CC-BY-4.0"
@@ -29,7 +29,7 @@ prescience_obs_count: 4
 > This benchmark report (abridged version, November 2006) examines why companies outsource application development and maintenance work, finding that Best-in-Class organizations save an average of 56% over in-house development while achieving higher user satisfaction and better project performance. It identifies top outsourcing targets (Java/web development, .Net/Windows development, portals, and database management) and discusses the shift of vendors beyond India as buyers seek quality work at lower cost.
 
 
-_Published 1988, author **Aberdeen Group**, type **benchmark**._
+_Published 2006, author **Aberdeen Group**, type **benchmark**._
 
 
 ## Top observations

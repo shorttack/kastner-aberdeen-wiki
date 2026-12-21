@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1998-01-01"
 pub_year: 1998
 type: "market-study"
-subject_domain: "ERP-professional-services"
+subject_domain: "ERP"
 methodology: "industry-analysis, competitive-profiling, field-research"
 source_file: "1998 The Decision-Maker's Guide to Professio...rvices Support for ERP Implementations.pdf"
 license: "CC-BY-4.0"

@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1996-04-01"
 pub_year: 1996
 type: "product-profile"
-subject_domain: "enterprise resource planning / client-server applications"
+subject_domain: "ERP"
 methodology: "vendor analysis"
 source_file: "1996 app Dun and Bradstreet Software -- SmartStr...Together to Better Spread It All Apart pr.pdf"
 license: "CC-BY-4.0"

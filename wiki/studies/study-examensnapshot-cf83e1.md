@@ -7,10 +7,10 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "examensnapshot-cf83e1"
 author: "Aberdeen Group"
-date: "1990-01-01"
-pub_year: 1990
+date: "2004-01-01"
+pub_year: 2004
 type: "vendor-snapshot"
-subject_domain: "ERP"
+subject_domain: "B2B-electronic-commerce"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "examensnapshot.pdf"
 license: "CC-BY-4.0"
@@ -29,7 +29,7 @@ prescience_obs_count: 1
 > A vendor snapshot profiling Examen, Inc., a legal industry electronic invoice presentment and B-to-B legal services marketplace provider. It describes Examen's LegalPath procurement marketplace, LegalPrecision electronic invoicing service, and LegalCheck bill review/audit outsourcing offering, along with company facts, management, and clients such as Allstate and Wells Fargo.
 
 
-_Published 1990, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2004, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations

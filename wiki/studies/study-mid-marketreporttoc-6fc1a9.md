@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2003-01-01"
 pub_year: 2003
 type: "topic-analysis"
-subject_domain: "ERP"
+subject_domain: "technology-market-analysis"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "mid-marketreporttoc.pdf"
 license: "CC-BY-4.0"

@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2001-01-01"
 pub_year: 2001
 type: "topic-analysis"
-subject_domain: "ERP"
+subject_domain: "telecommunications"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "homenetworking-toc.pdf"
 license: "CC-BY-4.0"

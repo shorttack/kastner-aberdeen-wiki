@@ -10,7 +10,7 @@ author: "Bill Malik / Aberdeen Group"
 date: "2010-01-01"
 pub_year: 2010
 type: "research-agenda"
-subject_domain: "ERP"
+subject_domain: "enterprise-IT-strategy"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "ee%204q04%20-%20it%20budget%20realities%20102804a.pdf"
 license: "CC-BY-4.0"

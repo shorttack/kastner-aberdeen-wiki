@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1998-05-01"
 pub_year: 1998
 type: "other-research"
-subject_domain: "ERP-professional-services"
+subject_domain: "ERP"
 methodology: "industry-analysis, market-overview"
 source_file: "ERPPSP~1.DOC"
 license: "CC-BY-4.0"

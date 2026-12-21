@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "aimsnapshot-8adfd4"
 author: "Aberdeen Group"
-date: "1992-01-01"
-pub_year: 1992
+date: "2004-01-01"
+pub_year: 2004
 type: "vendor-snapshot"
 subject_domain: "CRM"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -29,7 +29,7 @@ prescience_obs_count: 1
 > This vendor snapshot profiles Applied Innovation Management (AIM), a developer of Web-based enterprise help desk, sales management, bug-tracking, asset-tracking, and change management software. It describes AIM's products, markets served (including customers such as AT&T, Bank of America, and Hewlett-Packard), and leadership as of the early-2000s.
 
 
-_Published 1992, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2004, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations

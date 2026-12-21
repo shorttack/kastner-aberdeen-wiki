@@ -10,7 +10,7 @@ author: "Mark Vigoroso / Aberdeen Group"
 date: "2006-01-01"
 pub_year: 2006
 type: "research-agenda"
-subject_domain: "ERP"
+subject_domain: "supply-chain"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "q106_svcnetopt_overview.pdf"
 license: "CC-BY-4.0"

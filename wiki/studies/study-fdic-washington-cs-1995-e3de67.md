@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1995-01-01"
 pub_year: 1995
 type: "market-study"
-subject_domain: "ERP"
+subject_domain: "enterprise-operating-systems"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "FDIC, Washington CS 1995.pdf"
 license: "CC-BY-4.0"

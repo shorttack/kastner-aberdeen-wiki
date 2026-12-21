@@ -10,7 +10,7 @@ author: "Peter S. Kastner / Aberdeen Group"
 date: "2006-01-01"
 pub_year: 2006
 type: "research-agenda"
-subject_domain: "ERP"
+subject_domain: "SOA-enterprise-integration"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "q306_soalegacy_psk.pdf"
 license: "CC-BY-4.0"

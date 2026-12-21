@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1997-06-04"
 pub_year: 1997
 type: "market-study"
-subject_domain: "enterprise-business-applications"
+subject_domain: "ERP"
 methodology: "industry-analysis, competitive-profiling, expert-opinion"
 source_file: "1997 PeopleSoft Works The Internet strat pr.pdf"
 license: "CC-BY-4.0"

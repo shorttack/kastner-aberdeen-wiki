@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1997-08-01"
 pub_year: 1997
 type: "white-paper"
-subject_domain: "ERP-implementation-SAP-partner-ecosystem"
+subject_domain: "ERP"
 methodology: "field-research, industry-analysis, competitive-profiling"
 source_file: "1997 teamsap wp.pdf"
 license: "CC-BY-4.0"

@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1997-03-01"
 pub_year: 1997
 type: "benchmark"
-subject_domain: "enterprise-resource-planning-ERP"
+subject_domain: "ERP"
 methodology: "benchmarking, industry-analysis"
 source_file: "1997 SAP R_3 on Wintel Servers perf-pr.pdf"
 license: "CC-BY-4.0"

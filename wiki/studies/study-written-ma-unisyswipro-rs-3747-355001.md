@@ -10,7 +10,7 @@ author: "Peter S. Kastner / Aberdeen Group"
 date: "2006-12-18"
 pub_year: 2006
 type: "market-study"
-subject_domain: "ERP"
+subject_domain: "IT-professional-services"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "Written__MA_UnisysWipro_RS_3747.pdf"
 license: "CC-BY-4.0"

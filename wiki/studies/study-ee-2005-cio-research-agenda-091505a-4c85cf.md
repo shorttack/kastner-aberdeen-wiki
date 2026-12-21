@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2005-01-01"
 pub_year: 2005
 type: "research-agenda"
-subject_domain: "ERP"
+subject_domain: "enterprise-IT-strategy"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "ee_2005_cio_research_agenda_091505a.pdf"
 license: "CC-BY-4.0"

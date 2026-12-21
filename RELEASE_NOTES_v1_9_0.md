@@ -1,7 +1,7 @@
 # v1.9.0 — Sibling wiki release (no wiki regen)
 
 **Released:** 2026-06-22
-**Sibling archive release:** `shorttack/aberdeen-group-archive` v1.9.0 (commit `a02c23f1`)
+**Sibling archive release:** `shorttack/aberdeen-group-archive` v1.9.0 (commit `0b00b07c`)
 **Wiki HEAD at release:** `97355369` (unchanged since v1.7.0)
 
 ## What this release contains

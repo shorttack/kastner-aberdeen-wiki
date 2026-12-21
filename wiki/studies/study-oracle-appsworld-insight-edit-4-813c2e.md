@@ -10,7 +10,7 @@ author: "Katherine Jones (Aberdeen Group)"
 date: "2002-04-28"
 pub_year: 2002
 type: "market-study"
-subject_domain: "enterprise-software/oracle-user-group-analysis"
+subject_domain: "ERP"
 methodology: "industry-analysis, conference-coverage, expert-opinion"
 source_file: "Oracle-AppsWorld-Insight-edit-4.doc"
 license: "CC-BY-4.0"

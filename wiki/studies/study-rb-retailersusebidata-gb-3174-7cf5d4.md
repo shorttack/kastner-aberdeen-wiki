@@ -10,7 +10,7 @@ author: "Gregory Belkin / Aberdeen Group"
 date: "2006-06-28"
 pub_year: 2006
 type: "benchmark"
-subject_domain: "ERP"
+subject_domain: "retail"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "rb_retailersusebidata_gb_3174.pdf"
 license: "CC-BY-4.0"

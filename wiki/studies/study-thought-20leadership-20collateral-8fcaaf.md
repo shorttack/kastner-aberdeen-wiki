@@ -10,7 +10,7 @@ author: "Market Visibility"
 date: "2004-01-01"
 pub_year: 2004
 type: "market-study"
-subject_domain: "ERP"
+subject_domain: "employer/aberdeen-group"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "thought%20leadership%20collateral.pdf"
 license: "CC-BY-4.0"

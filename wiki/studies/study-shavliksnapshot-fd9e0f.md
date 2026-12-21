@@ -7,10 +7,10 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "shavliksnapshot-fd9e0f"
 author: "Aberdeen Group"
-date: "1993-01-01"
-pub_year: 1993
+date: "2003-01-01"
+pub_year: 2003
 type: "vendor-snapshot"
-subject_domain: "ERP"
+subject_domain: "information-security"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "shavliksnapshot.pdf"
 license: "CC-BY-4.0"
@@ -29,7 +29,7 @@ prescience_obs_count: 1
 > This is an Aberdeen Group vendor snapshot profiling Shavlik Technologies, LLC, founded in 1993 to deliver automated security assessment and patch management for Microsoft environments. It covers the company's customer base (Raytheon/NASA, MCI WorldCom, Harvard, Fidelity Investments, Microsoft), Gold Certified Microsoft Partner status, professional services offerings, and leadership team.
 
 
-_Published 1993, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2003, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations

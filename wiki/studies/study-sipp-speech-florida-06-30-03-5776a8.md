@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2003-01-01"
 pub_year: 2003
 type: "market-study"
-subject_domain: "ERP"
+subject_domain: "enterprise-PCs"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "SIPP_speech_Florida_06_30_03.pdf"
 license: "CC-BY-4.0"

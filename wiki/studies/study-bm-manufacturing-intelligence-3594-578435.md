@@ -7,8 +7,8 @@ tier: 1
 source_csv: "_master_studies.csv"
 study_id: "bm-manufacturing-intelligence-3594-578435"
 author: "Aberdeen Group"
-date: "1988-01-01"
-pub_year: 1988
+date: "2006-01-01"
+pub_year: 2006
 type: "benchmark"
 subject_domain: "supply-chain"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -29,7 +29,7 @@ prescience_obs_count: 61
 > This October 2006 benchmark report, based on research across 440 companies, examines how manufacturers use Manufacturing Intelligence (MI) solutions to bridge the gap between ERP systems and shop-floor execution. Best-in-Class manufacturers achieved a 27% improvement in yield and other performance gains by aggregating plant and enterprise data for real-time visibility and decision-making.
 
 
-_Published 1988, author **Aberdeen Group**, type **benchmark**._
+_Published 2006, author **Aberdeen Group**, type **benchmark**._
 
 
 ## Top observations

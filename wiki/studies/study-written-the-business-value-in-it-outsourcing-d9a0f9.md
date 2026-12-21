@@ -10,7 +10,7 @@ author: "Peter S. Kastner / Aberdeen Group"
 date: "2006-05-25"
 pub_year: 2006
 type: "research-agenda"
-subject_domain: "ERP"
+subject_domain: "IT-professional-services"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "Written__The Business Value in IT Outsourcing.pdf"
 license: "CC-BY-4.0"

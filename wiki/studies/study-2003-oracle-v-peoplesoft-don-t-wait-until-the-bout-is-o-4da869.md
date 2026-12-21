@@ -10,7 +10,7 @@ author: "David Alschuler and Tim Minahan"
 date: "2003-08-20"
 pub_year: 2003
 type: "market-study"
-subject_domain: "ERP-software"
+subject_domain: "ERP"
 methodology: "industry-analysis|expert-opinion|competitive-profiling"
 source_file: "2003 Oracle v. PeopleSoft_ Don_t Wait Until the Bout is Over.pdf"
 license: "CC-BY-4.0"
@@ -41,7 +41,7 @@ _Published 2003, author **David Alschuler and Tim Minahan**, type **market-study
 ## Top observations
 
 - Hostile takeover pursuit `[ps=5]`
-- Completed December 2004 at $26.50/share totaling $10.3B `[ps=5]`
+- Agreed December 2004; closed January 7, 2005 at $26.50/share totaling $10.3B `[ps=5]`
 - Lost independence — acquired by Oracle `[ps=5]`
 - Significant — both firms showing bruising `[ps=4]`
 - Fighting hostile takeover while integrating JDE acquisition `[ps=3]`

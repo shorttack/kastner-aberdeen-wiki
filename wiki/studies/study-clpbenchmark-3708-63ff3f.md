@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2007-01-01"
 pub_year: 2007
 type: "benchmark"
-subject_domain: "ERP"
+subject_domain: "retail"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "clpbenchmark_3708.pdf"
 license: "CC-BY-4.0"

@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2005-01-01"
 pub_year: 2005
 type: "vendor-snapshot"
-subject_domain: "ERP"
+subject_domain: "employer/aberdeen-group"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "research_services_overview_wb061005a.pdf"
 license: "CC-BY-4.0"

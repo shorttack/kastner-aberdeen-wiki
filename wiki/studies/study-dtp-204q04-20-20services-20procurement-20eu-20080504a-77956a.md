@@ -10,7 +10,7 @@ author: "Christa M. Degnan / Aberdeen Group"
 date: "2008-01-01"
 pub_year: 2008
 type: "research-agenda"
-subject_domain: "ERP"
+subject_domain: "supply-chain"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "dtp%204q04%20-%20services%20procurement%20eu%20080504a.pdf"
 license: "CC-BY-4.0"

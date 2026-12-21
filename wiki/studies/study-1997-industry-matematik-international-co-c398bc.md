@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1997-01-01"
 pub_year: 1997
 type: "profile"
-subject_domain: "ERP / Supply Chain Management / Order Fulfillment Software"
+subject_domain: "ERP"
 methodology: "vendor-briefing,product-evaluation,user-interviews"
 source_file: "1997 Industry-Matematik International Corp pr..pdf"
 license: "CC-BY-4.0"

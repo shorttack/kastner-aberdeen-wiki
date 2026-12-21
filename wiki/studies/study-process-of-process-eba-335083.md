@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1998-03-01"
 pub_year: 1998
 type: "market-study"
-subject_domain: "ERP-process-manufacturing"
+subject_domain: "ERP"
 methodology: "industry-analysis, competitive-profiling, field-research"
 source_file: "1998 The 'Process of Process'- EBA in the Process Manufacturing Industries.pdf"
 license: "CC-BY-4.0"

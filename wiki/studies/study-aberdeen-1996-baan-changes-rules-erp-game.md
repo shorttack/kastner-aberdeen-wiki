@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1996-04-24"
 pub_year: 1996
 type: "market-study"
-subject_domain: "ERP-software"
+subject_domain: "ERP"
 methodology: "industry-analysis, competitive-profiling, expert-opinion"
 source_file: "1996 BAAN Changes the Rules of the ERP Game apr.pdf"
 license: "CC-BY-4.0"

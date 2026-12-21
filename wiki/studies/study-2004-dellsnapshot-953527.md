@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2004-01-01"
 pub_year: 2004
 type: "vendor-snapshot"
-subject_domain: "ERP"
+subject_domain: "enterprise-PCs"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "2004_dellsnapshot.pdf"
 license: "CC-BY-4.0"

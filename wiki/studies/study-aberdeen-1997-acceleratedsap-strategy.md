@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "1997-06-01"
 pub_year: 1997
 type: "white-paper"
-subject_domain: "ERP-implementation"
+subject_domain: "ERP"
 methodology: "industry-analysis, field-research, competitive-profiling"
 source_file: "1997 AcceleratedSAP strat pr.pdf"
 license: "CC-BY-4.0"

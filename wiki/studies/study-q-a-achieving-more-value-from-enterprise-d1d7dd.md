@@ -10,7 +10,7 @@ author: "Peter S. Kastner (AberdeenGroup) — Enterprise Systems Journal"
 date: "2006-05-23"
 pub_year: 2006
 type: "memoir"
-subject_domain: "enterprise-soa-applications"
+subject_domain: "ERP"
 methodology: "industry-analysis, expert-opinion, oral-history"
 source_file: "Q-A-Achieving-More-Value-from-Enterprise-Applications-Enterprise-Systems-author-Peter-S-Kastner-5.webarchive"
 license: "CC-BY-4.0"

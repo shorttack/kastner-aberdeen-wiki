@@ -10,7 +10,7 @@ author: "Katherine Jones / Aberdeen Group"
 date: "2005-01-01"
 pub_year: 2005
 type: "benchmark"
-subject_domain: "ERP"
+subject_domain: "human-capital-management"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "1q05-ee-enterprisetalentmgmt_012705a.pdf"
 license: "CC-BY-4.0"

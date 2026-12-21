@@ -10,7 +10,7 @@ author: "Christa Degnan and Tim Minahan"
 date: "2003-10-02"
 pub_year: 2003
 type: "market-study"
-subject_domain: "ERP-software"
+subject_domain: "ERP"
 methodology: "industry-analysis|expert-opinion|competitive-profiling"
 source_file: "2003 The New PeopleSoft_ Long-Term Strategy_ Near-Term Benefits.pdf"
 license: "CC-BY-4.0"

@@ -10,7 +10,7 @@ author: "Aberdeen Group"
 date: "2001-01-01"
 pub_year: 2001
 type: "vendor-snapshot"
-subject_domain: "ERP"
+subject_domain: "CRM"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "websidestorysnapshot.pdf"
 license: "CC-BY-4.0"

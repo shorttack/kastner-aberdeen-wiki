@@ -10,7 +10,7 @@ author: "Jim Brown / Aberdeen Group"
 date: "2004-01-01"
 pub_year: 2004
 type: "benchmark"
-subject_domain: "ERP"
+subject_domain: "manufacturing"
 methodology: "industry-analysis, prepared-candidate-finalization"
 source_file: "4q05%20role%20of%20quality%20in%20manufacturing%20jb-jb%2004oct05.pdf"
 license: "CC-BY-4.0"

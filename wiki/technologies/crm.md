@@ -11,10 +11,10 @@ vendor: "multi-vendor"
 era: "1995-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'CRM is a core enterprise software category. Salesforce, Microsoft Dynamics, HubSpot dominate. Market growing with AI integration.', 'source': 'pre-verified'}"
-occurrence_count: 53
+occurrence_count: 51
 prescience_max: 5.0
-prescience_mean: 0.93
-prescience_obs_count: 462
+prescience_mean: 0.97
+prescience_obs_count: 383
 ---
 
 # Customer Relationship Management (CRM)
@@ -33,7 +33,6 @@ prescience_obs_count: 462
 - Do organizations that adopt best-in-class, customer-centric marketing practices derive greater profitability, market share, ROMI, or increased revenues as a result? `[ps=5]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
 - Best-in-Class organizations have come to understand that mobile messaging solutions are an effective tool to deploy when the way in which a customer is contacted can become a competitive advantage and business growth driver. `[ps=5]` — [[study-ba-mobilemessaging-apw-bs-3703-2a96a0]]
 - √ Best-in-class companies utilize both **operational BI and predictive analytics** to better understand and respond to high value customers. `[ps=5]` — [[study-ci-factoids-188ee5]]
-- Aberdeen benchmark research of performance metrics and capabilities confirms increased integration and analytics sophistication expands marketing, and moreover, business performance. (Figure 7.) `[ps=5]` — [[study-ra-cmo-smemme-la-3607-20a587]]
 - Best-in-class retailers are increasingly turning to technology to solve this conundrum by extending customer touch points out into the body of the store, and across the internet. `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
 - Best-in-class retailers are increasingly turning to technology to solve this conundrum by extending customer touch points out into the body of the store, `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
 - **Cross-Channel Inventory, Order and Sales Status –** Information on inventory, order and sales status delivered in real-time is critical for all retailers, regardless of industry sub-segment: Figure 4 shows retailer-identified critical capabilities in today’s multi-channel world. `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
@@ -49,3 +48,4 @@ prescience_obs_count: 462
 - Figure 4 demonstrates that companies that implement prediction capabilities realize higher ROMI. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
 - However, if an organization is unable to track or measure the effectiveness of each interaction per customer, it will have a significant impact on its ability to understand which message, offer, touch-point, or number of interactions influences their customers’ purchasing decisions and, ultimately, customer acquisition and profitability rates (Figure 5). `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
 - Best in class companies are the most likely able to track customers and integrate touch-points; permitting a closed-loop approach which raises campaign sophistication. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
+- Not surprisingly, companies that leveraged technology and business processes to plan and create marketing initiatives were rewarded with higher ROMI and gross annual sales (Figure 3).Conversely, the consequences of not employing technology are clear. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]

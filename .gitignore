@@ -7,3 +7,7 @@
 *.bak_*
 *.bak-*
 commit_msg_*.txt
+
+# Added by 06_emit_scaffolding_v6 (merged back 2026-12-22)
+data/embeddings.parquet
+data/_validated/

@@ -11,10 +11,10 @@ sector: "information technology hardware"
 status: "operating"
 successor: "Dell Technologies (went private 2013; re-listed 2018 via VMware tracking stock)"
 years_active: "1984-present"
-occurrence_count: 73
+occurrence_count: 71
 prescience_max: 5.0
-prescience_mean: 1.85
-prescience_obs_count: 138
+prescience_mean: 1.83
+prescience_obs_count: 136
 ---
 
 # Dell Computer Corporation
@@ -37,7 +37,6 @@ prescience_obs_count: 138
 - Obtaining satisfactory performance at less cost via midline products is emerging as a major buyer trend `[ps=5]` — [[study-dell-storage-profile-2004]]
 - RFID tags, automated replenishment, enhanced parcel tracking driven by modern consumer `[ps=5]` — [[study-technology-themes-ee5ba4]]
 - OptiPlex desktop and Latitude notebook lines retain three-year warranties with NBD on-site service `[ps=5]` — [[study-warranty-week-dell-warranty-policies-kas-0c084d]]
-- Dell named as key winner `[ps=4]` — [[study-2001-hp-compaq-kastner-insight1-d6dc38]]
 - Dell positioned to gain market share from merged HP-Compaq entity `[ps=4]` — [[study-2002-hp-s-consumer-pc-business-will-shrink-psk-ef3cd5]]
 - 60% of respondents cite managing storage within budget as critical success factor `[ps=4]` — [[study-2004-05dell-storage-profile-editpk-05170-3c00b1]]
 - Satisfactory performance at less cost (midline storage) `[ps=4]` — [[study-2004-05dell-storage-profile-editpk-05170-3c00b1]]
@@ -49,3 +48,4 @@ prescience_obs_count: 138
 - The same direct-model pattern that decided the desktop showed up in servers: the low end went direct first, exactly as in PCs. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
 - Kastner underweighted how fast the 'we can do it ourselves' attitude would spread from the server closet to the whole enterprise desktop. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
 - Kastner's home machines embodied the thesis: a Dell 286 (12 MHz, Windows 1.0 demo) and a Gateway 386 ($3,600) with a 1MB board populated from Stratus manufacturing chips — 'I was the market Compaq was about to lose.' `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
+- Dell learned the direct model was sacred by briefly abandoning it (1990-94 retail detour) and getting burned; Compaq never got that clarifying burn on the channel question until too late. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]

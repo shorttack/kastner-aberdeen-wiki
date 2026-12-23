@@ -11,10 +11,10 @@ vendor: "open-source / Andrew Tridgell"
 era: "1992-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "current"
-occurrence_count: 2
+occurrence_count: 1
 prescience_max: 0.0
 prescience_mean: 0.0
-prescience_obs_count: 2
+prescience_obs_count: 1
 ---
 
 # Samba (SMB/CIFS implementation)
@@ -24,5 +24,4 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Andrew Tridgell (original Samba author) is a Linuxcare guru `[ps=0]` — [[study-linuxcare-ab95f6]]
 - Andrew Tridgell (original Samba author) employed as Linux guru at Linuxcare `[ps=0]` — [[study-linuxcare-profile-1999]]

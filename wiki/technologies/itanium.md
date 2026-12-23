@@ -11,10 +11,10 @@ vendor: "Intel / HP"
 era: "2000s-2020s"
 lifecycle_at_study: "post-Alpha migration target"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Intel Itanium processor line was discontinued. Last Itanium system shipped in 2021. HP-UX and Itanium-based systems reached end of support.', 'source': 'General knowledge / Intel product announcements'}"
-occurrence_count: 6
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 1.31
-prescience_obs_count: 29
+prescience_mean: 1.36
+prescience_obs_count: 28
 ---
 
 # Intel Itanium 64-bit processor
@@ -22,11 +22,6 @@ prescience_obs_count: 29
 > HP co-developed with Intel; commercial failure vs x86-64; last shipment 2021; key part of HP server strategy in 2002
 ---
 [merged from titanium] Common 64-bit architecture for future Windows and Unix operating environments; both HP and Compaq working with Itanium.
-
-
-## Summary
-
-
 
 
 ## Top observations
@@ -44,10 +39,10 @@ prescience_obs_count: 29
 - 30-100% better than Xeon `[ps=1]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
 - Xeon/Itanium cost parity planned `[ps=1]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
 - Unfounded per users `[ps=1]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
-- Both working with Intel Itanium `[ps=0]` — [[study-2001-hp-compaq-kastner-insight1-d6dc38]]
 - 7x over 3 years `[ps=0]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
 - discontinued `[ps=0]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
 - 1000+ key business applications `[ps=0]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
 - 50+ platforms `[ps=0]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
 - Main barrier cited `[ps=0]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
 - 31% most likely `[ps=0]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
+- 43% `[ps=0]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]

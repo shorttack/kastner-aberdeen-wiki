@@ -14,7 +14,7 @@ lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Sequential tape ba
 occurrence_count: 2
 prescience_max: 4.0
 prescience_mean: 4.0
-prescience_obs_count: 2
+prescience_obs_count: 1
 ---
 
 # Sequential Tape (Offline / Disaster Recovery)
@@ -24,5 +24,4 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Offline tapes represent an enormous liability in litigation; data retention policy adherence required `[ps=4]` — [[study-computerworld-ilm-article-15f604]]
 - essential despite RAID; required for archiving disaster recovery non-hardware losses `[ps=4]` — [[study-storag~1-262bc7]]

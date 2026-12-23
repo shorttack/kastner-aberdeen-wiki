@@ -11,10 +11,10 @@ vendor: "Various (SAP Oracle PeopleSoft Baan)"
 era: "1990s-present"
 lifecycle_at_study: "current"
 lifecycle_current: "dominant"
-occurrence_count: 102
+occurrence_count: 101
 prescience_max: 5.0
-prescience_mean: 1.2
-prescience_obs_count: 1818
+prescience_mean: 1.19
+prescience_obs_count: 1755
 ---
 
 # Enterprise Resource Planning (ERP)
@@ -45,7 +45,7 @@ prescience_obs_count: 1818
 - Aberdeen_Group_will examine how organizations| ||are protecting their presence in cyberspace and what best in class| ||companies are doing to protect themselves from web security threats.| |Secure Messaging Benchmark:|<br>Electronic communications are the lifeblood of most companies and| |How Secure Are Your|individuals today and increasingly used as a method of attack by outsiders,| |Communicatio `[ps=5]` — [[study-2007-aberdeen-research-calendar-629972]]
 - Best-in-class enterprises are leveraging real-time| ||process and equipment condition information and diagnostics to detect| ||and predict failures and determine the impact on the production| ||schedule. `[ps=5]` — [[study-2007-aberdeen-research-calendar-629972]]
 - In 2007, Aberdeen Group will execute a series of surveybased benchmark studies to assess the challenges, opportunities, processes, capabilities, technologies, and performance metrics used by Best in Class organization across multiple industries. `[ps=5]` — [[study-2007-information-management-agenda-40e141]]
-- Previous Aberdeen Reports including _Data Clogs Mid-Market Retail Channels: No Money for a Plumber?,_ have illustrated that 58% of mid-market retailers claimed that they currently collect CRM data but are not using it effectively, and in many cases not at all. `[ps=5]` — [[study-2007-ra-clicks-jl-3710-37b7a4]]
-- Aberdeen research shows that ubiquitous tools like site search and security/privacy encryption are prerequisites for a strong eCommerce experience, yet do little for those trying to catch up to Best-in-Class online merchants in terms of sales lift (Figure 9). `[ps=5]` — [[study-2007-ra-clicks-jl-3710-37b7a4]]
 - Through the correlation of process information and product measurement and testing, Best in Class performers are able to improve visibility and enhance predictive control while improving the quality of products. `[ps=5]` — [[study-bm-manufacturing-intelligence-3594-578435]]
 - The Best in Class derive the greatest value from their e-procurement programs by driving user adoption, placing more spend under management, and investing in complementary technology. `[ps=5]` — [[study-e-proc-tech-rb-vc-ab-3778-7525d9]]
+- |||**Before**|**After**|| |---|---|---|---|---| ||**Spend under management**|40%|55%|| ||**Requisition-to-PO costs**|$63.20|$32.28|| ||**Requisition-to-PO time**|12.4 days|3.2 days|| `[ps=5]` — [[study-e-proc-tech-rb-vc-ab-3778-7525d9]]
+- Y2K accelerating client/server ERP migration `[ps=5]` — [[study-erppsp~1-31f088]]

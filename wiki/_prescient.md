@@ -9,7 +9,7 @@ tier: 1
 
 ## Obs-level (Pass C, model=qwen3.5:27b-mlx)
 
-**Total: 913 studies with prescience_max ≥ 4** (top 50 shown below; sorted by `prescience_max` then `prescience_mean`).
+**Total: 906 studies with prescience_max ≥ 4** (top 50 shown below; sorted by `prescience_max` then `prescience_mean`).
 
 | Study | P_max | P_mean | Year |
 |---|---:|---:|---:|
@@ -66,7 +66,7 @@ tier: 1
 
 ## Study-level (holistic enum = `high`)
 
-**Total: 140 studies with holistic rating `high`** (top 50 shown below; sorted by `pub_year`). Original-ingest holistic rating; complementary to the obs-level scores above.
+**Total: 139 studies with holistic rating `high`** (top 50 shown below; sorted by `pub_year`). Original-ingest holistic rating; complementary to the obs-level scores above.
 
 | Study | Year | Type |
 |---|---:|---|

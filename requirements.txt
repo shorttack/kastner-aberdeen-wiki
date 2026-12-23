@@ -42,7 +42,7 @@ numpy>=2.0.0           # verified installed: 2.4.6
 
 # ── Installation on a fresh Homebrew Python 3.14 ───────────────────────
 # Homebrew Python 3.14 ships with PEP 668 markers that block bare `pip
-# install`. Two options — see Perplexity_Only/KW_ASK_FIX.md for details.
+# install`. Two options — see Perplexity_Reference/KW_ASK_FIX.md for details.
 #
 # Option A (one-liner, safe for a personal dev machine):
 #   /opt/homebrew/bin/python3 -m pip install --break-system-packages -r requirements.txt

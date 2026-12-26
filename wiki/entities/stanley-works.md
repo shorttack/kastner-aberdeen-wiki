@@ -11,7 +11,7 @@ sector: "Industrial Tools"
 status: "merged"
 successor: "Stanley Black & Decker (merged with Black & Decker, March 2010)"
 years_active: "1843-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Stanley Works
 
-> Lockheed Martin, Matsushita, Proctor & Gamble, SaintGobain, Stanley Works, and VeriSign.   To better meet the enterprise opportunity
+> Lockheed Martin, Matsushita, Proctor & Gamble, SaintGobain, Stanley Works, and VeriSign. To better meet the enterprise opportunity
 
 
 ## Top observations

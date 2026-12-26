@@ -16,11 +16,11 @@ source_file: "2002 Microsoft Business Solutions - The New Wave at Stampede.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.07
+prescience_mean: null
 prescience_obs_count: 14
 ---
 
@@ -38,19 +38,30 @@ prescience_obs_count: 14
 _Published 2002, author **Katherine Jones**, type **market-study**._
 
 
+## Summary
+
+The study examines Microsoft Business Solutions' (MBS) roadmap for business solutions infrastructure, specifically targeting small to midsize enterprises (SMEs) [OBS-002]. It analyzes MBS's "surround" strategy, which involves placing business-specific applications atop a.NET infrastructure platform [OBS-001] [OBS-007]. The research covers specific product lines including customer relationship management (CRM) [OBS-004], professional services automation (PSA) [OBS-005], and manufacturing applications [OBS-006]. These offerings were distributed through value-added resellers (VARs) [OBS-003] and included products from the Great Plains, Navision, and Salomon lines [OBS-009] [OBS-008].
+
+Aberdeen Group identified significant challenges for MBS in attempting to own the full business "stack" against established independent software vendors (ISVs) and competing ERP vendors [OBS-010]. Despite these competitive pressures, the study forecasted that MBS was positioned to become the dominant SME ERP platform in the long term [OBS-011]. This projection was based on the strategic integration of acquired technologies, such as the $1.33 billion acquisition of Navision [OBS-008] and the earlier acquisition of Great Plains in 2001 [OBS-009].
+
+Regarding outcomes, the material states that MBS was rebranded as Microsoft Dynamics in 2006 and subsequently became a leading SME ERP suite [OBS-012]. The Navision product line evolved into Dynamics NAV and later Dynamics 365 Business Central, remaining actively sold [OBS-013]. Additionally, the Small Business Manager product was discontinued in 2008, with users migrating to Great Plains [OBS-014].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- became Dynamics NAV then Dynamics 365 Business Central; actively sold `[ps=5]`
-- renamed Microsoft Dynamics 2006; became leading SME ERP suite `[ps=4]`
-- faces significant challenges from ISVs and competing ERP vendors `[ps=3]`
-- positioned to become dominant SME ERP platform `[ps=3]`
-- surround strategy `[ps=0]`
-- small to midsize enterprises (SMEs) `[ps=0]`
-- value-added resellers (VARs) `[ps=0]`
-- customer relationship management application `[ps=0]`
-- professional services automation application `[ps=0]`
-- manufacturing application `[ps=0]`
-- .NET infrastructure `[ps=0]`
-- $1.33 billion `[ps=0]`
-- 2001 `[ps=0]`
-- discontinued 2008; users migrated to GP `[ps=0]`
+- [OBS-013] became Dynamics NAV then Dynamics 365 Business Central; actively sold `[ps=5]`
+- [OBS-012] renamed Microsoft Dynamics 2006; became leading SME ERP suite `[ps=4]`
+- [OBS-010] faces significant challenges from ISVs and competing ERP vendors `[ps=3]`
+- [OBS-011] positioned to become dominant SME ERP platform `[ps=3]`
+- [OBS-001] surround strategy `[ps=0]`
+- [OBS-002] small to midsize enterprises (SMEs) `[ps=0]`
+- [OBS-003] value-added resellers (VARs) `[ps=0]`
+- [OBS-004] customer relationship management application `[ps=0]`
+- [OBS-005] professional services automation application `[ps=0]`
+- [OBS-006] manufacturing application `[ps=0]`
+- [OBS-007] .NET infrastructure `[ps=0]`
+- [OBS-008] $1.33 billion `[ps=0]`
+- [OBS-009] 2001 `[ps=0]`
+- [OBS-014] discontinued 2008; users migrated to GP `[ps=0]`

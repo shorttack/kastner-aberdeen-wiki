@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "ebi-spendingtoc-a6bf6a"
 author: "Tom Dwyer and Hugh Bishop / Aberdeen Group"
-date: "2002-01-01"
-pub_year: 2002
+date: "2003-01"
+pub_year: 2003
 type: "market-study"
 subject_domain: "telecommunications"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > January 2003 Market Analysis Service report forecasting worldwide enterprise business integration spending from 2002 through 2006. The recovered source text is largely a table-of-contents/structural outline rather than full prose findings.
 
 
-_Published 2002, author **Tom Dwyer and Hugh Bishop / Aberdeen Group**, type **market-study**._
+_Published 2003, author **Tom Dwyer and Hugh Bishop / Aberdeen Group**, type **market-study**._
 
 
 ## Top observations
 
-- This study analyzes Worldwide Enterprise Business Integration Spending: Forecast and Analysis 2002–2006 using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Worldwide Enterprise Business Integration Spending: Forecast and Analysis 2002–2006 using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

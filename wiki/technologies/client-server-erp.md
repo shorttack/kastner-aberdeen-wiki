@@ -11,15 +11,17 @@ vendor: ""
 era: "1990-2000"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # Client-Server ERP Architecture
 
 > Client-server architecture cited as baseline requirement for all three vendors; selection criterion for inclusion in study
+>
+> [merged from erp-client-server] Three-tier client-server replaced by cloud/SaaS ERP in 2010s
 
 
 ## Top observations

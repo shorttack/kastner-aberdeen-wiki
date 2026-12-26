@@ -11,9 +11,9 @@ vendor: "Lotus Development / IBM / HCL"
 era: "1989-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 2
+occurrence_count: 7
 prescience_max: 3.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

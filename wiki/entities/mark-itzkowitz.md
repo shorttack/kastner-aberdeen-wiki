@@ -8,8 +8,8 @@ source_csv: "_master_entities.csv"
 entity_id: "mark-itzkowitz"
 entity_type: "person"
 sector: "technical"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1990s"
 occurrence_count: 1
 prescience_max: null
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Mark Itzkowitz
 
-> Informix engineer; co-built the 72-hour DB Expo intranet demo. [REVIEW].
+> Informix engineer; co-built the 72-hour DB Expo intranet demo. (Deferred Review)
 
 
 ## Top observations

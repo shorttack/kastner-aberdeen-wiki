@@ -11,7 +11,7 @@ sector: "business-media"
 status: "active"
 successor: "acquired by Axel Springer 2015"
 years_active: "2007-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

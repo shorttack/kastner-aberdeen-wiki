@@ -11,9 +11,9 @@ sector: "unified-communications"
 status: "acquired"
 successor: "Microsoft (2003) -> Live Meeting -> Lync/Skype-for-Business -> Teams"
 years_active: "1996-2003"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

@@ -40,8 +40,8 @@ _Published 1997, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- Kastner: 'getting ahead has been almost impossible there is no other company doing exactly what Crossroads is doing.'
-- Kastner: 'It's basically plug and play.'
-- Crossroads tagline: 'process wear for enterprise applications'
-- Crossroads positioned to CIOs as 'complete end-to-end solution that wasn't possible before'
-- Premise: modern businesses are 'so complex' and customers demand more integrated functionality
+- [OBS-001] Kastner: 'getting ahead has been almost impossible there is no other company doing exactly what Crossroads is doing.'
+- [OBS-002] Kastner: 'It's basically plug and play.'
+- [OBS-003] Crossroads tagline: 'process wear for enterprise applications'
+- [OBS-004] Crossroads positioned to CIOs as 'complete end-to-end solution that wasn't possible before'
+- [OBS-005] Premise: modern businesses are 'so complex' and customers demand more integrated functionality

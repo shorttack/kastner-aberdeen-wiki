@@ -13,7 +13,7 @@ lifecycle_at_study: "growth"
 lifecycle_current: "legacy"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- BEA Systems (AquaLogic): 57% primary ESB vendor for BIC; 14% primary SOA vendor overall `[ps=0]` — [[study-esb-0617-5cc5fa]]
+- BEA Systems (AquaLogic): 57% primary SOA vendor; 14% ESB vendor installed `[ps=0]` — [[study-esb-0617-5cc5fa]]

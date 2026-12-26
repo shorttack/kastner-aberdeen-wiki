@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Kay Hart
 
-> Cited as next follow-up contact at Compaq. [REVIEW]
+> Cited as next follow-up contact at Compaq. (Deferred Review)
 
 
 ## Top observations

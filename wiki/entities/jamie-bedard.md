@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "jamie-bedard"
 entity_type: "person"
 sector: "technology research management"
-status: "unknown [REVIEW]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "2002-2006"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

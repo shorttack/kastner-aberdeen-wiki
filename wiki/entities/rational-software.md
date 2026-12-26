@@ -11,9 +11,9 @@ sector: "Software Development Tools"
 status: "acquired"
 successor: "IBM (acquired 2003 for $2.1B)"
 years_active: "1981-2003"
-occurrence_count: 2
+occurrence_count: 5
 prescience_max: 3.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -32,11 +32,22 @@ prescience_obs_count: 6
 _Published 1996, author **Ian Ashbridge / Sarah Petrie (reporter); Peter Kastner (quoted source)**, type **press-article**._
 
 
+## Summary
+
+The 1996 study by Ian Ashbridge and Sarah Petrie examined Microsoft’s Wolfpack clustering initiative on Windows NT, featuring analysis from Peter Kastner of the Aberdeen Group [Abstract]. The report mapped the internal divisions within the Wolfpack coalition, identifying a split between vendors backing Tandem Servernet, such as Compaq, Dell, and Tandem, and those aligned with Microsoft [OBS-004]. Kastner served as a senior expert voice, providing warnings and assessments regarding the maturity and completeness of the available clustering solutions at the time [Abstract].
+
+Key findings indicated that no single Wolfpack vendor possessed a complete clustering toolkit at launch, leaving all competitors effectively at the starting gate [OBS-001]. Despite this lack of completeness, the study noted that one in seven NT investments, or approximately 14%, was driven by the intent to utilize clustering capabilities [OBS-002]. This demand existed alongside significant structural fragmentation within the vendor coalition supporting the initiative [OBS-004].
+
+Kastner forecast that enterprises should wait approximately two years before committing to Microsoft-only Wolfpack deployments, cautioning against the "siren song" of such solutions pending further maturation [OBS-003]. The material states that Microsoft Cluster Server two-node capability shipped in 1997, while full four-node capability was not available until Windows 2000 Advanced Server in 2000 [OBS-005]. Additionally, the record notes that Compaq acquired Tandem in 1997, with the transaction closing in June of that year [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Enterprises should wait ~2 years before betting on Microsoft-only Wolfpack `[ps=4]`
-- No single Wolfpack vendor had the whole clustering toolkit at launch; 'all at the starting gate' `[ps=3]`
-- Microsoft Cluster Server two-node shipped 1997; full 4-node capability only with Windows 2000 Advanced Server (2000) `[ps=3]`
-- Two factions: Servernet backers (Compaq, Dell, Tandem) vs Microsoft-centric `[ps=2]`
-- 1 in 7 (~14%) NT investments driven by clustering intent `[ps=0]`
-- Compaq acquired Tandem in 1997 (closed June 1997) `[ps=0]`
+- [OBS-003] Enterprises should wait ~2 years before betting on Microsoft-only Wolfpack `[ps=4]`
+- [OBS-001] No single Wolfpack vendor had the whole clustering toolkit at launch; 'all at the starting gate' `[ps=3]`
+- [OBS-005] Microsoft Cluster Server two-node shipped 1997; full 4-node capability only with Windows 2000 Advanced Server (2000) `[ps=3]`
+- [OBS-004] Two factions: Servernet backers (Compaq, Dell, Tandem) vs Microsoft-centric `[ps=2]`
+- [OBS-002] 1 in 7 (~14%) NT investments driven by clustering intent `[ps=0]`
+- [OBS-006] Compaq acquired Tandem in 1997 (closed June 1997) `[ps=0]`

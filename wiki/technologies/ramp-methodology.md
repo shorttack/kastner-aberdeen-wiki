@@ -11,9 +11,9 @@ vendor: "Aberdeen Group"
 era: "1990s-2000s"
 lifecycle_at_study: "active"
 lifecycle_current: "discontinued"
-occurrence_count: 7
+occurrence_count: 8
 prescience_max: 4.0
-prescience_mean: 0.93
+prescience_mean: null
 prescience_obs_count: 15
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 15
 
 ## Summary
 
+RAMP, standing for Rapid Accurate Market Positioning, is a strategy validation methodology developed by the Aberdeen Group ([[study-aberdeen-corporate-collateral-2001-v2-b4b001|OBS-025]]). It is defined as in-depth primary customer and prospect market research and analysis conducted within a short time frame ([[study-aberdeen-corporate-collateral-combined-1-9674e4|OBS-012]]). The service functions as a strategy validation tool, utilizing rapid primary research to assess market positioning ([[study-aberdeen-overview-presentation-v10-29-a665b8|OBS-007]]).
 
+The methodology first appears in the provided material in 2000, where it is listed as a core engagement type alongside the Advisory Access Service ([[study-aberdeen-group-intro-slides-7673aa|OBS-005]]). By 2001, RAMP was identified as Aberdeen’s signature strategy validation methodology, distinguished from subscription-model competitors by its execution of field research ([[study-aberdeen-corporate-collateral-2001-v2-b4b001|OBS-025]]). The service involves in-depth analysis through face-to-face interviews with key clients, prospects, and industry influencers ([[study-aberdeen-corporate-collateral-2001-v2-b4b001|OBS-013]]).
+
+The RAMP process follows a specific sequence: kickoff, primary field research involving interviews, analysis, deliverable writing, and client presentation ([[study-aberdeen-training-book-day-3-03cfc1|OBS-004]]). The analytical process begins with issue definition, moves to opportunity assessment, then research, analysis, and finally action recommendations ([[study-aberdeen-training-day-1-522863|OBS-018]]). Fieldwork typically targets users, prospects, or customers of the client's technology, with a standard volume of 10 to 20 interviews ([[study-aberdeen-training-book-day-3-03cfc1|OBS-005]]). Aberdeen develops the questionnaire and executes this fieldwork to identify customer responses to new program initiatives ([[study-aberdeen-corporate-collateral-2001-v2-b4b001|OBS-013]]).
+
+The rationale for using RAMP is that third-party strategy validation lowers risk and helps clients understand their target market, value proposition, and competitive differentiation ([[study-aberdeen-corporate-collateral-2001-v2-b4b001|OBS-006]]). This approach ensures that messaging resonates with the market ([[study-aberdeen-corporate-collateral-2001-v2-b4b001|OBS-006]]). The final outputs include a research report, a presentation deck, an executive briefing, and a recommended action plan ([[study-aberdeen-training-book-day-3-03cfc1|OBS-015]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

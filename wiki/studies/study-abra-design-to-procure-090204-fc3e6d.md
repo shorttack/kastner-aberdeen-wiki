@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -32,9 +32,22 @@ prescience_obs_count: 4
 _Published 2004, author **Aberdeen Group**, type **research-agenda**._
 
 
+## Summary
+
+The 2004 research agenda outlines Aberdeen’s planned Design-to-Procure studies, which focus on total cost management across sourcing, procurement, design, and supply chain operations [OBS-001]. The study aims to identify best-in-class spending analysis strategies, procedures, and system implementations, while profiling the 10 best practice initiatives and solution and service deployments in this area [OBS-001].
+
+A key premise of the research is that more than 70% of the cost of a product is locked in after the initial design stage [OBS-003]. Additionally, the material notes that U.S. businesses spend more than $260 billion on advertising, marketing, and printing services each year [OBS-002].
+
+The agenda highlights that successful use of contract manufacturing requires new strategies and supporting solutions to align with best-in-class competencies [OBS-004]. These strategies are intended to take advantage of economies of scale while managing an extended supply chain and controlling product quality [OBS-004].
+
+Planned topics for the third and fourth quarters of 2004 include contract labor management, e-sourcing best practices, spend analytics, category spend management for advertising, MRO, and packaging, design for compliance, and outsourced manufacturing [OBS-001].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- It is commonly known that more than 70% of the cost of product is locked in after the initial design stage. `[ps=4]`
-- However, the successful use of contract manufacturing requires new strategies and supporting solutions to align with best in class competencies and take advantage of economies of scale while managing an extended the supply chain and controlling of the product quality. `[ps=4]`
-- This study will identify best-in-class spending analysis strategies, procedures, and system implementations and profile the 10 best practice initiatives and solution and service deployments in this area. `[ps=0]`
-- U.S. businesses spend more than $260 billion on advertising, marketing, and printing services each year. `[ps=0]`
+- [OBS-003] It is commonly known that more than 70% of the cost of product is locked in after the initial design stage. `[ps=4]`
+- [OBS-004] However, the successful use of contract manufacturing requires new strategies and supporting solutions to align with best in class competencies and take advantage of economies of scale while managing an extended the supply chain and controlling of the product quality. `[ps=4]`
+- [OBS-001] This study will identify best-in-class spending analysis strategies, procedures, and system implementations and profile the 10 best practice initiatives and solution and service deployments in this area. `[ps=0]`
+- [OBS-002] U.S. businesses spend more than $260 billion on advertising, marketing, and printing services each year. `[ps=0]`

@@ -11,9 +11,9 @@ sector: "consumer-electronics-retail"
 status: "dissolved"
 successor: "Liquidated January 2009; brand revived as online-only retailer by Systemax 2016"
 years_active: "1949-2009"
-occurrence_count: 23
+occurrence_count: 65
 prescience_max: 4.0
-prescience_mean: 1.25
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 8
 
 ## Summary
 
+Circuit City Stores, Inc. operated as a traditional consumer electronics channel incumbent that faced significant challenges from new service and commerce provider competition ([[study-2002-alternate-consumer-electronics-channels-ppliers-em-b9052b|OBS-002]]). Industry analysis from 2002 indicated that the long-term viability of the traditional CE retail channel was threatened by these disruptors, who possessed structural advantages over established retailers ([[study-2002-alternate-consumer-electronics-channels-ppliers-em-b9052b|OBS-005]]). Within this competitive landscape, industry observers noted that Circuit City was considering the addition of private-label products to its offerings ([[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a|OBS-012]]).
 
+The company employed various promotional strategies to drive sales, including bundled deals such as the eMachines T2200 with a flat screen monitor ([[study-dct-weekly-2002-11-03-mx|OBS-007]]). Circuit City frequently offered incentives like $100 gift cards on AMD desktop and notebook purchases, often requiring mail-in rebates, alongside 0% interest financing for a year ([[study-dct-weekly-2002-12-22-mx|OBS-004]]). Analysts expected these incentives to increase as the holiday season approached ([[study-dct-weekly-2002-12-15-mx|OBS-014]]). Specific short-term deals included a limited-time offer on the Sony RXA-842 system, which ended on a Saturday and was characterized as the type of deal typically seen after Christmas ([[study-dct-weekly-2002-12-22-mx|OBS-005]]).
+
+Throughout 2003, Circuit City adjusted its product mix and promotional tactics, ceasing the sale of Sony PCs on its website ([[study-dct-weekly-2003-01-19-mx|OBS-005]]). During this period, all AMD Athlon bundled deals included $100 gift cards ([[study-dct-weekly-2003-01-19|OBS-003]]). The retailer also introduced promotions for Pentium 4 systems, offering discounts ranging from $100 to $200 and 12 months of no interest ([[study-dct-weekly-2003-03-02|OBS-003]]). These offers were frequently accompanied by the reintroduction of free shipping on all online items for limited periods ([[study-dct-weekly-2003-03-09|OBS-003]]). Subsequent weeks saw variations in discounts, with savings on desktop and notebook systems ranging from $100 to $350, consistently paired with 12-month no-interest financing and free shipping on the website ([[study-dct-weekly-2003-03-23|OBS-003]]).
+
+The company's online presence included features such as customer reviews for all products, which analysts recommended checking alongside other sites for unbiased critiques before purchasing ([[study-dct-weekly-2002-12-30-mx|OBS-007]]). Despite these operational efforts, Circuit City filed for Chapter 11 bankruptcy in November 2008 ([[study-2002-alternate-consumer-electronics-channels-ppliers-em-b9052b|OBS-006]]). The company subsequently liquidated all of its US stores in March 2009 ([[study-2002-alternate-consumer-electronics-channels-ppliers-em-b9052b|OBS-006]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

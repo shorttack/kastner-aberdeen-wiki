@@ -11,9 +11,9 @@ vendor: "Microsoft"
 era: "1996-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "end-of-life"
-occurrence_count: 5
+occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 2.21
+prescience_mean: 3.88
 prescience_obs_count: 14
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 14
 
 ## Summary
 
+Microsoft Windows NT Workstation 4.0 is an operating system released in the mid-1990s, with specific observations regarding its capabilities and market position appearing in 1996 ([[study-aberdeen-1996-debunking-ntsmp-scalability-myth|OBS-017]]). The technology was characterized by its scalability, with testing by NCR showing approximately 90% utilization across four processors on NT 4.0 ([[study-aberdeen-1996-debunking-ntsmp-scalability-myth|OBS-006]]). This performance was part of Microsoft's three-phase SMP market strategy, which aimed to maximize 4-way performance, continue SMP efforts non-aggressively, and address the high-end market through performance clustering ([[study-aberdeen-1996-debunking-ntsmp-scalability-myth|OBS-009]]).
 
+Adoption was driven by the belief that NT/SMP scalability would no longer prevent enterprise adoption, leading to a prediction that NT would dominate the mid-range market ([[study-aberdeen-1996-debunking-ntsmp-scalability-myth|OBS-017]]). By the end of 1998, 4-way NT servers were projected to reach a TPC-C performance range of 11,000 to 16,000 tpmC ([[study-aberdeen-1996-debunking-ntsmp-scalability-myth|OBS-014]]). The architecture also enabled central management capabilities, allowing enterprises to manage the entire organization from a central server ([[study-1998-microsoft-nt-windows-2000-multi-user-computing-5f91e4|OBS-002]]).
+
+Service Pack 4 for NT 4.0, released in October 1998, was significant for folding in many immediately needed robustness improvements ([[study-1998-microsoft-windows-nt-5-0-a-planning-guide-cd9d08|OBS-006]]). At that time, it was noted that the subsequent NT 5.0 would offer less added value for some customers' budgets compared to the improvements found in Service Pack 4 ([[study-1998-microsoft-windows-nt-5-0-a-planning-guide-cd9d08|OBS-006]]).
+
+The lifecycle of Windows NT 4.0 concluded with Microsoft ending support for the operating system on June 30, 2003 ([[study-dct-pc-replacement-insight1-2003-04|OBS-002]]). This marked the end of support for the Windows NT 4.x line in 2003 ([[study-topic-iia-pc-management-best-practices-2003-10|OBS-009]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

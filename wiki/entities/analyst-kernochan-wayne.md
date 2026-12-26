@@ -9,9 +9,9 @@ entity_id: "analyst-kernochan-wayne"
 entity_type: "person"
 sector: "IT Research / Industry Analysis"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2002"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

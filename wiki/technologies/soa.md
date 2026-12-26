@@ -11,7 +11,7 @@ vendor: "Mulesoft/Kong/AWS"
 era: "2003-present"
 lifecycle_at_study: "hype-peak"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'SOA evolved into microservices/API-first architectures. Known answer applied.', 'source': 'known'}"
-occurrence_count: 2
+occurrence_count: 6
 prescience_max: 4.0
 prescience_mean: 3.5
 prescience_obs_count: 6
@@ -20,6 +20,8 @@ prescience_obs_count: 6
 # Service-Oriented Architecture / API Management
 
 > New application architecture paradigm; 90% of companies have SOA activities underway at end of 2006; affects full design-code-test-deploy-maintain lifecycle.
+>
+> [merged from soa-api-management] Theme 10; $60B net attributed
 
 
 ## Top observations
@@ -30,3 +32,8 @@ prescience_obs_count: 6
 - SOA largely superseded by microservices, REST, and iPaaS. Core automation claim (auto-conversion of APIs/screens/messages) validated by modern low-code/RPA/iPaaS `[ps=4]` — [[study-lansa-composer-powerpoint-9f4257]]
 - IBM positive growth and financial performance in SOA area `[ps=3]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
 - 90% of all companies will exit 2006 with SOA activities at least underway `[ps=2]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
+- $150 billion — [[study-2026-kastner-prescience-methodology-demo-0cdf48]]
+- 40% (lead=5, contrarian=4, specificity=5) — [[study-2026-kastner-prescience-methodology-demo-0cdf48]]
+- $60 billion — [[study-2026-kastner-prescience-methodology-demo-0cdf48]]
+- $56.3B - $65.3B — [[study-2026-kastner-prescience-methodology-demo-0cdf48]]
+- correct — [[study-2026-kastner-prescience-methodology-demo-0cdf48]]

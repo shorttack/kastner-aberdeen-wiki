@@ -11,7 +11,7 @@ sector: "Social Media"
 status: "active"
 successor: "Meta (2021)"
 years_active: "2004-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

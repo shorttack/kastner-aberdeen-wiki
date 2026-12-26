@@ -11,9 +11,9 @@ vendor: "CLAM Associates/IBM"
 era: "1991-present"
 lifecycle_at_study: "active"
 lifecycle_current: "HACMP continues as IBM PowerHA SystemMirror"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

@@ -11,7 +11,7 @@ sector: "Financial Services / Investment Management"
 status: "operating"
 successor: "[none]"
 years_active: "1946-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Fidelity Investments
 
-> Technical Services/NASA, MCI WorldCom, Harvard University, Fidelity Investments, and Microsoft.   ## **Products and Services**   Shavlik de
+> Technical Services/NASA, MCI WorldCom, Harvard University, Fidelity Investments, and Microsoft. ## **Products and Services** Shavlik de
 
 
 ## Top observations

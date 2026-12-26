@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -32,13 +32,24 @@ prescience_obs_count: 8
 _Published 1992, author **Gustavo Fernandez (Hewlett-Packard) at MFASC'92 (Mainframe Alternative Solution Conference '92, HP Brazil)**, type **vendor-conference-deck**._
 
 
+## Summary
+
+The study examined the viability of Hewlett-Packard systems as alternatives to mainframe computing, presented at the Mainframe Alternative Solution Conference '92 in Brazil [OBS-006]. It framed the discussion around top information systems issues, including alignment, business process reengineering, information architecture, and data utilization [OBS-008]. The analysis focused on shattering the "glass house" of mainframe dominance by positioning HP as the best alternative [OBS-005].
+
+Key findings highlighted a performance growth roadmap featuring more than 10x growth and 16-way multiprocessing capabilities [OBS-002]. The material identified a significant pricing penalty for older mainframes, noting they were three to four times, and in some cases more than six times, more expensive than alternatives [OBS-001]. To support these claims, the study cited Forrester Research as third-party validation [OBS-004].
+
+The research detailed five-year total cost of ownership comparison scenarios to justify migration costs [OBS-003]. This methodology involved modeling five-year scenarios to compare IBM mainframe maintenance against HP migration paths [OBS-007].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- >10x growth, 16-way MP `[ps=4]`
-- 3-4x to >6x more expensive `[ps=2]`
-- HP as best mainframe alternative `[ps=2]`
-- 5-year TCO comparison `[ps=0]`
-- Forrester Research `[ps=0]`
-- MFASC'92 Brazil `[ps=0]`
-- five-year scenario modeling `[ps=0]`
-- alignment/BPR/info-architecture/data-utilization `[ps=0]`
+- [OBS-002] >10x growth, 16-way MP `[ps=4]`
+- [OBS-001] 3-4x to >6x more expensive `[ps=2]`
+- [OBS-005] HP as best mainframe alternative `[ps=2]`
+- [OBS-003] 5-year TCO comparison `[ps=0]`
+- [OBS-004] Forrester Research `[ps=0]`
+- [OBS-006] MFASC'92 Brazil `[ps=0]`
+- [OBS-007] five-year scenario modeling `[ps=0]`
+- [OBS-008] alignment/BPR/info-architecture/data-utilization `[ps=0]`

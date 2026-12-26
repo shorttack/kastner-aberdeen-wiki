@@ -13,7 +13,7 @@ successor: "WorldCom / Verizon Business"
 years_active: "1990-1996"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

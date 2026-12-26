@@ -13,13 +13,13 @@ successor: ""
 years_active: ""
 occurrence_count: 1
 prescience_max: 1.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Auguste Richard
 
-> First Albany Capital semiconductor analyst 2003; later Piper Jaffray [REVIEW]
+> First Albany Capital semiconductor analyst 2003; later Piper Jaffray (Deferred Review)
 
 
 ## Top observations

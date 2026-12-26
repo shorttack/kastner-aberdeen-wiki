@@ -11,17 +11,28 @@ vendor: "Multiple"
 era: "1985-present"
 lifecycle_at_study: "emerging-mature"
 lifecycle_current: "mature"
-occurrence_count: 1
-prescience_max: 4.0
+occurrence_count: 4
+prescience_max: 5.0
 prescience_mean: 4.0
-prescience_obs_count: 1
+prescience_obs_count: 6
 ---
 
 # Object-Oriented Technology (OOT)
 
 > Componentization of enterprise apps.
+>
+> [merged from TECH-IMI-002] Object-oriented programming as applied to enterprise applications. Became dominant paradigm through Java and C++ in enterprise software. Aberdeen identifies as key to adaptable core business processes.
+>
+> [merged from TECH-IRP-001] One of three core convergent technologies driving IRP
+>
+> [merged from oot] Object-oriented programming and component technology; cited as future promise for easier integration; seen as slow to take off but showing benefits when applied to enterprise apps.
 
 
 ## Top observations
 
+- Java and component-based frameworks became dominant for enterprise application development by 2000s `[ps=5]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
+- Ready for enterprise deployment via Internet context `[ps=4]` — [[study-1997-infinite-resource-planning-wp-893815]]
+- Objects further segment client and server sides into intelligent components that cooperatively interact on business process basis `[ps=4]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
+- IS buyers must keep business revolution and technology revolution in sync simultaneously `[ps=4]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
 - OOT has had slow take-off but applied to enterprise apps shows significant benefits; basis for componentization of monolithic applications. `[ps=4]` — [[study-oracle-wp-prod-6-a42b4b]]
+- Object technology will deliver impressive gains in conducting business particularly for Demand Chain Management `[ps=3]` — [[study-1997-object-technology-meets-demand-mana-551c84]]

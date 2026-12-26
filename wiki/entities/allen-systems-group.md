@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "active"
 successor: ""
 years_active: "1986-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Allen Systems Group's Scott McCurdy said customers demand immediate access to changes in operational systems so engineers can react quickly when transformations go out of sync. — [[study-compliance-and-interoperability-spark-ne-5f4d1a]]

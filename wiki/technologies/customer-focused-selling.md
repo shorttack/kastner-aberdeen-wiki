@@ -24,5 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Intro (1h) + Behavior Styles/DiSC (4h) + Establishing Credibility & Trust (3h). — [[study-ca-customer-focused-selling-curriculum-38c507]]
-- Customer-Focused Selling value proposition, price-vs-value framing, qualifying, closing, and roleplay. — [[study-ca-customer-focused-selling-curriculum-38c507]]
+- Intro (1h) + Behavior Styles/DiSC (4h) + Establishing Credibility & Trust (3h). — [[study-cacustsell98-3b53c6]]
+- Customer-Focused Selling value proposition, price-vs-value framing, qualifying, closing, and roleplay. — [[study-cacustsell98-3b53c6]]

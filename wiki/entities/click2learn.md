@@ -13,7 +13,7 @@ successor: "SumTotal Systems (merged 2004)"
 years_active: "1984-2004"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

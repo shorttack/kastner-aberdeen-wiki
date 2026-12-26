@@ -11,9 +11,9 @@ sector: "Enterprise Linux / Open Source"
 status: "acquired"
 successor: "IBM (2019) — operates as independent subsidiary"
 years_active: "1993-present"
-occurrence_count: 4
+occurrence_count: 11
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -24,7 +24,13 @@ prescience_obs_count: 4
 
 ## Summary
 
+Red Hat established itself as a dominant force in the enterprise Linux market by building its business on the model originally created by Linuxcare ([[study-linuxcare-profile-1999|OBS-024]]). By the year 2000, Red Hat and SUSE were identified as the preferred distributors among Global 2000 companies, with expectations that they would lead the sector ([[study-2000-linux-multi-client-study-29e6cf|OBS-012]]).
 
+In 2019, IBM acquired Red Hat for $34 billion, a transaction that stood as the largest software acquisition in history at that time ([[study-2000-linux-multi-client-study-29e6cf|OBS-016]]). This acquisition served as a partial validation of the Tier One consolidation thesis ([[study-novell-and-microsoft-good-for-business-4-59404e|OBS-007]]). Following the purchase, Red Hat became the flagship component of IBM’s hybrid-cloud strategy ([[study-novell-and-microsoft-good-for-business-4-59404e|OBS-007]]).
+
+The archive includes observations from 2026 regarding the dynamics of proprietary platforms, noting that such platforms fund their own displacement ([[study-2026-kastner-core-arguments-framework-0b0c6b|OBS-021]]). This mechanism operates because revenues from proprietary platforms underwrite broader ecosystem investments in tooling, standards, and skills, which ultimately enable commodity replacement ([[study-2026-kastner-core-arguments-framework-0b0c6b|OBS-022]]). The cash flow that drives dominance simultaneously seeds the conditions for that displacement ([[study-2026-kastner-core-arguments-framework-0b0c6b|OBS-022]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

@@ -9,11 +9,11 @@ entity_id: "ebay"
 entity_type: "company"
 sector: "internet-marketplace"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1995-present"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

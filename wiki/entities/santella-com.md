@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "santella-com"
 entity_type: "firm"
 sector: "trade-publisher-security-services"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

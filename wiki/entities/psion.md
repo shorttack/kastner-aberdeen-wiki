@@ -13,7 +13,7 @@ successor: "Motorola Solutions"
 years_active: "1980-2012"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

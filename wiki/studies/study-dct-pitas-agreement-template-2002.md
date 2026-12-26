@@ -34,16 +34,16 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- $2,500
-- $1.00 per reprint
-- 2 one-hour sessions per year
-- 10-15 minutes
-- 1 year (auto-renew)
-- Net 30; 1% interest on overdue
-- 30 days after renewal invoice
-- 4 (Snapshot, press quotes, analyst reference, bi-annual briefings)
-- Aberdeen must approve quotes prior to issuance
-- 3 (Kastner, Cohen, Ro)
-- P.O. Box 847370 Boston MA 02284-7370
-- Free to website visitors
-- Light-touch vendor awareness vs full retainer
+- [OBS-001] $2,500
+- [OBS-002] $1.00 per reprint
+- [OBS-003] 2 one-hour sessions per year
+- [OBS-004] 10-15 minutes
+- [OBS-005] 1 year (auto-renew)
+- [OBS-006] Net 30; 1% interest on overdue
+- [OBS-007] 30 days after renewal invoice
+- [OBS-008] 4 (Snapshot, press quotes, analyst reference, bi-annual briefings)
+- [OBS-009] Aberdeen must approve quotes prior to issuance
+- [OBS-010] 3 (Kastner, Cohen, Ro)
+- [OBS-011] P.O. Box 847370 Boston MA 02284-7370
+- [OBS-012] Free to website visitors
+- [OBS-013] Light-touch vendor awareness vs full retainer

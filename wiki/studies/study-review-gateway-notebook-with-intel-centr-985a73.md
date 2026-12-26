@@ -16,11 +16,11 @@ source_file: "Review-Gateway-Notebook-With-Intel-Centrino-Chipset-Packs-Wi-Fi-Po
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.57
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
@@ -38,12 +38,23 @@ prescience_obs_count: 7
 _Published 2003, author **Peter S. Kastner (Aberdeen Group), for InternetWeek / InformationWeek**, type **topic-analysis**._
 
 
+## Summary
+
+The study examines the Gateway 450 notebook, which runs the Intel Centrino platform comprising a Pentium M processor, Intel 855 chipset, and Intel PRO/Wireless 2100 802.11b radio [OBS-002]. Based on a couple of months of real-world travel experience, the review concludes that the device excels in performance, battery life, screen visibility, and its ability to receive distant Wi-Fi signals [OBS-002]. The analysis situates the hardware within the context of Intel’s $300 million "unwired experience" advertising campaign [OBS-003].
+
+At the time of the review, Centrino notebooks were not yet a common sight on airplanes or in corporate conference rooms [OBS-005]. Despite this limited early visibility, the study forecasts that the Centrino platform is becoming mainstream for business laptops, designed to maximize effective performance while optimizing battery usage [OBS-001]. The material also outlines a specific Wi-Fi upgrade path, predicting that while 802.11b at 11 Mbps was the standard at the time, 802.11a would arrive that summer and 802.11g would follow the next year [OBS-004].
+
+The material states that IEEE 802.11g was ratified in June 2003, with widespread enterprise deployment expected by 2004-2005 [OBS-007]. Regarding long-term adoption, the text notes that by 2006, most enterprise business laptops were shipped with Centrino branding [OBS-006]. Furthermore, it records that Intel led the corporate mobile-CPU market unchallenged until the emergence of ARM and Apple Silicon in the 2020s [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Designed from the get-go to maximize effective performance while squeezing every watt out of batteries, the Centrino platform is becoming mainstream for business laptops. `[ps=5]`
-- IEEE 802.11g ratified June 2003 (matching Kastner timing); widespread enterprise deployment by 2004-2005. `[ps=5]`
-- 802.11b at 11 Mbps today, with 802.11a this summer and 802.11g next year. `[ps=4]`
-- By 2006 most enterprise business laptops shipped with Centrino branding; Intel led the corporate mobile-CPU market unchallenged until ARM/Apple Silicon emergence in the 2020s. `[ps=4]`
-- High marks for the Gateway 450: excels at performance, battery life, screen visibility, and ability to pull in distant Wi-Fi signals. `[ps=0]`
-- Intel's $300 million Centrino 'unwired experience' ad campaign. `[ps=0]`
-- Centrino notebooks are not yet a common sight on airplanes or in corporate conference rooms. `[ps=0]`
+- [OBS-001] Designed from the get-go to maximize effective performance while squeezing every watt out of batteries, the Centrino platform is becoming mainstream for business laptops. `[ps=5]`
+- [OBS-007] IEEE 802.11g ratified June 2003 (matching Kastner timing); widespread enterprise deployment by 2004-2005. `[ps=5]`
+- [OBS-004] 802.11b at 11 Mbps today, with 802.11a this summer and 802.11g next year. `[ps=4]`
+- [OBS-006] By 2006 most enterprise business laptops shipped with Centrino branding; Intel led the corporate mobile-CPU market unchallenged until ARM/Apple Silicon emergence in the 2020s. `[ps=4]`
+- [OBS-002] High marks for the Gateway 450: excels at performance, battery life, screen visibility, and ability to pull in distant Wi-Fi signals. `[ps=0]`
+- [OBS-003] Intel's $300 million Centrino 'unwired experience' ad campaign. `[ps=0]`
+- [OBS-005] Centrino notebooks are not yet a common sight on airplanes or in corporate conference rooms. `[ps=0]`

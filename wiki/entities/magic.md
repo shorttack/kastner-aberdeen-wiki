@@ -11,7 +11,7 @@ sector: "Consumer Electronics"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Magic (unspecified)
 
-> Named as a point company setting standards in home networked video; likely 'Magic Leap' predecessor or similar; identity ambiguous in source. [REVIEW]
+> Named as a point company setting standards in home networked video; likely 'Magic Leap' predecessor or similar; identity ambiguous in source. (Deferred Review)
 
 
 ## Top observations

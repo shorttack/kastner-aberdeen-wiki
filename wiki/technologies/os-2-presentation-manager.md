@@ -11,7 +11,7 @@ vendor: "IBM Corporation"
 era: ""
 lifecycle_at_study: "obsolete"
 lifecycle_current: "IBM discontinued mainstream OS/2 support in 2006; ArcaOS (Arca Noae) provides continued support for legacy deployments."
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

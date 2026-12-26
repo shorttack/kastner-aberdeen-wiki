@@ -3,7 +3,7 @@ title: "Blyth Software"
 slug: "blyth-software"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "blyth-software"
 entity_type: "company"
@@ -11,20 +11,15 @@ sector: "application-development-tools"
 status: "acquired"
 successor: "Omnis Technology Corp (1997) -> Raining Data Corp (2000) -> TigerLogic Corp (2008) -> Cliftech Solutions (2017)"
 years_active: "1987-present"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 2.57
+prescience_mean: 3.69
 prescience_obs_count: 23
 ---
 
 # Blyth Software
 
 > Founded as Blyth Holdings Inc in Delaware 1987; known for OMNIS 7 CADE; never achieved mainstream status
-
-
-## Summary
-
-
 
 
 ## Top observations

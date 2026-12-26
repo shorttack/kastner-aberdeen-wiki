@@ -24,6 +24,3 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Macromedia Flash 6 compressed SWF binary — [[study-aberdeenmaxtortooldemo-03-2-5a8f38]]
-- Interactive visualization of enterprise storage hierarchy; midline storage tier positioning — [[study-aberdeenmaxtortooldemo-03-2-5a8f38]]
-- Adobe Flash EOL December 31, 2020; SWF format no longer supported by modern browsers — [[study-aberdeenmaxtortooldemo-03-2-5a8f38]]

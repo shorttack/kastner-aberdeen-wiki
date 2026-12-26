@@ -34,16 +34,16 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- Founded 1982
-- 345 Park Avenue, San Jose CA 95110-2704; 408-536-6000
-- Second-largest PC software company
-- Network publishing, word/media content authoring, document management
-- Web/graphics professionals, publishers, designers, business users, consumers
-- Content design/production/publishing; digital video; digital imaging; document rendering (fonts, print, ePaper)
-- Chairman
-- Chairman (Dr.)
-- President and CEO
-- Senior Vice President and CFO
-- Senior VP, Graphics Business
-- VP, ePaper Solutions Group
-- Markets-served and strengths sections left blank in source — likely template-in-progress
+- [OBS-001] Founded 1982
+- [OBS-002] 345 Park Avenue, San Jose CA 95110-2704; 408-536-6000
+- [OBS-003] Second-largest PC software company
+- [OBS-004] Network publishing, word/media content authoring, document management
+- [OBS-005] Web/graphics professionals, publishers, designers, business users, consumers
+- [OBS-006] Content design/production/publishing; digital video; digital imaging; document rendering (fonts, print, ePaper)
+- [OBS-007] Chairman
+- [OBS-008] Chairman (Dr.)
+- [OBS-009] President and CEO
+- [OBS-010] Senior Vice President and CFO
+- [OBS-011] Senior VP, Graphics Business
+- [OBS-012] VP, ePaper Solutions Group
+- [OBS-013] Markets-served and strengths sections left blank in source — likely template-in-progress

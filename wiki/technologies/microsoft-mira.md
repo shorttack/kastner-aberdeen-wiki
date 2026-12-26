@@ -13,7 +13,7 @@ lifecycle_at_study: "forthcoming"
 lifecycle_current: "discontinued-2003"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

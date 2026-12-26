@@ -11,15 +11,15 @@ sector: "Intel Mobile Platforms"
 status: "unknown"
 successor: ""
 years_active: "2000s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Karen Regis
 
-> Intel Mobile Platforms Group; 1:1 with Kastner. [REVIEW]
+> Intel Mobile Platforms Group; 1:1 with Kastner. (Deferred Review)
 
 
 ## Top observations

@@ -11,7 +11,7 @@ vendor: "AMD"
 era: "1999-2005"
 lifecycle_at_study: "mature"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 28
+occurrence_count: 31
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,7 +24,15 @@ prescience_obs_count: 0
 
 ## Summary
 
+The AMD Athlon is a processor technology produced by AMD, with the provided observations documenting its market presence primarily during 2002 and 2003 [1-30]. The archive notes that the Athlon 2000+ was considered functionally equivalent for business applications during multiple weeks in late 2002 and early 2003 [5-8]. Specific models referenced in the data include the Athlon 2000+, 2100+, 2400+, 2600+, and Athlon XP 1700+ [1-4, 11, 14, 16].
 
+Adoption of the technology was driven by competitive pricing and retail promotions from various vendors. In 2002, HP offered rebates on customized AMD Athlon PCs, while OfficeMax sold specially configured HP systems featuring the Athlon XP 1700+ ([[study-dct-weekly-2002-08-24-pc-deals-analysis|OBS-020]]) ([[study-dct-weekly-2002-10-27|OBS-013]]). Retailers such as Circuit City and Best Buy provided incentives, including gift cards and interest-free financing, for AMD desktops and notebooks ([[study-dct-weekly-2002-12-22|OBS-015]]). By late 2002, AMD was described as ruling retail ads with an abundance of Athlon machines at great prices ([[study-dct-weekly-2002-11-03|OBS-014]]).
+
+Throughout 2003, AMD Athlon machines maintained a strong presence in the market, often positioned as value options against Intel competitors. CompUSA offered discounts on AMD Athlon XP bundles, and Compaq systems featuring Athlon processors were noted as real deals in lower price points compared to Intel Pentium 4 systems ([[study-dct-weekly-2003-03-16|OBS-022]]) ([[study-dct-weekly-2003-04-06|OBS-023]]). Specific systems like the eMachines T2085, Compaq S4000Z, and T2615 were highlighted for their configurations and pricing, with some Athlon-based systems appearing at prices as low as $649 [14, 24-25].
+
+The material indicates that AMD faced competitive pressure, particularly from Intel Celerons, which was described as a significant challenge for AMD in early 2003 ([[study-dct-weekly-2003-01-05|OBS-020]]). Despite this, AMD Athlon machines made a strong reappearance in retail offerings during that period ([[study-dct-weekly-2003-01-12|OBS-020]]). The availability of Athlon XP configurations increased, which was viewed as a positive development for AMD ([[study-dct-weekly-2002-10-06|OBS-021]]). Additionally, the reemergence of Athlon XP processors at faster clock rates in mid-2003 was seen as providing breathing space for the brand ([[study-dct-weekly-2003-03-09|OBS-023]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

@@ -11,20 +11,32 @@ sector: "Enterprise Software"
 status: "acquired"
 successor: "Silver Lake-owned (2023); now Software AG GmbH"
 years_active: "1969-present"
-occurrence_count: 6
+occurrence_count: 18
 prescience_max: 4.0
-prescience_mean: 2.43
-prescience_obs_count: 28
+prescience_mean: 2.92
+prescience_obs_count: 29
 ---
 
 # Software AG
 
 > German software company; ADABAS D RDBMS; acquired by Silver Lake for €2.2B in 2023; reorganized as GmbH in 2024; ADABAS/Natural being spun off 2025
+>
+> [merged from e91-17] Natural Connection product supports Macintosh for client CASE tools; recommended for joint marketing with Apple.
 
 
 ## Summary
 
+Software AG, a software vendor operating in the enterprise software sector, invested 25% of its revenues in research and development in 1993 ([[study-nti-6-rdbms-technology-48f4aa|OBS-012]]). The company’s Natural fourth-generation language was widely used on IBM mainframes, with recent efforts directed toward the HP 9000 and NCR System 3000 platforms ([[study-nti-5-development-toolsets-0e71c5|OBS-012]]). In 1991, Aberdeen recommended evaluating expanded joint marketing with Software AG for Natural Connection on Macintosh to support client CASE tools and 4GL applications ([[study-1991-apple-c-s-e9ffd7|OBS-020]]).
 
+The vendor’s ADABAS D platform pursued a broad cross-platform strategy, available on HP-UX, IBM AIX, Sun Solaris, SCO Unix, Digital Unix, Windows NT, and OS/2 ([[study-aberdeen-1996-software-ag-digital-high-performance-solutions|OBS-007]]). By 1996, RS/6000 was the top-selling platform for ADABAS D, which utilized a Windows NT pricing model and offered location transparency and distributed referential integrity ([[study-rdbms-for-ibm-powera~1-7a44be|OBS-033]]). The product was NIST 127-2 secure and tied with Informix for the second-ranked RDBMS for SAP applications, trailing only Oracle ([[study-rdbms-for-ibm-powera~1-7a44be|OBS-045]]). Aberdeen recommended that IS buyers consider Software AG and Digital for RDBMS and VLM deployments, implying long-term viability for the vendor ([[study-aberdeen-1996-software-ag-digital-high-performance-solutions|OBS-010]]).
+
+Regarding technical capabilities, ADABAS D featured near-lights-out automated distributed-database administration, which was projected to result in a lower cost of ownership compared to Oracle and DB2 ([[study-aberdeen-1996-software-ag-digital-high-performance-solutions|OBS-014]]). However, the platform faced limitations; in 1995, its store-and-forward architecture was present, but full developer APIs had not yet been provided ([[study-aberdeen-1995-commercial-messaging|OBS-012]]). Additionally, Software AG lacked new mainframe database managers, which weakened its fit against incumbent data-management choices ([[study-199x-us-insurance-industry-overview-saga-6ce857|OBS-030]]).
+
+In the insurance sector, Aberdeen noted that insurers understood requirements for RAS, scalability, interoperability, and security, while facing difficult data-management and process-complexity problems ([[study-199x-us-insurance-industry-overview-saga-6ce857|OBS-028]]). The firm observed that insurers would reject the notion that SOM could be plug-and-play with legacy applications ([[study-199x-us-insurance-industry-overview-saga-6ce857|OBS-035]]). Despite these challenges, Aberdeen stated that an electronic insurance supply chain was inevitable, though gradual, and that software linking insurers, agencies, and reinsurers should hold high value ([[study-199x-us-insurance-industry-overview-saga-6ce857|OBS-027]]).
+
+Later outcomes indicate that Software AG survived and grew, eventually being acquired by Silver Lake in 2023 for €2.2 billion ([[study-aberdeen-1996-software-ag-digital-high-performance-solutions|OBS-011]]). In 2025, ADABAS and Natural were spun off as an independent business ([[study-aberdeen-1996-software-ag-digital-high-performance-solutions|OBS-011]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations
@@ -45,7 +57,7 @@ prescience_obs_count: 28
 - Available on HP-UX, IBM AIX, Sun Solaris, SCO Unix, Digital Unix, Windows NT, OS/2; broad cross-platform strategy `[ps=3]` — [[study-aberdeen-1996-software-ag-digital-high-performance-solutions]]
 - Software AG survived and grew; acquired by Silver Lake in 2023 for €2.2B; ADABAS & Natural being spun off as independent business in 2025 `[ps=3]` — [[study-aberdeen-1996-software-ag-digital-high-performance-solutions]]
 - Widely used IBM mainframe; recent thrust to HP 9000 and NCR System 3000 `[ps=3]` — [[study-nti-5-development-toolsets-0e71c5]]
+- Aberdeen recommends evaluation of expanded joint marketing with Software AG of Natural Connection for Macintosh for client CASE tools and 4GL `[ps=2]` — [[study-1991-apple-c-s-e9ffd7]]
 - Insurers still tend to build rather than buy `[ps=2]` — [[study-199x-us-insurance-industry-overview-saga-6ce857]]
 - Insurers will worry that SOM imposes network-bandwidth, security, and response-time penalties they cannot afford `[ps=2]` — [[study-199x-us-insurance-industry-overview-saga-6ce857]]
 - Potential life-insurance partners include Continuum, Cybertek, FDP, EZ Data, Sterling Wentworth, and ECTA, while integrator candidates include Andersen, Deloitte & Touche, EDS, and MCI SHL `[ps=2]` — [[study-199x-us-insurance-industry-overview-saga-6ce857]]
-- Aberdeen recommends IS buyers consider Software AG/Digital for RDBMS and VLM deployments; implies long-term viability `[ps=2]` — [[study-aberdeen-1996-software-ag-digital-high-performance-solutions]]

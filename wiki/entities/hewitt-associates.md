@@ -11,7 +11,7 @@ sector: "HR-consulting"
 status: "acquired"
 successor: "Aon (2010)"
 years_active: "1940-2010"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

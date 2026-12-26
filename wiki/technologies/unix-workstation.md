@@ -11,10 +11,10 @@ vendor: "various"
 era: "1985-present"
 lifecycle_at_study: "mature-declining"
 lifecycle_current: "legacy"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
-prescience_obs_count: 2
+prescience_mean: 3.6
+prescience_obs_count: 5
 ---
 
 # Unix Workstation (RISC-based)
@@ -24,5 +24,8 @@ prescience_obs_count: 2
 
 ## Top observations
 
+- 10x_improvement_100k_sgi_vs_10k_nt `[ps=4]` — [[study-1997-datafocus'-nutcracker--enterprise-c-bfc11e]]
+- largely_displaced_by_linux_x86_not_just_nt `[ps=4]` — [[study-1997-datafocus'-nutcracker--enterprise-c-bfc11e]]
 - Flat-to-decreased growth over next several years as NT-on-Intel gains in processor and graphics performance `[ps=4]` — [[study-workst~1-d22401]]
 - NT benchmarked equal to midrange Unix at one-third the acquisition cost `[ps=4]` — [[study-workst~1-d22401]]
+- economically_dead_nt_will_replace `[ps=2]` — [[study-1997-datafocus'-nutcracker--enterprise-c-bfc11e]]

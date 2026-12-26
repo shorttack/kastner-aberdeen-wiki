@@ -3,7 +3,7 @@ title: "John Morgridge"
 slug: "john-morgridge"
 page_type: "entity"
 tags: ["type/entity", "entity-type/person"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "john-morgridge"
 entity_type: "person"
@@ -11,20 +11,15 @@ sector: "technology sales and executive leadership"
 status: "retired"
 successor: ""
 years_active: "1981-1988 (at Stratus); later Cisco CEO"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.75
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # John Morgridge
 
 > VP of Sales and Marketing at Stratus; ex-Honeywell; later became Cisco's first non-founder CEO.
-
-
-## Summary
-
-
 
 
 ## Top observations

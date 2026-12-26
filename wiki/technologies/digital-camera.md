@@ -11,10 +11,10 @@ vendor: "industry"
 era: "1990s-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "{'lifecycle_current': 'mature', 'notes': 'Digital camera market is mature (declining consumer, active professional). Known answer applied.', 'source': 'known'}"
-occurrence_count: 1
-prescience_max: 4.0
-prescience_mean: 2.75
-prescience_obs_count: 4
+occurrence_count: 5
+prescience_max: 5.0
+prescience_mean: null
+prescience_obs_count: 5
 ---
 
 # Consumer digital camera
@@ -24,6 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
+- consumer digital cameras largely replaced by smartphone cameras by approximately 2015 `[ps=5]` — [[study-2001-hp-camera-lab-journal-prod-d90f3f]]
 - Most users never remove memory card from camera; transfer via USB cable not card `[ps=4]` — [[study-iha-full-report---draft-jul-28-41de81]]
 - Photos primarily for family/social sharing; minority also use for commercial purposes (eBay listings, rental property docs, freelance news) `[ps=4]` — [[study-iha-full-report---draft-jul-28-41de81]]
 - E-mail is a key behavioral driver; photos emailed to friends/family and printed locally `[ps=3]` — [[study-iha-full-report---draft-jul-28-41de81]]

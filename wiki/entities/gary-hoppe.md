@@ -8,18 +8,18 @@ source_csv: "_master_entities.csv"
 entity_id: "gary-hoppe"
 entity_type: "person"
 sector: "expert-systems"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1980s"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Gary Hoppe
 
-> President of Applied Expert Systems; speaks on AI in TP. [REVIEW].
+> President of Applied Expert Systems; speaks on AI in TP. (Deferred Review)
 
 
 ## Top observations

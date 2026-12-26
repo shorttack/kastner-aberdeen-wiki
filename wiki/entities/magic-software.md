@@ -9,9 +9,9 @@ entity_id: "magic-software"
 entity_type: "company"
 sector: "enterprise-software"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1983-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

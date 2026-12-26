@@ -11,7 +11,7 @@ sector: "customer-care-outsourcing"
 status: "acquired"
 successor: "Convergys -> NICE Systems (acquired 2018)"
 years_active: "1998-2018"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

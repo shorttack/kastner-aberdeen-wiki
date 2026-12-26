@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 2.25
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -38,9 +38,20 @@ prescience_obs_count: 4
 _Published 2003, author **Wrolstad (reporter, via NewsFactor/MacDailyNews); Peter Kastner and Roger Kay (quoted sources)**, type **press-article**._
 
 
+## Summary
+
+The study examined the market reaction to Apple’s launch of the Power Mac G5, focusing on analyst perspectives regarding performance, pricing, and supply constraints [OBS-001]. Peter Kastner of the Aberdeen Group characterized Apple as "arguably a performance leader" with the new PowerPC 970 dual-2GHz machines [OBS-001]. He advised Mac buyers that they "should run, not walk" to check out the new hardware [OBS-001]. The launch pricing for these systems was set at USD 1,999, 2,399, and 2,999, depending on the processor speed [OBS-002].
+
+A key finding addressed the potential impact of supply issues on Apple’s broader market standing. While it was noted that "Apple will have problems filling G5 orders," this supply constraint was not expected to materially impact the company’s overall desktop share [OBS-003]. This view contrasted with the skepticism of Roger Kay of IDC, who questioned the G5's impact on Apple's overall desktop market share, highlighting a divide among analysts regarding the significance of the launch [OBS-003].
+
+The material also outlines the eventual lifecycle of the PowerPC G5 architecture. Heat and yield problems associated with the G5 forced Apple to transition to Intel processors [OBS-004]. This transition was announced in 2005 and completed in August 2006, with the last PowerPC Mac discontinued in 2006 [OBS-004].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- 'Apple will have problems filling G5 orders' but demand will not materially impact overall desktop share `[ps=4]`
-- Mac buyers 'should run, not walk' to check out G5; 'arguably a performance leader' `[ps=3]`
-- G5 heat/yield problems forced Apple-Intel transition (announced 2005, completed Aug 2006); last PowerPC Mac discontinued 2006 `[ps=2]`
-- USD 1,999 / 2,399 / 2,999 depending on processor speed `[ps=0]`
+- [OBS-003] 'Apple will have problems filling G5 orders' but demand will not materially impact overall desktop share `[ps=4]`
+- [OBS-001] Mac buyers 'should run, not walk' to check out G5; 'arguably a performance leader' `[ps=3]`
+- [OBS-004] G5 heat/yield problems forced Apple-Intel transition (announced 2005, completed Aug 2006); last PowerPC Mac discontinued 2006 `[ps=2]`
+- [OBS-002] USD 1,999 / 2,399 / 2,999 depending on processor speed `[ps=0]`

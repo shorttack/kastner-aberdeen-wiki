@@ -3,7 +3,7 @@ title: "Lawson Software, Inc."
 slug: "lawson-software"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 2
+tier: 1
 source_csv: "_master_entities.csv"
 entity_id: "lawson-software"
 entity_type: "company"
@@ -11,15 +11,26 @@ sector: "enterprise-business-applications"
 status: "dissolved"
 successor: "Infor (acquired 2012 for $2B by Golden Gate Capital + Infor)"
 years_active: "1975-2011"
-occurrence_count: 2
+occurrence_count: 10
 prescience_max: 5.0
-prescience_mean: 2.4
+prescience_mean: 3.23
 prescience_obs_count: 35
 ---
 
 # Lawson Software, Inc.
 
 > Named as ERP vendor alongside SAP, Oracle, Infor. Lawson later acquired by Infor. | Source: Lawson Software acquired by Golden Gate Capital and merged into Infor in 2012 for approximately $2 billion. https://www.industryweek.com/technology-and-iiot/information-technology/article/21947548/infor-acquires-lawson-software-for-2-billion
+
+
+## Summary
+
+Lawson Software, Inc. pursued a multi-tier product and market strategy that combined best-of-breed workflow capabilities with an integrated, process-oriented graphical user interface desktop ([[study-aberdeen-1996-lawson-software-desktop-workflow|OBS-003]]). This approach was underpinned by the Lawson Insight platform, which was built on four core pillars: process orientation, event-based management, continual improvement, and ubiquitous information access ([[study-aberdeen-1997-lawson-insight-process-orientation-business-management|OBS-004]]). The process orientation pillar facilitated cross-functional business processes through Lawson Process Suites covering financials, human resources, procurement, and supply chain ([[study-aberdeen-1997-lawson-insight-process-orientation-business-management|OBS-004]]). Event-based management provided activity-based management tools that utilized financial and process data to support decision-making ([[study-aberdeen-1997-lawson-insight-process-orientation-business-management|OBS-005]]).
+
+The platform’s focus on continual improvement relied on multi-level, cross-organizational workflow to enable the evolution of business processes ([[study-aberdeen-1997-lawson-insight-process-orientation-business-management|OBS-006]]). To support ubiquitous information access, Lawson implemented drill-around analysis, online analytical processing (OLAP), and web-deployable components such as WebDesktop and Web Service Centers ([[study-aberdeen-1997-lawson-insight-process-orientation-business-management|OBS-007]]). The company’s workflow evaluation criteria emphasized flexibility, allowing for cross-domain workflows that spanned both Lawson and non-Lawson systems via plug-and-play APIs, including support for Wang OpenWorkflow and FileNet Visual Workflow ([[study-aberdeen-1996-lawson-software-desktop-workflow|OBS-011]]). Additionally, productivity was assessed through the data capture of key process efficiency metrics and the use of a Rapid Process Development methodology for continuous improvement ([[study-aberdeen-1996-lawson-software-desktop-workflow|OBS-013]]).
+
+In terms of its Java and Internet strategy, Lawson did implement web-enabled delivery mechanisms, including Self-Evident Applications in 1997 and the browser-based Insight II in 1999 ([[study-aberdeen-1996-lawson-software-desktop-workflow|OBS-022]]). However, despite these implementations, the company did not become a vanguard leader in the client/server services Internet space ([[study-aberdeen-1996-lawson-software-desktop-workflow|OBS-022]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

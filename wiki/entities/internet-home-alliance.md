@@ -9,9 +9,9 @@ entity_id: "internet-home-alliance"
 entity_type: "institution"
 sector: "Consumer Electronics / Trade Association"
 status: "dissolved"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2000-2008"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
 prescience_mean: 3.67
 prescience_obs_count: 6

@@ -11,7 +11,7 @@ sector: "networking-ISDN"
 status: "acquired"
 successor: "3Com (acquired June 1995)"
 years_active: "1992-1995"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

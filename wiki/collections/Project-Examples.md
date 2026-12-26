@@ -3,14 +3,14 @@ title: "Project Examples"
 slug: "collection-Project-Examples"
 page_type: collection
 tier: 1
-study_count: 45
+study_count: 44
 ---
 
 
 # Project Examples
 
 
-**45** studies, ~428 entity refs, ~399 tech refs, ~1282 observations.
+**44** studies, ~420 entity refs, ~389 tech refs, ~1302 observations.
 
 
 ```dataview

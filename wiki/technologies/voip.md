@@ -11,10 +11,10 @@ vendor: "Cisco/multiple"
 era: "1995-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'VoIP is ubiquitous and fully mainstreamed — dominant form of business telephony. Market continues growing.', 'source': 'pre-verified'}"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.4
-prescience_obs_count: 5
+prescience_mean: null
+prescience_obs_count: 6
 ---
 
 # Voice over IP (VoIP) / Packet-Switched Telephony
@@ -27,5 +27,6 @@ prescience_obs_count: 5
 - Identified as new option beginning to challenge circuit-switched telephony `[ps=5]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
 - VoIP became dominant enterprise telephony protocol; traditional PBX market in sustained decline from 2008 `[ps=5]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
 - VoIP/packet-switched telephony replaced traditional PBX as dominant enterprise telephony by 2010 `[ps=4]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- Internet VoIP suffers all security and privacy flaws of Internet; biggest Web conferencing drawback `[ps=3]` — [[study-webex--taking-conferencing-to-the-busine-5b8109]]
+- Internet VoIP suffers all security and privacy flaws of Internet; biggest Web conferencing drawback `[ps=3]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- dominant-protocol `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - Technically feasible but back-office (billing/provisioning/care) gaps remain `[ps=0]` — [[study-teleco~1-c01702]]

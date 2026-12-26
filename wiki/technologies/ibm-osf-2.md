@@ -11,7 +11,7 @@ vendor: "IBM Corporation"
 era: "1987-2001"
 lifecycle_at_study: "production-shipping"
 lifecycle_current: "discontinued"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

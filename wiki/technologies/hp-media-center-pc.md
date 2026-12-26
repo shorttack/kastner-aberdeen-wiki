@@ -11,7 +11,7 @@ vendor: "Hewlett-Packard"
 era: "2002-2003"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'HP Media Center PC was a Windows XP/Vista-era product line (circa 2002-2008) tied to Windows XP Media Center Edition. HP discontinued this specific product category as Windows Media Center itself was removed from Windows 10. The product line no longer exists; replaced by general-purpose home PCs and streaming devices.', 'source': 'https://www.youtube.com/watch?v=ZED3iwnKH2U'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

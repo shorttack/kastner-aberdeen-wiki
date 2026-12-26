@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "sam-wyly"
 entity_type: "person"
 sector: "investor-activist"
-status: "deceased-by-this-corpus [REVIEW]"
+status: "deceased-by-this-corpus (Deferred Review)"
 successor: ""
 years_active: "1960s-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -11,9 +11,9 @@ sector: "telecommunications"
 status: "reorganized"
 successor: "renamed AT&T Inc. 2005-11-18 after AT&T Corp acquisition"
 years_active: "1983-2005"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

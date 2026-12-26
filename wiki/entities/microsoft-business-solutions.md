@@ -13,7 +13,7 @@ successor: "Microsoft Dynamics (2006)"
 years_active: "2001-2006"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 10
 ---
 

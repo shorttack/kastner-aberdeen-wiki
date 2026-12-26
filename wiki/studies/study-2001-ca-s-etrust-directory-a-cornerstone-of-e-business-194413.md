@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.42
+prescience_mean: 2.9
 prescience_obs_count: 12
 ---
 
@@ -38,17 +38,30 @@ prescience_obs_count: 12
 _Published 2001, author **Jim Hurley**, type **market-study**._
 
 
+## Summary
+
+This 2001 Aberdeen Group study, authored by Jim Hurley, examines Computer Associates' eTrust security solution suite, positioning it as a critical infrastructure for Internet-centric enterprises [OBS-009]. The research argues that CA is one of the few suppliers capable of serving as a trusted, one-stop provider of enterprise-class security solutions [OBS-001]. The study highlights that eTrust is well ahead of most other suppliers in offering integrated enterprise security [OBS-002].
+
+The analysis focuses on how eTrust allows IS executives to transform security from disconnected piece-parts into a production-grade risk management whole [OBS-003]. By deploying this integrated suite, organizations gain an advantage over unconnected point security products, as the whole is greater than the sum of its parts [OBS-010]. The eTrust Directory serves as the cornerstone LDAP directory infrastructure for this security integration [OBS-006].
+
+The scope of the eTrust components covers a wide array of functions, including security, policy, risk, management, PKI, antivirus, intrusion detection, certificate, signature, VPN, filtering, authentication, authorization, firewall, and sandbox [OBS-005]. The study contends that this approach enables IS executives to make security a handmaiden that serves business procedures and policies, rather than being held hostage to technology-focused access controls [OBS-004].
+
+Later outcomes indicate that while integrated security platforms did win, CA eTrust did not prevail in the market [OBS-011]. Instead, vendors such as CrowdStrike, Palo Alto Networks, and Microsoft Defender came to dominate the sector [OBS-011]. CA Technologies was acquired by Broadcom for $18.9 billion in 2018, and its security products did not achieve market dominance [OBS-008].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Integrated security platforms did win; CrowdStrike, Palo Alto Networks, Microsoft Defender dominate; CA eTrust did not prevail `[ps=5]`
-- CA Technologies acquired by Broadcom for $18.9B in 2018; CA security products did not dominate market; CrowdStrike, Palo Alto Networks prevailed `[ps=4]`
-- CA eTrust designed for 'increasingly Internet-centric environment' — IS must integrate security for internet-scale operations `[ps=4]`
-- With eTrust, IS executives can turn security into a handmaiden that serves business procedures and policies rather than being held hostage to technology-focused access controls `[ps=3]`
-- Integrated suite (eTrust whole > sum of parts) provides advantage over unconnected point security products `[ps=3]`
-- CA is 'one of the only suppliers that can realistically be considered a trusted, one-stop, enterprise-class supplier of security solutions' `[ps=2]`
-- CA eTrust is 'well ahead of what most other suppliers can offer' for integrated enterprise security `[ps=2]`
-- IS can transform security from disconnected piece-parts into production-grade risk management whole by deploying eTrust `[ps=2]`
-- eTrust Directory provides cornerstone LDAP directory infrastructure for e-business security integration `[ps=2]`
-- CA is staking its claim as the dominant enterprise-class, one-stop security supplier `[ps=2]`
-- Covers: security, policy, risk, management, PKI, antivirus, intrusion detection, certificate, signature, VPN, filtering, authentication, authorization, firewall, sandbox `[ps=0]`
-- Aberdeen Group, Inc. material copyright 1996-2001 `[ps=0]`
+- [OBS-011] Integrated security platforms did win; CrowdStrike, Palo Alto Networks, Microsoft Defender dominate; CA eTrust did not prevail `[ps=5]`
+- [OBS-008] CA Technologies acquired by Broadcom for $18.9B in 2018; CA security products did not dominate market; CrowdStrike, Palo Alto Networks prevailed `[ps=4]`
+- [OBS-009] CA eTrust designed for 'increasingly Internet-centric environment' — IS must integrate security for internet-scale operations `[ps=4]`
+- [OBS-004] With eTrust, IS executives can turn security into a handmaiden that serves business procedures and policies rather than being held hostage to technology-focused access controls `[ps=3]`
+- [OBS-010] Integrated suite (eTrust whole > sum of parts) provides advantage over unconnected point security products `[ps=3]`
+- [OBS-001] CA is 'one of the only suppliers that can realistically be considered a trusted, one-stop, enterprise-class supplier of security solutions' `[ps=2]`
+- [OBS-002] CA eTrust is 'well ahead of what most other suppliers can offer' for integrated enterprise security `[ps=2]`
+- [OBS-003] IS can transform security from disconnected piece-parts into production-grade risk management whole by deploying eTrust `[ps=2]`
+- [OBS-006] eTrust Directory provides cornerstone LDAP directory infrastructure for e-business security integration `[ps=2]`
+- [OBS-007] CA is staking its claim as one of the only suppliers that can realistically be considered a trusted, one-stop, enterprise-class supplier of security solutions `[ps=2]`
+- [OBS-005] Covers: security, policy, risk, management, PKI, antivirus, intrusion detection, certificate, signature, VPN, filtering, authentication, authorization, firewall, sandbox `[ps=0]`
+- [OBS-012] Aberdeen Group, Inc. material copyright 1996-2001 `[ps=0]`

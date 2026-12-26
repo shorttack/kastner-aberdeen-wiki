@@ -11,18 +11,19 @@ vendor: "Various"
 era: "1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
-prescience_obs_count: 2
+prescience_mean: null
+prescience_obs_count: 1
 ---
 
 # Service Level Agreement (SLA) Management
 
 > Key ITO success/failure factor identified by Kastner. Poor SLA setting, maintenance, and measurement cited as major outsourcing failure mode.
+>
+> [merged from outsourcing-sla] Setting, maintaining, measuring, and aligning SLAs with business units; cited as key success factor and failure mode in IT outsourcing.
 
 
 ## Top observations
 
-- Poor choices in metrics and SLAs, confusing low cost with value delivered, inflexible contract language `[ps=4]` — [[study-business-value-outsourcing-57ce57]]
-- SLAs, governance, preparation, transition, operations, change management, pricing, conflict resolution, metrics `[ps=4]` — [[study-business-value-outsourcing-57ce57]]
+- Poor scope understanding; inaccurate internal metrics; business changes over time away from contract terms `[ps=4]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]

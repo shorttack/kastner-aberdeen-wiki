@@ -16,12 +16,12 @@ source_file: "q406_lmsresearchpreview.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: -0.5
-prescience_obs_count: 2
+prescience_mean: null
+prescience_obs_count: 3
 ---
 
 # Labor Management Systems: Strategic Integration of Functions Drives Advanced LMS Agenda
@@ -34,5 +34,6 @@ _Published 2006, author **David Foster / Aberdeen Group**, type **research-agend
 
 ## Top observations
 
-- What we don’t know yet, and what this study is designed to reveal, is the extent to which such additional functionality is being used or planned for by corporations with both types of work and what impacts such multi-purpose labor management applications are having in generating Best in Class results. `[ps=0]`
-- This study analyzes Labor Management Systems: Strategic Integration of Functions Drives Advanced LMS Agenda using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] What we don’t know yet, and what this study is designed to reveal, is the extent to which such additional functionality is being used or planned for by corporations with both types of work and what impacts such multi-purpose labor management applications are having in generating Best in Class results. `[ps=0]`
+- [OBS-003] What we don’t know yet, and what this study is designed to reveal, is the extent to which such additional functionality is being used or planned for by corporations with both types of work and what impacts such multi-purpose workforce management applications are having in generating Best in Class results. `[ps=0]`
+- [OBS-002] This study analyzes Labor Management Systems: Strategic Integration of Functions Drives Advanced LMS Agenda using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

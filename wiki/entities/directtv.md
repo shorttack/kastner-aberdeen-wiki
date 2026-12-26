@@ -11,7 +11,7 @@ sector: "broadcast"
 status: "unknown"
 successor: ""
 years_active: "1994-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # DirecTV
 
-> [REVIEW]
+> Deferred Review
 
 
 ## Top observations

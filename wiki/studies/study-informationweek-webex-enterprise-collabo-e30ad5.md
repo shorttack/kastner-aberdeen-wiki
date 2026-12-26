@@ -16,11 +16,11 @@ source_file: "WebEx-Makes-A-Move-On-Enterprise-Collaboration-Collaboration-Infor
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -38,7 +38,16 @@ prescience_obs_count: 2
 _Published 2003, author **InformationWeek staff**, type **news-article**._
 
 
+## Summary
+
+The study examines WebEx's strategic shift toward the enterprise market through the launch of an Enterprise Edition pricing and packaging model specifically designed for Fortune 1000 customers [OBS-002]. This new approach allows Chief Information Officers to allocate web-conferencing expenditures across corporate profit and loss statements in a manner similar to how they manage traditional phone bills [OBS-001].
+
+Peter Kastner of the Aberdeen Group supports this move, noting that the Enterprise Edition simplifies the accounting and administrative processes for large corporations utilizing Web service-driven collaboration [OBS-001]. The model is described as making it significantly easier for these large clients to handle the financial logistics of the service [OBS-001].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- The Enterprise Edition makes it much easier for WebEx's Fortune 1000 clients to allocate the cost of the service across corporate P&Ls, just as they do now with phone bills. It's easier to deploy and easier for a large corporation to handle the accounting and administration of Web service-driven collaboration. `[ps=4]`
-- WebEx launches Enterprise Edition packaging/pricing for Fortune 1000 `[ps=3]`
+- [OBS-001] The Enterprise Edition makes it much easier for WebEx's Fortune 1000 clients to allocate the cost of the service across corporate P&Ls, just as they do now with phone bills. It's easier to deploy and easier for a large corporation to handle the accounting and administration of Web service-driven collaboration. `[ps=4]`
+- [OBS-002] WebEx launches Enterprise Edition packaging/pricing for Fortune 1000 `[ps=3]`

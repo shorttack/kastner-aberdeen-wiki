@@ -9,17 +9,17 @@ entity_id: "marc-benioff"
 entity_type: "person"
 sector: "executive"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1999-present"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Marc Benioff
 
-> Francisco, CA 94105 (415) 901-7000   ## **Company Facts**   Marc Benioff, a former Oracle executive, founded the company in 1999 to
+> Francisco, CA 94105 (415) 901-7000 ## **Company Facts** Marc Benioff, a former Oracle executive, founded the company in 1999 to
 
 
 ## Top observations

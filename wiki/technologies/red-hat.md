@@ -11,9 +11,9 @@ vendor: "Red Hat/IBM"
 era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active-under-ibm"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 3.25
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -28,3 +28,4 @@ prescience_obs_count: 4
 - IBM closed $34B Red Hat acquisition in July 2019; largest acquisition in IBM history `[ps=5]` — [[study-2026-kastner-ibm-longitudinal]]
 - IBM would use the Red Hat acquisition to define the hybrid-cloud market and challenge AWS/Azure `[ps=3]` — [[study-2026-kastner-ibm-longitudinal]]
 - ~5 observations matching hybrid cloud keywords (sparse — recent; predates main archive window) `[ps=0]` — [[study-2026-kastner-ibm-longitudinal]]
+- Peter Kastner added that the Dell-Oracle announcement also helps Red Hat, because that company is the provider of enterprise Linux. — [[study-dell-oracle-tout-alliance-on-enterprise-fb30c6]]

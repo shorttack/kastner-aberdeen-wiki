@@ -34,23 +34,23 @@ _Published 2024, author **AI-generated analysis**, type **ai-response**._
 
 ## Top observations
 
-- DEC ran Debit/Credit tests on both DEC and IBM equipment; announced July 1988
-- IBM machines perform 3x faster than DEC measurements
-- 1,000 terminals
-- ~100 terminals
-- ES/9370 Models 50, 80, 90; 4381 Model 22
-- Pure FUD — IBM must be hurt by the DEC performance figures
-- Delayed from October 1988; rerunning tests for external auditor
-- By November 1 1988; written by Tom Sawyer (Codd and Date Consulting)
-- Mathematically proportional but performance could vary widely in implementation
-- August 10, 1988; CDC, DEC, ICL, Pyramid, Stratus, Sybase, Tandem, Wang
-- Probably a good assumption that IBM will join TPC
-- 49 TPS on VAX 6240 running VMS
-- 265 TPS
-- 124 TPS on Sequent large minicomputer
-- Proprietary IBM benchmark; mix of transactions analogous to many businesses
-- Established principles: independent oversight, standardized methodologies, comprehensive disclosure
-- DEC test on virtually identical IBM model yielded substantially poorer results; additional fuel to benchmarketing wars
-- IBM tested DEC equipment under Ramp C; published results; DEC responded by criticizing Ramp C as proprietary
-- Originally called Debit-Credit Council; renamed Transaction Processing Performance Council
-- Independent auditor certification; full disclosure reports; anti-benchmarketing rules
+- [OBS-001] DEC ran Debit/Credit tests on both DEC and IBM equipment; announced July 1988
+- [OBS-002] IBM machines perform 3x faster than DEC measurements
+- [OBS-003] 1,000 terminals
+- [OBS-004] ~100 terminals
+- [OBS-005] ES/9370 Models 50, 80, 90; 4381 Model 22
+- [OBS-006] Pure FUD — IBM must be hurt by the DEC performance figures
+- [OBS-007] Delayed from October 1988; rerunning tests for external auditor
+- [OBS-008] By November 1 1988; written by Tom Sawyer (Codd and Date Consulting)
+- [OBS-009] Mathematically proportional but performance could vary widely in implementation
+- [OBS-010] August 10, 1988; CDC, DEC, ICL, Pyramid, Stratus, Sybase, Tandem, Wang
+- [OBS-011] Probably a good assumption that IBM will join TPC
+- [OBS-012] 49 TPS on VAX 6240 running VMS
+- [OBS-013] 265 TPS
+- [OBS-014] 124 TPS on Sequent large minicomputer
+- [OBS-015] Proprietary IBM benchmark; mix of transactions analogous to many businesses
+- [OBS-016] Established principles: independent oversight, standardized methodologies, comprehensive disclosure
+- [OBS-017] DEC test on virtually identical IBM model yielded substantially poorer results; additional fuel to benchmarketing wars
+- [OBS-018] IBM tested DEC equipment under Ramp C; published results; DEC responded by criticizing Ramp C as proprietary
+- [OBS-019] Originally called Debit-Credit Council; renamed Transaction Processing Performance Council
+- [OBS-020] Independent auditor certification; full disclosure reports; anti-benchmarketing rules

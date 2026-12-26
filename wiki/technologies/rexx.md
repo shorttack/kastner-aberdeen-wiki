@@ -11,7 +11,7 @@ vendor: ""
 era: ""
 lifecycle_at_study: "active"
 lifecycle_current: "REXX remains supported on IBM platforms and continues in use"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

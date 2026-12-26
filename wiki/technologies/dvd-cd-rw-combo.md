@@ -11,7 +11,7 @@ vendor: ""
 era: "2001-2008"
 lifecycle_at_study: "mature"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 2
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

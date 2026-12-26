@@ -11,7 +11,7 @@ sector: "computer-equipment"
 status: "dissolved"
 successor: "Olivetti (1981, terminals); Allied Corporation (1982, defense) -> Honeywell (1986)"
 years_active: "1964-1982"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

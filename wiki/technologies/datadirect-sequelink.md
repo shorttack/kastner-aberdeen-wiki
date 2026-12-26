@@ -13,7 +13,7 @@ lifecycle_at_study: "discontinued"
 lifecycle_current: "SequeLink product was eventually discontinued after Intersolv/Merant transitions; server-side connectivity approach supplanted by modern middleware."
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 0.5
+prescience_mean: null
 prescience_obs_count: 8
 ---
 

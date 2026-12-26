@@ -13,13 +13,13 @@ successor: "FIS Global (2019)"
 years_active: "1997-present"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # WorldPay
 
-> ketCash Corporation Trivnet Visa International Wave Systems WorldPay   ## **Appendix**   Aberdeen _Group_ ii   ## Aberdeen _Grou
+> ketCash Corporation Trivnet Visa International Wave Systems WorldPay ## **Appendix** Aberdeen _Group_ ii ## Aberdeen _Grou
 
 
 ## Top observations

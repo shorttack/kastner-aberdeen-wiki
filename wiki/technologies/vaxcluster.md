@@ -3,7 +3,7 @@ title: "VAXcluster / OpenVMS Cluster"
 slug: "vaxcluster"
 page_type: "technology"
 tags: ["type/technology", "category/architecture", "era/1980s-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "vaxcluster"
 category: "architecture"
@@ -13,18 +13,13 @@ lifecycle_at_study: "differentiated high-availability feature"
 lifecycle_current: "legacy-discontinued"
 occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 1.8
+prescience_mean: 3.6
 prescience_obs_count: 10
 ---
 
 # VAXcluster / OpenVMS Cluster
 
 > DEC's clustered computing system; 6600 installed worldwide at time of document; 16% of all VAX nodes in clusters; 64% of top 200 accounts had VAXcluster; key TP high-availability platform
-
-
-## Summary
-
-
 
 
 ## Top observations

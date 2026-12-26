@@ -13,13 +13,13 @@ successor: "TeleCommunication Systems (2012)"
 years_active: "1999-2012"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # eLoyalty
 
-> ni Group   - EDS Centrobe, Inc.   - Deloitte Consulting   - eLoyalty   - Ernst & Young, LLP   - Keane, Inc.   - KPMG Consulting
+> ni Group - EDS Centrobe, Inc. - Deloitte Consulting - eLoyalty - Ernst & Young, LLP - Keane, Inc. - KPMG Consulting
 
 
 ## Top observations

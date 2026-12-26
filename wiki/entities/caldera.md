@@ -8,18 +8,20 @@ source_csv: "_master_entities.csv"
 entity_id: "caldera"
 entity_type: "company"
 sector: "linux-distributions"
-status: "[DEFERRED]"
+status: "Deferred Review"
 successor: "The SCO Group (renamed 2002); SCO bankrupt 2007"
-years_active: "[DEFERRED]"
-occurrence_count: 1
+years_active: "Deferred Review"
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Caldera Systems
 
 > ........................................................ 21 Caldera Volution Online............................................
+>
+> [merged from caldera-systems] Listed as supplier in the Platforms Group practice (Linux)
 
 
 ## Top observations

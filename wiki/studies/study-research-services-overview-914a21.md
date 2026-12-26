@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "research-services-overview-914a21"
 author: "Aberdeen Group"
-date: "2005-01-01"
-pub_year: 2005
+date: "2006"
+pub_year: 2006
 type: "vendor-snapshot"
 subject_domain: "employer/aberdeen-group"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > This is a corporate overview describing Aberdeen Group's fact-based, end-user-validated research services for both technology solution providers and enterprises. It lists Aberdeen's service offerings — driving market awareness, creating demand, accelerating sales, growing customers, educating teams, aligning for action, and benchmarking performance — without presenting original survey data or findings.
 
 
-_Published 2005, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2006, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations
 
-- This study analyzes Technology Answers for the Global Value Chain: Aberdeen Research Services Overview using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Technology Answers for the Global Value Chain: Aberdeen Research Services Overview using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

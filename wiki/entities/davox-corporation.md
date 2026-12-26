@@ -11,7 +11,7 @@ sector: "CTI-software"
 status: "acquired"
 successor: "Syntellect -> Enghouse"
 years_active: "1979-2000"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

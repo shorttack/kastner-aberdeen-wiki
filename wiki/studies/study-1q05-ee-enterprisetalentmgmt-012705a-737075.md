@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -32,7 +32,18 @@ prescience_obs_count: 2
 _Published 2005, author **Katherine Jones / Aberdeen Group**, type **benchmark**._
 
 
+## Summary
+
+The 2005 benchmark study, conducted with the Human Capital Institute and led by analyst Katherine Jones, examined the maturity of enterprise hiring automation and talent management practices [OBS-001]. The research focused on how organizations utilized technology to enhance hiring effectiveness and outcomes [OBS-001].
+
+A central hypothesis of the research posited that automation would become the prevailing method in applicant sourcing, encompassing both job boards and corporate web career centers [OBS-001]. The study further anticipated that automation would become the norm for internal applicant tracking processes [OBS-001].
+
+Regarding the deployment of comprehensive systems, the material stated that only best-in-class corporations would have implemented a seamless end-to-end system or separate solutions [OBS-001].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- _**Hypothesis for the research:**_ Automation will prevail in applicant sourcing (through both job boards and corporate web career centers); it will be the norm in internal applicant tracking, but only the best in class corporations will have deployed a seamless end-to-end system or separate solutions integrated into a seamless whole. `[ps=4]`
-- This study analyzes Enterprise Talent Management: Hiring Right, Hiring Smart using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] _**Hypothesis for the research:**_ Automation will prevail in applicant sourcing (through both job boards and corporate web career centers); it will be the norm in internal applicant tracking, but only the best in class corporations will have deployed a seamless end-to-end system or separate solutions integrated into a seamless whole. `[ps=4]`
+- [OBS-002] This study analyzes Enterprise Talent Management: Hiring Right, Hiring Smart using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

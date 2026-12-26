@@ -11,7 +11,7 @@ sector: "journalist"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Mark Long
 
-> CIO Today Network / NewsFactor staff writer [REVIEW]
+> CIO Today Network / NewsFactor staff writer (Deferred Review)
 
 
 ## Top observations

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.92
+prescience_mean: 3.5
 prescience_obs_count: 25
 ---
 
@@ -38,30 +38,43 @@ prescience_obs_count: 25
 _Published 1997, author **Aberdeen Group**, type **Profile**._
 
 
+## Summary
+
+This 1997 Aberdeen Group profile examines DynaSoft AB and its BoKS product family as a pragmatic Single Sign-On (SSO) solution for enterprises [Abstract]. The study evaluates the company’s market position, noting that DynaSoft had been delivering SSO since 1984 with a focus shifting from Unix to client-server and then to the Internet [OBS-001]. It details the BoKS architecture, which includes components such as BoKS Desktop, BoKS Connect, BoKS Manager, and ToolBoKS, designed to address the barrier of non-interoperable user profile databases across unlike platforms [Abstract] [OBS-006].
+
+The report identifies three core requirements for SSO: common authentication, authorization, and auditing across multiple technology domains; a reusable framework for evolving business needs; and the ability to operate without a cadre of highly skilled IS staff [OBS-007] [OBS-008] [OBS-009]. BoKS meets these criteria by allowing moderate-skilled administrators to manage hundreds to thousands of nodes and tens of thousands of users, with full project deployments completed in less than 60 days [OBS-010] [OBS-011]. The solution utilizes RSA-based cryptography for in-transit information protection and supports X.509 certificates within its Personal Security Device architecture, which uses software credential containers independent of specific implementations [OBS-013] [OBS-014] [OBS-024]. Integration with Entrust Technologies CA services further enables multi-level authorizations [OBS-015].
+
+Strategic partnerships played a significant role in DynaSoft’s positioning, with Hewlett-Packard choosing BoKS technology for HP Praesidium Single Sign-On and Sun Microsystems selecting DynaSoft as a strategic partner for Sun Security Manager [OBS-003] [OBS-004]. These endorsements were significant because they consolidated support, widened distribution, and added professional services [OBS-023]. The study highlights that BoKS had no impact on existing applications and networks, facilitating adoption by major enterprises such as BankBoston, Citibank, Merrill Lynch, and Telstra [OBS-012] [OBS-016]. DynaSoft’s customer engagement model involved working directly with clients to fold lessons into the product, resulting in high marks for helping deploy projects ahead of schedule [OBS-002] [OBS-022].
+
+Aberdeen forecasted that SSO would become essential enterprise infrastructure [OBS-019]. The material states that this forecast was confirmed, noting that SSO became universal enterprise infrastructure [OBS-020]. Additionally, the study assessed DynaSoft’s enterprise viability, recommending standardization on the vendor [OBS-017]. This viability was validated when DynaSoft was acquired by Security Dynamics for $115 million within months, fitting into Security Dynamics’ strategy of building its security portfolio through acquisitions such as RSA Data Security in 1996 and DynaSoft in 1997 [OBS-018] [OBS-025]. At the time of the report, a NT Server version of BoKS Manager was in field testing and planned for a future release [OBS-021].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Validated: acquired by Security Dynamics for $115M within months `[ps=5]`
-- SSO will become essential enterprise infrastructure `[ps=5]`
-- Common authentication authorization and auditing across multiple technology domains `[ps=4]`
-- RSA-based cryptography for in-transit information protection in SSSO `[ps=4]`
-- Confirmed: SSO is universal enterprise infrastructure `[ps=4]`
-- HP and Sun endorsements consolidate support, widen distribution, add professional services `[ps=4]`
-- Software credential containers independent of specific credential implementations `[ps=4]`
-- Security Dynamics built security portfolio via acquisitions (RSA Data Security 1996 DynaSoft 1997) `[ps=4]`
-- Non-interoperable user profile databases across unlike platforms `[ps=3]`
-- Moderate-skilled admins managing hundreds to thousands of nodes and tens of thousands of users `[ps=3]`
-- Aberdeen recommends standardizing on DynaSoft and BoKS `[ps=3]`
-- Sun chose DynaSoft as strategic partner for Sun Security Manager `[ps=2]`
-- No cadre of highly-skilled IS staff required `[ps=2]`
-- No impact on existing applications and networks `[ps=2]`
-- Works directly with customers to fold lessons into product `[ps=0]`
-- HP chose BoKS technology for HP Praesidium Single Sign-On `[ps=0]`
-- IS finding slide-ware instead of demonstrable product and reference accounts `[ps=0]`
-- Reusable framework for evolving business needs `[ps=0]`
-- Full project deployments from start to finish in less than 60 days `[ps=0]`
-- X.509 certificates supported as credential type in BoKS PSDs `[ps=0]`
-- Entrust Technologies CA services integrate with BoKS for multi-level authorizations `[ps=0]`
-- BankBoston, BP Oil, Citibank, Chase Manhattan, Indian Telecom, Mannesmann Mobilfunk, Merrill Lynch, SmithKline Beecham, Telecom Italia, Telmex, Telstra `[ps=0]`
-- NT Server version in field test; planned for future release `[ps=0]`
-- Users consistently give DynaSoft high marks for helping deploy projects ahead of schedule `[ps=0]`
-- Delivering SSO since 1984; focus on Unix then client-server then Internet `[ps=-1]`
+- [OBS-018] Validated: acquired by Security Dynamics for $115M within months `[ps=5]`
+- [OBS-019] SSO will become essential enterprise infrastructure `[ps=5]`
+- [OBS-007] Common authentication authorization and auditing across multiple technology domains `[ps=4]`
+- [OBS-013] RSA-based cryptography for in-transit information protection in SSSO `[ps=4]`
+- [OBS-020] Confirmed: SSO is universal enterprise infrastructure `[ps=4]`
+- [OBS-023] HP and Sun endorsements consolidate support, widen distribution, add professional services `[ps=4]`
+- [OBS-024] Software credential containers independent of specific credential implementations `[ps=4]`
+- [OBS-025] Security Dynamics built security portfolio via acquisitions (RSA Data Security 1996 DynaSoft 1997) `[ps=4]`
+- [OBS-006] Non-interoperable user profile databases across unlike platforms `[ps=3]`
+- [OBS-011] Moderate-skilled admins managing hundreds to thousands of nodes and tens of thousands of users `[ps=3]`
+- [OBS-017] Aberdeen recommends standardizing on DynaSoft and BoKS `[ps=3]`
+- [OBS-004] Sun chose DynaSoft as strategic partner for Sun Security Manager `[ps=2]`
+- [OBS-009] No cadre of highly-skilled IS staff required `[ps=2]`
+- [OBS-012] No impact on existing applications and networks `[ps=2]`
+- [OBS-002] Works directly with customers to fold lessons into product `[ps=0]`
+- [OBS-003] HP chose BoKS technology for HP Praesidium Single Sign-On `[ps=0]`
+- [OBS-005] IS finding slide-ware instead of demonstrable product and reference accounts `[ps=0]`
+- [OBS-008] Reusable framework for evolving business needs `[ps=0]`
+- [OBS-010] Full project deployments from start to finish in less than 60 days `[ps=0]`
+- [OBS-014] X.509 certificates supported as credential type in BoKS PSDs `[ps=0]`
+- [OBS-015] Entrust Technologies CA services integrate with BoKS for multi-level authorizations `[ps=0]`
+- [OBS-016] BankBoston, BP Oil, Citibank, Chase Manhattan, Indian Telecom, Mannesmann Mobilfunk, Merrill Lynch, SmithKline Beecham, Telecom Italia, Telmex, Telstra `[ps=0]`
+- [OBS-021] NT Server version in field test; planned for future release `[ps=0]`
+- [OBS-022] Users consistently give DynaSoft high marks for helping deploy projects ahead of schedule `[ps=0]`
+- [OBS-001] Delivering SSO since 1984; focus on Unix then client-server then Internet `[ps=-1]`

@@ -11,10 +11,10 @@ vendor: "Various"
 era: "1990s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Distributed web application hosting is a mature, active market. Evolved from dedicated hosting to cloud-native and edge delivery models.', 'source': 'General technology evolution'}"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 1
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Web Application Hosting (Distributed)
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- local ISPs (example: Yahoo) `[ps=0]` — [[study-marathon-d186ab]]

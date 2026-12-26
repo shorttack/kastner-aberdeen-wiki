@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "MAPICS -> Infor (acquired 2003)"
 years_active: "1978-2003"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

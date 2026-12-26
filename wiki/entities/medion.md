@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Medion AG
 
-> U.S. PC maker tracked in 2002-2003 pricing data; sku count in this study: 5 [REVIEW]
+> U.S. PC maker tracked in 2002-2003 pricing data; sku count in this study: 5 (Deferred Review)
 
 
 ## Top observations

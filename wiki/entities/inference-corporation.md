@@ -11,7 +11,7 @@ sector: "Knowledge Management Software"
 status: "dissolved"
 successor: "eGain Corporation (merged 2000)"
 years_active: "1979-2000"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

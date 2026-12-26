@@ -34,10 +34,10 @@ _Published 1993, author **Peter S. Kastner / Aberdeen Group**, type **employer-r
 
 ## Top observations
 
-- Vice President, Corporate Computing practice
-- OLTP, parallel databases, client/server architectures, distributed commercial systems development, benchmark auditing
-- 1988
-- Aberdeen actively involved in ongoing field research on AS/400 marketplace for IBM
-- Kastner recently completed project developing sales aids positioning RS/6000 against competitive suppliers
-- Digital Equipment, Prime Computer, Stratus Computer (marketing executive)
-- Over a decade as consultant and group manager; manufacturing, banking, financial services, health care, government sectors; mainframe, midrange, desktop systems
+- [OBS-001] Vice President, Corporate Computing practice
+- [OBS-002] OLTP, parallel databases, client/server architectures, distributed commercial systems development, benchmark auditing
+- [OBS-003] 1988
+- [OBS-004] Aberdeen actively involved in ongoing field research on AS/400 marketplace for IBM
+- [OBS-005] Kastner recently completed project developing sales aids positioning RS/6000 against competitive suppliers
+- [OBS-006] Digital Equipment, Prime Computer, Stratus Computer (marketing executive)
+- [OBS-007] Over a decade as consultant and group manager; manufacturing, banking, financial services, health care, government sectors; mainframe, midrange, desktop systems

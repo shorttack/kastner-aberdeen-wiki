@@ -11,7 +11,7 @@ vendor: "Digital Equipment Corporation"
 era: "1977-present"
 lifecycle_at_study: "production-shipping"
 lifecycle_current: "still-shipping-on-OpenVMS"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

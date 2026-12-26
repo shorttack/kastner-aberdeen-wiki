@@ -11,7 +11,7 @@ sector: "Intel Analyst Relations"
 status: "unknown"
 successor: ""
 years_active: "2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Rob Chapman
 
-> Intel; delivered Wednesday/Thursday keynote intros. [REVIEW]
+> Intel; delivered Wednesday/Thursday keynote intros. (Deferred Review)
 
 
 ## Top observations

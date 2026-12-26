@@ -11,15 +11,17 @@ sector: "Government / Regulatory"
 status: "active"
 successor: ""
 years_active: "1970-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # U.S. Environmental Protection Agency
 
 > Cited as authority on heavy-metal content of electronic waste (70% of heavy metals in US garbage dumps from electronics).
+>
+> [merged from us-epa] EPA guidelines cited as compliance standard for ARS recycling certification
 
 
 ## Top observations

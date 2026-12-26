@@ -13,7 +13,7 @@ lifecycle_at_study: "discontinued"
 lifecycle_current: "Explorer desktop product discontinued following Merant restructuring; capabilities partially absorbed into successor BI tooling."
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 0.43
+prescience_mean: null
 prescience_obs_count: 7
 ---
 

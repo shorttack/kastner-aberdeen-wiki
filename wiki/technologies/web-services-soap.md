@@ -11,9 +11,9 @@ vendor: "W3C/OASIS"
 era: "1999-2010"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-mostly-replaced-by-REST"
-occurrence_count: 2
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 4.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

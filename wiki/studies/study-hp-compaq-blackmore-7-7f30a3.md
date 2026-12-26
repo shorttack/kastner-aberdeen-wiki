@@ -34,11 +34,11 @@ _Published 2001, author **Peter S. Kastner (Aberdeen Group, Chief Research Offic
 
 ## Top observations
 
-- Kastner and Blackmore met in May 2001 in Cambridge at the Compaq analyst's day; discussed effectively communicating with Compaq's large and small customers.
-- Blackmore's new responsibility is the infrastructure division of the combined Compaq and HP.
-- Letter written 'given the events of this week' — walking fine line between supporting business continuity and being sensitive to grief/loss of innocence post-9/11.
-- Aberdeen completed seven position papers on the proposed HP-Compaq merger since announcement; to be published on website next week.
-- Aberdeen's seven papers claim to represent a comprehensive review of the major integration challenge points and business opportunities for the two companies.
-- 'Now more than ever, the field organization needs a clear message, with room for iterative updates, in order to effectively serve customers and prospects' — during pre-merger and post-merger stages.
-- Aberdeen proposes project work in position-paper foundation and field-sales education program areas.
-- Kastner to follow up with Kay Hart in the near future to explore how to proceed.
+- [OBS-001] Kastner and Blackmore met in May 2001 in Cambridge at the Compaq analyst's day; discussed effectively communicating with Compaq's large and small customers.
+- [OBS-002] Blackmore's new responsibility is the infrastructure division of the combined Compaq and HP.
+- [OBS-003] Letter written 'given the events of this week' — walking fine line between supporting business continuity and being sensitive to grief/loss of innocence post-9/11.
+- [OBS-004] Aberdeen completed seven position papers on the proposed HP-Compaq merger since announcement; to be published on website next week.
+- [OBS-005] Aberdeen's seven papers claim to represent a comprehensive review of the major integration challenge points and business opportunities for the two companies.
+- [OBS-006] 'Now more than ever, the field organization needs a clear message, with room for iterative updates, in order to effectively serve customers and prospects' — during pre-merger and post-merger stages.
+- [OBS-007] Aberdeen proposes project work in position-paper foundation and field-sales education program areas.
+- [OBS-008] Kastner to follow up with Kay Hart in the near future to explore how to proceed.

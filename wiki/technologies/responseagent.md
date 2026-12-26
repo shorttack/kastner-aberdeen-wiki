@@ -13,7 +13,7 @@ lifecycle_at_study: "growth"
 lifecycle_current: "obsolete"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.25
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -27,4 +27,4 @@ prescience_obs_count: 4
 - acquired_peoplesoft_225m `[ps=5]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]
 - strong_acquisition_target `[ps=4]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]
 - 5m_estimated_50_sites `[ps=0]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]
-- peoplesoft_oracle_sap_baan_computer_associates `[ps=0]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]
+- peoplesoft_oracle_ssa_sap_computer_associates_american_software `[ps=0]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]

@@ -11,7 +11,7 @@ sector: "Publishing / Trade Media"
 status: "unknown"
 successor: "United Business Media / Informa"
 years_active: "1971-2008"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,9 @@ prescience_obs_count: 0
 
 # CMP Media
 
-> Survey partner. [REVIEW]
+> Survey partner. (Deferred Review)
+>
+> [merged from cmp-media-llc] Publisher of InternetWeek.com; copyright holder of the article
 
 
 ## Top observations

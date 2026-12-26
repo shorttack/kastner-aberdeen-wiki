@@ -11,7 +11,7 @@ sector: "it-professional-services"
 status: "acquired"
 successor: "Caritor -> CGI Group (2010)"
 years_active: "1965-2010"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Keane, Inc.
 
-> Deloitte Consulting   - eLoyalty   - Ernst & Young, LLP   - Keane, Inc.   - KPMG Consulting   - Logica plc   - Mastech Corporation
+> Deloitte Consulting - eLoyalty - Ernst & Young, LLP - Keane, Inc. - KPMG Consulting - Logica plc - Mastech Corporation
 
 
 ## Top observations

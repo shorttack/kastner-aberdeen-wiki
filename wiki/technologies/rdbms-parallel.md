@@ -11,10 +11,10 @@ vendor: " Sybase)"
 era: "database software"
 lifecycle_at_study: "multiple"
 lifecycle_current: "mid-1990s"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 1
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Parallel RDBMS (Oracle
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- VLDB support and parallel loading/indexing `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]

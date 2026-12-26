@@ -3,7 +3,7 @@ title: "IBM Project eLiza (autonomic computing)"
 slug: "ibm-eliza"
 page_type: "technology"
 tags: ["type/technology", "category/application", "era/1964-1966"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "ibm-eliza"
 category: "application"
@@ -13,18 +13,13 @@ lifecycle_at_study: "experimental"
 lifecycle_current: "legacy-end-of-life"
 occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 3.31
+prescience_mean: 3.74
 prescience_obs_count: 26
 ---
 
 # IBM Project eLiza (autonomic computing)
 
 > Self-managing, self-healing architecture initiative; products-not-just-concept; heterogeneous management across IBM and non-IBM environments; precursor to autonomic computing branding.
-
-
-## Summary
-
-
 
 
 ## Top observations

@@ -11,7 +11,7 @@ sector: "computer-systems"
 status: "deceased"
 successor: "not-applicable"
 years_active: "1940-2024"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

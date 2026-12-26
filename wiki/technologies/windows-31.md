@@ -11,9 +11,9 @@ vendor: "Microsoft"
 era: "1992-1995"
 lifecycle_at_study: "current"
 lifecycle_current: "end-of-life"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

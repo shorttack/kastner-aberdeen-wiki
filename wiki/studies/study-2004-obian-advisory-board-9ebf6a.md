@@ -34,8 +34,8 @@ _Published 2004, author **Obian Group corporate**, type **employer-record**._
 
 ## Top observations
 
-- Advisor / Advisory Board member (pre-employment)
-- Senior VP of Research, Aberdeen Group
-- 8 members
-- SOX Section 404 IT Controls Compliance
-- 'Why a Management Framework is a requirement for SOX 404 IT Assessment' (Obian Viewpoint 03Aug04)
+- [OBS-001] Advisor / Advisory Board member (pre-employment)
+- [OBS-002] Senior VP of Research, Aberdeen Group
+- [OBS-003] 8 members
+- [OBS-004] SOX Section 404 IT Controls Compliance
+- [OBS-005] 'Why a Management Framework is a requirement for SOX 404 IT Assessment' (Obian Viewpoint 03Aug04)

@@ -11,9 +11,9 @@ sector: "enterprise data warehousing"
 status: "active"
 successor: "Spun off from NCR 2007"
 years_active: "1979-present"
-occurrence_count: 4
+occurrence_count: 7
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -24,7 +24,11 @@ prescience_obs_count: 2
 
 ## Summary
 
+Teradata Corporation is an active enterprise data warehousing company that has operated from 1979 to the present. In 2007, the organization was spun off from NCR to become an independent entity, a move described as consistent with the continued growth trajectory identified by Kastner ([[study-on-computers-tips-good-news-for-ncr-dell-1943c5|OBS-008]]).
 
+Regarding system economics in 1991, a typical Teradata system required an initial investment of $1 million to $1.2 million ([[study-1991-encore-and-metadata-47f414|OBS-020]]). This cost structure also included $0.5 million for upgrades over an 18-month period ([[study-1991-encore-and-metadata-47f414|OBS-020]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

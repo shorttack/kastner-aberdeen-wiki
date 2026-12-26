@@ -11,15 +11,15 @@ sector: "financial markets"
 status: "active"
 successor: "Nasdaq Inc."
 years_active: "1971-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # The Nasdaq Stock Market
 
-> ## **Company Facts**   Valicert is a publicly held company (Nasdaq: VLCT) headquartered in Mountain View, CA.  The company rep
+> ## **Company Facts** Valicert is a publicly held company (Nasdaq: VLCT) headquartered in Mountain View, CA. The company rep
 
 
 ## Top observations

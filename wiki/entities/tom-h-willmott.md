@@ -11,9 +11,9 @@ sector: "technology research and advisory"
 status: "unknown"
 successor: ""
 years_active: "1980s-2000s"
-occurrence_count: 3
+occurrence_count: 8
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -24,7 +24,13 @@ prescience_obs_count: 5
 
 ## Summary
 
+Tom H. Willmott joined the Aberdeen Group from IDC, where he assumed responsibility for networking and any remaining areas not covered by the other three founding partners ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-005]]). This coverage domain was defined as networking and everything that did not fit into the other three specific buckets ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-018]]).
 
+In 1990, Willmott was cited for his work on UNIX myths and business realities ([[study-aberdeen-open-online-transaction-process-ea272f|OBS-011]]). The following year, in August 1991, he authored a paper on microprocessor multiprocessing titled "Evaluating Options in Microprocessor Multiprocessing" ([[study-aberdeen-open-online-transaction-process-ea272f|OBS-005]]).
+
+By 2001, Willmott was involved in streaming-media vignettes, either as a participant alongside practice directors or in a similar capacity ([[study-aberdeen-workshop-qualifying-questions-and-success-stories-2001-b6a001|OBS-016]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

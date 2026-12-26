@@ -11,9 +11,9 @@ vendor: "industry-trend"
 era: "1990s"
 lifecycle_at_study: "rising"
 lifecycle_current: "evolved-into-cloud-migration"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 0.86
+prescience_mean: null
 prescience_obs_count: 7
 ---
 

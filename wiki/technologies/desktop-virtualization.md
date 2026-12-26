@@ -13,7 +13,7 @@ lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Desktop virtualization is active. Known answer applied.', 'source': 'known'}"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 0.89
+prescience_mean: 3.4
 prescience_obs_count: 19
 ---
 

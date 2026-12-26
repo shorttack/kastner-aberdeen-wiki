@@ -11,7 +11,7 @@ sector: "sales-force-automation"
 status: "acquired"
 successor: "Acquired by Clarify in early 1996"
 years_active: "1990s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

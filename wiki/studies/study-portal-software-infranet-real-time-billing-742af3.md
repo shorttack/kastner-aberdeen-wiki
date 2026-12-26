@@ -40,16 +40,16 @@ _Published 1999, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- Portal Software founded in 1985, based in Cupertino, California
-- Internet is a 'truly dog-eat-dog competitive world' — survival requires real-time customer-engagement infrastructure
-- Traditional 30-45-day billing cycles don't work anymore for Internet services
-- Portal Infranet is the first product architected from the ground up with today's service-oriented Internet in mind
-- Companies are undergoing 'second surgery' — rebuilding billing systems after their first-generation Internet sites failed
-- Juno: 6 million free-email accounts using Portal for monetization and real-time billing
-- Real-time billing enables in-game ammunition upsell mid-game
-- Real-time billing enables video-conference bandwidth metering and per-minute charging
-- Real-time billing enables fraud cutoff the moment a customer exceeds a threshold
-- Real-time service-usage billing will become standard infrastructure for Internet services
-- [DEFERRED]
-- Portal is positioned as the architectural leader; other vendors will retrofit legacy billing
-- [DEFERRED]
+- [OBS-001] Portal Software founded in 1985, based in Cupertino, California
+- [OBS-002] Internet is a 'truly dog-eat-dog competitive world' — survival requires real-time customer-engagement infrastructure
+- [OBS-003] Traditional 30-45-day billing cycles don't work anymore for Internet services
+- [OBS-004] Portal Infranet is the first product architected from the ground up with today's service-oriented Internet in mind
+- [OBS-005] Companies are undergoing 'second surgery' — rebuilding billing systems after their first-generation Internet sites failed
+- [OBS-006] Juno: 6 million free-email accounts using Portal for monetization and real-time billing
+- [OBS-007] Real-time billing enables in-game ammunition upsell mid-game
+- [OBS-008] Real-time billing enables video-conference bandwidth metering and per-minute charging
+- [OBS-009] Real-time billing enables fraud cutoff the moment a customer exceeds a threshold
+- [OBS-010] Real-time service-usage billing will become standard infrastructure for Internet services
+- [OBS-011] [DEFERRED]
+- [OBS-012] Portal is positioned as the architectural leader; other vendors will retrofit legacy billing
+- [OBS-013] [DEFERRED]

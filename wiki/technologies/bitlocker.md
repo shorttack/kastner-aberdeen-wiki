@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "2006-present"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'BitLocker is active. Known answer applied.', 'source': 'known'}"
-occurrence_count: 2
+occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 4
+prescience_mean: null
+prescience_obs_count: 2
 ---
 
 # Microsoft BitLocker (Full Disk Encryption)
@@ -26,5 +26,3 @@ prescience_obs_count: 4
 
 - mainstream-business `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - default-enabled `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
-- High likelihood `[ps=0]` — [[study-intel-2010-vpro-daily-globe-42697e]]
-- [UNVERIFIED] `[ps=0]` — [[study-intel-2010-vpro-daily-globe-42697e]]

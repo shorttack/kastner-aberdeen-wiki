@@ -11,15 +11,19 @@ sector: "Network Security"
 status: "active"
 successor: ""
 years_active: "1993-present"
-occurrence_count: 1
+occurrence_count: 5
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Check Point Software Technologies Ltd.
 
 > Leading firewall and VPN vendor; supplier abstract included.
+>
+> [merged from check-point] Leading firewall/network security vendor; acquired Zone Labs Dec 2003; still top 10 security vendor as of 2026
+>
+> [merged from checkpoint-software] Tivoli Partner Exchange member for firewall integration; remains major security vendor
 
 
 ## Top observations

@@ -13,7 +13,7 @@ lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Wireless access points (WAPs) are active and growing infrastructure. Wi-Fi 6/6E/7 access points are current generation. The rogue AP security concern context is evergreen. Market growing significantly with 802,500 indoor small cell nodes in use in the US as of 2024.', 'source': 'https://wia.org/wireless-infrastructure-by-the-numbers-2024/'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

@@ -11,9 +11,9 @@ sector: "networking-hardware"
 status: "acquired"
 successor: "Cabletron Systems"
 years_active: "1985-1996"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 1.33
+prescience_mean: 3.2
 prescience_obs_count: 12
 ---
 

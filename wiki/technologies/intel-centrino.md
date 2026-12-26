@@ -3,7 +3,7 @@ title: "Intel Centrino Mobile Technology"
 slug: "intel-centrino"
 page_type: "technology"
 tags: ["type/technology", "category/mobile-platform", "era/2003-2010"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "intel-centrino"
 category: "mobile-platform"
@@ -11,20 +11,15 @@ vendor: "Intel Corporation"
 era: "2003-2010"
 lifecycle_at_study: "current-generation"
 lifecycle_current: "obsolete-rebranded"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 2.21
+prescience_mean: 4.43
 prescience_obs_count: 14
 ---
 
 # Intel Centrino Mobile Technology
 
 > Wireless laptop platform featuring long battery life; about one-third of corporate PC purchases in 2003 were laptops; brand evolved and eventually retired
-
-
-## Summary
-
-
 
 
 ## Top observations

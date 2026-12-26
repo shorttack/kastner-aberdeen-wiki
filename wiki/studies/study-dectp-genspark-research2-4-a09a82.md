@@ -34,28 +34,28 @@ _Published 2024, author **Genspark AI**, type **ai-response**._
 
 ## Top observations
 
-- $11.5 billion
-- ~5%
-- 10-15%
-- 5 TPS (VAX 3600) to 20 TPS (VAX 8820)
-- 6 TPS (MicroVAX 3600) to 53 TPS (dual VAX 8810s)
-- Five-fold performance increase over previous version; up to 50GB data support
-- Up to 9 million transactions per day
-- 143.4 tpsA-Local at $29.3K per tps
-- 41.4 tpsA-Local at $24.1K per tps
-- -$2.8 billion
-- Ghost-wrote 'The Future of OLTP'; completed late 1987; published early 1988
-- John R. Logan, Charles T. Casale (both former Prime), Thomas W. Willmott (formerly IDC)
-- Chairman, DECtp launch committee; responsible for market positioning, product portfolio, competitive messaging
-- Distributed architecture vs IBM centralized; lower-cost VAX vs mainframe; open standards vs proprietary
-- 5% TP market share; engineering-centric culture; lack of enterprise SW partnerships; minimal TP experience
-- Growing demand for distributed TP; shift from centralized mainframes; open standards (X/Open, POSIX); VAX installed base
-- Fault-tolerant NonStop systems; specialized TP; strong financial services relationships; NonStop SQL
-- Dominant with CICS; centralized mainframe; massive installed base; mature TP software ecosystem
-- Only 3 vendors (DEC, HP, IBM) submitted official TPC-A results by 1991
-- Stratus (fault-tolerant TP) → Yankee Group (OLTP study) → DEC (DECtp launch) → Aberdeen Group (independent analysis)
-- Late 1988 after DECtp products launched; co-founded Aberdeen Group
-- Entry as market shifted to client-server; engineering culture misalignment; complex product suite; insufficient field expertise
-- Senior Manager DECtp Software Engineering; authored Digital Technical Journal TP foreword
-- DECdta (Distributed Transaction Processing Architecture)
-- Auditor of TPC-A and TPC-B benchmarks; provided technical credibility and competitive intelligence
+- [OBS-001] $11.5 billion
+- [OBS-002] ~5%
+- [OBS-003] 10-15%
+- [OBS-004] 5 TPS (VAX 3600) to 20 TPS (VAX 8820)
+- [OBS-005] 6 TPS (MicroVAX 3600) to 53 TPS (dual VAX 8810s)
+- [OBS-006] Five-fold performance increase over previous version; up to 50GB data support
+- [OBS-007] Up to 9 million transactions per day
+- [OBS-008] 143.4 tpsA-Local at $29.3K per tps
+- [OBS-009] 41.4 tpsA-Local at $24.1K per tps
+- [OBS-010] -$2.8 billion
+- [OBS-011] Ghost-wrote 'The Future of OLTP'; completed late 1987; published early 1988
+- [OBS-012] John R. Logan, Charles T. Casale (both former Prime), Thomas W. Willmott (formerly IDC)
+- [OBS-013] Chairman, DECtp launch committee; responsible for market positioning, product portfolio, competitive messaging
+- [OBS-014] Distributed architecture vs IBM centralized; lower-cost VAX vs mainframe; open standards vs proprietary
+- [OBS-015] 5% TP market share; engineering-centric culture; lack of enterprise SW partnerships; minimal TP experience
+- [OBS-016] Growing demand for distributed TP; shift from centralized mainframes; open standards (X/Open, POSIX); VAX installed base
+- [OBS-017] Fault-tolerant NonStop systems; specialized TP; strong financial services relationships; NonStop SQL
+- [OBS-018] Dominant with CICS; centralized mainframe; massive installed base; mature TP software ecosystem
+- [OBS-019] Only 3 vendors (DEC, HP, IBM) submitted official TPC-A results by 1991
+- [OBS-020] Stratus (fault-tolerant TP) → Yankee Group (OLTP study) → DEC (DECtp launch) → Aberdeen Group (independent analysis)
+- [OBS-021] Late 1988 after DECtp products launched; co-founded Aberdeen Group
+- [OBS-022] Entry as market shifted to client-server; engineering culture misalignment; complex product suite; insufficient field expertise
+- [OBS-023] Senior Manager DECtp Software Engineering; authored Digital Technical Journal TP foreword
+- [OBS-024] DECdta (Distributed Transaction Processing Architecture)
+- [OBS-025] Auditor of TPC-A and TPC-B benchmarks; provided technical credibility and competitive intelligence

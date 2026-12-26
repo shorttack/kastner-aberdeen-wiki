@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 3.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2006, author **Beth Enslow / Aberdeen Group**, type **benchmark**._
 
 ## Top observations
 
-- This companion Best Practices report will look in-depth at the success strategies and supporting technologies of best-in-class retailers, using a case study format. `[ps=3]`
-- This study analyzes Best Practices in Retail Transportation using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This companion Best Practices report will look in-depth at the success strategies and supporting technologies of best-in-class retailers, using a case study format. `[ps=3]`
+- [OBS-002] This study analyzes Best Practices in Retail Transportation using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

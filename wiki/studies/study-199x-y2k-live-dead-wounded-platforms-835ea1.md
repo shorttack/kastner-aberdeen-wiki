@@ -16,11 +16,11 @@ source_file: "MSTY2K-1.pptx"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 3.0
-prescience_mean: 0.23
+prescience_mean: null
 prescience_obs_count: 22
 ---
 
@@ -34,25 +34,25 @@ _Published 1998, author **Peter S. Kastner (Aberdeen Group)**, type **topic-anal
 
 ## Top observations
 
-- attractive: bank loan customers; insurance agencies; reinsurers; wholesalers `[ps=3]`
-- unattractive: state and local government; life-and-death applications; manufacturing shop floor `[ps=2]`
-- living `[ps=0]`
-- living `[ps=0]`
-- living `[ps=0]`
-- living `[ps=0]`
-- living `[ps=0]`
-- living `[ps=0]`
-- dead `[ps=0]`
-- dead `[ps=0]`
-- dead `[ps=0]`
-- dead `[ps=0]`
-- dead `[ps=0]`
-- dead `[ps=0]`
-- wounded `[ps=0]`
-- wounded `[ps=0]`
-- wounded `[ps=0]`
-- wounded `[ps=0]`
-- wounded `[ps=0]`
-- wounded `[ps=0]`
-- wounded `[ps=0]`
-- wounded `[ps=0]`
+- [OBS-021] attractive: bank loan customers; insurance agencies; reinsurers; wholesalers `[ps=3]`
+- [OBS-022] unattractive: state and local government; life-and-death applications; manufacturing shop floor `[ps=2]`
+- [OBS-001] living `[ps=0]`
+- [OBS-002] living `[ps=0]`
+- [OBS-003] living `[ps=0]`
+- [OBS-004] living `[ps=0]`
+- [OBS-005] living `[ps=0]`
+- [OBS-006] living `[ps=0]`
+- [OBS-007] dead `[ps=0]`
+- [OBS-008] dead `[ps=0]`
+- [OBS-009] dead `[ps=0]`
+- [OBS-010] dead `[ps=0]`
+- [OBS-011] dead `[ps=0]`
+- [OBS-012] dead `[ps=0]`
+- [OBS-013] wounded `[ps=0]`
+- [OBS-014] wounded `[ps=0]`
+- [OBS-015] wounded `[ps=0]`
+- [OBS-016] wounded `[ps=0]`
+- [OBS-017] wounded `[ps=0]`
+- [OBS-018] wounded `[ps=0]`
+- [OBS-019] wounded `[ps=0]`
+- [OBS-020] wounded `[ps=0]`

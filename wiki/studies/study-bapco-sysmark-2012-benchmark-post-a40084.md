@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.07
+prescience_mean: null
 prescience_obs_count: 14
 ---
 
@@ -38,19 +38,32 @@ prescience_obs_count: 14
 _Published 2011, author **Peter S. Kastner**, type **white-paper**._
 
 
+## Summary
+
+The study examines the controversy surrounding AMD’s June 2011 withdrawal from the BAPco consortium, a move characterized by significant conflict [OBS-001]. It defends the SYSmark 2012 benchmark against AMD’s criticism, which stemmed from AMD’s philosophy that only benchmarks based on real-world computing models and software applications are valid [OBS-012]. The author argues that the benchmark is not forward-looking but rather built on 2010 application versions, making the "2012" label a misnomer [OBS-013].
+
+The analysis details the benchmark’s structure, which comprises six specific scenarios: Office Productivity, Media Creation, Web Development, Data/Financial Analysis, 3D Modeling, and System Management [OBS-009]. These scenarios are the result of a 26-phase development process and 20 years of collaborative modeling [OBS-010]. To ensure authenticity, BAPco licenses actual application source code from programs such as Office, AutoCAD, Acrobat, and Internet Explorer, assembling them into fragments for testing [OBS-011].
+
+Key findings include comparative performance scores against a reference platform of 100, based on the Intel Core i3-540 Clarkdale [OBS-008]. The AMD A8-3850 Llano APU scored 91, while the Intel Sandy Bridge Pentium 840 scored 98 [OBS-002] [OBS-003]. Higher-end Intel processors performed significantly better, with the Core i3-2120 scoring 127 and the Core i5-2500 achieving 166 [OBS-004] [OBS-005]. For context, an older AMD Phenom II 1100T with discrete ATI 4290 graphics scored 122, and an Intel Pentium G620T scored 79 [OBS-006] [OBS-007].
+
+The study highlights specific performance dynamics in 3D modeling, noting that the integrated graphics of the Intel Core i5-2500 barely lost to the discrete ATI 4920 graphics card in that specific category [OBS-014]. Despite this narrow loss in 3D performance, the Intel Core i5-2500 won the overall benchmark by 44 points compared to the AMD configuration with discrete graphics [OBS-014].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- AMD dropped out of BAPco non-profit in June 2011 'with much sturm und drang' `[ps=5]`
-- AMD endorses only benchmarks 'based on real-world computing models and software applications' `[ps=4]`
-- Office Productivity, Media Creation, Web Development, Data/Financial Analysis, 3D Modeling, System Management `[ps=3]`
-- 'SYSmark 2012' is built on 2010 application versions — backward-looking, not forward-looking `[ps=3]`
-- AMD A8-3850 Llano: 91 overall `[ps=0]`
-- Intel Sandy Bridge Pentium 840: 98 `[ps=0]`
-- Intel Core i3-2120: 127 `[ps=0]`
-- Intel Core i5-2500: 166 `[ps=0]`
-- AMD Phenom II 1100T (6-core + ATI 4290): 122 `[ps=0]`
-- Intel Pentium G620T: 79 `[ps=0]`
-- SYSmark 2012 reference = 100 (Core i3-540 Clarkdale) `[ps=0]`
-- 20 years of collaborative modeling; 26-phase development process `[ps=0]`
-- BAPco licenses actual application source code (Office, AutoCAD, Acrobat, IE) and assembles into fragments `[ps=0]`
-- i5-2500 integrated graphics barely loses to ATI 4920 discrete in 3D; wins overall by 44 points `[ps=0]`
+- [OBS-001] AMD dropped out of BAPco non-profit in June 2011 'with much sturm und drang' `[ps=5]`
+- [OBS-012] AMD endorses only benchmarks 'based on real-world computing models and software applications' `[ps=4]`
+- [OBS-009] Office Productivity, Media Creation, Web Development, Data/Financial Analysis, 3D Modeling, System Management `[ps=3]`
+- [OBS-013] 'SYSmark 2012' is built on 2010 application versions — backward-looking, not forward-looking `[ps=3]`
+- [OBS-002] AMD A8-3850 Llano: 91 overall `[ps=0]`
+- [OBS-003] Intel Sandy Bridge Pentium 840: 98 `[ps=0]`
+- [OBS-004] Intel Core i3-2120: 127 `[ps=0]`
+- [OBS-005] Intel Core i5-2500: 166 `[ps=0]`
+- [OBS-006] AMD Phenom II 1100T (6-core + ATI 4290): 122 `[ps=0]`
+- [OBS-007] Intel Pentium G620T: 79 `[ps=0]`
+- [OBS-008] SYSmark 2012 reference = 100 (Core i3-540 Clarkdale) `[ps=0]`
+- [OBS-010] 20 years of collaborative modeling; 26-phase development process `[ps=0]`
+- [OBS-011] BAPco licenses actual application source code (Office, AutoCAD, Acrobat, IE) and assembles into fragments `[ps=0]`
+- [OBS-014] i5-2500 integrated graphics barely loses to ATI 4920 discrete in 3D; wins overall by 44 points `[ps=0]`

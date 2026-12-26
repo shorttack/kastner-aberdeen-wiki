@@ -2,26 +2,25 @@
 title: "IBM Tivoli (TME)"
 slug: "tech-s2-005"
 page_type: "technology"
-tags: ["type/technology", "category/Programming Language", "era/1994-present"]
+tags: ["type/technology", "category/systems-management", "era/1994-present"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "TECH-S2-005"
-category: "Programming Language"
-vendor: "Sun Microsystems"
+category: "systems-management"
+vendor: "IBM/Tivoli"
 era: "1994-present"
-lifecycle_at_study: "Growth"
-lifecycle_current: "Active (Oracle)"
+lifecycle_at_study: "growth"
+lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 2.0
-prescience_mean: 2.0
-prescience_obs_count: 1
+prescience_max: null
+prescience_mean: null
+prescience_obs_count: 0
 ---
 
 # IBM Tivoli (TME)
 
-> Central to NC concept. Java performance of StrongARM was a key NC selling point. Java remains active under Oracle ownership.
+> Systems management framework; Tivoli acquired by IBM 1996; rebranded IBM Tivoli; still active
 
 
 ## Top observations
 
-- Sufficient headroom for 5-year depreciation including video/Internet telephony `[ps=2]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]

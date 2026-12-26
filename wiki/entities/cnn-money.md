@@ -11,7 +11,7 @@ sector: "news-media"
 status: "renamed"
 successor: "CNN Business (2018)"
 years_active: "2001-2018"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

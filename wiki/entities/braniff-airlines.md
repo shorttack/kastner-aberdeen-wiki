@@ -11,7 +11,7 @@ sector: "aviation"
 status: "ceased"
 successor: "Ceased operations 1982; brand revived briefly 1984-1989, 1991-1992; trademark held by various successors"
 years_active: "1928-1982"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ sector: "B2B-ecommerce"
 status: "acquired"
 successor: "Mercator Software (1999)"
 years_active: "1983-1999"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

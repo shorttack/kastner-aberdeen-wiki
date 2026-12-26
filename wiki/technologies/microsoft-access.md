@@ -1,27 +1,26 @@
 ---
-title: "Sybase Navigation Server"
+title: "Microsoft Access"
 slug: "microsoft-access"
 page_type: "technology"
-tags: ["type/technology", "category/personal-database", "era/1992-present"]
+tags: ["type/technology", "category/personal-database", "era/unknown"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "microsoft-access"
 category: "personal-database"
 vendor: "Microsoft"
-era: "1992-present"
-lifecycle_at_study: "active-limited"
-lifecycle_current: "obsolete"
-occurrence_count: 1
-prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 1
+era: ""
+lifecycle_at_study: ""
+lifecycle_current: ""
+occurrence_count: 2
+prescience_max: null
+prescience_mean: null
+prescience_obs_count: 0
 ---
 
-# Sybase Navigation Server
+# Microsoft Access
 
-> Low-end personal database tool; cited as encouraging incorrect query results via joined intermediary tables
+> Record reset 2026-12-23: its fields had described a different technology.
 
 
 ## Top observations
 
-- Navigation Server platform-limited to NCR 3600; SP2 version imminent `[ps=0]` — [[study-cab199-1-2-0cb163]]

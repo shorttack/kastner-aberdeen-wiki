@@ -11,15 +11,17 @@ sector: "business-media"
 status: "acquired"
 successor: "Bloomberg Businessweek (2009)"
 years_active: "1929-present"
-occurrence_count: 1
+occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # BusinessWeek (McGraw-Hill)
 
 > Published May 2003 e-business/CRM special section cited by Pombriant; acquired by Bloomberg 2009
+>
+> [merged from business-week] Named in press tips: quotes analysts on a relatively rare basis. Reused from cache (business-week).
 
 
 ## Top observations

@@ -11,9 +11,9 @@ vendor: "Appeon (formerly Sybase/Powersoft)"
 era: "1990-present"
 lifecycle_at_study: "active-mature"
 lifecycle_current: "legacy-supported"
-occurrence_count: 9
+occurrence_count: 13
 prescience_max: 5.0
-prescience_mean: 2.75
+prescience_mean: 3.67
 prescience_obs_count: 8
 ---
 
@@ -24,7 +24,13 @@ prescience_obs_count: 8
 
 ## Summary
 
+PowerBuilder is identified as a leading Windows rapid application development (RAD) tool and GUI builder for PC development ([[study-1997-unify-vision-8fcfc3|OBS-020]]) ([[study-nti-5-development-toolsets-0e71c5|OBS-016]]). It is characterized as a high-end computer-aided software engineering (CASE) competitor that is strong in corporate information systems, though it lacks the depth of database integration found in Oracle’s offerings ([[study-1997-oracle-developer-2000-client-server-development-en-5f98ce|OBS-010]]). The tool supports application partitioning when used with S-Designor and integrates with C++, Sybase, and SQL stored procedures ([[study-1997-oracle-designer-2000-3201a7|OBS-012]]) ([[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better|OBS-021]]).
 
+The technology first appears in the archive in 1993, when Powersoft is noted as a leading Windows GUI builder ([[study-nti-5-development-toolsets-0e71c5|OBS-016]]). By 1996, Powersoft had been acquired by Sybase, and the company committed to using a repository from a recently acquired firm, although the delivery timeline for this repository and its use in next-generation technology remained unclear ([[study-aberdeen-1995-commercial-messaging|OBS-038]]) ([[study-aberdeen-1996-moving-effectively-next-gen-client-server|OBS-004]]). In 1997, PowerBuilder is described as a market leader in development tools ([[study-cab199-1-2-0cb163|OBS-034]]).
+
+Adoption is driven by its position as a leading RAD tool for Windows environments, particularly within corporate IS departments ([[study-1997-oracle-developer-2000-client-server-development-en-5f98ce|OBS-010]]) ([[study-1997-unify-vision-8fcfc3|OBS-020]]). However, its competitive position in 1997 is described as strong but at risk due to the transition to the internet ([[study-1997-unify-vision-8fcfc3|OBS-020]]). The vendor lineage involves Powersoft being acquired by Sybase in 1995, followed by Sybase’s acquisition by SAP in 2010, with the product continuing as Appeon PowerBuilder ([[study-aberdeen-1995-commercial-messaging|OBS-038]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

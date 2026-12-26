@@ -11,7 +11,7 @@ vendor: "Various (OSF/DCE standard)"
 era: ""
 lifecycle_at_study: "evolved"
 lifecycle_current: "RPC concept evolved into web services, gRPC, and REST APIs; DCE RPC itself largely obsolete in new development."
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

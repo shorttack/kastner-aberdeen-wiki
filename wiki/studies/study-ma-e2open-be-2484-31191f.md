@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 3.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2005, author **Beth Enslow / Aberdeen Group**, type **market-alert**.
 
 ## Top observations
 
-- Discrete manufacturers under $750 million in revenue should also consider alternative vendors, as E2open is currently targeting large hub companies for its solutions. `[ps=3]`
-- This study analyzes E2open Broadens Supply Chain Capabilities, Expands Discrete Manufacturing Industries Served using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] Discrete manufacturers under $750 million in revenue should also consider alternative vendors, as E2open is currently targeting large hub companies for its solutions. `[ps=3]`
+- [OBS-002] This study analyzes E2open Broadens Supply Chain Capabilities, Expands Discrete Manufacturing Industries Served using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

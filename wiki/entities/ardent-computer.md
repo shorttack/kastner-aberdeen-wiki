@@ -13,7 +13,7 @@ successor: "Merged with Stellar to form Stardent 1989; dissolved 1991"
 years_active: "1985-1989"
 occurrence_count: 1
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

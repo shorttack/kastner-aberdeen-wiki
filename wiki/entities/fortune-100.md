@@ -9,9 +9,9 @@ entity_id: "fortune-100"
 entity_type: "institution"
 sector: "Business Ranking"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1955-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Fortune 100
 
-> eted a feasibility study on innovative energy sources for a Fortune 100 company.  As a physics researcher at Pennsylvania State Uni
+> eted a feasibility study on innovative energy sources for a Fortune 100 company. As a physics researcher at Pennsylvania State Uni
 
 
 ## Top observations

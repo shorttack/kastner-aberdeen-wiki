@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.75
+prescience_mean: 3.14
 prescience_obs_count: 8
 ---
 
@@ -38,13 +38,26 @@ prescience_obs_count: 8
 _Published 2002, author **Carly Suppa**, type **news-article**._
 
 
+## Summary
+
+The study examined the emerging InfiniBand architecture as a next-generation data-center interconnect technology, drawing on the Aberdeen Group white paper titled 'InfiniBand Architecture: Planning the Next Generation Data Centre' published in 2002 [OBS-007]. At the time, the technology operated at speeds ranging from 2.5 Gbps to 10 Gbps, with expectations that it would evolve to reach up to 30 Gbps [OBS-001]. The initiative was supported by more than 150 companies worldwide through the InfiniBand Trade Association [OBS-002].
+
+Key findings highlighted the technical advantages of InfiniBand, which Kastner described as working at very high speeds with very low latency while serving as an efficient and transparent protocol [OBS-004]. The technology enabled parallel connections with low CPU use, facilitating huge I/O bandwidth and low-latency blade-to-blade messaging for clustering [OBS-004]. Industry participants viewed the technology highly; for instance, Dell Canada described InfiniBand as one of the most exciting technologies they had seen, noting its critical role in delivering more scalable systems with standardized interfaces [OBS-008].
+
+Kastner predicted that InfiniBand would replace TCP/IP as the high-speed, server-to-server interconnect technology in many instances [OBS-003]. The forecast identified ISPs, application service providers, and large web sites with multi-tiered architecture as the initial targets for this functionality [OBS-005].
+
+Regarding the outcome of these forecasts, the material states that InfiniBand did not broadly displace TCP/IP in enterprise server-to-server interconnects [OBS-006]. However, the technology was substantively validated in high-performance computing, where the majority of top-500 supercomputers utilized InfiniBand by the 2010s [OBS-006]. It also became the dominant fabric for GPU training in AI-training clusters from 2022 to 2026, following NVIDIA's acquisition of Mellanox in 2019 for $6.9 billion [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- 2.5 Gbps to 10 Gbps today; expected to reach up to 30 Gbps as it evolves `[ps=5]`
-- Mixed — did NOT broadly displace TCP/IP in enterprise server-to-server. Substantively validated in HPC (top-500 supercomputers majority-InfiniBand by 2010s) and AI-training clusters (NVIDIA acquired Mellanox 2019 for $6.9B; InfiniBand HDR/NDR the dominant fabric for GPU training 2022-2026). Enterprise storage adopted RoCE/iWARP-over-Ethernet as alternative. `[ps=5]`
-- 'InfiniBand works at very high speeds with very low latency and is a very efficient and transparent protocol.' Plus: parallel connections with low CPU use, enabling huge I/O bandwidth; low-latency blade-to-blade messaging for clustering. `[ps=4]`
-- 'InfiniBand Architecture: Planning the Next Generation Data Centre' — published 2002 `[ps=3]`
-- 'In many instances, [InfiniBand] will replace TCP/IP as the high-speed, server-to-server interconnect technology.' — Kastner `[ps=2]`
-- Kerr: InfiniBand one of the most exciting technologies Dell has seen; absolutely critical in enabling Dell to deliver more scalable systems with standardized interfaces `[ps=2]`
-- ISPs, application service providers, and large web sites with multi-tiered architecture will be initial targets for InfiniBand's functionality `[ps=1]`
-- More than 150 companies worldwide `[ps=0]`
+- [OBS-001] 2.5 Gbps to 10 Gbps today; expected to reach up to 30 Gbps as it evolves `[ps=5]`
+- [OBS-006] Mixed — did NOT broadly displace TCP/IP in enterprise server-to-server. Substantively validated in HPC (top-500 supercomputers majority-InfiniBand by 2010s) and AI-training clusters (NVIDIA acquired Mellanox 2019 for $6.9B; InfiniBand HDR/NDR the dominant fabric for GPU training 2022-2026). Enterprise storage adopted RoCE/iWARP-over-Ethernet as alternative. `[ps=5]`
+- [OBS-004] 'InfiniBand works at very high speeds with very low latency and is a very efficient and transparent protocol.' Plus: parallel connections with low CPU use, enabling huge I/O bandwidth; low-latency blade-to-blade messaging for clustering. `[ps=4]`
+- [OBS-007] 'InfiniBand Architecture: Planning the Next Generation Data Centre' — published 2002 `[ps=3]`
+- [OBS-003] 'In many instances, [InfiniBand] will replace TCP/IP as the high-speed, server-to-server interconnect technology.' — Kastner `[ps=2]`
+- [OBS-008] Kerr: InfiniBand one of the most exciting technologies Dell has seen; absolutely critical in enabling Dell to deliver more scalable systems with standardized interfaces `[ps=2]`
+- [OBS-005] ISPs, application service providers, and large web sites with multi-tiered architecture will be initial targets for InfiniBand's functionality `[ps=1]`
+- [OBS-002] More than 150 companies worldwide `[ps=0]`

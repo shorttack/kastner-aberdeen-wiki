@@ -11,15 +11,17 @@ vendor: "Parallel Computers Co."
 era: "1985-1990s"
 lifecycle_at_study: "early-commercial"
 lifecycle_current: "subsumed-into-HA-clusters"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Unix-Based Fault-Tolerant Systems
 
 > Targeted at telecom and niche markets like law enforcement
+>
+> [merged from unix-fault-tolerant] Parallel Computers, Tolerant Systems approach
 
 
 ## Top observations

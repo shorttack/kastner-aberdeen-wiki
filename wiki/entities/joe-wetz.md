@@ -13,13 +13,13 @@ successor: ""
 years_active: ""
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Joe Wetz
 
-> Project manager and principal at K-Lag Technology [REVIEW]
+> Project manager and principal at K-Lag Technology (Deferred Review)
 
 
 ## Top observations

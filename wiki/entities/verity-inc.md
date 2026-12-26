@@ -11,7 +11,7 @@ sector: "search-software"
 status: "acquired"
 successor: "Autonomy (2005)"
 years_active: "1988-2005"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,10 @@ prescience_obs_count: 0
 # Verity Inc
 
 > DataBlade partner referenced for text retrieval DataBlade.
+>
+> [merged from ENT-VER-001] Partner providing text retrieval DataBlade module for Informix Universal Server.
+>
+> [merged from ENT-VERITY] Verity text search referenced as DataBlade partner; acquired by Autonomy in 2005.
 
 
 ## Top observations

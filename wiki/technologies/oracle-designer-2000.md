@@ -11,15 +11,17 @@ vendor: "Oracle Corporation"
 era: "1994-2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.23
-prescience_obs_count: 13
+prescience_mean: 3.2
+prescience_obs_count: 14
 ---
 
 # Oracle Designer 2000
 
 > Oracle CASE/modeling tool; Aberdeen rated weakest of the three in business process modeling; succeeded by Oracle Developer Suite
+>
+> [merged from oracle-designer2000] CASE/data modeling tool; 13 observations in archive; succeeded by Oracle Designer 10g
 
 
 ## Top observations
@@ -32,6 +34,7 @@ prescience_obs_count: 13
 - VPE/GUI support, business modeling, application partitioning, integrated repository, BPR capabilities `[ps=3]` — [[study-1997-oracle-designer-2000-3201a7]]
 - Integration with data dictionaries, forward generation, reverse engineering, application-management information flow `[ps=3]` — [[study-1997-oracle-designer-2000-3201a7]]
 - Aberdeen recommends IS place Designer/2000 on short lists for both traditional CASE and Internet application development `[ps=3]` — [[study-1997-oracle-designer-2000-3201a7]]
+- Oracle Designer/2000 was the leading CASE/modeling tool for Oracle-centric enterprise data architecture `[ps=3]` — [[study-2026-kastner-oracle-longitudinal]]
 - Designer/2000 + Developer/2000 + Web Cartridge will be the winning long-term Internet development toolset `[ps=1]` — [[study-1997-oracle-designer-2000-3201a7]]
 - Designer/2000 bundled with 60% of Oracle Developer/2000 sales `[ps=0]` — [[study-1997-oracle-designer-2000-3201a7]]
 - Designer/2000 comprises: Process Modeller, Systems Modeller, Systems Designer, Systems Generators, Model Management `[ps=0]` — [[study-1997-oracle-designer-2000-3201a7]]

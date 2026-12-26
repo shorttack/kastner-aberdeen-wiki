@@ -11,7 +11,7 @@ vendor: "Stratus Computer"
 era: "1982-1990s"
 lifecycle_at_study: "newly-launched-1982"
 lifecycle_current: "obsolete"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,15 +11,17 @@ vendor: "industry"
 era: "1995-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Legacy Application Modernization
 
 > Enterprise practice of extending vs replacing legacy systems
+>
+> [merged from legacy-application-modernization] Extending/surrounding legacy apps with SOA middleware; automated technology to extract logic and data for migration
 
 
 ## Top observations

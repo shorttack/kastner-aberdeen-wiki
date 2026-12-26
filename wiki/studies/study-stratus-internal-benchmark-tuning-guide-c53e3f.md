@@ -16,11 +16,11 @@ source_file: "Stratus-1985-benchmark-tuning-guide-4.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 0.8
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -38,10 +38,21 @@ prescience_obs_count: 5
 _Published 1985, author **Stratus Computer (internal engineering documentation)**, type **internal-engineering-document**._
 
 
+## Summary
+
+The 1985 internal benchmark tuning guide from Stratus Computer examined the performance of its TP-1 transaction-processing benchmark across three production systems: the XA600, XA400, and FT200 [Abstract]. The study served as a technical complement to the later 1986 Stratus ET1 corpus, documenting TP-1 as the internal standard before ET1 became the industry norm [Abstract]. The benchmark itself was defined as a PL/1 and COBOL requester/server simulation that included parameterized indexed reads, indexed rewrites, and sequential log writes, while excluding screen I/O and communications [OBS-004].
+
+The guide detailed specific performance metrics for each system configuration. The XA600 achieved 5.0 transactions per second with an average response time of 2.1 seconds and a 90th-percentile response of 3.3 seconds, operating at 80% CPU and 40% disk utilization [OBS-001]. The XA400 recorded 3.4 transactions per second, with an average response of 1.8 seconds and a 90th-percentile of 2.7 seconds, at 80% CPU and 25% disk utilization [OBS-002]. The FT200 performed at 1.7 transactions per second, with an average response of 2.1 seconds and a 90th-percentile of 3.5 seconds, running at 85% CPU and 18% disk utilization [OBS-003].
+
+Key tuning observations indicated that task metering had no measurable effect on performance [OBS-005]. However, the study found that cache utilization significantly impacts performance and that deploying multiple server copies greatly improves results [OBS-005]. The benchmark profile consisted of five indexed reads, two indexed rewrites, and one sequential log write per transaction, alongside a 5,000-cycle requester CPU loop and a 200-cycle server loop [OBS-004]. Additionally, the simulation included a 30-second sleep period with a +/-5 second deviation [OBS-004].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Task metering had no measurable effect; cache utilization significantly impacts performance; multiple server copies greatly improve performance `[ps=4]`
-- 5.0 tps; 2.1 sec avg / 3.3 sec 90th-percentile response; 80% CPU / 40% disk `[ps=0]`
-- 3.4 tps; 1.8 sec avg / 2.7 sec 90th-percentile; 80% CPU / 25% disk `[ps=0]`
-- 1.7 tps; 2.1 sec avg / 3.5 sec 90th-percentile; 85% CPU / 18% disk `[ps=0]`
-- 5 indexed reads + 2 indexed rewrites + 1 sequential log write per tx; 5000-cycle requester loop, 200-cycle server loop; 30s sleep +/- 5s; no screen I/O, no comms `[ps=0]`
+- [OBS-005] Task metering had no measurable effect; cache utilization significantly impacts performance; multiple server copies greatly improve performance `[ps=4]`
+- [OBS-001] 5.0 tps; 2.1 sec avg / 3.3 sec 90th-percentile response; 80% CPU / 40% disk `[ps=0]`
+- [OBS-002] 3.4 tps; 1.8 sec avg / 2.7 sec 90th-percentile; 80% CPU / 25% disk `[ps=0]`
+- [OBS-003] 1.7 tps; 2.1 sec avg / 3.5 sec 90th-percentile; 85% CPU / 18% disk `[ps=0]`
+- [OBS-004] 5 indexed reads + 2 indexed rewrites + 1 sequential log write per tx; 5000-cycle requester loop, 200-cycle server loop; 30s sleep +/- 5s; no screen I/O, no comms `[ps=0]`

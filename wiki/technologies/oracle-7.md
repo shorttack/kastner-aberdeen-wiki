@@ -11,10 +11,10 @@ vendor: "Oracle Corporation"
 era: "1992-present"
 lifecycle_at_study: "dominant"
 lifecycle_current: "end-of-life"
-occurrence_count: 4
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 0.75
-prescience_obs_count: 16
+prescience_mean: 2.9
+prescience_obs_count: 21
 ---
 
 # Oracle 7.2 / 7.3 database
@@ -25,8 +25,13 @@ prescience_obs_count: 16
 ## Top observations
 
 - Largest RDBMS supplier; on track for $3.6+ billion FY1996 `[ps=5]` — [[study-jungle-6-7af8b7]]
+- Products seldom lead in technology but are robust and enterprise-capable `[ps=4]` — [[study-cab199-1-2-0cb163]]
+- No 2nd-generation client-server tools; so-so on Windows `[ps=4]` — [[study-cab199-1-2-0cb163]]
+- Service/consulting drive makes ISV partnering tough `[ps=4]` — [[study-cab199-1-2-0cb163]]
 - Clunky tools only work on Oracle; Oracle Objects low-end and incompatible with Developer/2000 `[ps=3]` — [[study-jungle-6-7af8b7]]
 - Oracle 7.3 is still performance champion; good scalability story from desktop to SP2 & ES/9000; broad gateways; tons of services `[ps=3]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
+- RDBMS engine looks dated; is v7.3 a TPC-C stop-gap or major re-write? `[ps=2]` — [[study-cab199-1-2-0cb163]]
+- Oracle is beatable by focused selling `[ps=2]` — [[study-cab199-1-2-0cb163]]
 - $2.4 billion total 1994 corporate revenue; up 40% from 1993 `[ps=1]` — [[study-inforx95-3-9a45fe]]
 - On track for $3.6+ billion in revenues in fiscal 1996 `[ps=1]` — [[study-inforx95-3-9a45fe]]
 - $18.7 billion (up 100% from 1994) `[ps=0]` — [[study-inforx95-3-9a45fe]]
@@ -39,4 +44,3 @@ prescience_obs_count: 16
 - Good story from desktop to SP2 & ES/9000; No TPC-C until July 1995 `[ps=0]` — [[study-jungle-6-7af8b7]]
 - Good replication including peer-peer `[ps=0]` — [[study-jungle-6-7af8b7]]
 - $2.4 billion, up 40% from 1993 `[ps=0]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
-- Dated RDBMS engine; deal-driven not partnership-driven; unfocused (multimedia/Hollywood/set-tops); ISV partnering tough due to services push `[ps=-1]` — [[study-jungle-6-7af8b7]]

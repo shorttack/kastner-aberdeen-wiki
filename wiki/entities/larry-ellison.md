@@ -3,7 +3,7 @@ title: "Lawrence J. Ellison"
 slug: "larry-ellison"
 page_type: "entity"
 tags: ["type/entity", "entity-type/person"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "larry-ellison"
 entity_type: "person"
@@ -11,20 +11,15 @@ sector: "technology-executive"
 status: "active"
 successor: ""
 years_active: "1977-present"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 2.78
+prescience_mean: 3.12
 prescience_obs_count: 9
 ---
 
 # Lawrence J. Ellison
 
 > Oracle founder and CEO 1977–2014; Executive Chairman and CTO 2014–present; the archive's most-quoted technology executive; entity IDs: larry-ellison / larry-ellison (person)
-
-
-## Summary
-
-
 
 
 ## Top observations

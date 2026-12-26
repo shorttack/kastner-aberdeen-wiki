@@ -11,7 +11,7 @@ sector: "Networking / Storage"
 status: "acquired"
 successor: "Broadcom Limited (acquired November 17, 2017); data center networking business also sold to Extreme Networks (October 2017)"
 years_active: "1995-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Brocade Communications
 
-> *   Tradec’s customer base includes Solectron, Sanmina-SCI, Brocade Communications, Juniper Networks, Jabil Circuit, BAE Systems, Force10 Netw
+> * Tradec’s customer base includes Solectron, Sanmina-SCI, Brocade Communications, Juniper Networks, Jabil Circuit, BAE Systems, Force10 Netw
 
 
 ## Top observations

@@ -34,15 +34,15 @@ _Published 2004, author **Peter S. Kastner / Aberdeen Group**, type **employer-r
 
 ## Top observations
 
-- Chief Research Officer / Executive Vice President of Technology Research
-- More than 35 years
-- Vice president and founder, 1988
-- Global 5000 enterprises; strategic technology planning; technology selection; business value generation
-- Executive-level market research, positioning, and industry analysis
-- Hardware infrastructure, business latency, mobility, retail, consumer electronics, channel
-- Technology market expert witness
-- Ad hoc marketing counsel to technology startups
-- Advised senior executives in business strategy including mergers and acquisitions
-- Instrumental in strategy and execution of billion-dollar rollouts
-- OLTP, decision support, client/server, distributed systems, e-Business, benchmark auditing
-- More than a decade as consultant and program manager; manufacturing, banking, financial services, retail, healthcare, government sectors
+- [OBS-001] Chief Research Officer / Executive Vice President of Technology Research
+- [OBS-002] More than 35 years
+- [OBS-003] Vice president and founder, 1988
+- [OBS-004] Global 5000 enterprises; strategic technology planning; technology selection; business value generation
+- [OBS-005] Executive-level market research, positioning, and industry analysis
+- [OBS-006] Hardware infrastructure, business latency, mobility, retail, consumer electronics, channel
+- [OBS-007] Technology market expert witness
+- [OBS-008] Ad hoc marketing counsel to technology startups
+- [OBS-009] Advised senior executives in business strategy including mergers and acquisitions
+- [OBS-010] Instrumental in strategy and execution of billion-dollar rollouts
+- [OBS-011] OLTP, decision support, client/server, distributed systems, e-Business, benchmark auditing
+- [OBS-012] More than a decade as consultant and program manager; manufacturing, banking, financial services, retail, healthcare, government sectors

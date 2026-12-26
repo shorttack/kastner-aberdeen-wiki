@@ -11,7 +11,7 @@ sector: "PC-retail"
 status: "dissolved"
 successor: "Bankruptcy 2015 and 2017; brand owned by Unicomer Group as online retailer"
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

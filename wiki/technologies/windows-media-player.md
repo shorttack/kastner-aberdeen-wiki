@@ -11,9 +11,9 @@ vendor: "Microsoft / RealNetworks"
 era: "1991-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Windows Media Player removed as a default application in Windows 11. Legacy media streaming players (RealPlayer) essentially defunct.', 'source': 'pre-verified'}"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

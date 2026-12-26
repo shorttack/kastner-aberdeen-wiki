@@ -16,11 +16,11 @@ source_file: "18-Maxtor-Strategy-Event-Template.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.44
+prescience_mean: 3.29
 prescience_obs_count: 16
 ---
 
@@ -38,21 +38,34 @@ prescience_obs_count: 16
 _Published 2003, author **Aberdeen Group**, type **employer-record**._
 
 
+## Summary
+
+The Aberdeen Group study examined a data collection template derived from the Hardware Hawker interactive sales tool, designed to model customer data environments through Strategy Events [OBS-001]. Each Strategy Event represented a single scenario composed of sequential steps, utilizing duplicate slides to support iterative modeling [OBS-001]. The tool allowed for extensive reuse, instructing users to repeat the process with as many slides as necessary [OBS-016].
+
+The template structured data classification across three types: structured, semi-structured, and unstructured, each assigned a percentage allocation [OBS-002]. It modeled seven distinct storage tiers, including online disk, nearline tape, offline tape, midline disk, and nearline disk [OBS-003]. The inclusion of midline disk and nearline disk as distinct tiers expanded the model beyond traditional online, nearline, and offline options [OBS-014].
+
+Key parameters included master volume in GB per hour, total size in GB, and specific GB stored for each tier [OBS-005]. The model required cost-per-GB specifications for each of the seven storage tiers [OBS-004]. Workflow dynamics were captured through flow direction parameters, indicating left or right data movement during tier transitions, alongside step duration in real-world minutes and free-text descriptions [OBS-008].
+
+The study identified four bottom-line benefit categories: downtime, admin management, opportunity cost savings, and revenue operations [OBS-006]. For each category, the model captured both old and new values to quantify benefits [OBS-007]. The analysis posited that this quantified cost-per-GB and bottom-line benefit model would serve as the primary mechanism driving customer adoption of Information Lifecycle Management [OBS-012].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Three data types: Structured; Semi-Structured; Unstructured — each with percentage allocation `[ps=5]`
-- Nearline disk modeled alongside nearline tape as a distinct tier `[ps=4]`
-- Seven tiers modeled: Online disk; Nearline tape; Offline tape; Online disk; Nearline tape; Offline tape; Midline disk; Nearline disk `[ps=3]`
-- Master Volume (GB/hr) and Size (GB) plus GB stored for each tier `[ps=3]`
-- Four categories: Downtime; Admin Management; Opportunity Cost Savings; Revenue Operations `[ps=3]`
-- Midline disk appears as seventh tier alongside traditional online/nearline/offline options `[ps=3]`
-- Quantified cost-per-GB and bottom-line benefit model will be primary mechanism for customer ILM adoption `[ps=2]`
-- One Strategy Event = one scenario; each with sequential Steps duplicated from slide master `[ps=0]`
-- Cost/GB specified for each of seven storage tiers `[ps=0]`
-- Old value and New value captured for each of the four bottom-line categories `[ps=0]`
-- Data flow direction (L or R) specified for each tier transition in each step `[ps=0]`
-- Real-world minutes per step modeled `[ps=0]`
-- Free-text dialog box content per step `[ps=0]`
-- Slides cannot be copied into another deck because diagram is in slide master `[ps=0]`
-- [UNVERIFIED] `[ps=0]`
-- Rinse and repeat — use as many slides as it takes `[ps=0]`
+- [OBS-002] Three data types: Structured; Semi-Structured; Unstructured — each with percentage allocation `[ps=5]`
+- [OBS-015] Nearline disk modeled alongside nearline tape as a distinct tier `[ps=4]`
+- [OBS-003] Seven tiers modeled: Online disk; Nearline tape; Offline tape; Online disk; Nearline tape; Offline tape; Midline disk; Nearline disk `[ps=3]`
+- [OBS-005] Master Volume (GB/hr) and Size (GB) plus GB stored for each tier `[ps=3]`
+- [OBS-006] Four categories: Downtime; Admin Management; Opportunity Cost Savings; Revenue Operations `[ps=3]`
+- [OBS-014] Midline disk appears as seventh tier alongside traditional online/nearline/offline options `[ps=3]`
+- [OBS-012] Quantified cost-per-GB and bottom-line benefit model will be primary mechanism for customer ILM adoption `[ps=2]`
+- [OBS-001] One Strategy Event = one scenario; each with sequential Steps duplicated from slide master `[ps=0]`
+- [OBS-004] Cost/GB specified for each of seven storage tiers `[ps=0]`
+- [OBS-007] Old value and New value captured for each of the four bottom-line categories `[ps=0]`
+- [OBS-008] Data flow direction (L or R) specified for each tier transition in each step `[ps=0]`
+- [OBS-009] Real-world minutes per step modeled `[ps=0]`
+- [OBS-010] Free-text dialog box content per step `[ps=0]`
+- [OBS-011] Slides cannot be copied into another deck because diagram is in slide master `[ps=0]`
+- [OBS-013] [UNVERIFIED] `[ps=0]`
+- [OBS-016] Rinse and repeat — use as many slides as it takes `[ps=0]`

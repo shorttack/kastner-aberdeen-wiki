@@ -9,9 +9,9 @@ entity_id: "canon"
 entity_type: "company"
 sector: "Consumer Electronics / Cameras"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1937-present"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Canon Inc.
 
-> **   With only point-product competition from Japan’s Sony, Canon, and Epson, an integrated PC product line from the new HP t
+> ** With only point-product competition from Japan’s Sony, Canon, and Epson, an integrated PC product line from the new HP t
 
 
 ## Top observations

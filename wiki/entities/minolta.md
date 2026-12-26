@@ -11,7 +11,7 @@ sector: "Consumer Electronics / Cameras"
 status: "acquired"
 successor: "Konica Minolta / Sony camera assets (2006)"
 years_active: "1928-2006"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

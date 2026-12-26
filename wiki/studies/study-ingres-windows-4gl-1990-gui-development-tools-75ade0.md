@@ -40,15 +40,15 @@ _Published 1990, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- End users demand the 'intuitive learning and ease of use of intelligent workstations' (Mac-like GUIs)
-- Programming GUIs is exceedingly complex, beyond the knowledge base of most programmers
-- Productivity tools for GUI development have not been provided by any software supplier to date
-- Ingres Windows 4GL expands the population of who can develop applications
-- Ingres Windows 4GL brings technical workstations into commercial use
-- 'If we can do this with Macintosh, why not on the big Vax?' — commercial platforms need the same GUI productivity
-- GUI productivity tools will expand the developer population to include domain experts who don't fit traditional programmer profiles
-- [DEFERRED]
-- Commercial server platforms (Vax, AS/400) will need to support GUI clients as standard, not exception
-- [DEFERRED]
-- Ingres can establish leadership in GUI dev tools for commercial platforms — first-mover advantage
-- [DEFERRED]
+- [OBS-001] End users demand the 'intuitive learning and ease of use of intelligent workstations' (Mac-like GUIs)
+- [OBS-002] Programming GUIs is exceedingly complex, beyond the knowledge base of most programmers
+- [OBS-003] Productivity tools for GUI development have not been provided by any software supplier to date
+- [OBS-004] Ingres Windows 4GL expands the population of who can develop applications
+- [OBS-005] Ingres Windows 4GL brings technical workstations into commercial use
+- [OBS-006] 'If we can do this with Macintosh, why not on the big Vax?' — commercial platforms need the same GUI productivity
+- [OBS-007] GUI productivity tools will expand the developer population to include domain experts who don't fit traditional programmer profiles
+- [OBS-008] [DEFERRED]
+- [OBS-009] Commercial server platforms (Vax, AS/400) will need to support GUI clients as standard, not exception
+- [OBS-010] [DEFERRED]
+- [OBS-011] Ingres can establish leadership in GUI dev tools for commercial platforms — first-mover advantage
+- [OBS-012] [DEFERRED]

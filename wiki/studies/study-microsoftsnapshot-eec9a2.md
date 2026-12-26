@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "microsoftsnapshot-eec9a2"
 author: "Aberdeen Group"
-date: "2001-01-01"
-pub_year: 2001
+date: "2003"
+pub_year: 2003
 type: "vendor-snapshot"
 subject_domain: "retail"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > A vendor snapshot profiling Microsoft's identity management and security products, including .Net Passport, Windows-integrated security controls, and Internet Security and Acceleration Server. It covers company facts, markets, partnerships, management (Bill Gates, Steve Ballmer), and related Aberdeen research on identity and access management.
 
 
-_Published 2001, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2003, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations
 
-- This study analyzes Microsoft Corporation — Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Microsoft Corporation — Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

@@ -8,7 +8,7 @@ source_csv: "_master_entities.csv"
 entity_id: "herb-siegel"
 entity_type: "person"
 sector: "IT-research"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1990s-2000s"
 occurrence_count: 1

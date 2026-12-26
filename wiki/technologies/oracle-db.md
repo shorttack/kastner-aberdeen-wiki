@@ -11,7 +11,7 @@ vendor: "Oracle Corporation"
 era: "1979-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Oracle Database
 
 > One of RiskAdvisor's natively supported RDBMS targets
+>
+> [merged from tech-oracle-db] Supported database in SoftBench 5.0; Oracle DB still widely deployed as of 2026
 
 
 ## Top observations

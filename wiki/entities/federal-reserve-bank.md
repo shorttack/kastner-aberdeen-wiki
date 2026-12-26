@@ -3,7 +3,7 @@ title: "Federal Reserve Bank"
 slug: "federal-reserve-bank"
 page_type: "entity"
 tags: ["type/entity", "entity-type/institution"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "federal-reserve-bank"
 entity_type: "institution"
@@ -13,18 +13,13 @@ successor: ""
 years_active: "1913-present"
 occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 2.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Federal Reserve Bank
 
 > Kastner cites the Federal Reserve as employing half a million people to sort and re-touch checks through the American banking system, illustrating pre-digital labor intensity.
-
-
-## Summary
-
-
 
 
 ## Top observations

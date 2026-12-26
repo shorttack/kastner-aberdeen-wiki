@@ -11,7 +11,7 @@ sector: "engineering-software"
 status: "acquired"
 successor: "Hexagon AB (2017)"
 years_active: "1963-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ vendor: "AWS/Microsoft/Google"
 era: "1998-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "mature"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Cloud Computing & SaaS
 
 > Theme 14; $3,078B net attributed
+>
+> [merged from cloud] ARG-2 / ARG-5 / ARG-12 platform-displacement, data-advantage, compute-inversion
 
 
 ## Top observations

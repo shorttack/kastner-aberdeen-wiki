@@ -13,7 +13,7 @@ lifecycle_at_study: "pre-market"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'NEC's methanol fuel cell laptop prototype was announced in 2003 with plans for commercial launch in 2004. The commercial product was never released. NEC's fuel cell laptop never reached market; the project was abandoned. NEC Energy Solutions (battery division) went out of business in 2021.', 'source': 'https://www.latimes.com/archives/la-xpm-2003-jul-01-fi-rup1.5-story.html'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

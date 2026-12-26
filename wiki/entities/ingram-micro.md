@@ -11,9 +11,9 @@ sector: "IT Distribution"
 status: "acquired"
 successor: "Acquired by Tianjin Tianhai/HNA 2016"
 years_active: "1979-present"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

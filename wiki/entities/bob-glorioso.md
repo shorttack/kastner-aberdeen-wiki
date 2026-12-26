@@ -13,7 +13,7 @@ successor: "unknown"
 years_active: "1980s-1990s"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.8
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

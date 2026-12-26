@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "Renamed TigerLogic Corp. (2008), then sold/wound down"
 years_active: "2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

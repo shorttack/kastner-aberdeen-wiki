@@ -13,7 +13,7 @@ lifecycle_at_study: "mature"
 lifecycle_current: "active (spun out from Intel 2018)"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

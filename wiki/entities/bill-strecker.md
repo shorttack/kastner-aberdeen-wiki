@@ -11,9 +11,9 @@ sector: "minicomputer-enterprise-computing"
 status: "unknown"
 successor: "unknown"
 years_active: "1970s-1990s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
-prescience_mean: 1.25
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

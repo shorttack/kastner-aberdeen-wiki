@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Embedded Linux is widely used in IoT devices, routers, industrial systems, automotive (Android Automotive/embedded Linux), and consumer electronics. Yocto Project, OpenWRT, and other embedded Linux distributions actively maintained.', 'source': 'General knowledge'}"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

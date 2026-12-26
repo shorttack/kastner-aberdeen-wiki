@@ -11,7 +11,7 @@ sector: "semiconductor"
 status: "acquired"
 successor: "Infineon"
 years_active: "1982-2020"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Cypress Semiconductor
 
-> kets Served**   Azerity’s customers include Analog Devices, Cypress Semiconductor, Intersil, Legerity, Linear Technology, Memec, Micron, ON S
+> kets Served** Azerity’s customers include Analog Devices, Cypress Semiconductor, Intersil, Legerity, Linear Technology, Memec, Micron, ON S
 
 
 ## Top observations

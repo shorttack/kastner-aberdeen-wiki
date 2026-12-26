@@ -11,9 +11,9 @@ vendor: "Intel"
 era: "1978-present"
 lifecycle_at_study: "dominant"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.62
+prescience_mean: 4.2
 prescience_obs_count: 8
 ---
 

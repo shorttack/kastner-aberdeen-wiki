@@ -11,15 +11,15 @@ sector: "banking"
 status: "operating"
 successor: "Citicorp merged with Travelers to form Citigroup (1998)"
 years_active: "1812-present"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Citibank / Citicorp
 
-> Or over the Internet from the lowest-cost bidder      - The Citibank/Travellers merger was not an aberration   - Year 2000 Creat
+> Or over the Internet from the lowest-cost bidder - The Citibank/Travellers merger was not an aberration - Year 2000 Creat
 
 
 ## Top observations

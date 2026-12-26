@@ -13,7 +13,7 @@ lifecycle_at_study: "mature incumbent"
 lifecycle_current: "legacy lineage via OpenVMS"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.12
+prescience_mean: 3.4
 prescience_obs_count: 8
 ---
 

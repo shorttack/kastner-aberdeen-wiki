@@ -12,8 +12,8 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "legacy-supported"
 occurrence_count: 1
-prescience_max: 0.0
-prescience_mean: 0.0
+prescience_max: -1.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
--  `[ps=0]` — [[study-ibmtpc92-c32789]]
--  `[ps=0]` — [[study-ibmtpc92-c32789]]
--  `[ps=0]` — [[study-ibmtpc92-c32789]]
--  `[ps=0]` — [[study-ibmtpc92-c32789]]
+-  `[ps=-1]` — [[study-ibmtpc92-c32789]]
+-  `[ps=-1]` — [[study-ibmtpc92-c32789]]
+-  `[ps=-1]` — [[study-ibmtpc92-c32789]]
+-  `[ps=-1]` — [[study-ibmtpc92-c32789]]

@@ -11,7 +11,7 @@ sector: "IT-research"
 status: "defunct"
 successor: "Absorbed by Gartner late 1990s"
 years_active: "1972-1990s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

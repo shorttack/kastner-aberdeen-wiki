@@ -11,9 +11,9 @@ vendor: "IETF (multi-vendor)"
 era: "2001-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'iSCSI is actively used for IP-based SAN storage, especially in SMB and virtualized environments. Supported by VMware, Microsoft, and all major storage vendors.', 'source': 'General storage industry'}"
-occurrence_count: 2
+occurrence_count: 5
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

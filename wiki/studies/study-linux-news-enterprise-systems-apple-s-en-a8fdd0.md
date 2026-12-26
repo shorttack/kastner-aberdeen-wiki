@@ -16,11 +16,11 @@ source_file: "Linux-News-Enterprise-Systems-Apple-s-Enterprise-IT-Battle-Plan-Pa
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 2.2
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -38,10 +38,21 @@ prescience_obs_count: 5
 _Published 2004, author **Keith Regan (reporter, MacNewsWorld/LinuxInsider); Peter Kastner (quoted source)**, type **press-article**._
 
 
+## Summary
+
+The study examines Apple’s enterprise IT strategy following the introduction of the Xserve server, analyzing the company's ambitions through the perspective of Peter Kastner of the Aberdeen Group [OBS-002]. The analysis focuses on the structural requirements for Apple to compete effectively in the business sector, specifically highlighting the necessity for a dedicated team from Cupertino to construct compelling business cases for skeptical enterprise clients [OBS-001].
+
+Key findings identify the indirect channel partners as the weakest link in Apple’s enterprise strategy, noting that they are not sufficiently strong to secure large enterprise deals [OBS-002]. Despite this distribution challenge, the study highlights Apple’s pricing leverage, which includes the absence of client access licenses and lower list prices compared to Windows and Unix server competitors [OBS-004]. Additionally, the report positions Xgrid primarily within the university sector at the time, suggesting it is worth monitoring as grid computing technology matures [OBS-003].
+
+The material provides specific details regarding the eventual lifecycle of the products discussed, stating that the Xserve was discontinued in January 2011 [OBS-005]. It further notes that Xgrid was deprecated in OS X 10.7 Lion in 2011 [OBS-005].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Indirect channel partners not strong enough to win large enterprise deals `[ps=4]`
-- No client access licenses and lower list prices vs. Windows/Unix server competitors `[ps=3]`
-- Needs a Cupertino 'SWAT team' to build enterprise business cases `[ps=2]`
-- Mainly university use today; worth watching as grid computing matures `[ps=2]`
-- Discontinued January 2011; Xgrid deprecated in OS X 10.7 Lion (2011) `[ps=0]`
+- [OBS-002] Indirect channel partners not strong enough to win large enterprise deals `[ps=4]`
+- [OBS-004] No client access licenses and lower list prices vs. Windows/Unix server competitors `[ps=3]`
+- [OBS-001] Needs a Cupertino 'SWAT team' to build enterprise business cases `[ps=2]`
+- [OBS-003] Mainly university use today; worth watching as grid computing matures `[ps=2]`
+- [OBS-005] Discontinued January 2011; Xgrid deprecated in OS X 10.7 Lion (2011) `[ps=0]`

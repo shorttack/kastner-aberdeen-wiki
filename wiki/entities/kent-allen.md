@@ -9,17 +9,17 @@ entity_id: "kent-allen"
 entity_type: "person"
 sector: "market-research"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1999-2000+"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Kent Allen
 
-> /Demand Chain Best Practices   ## **Author Profile**   ## **Kent Allen, Research Director, Sell-Side e-Business/DCM**   Allen prov
+> /Demand Chain Best Practices ## **Author Profile** ## **Kent Allen, Research Director, Sell-Side e-Business/DCM** Allen prov
 
 
 ## Top observations

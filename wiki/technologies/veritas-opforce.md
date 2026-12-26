@@ -11,7 +11,7 @@ vendor: "VERITAS"
 era: "2003-2007"
 lifecycle_at_study: "new"
 lifecycle_current: "discontinued"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

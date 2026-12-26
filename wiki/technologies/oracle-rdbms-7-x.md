@@ -13,7 +13,7 @@ lifecycle_at_study: "Oracle 7.x superseded; Oracle database continues as 19c/21c
 lifecycle_current: "1992"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

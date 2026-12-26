@@ -11,9 +11,9 @@ vendor: "Intel Corporation"
 era: "1995-1999"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supplanted"
-occurrence_count: 3
+occurrence_count: 6
 prescience_max: 4.0
-prescience_mean: 1.4
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.83
+prescience_mean: 4.25
 prescience_obs_count: 12
 ---
 
@@ -38,17 +38,28 @@ prescience_obs_count: 12
 _Published 1997, author **John R. Logan / Aberdeen Group**, type **market-study**._
 
 
+## Summary
+
+The study examined worldwide shipment trends for Unix and NT workstations in units and application servers in dollars from 1997 through 2000 [Abstract]. It established a baseline using actual shipment data from 1996 and 1997 for Unix workstations [OBS-001], NT workstations [OBS-002], Unix application server revenue [OBS-003], and NT application server revenue [OBS-004]. The analysis identified four key market dynamics shaping these segments: the Year 2000 (Y2K) impact [OBS-005], lower prices [OBS-006], new technology introductions [OBS-007], and technical support capabilities [OBS-008].
+
+Aberdeen projected that NT server unit shipments would grow substantially between 1997 and 2000, driven by Y2K concerns and price factors [OBS-009]. Regarding Unix, the study forecasted that Unix markets would continue in specified segments while NT encroached, with Y2K and support factors playing significant roles [OBS-011]. The report noted that continued price erosion served as a demand stimulant for both NT and Unix segments [OBS-006], while new processor and platform introductions were cited as demand drivers during this period [OBS-007]. Additionally, the quality of support infrastructure was identified as a differentiating factor in enterprise decisions between Unix and NT [OBS-008].
+
+The material states that Windows NT Server unit shipments grew 80% in 1997, rising from 732,000 units in 1996 to 1.3 million units [OBS-010]. By 1998, NT had become the leading server operating system [OBS-010]. In contrast, the Unix workstation market declined sharply compared to NT by 2000 [OBS-012]. However, the Unix server market remained stronger in high-end segments [OBS-012].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Year 2000 problem identified as a key driver of server market demand through 2000 `[ps=5]`
-- NT server unit shipments projected to grow substantially 1997-2000 driven by Y2K and price factors `[ps=5]`
-- Windows NT Server unit shipments grew 80% in 1997 (1.3M units vs 732K in 1996); NT became leading server OS by 1998 `[ps=5]`
-- Unix workstation market declined sharply vs. NT by 2000; Unix server market remained stronger in high-end segments `[ps=5]`
-- Support infrastructure quality cited as differentiating factor between Unix and NT in enterprise decisions `[ps=4]`
-- Unix markets projected to continue in specified segments while NT encroaches; Y2K and support factors analyzed `[ps=4]`
-- Continued price erosion cited as demand stimulant for both NT and Unix segments `[ps=3]`
-- New processor and platform introductions cited as demand driver 1997-2000 `[ps=3]`
-- Worldwide actual shipment data (units) collected and summarized for baseline `[ps=0]`
-- Worldwide actual shipment data (units) collected and summarized for baseline `[ps=0]`
-- Worldwide actual dollar shipments (revenue) for Unix application servers `[ps=0]`
-- Worldwide actual dollar shipments (revenue) for NT application servers `[ps=0]`
+- [OBS-005] Year 2000 problem identified as a key driver of server market demand through 2000 `[ps=5]`
+- [OBS-009] NT server unit shipments projected to grow substantially 1997-2000 driven by Y2K and price factors `[ps=5]`
+- [OBS-010] Windows NT Server unit shipments grew 80% in 1997 (1.3M units vs 732K in 1996); NT became leading server OS by 1998 `[ps=5]`
+- [OBS-012] Unix workstation market declined sharply vs. NT by 2000; Unix server market remained stronger in high-end segments `[ps=5]`
+- [OBS-008] Support infrastructure quality cited as differentiating factor between Unix and NT in enterprise decisions `[ps=4]`
+- [OBS-011] Unix markets projected to continue in specified segments while NT encroaches; Y2K and support factors analyzed `[ps=4]`
+- [OBS-006] Continued price erosion cited as demand stimulant for both NT and Unix segments `[ps=3]`
+- [OBS-007] New processor and platform introductions cited as demand driver 1997-2000 `[ps=3]`
+- [OBS-001] Worldwide actual shipment data (units) collected and summarized for baseline `[ps=0]`
+- [OBS-002] Worldwide actual shipment data (units) collected and summarized for baseline `[ps=0]`
+- [OBS-003] Worldwide actual dollar shipments (revenue) for Unix application servers `[ps=0]`
+- [OBS-004] Worldwide actual dollar shipments (revenue) for NT application servers `[ps=0]`

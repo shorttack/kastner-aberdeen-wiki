@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 2.6
+prescience_mean: 2.89
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,26 @@ prescience_obs_count: 10
 _Published 1982, author **Electronic Engineering Times staff**, type **press-article**._
 
 
+## Summary
+
+The study examines the entry of new competitors into the fault-tolerant computer-systems market, which was then overwhelmingly dominated by Tandem Computers [OBS-002]. The article profiles three specific newcomers: Stratus Computers, August Systems, and Synapse Computers [Abstract]. It highlights Stratus as the most significant threat to Tandem, noting that Stratus began shipments in February 1982 [Abstract]. At the time, the fault-tolerant market for CPU hardware and peripherals was valued at approximately $100 million in 1981 [OBS-001].
+
+Key findings detail the competitive dynamics between Stratus and Tandem. Stratus had already secured orders from a dairy company and a shoe-store chain, taking business directly from Tandem [OBS-006]. Stratus manager Peter Kastner argued that despite a lower output of four systems per month compared to Tandem, Stratus would become a major player due to superior design and pricing [OBS-007]. Specifically, a minimum-configuration Stratus system was priced approximately $110,000 lower than an equivalent Tandem package, which cost $260,000 [OBS-008]. Stratus utilized a hardware-based 32-bit architecture that allowed every component to self-check during each operating cycle without involving user software, offering faster computational ability and larger memory systems than Tandem’s 16-bit internal data paths [OBS-009], [OBS-010].
+
+The material presents several forecasts regarding market growth and product development. Strategic Business Services projected that the annual market for fault-tolerant hardware and peripherals would reach $2.6 billion by 1988 [OBS-004]. Dataquest forecasted a broader annual market volume, including software, to reach $5 billion by 1985 [OBS-005]. Additionally, Tandem targeted $1 billion in revenue by 1985, aiming for a 20% market share, following a period of approximately 106% annual revenue growth over the previous three years [OBS-003]. Larry Roberts of Hambrecht & Quist also predicted that Tandem would ship 32-bit systems within 18 months [Abstract].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- $208M; ~total domination of fault-tolerant market `[ps=4]`
-- $2.6B annual sales by 1988 per Strategic Business Services `[ps=4]`
-- Four systems per month — below Tandem's pace, but Kastner argues design features and price will make Stratus a heavyweight `[ps=4]`
-- ~106% revenue growth annually for past three years; targets $1B by 1985 (~20% market share) `[ps=3]`
-- Stratus has already taken away some orders from Tandem — sold to a dairy company and a shoe-store chain `[ps=3]`
-- ~$100M industry sales (CPU hardware + peripherals specifically packaged with FT systems) per Strategic Business Services Nov 1981 survey 'Survivable Systems: Pitfalls and Opportunities' `[ps=2]`
-- $5B annual volume by 1985 (including software) per Dataquest `[ps=2]`
-- Every component is self-checking during each operating cycle; absolutely no user-software is involved in making existing applications fault-tolerant `[ps=2]`
-- Stratus has faster computational ability and bigger memory system thanks to 32-bit capability vs Tandem's 16-bit internal data paths `[ps=2]`
-- Minimum-configuration Stratus is ~$110,000 below the $260,000 equivalent Tandem package `[ps=0]`
+- [OBS-002] $208M; ~total domination of fault-tolerant market `[ps=4]`
+- [OBS-004] $2.6B annual sales by 1988 per Strategic Business Services `[ps=4]`
+- [OBS-007] Four systems per month — below Tandem's pace, but Kastner argues design features and price will make Stratus a heavyweight `[ps=4]`
+- [OBS-003] ~106% revenue growth annually for past three years; targets $1B by 1985 (~20% market share) `[ps=3]`
+- [OBS-006] Stratus has already taken away some orders from Tandem — sold to a dairy company and a shoe-store chain `[ps=3]`
+- [OBS-001] ~$100M industry sales (CPU hardware + peripherals specifically packaged with FT systems) per Strategic Business Services Nov 1981 survey 'Survivable Systems: Pitfalls and Opportunities' `[ps=2]`
+- [OBS-005] $5B annual volume by 1985 (including software) per Dataquest `[ps=2]`
+- [OBS-009] Every component is self-checking during each operating cycle; absolutely no user-software is involved in making existing applications fault-tolerant `[ps=2]`
+- [OBS-010] Stratus has faster computational ability and bigger memory system thanks to 32-bit capability vs Tandem's 16-bit internal data paths `[ps=2]`
+- [OBS-008] Minimum-configuration Stratus is ~$110,000 below the $260,000 equivalent Tandem package `[ps=0]`

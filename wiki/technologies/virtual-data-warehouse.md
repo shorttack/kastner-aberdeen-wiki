@@ -13,7 +13,7 @@ lifecycle_at_study: "evolved"
 lifecycle_current: "The virtual data warehouse concept evolved into data virtualization and, more recently, data fabric architectures. The specific Intersolv product was discontinued after Merant/Micro Focus restructuring."
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.91
+prescience_mean: 3.37
 prescience_obs_count: 22
 ---
 

@@ -11,7 +11,7 @@ vendor: "CPU architecture limiting addressable memory to ~2-4GB; the dominant ar
 era: "obsolete"
 lifecycle_at_study: "32-bit server computing largely obsolete by mid-2000s; 32-bit client computing obsolete by 2020s"
 lifecycle_current: "1978"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

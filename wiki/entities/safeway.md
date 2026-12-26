@@ -3,7 +3,7 @@ title: "Safeway Inc."
 slug: "safeway"
 page_type: "entity"
 tags: ["type/entity", "entity-type/end-user"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "safeway"
 entity_type: "end-user"
@@ -13,18 +13,13 @@ successor: "Albertsons Companies"
 years_active: "1915-2015"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.34
+prescience_mean: 3.93
 prescience_obs_count: 41
 ---
 
 # Safeway Inc.
 
-> Plaintiff/party in major antitrust and breach-of-contract dispute centered on data-warehousing technology; one of the largest North American supermarket chains.
-
-
-## Summary
-
-
+> Plaintiff in Safeway v. Consonus (D. Utah, 2:02-cv-01216), a contract case over damage to its Teradata data warehouse; one of the largest North American supermarket chains.
 
 
 ## Top observations
@@ -42,8 +37,8 @@ prescience_obs_count: 41
 - Safeway's DW investment trajectory — from $10.2M initial to $16.7M total — demonstrated increasing strategic commitment to analytics-driven retail `[ps=4]` — [[study-safeway-damages-report-draft-b502f4]]
 - Risk of undetected data loss — some corrupted data may not be identified until much later `[ps=3]` — [[study-safeway-damages-report-draft-b502f4]]
 - Expert opinion: full replacement preferred over repair due to data integrity concerns and risk of latent hardware damage from fire suppression chemicals `[ps=3]` — [[study-safeway-damages-report-draft-b502f4]]
-- Case established market value of enterprise data warehousing capabilities in terms courts could understand and apply — described as the fundamental contribution of expert testimony. `[ps=3]` — [[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015]]
-- 40-node Teradata system; grown from original 28 nodes (1997) to 34 (2000) to 40 (2002) `[ps=0]` — [[study-safeway-damages-report-draft-b502f4]]
+- Case put a value on an enterprise data warehouse in terms a court could understand and apply — described as the fundamental contribution of expert testimony. `[ps=3]` — [[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015]]
+- 40-node Teradata system by February 2002; original 28 nodes bought January 2000, 6 added July 2001, 4 more bought October 2001 `[ps=0]` — [[study-safeway-damages-report-draft-b502f4]]
 - $16.7 million total Teradata hardware investment ($10.2M original + $6.5M expansions) `[ps=0]` — [[study-safeway-damages-report-draft-b502f4]]
 - 25+ applications in 3 classes: Class 1 (static/ad-hoc); Class 2 (daily batch); Class 3 (ODS real-time) `[ps=0]` — [[study-safeway-damages-report-draft-b502f4]]
 - 144+ hours of complete system downtime following the fire suppression discharge `[ps=0]` — [[study-safeway-damages-report-draft-b502f4]]

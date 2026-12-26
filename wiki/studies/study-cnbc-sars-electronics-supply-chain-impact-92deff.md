@@ -40,28 +40,28 @@ _Published 2003, author **CNBC (anchors: Leslie, Martha; with Peter S. Kastner, 
 
 ## Top observations
 
-- approximately half of all chips made in Southeast Asia
-- almost all PCs and laptops made in the region
-- RBC cut PC and notebook demand projections citing health crisis
-- industry looks for low cost AND dependable supply; China has provided both
-- if quarantine implemented in China, it would lead to massive supply-chain disruption
-- [DEFERRED]
-- approximately $1 trillion globally
-- 115 million PCs assembled in Asia, many in China
-- major semiconductor mfrs, semi equipment mfrs, PC companies, HDD, communications
-- every semiconductor/electronics firm either manufactures in China or plans/considers it
-- named by anchor (with Kastner concurrence) as potentially affected
-- named as potentially affected semiconductor firm
-- named as potentially affected
-- named as potentially affected semiconductor firm
-- named as potentially affected (transcript 'Ellipta' — phonetic)
-- named as potentially affected semiconductor firm
-- named as potentially affected semiconductor firm
-- named (transcript 'Sirius Logic' — phonetic) as potentially affected
-- named (transcript 'Connexant' — phonetic) as potentially affected
-- named as potentially affected semiconductor firm
-- Motorola had already closed a cell phone plant in Singapore due to SARS
-- Intel postponed its developer forum due to SARS
-- executives canceling trips broadly across the sector
-- voluntary quarantines worldwide should reduce disease spread
-- [DEFERRED]
+- [OBS-001] approximately half of all chips made in Southeast Asia
+- [OBS-002] almost all PCs and laptops made in the region
+- [OBS-003] RBC cut PC and notebook demand projections citing health crisis
+- [OBS-004] industry looks for low cost AND dependable supply; China has provided both
+- [OBS-005] if quarantine implemented in China, it would lead to massive supply-chain disruption
+- [OBS-006] [DEFERRED]
+- [OBS-007] approximately $1 trillion globally
+- [OBS-008] 115 million PCs assembled in Asia, many in China
+- [OBS-009] major semiconductor mfrs, semi equipment mfrs, PC companies, HDD, communications
+- [OBS-010] every semiconductor/electronics firm either manufactures in China or plans/considers it
+- [OBS-011] named by anchor (with Kastner concurrence) as potentially affected
+- [OBS-012] named as potentially affected semiconductor firm
+- [OBS-013] named as potentially affected
+- [OBS-014] named as potentially affected semiconductor firm
+- [OBS-015] named as potentially affected (transcript 'Ellipta' — phonetic)
+- [OBS-016] named as potentially affected semiconductor firm
+- [OBS-017] named as potentially affected semiconductor firm
+- [OBS-018] named (transcript 'Sirius Logic' — phonetic) as potentially affected
+- [OBS-019] named (transcript 'Connexant' — phonetic) as potentially affected
+- [OBS-020] named as potentially affected semiconductor firm
+- [OBS-021] Motorola had already closed a cell phone plant in Singapore due to SARS
+- [OBS-022] Intel postponed its developer forum due to SARS
+- [OBS-023] executives canceling trips broadly across the sector
+- [OBS-024] voluntary quarantines worldwide should reduce disease spread
+- [OBS-025] [DEFERRED]

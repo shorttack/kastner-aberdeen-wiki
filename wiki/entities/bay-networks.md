@@ -11,9 +11,9 @@ sector: "enterprise-networking"
 status: "acquired"
 successor: "Nortel Networks (1998) -> Avaya (2009, enterprise business)"
 years_active: "1994-1998"
-occurrence_count: 4
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 1.61
+prescience_mean: 3.45
 prescience_obs_count: 23
 ---
 
@@ -24,7 +24,13 @@ prescience_obs_count: 23
 
 ## Summary
 
+Bay Networks was profiled as a major internetworking supplier ([[study-networ~1-96462b|OBS-021]]). In 1997, the company addressed routing performance bottlenecks with its Switch Node Routing Switch ([[study-aberdeen-1997-aberdeen-group-impacts|OBS-011]]). The firm also targeted the high-density remote access market with its 5399 RAC, positioning itself against competitors such as Ascend ([[study-1997-bay-networks--concentrating-on-remo-06bdd8|OBS-005]]). This 5399 RAC, available in a modular form within the Bay 5000 MSX, was designed for service providers, telcos, carriers, and enterprise networks requiring high-density access ([[study-1997-bay-networks--concentrating-on-remo-06bdd8|OBS-001]]). Additionally, the Model 8000 RAC was marketed as a stand-alone box suitable for smaller ISPs and enterprise users ([[study-1997-bay-networks--concentrating-on-remo-06bdd8|OBS-002]]).
 
+The company’s technology was evaluated based on several criteria, including the capability to deliver scalable performance from subnet to subnet ([[study-1997-bay-networks--switch-node-routing-s-4d9885|OBS-008]]). Another key evaluation factor was the ability to accommodate emerging real-time applications, such as video ([[study-1997-bay-networks--switch-node-routing-s-4d9885|OBS-009]]). Cost-effectiveness relative to router upgrades or ATM migration was also considered a significant criterion for IT evaluation ([[study-1997-bay-networks--switch-node-routing-s-4d9885|OBS-010]]).
+
+In June 1998, Bay Networks was acquired by Nortel Networks for $9.1 billion ([[study-1997-bay-networks--concentrating-on-remo-06bdd8|OBS-010]]). Following this acquisition, the Switch Node product line was discontinued ([[study-1997-bay-networks--switch-node-routing-s-4d9885|OBS-015]]). The enterprise business was eventually sold to Avaya in 2009 after Nortel’s bankruptcy ([[study-1997-bay-networks--concentrating-on-remo-06bdd8|OBS-010]]). During the 2000s, Cisco’s Catalyst series dominated the campus Layer 3 switching market ([[study-1997-bay-networks--switch-node-routing-s-4d9885|OBS-015]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

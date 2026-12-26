@@ -11,7 +11,7 @@ sector: "newspaper"
 status: "active"
 successor: "Ottaway/Dow Jones -> GateHouse -> Gannett"
 years_active: "1850-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -34,17 +34,17 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- PCs & Peripherals; Networks & Automation; Applications & Services; Leisure & Entertainment
-- ~60 named suppliers
-- ~37 named suppliers
-- ~20 named suppliers
-- ~8 named suppliers
-- PCs & Peripherals — graphics/semiconductor
-- PCs & Peripherals — graphics/semiconductor
-- Applications & Services
-- Leisure & Entertainment
-- PCs & Peripherals
-- Merged into Palm 2003
-- Some suppliers appear in multiple categories (e.g., Sony in PCs and Leisure; DoBox in Peripherals and Networks)
-- ~150 across all four categories
-- Networks & Automation — cross-categorized from semiconductor base
+- [OBS-001] PCs & Peripherals; Networks & Automation; Applications & Services; Leisure & Entertainment
+- [OBS-002] ~60 named suppliers
+- [OBS-003] ~37 named suppliers
+- [OBS-004] ~20 named suppliers
+- [OBS-005] ~8 named suppliers
+- [OBS-006] PCs & Peripherals — graphics/semiconductor
+- [OBS-007] PCs & Peripherals — graphics/semiconductor
+- [OBS-008] Applications & Services
+- [OBS-009] Leisure & Entertainment
+- [OBS-010] PCs & Peripherals
+- [OBS-011] Merged into Palm 2003
+- [OBS-012] Some suppliers appear in multiple categories (e.g., Sony in PCs and Leisure; DoBox in Peripherals and Networks)
+- [OBS-013] ~150 across all four categories
+- [OBS-014] Networks & Automation — cross-categorized from semiconductor base

@@ -34,19 +34,19 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- Video capture; TV input; TV output; TV+graphics combined
-- IEEE 1394 FireWire typical for video capture
-- AVerMedia, ADS Pyro, Dazzle, Matrox RT2500, Pinnacle DV500, ATI DV Wonder, Creative, Adaptec
-- Adobe Premiere/GoLive, Ulead Media Studio Pro/DV Suite, Pixelan, Boris FX, Sonic Foundry, SpruceUp
-- PVR, time shifting, timesharing (multitasking while watching)
-- $400 digital/analog
-- $80
-- TV-input category
-- Pro-ONE, Studio PCTV Pro
-- Win/TV tuner; WinTV Theater for TV-output
-- Philips HDR312 with TiVo service — $300
-- $165
-- $500
-- ASUS, Eltra GeForce 3 + DTV out: $300-$400
-- AGP bus enables high-performance 3D graphics plus TV buffering on one card
-- 1161 Cadillac Court, Milpitas CA 95035; PR contact April Brooks (sspr)
+- [OBS-001] Video capture; TV input; TV output; TV+graphics combined
+- [OBS-002] IEEE 1394 FireWire typical for video capture
+- [OBS-003] AVerMedia, ADS Pyro, Dazzle, Matrox RT2500, Pinnacle DV500, ATI DV Wonder, Creative, Adaptec
+- [OBS-004] Adobe Premiere/GoLive, Ulead Media Studio Pro/DV Suite, Pixelan, Boris FX, Sonic Foundry, SpruceUp
+- [OBS-005] PVR, time shifting, timesharing (multitasking while watching)
+- [OBS-006] $400 digital/analog
+- [OBS-007] $80
+- [OBS-008] TV-input category
+- [OBS-009] Pro-ONE, Studio PCTV Pro
+- [OBS-010] Win/TV tuner; WinTV Theater for TV-output
+- [OBS-011] Philips HDR312 with TiVo service — $300
+- [OBS-012] $165
+- [OBS-013] $500
+- [OBS-014] ASUS, Eltra GeForce 3 + DTV out: $300-$400
+- [OBS-015] AGP bus enables high-performance 3D graphics plus TV buffering on one card
+- [OBS-016] 1161 Cadillac Court, Milpitas CA 95035; PR contact April Brooks (sspr)

@@ -13,7 +13,7 @@ lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Full-service IT outsourcing remains an active market. Major providers include Accenture, TCS, Infosys, Wipro, Capgemini. Market growing at ~7% CAGR.', 'source': 'pre-verified'}"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.4
+prescience_mean: 4.0
 prescience_obs_count: 10
 ---
 

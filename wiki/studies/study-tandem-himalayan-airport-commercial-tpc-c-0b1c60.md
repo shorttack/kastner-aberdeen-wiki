@@ -40,13 +40,13 @@ _Published 1995, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- Best open client-server platform for mission-critical workloads
-- K-10000 tripling mission-critical transaction volume at UPS
-- Diagnostic uses K10000 Himalaya parallelism — Linda Fuhrer VP MIS testimonial
-- TPC-C results published at 1.3TB database scale
-- Doubling processors doubles TPM throughput — linear MPP scalability
-- Scalability, high availability, absolute levels of performance without paying a price premium
-- On a dollars per transaction per second basis, Tandem is right up there with the leaders
-- Chris Christiansen (IDC) on-camera endorsement alongside Kastner
-- Tandem will remain competitive in mission-critical OLTP via Himalaya scaling
-- [DEFERRED]
+- [OBS-001] Best open client-server platform for mission-critical workloads
+- [OBS-002] K-10000 tripling mission-critical transaction volume at UPS
+- [OBS-003] Diagnostic uses K10000 Himalaya parallelism — Linda Fuhrer VP MIS testimonial
+- [OBS-004] TPC-C results published at 1.3TB database scale
+- [OBS-005] Doubling processors doubles TPM throughput — linear MPP scalability
+- [OBS-006] Scalability, high availability, absolute levels of performance without paying a price premium
+- [OBS-007] On a dollars per transaction per second basis, Tandem is right up there with the leaders
+- [OBS-008] Chris Christiansen (IDC) on-camera endorsement alongside Kastner
+- [OBS-009] Tandem will remain competitive in mission-critical OLTP via Himalaya scaling
+- [OBS-010] [DEFERRED]

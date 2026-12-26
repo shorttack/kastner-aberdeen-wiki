@@ -11,9 +11,9 @@ vendor: "IBM"
 era: "1990s-present"
 lifecycle_at_study: "shipping"
 lifecycle_current: "legacy-supported"
-occurrence_count: 8
+occurrence_count: 11
 prescience_max: 5.0
-prescience_mean: 2.7
+prescience_mean: 3.6
 prescience_obs_count: 20
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 20
 
 ## Summary
 
+The IBM mainframe lineage, encompassing the S/370, S/390, and zSeries, is characterized by high initial costs and scarcity-driven operational techniques in its early years. In 1966 and 1969, compute time on these systems cost $360 per hour ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-003]]) ([[study-volume-1-about-the-author|OBS-010]]), leading to optimization practices such as JCL optimization and microsecond-level efficiency to manage expensive resources ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-004]]) ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-106]]). By the 1980s, IBM conducted secret benchmarks using two mainframes to challenge the enterprise computing industry ([[study-volume-1-introduction-physics-of-the-machine|OBS-019]]).
 
+During the 1990s, the technology faced strategic reassessments regarding its role in enterprise IT. Observations from 1993 suggested that mainframes did not provide a competitive differentiator and were not considered good long-term investments if MIS was the primary advantage ([[study-aberdeen-megatrends-mfa-cs-mis-1993-05-98fc87|OBS-004]]). However, the advent of the Internet created a paradoxical positive effect, making it easier to web-enable existing mainframe applications rather than replace them ([[study-sirius-web-enablement-b81ea8|OBS-005]]). This led to strategies such as upgrading in place to web-enable applications while keeping them on the mainframe, as opposed to rewriting applications from scratch on Web servers ([[study-sirius-web-enablement-b81ea8|OBS-004]]) ([[study-sirius-web-enablement-b81ea8|OBS-002]]).
+
+Adoption and integration challenges were noted in various contexts during this period. In 1990, scalability concerns were raised regarding a centralized mainframe proposal, with expert witnesses identifying that the architecture could not support required terminal counts and response times ([[study-unisys-florida-hrs-expert-witness-tallah-5b4524|OBS-036]]) ([[study-unisys-florida-hrs-expert-witness-tallah-5b4524|OBS-001]]). Initial system response times for interactive processing were measured in minutes, which was deemed unacceptable, though remediation efforts eventually improved these to 3-4 seconds ([[study-unisys-florida-hrs-expert-witness-tallah-5b4524|OBS-018]]) ([[study-unisys-florida-hrs-expert-witness-tallah-5b4524|OBS-013]]). Additionally, HP’s heterogeneous integration capabilities in 2003 were described as adequate but not world-leading, with only modest skills in IBM mainframe integration ([[study-hp-analyst-phone-call-6-204870|OBS-018]]).
+
+The platform also served as a primary focus for Y2K remediation efforts in 1998 due to COBOL date handling requirements ([[study-1998-y2k-report-f512fb|OBS-007]]). Despite earlier doubts about its long-term viability, the IBM mainframe (z/OS) remained in active production at major banks and government agencies nearly 30 years after the initial studies, demonstrating its survival into the post-Internet era ([[study-sirius-web-enablement-b81ea8|OBS-009]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

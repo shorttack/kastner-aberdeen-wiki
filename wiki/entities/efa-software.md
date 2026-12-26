@@ -8,7 +8,7 @@ source_csv: "_master_entities.csv"
 entity_id: "efa-software"
 entity_type: "company"
 sector: "Trading Systems"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1990s-2000s"
 occurrence_count: 1

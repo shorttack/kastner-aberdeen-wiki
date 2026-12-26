@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 1.82
+prescience_mean: 2.86
 prescience_obs_count: 11
 ---
 
@@ -38,16 +38,29 @@ prescience_obs_count: 11
 _Published 1994, author **Kevin Maney (USA Today)**, type **trade-press-feature**._
 
 
+## Summary
+
+The study examines the fallout from IBM’s decision to halt shipments of Pentium-based PCs in December 1994, following internal lab tests that identified a floating-point division (FDIV) bug [OBS-009]. This move highlighted a sharp disagreement between industry leaders regarding the severity of the defect, with Intel minimizing the risk while IBM maximized it [OBS-010]. The conflict centered on conflicting estimates of how often the error would occur in real-world usage, pitting Intel’s claim of one error every 27,000 years [OBS-004] against IBM’s finding of one error in 100 million calculations, which they translated to a frequency of once every 24 days [OBS-006] [OBS-005].
+
+Aberdeen Group analyst Peter Kastner provided key commentary on the immediate market consequences, stating that the entire industry would get bloodied by the dispute [OBS-001]. He predicted that the controversy would not benefit PC sales through the Christmas holiday season [OBS-002]. Kastner emphasized that IBM’s reputation as a large, respected name meant consumers would likely believe its warnings about the problem, thereby amplifying the negative impact on sales [OBS-001].
+
+Despite the alarm raised by IBM, Kastner offered a counterpoint regarding usage patterns, noting that most users do not perform 15 minutes of spreadsheet recalculations daily, but rather only seconds worth [OBS-003]. This perspective suggested that the practical likelihood of encountering the bug was lower than the worst-case scenarios implied by the 24-day estimate. Intel CEO Andy Grove supported this view by arguing that critics could always contrive situations to trigger the error [OBS-008].
+
+The financial markets reacted to the news, with Intel’s stock closing down 2% at $60.625, accompanied by trading volume of 16 million shares [OBS-007]. The situation also raised concerns about the potential scale of the replacement cycle, with worries that Intel could end up dealing with all its customers to resolve the issue [OBS-011].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- halted 12-Dec-1994 `[ps=5]`
-- could end up dealing with all customers `[ps=5]`
-- Intel minimizes, IBM maximizes `[ps=3]`
-- industry will get bloodied `[ps=2]`
-- once every 27,000 years `[ps=2]`
-- 1 in 100 million `[ps=2]`
-- once per 24 days `[ps=1]`
-- negative `[ps=0]`
-- seconds vs 15 minutes recalc daily `[ps=0]`
-- down 2% closing $60.625, 16M shares traded `[ps=0]`
-- you can always contrive situations `[ps=0]`
+- [OBS-009] halted 12-Dec-1994 `[ps=5]`
+- [OBS-011] could end up dealing with all customers `[ps=5]`
+- [OBS-010] Intel minimizes, IBM maximizes `[ps=3]`
+- [OBS-001] industry will get bloodied `[ps=2]`
+- [OBS-004] once every 27,000 years `[ps=2]`
+- [OBS-006] 1 in 100 million `[ps=2]`
+- [OBS-005] once per 24 days `[ps=1]`
+- [OBS-002] negative `[ps=0]`
+- [OBS-003] seconds vs 15 minutes recalc daily `[ps=0]`
+- [OBS-007] down 2% closing $60.625, 16M shares traded `[ps=0]`
+- [OBS-008] you can always contrive situations `[ps=0]`

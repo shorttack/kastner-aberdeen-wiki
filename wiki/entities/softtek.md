@@ -9,9 +9,9 @@ entity_id: "softtek"
 entity_type: "company"
 sector: "IT Outsourcing / Near-Shore Services"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1982-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

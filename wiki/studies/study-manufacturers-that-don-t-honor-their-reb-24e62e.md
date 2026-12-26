@@ -34,6 +34,6 @@ _Published 2008, author **HOGHAULER, Tracer76, JonnyFaster, Capt. Insane et al. 
 
 ## Top observations
 
-- Consumers forget, miss deadlines, or fail to submit all required documentation
-- 'Four of 10 people who are eligible for rebates never collect'
-- Capt. Insane disputes 'technology research firm' characterization, notes Aberdeen is part of Harte-Hanks (direct marketing)
+- [OBS-001] Consumers forget, miss deadlines, or fail to submit all required documentation
+- [OBS-002] 'Four of 10 people who are eligible for rebates never collect'
+- [OBS-003] Capt. Insane disputes 'technology research firm' characterization, notes Aberdeen is part of Harte-Hanks (direct marketing)

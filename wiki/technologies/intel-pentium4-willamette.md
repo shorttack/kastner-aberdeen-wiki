@@ -11,7 +11,7 @@ vendor: "Intel"
 era: "2000-2002"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Intel Pentium 4 Willamette (130nm) was the first Pentium 4 core, released November 2000. Shipped until 2002 when Northwood replaced it. Fully discontinued by Intel circa 2008 for the broader P4 line.', 'source': 'https://en.wikipedia.org/wiki/Pentium_4'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,15 +11,17 @@ vendor: "various"
 era: "1990-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # Videoconferencing
 
 > Traditional videoconferencing cited as context; later converged with web conferencing
+>
+> [merged from tech-video-conferencing] Video capability planned for CIS deployments; InSoft in Figure 2; evolved into modern unified communications
 
 
 ## Top observations

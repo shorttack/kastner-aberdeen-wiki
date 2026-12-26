@@ -24,8 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Decision Tool, Competitive Value Prospect Tool, WebEx Session, Tool Demo Guides — [[study-contract-aberdeen-engaglementltr-rev1-02-d5e80a]]
-- 2004-01-09 — [[study-contract-aberdeen-engaglementltr-rev1-02-d5e80a]]
-- 20 — [[study-contract-aberdeen-engaglementltr-rev1-02-d5e80a]]
-- 3 (conservative, industry norm, aggressive) — [[study-contract-aberdeen-engaglementltr-rev1-02-d5e80a]]
-- 3 months by Aberdeen, then Maxtor — [[study-contract-aberdeen-engaglementltr-rev1-02-d5e80a]]
+- Decision Tool, Competitive Value Prospect Tool, WebEx Session, Tool Demo Guides — [[study-maxtor-engagement-letter-nov2003]]
+- 3 months by Aberdeen, then Maxtor — [[study-maxtor-engagement-letter-nov2003]]

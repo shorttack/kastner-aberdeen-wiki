@@ -11,7 +11,7 @@ sector: "Consumer Electronics / Cameras"
 status: "active"
 successor: ""
 years_active: "1919-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

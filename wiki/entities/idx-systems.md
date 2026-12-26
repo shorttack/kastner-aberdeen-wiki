@@ -13,7 +13,7 @@ successor: "GE Healthcare (2006)"
 years_active: "1969-2006"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

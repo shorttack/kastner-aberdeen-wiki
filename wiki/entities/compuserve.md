@@ -11,9 +11,9 @@ sector: "online-information-services"
 status: "acquired"
 successor: "AOL (1998) -> partial assets to various"
 years_active: "1969-1998"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

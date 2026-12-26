@@ -3,28 +3,23 @@ title: "US Department of Justice"
 slug: "us-doj"
 page_type: "entity"
 tags: ["type/entity", "entity-type/government"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "us-doj"
 entity_type: "government"
 sector: "antitrust-enforcement"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1870-present"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # US Department of Justice
 
-> n testifying for Microsoft in its anti-trust trial with the U.S. Department of Justice;   - Compaq has a great worldwide Wintel channel already in
-
-
-## Summary
-
-
+> n testifying for Microsoft in its anti-trust trial with the U.S. Department of Justice; - Compaq has a great worldwide Wintel channel already in
 
 
 ## Top observations

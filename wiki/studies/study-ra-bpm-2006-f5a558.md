@@ -16,11 +16,11 @@ source_file: "source/_raw_text.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 120
 ---
 
@@ -40,28 +40,28 @@ _Published 2006, author **Peter S. Kastner, Aberdeen Group**, type **employer-re
 
 ## Top observations
 
-- 58% `[ps=0]`
-- 160+ Global 5000 enterprises `[ps=0]`
-- 30 `[ps=0]`
-- 42% `[ps=0]`
-- 50% `[ps=0]`
-- 18% `[ps=0]`
-- 10% `[ps=0]`
-- 9% `[ps=0]`
-- 12% `[ps=0]`
-- 2x `[ps=0]`
-- 94% `[ps=0]`
-- 87% `[ps=0]`
-- 84% `[ps=0]`
-- 5% `[ps=0]`
-- $101K-$500K `[ps=0]`
-- >20% `[ps=0]`
-- ~18% `[ps=0]`
-- ~12% `[ps=0]`
-- 1 minute or less `[ps=0]`
-- 35% `[ps=0]`
-- 52% `[ps=0]`
-- 13% `[ps=0]`
-- 22% `[ps=0]`
-- 72% `[ps=0]`
-- 6% `[ps=0]`
+- [OBS-121] 58% `[ps=0]`
+- [OBS-001] 160+ Global 5000 enterprises `[ps=0]`
+- [OBS-002] 30 `[ps=0]`
+- [OBS-003] 42% `[ps=0]`
+- [OBS-004] 50% `[ps=0]`
+- [OBS-005] 18% `[ps=0]`
+- [OBS-006] 10% `[ps=0]`
+- [OBS-007] 9% `[ps=0]`
+- [OBS-008] 12% `[ps=0]`
+- [OBS-009] 2x `[ps=0]`
+- [OBS-010] 94% `[ps=0]`
+- [OBS-011] 87% `[ps=0]`
+- [OBS-012] 84% `[ps=0]`
+- [OBS-013] 5% `[ps=0]`
+- [OBS-014] $101K-$500K `[ps=0]`
+- [OBS-015] >20% `[ps=0]`
+- [OBS-016] ~18% `[ps=0]`
+- [OBS-017] ~12% `[ps=0]`
+- [OBS-018] 1 minute or less `[ps=0]`
+- [OBS-019] 35% `[ps=0]`
+- [OBS-020] 52% `[ps=0]`
+- [OBS-021] 13% `[ps=0]`
+- [OBS-022] 22% `[ps=0]`
+- [OBS-023] 72% `[ps=0]`
+- [OBS-024] 6% `[ps=0]`

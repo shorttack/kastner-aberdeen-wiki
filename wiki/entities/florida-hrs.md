@@ -3,7 +3,7 @@ title: "Florida HRS (Department of Health and Rehabilitative Services)"
 slug: "florida-hrs"
 page_type: "entity"
 tags: ["type/entity", "entity-type/agency"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "florida-hrs"
 entity_type: "agency"
@@ -13,18 +13,13 @@ successor: "Florida Department of Children and Families"
 years_active: "1969-1996"
 occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 0.88
+prescience_mean: null
 prescience_obs_count: 16
 ---
 
 # Florida HRS (Department of Health and Rehabilitative Services)
 
 > Buyer agency; accepted EDS/IBM bid over Unisys; FLORIDA System project 1989-1993+; later became Florida Dept. of Children & Families. Reused from cache.
-
-
-## Summary
-
-
 
 
 ## Top observations

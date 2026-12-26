@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 1.8
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -38,10 +38,21 @@ prescience_obs_count: 5
 _Published 1983, author **Stratus Computer engineering (uncredited)**, type **internal-engineering-document**._
 
 
+## Summary
+
+The 1983 internal benchmark guide from Stratus Computer, titled 'TP-1 Performance Model,' serves as the earliest recovered internal performance document in the corpus [Abstract]. It defines the TP-1 model, which acts as a predecessor to the later ET1 benchmark, and outlines a specific transaction processing pattern involving a COBOL/TPF requester and a PL/1 server [OBS-004]. The model operates on a delay interval for transactions, excludes screen and communication I/O, and utilizes duplicated servers with varied file types and sizes [OBS-004].
+
+Key findings from the study indicate that cache utilization significantly impacts performance, while disk type, count, and file size are the dominant factors affecting results [OBS-005]. The document observes that employing multiple server copies greatly improves performance and recommends that server priority should exceed requester priority [OBS-005]. These tuning observations are presented alongside the structural definition of the TP-1 model, with a comparison section against Tandem systems located behind the model definition [Abstract].
+
+The study reports specific transaction per second (tps) figures for different file configurations. A small relative file configuration yielded 2.9 tps with 69% CPU usage and 18.0 disk I/O per second [OBS-001]. A large relative file configuration resulted in 2.3 tps with 94.7% CPU usage [OBS-002]. For large indexed files, performance ranged from 1.5 to 1.8 tps, depending on memory and server-queue topology, with the best result being 1.8 tps [OBS-003].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Cache utilization significant; disk type/count/file-size dominant; multiple server copies help; server priority > requester priority `[ps=5]`
-- Requester (COBOL/TPF) + Server (PL/1) pattern; transactions on delay interval; no screen/comm I/O; duplicated servers; varied file types/sizes `[ps=4]`
-- 2.9 `[ps=0]`
-- 2.3 `[ps=0]`
-- 1.8 `[ps=0]`
+- [OBS-005] Cache utilization significant; disk type/count/file-size dominant; multiple server copies help; server priority > requester priority `[ps=5]`
+- [OBS-004] Requester (COBOL/TPF) + Server (PL/1) pattern; transactions on delay interval; no screen/comm I/O; duplicated servers; varied file types/sizes `[ps=4]`
+- [OBS-001] 2.9 `[ps=0]`
+- [OBS-002] 2.3 `[ps=0]`
+- [OBS-003] 1.8 `[ps=0]`

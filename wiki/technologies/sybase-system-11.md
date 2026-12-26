@@ -11,19 +11,25 @@ vendor: "Sybase's RDBMS with Named Caches (up to 2GB per cache) variable block I
 era: "evolved"
 lifecycle_at_study: "System 11 superseded by later Sybase/SAP versions; SAP ASE (Adaptive Server Enterprise) is current successor"
 lifecycle_current: "1995"
-occurrence_count: 2
-prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 8
+occurrence_count: 4
+prescience_max: 4.0
+prescience_mean: null
+prescience_obs_count: 10
 ---
 
 # Sybase System 11
 
 > SAP ASE (Adaptive Server Enterprise)
+>
+> [merged from TECH-SYB11-001] Successor to Sybase System 10. Lacked row-level locking at time of study. Evolved into Adaptive Server Enterprise (ASE). Retired after SAP acquisition.
+>
+> [merged from sybase-system11] Database used by Intershop; distinguishes from ODBC-based mid-range products
 
 
 ## Top observations
 
+- Migration to System 11 requires hardware expansion, stored procedure rewrites, administrator retraining `[ps=4]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Less than 4% of $13B RDBMS market `[ps=0]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - 3 x-times `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
 - 5 x-times `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
 - 85 percent `[ps=0]` — [[study-aberdeen-1995-limd-technology]]

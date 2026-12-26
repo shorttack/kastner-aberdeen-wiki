@@ -11,7 +11,7 @@ vendor: "Digital Equipment Corporation"
 era: ""
 lifecycle_at_study: "obsolete"
 lifecycle_current: "DEC's All-in-1 office automation suite discontinued after DEC acquisition by Compaq. No modern successor."
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ vendor: "IBM/Motorola"
 era: "1994-2000s"
 lifecycle_at_study: "Growth"
 lifecycle_current: "Niche/Embedded (processor line continued in embedded; PPC for desktop ended)"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,15 +11,17 @@ sector: "industry-analyst"
 status: "active"
 successor: ""
 years_active: "1990s-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Roger Kay
 
 > Endpoint Technologies Associates analyst; ex-Gartner (quoted here as Gartner analyst)
+>
+> [merged from roger-kay] IDC analyst at time (later Endpoint Technologies)
 
 
 ## Top observations

@@ -8,9 +8,9 @@ source_csv: "_master_entities.csv"
 entity_id: "forbes"
 entity_type: "institution"
 sector: "business-press"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
-years_active: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
+years_active: "Deferred Review"
 occurrence_count: 1
 prescience_max: null
 prescience_mean: null

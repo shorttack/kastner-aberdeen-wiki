@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "bill-ojile"
 entity_type: "person"
 sector: "fault-tolerant-computing-sales"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1985-1990s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

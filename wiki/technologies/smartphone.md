@@ -11,9 +11,9 @@ vendor: "multiple (Apple, Samsung, etc.)"
 era: "2007-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "ubiquitous"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 3.17
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

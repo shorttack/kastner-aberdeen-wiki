@@ -11,9 +11,9 @@ vendor: "Microsoft"
 era: "2002-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'Original Tablet PC (Windows-based pen tablet) evolved into modern tablets (iPad, Android, Surface). Known answer applied.', 'source': 'known'}"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 1.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

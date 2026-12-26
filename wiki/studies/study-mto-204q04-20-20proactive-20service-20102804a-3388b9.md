@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "mto-204q04-20-20proactive-20service-20102804a-3388b9"
 author: "Chris Selland / Aberdeen Group"
-date: "2010-01-01"
-pub_year: 2010
+date: "2004"
+pub_year: 2004
 type: "research-agenda"
 subject_domain: "CRM"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > A research preview for a planned Aberdeen study examining how companies can transform Contact Centers from reactive, cost-focused operations into proactive, revenue-generating capabilities. It describes the hypothesis, research approach (a survey with CRM Magazine plus interviews), target audience, and time frame (4Q04), led by analyst Chris Selland.
 
 
-_Published 2010, author **Chris Selland / Aberdeen Group**, type **research-agenda**._
+_Published 2004, author **Chris Selland / Aberdeen Group**, type **research-agenda**._
 
 
 ## Top observations
 
-- This study analyzes Proactive Service: The Next-Generation Contact Center using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Proactive Service: The Next-Generation Contact Center using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

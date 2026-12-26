@@ -11,15 +11,15 @@ sector: "Internet Retail"
 status: "acquired"
 successor: "Columbia House/BMG Direct -> Amazon"
 years_active: "1994-2000"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # CDNow
 
-> time they make a purchase.  Currently, online music vendor CDNow accepts payments from customers’ digital wallets “to make t
+> time they make a purchase. Currently, online music vendor CDNow accepts payments from customers’ digital wallets “to make t
 
 
 ## Top observations

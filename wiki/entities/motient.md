@@ -13,7 +13,7 @@ successor: "TerreStar Networks; Dish Network (2011)"
 years_active: "1988-2011"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

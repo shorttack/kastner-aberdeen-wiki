@@ -34,13 +34,13 @@ _Published 2005, author **Liz Ryon (Intel SAS-Industry Analyst Relations Group)*
 
 ## Top observations
 
-- Craig Barrett (then Intel CEO, 2005) personally delivered the Spring IDF 2005 opening keynote — his final year as CEO before transition to Chairman.
-- Spring IDF 2005 scheduled a dedicated Multicore Briefing (Tue 10:45-11:45 AM), six months before Fall IDF's multi-core mega-briefing — showing Intel's consistent multi-core drumbeat throughout 2005.
-- Intel delivered multicore processors in 2005 as predicted. Intel Pentium D (dual-core desktop) shipped May 26, 2005. Paxville MP (dual-core server Xeon) shipped November 1, 2005. Core Duo (Yonah, mobile) shipped January 2006. Multicore was in production by end-2005.
-- Dedicated 'Virtualization Technology 101 - Usage Models & Benefits' briefing on Wednesday indicates Intel was still educating analysts on virtualization use cases in early 2005.
-- Flash Products Group briefing at Spring IDF 2005 shows flash was still a strategic Intel business unit in early 2005 (later divested via IMFT JV with Micron in 2006, ultimately sold to Micron in 2012).
-- TMG (Technology & Manufacturing Group) briefing — process node roadmap update delivered to analysts.
-- Dedicated UWB / Wireless USB Briefing at W Hotel on Wednesday suggests Intel was bullish on Wireless USB at Spring IDF 2005.
-- UWB (Ultra-Wideband) failed to achieve mass market adoption as predicted. The WiMedia Alliance IEEE 802.15.3a standardization process stalled; the task group disbanded January 2006. Wireless USB based on WiMedia saw limited consumer adoption. WiMedia Alliance dissolved in 2009. Wireless USB never achieved mass adoption, replaced by USB 3.0 and Wi-Fi.
-- CE-ATA Briefing and Class on Thursday reflects Intel's push for a small-form-factor storage interface for consumer electronics; eventually superseded by eMMC and UFS.
-- Closing CTO Panel on Thursday was a standing IDF format — gathering industry CTOs for joint Q&A moderated by Intel.
+- [OBS-001] Craig Barrett (then Intel CEO, 2005) personally delivered the Spring IDF 2005 opening keynote — his final year as CEO before transition to Chairman.
+- [OBS-002] Spring IDF 2005 scheduled a dedicated Multicore Briefing (Tue 10:45-11:45 AM), six months before Fall IDF's multi-core mega-briefing — showing Intel's consistent multi-core drumbeat throughout 2005.
+- [OBS-003] Intel delivered multicore processors in 2005 as predicted. Intel Pentium D (dual-core desktop) shipped May 26, 2005. Paxville MP (dual-core server Xeon) shipped November 1, 2005. Core Duo (Yonah, mobile) shipped January 2006. Multicore was in production by end-2005.
+- [OBS-004] Dedicated 'Virtualization Technology 101 - Usage Models & Benefits' briefing on Wednesday indicates Intel was still educating analysts on virtualization use cases in early 2005.
+- [OBS-005] Flash Products Group briefing at Spring IDF 2005 shows flash was still a strategic Intel business unit in early 2005 (later divested via IMFT JV with Micron in 2006, ultimately sold to Micron in 2012).
+- [OBS-006] TMG (Technology & Manufacturing Group) briefing — process node roadmap update delivered to analysts.
+- [OBS-007] Dedicated UWB / Wireless USB Briefing at W Hotel on Wednesday suggests Intel was bullish on Wireless USB at Spring IDF 2005.
+- [OBS-008] UWB (Ultra-Wideband) failed to achieve mass market adoption as predicted. The WiMedia Alliance IEEE 802.15.3a standardization process stalled; the task group disbanded January 2006. Wireless USB based on WiMedia saw limited consumer adoption. WiMedia Alliance dissolved in 2009. Wireless USB never achieved mass adoption, replaced by USB 3.0 and Wi-Fi.
+- [OBS-009] CE-ATA Briefing and Class on Thursday reflects Intel's push for a small-form-factor storage interface for consumer electronics; eventually superseded by eMMC and UFS.
+- [OBS-010] Closing CTO Panel on Thursday was a standing IDF format — gathering industry CTOs for joint Q&A moderated by Intel.

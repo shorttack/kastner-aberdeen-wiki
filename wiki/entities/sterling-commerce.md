@@ -3,7 +3,7 @@ title: "Sterling Commerce Inc."
 slug: "sterling-commerce"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "sterling-commerce"
 entity_type: "company"
@@ -11,20 +11,15 @@ sector: "Enterprise Software / EDI"
 status: "acquired"
 successor: "AT&T (2000), then SBC, then Oracle (2011)"
 years_active: "1975-present"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # Sterling Commerce Inc.
 
 > Number two EDI/VAN integrator; most progressive in moving from VAN to Internet/EDI; second in size only to GEIS; broadest product offerings in industry; EDI/EFT and internet-enabled marketing-to-sales-to-order EC channels
-
-
-## Summary
-
-
 
 
 ## Top observations

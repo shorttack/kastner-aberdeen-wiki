@@ -11,9 +11,9 @@ vendor: "Intel Corporation"
 era: "2000-2005"
 lifecycle_at_study: "current-2002"
 lifecycle_current: "legacy-supplanted"
-occurrence_count: 45
+occurrence_count: 88
 prescience_max: 5.0
-prescience_mean: 1.28
+prescience_mean: 3.53
 prescience_obs_count: 46
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 46
 
 ## Summary
 
+The Intel Pentium 4 is a microprocessor that served as a dominant market benchmark, with its clock-speed marketing strategy setting expectations that competitors like AMD had to counter ([[study-2002-amd-s-gigahertz-equiva-nexperienced-buyers-accept--6f6050|OBS-011]]). By 2002, the Pentium 4 had become the reference platform for AMD’s equivalency claims ([[study-2002-amd-s-gigahertz-equiva-nexperienced-buyers-accept--6f6050|OBS-010]]). The product line structure evolved to include three differently structured variants: 400 MHz FSB, 533 MHz FSB, and Hyper-Threading (HT) models ([[study-dct-intel-processor-prices-2003-01|OBS-013]]). These variants were bifurcated by front-side bus speed, with 400 MHz models filling the mid-tier between Celeron processors and the higher-end 533 MHz FSB chips ([[study-dct-intel-processor-prices-2003-01-mx|OBS-004]]).
 
+Adoption and pricing dynamics were characterized by rapid price erosion and product segmentation. In 2002, the introduction of faster models pushed slower predecessors down into lower price bands rather than eliminating them ([[study-dct-intel-processor-prices-2003-01-mx|OBS-011]]). For instance, the Pentium 4 2.4 GHz model fell to the same $900 price category as the 1.8/2.0 GHz models in January 2003, driven by the introduction of the 3.06 GHz HT Pentium 4 ([[study-dct-intel-processor-prices-2003-01-mx|OBS-006]]). Analysts predicted that the 2.0 GHz processor’s end was near because Intel could not sustain multiple families in the same price bracket for long ([[study-dct-intel-processor-prices-2003-01-mx|OBS-007]]). By late 2002, the 2.26 GHz model had disappeared from good-value deals ([[study-dct-intel-processor-prices-2003-01-mx|OBS-004]]), while specific price points, such as $1,050, were identified as sweet spots for acquiring 2.4 GHz or 2.53 GHz configurations ([[study-dct-weekly-2002-11-03-mx|OBS-002]]).
+
+The technology’s lifecycle was defined by a race toward higher clock speeds, with a roadmap projecting desktop MHz to rise from 2.2 to 3.6 GHz within 18 months ([[study-dct-segment-priorities-matrix-2003|OBS-006]]). This trajectory was realized when the Pentium 4 560 reached 3.6 GHz in June 2004, staying within the anticipated timeline ([[study-dct-segment-priorities-matrix-2003|OBS-021]]). However, the NetBurst architecture hit a thermal ceiling at 3.8 GHz with the P4 570J by November 2004 ([[study-dct-segment-priorities-matrix-2003|OBS-021]]). Consequently, Intel cancelled the 4 GHz Pentium 4 roadmap in 2005 and pivoted to the Core microarchitecture, confirming that the clock-speed race had hit a wall ([[study-power-macs-won-t-hit-3ghz-this-year-anal-73ad0f|OBS-009]]).
+
+During its peak, the Pentium 4 offered performance advantages at higher clock speeds, such as 2.566 GHz, outperforming AMD processors, though AMD retained a price advantage ([[study-dct-dceit-observations-2002-06|OBS-006]]). The processor also saw adoption in mobile markets, where Pentium 4 laptops represented a major performance improvement ([[study-dct-segment-priorities-matrix-2003|OBS-007]]). Despite Intel’s marketing dominance, competitive pressures existed; for example, dual 2.0 GHz PowerPC G5 systems beat Intel Xeon and Pentium 4 processors in SPEC CPU 2000 integer and floating-point calculations ([[study-dct-apple-powermac-g5-2003-06-mx|OBS-004]]). Intel was expected to close this performance gap by increasing clock speeds ([[study-dct-apple-powermac-g5-2003-06-mx|OBS-012]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

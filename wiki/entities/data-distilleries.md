@@ -11,10 +11,10 @@ sector: "data-mining-software"
 status: "acquired"
 successor: "SPSS / IBM"
 years_active: "1993-2003"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 2
+prescience_max: -1.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Data Distilleries
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- acquired_spss_2000_spss_acquired_ibm_2009 `[ps=-1]` — [[study-1997-data-mining-buying-guide-71e463]]

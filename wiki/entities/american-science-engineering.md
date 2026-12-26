@@ -11,15 +11,17 @@ sector: "electronics-instrumentation"
 status: "active"
 successor: "Rapiscan Systems (acquired 2016)"
 years_active: "1958-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 2.83
-prescience_obs_count: 6
+prescience_mean: 3.4
+prescience_obs_count: 8
 ---
 
 # American Science & Engineering (AS&E)
 
 > Cambridge MA developer of ASEP two-way power-line metering system
+>
+> [merged from american-science-and-engineering] Cambridge MA scientific-engineering firm; ADL audited their CAT-scanning FORTRAN.
 
 
 ## Top observations
@@ -29,4 +31,7 @@ prescience_obs_count: 6
 - Small lifestyle change enables savings; Ralph Abbott (AS&E VP) asserts users will adopt TOU `[ps=3]` — [[study-minicomputer-news-ase-asep-1979-2b5327]]
 - Utilities in ~12 states using ASEP on experimental basis in 1979 `[ps=3]` — [[study-minicomputer-news-ase-asep-1979-2b5327]]
 - Individual meter usage checkable as often as every 30 minutes or as infrequently as monthly `[ps=3]` — [[study-minicomputer-news-ase-asep-1979-2b5327]]
+- ASEP was a two-way power-line communications system controlled by a Data General Eclipse S-230 minicomputer with 256K core memory `[ps=0]` — [[study-adl-ase-asep-two-way-power-communications-1979-b8c001]]
+- Data General Eclipse S-230 with 256K core memory served as ASEP system controller `[ps=0]` — [[study-adl-ase-asep-two-way-power-communications-1979-b8c001]]
 - Florida, Wisconsin, Missouri, New Jersey, Minnesota, California `[ps=0]` — [[study-minicomputer-news-ase-asep-1979-2b5327]]
+- Kastner led team auditing FORTRAN source of pioneering AS&E Computer-Aided Tomography (CAT) product to avoid radiation overexposure — [[study-adl-commercial-engagements-kastner-1972-1979-b8b001]]

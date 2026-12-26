@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "Discontinued (superseded by IBM Rational and Eclipse-based tools)"
-occurrence_count: 0
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- IBM offers VisualAge for almost every programming language. — [[study-the-new-face-of-application-development-89e2ba]]

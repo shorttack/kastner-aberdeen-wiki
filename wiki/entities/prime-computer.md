@@ -10,10 +10,10 @@ entity_type: "company"
 sector: "computer hardware / minicomputers"
 status: "dissolved"
 successor: "Computervision spinoff (1988-1992); Computervision acquired by Parametric Technology Corp 1998; Prime brand discontinued"
-years_active: "[DEFERRED]"
-occurrence_count: 13
+years_active: "Deferred Review"
+occurrence_count: 31
 prescience_max: 5.0
-prescience_mean: 2.38
+prescience_mean: 3.87
 prescience_obs_count: 88
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 88
 
 ## Summary
 
+Prime Computer, Inc. was founded in 1972 by a group from MIT and specialized in 32-bit minicomputers for scientific users ([[study-charles-t-casale-influence-cdfb3f|OBS-002]]). By 1978, the company was recognized as one of a dozen minicomputer vendors capable of selling machines that real businesses could operate without requiring a specialized group of systems programmers ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-075]]). The firm’s market position was highlighted in 1979 when it was identified as the top-performing stock on the New York Stock Exchange ([[study-volume-1-about-the-author|OBS-028]]). This momentum continued into 1980, when Prime remained the number-one moving stock on the NYSE, achieving a gain of approximately 272 percent for the year ([[study-volume-1-ch04-prime-computer-1979-1981|OBS-006]]) ([[study-volume-1-appendix-career-timeline|OBS-020]]) ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-003]]).
 
+The company’s technology relied on the Pick operating system, which was developed in the 1960s for inventory and distribution systems and utilized multi-value fields in dynamic arrays rather than a relational column-row structure ([[study-volume-1-ch04-prime-computer-1979-1981|OBS-012]]). In April 1980, Prime unveiled a new product line targeting managers and professionals that integrated word processing, data processing, and electronic mail ([[study-charles-t-casale-influence-cdfb3f|OBS-003]]). By May 1984, the company launched the Model 2250 super-minicomputer, which was designed for office environments lacking climate control and offered a competitive price-performance ratio ([[study-charles-t-casale-influence-cdfb3f|OBS-006]]). Strategic decisions during this period included a move toward distributed departmental minicomputers, such as the Prime 750, driven by the intuition of Moore’s Law as the mainframe’s price-performance monopoly collapsed ([[study-translating-early-skills-and-experiences-15bb2d|OBS-008]]).
+
+Financially, Prime’s total planned-market product revenue worldwide was $117.7 million in 1980 and rose to $217.0 million in 1981 ([[study-prime-industry-product-5-year-plan-1981-0a3546|OBS-002]]) ([[study-prime-industry-product-5-year-plan-1981-0a3546|OBS-003]]). However, the company experienced its first quarterly income slump in ten years in the spring of 1983, an event that prompted concerns regarding its long-term viability and led to the resignation of several key executives ([[study-charles-t-casale-influence-cdfb3f|OBS-007]]). Internal planning documents from 1981 identified five near-term product gaps, including needs for a programmable parallel-channel interface, improved floating-point precision, full ANSI intermediate level COBOL, enhanced FORTRAN 77 performance, and a Hyperchannel interface ([[study-prime-industry-product-5-year-plan-1981-0a3546|OBS-006]]). The strategic thesis at the time suggested that product development attention should focus on requirements common to all markets ([[study-prime-industry-product-5-year-plan-1981-0a3546|OBS-001]]).
+
+The company’s trajectory is described as having a compelling short-term narrative in 1980, based on tightly integrated hardware, operating systems, and applications that delivered faster results than IBM-compatible systems, but this approach proved incorrect in the long run as x86 and Unix economics took over ([[study-volume-1-ch04-prime-computer-1979-1981|OBS-066]]). The minicomputer era ended not because hardware performance declined, but because the economics of standardized x86 processors and open operating systems overwhelmed the advantages of proprietary platforms ([[study-volume-1-ch04-prime-computer-1979-1981|OBS-068]]). Prime is also noted as a site where market battles occurred alongside competitors such as Stratus and DEC ([[study-volume-1-introduction-physics-of-the-machine|OBS-031]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

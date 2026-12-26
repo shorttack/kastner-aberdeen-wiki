@@ -11,9 +11,9 @@ vendor: "Intel"
 era: "2003-2007"
 lifecycle_at_study: "emerging-to-mature"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Intel Centrino brand ended ~2009, replaced by Core branding. Known answer applied.', 'source': 'known'}"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.37
+prescience_mean: 4.09
 prescience_obs_count: 19
 ---
 
@@ -43,3 +43,4 @@ prescience_obs_count: 19
 - Over 5 hours `[ps=0]` — [[study-intel-centrino-pk-8ecf9a]]
 - 6 months or less `[ps=0]` — [[study-intel-centrino-pk-8ecf9a]]
 - [UNVERIFIED] `[ps=0]` — [[study-intel-centrino-pk-8ecf9a]]
+- Peter Kastner believes Intel's Centrino wireless push is a direct stimulus for an upcoming Wi-Fi crash as more wireless notebook computers are used at home. — [[study-is-the-wi-fi-end-nigh-826260]]

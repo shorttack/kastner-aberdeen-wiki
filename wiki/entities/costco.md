@@ -9,17 +9,17 @@ entity_id: "costco"
 entity_type: "company"
 sector: "PC-retail"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1983-present"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Costco
 
-> need to use with a camera."  (Boston male)   "They'll be at Costco and places like that, where you can buy them in bulk."  (Sa
+> need to use with a camera." (Boston male) "They'll be at Costco and places like that, where you can buy them in bulk." (Sa
 
 
 ## Top observations

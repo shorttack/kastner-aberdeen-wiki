@@ -11,9 +11,9 @@ vendor: "Stratus"
 era: "1980-present"
 lifecycle_at_study: "newly-launched-1982"
 lifecycle_current: "active-in-stratus-ftServer"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

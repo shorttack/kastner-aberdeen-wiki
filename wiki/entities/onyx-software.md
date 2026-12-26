@@ -11,9 +11,9 @@ sector: "CRM-software"
 status: "acquired"
 successor: "Consona Corporation (2004)"
 years_active: "1994-2004"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

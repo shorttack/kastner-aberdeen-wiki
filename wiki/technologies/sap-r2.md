@@ -11,9 +11,9 @@ vendor: "SAP AG"
 era: "1970s-2004"
 lifecycle_at_study: "superseded"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'SAP R/2 (mainframe-based predecessor to R/3) was discontinued decades ago. SAP R/3 evolved to SAP ECC/S/4HANA. SAP R/2 has no active support.', 'source': 'General SAP product history'}"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

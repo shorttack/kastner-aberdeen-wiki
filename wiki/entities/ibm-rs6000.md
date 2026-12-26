@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # IBM RS/6000
 
-> lability Myth|Clabby, Joe|Technology<br>Viewpoint|| |Nov-96|IBM RS/6000:  Investment Protection Promises Kept|Willmott, Tom|Impact|
+> lability Myth|Clabby, Joe|Technology<br>Viewpoint|| |Nov-96|IBM RS/6000: Investment Protection Promises Kept|Willmott, Tom|Impact|
 
 
 ## Top observations

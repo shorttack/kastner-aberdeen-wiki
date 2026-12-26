@@ -11,7 +11,7 @@ sector: "PC-retail"
 status: "unknown"
 successor: ""
 years_active: "1984-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # CDW Corp.
 
-> Primary street-price source. [REVIEW]
+> Primary street-price source. (Deferred Review)
 
 
 ## Top observations

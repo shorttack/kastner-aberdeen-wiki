@@ -11,7 +11,7 @@ sector: "trade-press"
 status: "defunct"
 successor: "Cahners Publishing; absorbed/discontinued early 1990s"
 years_active: "1968-1990s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

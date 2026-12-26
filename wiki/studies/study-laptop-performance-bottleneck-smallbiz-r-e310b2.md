@@ -38,11 +38,24 @@ prescience_obs_count: 6
 _Published 2002, author **Ramon Ray (Smallbiztechnology.com blog), quoting NewsFactor (Peter Kastner, Aberdeen Group)**, type **blog-reblog**._
 
 
+## Summary
+
+The study examined the performance limitations of mobile computing hardware, specifically identifying hard drive speed as a critical factor in overall system responsiveness [OBS-001]. It highlighted that designers of mobile disk drives faced unique constraints, including less space, less power, and the need for greater shock resistance compared to desktop units [OBS-003]. Consequently, disk drives were identified as the most noticeable lagging component in mobile devices at the time [OBS-003].
+
+A key finding was that hard drive speed accounted for a significant portion of overall computing responsiveness, according to Peter Kastner of the Aberdeen Group [OBS-001]. The material also noted that while mobile drives had to meet stricter physical and power requirements, their performance lag remained a primary bottleneck for users [OBS-003].
+
+The material states that Ramon Ray predicted users could eventually ditch their desktop computers once laptops, docking stations, and external monitors reached sufficient parity [OBS-002]. This forecast anticipated the laptop-as-primary-device trend roughly five to six years before it became mainstream [OBS-004].
+
+Later outcomes confirmed that US consumer notebook shipments exceeded desktop shipments for the first time in the second quarter of 2008 [OBS-005]. Additionally, the material notes that by 2015, the majority of new consumer laptops shipped with solid-state drives, and by 2018, SSDs had become the default, a shift driven by the I/O bottleneck reasoning articulated in 2002 [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- 'Hard drive speed counts for an awful lot of overall computing responsiveness' — Peter Kastner, EVP and Chief Research Officer, Aberdeen Group, to NewsFactor `[ps=5]`
-- Ray predicts users can ditch desktops once laptops + docking + external displays reach parity `[ps=5]`
-- 'Get a good laptop, docking station, external monitor and a few more things... and then ditch your desktop' `[ps=4]`
-- Designers of mobile disk drives face unique constraints: less space, less power, more shock-resistant than desktop HDDs; disk drives are the most noticeable lagging mobile component `[ps=4]`
-- Q2 2008: US consumer notebook shipments exceeded desktop shipments for the first time (Gartner/IDC data). Laptop-as-primary-device pattern became mainstream ~5-6 years after Ray's prediction. `[ps=4]`
-- By 2015 majority of new consumer laptops shipped with SSDs; by 2018 SSDs were the default. The shift was driven by exactly the I/O-bottleneck reasoning Kastner articulated in 2002. `[ps=2]`
+- [OBS-001] 'Hard drive speed counts for an awful lot of overall computing responsiveness' — Peter Kastner, EVP and Chief Research Officer, Aberdeen Group, to NewsFactor `[ps=5]`
+- [OBS-004] Ray predicts users can ditch desktops once laptops + docking + external displays reach parity `[ps=5]`
+- [OBS-002] 'Get a good laptop, docking station, external monitor and a few more things... and then ditch your desktop' `[ps=4]`
+- [OBS-003] Designers of mobile disk drives face unique constraints: less space, less power, more shock-resistant than desktop HDDs; disk drives are the most noticeable lagging mobile component `[ps=4]`
+- [OBS-005] Q2 2008: US consumer notebook shipments exceeded desktop shipments for the first time (Gartner/IDC data). Laptop-as-primary-device pattern became mainstream ~5-6 years after Ray's prediction. `[ps=4]`
+- [OBS-006] By 2015 majority of new consumer laptops shipped with SSDs; by 2018 SSDs were the default. The shift was driven by exactly the I/O-bottleneck reasoning Kastner articulated in 2002. `[ps=2]`

@@ -11,15 +11,17 @@ vendor: "J.D. Edwards -> PeopleSoft -> Oracle"
 era: "1977-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.25
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # JD Edwards EnterpriseOne
 
 > ERP for mid-market manufacturing/distribution; survived acquisition chain; Oracle still actively sells JDE EnterpriseOne as of 2026
+>
+> [merged from oracle-jd-edwards] Acquired with PeopleSoft; JDE still actively sold for manufacturing/distribution verticals 2026
 
 
 ## Top observations

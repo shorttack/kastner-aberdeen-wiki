@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'mature', 'notes': 'Midline (NL-SAS/SATA) disk drives for capacity storage tiers remain in active production and use. Still widely deployed in high-capacity storage arrays and cloud storage infrastructure. Competing with higher-capacity HDDs and object storage.', 'source': 'General knowledge'}"
 occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 3.13
+prescience_mean: 3.69
 prescience_obs_count: 15
 ---
 

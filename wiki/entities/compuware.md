@@ -11,15 +11,17 @@ sector: "software-testing-and-development-tools"
 status: "acquired"
 successor: "Thoma Bravo (2014); Dynatrace spun off as separate public company"
 years_active: "1973-present"
-occurrence_count: 1
+occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 1.45
-prescience_obs_count: 11
+prescience_mean: 3.4
+prescience_obs_count: 12
 ---
 
 # Compuware Corporation
 
 > HQ Farmington Hills MI; revenues >$600M FY1996; NASDAQ: CPWR; taken private by Thoma Bravo 2014 for $2.4B; acquired by BMC 2020 for $2B; products absorbed into BMC AMI
+>
+> [merged from compuware-corp] Original Compuware Corp acquired by Thoma Bravo in 2014; note: Compuware Technology Inc. is a separate Taiwanese PSU company, not related
 
 
 ## Top observations
@@ -29,6 +31,7 @@ prescience_obs_count: 11
 - Full lifecycle support (create-execute-identify-correct) vs competitors' point-tool approach `[ps=3]` — [[study-qacenter-automated-software-quality-from-start-to--b7003b]]
 - Common scripting language encompassing all QACenter tools needed for product coherence `[ps=3]` — [[study-qacenter-automated-software-quality-from-start-to--b7003b]]
 - Consistent financially stable supplier; long-term commitment to development tools market matched by few suppliers `[ps=3]` — [[study-qacenter-automated-software-quality-from-start-to--b7003b]]
+- Profiled as strong Y2K tools provider `[ps=0]` — [[study-1998-y2k-report-f512fb]]
 - >$600 million for fiscal year 1996 `[ps=0]` — [[study-qacenter-automated-software-quality-from-start-to--b7003b]]
 - $184.3 million; +31.7% vs Q2 FY1996 `[ps=0]` — [[study-qacenter-automated-software-quality-from-start-to--b7003b]]
 - Tight integration with Oracle Developer/2000 expected to be maintained and extended `[ps=0]` — [[study-qacenter-automated-software-quality-from-start-to--b7003b]]

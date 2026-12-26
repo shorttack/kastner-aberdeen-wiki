@@ -11,7 +11,7 @@ vendor: "USL/AT&T-NCR"
 era: "1983-1990"
 lifecycle_at_study: "production"
 lifecycle_current: "evolved-into-Linux-mainstream"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

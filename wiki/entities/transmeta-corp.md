@@ -11,9 +11,9 @@ sector: "semiconductors"
 status: "dissolved"
 successor: "IP sold to Novafora 2008; wound down 2009"
 years_active: "1995-2009"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 1.67
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -30,3 +30,7 @@ prescience_obs_count: 6
 - 21mm x 21mm (0.8-inch square); 50% smaller than TM5800 `[ps=0]` — [[study-transmeta-crusoe-tm5700-tm5900-computerw-455262]]
 - 512KB L2 write-back cache (TM5900); 256KB (TM5700); 64KB I-cache + 64KB D-cache; integrated Northbridge; 64-bit DDR SDRAM controller; 32-bit PCI controller `[ps=0]` — [[study-transmeta-crusoe-tm5700-tm5900-computerw-455262]]
 - Reference platform based on TM5900 available in Q1 2004 with schematics, design guides, processor specifications, device drivers `[ps=0]` — [[study-transmeta-crusoe-tm5700-tm5900-computerw-455262]]
+- The Crusoe TM5700 and TM5900 microprocessors offer up to 1 GHz of clock speed and are available in a .8 inch by .8 inch package. — [[study-transmeta-gets-truly-tiny-4f76d5]]
+- The new Crusoe chips are 50 percent smaller than the Crusoe notebook chip, the TM5800, and retain the same low heat dissipation characteristics. — [[study-transmeta-gets-truly-tiny-4f76d5]]
+- Transmeta hopes the small size of the new Crusoe processors will be useful in STBs, thin clients, blade servers, portable consumer products, and other small, fanless products where size and heat issues are important. — [[study-transmeta-gets-truly-tiny-4f76d5]]
+- A motherboard evaluation/reference platform based on the TM5900 processor will be available in the first quarter of the year, including schematics, design guides, processor specifications, and device drivers. — [[study-transmeta-gets-truly-tiny-4f76d5]]

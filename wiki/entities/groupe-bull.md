@@ -3,7 +3,7 @@ title: "Groupe Bull"
 slug: "groupe-bull"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "groupe-bull"
 entity_type: "company"
@@ -11,20 +11,17 @@ sector: "computing/mainframe"
 status: "acquired"
 successor: "Acquired by Atos SE in October 2014 for €620M (~$844M)"
 years_active: "1931-2014"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 1.48
+prescience_mean: 3.08
 prescience_obs_count: 25
 ---
 
 # Groupe Bull
 
 > French IT company; Bull Enterprise Information Systems division created Sagister; 1995 revenue FF 26,656M, first profit since 1988
-
-
-## Summary
-
-
+>
+> [merged from bull-sa] Listed as supplier in the Platforms Group practice (European OEM)
 
 
 ## Top observations
@@ -35,7 +32,7 @@ prescience_obs_count: 25
 - Datacenter must maintain mainframe disciplines: 7x24x365 availability, backup, security, reliability, low costs `[ps=4]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - Groupe Bull acquired by Atos (2014) — completing the consolidation Kastner predicted `[ps=4]` — [[study-wsj-honeywell-bull-layoffs-kastner-1989-9faf05]]
 - Packaging proven best-of-class technology components (not inventing proprietary tech) with deep mainframe-discipline integration; positioning as 'UNIX Multiframe' `[ps=3]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
-- Two-fold challenge: (1) convincing experienced UNIX users of operational cost savings; (2) convincing mainframe users that UNIX operational problems are real `[ps=3]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
+- Two-fold challenge: (1) convincing experienced UNIX users of operational cost savings; (2) convincing inexperienced UNIX users that UNIX operational problems are real `[ps=3]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - Operations Base lowers datacenter support costs with less than 7% systems overhead increase; greater than 50% ROI vs alternative UNIX with add-ons `[ps=2]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - Sagister's design philosophy is on target; future MVS interoperability will make it viable for non-Bull enterprises `[ps=2]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - Bull intends to implement PowerPC 620 processor in Sagister by fall 1996; OS support dependent on IBM/Bull AIX 64-bit efforts `[ps=2]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]

@@ -11,9 +11,9 @@ sector: "accounting / finance"
 status: "active"
 successor: ""
 years_active: "1973-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

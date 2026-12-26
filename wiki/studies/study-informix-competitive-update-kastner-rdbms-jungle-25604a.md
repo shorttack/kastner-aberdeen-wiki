@@ -40,28 +40,28 @@ _Published 1994, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- RDBMS market is a 'jungle' with four vendors on a common playing field
-- Informix #4 in revenue among the big four RDBMS vendors
-- Informix 15.3% — best of the four
-- Oracle 11%
-- Sybase 10%
-- Ingres -4% (loss)
-- Sybase +62%
-- Oracle +28%
-- Informix +25%
-- Ingres -6% (contraction)
-- Sybase = race car (fast, but not yet a daily driver)
-- Oracle = car keys / next-year (1996) models — established, broad
-- Ingres = slow / late vehicle — losing the race
-- Informix = Aerostar van — practical, profitable, room to grow
-- Informix stock to reach $44/share
-- [DEFERRED]
-- Informix will deliver parallel DB via Dynamic Scalable Architecture (DSA)
-- [DEFERRED]
-- Informix will catch up to Sybase Replication Server by late 1994
-- [DEFERRED]
-- Massively parallel RDBMS systems will eclipse mainframes for large workloads
-- [DEFERRED]
-- Informix 4GL++ will deliver object-oriented development tools
-- [DEFERRED]
-- Walmart running terabyte-class RDBMS workloads (>100GB common; terabyte at Walmart)
+- [OBS-001] RDBMS market is a 'jungle' with four vendors on a common playing field
+- [OBS-002] Informix #4 in revenue among the big four RDBMS vendors
+- [OBS-003] Informix 15.3% — best of the four
+- [OBS-004] Oracle 11%
+- [OBS-005] Sybase 10%
+- [OBS-006] Ingres -4% (loss)
+- [OBS-007] Sybase +62%
+- [OBS-008] Oracle +28%
+- [OBS-009] Informix +25%
+- [OBS-010] Ingres -6% (contraction)
+- [OBS-011] Sybase = race car (fast, but not yet a daily driver)
+- [OBS-012] Oracle = car keys / next-year (1996) models — established, broad
+- [OBS-013] Ingres = slow / late vehicle — losing the race
+- [OBS-014] Informix = Aerostar van — practical, profitable, room to grow
+- [OBS-015] Informix stock to reach $44/share
+- [OBS-016] [DEFERRED]
+- [OBS-017] Informix will deliver parallel DB via Dynamic Scalable Architecture (DSA)
+- [OBS-018] [DEFERRED]
+- [OBS-019] Informix will catch up to Sybase Replication Server by late 1994
+- [OBS-020] [DEFERRED]
+- [OBS-021] Massively parallel RDBMS systems will eclipse mainframes for large workloads
+- [OBS-022] [DEFERRED]
+- [OBS-023] Informix 4GL++ will deliver object-oriented development tools
+- [OBS-024] [DEFERRED]
+- [OBS-025] Walmart running terabyte-class RDBMS workloads (>100GB common; terabyte at Walmart)

@@ -11,7 +11,7 @@ sector: "IP-telephony"
 status: "acquired"
 successor: "Acquired by MagicJack VTX 2010"
 years_active: "unknown"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

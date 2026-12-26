@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -34,4 +34,4 @@ _Published 2006, author **Peter S. Kastner / Aberdeen Group**, type **research-a
 
 ## Top observations
 
-- This study analyzes Next Steps in SOA: Achieving More Value from Enterprise Applications using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Next Steps in SOA: Achieving More Value from Enterprise Applications using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

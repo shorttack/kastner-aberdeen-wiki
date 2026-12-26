@@ -11,7 +11,7 @@ sector: "telecommunications-research"
 status: "acquired"
 successor: "Telcordia (1999) -> iconectiv (2016)"
 years_active: "1984-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ sector: "digital-payments"
 status: "acquired"
 successor: "Comverse Technology"
 years_active: "1999-2002"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Trivnet
 
-> onal Media DNA Microsoft Qpass, Inc. RocketCash Corporation Trivnet Visa International Wave Systems WorldPay   ## **Appendix**
+> onal Media DNA Microsoft Qpass, Inc. RocketCash Corporation Trivnet Visa International Wave Systems WorldPay ## **Appendix**
 
 
 ## Top observations

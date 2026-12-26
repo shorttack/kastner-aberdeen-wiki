@@ -11,15 +11,17 @@ sector: "CRM Software"
 status: "dissolved"
 successor: "Siebel Systems (acquired 1998)"
 years_active: "1990-1998"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 3.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Scopus Technology, Inc.
 
 > Customer service/call center software; headquartered Emeryville, CA; acquired by Siebel Systems for $460M in stock (March 1998); absorbed into Siebel's customer service business unit.
+>
+> [merged from ent-scopus] CIS ISV partner listed in Figure 2; acquired by Siebel Systems for $461M in 1998
 
 
 ## Top observations

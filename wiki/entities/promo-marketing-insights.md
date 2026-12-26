@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "promo-marketing-insights"
 entity_type: "firm"
 sector: "consulting"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s-approx"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

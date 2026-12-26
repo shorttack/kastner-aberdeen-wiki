@@ -3,7 +3,7 @@ title: "Deloitte & Touche Tohmatsu International"
 slug: "deloitte-touche"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 2
+tier: 1
 source_csv: "_master_entities.csv"
 entity_id: "deloitte-touche"
 entity_type: "company"
@@ -11,7 +11,7 @@ sector: "Accounting / Consulting"
 status: "active (as Deloitte)"
 successor: "Deloitte"
 years_active: "1845-present"
-occurrence_count: 1
+occurrence_count: 7
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ sector: "AI-and-consulting"
 status: "merged"
 successor: "Logica acquisition"
 years_active: "1984-1990s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

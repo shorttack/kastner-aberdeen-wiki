@@ -13,7 +13,7 @@ successor: "Progress Software (acquired 2004 for $16M)"
 years_active: "1991-2004"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 10
 ---
 

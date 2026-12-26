@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 3.29
+prescience_mean: 3.83
 prescience_obs_count: 7
 ---
 

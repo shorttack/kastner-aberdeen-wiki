@@ -11,17 +11,28 @@ vendor: "Various"
 era: "1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'SSO is active. Known answer applied.', 'source': 'known'}"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 5.0
-prescience_obs_count: 1
+prescience_mean: 3.83
+prescience_obs_count: 8
 ---
 
 # Single Sign-On (SSO)
 
 > Plug-compatible security demand driver; employees need seamless authorized access.
+>
+> [merged from TECH-DYS-002] SSO became foundational enterprise security architecture; modern implementations via SAML OAuth OIDC (Okta Ping Identity Microsoft AD)
+>
+> [merged from sso] NT 5.0 security feature; concept remains critical in modern identity management
 
 
 ## Top observations
 
+- SSO will become essential enterprise infrastructure `[ps=5]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - few will emerge before 2000 enabling integrated I&A and IAC `[ps=5]` — [[study-securi~1-3e7ced]]
+- Common authentication authorization and auditing across multiple technology domains `[ps=4]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Confirmed: SSO is universal enterprise infrastructure `[ps=4]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Non-interoperable user profile databases across unlike platforms `[ps=3]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- No cadre of highly-skilled IS staff required `[ps=2]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- IS finding slide-ware instead of demonstrable product and reference accounts `[ps=0]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Reusable framework for evolving business needs `[ps=0]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]

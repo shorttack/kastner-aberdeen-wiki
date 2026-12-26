@@ -8,7 +8,7 @@ source_csv: "_master_entities.csv"
 entity_id: "geac-enterprise"
 entity_type: "company"
 sector: "Enterprise Software"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1970s-2000s"
 occurrence_count: 1

@@ -1,30 +1,29 @@
 ---
-title: "Online Transaction Processing (OLTP)"
+title: "Audio Conferencing"
 slug: "audio-conferencing"
 page_type: "technology"
-tags: ["type/technology", "category/database / transaction workload", "era/mature at study"]
+tags: ["type/technology", "category/protocol", "era/unknown"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "audio-conferencing"
-category: "database / transaction workload"
-vendor: "Oracle Corporation"
-era: "mature at study"
-lifecycle_at_study: "emerging"
-lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Audio conferencing remains active as a mature technology, now largely bundled with video collaboration platforms.', 'source': 'pre-verified'}"
-occurrence_count: 3
+category: "protocol"
+vendor: "Various"
+era: ""
+lifecycle_at_study: ""
+lifecycle_current: ""
+occurrence_count: 2
 prescience_max: 2.0
-prescience_mean: 0.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
-# Online Transaction Processing (OLTP)
+# Audio Conferencing
 
-> Oracle PowerObjects RAD environment was discontinued circa 1998; replaced by Oracle Developer/Forms and JDeveloper. | Successor: Oracle JDeveloper / Oracle APEX
+> Added 2026-12-23 when misfiled observations were moved here.
 
 
 ## Top observations
 
-- Face-to-face > Telephone > Audio Conference > Video Conference > Web Conference (hierarchy) `[ps=2]` — [[study-webex--taking-conferencing-to-the-busine-5b8109]]
+- Face-to-face > Telephone > Audio Conference > Video Conference > Web Conference (hierarchy) `[ps=2]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - 2-telephone-call `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - 3-audio-conference `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- Java newly supported on AS/400e as e-business capability — [[study-1998as400-1-146289]]

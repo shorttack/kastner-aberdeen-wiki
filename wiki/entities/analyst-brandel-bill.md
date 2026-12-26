@@ -11,7 +11,7 @@ sector: "IT Research / Industry Analysis"
 status: "unknown"
 successor: ""
 years_active: "2002"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Brandel, Bill
 
-> Aberdeen Group analyst; lead analyst on 9 publications in 2002. [REVIEW]
+> Aberdeen Group analyst; lead analyst on 9 publications in 2002. (Deferred Review)
 
 
 ## Top observations

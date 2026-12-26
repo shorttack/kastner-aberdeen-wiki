@@ -34,17 +34,17 @@ _Published 1999, author **Peter S. Kastner / Aberdeen Group**, type **consulting
 
 ## Top observations
 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
+- [OBS-001] 
+- [OBS-002] 
+- [OBS-003] 
+- [OBS-004] 
+- [OBS-005] 
+- [OBS-006] 
+- [OBS-007] 
+- [OBS-008] 
+- [OBS-009] 
+- [OBS-010] 
+- [OBS-011] 
+- [OBS-012] 
+- [OBS-013] 
+- [OBS-014] 

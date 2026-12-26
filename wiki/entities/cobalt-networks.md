@@ -11,7 +11,7 @@ sector: "Linux Server Appliances"
 status: "acquired"
 successor: "Sun Microsystems (2000)"
 years_active: "1996-2000"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

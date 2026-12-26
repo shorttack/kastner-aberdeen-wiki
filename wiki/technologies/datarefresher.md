@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "1995-~2001"
 lifecycle_at_study: "Introduction"
 lifecycle_current: "Discontinued (absorbed into DataPropagator NonRelational)"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

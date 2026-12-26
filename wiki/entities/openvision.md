@@ -11,9 +11,9 @@ sector: "Enterprise Systems Management"
 status: "acquired"
 successor: "Veritas Software (acquired 1997)"
 years_active: "1990-1997"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

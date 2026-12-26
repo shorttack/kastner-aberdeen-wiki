@@ -9,7 +9,7 @@ entity_id: "analyst-minahan-tim"
 entity_type: "person"
 sector: "IT Research / Industry Analysis"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2002"
 occurrence_count: 1
 prescience_max: null
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Minahan, Tim
 
-> ec-98|Production Material Sourcing: In Search of Automation|Minahan, Tim|White Paper|| |Dec-98|Netscape Shows Its Hand:  Custom Netc
+> ec-98|Production Material Sourcing: In Search of Automation|Minahan, Tim|White Paper|| |Dec-98|Netscape Shows Its Hand: Custom Netc
 
 
 ## Top observations

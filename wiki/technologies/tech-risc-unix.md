@@ -11,10 +11,10 @@ vendor: "Hewlett-Packard"
 era: "1986-2010s"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy"
-occurrence_count: 1
-prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 3
+occurrence_count: 2
+prescience_max: 4.0
+prescience_mean: null
+prescience_obs_count: 8
 ---
 
 # RISC/Unix Servers
@@ -24,6 +24,11 @@ prescience_obs_count: 3
 
 ## Top observations
 
+- declined_post_2001_linux_x86_displaced `[ps=4]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
+- 18.2 `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
+- 28 `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
+- 43 `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
+- >20_pct `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - HP K100 (low-end) to T-520 (high-end) `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - leading supplier `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - 5621 tpm-C (12-way) `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]

@@ -13,7 +13,7 @@ successor: ""
 years_active: "1987-present"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

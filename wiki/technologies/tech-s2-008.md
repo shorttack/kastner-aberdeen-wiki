@@ -2,24 +2,24 @@
 title: "RDBMS / Relational Database Management"
 slug: "tech-s2-008"
 page_type: "technology"
-tags: ["type/technology", "category/Operating System", "era/1980s-present"]
+tags: ["type/technology", "category/database", "era/1980s-present"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "TECH-S2-008"
-category: "Operating System"
-vendor: "Digital Equipment Corporation"
+category: "database"
+vendor: "various"
 era: "1980s-present"
-lifecycle_at_study: "Mature"
-lifecycle_current: "Obsolete"
+lifecycle_at_study: "mature"
+lifecycle_current: "dominant"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # RDBMS / Relational Database Management
 
-> 64-bit Unix OS for Alpha servers. Continued as Tru64 UNIX under Compaq/HP until support ended ~2012.
+> Client-server RDBMS adoption in healthcare; replaced proprietary mainframe/minicomputer systems
 
 
 ## Top observations

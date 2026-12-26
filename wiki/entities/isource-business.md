@@ -13,13 +13,13 @@ successor: ""
 years_active: "1990s-2000s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # iSource Business
 
-> ERA partner for Supplier Performance Measurement Benchmark (3,213 downloads). [REVIEW]
+> ERA partner for Supplier Performance Measurement Benchmark (3,213 downloads). (Deferred Review)
 
 
 ## Top observations

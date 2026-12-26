@@ -11,7 +11,7 @@ sector: "Networking Equipment (ATM)"
 status: "acquired"
 successor: "GEC Marconi -> BAE Systems -> Marconi plc"
 years_active: "1990-1999"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # FORE Systems
 
-> 7|HyperParallel"s //Discovery|Hill, David|Profile|| |Jun-97|FORE Systems:  Building Strategic Business Alliances for the Next Stage
+> 7|HyperParallel"s //Discovery|Hill, David|Profile|| |Jun-97|FORE Systems: Building Strategic Business Alliances for the Next Stage
 
 
 ## Top observations

@@ -11,7 +11,7 @@ sector: "investment-banking-research"
 status: "acquired"
 successor: "Canaccord Capital (2006)"
 years_active: "1903-2006"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

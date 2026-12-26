@@ -34,19 +34,19 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- "Take Her Up to 2.4 GHz, Mr. Scott" For the past three months, our reference corporate mainstream desktop model has used a 2.0 GHz Pentium 4 microprocessor.
-- differences in Aberdeen reference managed desktop towers (without monitor). At $1,089, Dell enjoys a $115 price advantage over Gateway, and almost a $200 advantage ov
-- n reference managed desktop towers (without monitor). At $1,089, Dell enjoys a $115 price advantage over Gateway, and almost a $200 advantage over HP and IBM for c
-- tor). At $1,089, Dell enjoys a $115 price advantage over Gateway, and almost a $200 advantage over HP and IBM for comparably configured machines. (These prices ar
-- to the new SFF SX260. In short, the nicely integrated oh-so-small SX260 costs $300 more than its heftier sibling, the DX260. The uplift for SFF reverses Dell's
-- ith the competition. In SFF reference machines, Gateway is the price leader at $1,204 - Gateway has no cost uplift for the SFF configuration. IBM tacks on $10 and C
-- onfiguration. IBM tacks on $10 and Compaq $54. This leaves Dell with a $49 to $185 price disadvantage to the competition on machines with equivalent configuration
-- Typically, this means you can go online and configure a desktop machine with a 1.8, 2.0, 2.2, or 2.4 GHz Intel Pentium 4 microprocessor - and pay the exact same price at checkout.
-- Typically, this means you can go online and configure a desktop machine with a 1.8, 2.0, 2.2, or 2.4 GHz Intel Pentium 4 microprocessor - and pay the exact same price at checkout.
-- Desktop Currents - December 2002 The desktop PC business has always been about making products that are "better, faster, cheaper, and smaller".
-- In order to create the jewel-box tiny package, Dell's engineers chose to use notebook peripherals.
-- Desktop Currents - December 2002 The desktop PC business has always been about making products that are "better, faster, cheaper, and smaller".
-- Aberdeen Group's Enterprise Reference Desktop PC With the upgrade this month to the microprocessor speed, our current recommendation for mainstream desktop personal computers that offer the best combination of price, value, and longevity is: • Microprocesso...
-- • Operating System: Windows XP Pro service pack 1 • Warranty: 3-year, next business day on-site repair • Software: Antivirus and Microsoft Office XP We track managed enterprise PCs, with a focus on the Dell GX260, the Gateway E-4000 Special Deluxe, the HP C...
-- • Operating System: Windows XP Pro service pack 1 • Warranty: 3-year, next business day on-site repair • Software: Antivirus and Microsoft Office XP We track managed enterprise PCs, with a focus on the Dell GX260, the Gateway E-4000 Special Deluxe, the HP C...
-- (We favor USB-driven memory drives in 2003) • Monitor: 15" or 17" XGA resolution LCD flat panel • Communications: 10/100 Ethernet or better.
+- [OBS-001] "Take Her Up to 2.4 GHz, Mr. Scott" For the past three months, our reference corporate mainstream desktop model has used a 2.0 GHz Pentium 4 microprocessor.
+- [OBS-002] differences in Aberdeen reference managed desktop towers (without monitor). At $1,089, Dell enjoys a $115 price advantage over Gateway, and almost a $200 advantage ov
+- [OBS-003] n reference managed desktop towers (without monitor). At $1,089, Dell enjoys a $115 price advantage over Gateway, and almost a $200 advantage over HP and IBM for c
+- [OBS-004] tor). At $1,089, Dell enjoys a $115 price advantage over Gateway, and almost a $200 advantage over HP and IBM for comparably configured machines. (These prices ar
+- [OBS-005] to the new SFF SX260. In short, the nicely integrated oh-so-small SX260 costs $300 more than its heftier sibling, the DX260. The uplift for SFF reverses Dell's
+- [OBS-006] ith the competition. In SFF reference machines, Gateway is the price leader at $1,204 - Gateway has no cost uplift for the SFF configuration. IBM tacks on $10 and C
+- [OBS-007] onfiguration. IBM tacks on $10 and Compaq $54. This leaves Dell with a $49 to $185 price disadvantage to the competition on machines with equivalent configuration
+- [OBS-008] Typically, this means you can go online and configure a desktop machine with a 1.8, 2.0, 2.2, or 2.4 GHz Intel Pentium 4 microprocessor - and pay the exact same price at checkout.
+- [OBS-009] Typically, this means you can go online and configure a desktop machine with a 1.8, 2.0, 2.2, or 2.4 GHz Intel Pentium 4 microprocessor - and pay the exact same price at checkout.
+- [OBS-010] Desktop Currents - December 2002 The desktop PC business has always been about making products that are "better, faster, cheaper, and smaller".
+- [OBS-011] In order to create the jewel-box tiny package, Dell's engineers chose to use notebook peripherals.
+- [OBS-012] Desktop Currents - December 2002 The desktop PC business has always been about making products that are "better, faster, cheaper, and smaller".
+- [OBS-013] Aberdeen Group's Enterprise Reference Desktop PC With the upgrade this month to the microprocessor speed, our current recommendation for mainstream desktop personal computers that offer the best combination of price, value, and longevity is: • Microprocesso...
+- [OBS-014] • Operating System: Windows XP Pro service pack 1 • Warranty: 3-year, next business day on-site repair • Software: Antivirus and Microsoft Office XP We track managed enterprise PCs, with a focus on the Dell GX260, the Gateway E-4000 Special Deluxe, the HP C...
+- [OBS-015] • Operating System: Windows XP Pro service pack 1 • Warranty: 3-year, next business day on-site repair • Software: Antivirus and Microsoft Office XP We track managed enterprise PCs, with a focus on the Dell GX260, the Gateway E-4000 Special Deluxe, the HP C...
+- [OBS-016] (We favor USB-driven memory drives in 2003) • Monitor: 15" or 17" XGA resolution LCD flat panel • Communications: 10/100 Ethernet or better.

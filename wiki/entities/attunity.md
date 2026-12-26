@@ -13,7 +13,7 @@ successor: "Qlik Technologies (May 2019)"
 years_active: "1990s-present"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

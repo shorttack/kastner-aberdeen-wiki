@@ -3,7 +3,7 @@ title: "Nexaweb Technologies, Inc."
 slug: "nexaweb-technologies"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "nexaweb-technologies"
 entity_type: "company"
@@ -11,20 +11,17 @@ sector: "software"
 status: "dissolved"
 successor: "Assets/IP ceased operating circa 2012"
 years_active: "2000-2012"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 3.0
-prescience_mean: 1.29
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
 # Nexaweb Technologies, Inc.
 
 > Boston-area Ajax/Java enterprise RIA platform vendor
-
-
-## Summary
-
-
+>
+> [merged from nexaweb] Enterprise Web 2.0 solutions vendor; underwriter of this report; Burlington, MA; 5000+ global deployments
 
 
 ## Top observations

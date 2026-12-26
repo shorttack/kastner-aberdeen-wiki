@@ -9,9 +9,9 @@ entity_id: "new-york-presbyterian"
 entity_type: "institution"
 sector: "Healthcare"
 status: "active"
-successor: "[DEFERRED]"
-years_active: "unknown [REVIEW]"
-occurrence_count: 0
+successor: "Deferred Review"
+years_active: "Deferred Review"
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

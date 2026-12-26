@@ -11,9 +11,9 @@ vendor: "Stratus Computer"
 era: "1970s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "specialized-niche"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.33
+prescience_mean: 4.2
 prescience_obs_count: 9
 ---
 

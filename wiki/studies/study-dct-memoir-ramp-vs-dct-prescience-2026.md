@@ -34,28 +34,28 @@ _Published 2026, author **Peter S. Kastner**, type **memoir**._
 
 ## Top observations
 
-- Structured field interviews with named enterprise storage buyers (Applied Materials, Inovant, Kaiser Permanente, State Street, Timex) using a common instrument; 2-5 year horizon.
-- Weekly retail tracker across Best Buy, Circuit City, CompUSA, BestBuy.com, Dell.com, HP Shopping; vendor-by-vendor SKU and price sampling; days-to-weeks horizon.
-- Difference in prescience scoring reflects methodology, not analyst.
-- 39
-- 28 high / 7 medium / 4 not-applicable
-- 36 high / 3 medium
-- 1057
-- 96 (81 high / 15 medium confidence)
-- 89 rows (35 verified / 20 high / 14 medium / 16 DEFERRED in non-Kastner subfolders / 4 blank)
-- 75
-- 15 high / 5 medium / 15 not-applicable / 40 [UNVERIFIED]
-- 15 high / 59 medium / 1 low
-- 1600
-- 101 total (35 verified / 26 high / 24 medium / 9 partially-verified / 1 refuted / 6 unknown [REVIEW])
-- 58 total (41 verified / 10 partially-verified / 1 refuted / 6 unknown [REVIEW])
-- RAMP's 72% high-prescience rate vs DCT's 20% reflects methodology design, not analyst accuracy: RAMP interviews force multi-year extrapolation (structurally available for high-prescience grading); DCT weekly tracking forces days-to-weeks tactical calls (structurally unavailable for multi-year grading).
-- ~93% of DCT viability-predictions landed in confirming territory (verified + high + medium + partially-verified = 94/101).
-- RAMP predictions at time of writing: 81 high + 15 medium confidence on 96 rows; outcome-level 89 rows with 0 refuted.
-- Coding 15 DCT studies as 'not-applicable' for prescience is structural fidelity, not reluctance: tactical weekly notes that resolve within weeks are category errors to grade for multi-year prescience.
-- Kastner 2003 DCT commentary treated UWB as the obvious successor to 802.11a/b for in-home consumer video streaming.
-- WiMedia UWB lost to 802.11n (2007) and 802.11ac (2013); UWB retreated to short-hop pairing and location services.
-- Kastner 2002-2003 DCT commentary treated Mira as the first credible kitchen-screen form factor.
-- Microsoft killed Smart Display in 2003; category did not return until iPad and Windows 8 tablets in 2010-2012.
-- Both refuted predictions share the failure mode of overestimating how quickly a technically-superior alternative can unseat a good-enough installed base.
-- DCT early-2003 prediction: optical-disc capacity crosses 20 GB in 2003 with format-war start.
+- [OBS-001] Structured field interviews with named enterprise storage buyers (Applied Materials, Inovant, Kaiser Permanente, State Street, Timex) using a common instrument; 2-5 year horizon.
+- [OBS-002] Weekly retail tracker across Best Buy, Circuit City, CompUSA, BestBuy.com, Dell.com, HP Shopping; vendor-by-vendor SKU and price sampling; days-to-weeks horizon.
+- [OBS-003] Difference in prescience scoring reflects methodology, not analyst.
+- [OBS-004] 39
+- [OBS-005] 28 high / 7 medium / 4 not-applicable
+- [OBS-006] 36 high / 3 medium
+- [OBS-007] 1057
+- [OBS-008] 96 (81 high / 15 medium confidence)
+- [OBS-009] 89 rows (35 verified / 20 high / 14 medium / 16 DEFERRED in non-Kastner subfolders / 4 blank)
+- [OBS-010] 75
+- [OBS-011] 15 high / 5 medium / 15 not-applicable / 40 [UNVERIFIED]
+- [OBS-012] 15 high / 59 medium / 1 low
+- [OBS-013] 1600
+- [OBS-014] 101 total (35 verified / 26 high / 24 medium / 9 partially-verified / 1 refuted / 6 unknown [REVIEW])
+- [OBS-015] 58 total (41 verified / 10 partially-verified / 1 refuted / 6 unknown [REVIEW])
+- [OBS-016] RAMP's 72% high-prescience rate vs DCT's 20% reflects methodology design, not analyst accuracy: RAMP interviews force multi-year extrapolation (structurally available for high-prescience grading); DCT weekly tracking forces days-to-weeks tactical calls (structurally unavailable for multi-year grading).
+- [OBS-017] ~93% of DCT viability-predictions landed in confirming territory (verified + high + medium + partially-verified = 94/101).
+- [OBS-018] RAMP predictions at time of writing: 81 high + 15 medium confidence on 96 rows; outcome-level 89 rows with 0 refuted.
+- [OBS-019] Coding 15 DCT studies as 'not-applicable' for prescience is structural fidelity, not reluctance: tactical weekly notes that resolve within weeks are category errors to grade for multi-year prescience.
+- [OBS-020] Kastner 2003 DCT commentary treated UWB as the obvious successor to 802.11a/b for in-home consumer video streaming.
+- [OBS-021] WiMedia UWB lost to 802.11n (2007) and 802.11ac (2013); UWB retreated to short-hop pairing and location services.
+- [OBS-022] Kastner 2002-2003 DCT commentary treated Mira as the first credible kitchen-screen form factor.
+- [OBS-023] Microsoft killed Smart Display in 2003; category did not return until iPad and Windows 8 tablets in 2010-2012.
+- [OBS-024] Both refuted predictions share the failure mode of overestimating how quickly a technically-superior alternative can unseat a good-enough installed base.
+- [OBS-025] DCT early-2003 prediction: optical-disc capacity crosses 20 GB in 2003 with format-war start.

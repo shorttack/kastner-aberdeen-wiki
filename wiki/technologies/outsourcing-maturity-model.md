@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'IT outsourcing maturity models remain an active conceptual and analytical framework used by organizations and researchers.', 'source': 'pre-verified'}"
 occurrence_count: 1
 prescience_max: 1.0
-prescience_mean: 0.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

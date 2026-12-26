@@ -11,7 +11,7 @@ vendor: "ARM/Intel"
 era: "1996-2003"
 lifecycle_at_study: "current"
 lifecycle_current: "obsolete"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

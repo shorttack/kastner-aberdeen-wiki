@@ -9,7 +9,7 @@ entity_id: "boston-police-department"
 entity_type: "agency"
 sector: "municipal-police"
 status: "operating"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1854-present"
 occurrence_count: 1
 prescience_max: null

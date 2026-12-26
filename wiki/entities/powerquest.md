@@ -11,7 +11,7 @@ sector: "Storage / Disk Management Software"
 status: "acquired"
 successor: "Symantec (acquired 2003)"
 years_active: "1990s-2003"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

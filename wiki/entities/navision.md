@@ -11,9 +11,9 @@ sector: "Enterprise Software"
 status: "acquired"
 successor: "Microsoft Dynamics NAV / Business Central"
 years_active: "1984-2002"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

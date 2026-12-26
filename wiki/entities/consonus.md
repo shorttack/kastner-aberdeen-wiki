@@ -13,15 +13,15 @@ successor: ""
 years_active: "1990s-2000s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Consonus Inc.
 
-> Data center operator; hosted Safeway's Teradata system in Portland OR
+> Data center operator; hosted Safeway's Teradata system in Salt Lake City UT
 
 
 ## Top observations
 
-- FM-200 fire suppression system discharged on February 22 2002 at Consonus Portland data center `[ps=0]` — [[study-safeway-damages-report-draft-b502f4]]
+- Inergen fire suppression system discharged on February 6 2002 at Consonus Salt Lake City data center `[ps=0]` — [[study-safeway-damages-report-draft-b502f4]]

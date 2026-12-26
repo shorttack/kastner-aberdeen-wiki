@@ -11,15 +11,17 @@ vendor: "Intel/industry"
 era: "1965-present"
 lifecycle_at_study: "current"
 lifecycle_current: "current"
-occurrence_count: 3
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Moore's Law
 
 > Technical ability to intuit Moore's Law enabled move toward distributed minicomputers
+>
+> [merged from moore-law] Cited by Kastner as the economic driver meeting departmental transaction processing economics — making Intel 386-based servers viable for OLTP by early 1990s.
 
 
 ## Top observations

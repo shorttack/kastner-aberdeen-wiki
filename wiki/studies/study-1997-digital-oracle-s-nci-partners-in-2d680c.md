@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 1.52
+prescience_mean: 2.93
 prescience_obs_count: 27
 ---
 
@@ -38,30 +38,45 @@ prescience_obs_count: 27
 _Published 1997, author **Aberdeen Group**, type **Vendor Profile**._
 
 
+## Summary
+
+The Aberdeen Group study from 1997 evaluated the Network Computer (NC) platform developed by Digital Equipment Corporation and Oracle's NCI subsidiary, focusing on its viability as an enterprise solution [OBS-015]. The assessment highlighted the technical merits of DEC’s StrongARM-based hardware, noting its low power consumption of approximately 6 watts [OBS-004], a sub-500K memory footprint for the NC Access ROM OS [OBS-008], and Java performance that exceeded SGI and Sun workstations by more than two times in CaffeineMark benchmarks [OBS-005]. The study also emphasized the comprehensiveness of NCI’s software suite [OBS-006] and the strong synergy between the two partners, which Aberdeen argued created a solution superior to either entity alone [OBS-015].
+
+Key findings included the assertion that NCs were a practical, "no-brainer" choice for replacing traditional terminals in enterprise environments [OBS-017]. The report identified specific target markets for the DEC NC, including financial services, the broad service industry, manufacturing floors, and field service operations [OBS-014]. Aberdeen contrasted this approach with the Intel/Microsoft NetPC, dismissing the latter as a "wolf in sheep's clothing" that would have little impact on the direction of the PC market over an 18-month period [OBS-007] [OBS-018]. The study further detailed the economic context, citing PC lifecycle costs of $5,000 to $15,000 per user per year [OBS-001] and estimating annual electricity savings of $125 per NC compared to a PC [OBS-011].
+
+The study made several specific forecasts regarding the industry landscape and the partnership's trajectory. Aberdeen predicted that the Digital/NCI partnership would be viewed as one of the premier NC solutions by the end of 1997 [OBS-016] and that Digital had the opportunity to become an overall hardware leader in the NC industry that same year [OBS-020]. Additionally, the report forecasted that the StrongARM processor’s performance headroom would remain sufficient for a five-year depreciation cycle, including support for video and Internet telephony [OBS-019].
+
+Regarding corporate developments, the material states that the acquisition of DEC by Compaq for $9.6 billion in June 1998 occurred as predicted [OBS-022]. Similarly, the acquisition of Sun Microsystems by Oracle for $7.4 billion in January 2010 is described in the material as having happened as predicted [OBS-025]. However, the study also noted that the NC concept failed in the 1997-1999 timeframe as predicted, leading Oracle to shut down NCI in 1999 after spending approximately $175 million [OBS-021].
+
+The provided observations also record later outcomes related to the technology's legacy and hardware evolution. The material states that the NC architectural thesis was vindicated by the rise of cloud computing, with the vision of centralized computing and thin clients being realized approximately 12 to 15 years after the initial NC concept failed [OBS-024]. In terms of processor technology, Intel replaced the StrongARM architecture with XScale in 2000, which dominated Pocket PCs and PDAs until being superseded by ARM Cortex architecture around 2007 [OBS-026].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- NetPC will have little change on PC direction over 18 months `[ps=5]`
-- Compaq acquired DEC for $9.6 billion in June 1998, the largest tech acquisition at the time, as predicted. `[ps=5]`
-- Oracle acquired Sun Microsystems for $7.4 billion, completed January 2010, as predicted. `[ps=5]`
-- Public-private key auth, digital signatures, bank balances `[ps=4]`
-- The NC architectural thesis was vindicated by cloud computing (Google Chromebook 2011, AWS/Azure cloud desktops, VDI/DaaS). The vision of centralized computing with thin clients was realized approximately 12-15 years after the NC concept failed. `[ps=4]`
-- Oracle shut down NCI (Network Computer Inc.) in 1999 after spending approximately $175 million. The NC concept failed in the 1997-1999 timeframe as predicted. `[ps=3]`
-- Intel replaced StrongARM with XScale architecture in 2000. XScale dominated Pocket PCs and PDAs until ARM Cortex architecture superseded it circa 2007. `[ps=3]`
-- Most comprehensive NC software suite in industry `[ps=2]`
-- Software integrator for OEM hardware partners `[ps=2]`
-- Strong synergy; better than either alone `[ps=2]`
-- NCs are practical choice; no-brainer for terminal replacements `[ps=2]`
-- Sufficient headroom for 5-year depreciation including video/Internet telephony `[ps=2]`
-- Likely to be viewed as one of the premier NC solutions by end of 1997 `[ps=1]`
-- Digital has opportunity to become one of NC industry's overall hardware leaders in 1997 `[ps=1]`
-- $5,000–$15,000 `[ps=0]`
-- 4th highest volume worldwide `[ps=0]`
-- Under $50 `[ps=0]`
-- ~6 watts `[ps=0]`
-- >2x throughput `[ps=0]`
-- Wolf in sheep's clothing `[ps=0]`
-- Less than 500K `[ps=0]`
-- 10 (Ten Commandments) `[ps=0]`
-- $125 `[ps=0]`
-- NC manufactured by Funai and Aranex; distributed via terminal channels `[ps=0]`
-- Financial services, broad service industry, manufacturing floor, field service `[ps=0]`
+- [OBS-018] NetPC will have little change on PC direction over 18 months `[ps=5]`
+- [OBS-022] Compaq acquired DEC for $9.6 billion in June 1998, the largest tech acquisition at the time, as predicted. `[ps=5]`
+- [OBS-025] Oracle acquired Sun Microsystems for $7.4 billion, completed January 2010, as predicted. `[ps=5]`
+- [OBS-009] Public-private key auth, digital signatures, bank balances `[ps=4]`
+- [OBS-024] The NC architectural thesis was vindicated by cloud computing (Google Chromebook 2011, AWS/Azure cloud desktops, VDI/DaaS). The vision of centralized computing with thin clients was realized approximately 12-15 years after the NC concept failed. `[ps=4]`
+- [OBS-021] Oracle shut down NCI (Network Computer Inc.) in 1999 after spending approximately $175 million. The NC concept failed in the 1997-1999 timeframe as predicted. `[ps=3]`
+- [OBS-026] Intel replaced StrongARM with XScale architecture in 2000. XScale dominated Pocket PCs and PDAs until ARM Cortex architecture superseded it circa 2007. `[ps=3]`
+- [OBS-006] Most comprehensive NC software suite in industry `[ps=2]`
+- [OBS-013] Software integrator for OEM hardware partners `[ps=2]`
+- [OBS-015] Strong synergy; better than either alone `[ps=2]`
+- [OBS-017] NCs are practical choice; no-brainer for terminal replacements `[ps=2]`
+- [OBS-019] Sufficient headroom for 5-year depreciation including video/Internet telephony `[ps=2]`
+- [OBS-016] Likely to be viewed as one of the premier NC solutions by end of 1997 `[ps=1]`
+- [OBS-020] Digital has opportunity to become one of NC industry's overall hardware leaders in 1997 `[ps=1]`
+- [OBS-001] $5,000–$15,000 `[ps=0]`
+- [OBS-002] 4th highest volume worldwide `[ps=0]`
+- [OBS-003] Under $50 `[ps=0]`
+- [OBS-004] ~6 watts `[ps=0]`
+- [OBS-005] >2x throughput `[ps=0]`
+- [OBS-007] Wolf in sheep's clothing `[ps=0]`
+- [OBS-008] Less than 500K `[ps=0]`
+- [OBS-010] 10 (Ten Commandments) `[ps=0]`
+- [OBS-011] $125 `[ps=0]`
+- [OBS-012] NC manufactured by Funai and Aranex; distributed via terminal channels `[ps=0]`
+- [OBS-014] Financial services, broad service industry, manufacturing floor, field service `[ps=0]`

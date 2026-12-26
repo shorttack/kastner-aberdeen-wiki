@@ -11,9 +11,9 @@ vendor: "Motorola"
 era: "1984-late-1980s"
 lifecycle_at_study: "current-1987"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

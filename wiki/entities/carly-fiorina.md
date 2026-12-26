@@ -9,11 +9,11 @@ entity_id: "carly-fiorina"
 entity_type: "person"
 sector: "enterprise-computing"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1970s-present"
-occurrence_count: 3
+occurrence_count: 7
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -24,7 +24,11 @@ prescience_obs_count: 3
 
 ## Summary
 
+Carleton S. "Carly" Fiorina articulated a strategic objective in 2001 for Hewlett-Packard to become the world's number one consumer IT company ([[study-dct-hp-compaq-pcs-insight-2001-09|OBS-010]]). By 2002, she expressed confidence in the organization's execution, stating that the company had kept its focus and performed well ([[study-2001-hp-cpq-merger-collection-edbca1|OBS-015]]).
 
+In 2003, Fiorina addressed financial pressures, noting that pricing erosion was reducing PC margins, which had declined by 10% during the quarter ([[study-processor-editorial-article-one-powerhou-aa3f6c|OBS-006]]). To counter this trend, she indicated an expectation that the company would drive sales of higher-end desktops through up-selling strategies ([[study-processor-editorial-article-one-powerhou-aa3f6c|OBS-006]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

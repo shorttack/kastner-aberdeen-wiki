@@ -13,13 +13,13 @@ successor: ""
 years_active: ""
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Thomson multimedia
 
-> ADSL Gateway with VOD, EPG, HomePNA 2.0, USB [REVIEW]
+> ADSL Gateway with VOD, EPG, HomePNA 2.0, USB (Deferred Review)
 
 
 ## Top observations

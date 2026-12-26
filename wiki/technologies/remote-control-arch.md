@@ -11,20 +11,23 @@ vendor: "multiple-vendors"
 era: "1985-2005"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 3.89
-prescience_obs_count: 9
+prescience_mean: 3.9
+prescience_obs_count: 10
 ---
 
 # Remote Control Architecture
 
 > Dumb terminal model; computing at corporate LAN; only GUI/keystrokes traverse link; evolved into RDP (Microsoft) and ICA (Citrix)
+>
+> [merged from TECH-LAP-002] Runs all apps on host CPU with only keystrokes/mouse transmitted to remote; bandwidth-efficient for dial-up; LapLink's core architecture
 
 
 ## Top observations
 
 - Access to large databases and legacy applications from remote locations is required `[ps=5]` — [[study-when-does-remote-control-benefit-9bd6e4]]
+- Remote control is superior to remote node for large database-oriented applications over low-bandwidth connections `[ps=4]` — [[study-1997-laplink-solutions-offer-telecommuti-292aa8]]
 - Enables full advantage of corporate desktop horsepower from remote location; computing done at corporate site `[ps=4]` — [[study-when-does-remote-control-benefit-9bd6e4]]
 - 10% or higher concentration of mobile users needing LAN application access when out of office `[ps=4]` — [[study-when-does-remote-control-benefit-9bd6e4]]
 - IT needs to provide continuous support to remote users `[ps=4]` — [[study-when-does-remote-control-benefit-9bd6e4]]

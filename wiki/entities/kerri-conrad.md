@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "kerri-conrad"
 entity_type: "person"
 sector: "Market Research / IT Consulting"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: "unknown"
 years_active: "2000s"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

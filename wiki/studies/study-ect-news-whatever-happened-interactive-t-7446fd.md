@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -32,9 +32,20 @@ prescience_obs_count: 4
 _Published 2002, author **Lou Hirsh**, type **news-feature**._
 
 
+## Summary
+
+The 2002 study by Aberdeen Group chief research officer Peter Kastner examined the failure of interactive TV (ITV) to emerge as a mass-market category [OBS-001]. The analysis focused on why consumer adoption stalled, identifying a shift in user behavior and technological preferences as primary drivers for the market's underperformance [OBS-004].
+
+Key findings indicated that consumers had redirected their time and financial resources toward high-speed broadband Internet technologies [OBS-001]. Additionally, the rise of interactive gaming platforms from companies like Microsoft and Sony reduced the perceived need for ITV, as these gaming technologies did not require a traditional television set [OBS-002]. Consequently, consumers demonstrated a reluctance to modify their existing television sets to accommodate interactive TV functions [OBS-004].
+
+Kastner forecasted that for ITV to succeed, its capabilities would need to be built directly into future television sets [OBS-003]. He predicted this integration was necessary because consumers were unwilling to spend additional money on separate hardware for their current sets [OBS-003].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Consumers' time and dollars have become invested in technologies like high-speed broadband Internet `[ps=5]`
-- Right now, people are not going to alter their TVs to fit them for interactive TV functions `[ps=5]`
-- Companies like Microsoft and Sony are rolling out interactive gaming technologies that will not require a TV set `[ps=4]`
-- ITV capabilities will have to be included with future television sets, since many consumers will be unwilling to spend extra dollars on new hardware for existing sets `[ps=2]`
+- [OBS-001] Consumers' time and dollars have become invested in technologies like high-speed broadband Internet `[ps=5]`
+- [OBS-004] Right now, people are not going to alter their TVs to fit them for interactive TV functions `[ps=5]`
+- [OBS-002] Companies like Microsoft and Sony are rolling out interactive gaming technologies that will not require a TV set `[ps=4]`
+- [OBS-003] ITV capabilities will have to be included with future television sets, since many consumers will be unwilling to spend extra dollars on new hardware for existing sets `[ps=2]`

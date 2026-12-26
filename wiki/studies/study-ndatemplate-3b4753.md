@@ -34,10 +34,10 @@ _Published 2000, author **Aberdeen Group**, type **employer-record**._
 
 ## Top observations
 
-- Commonwealth of Massachusetts internal laws; no conflicts of laws principles
-- 24 months from date of agreement; mutual prohibition on employing/retaining/soliciting employees
-- All documentation, tangible/intangible discoveries, concepts, software, designs, drawings, specifications, techniques, models, methodologies, diagrams, flowcharts, procedures, know-how
-- Upon request: return all Confidential Information; no copies retained; documents based on CI must be destroyed and certified in writing
-- Money damages insufficient remedy for breach; both parties entitled to specific performance and injunctive relief; no bond requirement
-- Public information; information available from non-confidential source; information in possession prior to disclosure
-- Receiving party must provide prompt notice of legal request; disclosing party may seek protective order; minimal disclosure if compelled
+- [OBS-001] Commonwealth of Massachusetts internal laws; no conflicts of laws principles
+- [OBS-002] 24 months from date of agreement; mutual prohibition on employing/retaining/soliciting employees
+- [OBS-003] All documentation, tangible/intangible discoveries, concepts, software, designs, drawings, specifications, techniques, models, methodologies, diagrams, flowcharts, procedures, know-how
+- [OBS-004] Upon request: return all Confidential Information; no copies retained; documents based on CI must be destroyed and certified in writing
+- [OBS-005] Money damages insufficient remedy for breach; both parties entitled to specific performance and injunctive relief; no bond requirement
+- [OBS-006] Public information; information available from non-confidential source; information in possession prior to disclosure
+- [OBS-007] Receiving party must provide prompt notice of legal request; disclosing party may seek protective order; minimal disclosure if compelled

@@ -40,17 +40,17 @@ _Published 1997, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- AOL has 8 million subscribers
-- AOL has only ~250,000 modems serving 8M subscribers (~1:32 ratio)
-- AOL moved to $19.95/month unlimited from prior metered pricing
-- Average daily usage doubled from ~15 to ~30 minutes per subscriber after flat-rate launch
-- AOL 'ignored the rules of economics' — flat-rate triggered demand that outstripped capacity
-- AOL situation is 'a catastrophic train wreck'
-- This will 'sort itself out in a few weeks' as AOL adds capacity and some users churn
-- [DEFERRED]
-- Customers will defect to Microsoft (MSN), AT&T, CompuServe, and Prodigy
-- [DEFERRED]
-- Five-year scenario: customers may accept unreliability as the price of unlimited access
-- [DEFERRED]
-- AOL offered customer refunds and account credits to subscribers unable to connect
-- Source filename dated 2001 but content describes 1996-1997 AOL flat-rate fiasco — date metadata corrected to 1997-01-01
+- [OBS-001] AOL has 8 million subscribers
+- [OBS-002] AOL has only ~250,000 modems serving 8M subscribers (~1:32 ratio)
+- [OBS-003] AOL moved to $19.95/month unlimited from prior metered pricing
+- [OBS-004] Average daily usage doubled from ~15 to ~30 minutes per subscriber after flat-rate launch
+- [OBS-005] AOL 'ignored the rules of economics' — flat-rate triggered demand that outstripped capacity
+- [OBS-006] AOL situation is 'a catastrophic train wreck'
+- [OBS-007] This will 'sort itself out in a few weeks' as AOL adds capacity and some users churn
+- [OBS-008] [DEFERRED]
+- [OBS-009] Customers will defect to Microsoft (MSN), AT&T, CompuServe, and Prodigy
+- [OBS-010] [DEFERRED]
+- [OBS-011] Five-year scenario: customers may accept unreliability as the price of unlimited access
+- [OBS-012] [DEFERRED]
+- [OBS-013] AOL offered customer refunds and account credits to subscribers unable to connect
+- [OBS-014] Source filename dated 2001 but content describes 1996-1997 AOL flat-rate fiasco — date metadata corrected to 1997-01-01

@@ -11,7 +11,7 @@ sector: "semiconductor"
 status: "acquired"
 successor: "Broadcom"
 years_active: "1981-2014"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # LSI Logic
 
-> orage ecosystem suppliers.   - 3Ware • Legato   - Adaptec • LSI Logic   - ADIC • Luminex   - Agilent • Maxtor   - Alacritus • MTI
+> orage ecosystem suppliers. - 3Ware • Legato - Adaptec • LSI Logic - ADIC • Luminex - Agilent • Maxtor - Alacritus • MTI
 
 
 ## Top observations

@@ -11,7 +11,7 @@ vendor: "Zilog/Stratus"
 era: "1982-late-1980s"
 lifecycle_at_study: "current-1982"
 lifecycle_current: "obsolete"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

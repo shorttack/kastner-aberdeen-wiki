@@ -11,7 +11,7 @@ sector: "computer industry"
 status: "unknown"
 successor: "unknown"
 years_active: "1980s-1990s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Carlos G. Borgialli
 
 > Senior Manager DECtp Software Engineering at DEC; authored Digital Technical Journal TP foreword.
+>
+> [merged from carlos-g-borgialli] Senior Manager, DECtp Software Engineering at DEC; wrote Foreword to this journal issue
 
 
 ## Top observations

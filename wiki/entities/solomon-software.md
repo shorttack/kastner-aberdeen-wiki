@@ -11,7 +11,7 @@ sector: "erp-software"
 status: "acquired"
 successor: "Great Plains (2000) -> Microsoft"
 years_active: "1980-2000"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

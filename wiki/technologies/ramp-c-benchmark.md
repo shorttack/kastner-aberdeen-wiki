@@ -11,9 +11,9 @@ vendor: "industry-standard"
 era: "1980s-1990s"
 lifecycle_at_study: "vendor-proprietary"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 2.0
-prescience_mean: 0.33
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

@@ -11,7 +11,7 @@ sector: "Semiconductors"
 status: "bankrupt-acquired-by-micron-2013"
 successor: "Micron Technology (acquired July 2013)"
 years_active: "1999-2012"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'succeeded', 'notes': 'Eclipsys SunriseXA Release 3.3 was a specific 2004-era version of the EHR platform. Eclipsys was acquired by Allscripts in 2010 for $1.3B. The product was rebranded as Allscripts Sunrise, later transferred to Altera Digital Health. Current version is Sunrise 25.1 (2026). The specific release 3.3 is succeeded.', 'source': 'https://histalk2.com/2010/06/09/industry-reaction-allscripts-to-acquire-eclipsys/'}"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 0.11
+prescience_mean: null
 prescience_obs_count: 18
 ---
 

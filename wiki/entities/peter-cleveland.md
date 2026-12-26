@@ -13,13 +13,13 @@ successor: ""
 years_active: "2000s-2010s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Peter Cleveland
 
-> VP, Legal and Corporate Affairs / Director, Global Public Policy. [REVIEW]
+> VP, Legal and Corporate Affairs / Director, Global Public Policy. (Deferred Review)
 
 
 ## Top observations

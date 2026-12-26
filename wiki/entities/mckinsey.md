@@ -13,7 +13,7 @@ successor: ""
 years_active: "1926-present"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- McKinsey had advised IE on strategic options — the consulting engagement preceded and informed the Andersen IT engagement `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
+- McKinsey's late-1996 report, commissioned by IE, saw the PC channel dividing in two, with no role for the hybrid company IE was trying to build in 1995 `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]

@@ -13,13 +13,13 @@ successor: ""
 years_active: ""
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Apex Digital
 
-> Exemplar of new CE business model: 3-6 month design cycles, Chinese manufacturing, reference-design-driven, low overhead; DVD share leader using ESS reference designs [REVIEW]
+> Exemplar of new CE business model: 3-6 month design cycles, Chinese manufacturing, reference-design-driven, low overhead; DVD share leader using ESS reference designs (Deferred Review)
 
 
 ## Top observations

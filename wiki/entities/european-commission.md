@@ -3,7 +3,7 @@ title: "European Commission"
 slug: "european-commission"
 page_type: "entity"
 tags: ["type/entity", "entity-type/agency"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "european-commission"
 entity_type: "agency"
@@ -20,11 +20,6 @@ prescience_obs_count: 5
 # European Commission
 
 > EC cited as example of deliberate move away from Microsoft
-
-
-## Summary
-
-
 
 
 ## Top observations

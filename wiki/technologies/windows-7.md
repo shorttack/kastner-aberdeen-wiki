@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "2009-2020"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'end-of-life', 'notes': 'Windows 7 reached end-of-life January 14, 2020. Known answer applied.', 'source': 'known'}"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

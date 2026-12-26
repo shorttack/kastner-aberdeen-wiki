@@ -11,7 +11,7 @@ vendor: "Various"
 era: "2000s"
 lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Version control and lifecycle management is fundamental to modern software development. Git, GitHub, GitLab, Azure DevOps actively used. ALM/PLM markets continue to grow.', 'source': 'General software development'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

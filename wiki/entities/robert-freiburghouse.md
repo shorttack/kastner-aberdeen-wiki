@@ -11,15 +11,17 @@ sector: "computer-architect"
 status: "active"
 successor: ""
 years_active: "1960s-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Robert A. Freiburghouse
 
 > Stratus co-founder and VP Engineering; recipient of 1987 PSK TopGun analysis memo
+>
+> [merged from robert-a-freiburghouse] Stratus co-founder, VP Software Engineering; ex-president Translation Systems, ex-Honeywell Multics
 
 
 ## Top observations

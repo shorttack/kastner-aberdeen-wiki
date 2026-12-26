@@ -11,20 +11,34 @@ sector: "management-technology-consulting"
 status: "dissolved"
 successor: "Accenture (renamed January 1, 2001)"
 years_active: "1989-present"
-occurrence_count: 12
+occurrence_count: 29
 prescience_max: 5.0
-prescience_mean: 2.0
-prescience_obs_count: 18
+prescience_mean: 4.33
+prescience_obs_count: 20
 ---
 
 # Andersen Consulting LLP (Accenture)
 
 > $6.6B revenue 1997; 53,000 professionals; world's largest management and technology consulting firm; attempting break from Arthur Andersen; Chicago IL
+>
+> [merged from ENT-SB-003] Global Strategic Alliance partner with Siebel; provided BPR, configuration, installation, enterprise-wide integration services; rebranded as Accenture in 2001
+>
+> [merged from ent-andersen-consulting] Smart ContAct systems integrator partner; renamed Accenture in 2001
 
 
 ## Summary
 
+Andersen Consulting LLP, which later became Accenture, was a major player in the management and technology consulting sector. By 1997, the firm reported annual revenue of $6.6 billion ([[study-erppsp~1-31f088|OBS-002]]). It positioned itself as the world’s largest management consulting firm and served as a leading provider for utilities, retail, and other sectors ([[study-utilities-transformed-it-696ffb|OBS-028]]) ([[study-1997-teamsap-a3591b|OBS-019]]) ([[study-retail~1-d5de79|OBS-019]]). The company specialized in application customization, deployment, and acting as a systems integrator for large implementations ([[study-aberdeen-1995-hp-customer-interaction-software|OBS-046]]) ([[study-retail~1-d5de79|OBS-019]]). In the utility sector specifically, it was well-positioned to sell and integrate software while advising on restructuring decisions ([[study-utilit~1-0596b5|OBS-013]]).
 
+The firm played a significant role in the SAP implementation market, identified as a large consultant-led market in 1996 ([[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection|OBS-011]]). Andersen Consulting was one of the largest SAP implementation partners, with 300 technicians specialized in Siebel and SAP installations by 1997 ([[study-1997-teamsap-a3591b|OBS-012]]). Siebel utilized a virtual professional services organization that included Andersen Consulting, KPMG, Cambridge Technology Partners, and Price Waterhouse, rather than building its own internal services capacity ([[study-1997-crm-siebel-systems-pr-569e52|OBS-013]]). The firm also offered global multidisciplinary CRM services focused on business transformation ([[study-1999-crm-professional-services-rpt-96bf13|OBS-013]]).
+
+Andersen Consulting’s quality management practices were assessed as equal to or above industry norms, featuring centralized coordination and mandated processes ([[study-ie-appendix-lane-qa-research-e594cb|OBS-006]]). The firm required all projects to undergo at least one independent quality assurance review, a standard higher than the industry norm where reviews were typically based on risk or revenue ([[study-ie-appendix-lane-qa-research-e594cb|OBS-007]]). Its Quality Management System covered internal best practices and external client satisfaction, with a component dedicated to managing engagement quality ([[study-ie-appendix-lane-qa-research-e594cb|OBS-008]]). Additionally, every engagement required an Engagement Risk Assessment at the opportunity stage to determine if independent quality assurance was necessary ([[study-ie-appendix-lane-qa-research-e594cb|OBS-009]]).
+
+The firm’s performance was evaluated in specific engagements, such as the IE/2000 project, where it was deemed to have performed competently given the constraints imposed by the client ([[study-kastner-ie-v-andersen-expert-report-3de98a|OBS-006]]). Its IT Strategy Report for that engagement was described as thorough, well-researched, and appropriate for the situation ([[study-kastner-ie-v-andersen-expert-report-3de98a|OBS-008]]). Andersen’s subsequent resignation from the project was considered justified due to the client’s failure to meet commitments and changing project conditions ([[study-kastner-ie-v-andersen-expert-report-3de98a|OBS-021]]). The firm was also involved in litigation as the opposing party in the Intelligent Electronics v. Andersen case ([[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015|OBS-057]]).
+
+Regarding its corporate structure, analysts forecast in 1998 that business growth would remain strong despite the firm's separation from its parent company, Arthur Andersen ([[study-erppsp~1-31f088|OBS-021]]). On January 1, 2001, Andersen Consulting officially separated from Arthur Andersen and renamed itself Accenture, listing on the NYSE as ACN ([[study-1999-crm-professional-services-rpt-96bf13|OBS-014]]). This rebranding marked the transition of the entity while maintaining its status as a leading consulting firm ([[study-1997-teamsap-a3591b|OBS-019]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations
@@ -37,6 +51,8 @@ prescience_obs_count: 18
 - Andersen Consulting rebranded as Accenture in January 2001; remains world's largest management consulting firm `[ps=4]` — [[study-1997-teamsap-a3591b]]
 - Global multidisciplinary CRM services with business transformation focus `[ps=4]` — [[study-1999-crm-professional-services-rpt-96bf13]]
 - Option 2 (build new client-server system while maintaining legacy) was the best strategic choice among the three options presented `[ps=4]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
+- Siebel uses a virtual professional services organization through partners (Andersen Consulting, KPMG, Cambridge Technology Partners, Price Waterhouse) rather than building its own services capacity `[ps=3]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- application customization and deployment `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - $6.6 billion `[ps=0]` — [[study-erppsp~1-31f088]]
 - Andersen Consulting performed competently on the IE/2000 engagement given the constraints imposed by IE `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
 - Andersen's IT Strategy Report was an excellent piece of work — thorough, well-researched, and appropriate for IE's situation `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
@@ -47,5 +63,3 @@ prescience_obs_count: 18
 - systems integrator for large retail implementations `[ps=0]` — [[study-retail~1-d5de79]]
 - Well-positioned to sell/integrate software; strategic consultant for restructuring decisions `[ps=0]` — [[study-utilit~1-0596b5]]
 - Andersen Consulting was the opposing party in the Intelligent Electronics v. Andersen case, one of Kastner’s early expert witness engagements. `[ps=0]` — [[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015]]
-- Andersen's internal QA standards and practices are equal to or above industry norms in centralized coordination and mandated processes — [[study-ie-appendix-lane-qa-research-e594cb]]
-- Andersen requires all projects undergo at least one independent QA review; this is above industry norms where reviews are typically risk/revenue-based — [[study-ie-appendix-lane-qa-research-e594cb]]

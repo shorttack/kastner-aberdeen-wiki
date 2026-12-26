@@ -11,15 +11,17 @@ sector: "e-commerce-software"
 status: "dissolved"
 successor: "Divine (acquired 2001) -> Soverain Software (e-commerce assets) + FatWire (CMS assets) -> Oracle (via FatWire 2011)"
 years_active: "1994-2001"
-occurrence_count: 1
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 2.48
-prescience_obs_count: 21
+prescience_mean: 3.18
+prescience_obs_count: 22
 ---
 
 # Open Market, Inc.
 
 > Cambridge MA; IPO raised $80M; acquired by Divine Inc. 2001 for ~$59M; Divine filed bankruptcy 2003
+>
+> [merged from open-market] NASDAQ: OMKT; largest publicly traded ISV dedicated to sales/marketing EC; OM Transact; HTTP-based transaction processing; first EC patents; acquired Icentral
 
 
 ## Top observations
@@ -37,10 +39,10 @@ prescience_obs_count: 21
 - Corporations using Open Market to provide Web capabilities for multiple divisions `[ps=3]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
 - Revenue growth rate may increase significantly given CSP customer endorsements `[ps=2]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
 - Enterprise IS executives would be highly remiss not to fully evaluate Open Market `[ps=2]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
+- Largest publicly traded ISV dedicated to sales/marketing EC; first company with EC intellectual property rights (US patents) `[ps=2]` — [[study-ecprac~1-a7d0e4]]
 - Should be leading infrastructure for enterprise web commerce if mindshare achieved `[ps=1]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
 - Banks, telcos, internet access providers extending offerings via Open Market `[ps=1]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
 - Building mindshare, credibility, and profitability are same core challenge `[ps=1]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
 - Over $80 million raised in IPO `[ps=0]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
 - $50 million `[ps=0]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
 - $27 million `[ps=0]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
-- 13 ISV partners for front-office web development (including Informix, Powersoft, SoftQuad) `[ps=0]` — [[study-aberdeen-1996-open-market-web-based-commerce]]

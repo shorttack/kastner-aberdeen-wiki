@@ -11,15 +11,17 @@ sector: "Benchmark Standards"
 status: "active"
 successor: ""
 years_active: "1988-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Standard Performance Evaluation Corporation (SPEC)
 
 > Producers of SPECcpu 2000 benchmark; recommended by Aberdeen as alternative
+>
+> [merged from spec] SPECjbb, SPECint_rate_2006, SPEC webserver 2005.
 
 
 ## Top observations

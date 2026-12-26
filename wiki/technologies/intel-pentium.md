@@ -11,7 +11,7 @@ vendor: "Intel"
 era: "1993-1990s"
 lifecycle_at_study: "current-1995"
 lifecycle_current: "obsolete-as-pentium-mature"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

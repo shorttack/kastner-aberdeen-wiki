@@ -13,13 +13,13 @@ successor: ""
 years_active: "early-2000s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # iCube (Korean digital media adapter maker)
 
-> Korean maker of MPEG2→MPEG4 on-the-fly digital media adapter for notebook-to-TV. [REVIEW]
+> Korean maker of MPEG2→MPEG4 on-the-fly digital media adapter for notebook-to-TV. (Deferred Review)
 
 
 ## Top observations

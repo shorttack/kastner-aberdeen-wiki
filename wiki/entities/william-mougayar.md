@@ -9,9 +9,9 @@ entity_id: "william-mougayar"
 entity_type: "person"
 sector: "IT-research"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1990s-present"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

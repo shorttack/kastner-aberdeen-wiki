@@ -16,11 +16,11 @@ source_file: "Stratus-XA20001987-02-02-CW-10.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.12
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -38,13 +38,26 @@ prescience_obs_count: 8
 _Published 1987, author **James Connolly (Computerworld)**, type **press-article**._
 
 
+## Summary
+
+The provided material is a 1987 Computerworld article by James Connolly regarding the launch of the Stratus XA2000 series, rather than an Aberdeen Group study. The article examines Stratus's strategy to compete with Tandem’s NonStop VLX flagship in the high-end fault-tolerant computing market [OBS-002]. Stratus CEO William E. Foster described the market as having an "insatiable appetite for transactions per second," driven by the prevalence of new on-line applications and the critical need for system availability [OBS-001].
+
+The XA2000 family, comprising Models 110 through 140, utilized a single 40-slot chassis with Motorola 16-MHz 68020 processors and 68881 floating-point coprocessors [OBS-004]. The 68881 was specifically designed for financial modeling within existing on-line transaction processing markets, with no intention to enter scientific or engineering sectors [OBS-006]. Performance benchmarks, known as ET-1 ratings, ranged from 15 TPS for the Model 110 to 47-53 TPS for the Model 140, with both Stratus and Tandem claiming peak capabilities exceeding 50 TPS [OBS-002] [OBS-003].
+
+Pricing for the XA2000 series ranged from $260,000 to $500,000 for the Model 110 and $770,000 to $1.1 million for the Model 140, offering a transaction-per-second cost half that of earlier Stratus products [OBS-005]. The article notes that Stratus anticipated a near-simultaneous announcement from IBM to add the XA2000 to its System/88 product line under an OEM agreement [OBS-002].
+
+Thomas Henkel of the Yankee Group questioned the long-term viability of the IBM-Stratus relationship if Stratus products continued to compete with IBM’s 3090 mainframes [OBS-007]. Henkel also expressed doubt that Stratus possessed sufficient application and database software depth to support high-performance transaction processing, particularly in growth areas such as manufacturing [OBS-008].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Most new applications for computers tend to be on-line applications. That is really what is driving the market. While people are looking at an on-line application, they have to ask themselves what happens if this thing goes down `[ps=5]`
-- 68881 designed to help users in existing on-line transaction processing markets perform tasks such as financial modeling; no plans to enter scientific/engineering markets `[ps=4]`
-- Yankee Group Henkel questioned how long IBM will maintain its relationship with Stratus if Stratus' products continue to compete with 3090 mainframes `[ps=4]`
-- Henkel doubted Stratus had enough application and data base software to support high-performance transaction processing, particularly in growth areas such as manufacturing `[ps=4]`
-- Both Stratus and Tandem claim 50+ TPS; Stratus designed XA2000 for 45% annual growth in OLTP market over 5 years to >50 TPS averages `[ps=0]`
-- Model 110 = 15 TPS; Model 120 = 27-29 TPS; Model 130 = 37-40 TPS; Model 140 = 47-53 TPS (ET-1 benchmark) `[ps=0]`
-- Single 40-slot chassis Models 110-140; Motorola 68020 16-MHz + 68881 coprocessor; VOS 6.0 with 32-bit data path; 64MB memory, 64KB cache, 128MB virtual address, 46GB disk; Model 140 has four tightly-coupled duplicated CPUs `[ps=0]`
-- $260,000-$500,000 Model 110; $770,000-$1.1M Model 140; transaction-per-second cost half of earlier Stratus products `[ps=0]`
+- [OBS-001] Most new applications for computers tend to be on-line applications. That is really what is driving the market. While people are looking at an on-line application, they have to ask themselves what happens if this thing goes down `[ps=5]`
+- [OBS-006] 68881 designed to help users in existing on-line transaction processing markets perform tasks such as financial modeling; no plans to enter scientific/engineering markets `[ps=4]`
+- [OBS-007] Yankee Group Henkel questioned how long IBM will maintain its relationship with Stratus if Stratus' products continue to compete with 3090 mainframes `[ps=4]`
+- [OBS-008] Henkel doubted Stratus had enough application and data base software to support high-performance transaction processing, particularly in growth areas such as manufacturing `[ps=4]`
+- [OBS-002] Both Stratus and Tandem claim 50+ TPS; Stratus designed XA2000 for 45% annual growth in OLTP market over 5 years to >50 TPS averages `[ps=0]`
+- [OBS-003] Model 110 = 15 TPS; Model 120 = 27-29 TPS; Model 130 = 37-40 TPS; Model 140 = 47-53 TPS (ET-1 benchmark) `[ps=0]`
+- [OBS-004] Single 40-slot chassis Models 110-140; Motorola 68020 16-MHz + 68881 coprocessor; VOS 6.0 with 32-bit data path; 64MB memory, 64KB cache, 128MB virtual address, 46GB disk; Model 140 has four tightly-coupled duplicated CPUs `[ps=0]`
+- [OBS-005] $260,000-$500,000 Model 110; $770,000-$1.1M Model 140; transaction-per-second cost half of earlier Stratus products `[ps=0]`

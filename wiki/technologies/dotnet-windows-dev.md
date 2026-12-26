@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "2002-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': '.NET is actively developed (currently .NET 9, with .NET 10 in development). The legacy .NET Framework is in maintenance mode but .NET (Core) is active and cross-platform.', 'source': 'https://dotnet.microsoft.com/en-us/platform/support/policy'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

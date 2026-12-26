@@ -11,7 +11,7 @@ sector: "investment-banking"
 status: "acquired"
 successor: "Raymond James Financial (acquired 2012 for $930M)"
 years_active: "1969-2012"
-occurrence_count: 0
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,22 +11,32 @@ vendor: "industry-wide"
 era: "1970s-present"
 lifecycle_at_study: "dominant"
 lifecycle_current: "current"
-occurrence_count: 27
+occurrence_count: 41
 prescience_max: 5.0
-prescience_mean: 2.55
-prescience_obs_count: 29
+prescience_mean: 3.75
+prescience_obs_count: 30
 ---
 
 # Online Transaction Processing (OLTP)
 
 > Core market concept; $26B market at time, expected to reach $60B by 1991; metrics: transactions-per-second, dollars-per-TPS, response time; 90-95% of transactions must complete in 1-2 seconds
----
-[merged from audio-conferencing] Oracle PowerObjects RAD environment was discontinued circa 1998; replaced by Oracle Developer/Forms and JDeveloper. | Successor: Oracle JDeveloper / Oracle APEX
+>
+> [merged from audio-conferencing] Oracle PowerObjects RAD environment was discontinued circa 1998; replaced by Oracle Developer/Forms and JDeveloper. | Successor: Oracle JDeveloper / Oracle APEX
+>
+> [merged from oltp-app] Traditional update-intensive database workload; first application category in interview classification framework.
 
 
 ## Summary
 
+Online Transaction Processing (OLTP) is characterized as an update-intensive workload involving both reads and writes, with a specific focus on writes ([[study-15-classification-key-applications-55b6be|OBS-002]]). It serves as an intermediate automation layer situated between early batch computing and modern AI inference ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-125]]). The workload is critical to core enterprise operations, described as the "heartbeat" of banking, insurance, retail, and financial services ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-089]]). These systems are considered "bet your business" applications that require near-zero downtime, with 90-95% of transaction processing actions needing to complete within one to two seconds ([[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954|OBS-029]]).
 
+The technology's history spans from the 1960s to the present, with early examples including the Federal Reserve's check-sorting workforce in 1960, which handled vast transaction volumes before automation reduced staffing needs ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-086]]). By 1987, OLTP was still dominated by IBM mainframes, serving as a franchise for major industries ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-004]]). However, observers noted that Moore's Law was beginning to meet the economics of distributed transaction processing, making the displacement of mainframes inevitable ([[study-volume-1-ch05-stratus-fault-tolerant-wars-1981-1987|OBS-097]]). A 1987 prediction by Kastner, ghostwriting for Yankee Group, forecasted that microprocessors would come to dominate OLTP workloads ([[study-volume-1-appendix-career-timeline|OBS-054]]).
+
+Adoption and market dynamics were significantly influenced by the Transaction Processing Council (TPC), which transformed procurement by providing objective, auditable benchmark data that became standard in enterprise server RFPs for a decade ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-041]]). Prior to this standardization, vendor resistance to independent rules caused industry paralysis ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-065]]). The market was valued at approximately $26 billion in 1988, with expectations to reach $60 billion by 1991 ([[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954|OBS-028]]). During this period, customers reported shifting intent toward DEC systems, with projections rising from 1.3% to 10.4% of TP systems by the end of the following year ([[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954|OBS-031]]).
+
+Key vendors and competitive landscapes included Oracle, Sybase, and Informix, whose OLTP performance was compared in representative research ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-073]]). Unisys offered clustered OLTP solutions in 1994, though its MPP plans were viewed as lacking credibility ([[study-1994-surfing-the-parallel-architectures--c52d66|OBS-018]]). By 1996, Unisys was expected to remain a minor competitor and a potential acquisition target for Tandem ([[study-1994-surfing-the-parallel-architectures--c52d66|OBS-019]]). High availability requirements drove the adoption of clusters to spread short tasks across multiple CPUs ([[study-1994-surfing-the-parallel-architectures--c52d66|OBS-047]]). New multi-tier architectures in the mid-1990s demanded enterprise superservers to handle OLTP, DSS, and messaging workloads ([[study-1996-sequent-38f0b1|OBS-033]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

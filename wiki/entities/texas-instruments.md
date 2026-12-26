@@ -9,9 +9,9 @@ entity_id: "texas-instruments"
 entity_type: "company"
 sector: "semiconductor-manufacturing"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1930-present"
-occurrence_count: 0
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Texas Instruments
 
-> on -- Client/Server Systems|Willmott, Tom|Profile|| |Oct-93|Texas Instruments  Price Waterhouse: Taking Charge of Transition Engineering|
+> on -- Client/Server Systems|Willmott, Tom|Profile|| |Oct-93|Texas Instruments Price Waterhouse: Taking Charge of Transition Engineering|
 
 
 ## Top observations

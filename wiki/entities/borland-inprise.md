@@ -11,15 +11,19 @@ sector: "Application Development Tools"
 status: "dissolved"
 successor: "unknown"
 years_active: "1983-2009"
-occurrence_count: 2
+occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Borland International Inc. (Inprise Inc.)
 
 > Scotts Valley CA; renaming to Inprise effective June 1998; acquired Visigenic (ORB vendor); JBuilder Java IDE; pivoting to middleware/IOC market.
+>
+> [merged from borland] Delphi cited as first-generation CADE competitor.
+>
+> [merged from borland-international] Developer tools and VisiBroker ORB vendor; renaming to Inprise noted in 1998; acquired Visigenic
 
 
 ## Top observations

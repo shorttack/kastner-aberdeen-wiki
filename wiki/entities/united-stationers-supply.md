@@ -11,7 +11,7 @@ sector: "wholesale-distribution"
 status: "active"
 successor: "Now Essendant"
 years_active: "1922-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -13,7 +13,7 @@ lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'ESB/SOA middleware has evolved into API gateways, microservices, and cloud-native integration platforms. Functionally equivalent to enterprise-service-bus entry. The Oracle SOA Suite and IBM App Connect are examples of ESB concepts evolved into modern integration platforms.', 'source': 'https://www.amraandelma.com/soa-marketing-statistics/'}"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

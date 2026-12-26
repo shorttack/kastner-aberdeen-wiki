@@ -9,9 +9,9 @@ entity_id: "intuit"
 entity_type: "company"
 sector: "small-business-software"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1983-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

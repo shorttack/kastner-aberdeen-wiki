@@ -11,9 +11,9 @@ vendor: "Microsoft"
 era: "2000-2003"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Microsoft Windows ME (Millennium Edition) was discontinued. Support ended December 31, 2006 (end of extended support). Widely regarded as one of Microsoft's least successful OS releases.', 'source': 'General knowledge / Microsoft lifecycle'}"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

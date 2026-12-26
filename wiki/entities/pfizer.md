@@ -11,7 +11,7 @@ sector: "pharmaceuticals"
 status: "active"
 successor: "acquired Listerine via Warner-Lambert 2000; sold Listerine to J&J 2006"
 years_active: "1849-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

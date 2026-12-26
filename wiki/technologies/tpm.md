@@ -13,8 +13,8 @@ lifecycle_at_study: "pre-market"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'TPM 2.0 required for Windows 11. Active standard-current status. Known answer applied.', 'source': 'known'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 1
+prescience_mean: null
+prescience_obs_count: 4
 ---
 
 # Trusted Platform Module (TPM)
@@ -24,4 +24,7 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Intel and Microsoft among TCG members; Aberdeen engaged with multiple members `[ps=0]` — [[study-intel-consumer-lt-10-5-03-580af7]]
+- mandatory `[ps=0]` — [[study-2003-intel-consumer-lt-10-5-8c346e]]
+- ubiquitous `[ps=0]` — [[study-2003-intel-consumer-lt-10-5-8c346e]]
+- enabled-by-default `[ps=0]` — [[study-2003-intel-consumer-lt-10-5-8c346e]]
+- Intel and Microsoft among TCG members; Aberdeen engaged with multiple members `[ps=0]` — [[study-2003-intel-consumer-lt-10-5-8c346e]]

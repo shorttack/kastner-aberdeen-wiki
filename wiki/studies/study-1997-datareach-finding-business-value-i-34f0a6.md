@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.3
+prescience_mean: 3.29
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,28 @@ prescience_obs_count: 10
 _Published 1997, author **David Hill**, type **Vendor Profile**._
 
 
+## Summary
+
+The 1997 Aberdeen Group study examined DataReach, a joint product developed by EMC Corporation and BMC Software [OBS-004] [OBS-005]. The product was designed to bypass mainframe scheduling constraints, which traditionally limited the time available to move data to open systems [OBS-002]. By addressing these operational limitations, the solution aimed to accelerate the delivery of critical data to open systems environments [OBS-006].
+
+Aberdeen identified Global 2000 enterprises as the primary target market for DataReach [OBS-003]. The analysts assessed that the product would help these large enterprises capture business value that might otherwise be lost from mainframe data [OBS-007]. Furthermore, the study noted that traditional data propagation methods for mainframe data might cost more than expected, positioning DataReach as a potential alternative [OBS-009].
+
+The study forecasted that DataReach would topple mainframe-infrastructure barriers to the free flow of data [OBS-001]. Aberdeen predicted that the product would assist Global 2000 enterprises in unlocking mainframe data for use in data warehouses and data marts [OBS-007].
+
+Regarding later outcomes, the material states that DataReach as a standalone joint product did not achieve sustained commercial success [OBS-008]. Instead, ETL platforms and broader EAI tools supplanted purpose-built mainframe bypass products [OBS-008]. Additionally, EMC Corporation was acquired by Dell for $67 billion in 2016, eventually becoming Dell EMC and later Dell Technologies [OBS-010].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Data warehouses and data marts in open systems environments are the destination for mainframe data `[ps=5]`
-- EMC Corporation acquired by Dell for $67 billion in 2016; became Dell EMC; later Dell Technologies `[ps=5]`
-- Mainframe scheduling and operational constraints limit time available to move data to open systems `[ps=4]`
-- DataReach as a standalone joint product did not achieve sustained commercial success; ETL platforms and broader EAI tools supplanted purpose-built mainframe bypass products `[ps=4]`
-- Traditional data propagation methods for mainframe data may cost more than expected `[ps=3]`
-- Aberdeen believes DataReach will topple mainframe-infrastructure barriers to the free flow of data `[ps=1]`
-- DataReach will help many large enterprises capture business value that might otherwise be lost from mainframe data `[ps=1]`
-- Global 2000 enterprises are the primary target market for DataReach `[ps=0]`
-- EMC provides intelligent storage component of DataReach partnership `[ps=0]`
-- BMC Software provides data movement software component of DataReach partnership `[ps=0]`
+- [OBS-006] Data warehouses and data marts in open systems environments are the destination for mainframe data `[ps=5]`
+- [OBS-010] EMC Corporation acquired by Dell for $67 billion in 2016; became Dell EMC; later Dell Technologies `[ps=5]`
+- [OBS-002] Mainframe scheduling and operational constraints limit time available to move data to open systems `[ps=4]`
+- [OBS-008] DataReach as a standalone joint product did not achieve sustained commercial success; ETL platforms and broader EAI tools supplanted purpose-built mainframe bypass products `[ps=4]`
+- [OBS-009] Traditional data propagation methods for mainframe data may cost more than expected `[ps=3]`
+- [OBS-001] Aberdeen believes DataReach will topple mainframe-infrastructure barriers to the free flow of data `[ps=1]`
+- [OBS-007] DataReach will help many large enterprises capture business value that might otherwise be lost from mainframe data `[ps=1]`
+- [OBS-003] Global 2000 enterprises are the primary target market for DataReach `[ps=0]`
+- [OBS-004] EMC provides intelligent storage component of DataReach partnership `[ps=0]`
+- [OBS-005] BMC Software provides data movement software component of DataReach partnership `[ps=0]`

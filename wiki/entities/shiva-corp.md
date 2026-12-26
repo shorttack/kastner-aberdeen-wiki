@@ -11,15 +11,17 @@ sector: "networking"
 status: "dissolved"
 successor: ""
 years_active: "1985-1999"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Shiva Corporation
 
 > Named SOHO/professional office competitor; filed Chapter 11 in 1999
+>
+> [merged from shiva-corporation] Named as competitor at low end of dial access market; Cisco holds #2 position against Shiva
 
 
 ## Top observations

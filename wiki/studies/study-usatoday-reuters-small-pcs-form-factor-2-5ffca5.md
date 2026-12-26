@@ -16,11 +16,11 @@ source_file: "USATODAY.com-Small-is-huge-in-PCs-these-days.webarchive"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 1.67
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -38,11 +38,22 @@ prescience_obs_count: 6
 _Published 2004, author **Kenneth Li (Reuters)**, type **news-article**._
 
 
+## Summary
+
+The study examined the emerging trend of small-form-factor personal computers designed specifically for living room environments, marking a shift in where form factor battles were being fought [OBS-001]. Peter Kastner of the Aberdeen Group highlighted that factors such as size and decor had suddenly become significant considerations for buyers in this sector [OBS-002]. This shift indicated that aesthetic integration into home spaces was becoming as critical as technical specifications for these devices.
+
+Key findings identified Gateway, Sony, HP, and several lesser-known manufacturers as the leaders driving the effort to shrink PC sizes [OBS-006]. The market activity was exemplified by products like the Gateway 901 Family Room Media Center, which featured a champagne gold exterior and was priced between $1,000 and $2,000 [OBS-005]. This pricing and design approach reflected the industry's attempt to align computer hardware with home entertainment aesthetics.
+
+Regarding market volume, the material states that 1.2 million units were shipped in 2003 [OBS-003]. Gartner forecasted that shipment volume for these small PCs would rise significantly to 32.1 million units by 2008 [OBS-004].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- The next form factor battles are beginning to be fought in the living room `[ps=4]`
-- Factors including size and decor suddenly matter a lot `[ps=4]`
-- Gateway, Sony, HP and a handful of lesser-known manufacturers leading the charge to shrink the PC `[ps=2]`
-- 1.2 million units shipped in 2003 `[ps=0]`
-- 32.1 million units expected by 2008 `[ps=0]`
-- Champagne gold-exterior Gateway 901 Family Room Media Center costs between $1,000 and $2,000 `[ps=0]`
+- [OBS-001] The next form factor battles are beginning to be fought in the living room `[ps=4]`
+- [OBS-002] Factors including size and decor suddenly matter a lot `[ps=4]`
+- [OBS-006] Gateway, Sony, HP and a handful of lesser-known manufacturers leading the charge to shrink the PC `[ps=2]`
+- [OBS-003] 1.2 million units shipped in 2003 `[ps=0]`
+- [OBS-004] 32.1 million units expected by 2008 `[ps=0]`
+- [OBS-005] Champagne gold-exterior Gateway 901 Family Room Media Center costs between $1,000 and $2,000 `[ps=0]`

@@ -13,7 +13,7 @@ successor: "IBM Systems Group; IBM Power Systems"
 years_active: "1990-2000s"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 1.77
+prescience_mean: 4.8
 prescience_obs_count: 13
 ---
 

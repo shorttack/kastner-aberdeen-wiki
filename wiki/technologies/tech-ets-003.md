@@ -13,7 +13,7 @@ lifecycle_at_study: "Growth"
 lifecycle_current: "Discontinued (removed from TXSeries V6.1 in 2006)"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

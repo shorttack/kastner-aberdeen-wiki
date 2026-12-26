@@ -11,10 +11,10 @@ vendor: "Digital Equipment Corporation"
 era: ""
 lifecycle_at_study: "obsolete"
 lifecycle_current: "Discontinued after DEC was acquired by Compaq (1998); product not carried forward under HP."
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.52
-prescience_obs_count: 21
+prescience_mean: 3.2
+prescience_obs_count: 30
 ---
 
 # Digital LinkWorks
@@ -24,7 +24,9 @@ prescience_obs_count: 21
 
 ## Top observations
 
+- compaq_acquired_dec_june_1998 `[ps=5]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Failed: Digital LinkWorks was discontinued after Compaq acquired DEC in 1998 for $9.6B; Lotus Notes and Microsoft Exchange/Outlook dominated enterprise groupware `[ps=5]` — [[study-aberdeen-1995-digital-linkworks]]
+- enterprise_deployment_experience_barrier `[ps=4]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - LinkWorks uses a modular three-tier client/server architecture. A Transaction Dispatch Facility optimizes server processes; a Cell architecture allows cluster-level fault isolation so server failure has only local impact. `[ps=4]` — [[study-aberdeen-1995-digital-linkworks]]
 - Every LinkWorks object is assigned a globally unique object identifier (OID); every instance is saved with metadata recording who modified it, when, and what changed, enabling complete revision history. `[ps=4]` — [[study-aberdeen-1995-digital-linkworks]]
 - End-users can specify document routing via a graphical interface: drag-and-drop recipients from an org chart, assign conditional branches, and automate notification when objects are modified. `[ps=4]` — [[study-aberdeen-1995-digital-linkworks]]
@@ -38,9 +40,7 @@ prescience_obs_count: 21
 - The LinkWorks server maintains a complete record of every object regardless of which server it resides on, enabling enterprise-wide search across the entire LinkWorks environment. `[ps=3]` — [[study-aberdeen-1995-digital-linkworks]]
 - LinkWorks provides a central Administration Manager to control the entire environment; the Cell cluster architecture is event-based and allows centralized management of performance characteristics. `[ps=3]` — [[study-aberdeen-1995-digital-linkworks]]
 - Out of the box, LinkWorks adds information sharing, email, document management, and workflow capabilities to existing systems; current end-user applications can be integrated into the LinkWorks framework to become part of the groupware environment. `[ps=3]` — [[study-aberdeen-1995-digital-linkworks]]
+- Fortune_1000_widespread `[ps=1]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
+- 3yr_head_start_over_sun_netscape_ibm_microsoft `[ps=1]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Digital Equipment Corporation introduced LinkWorks in 1994 and had just announced version 3 at the time of the study (July 1995), described as 'years ahead of more traditional groupware providers.' `[ps=1]` — [[study-aberdeen-1995-digital-linkworks]]
 - Aberdeen predicts Digital LinkWorks will become the standard for Enterprise Groupware, displacing first-gen Notes/Exchange in large organizations `[ps=1]` — [[study-aberdeen-1995-digital-linkworks]]
-- LinkWorks server supported on Digital UNIX, HP-UX, SCO Unix, OpenVMS, IBM AIX; Windows NT 3.5 support announced as forthcoming. `[ps=0]` — [[study-aberdeen-1995-digital-linkworks]]
-- LinkWorks desktop clients supported: Windows 3.1, Windows for Workgroups, Motif (Digital/HP/IBM), OS/2 Presentation Manager, and Macintosh OS. `[ps=0]` — [[study-aberdeen-1995-digital-linkworks]]
-- LinkWorks supports Oracle, CA Ingres, Microsoft SQL Server, and Informix as repository databases; Sybase support was planned. `[ps=0]` — [[study-aberdeen-1995-digital-linkworks]]
-- LinkWorks supports highly granular access control: up to eight predefined access rights plus custom rights, assignable per object at creation time, applicable to individual users, groups, or combinations. `[ps=0]` — [[study-aberdeen-1995-digital-linkworks]]

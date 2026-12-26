@@ -9,11 +9,11 @@ entity_id: "murray-sherry"
 entity_type: "person"
 sector: "ADL-consultant"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1960s-1970s"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

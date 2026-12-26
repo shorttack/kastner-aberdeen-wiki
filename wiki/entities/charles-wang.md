@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "charles-wang"
 entity_type: "person"
 sector: "technology-executive"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1970s-2002"
-occurrence_count: 1
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Charles Wang
 
 > CA co-founder and then-Chairman; Kastner: 'I can imagine what you and Charles are going through.'
+>
+> [merged from charles-wang-ca] CA co-founder and chairman; survived Wyly proxy challenge
 
 
 ## Top observations

@@ -34,28 +34,28 @@ _Published 2026, author **Peter S. Kastner (subject/reviewer) and Perplexity Com
 
 ## Top observations
 
-- $10.9 trillion (2026 USD)
-- $41.3 trillion (2026 USD)
-- $8.8 trillion (2026 USD)
-- $13.4 trillion (2026 USD)
-- 10
-- 3 independent sources, >=1 primary
-- factor = clamp(lead * contrarian * specificity / 250, 0.02, 0.80)
-- 332.407
-- 933
-- 466
-- 19175
-- 99.4%
-- $347 billion
-- 40% (lead=5, contrarian=4, specificity=5)
-- $139 billion
-- $117.9B - $180.3B
-- correct
-- $1849 billion
-- 50% (lead=5, contrarian=5, specificity=5)
-- $925 billion
-- $619.5B - $2126.7B
-- correct
-- $1888 billion
-- 14.4% (lead=3, contrarian=3, specificity=4)
-- $272 billion
+- [OBS-001] $10.9 trillion (2026 USD)
+- [OBS-002] $41.3 trillion (2026 USD)
+- [OBS-003] $8.8 trillion (2026 USD)
+- [OBS-004] $13.4 trillion (2026 USD)
+- [OBS-005] 10
+- [OBS-006] 3 independent sources, >=1 primary
+- [OBS-007] factor = clamp(lead * contrarian * specificity / 250, 0.02, 0.80)
+- [OBS-008] 332.407
+- [OBS-009] 933
+- [OBS-010] 466
+- [OBS-011] 19175
+- [OBS-012] 99.4%
+- [OBS-013] $347 billion
+- [OBS-014] 40% (lead=5, contrarian=4, specificity=5)
+- [OBS-015] $139 billion
+- [OBS-016] $117.9B - $180.3B
+- [OBS-017] correct
+- [OBS-018] $1849 billion
+- [OBS-019] 50% (lead=5, contrarian=5, specificity=5)
+- [OBS-020] $925 billion
+- [OBS-021] $619.5B - $2126.7B
+- [OBS-022] correct
+- [OBS-023] $1888 billion
+- [OBS-024] 14.4% (lead=3, contrarian=3, specificity=4)
+- [OBS-025] $272 billion

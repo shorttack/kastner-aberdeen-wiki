@@ -11,15 +11,15 @@ sector: "Internet Infrastructure / Security"
 status: "unknown"
 successor: "unknown"
 years_active: "1995-present"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # VeriSign
 
-> , -Privacy Manager, and managed security services hosted by VeriSign.   ## **Partnerships, Acquisitions, Divestitures**   Access
+> , -Privacy Manager, and managed security services hosted by VeriSign. ## **Partnerships, Acquisitions, Divestitures** Access
 
 
 ## Top observations

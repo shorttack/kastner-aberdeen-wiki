@@ -9,11 +9,11 @@ entity_id: "david-hofferberth"
 entity_type: "person"
 sector: "market-research"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1990s-2000s"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

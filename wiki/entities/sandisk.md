@@ -11,7 +11,7 @@ sector: "semiconductor-flash"
 status: "acquired"
 successor: "Western Digital (2016)"
 years_active: "1988-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

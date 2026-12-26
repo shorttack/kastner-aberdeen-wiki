@@ -13,7 +13,7 @@ lifecycle_at_study: "new"
 lifecycle_current: "legacy-supplanted"
 occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 1.07
+prescience_mean: 2.67
 prescience_obs_count: 15
 ---
 

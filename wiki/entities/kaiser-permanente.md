@@ -11,9 +11,9 @@ sector: "Healthcare / Integrated Health Plan"
 status: "active"
 successor: ""
 years_active: "1945-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 1.84
+prescience_mean: 3.47
 prescience_obs_count: 32
 ---
 

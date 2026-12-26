@@ -11,7 +11,7 @@ sector: "professional-publishing"
 status: "active"
 successor: "S&P Global (2016 rename), BusinessWeek sold to Bloomberg 2009"
 years_active: "1888-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

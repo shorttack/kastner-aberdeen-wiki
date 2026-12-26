@@ -13,7 +13,7 @@ lifecycle_at_study: "Growth"
 lifecycle_current: "Discontinued (superseded by IBM DB2 Information Integrator / InfoSphere Federation Server)"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.09
+prescience_mean: 3.83
 prescience_obs_count: 11
 ---
 

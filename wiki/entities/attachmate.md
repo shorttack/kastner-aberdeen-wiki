@@ -11,7 +11,7 @@ sector: "terminal-emulation-software"
 status: "acquired"
 successor: "Micro Focus (2014) -> OpenText (2023)"
 years_active: "1982-2014"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

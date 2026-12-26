@@ -11,9 +11,9 @@ vendor: "Multiple"
 era: "1990s-2000s"
 lifecycle_at_study: "Emerging"
 lifecycle_current: "Partially obsolete (web browser fulfilled role)"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -26,3 +26,5 @@ prescience_obs_count: 2
 
 - Browser-based SaaS fulfilled thin client vision; traditional thin client (Citrix/NC) failed `[ps=4]` — [[study-1997-infinite-resource-planning-wp-893815]]
 - IRP enables no-maintenance thin clients hiding existing system complexity `[ps=3]` — [[study-1997-infinite-resource-planning-wp-893815]]
+- Market dominance will not be achieved by technical elegance, i.e., just having a thin-client solution built from the ground up to run over the Internet. — [[study-iaa-7f9ede]]
+- Web startup ISVs that have created true thin-client Internet applications have often glossed over the need to integrate with high-value existing systems. — [[study-iaa-7f9ede]]

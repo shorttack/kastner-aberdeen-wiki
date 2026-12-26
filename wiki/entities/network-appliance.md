@@ -3,7 +3,7 @@ title: "Network Appliance, Inc. (NetApp)"
 slug: "network-appliance"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 2
+tier: 1
 source_csv: "_master_entities.csv"
 entity_id: "network-appliance"
 entity_type: "company"
@@ -11,15 +11,30 @@ sector: "network-attached-storage"
 status: "active"
 successor: "NetApp Inc. (NASDAQ: NTAP)"
 years_active: "1992-present"
-occurrence_count: 1
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 3.05
+prescience_mean: 4.07
 prescience_obs_count: 20
 ---
 
 # Network Appliance, Inc. (NetApp)
 
 > NAS specialist; 4.5% external storage share 2003; key NAS platform; became NetApp; still major independent storage vendor
+>
+> [merged from ENT-NETAPP-001] Key NAS vendor emerging in the mid-1990s. NetApp validated the 'network storage' model Hill describes. Later became a dominant NAS/SAN vendor.
+>
+> [merged from netapp] NAS storage vendor; part of enterprise storage landscape; later adopted tiered storage architectures
+
+
+## Summary
+
+Network Appliance, Inc. (NetApp) is an active company in the network-attached-storage sector, operating from 1992 to the present [Entity]. In 1996, the company planned to implement an HTML/Java-based administrative front-end across multiple workstations to achieve lower operational costs ([[study-aberdeen-1996-network-appliance-data-appliances|OBS-021]]). During that same year, a forecast indicated that the FY1997 run-rate suggested a rapid approach to the $100 million revenue mark ([[study-aberdeen-1996-network-appliance-data-appliances|OBS-005]]).
+
+By 2000, the Network Data Management Protocol (NDMP) had become an established industry standard for NAS backup ([[study-aberdeen-1996-network-appliance-data-appliances|OBS-012]]). This standard was widely supported by various backup vendors, including Veritas, Legato, and IBM ([[study-aberdeen-1996-network-appliance-data-appliances|OBS-012]]).
+
+In 2024, NetApp was identified as a leading NAS and hybrid cloud storage vendor, listed on NASDAQ under the ticker NTAP ([[study-aberdeen-1996-network-appliance-data-appliances|OBS-017]]). The company reported $6.27 billion in revenue for FY2024 and was recognized as an industry leader for 30 years ([[study-aberdeen-1996-network-appliance-data-appliances|OBS-017]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

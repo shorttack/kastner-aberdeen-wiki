@@ -11,7 +11,7 @@ sector: "Electronics / Semiconductors"
 status: "divested-semi-2008"
 successor: "ROHM Semiconductor (Lapis)"
 years_active: "1881-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

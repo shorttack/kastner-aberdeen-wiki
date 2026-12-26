@@ -11,14 +11,23 @@ vendor: "IETF"
 era: "1974-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "mature"
-occurrence_count: 0
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+occurrence_count: 4
+prescience_max: 5.0
+prescience_mean: 3.6
+prescience_obs_count: 7
 ---
 
 # TCP/IP
 
+> [merged from TECH-XED-005] Internet protocol cited for its inability to prioritize applications or guarantee bandwidth; core limitation requiring bandwidth management overlay
+
 
 ## Top observations
 
+- Throwing bandwidth at network problems is not always the complete solution; proper management of existing bandwidth is essential for maximum utilization `[ps=5]` — [[study-1997-managing-corporate-internet-access--ae26d9]]
+- Positive: native sockets implementation improves TCP/IP performance on mainframe `[ps=4]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
+- IT managers face increasing pressure to guarantee users access bandwidth for business-critical applications and accurately assign bandwidth charges `[ps=4]` — [[study-1997-managing-corporate-internet-access--ae26d9]]
+- Corporate access to internet must be subdivided among many users and applications and managed to ensure business efficiency and business success `[ps=4]` — [[study-1997-managing-corporate-internet-access--ae26d9]]
+- TCP/IP cannot deliver controlled bandwidth distribution and has no ability to prioritize applications or ensure fair user access to remote resources `[ps=1]` — [[study-1997-managing-corporate-internet-access--ae26d9]]
+- Supported via AnyNet: SNA over TCP/IP and TCP/IP over SNA gateways `[ps=0]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
+- Performance/scalability; open flexibility; robustness; ease of migration `[ps=0]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]

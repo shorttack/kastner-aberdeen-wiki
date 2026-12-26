@@ -13,7 +13,7 @@ successor: "RSA Security Inc. (1999)"
 years_active: "1984-1999"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

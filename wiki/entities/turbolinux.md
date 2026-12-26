@@ -11,7 +11,7 @@ sector: "linux-distributions"
 status: "dissolved"
 successor: "SciSparc (various)"
 years_active: "1992-2009"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

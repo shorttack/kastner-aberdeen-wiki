@@ -13,7 +13,7 @@ lifecycle_at_study: "incumbent-targeted-for-replacement"
 lifecycle_current: "shrinking-but-extant"
 occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 0.8
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

@@ -9,9 +9,9 @@ entity_id: "university-of-minnesota"
 entity_type: "institution"
 sector: "higher-education"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1851-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # University of Minnesota
 
-> Cornell University (Ithaca, NY) and a B.S. degree from the University of Minnesota (Minneapolis,   All print and electronic rights are the pro
+> Cornell University (Ithaca, NY) and a B.S. degree from the University of Minnesota (Minneapolis, All print and electronic rights are the pro
 
 
 ## Top observations

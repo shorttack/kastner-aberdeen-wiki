@@ -1,5 +1,5 @@
 ---
-title: "~~Mobile Handheld D~~ evices"
+title: "Mobile Handheld Devices: Enabling Enterprise Communications and Data Management"
 slug: "study-handhelds-3ee4af"
 page_type: "study"
 tags: ["type/study", "collection/topic-analysis"]
@@ -7,7 +7,7 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "handhelds-3ee4af"
 author: "Aberdeen Group"
-date: "2001-01-01"
+date: "2001-10"
 pub_year: 2001
 type: "topic-analysis"
 subject_domain: "wireless"
@@ -16,17 +16,17 @@ source_file: "handhelds.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 1
+prescience_max: null
+prescience_mean: null
+prescience_obs_count: 0
 ---
 
-# ~~Mobile Handheld D~~ evices
+# Mobile Handheld Devices: Enabling Enterprise Communications and Data Management
 
-> This study analyzes ~~Mobile Handheld D~~ evices using Aberdeen Group research material and prepared extraction artifacts.
+> A market research report by Aberdeen Group examining the mobile handheld device market for enterprise communications and data management. The report covers market drivers, technology and market enablers, barriers to adoption, and general market trends, with particular attention to wireless corporate e-mail as a key application, the role of PANs and LANs, and new pricing models. It profiles the mobile handheld device marketplace and discusses the business benefits of deploying such devices in enterprise settings.
 
 
 _Published 2001, author **Aberdeen Group**, type **topic-analysis**._
@@ -34,4 +34,7 @@ _Published 2001, author **Aberdeen Group**, type **topic-analysis**._
 
 ## Top observations
 
-- This study analyzes ~~Mobile Handheld D~~ evices using Aberdeen Group research material and prepared extraction artifacts. `[ps=0]`
+- [OBS-002] Single-function mobile handheld devices such as bar code scanners, pagers, and electronic organizers represent the legacy of mobile handhelds in the enterprise.
+- [OBS-003] The next stage of development for mobile computing will involve the deployment of wireless, expandable devices that manage enterprise data management and communications with greater efficiency and at a lower total cost than their predecessors.
+- [OBS-004] Device suppliers stand at the cusp of the transition from a B-to-C (business-to-consumer)- to a B-to-B (business-to-business)-oriented marketplace.
+- [OBS-005] Leading vendors are developing the next generation of devices that will dictate how enterprise users access and manage data and voice communications from a mobile access point.

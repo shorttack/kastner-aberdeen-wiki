@@ -34,13 +34,13 @@ _Published 2005, author **Liz Ryon (Intel SAS-Industry Analyst Relations Group)*
 
 ## Top observations
 
-- Kastner's analyst employer in August 2005 was Vericours, Inc., 401 Pine Hill Road, Suite 200, Westport MA 02790 — a previously under-documented chapter of his analyst career between Aberdeen Group and Scott-Page Associates.
-- A flagship Intel IDF personalized schedule delivered three days of near-continuous keynote access (Otellini, Maloney, Burns, MacDonald, Gelsinger, Rattner), mega-briefings, press/analyst-only architectural previews, 1:1 executive meetings, and dinner functions.
-- Intel scheduled a dedicated 'Mega-Briefing on Intel's Next Generation Multi-core Platforms and Microarchitecture' for Tuesday morning following Otellini's opening keynote — signaling that multi-core was the central IDF Fall 2005 narrative.
-- Press/analyst-only Yonah Architectural Briefing scheduled Tuesday 3:15-4:00 PM previewed the architecture that would become Intel Core Duo (January 2006).
-- Intel Core Duo (Yonah) launched January 5, 2006 at CES, approximately on schedule for the 'fall 2005 IDF' prediction window (announced at IDF, shipped Q1 2006). Intel officially launched Core Duo T2500 and related processors in January 2006.
-- Pat Gelsinger personally delivered the Digital Enterprise portion of the Wednesday keynote — signaling his elevated role at that time (later VMware CEO; returned as Intel CEO 2021-2024).
-- Scheduled private meeting with NVIDIA at W Hotel bar across from Moscone on Wednesday at 3pm — illustrating that competitor side meetings were common at IDF for tier-1 analysts.
-- Virtualization Industry panel (Wed 12:30-1:30 PM) reflects that virtualization was a newly strategic topic for Intel at IDF Fall 2005 — VT-x having shipped earlier that year.
-- Intel Capital held a separate reception Tuesday evening 6:30-8:30 PM (Moscone West 3rd Floor) — a standing IDF institution showcasing Intel's portfolio companies.
-- IDF's Technology Showcase opened Tuesday evening with a press/analyst-only preview followed by public reception and ran through Wednesday and Thursday afternoons — reflecting the industry-fair cadence of major Intel events.
+- [OBS-001] Kastner's analyst employer in August 2005 was Vericours, Inc., 401 Pine Hill Road, Suite 200, Westport MA 02790 — a previously under-documented chapter of his analyst career between Aberdeen Group and Scott-Page Associates.
+- [OBS-002] A flagship Intel IDF personalized schedule delivered three days of near-continuous keynote access (Otellini, Maloney, Burns, MacDonald, Gelsinger, Rattner), mega-briefings, press/analyst-only architectural previews, 1:1 executive meetings, and dinner functions.
+- [OBS-003] Intel scheduled a dedicated 'Mega-Briefing on Intel's Next Generation Multi-core Platforms and Microarchitecture' for Tuesday morning following Otellini's opening keynote — signaling that multi-core was the central IDF Fall 2005 narrative.
+- [OBS-004] Press/analyst-only Yonah Architectural Briefing scheduled Tuesday 3:15-4:00 PM previewed the architecture that would become Intel Core Duo (January 2006).
+- [OBS-005] Intel Core Duo (Yonah) launched January 5, 2006 at CES, approximately on schedule for the 'fall 2005 IDF' prediction window (announced at IDF, shipped Q1 2006). Intel officially launched Core Duo T2500 and related processors in January 2006.
+- [OBS-006] Pat Gelsinger personally delivered the Digital Enterprise portion of the Wednesday keynote — signaling his elevated role at that time (later VMware CEO; returned as Intel CEO 2021-2024).
+- [OBS-007] Scheduled private meeting with NVIDIA at W Hotel bar across from Moscone on Wednesday at 3pm — illustrating that competitor side meetings were common at IDF for tier-1 analysts.
+- [OBS-008] Virtualization Industry panel (Wed 12:30-1:30 PM) reflects that virtualization was a newly strategic topic for Intel at IDF Fall 2005 — VT-x having shipped earlier that year.
+- [OBS-009] Intel Capital held a separate reception Tuesday evening 6:30-8:30 PM (Moscone West 3rd Floor) — a standing IDF institution showcasing Intel's portfolio companies.
+- [OBS-010] IDF's Technology Showcase opened Tuesday evening with a press/analyst-only preview followed by public reception and ran through Wednesday and Thursday afternoons — reflecting the industry-fair cadence of major Intel events.

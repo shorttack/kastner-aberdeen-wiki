@@ -11,7 +11,7 @@ vendor: "Multiple (SAP, PeopleSoft, Great Plains, MAPICS)"
 era: "1990s-present"
 lifecycle_at_study: "current"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: 3.86
 prescience_obs_count: 7

@@ -11,9 +11,9 @@ vendor: "IBM"
 era: "1960s-present"
 lifecycle_at_study: "dominant-mainframe"
 lifecycle_current: "legacy-supported"
-occurrence_count: 2
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

@@ -11,20 +11,26 @@ sector: "Professional Services / Consulting"
 status: "spun-off"
 successor: "IBM Global Services (2002)"
 years_active: "1998-present (merged 1998)"
-occurrence_count: 3
+occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 1.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # PricewaterhouseCoopers (PwC)
 
-> das, Bayer, DaimlerChrysler, Dow Chemical, IBM, Mastercard, PriceWaterhouseCoopers, Sony, Tenovis, T-Systems, Viessmann, Visa, and Xerox.   **
+> das, Bayer, DaimlerChrysler, Dow Chemical, IBM, Mastercard, PriceWaterhouseCoopers, Sony, Tenovis, T-Systems, Viessmann, Visa, and Xerox. **
+>
+> [merged from pwc] Forum speakers Tripp Davis, Mark Lutchen
 
 
 ## Summary
 
+PricewaterhouseCoopers operated as a global consulting firm with a specific focus on CRM implementation and process transformation ([[study-1999-crm-professional-services-rpt-96bf13|OBS-021]]). The organization structured its quality assurance and risk management functions across three major geographic regions, a framework that was formalized in 1988 and inherited from its Price Waterhouse heritage ([[study-ie-appendix-lane-qa-research-e594cb|OBS-037]]). Within this structure, individual quality assurance reports were archived only until subsequent reports were issued, after which they were destroyed, while final reports were destroyed one year after the completion of an engagement ([[study-ie-appendix-lane-qa-research-e594cb|OBS-038]]). Clients did not automatically receive copies of these reports unless they specifically requested them, and the reviews seldom identified issues that had not already been noted by the engagement teams ([[study-ie-appendix-lane-qa-research-e594cb|OBS-039]]).
 
+The firm conducted research on technology investments, determining that the return on investment payback period for wireless notebooks was six months or less ([[study-intel-centrino-pk-8ecf9a|OBS-013]]). This operational period preceded a significant structural change in the company's consulting division. In 2002, the consulting arm was sold to IBM for $3.5 billion and subsequently became known as IBM Business Consulting Services ([[study-1999-crm-professional-services-rpt-96bf13|OBS-022]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

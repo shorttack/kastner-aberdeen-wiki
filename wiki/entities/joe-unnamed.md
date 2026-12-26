@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "joe-unnamed"
 entity_type: "person"
 sector: "Hard Disk Drive / Enterprise Storage"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Joe (Maxtor Executive)
 
-> Named as 'Joe' — Maxtor executive whose team is asked to consider research and develop communication strategy; identity [REVIEW]
+> Named as 'Joe' — Maxtor executive whose team is asked to consider research and develop communication strategy; identity (Deferred Review)
 
 
 ## Top observations

@@ -16,11 +16,11 @@ source_file: "1997 Progress Version 8.2 Development Environment pr.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 3.0
-prescience_mean: 0.6
+prescience_mean: null
 prescience_obs_count: 15
 ---
 
@@ -40,18 +40,18 @@ _Published 1997, author **Aberdeen Group (Karen D. Moser)**, type **market-study
 
 ## Top observations
 
-- High — enterprise-scale deployment supported `[ps=3]`
-- Progress 8.2 positioned to exploit Java and Web for new application building `[ps=3]`
-- Progress OpenEdge developed WebSpeed and Java interoperability through early 2000s `[ps=3]`
-- Scalability, flexibility, performance, legacy integration, multi-tier, OLTP support `[ps=0]`
-- Numerous enhancements in v8.2 vs prior versions `[ps=0]`
-- High-availability improvements included in v8.2 `[ps=0]`
-- Powerful new suite of reporting tools included `[ps=0]`
-- Extended deployment option added in v8.2 `[ps=0]`
-- Required for enterprise ADE selection `[ps=0]`
-- Required for enterprise ADE selection `[ps=0]`
-- Required for enterprise ADE selection `[ps=0]`
-- Critical differentiator in 1997 ADE market `[ps=0]`
-- Required for enterprise ADE selection `[ps=0]`
-- Required for enterprise ADE selection `[ps=0]`
-- Recommended — brings new performance and scalability improvements to enterprise users `[ps=0]`
+- [OBS-001] High — enterprise-scale deployment supported `[ps=3]`
+- [OBS-007] Progress 8.2 positioned to exploit Java and Web for new application building `[ps=3]`
+- [OBS-008] Progress OpenEdge developed WebSpeed and Java interoperability through early 2000s `[ps=3]`
+- [OBS-002] Scalability, flexibility, performance, legacy integration, multi-tier, OLTP support `[ps=0]`
+- [OBS-003] Numerous enhancements in v8.2 vs prior versions `[ps=0]`
+- [OBS-004] High-availability improvements included in v8.2 `[ps=0]`
+- [OBS-005] Powerful new suite of reporting tools included `[ps=0]`
+- [OBS-006] Extended deployment option added in v8.2 `[ps=0]`
+- [OBS-009] Required for enterprise ADE selection `[ps=0]`
+- [OBS-010] Required for enterprise ADE selection `[ps=0]`
+- [OBS-011] Required for enterprise ADE selection `[ps=0]`
+- [OBS-012] Critical differentiator in 1997 ADE market `[ps=0]`
+- [OBS-013] Required for enterprise ADE selection `[ps=0]`
+- [OBS-014] Required for enterprise ADE selection `[ps=0]`
+- [OBS-015] Recommended — brings new performance and scalability improvements to enterprise users `[ps=0]`

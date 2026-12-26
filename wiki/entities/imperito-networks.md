@@ -9,9 +9,9 @@ entity_id: "imperito-networks"
 entity_type: "company"
 sector: "network-security"
 status: "dissolved"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2001-2004"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Imperito Networks
 
-> **==> picture [82 x 80] intentionally omitted <==**  ## **Imperito Networks, Inc.**   www.imperito.com 1400 Fashion Island Blvd., Suite
+> **==> picture [82 x 80] intentionally omitted <==** ## **Imperito Networks, Inc.** www.imperito.com 1400 Fashion Island Blvd., Suite
 
 
 ## Top observations

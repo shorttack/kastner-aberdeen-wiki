@@ -3,15 +3,15 @@ title: "Bank of America"
 slug: "bank-of-america"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 2
+tier: 1
 source_csv: "_master_entities.csv"
 entity_id: "bank-of-america"
 entity_type: "company"
 sector: "financial-services"
 status: "operating"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1904-present"
-occurrence_count: 0
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

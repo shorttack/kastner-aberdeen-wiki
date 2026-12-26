@@ -13,7 +13,7 @@ successor: "IMS Health / Nielsen Media Research"
 years_active: "1996-1998"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

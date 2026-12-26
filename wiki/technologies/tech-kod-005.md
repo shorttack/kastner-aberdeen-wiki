@@ -11,7 +11,7 @@ vendor: "Wang/Eastman Software"
 era: "1990s-present"
 lifecycle_at_study: "Active"
 lifecycle_current: "Active / evolved to ECM (OpenText SharePoint)"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

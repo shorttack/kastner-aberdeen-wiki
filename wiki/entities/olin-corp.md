@@ -9,7 +9,7 @@ entity_id: "olin-corp"
 entity_type: "company"
 sector: "Chemicals / Defense Manufacturing"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1892-present"
 occurrence_count: 0
 prescience_max: null

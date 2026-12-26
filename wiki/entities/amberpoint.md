@@ -11,7 +11,7 @@ sector: "SOA Governance Software"
 status: "acquired"
 successor: "Oracle Corporation (2010)"
 years_active: "2001-2010"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,9 +11,9 @@ vendor: "Industry / X-Open"
 era: "1978-present"
 lifecycle_at_study: "industry-standard-X-Open-XA-since-1991"
 lifecycle_current: "industry-standard-X-Open-XA-since-1991"
-occurrence_count: 3
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 1.25
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

@@ -13,7 +13,7 @@ lifecycle_at_study: "Emerging"
 lifecycle_current: "Active but server-dominant (Java on desktop failed; server Java thrives)"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 4.5
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

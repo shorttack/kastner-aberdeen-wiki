@@ -11,15 +11,17 @@ vendor: "Informix"
 era: "1995-2001"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Informix Illustra DataBlade
 
 > Object-relational extensions; used by Tandem to add video/complex data support to NonStop SQL
+>
+> [merged from informix-illustra-datablade] Object-relational extension technology; Informix acquired by IBM 2001; DataBlade concept absorbed into DB2
 
 
 ## Top observations

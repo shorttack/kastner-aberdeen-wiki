@@ -34,11 +34,11 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- $3999
-- $3999
-- $1899
-- $1599
-- $1399
-- $2499
-- $2199
-- Premium workstation anchor (CELSIUS $3,999) + mass-market LifeBook C Series ($1,399-$1,899) + business LifeBook E ($2,199-$2,499) with ultra-portables (P Series) and tablet (T Series) filling niches.
+- [OBS-001] $3999
+- [OBS-002] $3999
+- [OBS-003] $1899
+- [OBS-004] $1599
+- [OBS-005] $1399
+- [OBS-006] $2499
+- [OBS-007] $2199
+- [OBS-008] Premium workstation anchor (CELSIUS $3,999) + mass-market LifeBook C Series ($1,399-$1,899) + business LifeBook E ($2,199-$2,499) with ultra-portables (P Series) and tablet (T Series) filling niches.

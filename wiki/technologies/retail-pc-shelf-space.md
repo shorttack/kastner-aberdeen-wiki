@@ -13,7 +13,7 @@ lifecycle_at_study: "contested-2002"
 lifecycle_current: "displaced-by-online-direct"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 3.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

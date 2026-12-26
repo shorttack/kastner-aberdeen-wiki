@@ -11,10 +11,10 @@ vendor: "IEEE"
 era: "1980s-1990s"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 2
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Ethernet (10 Mbps)
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- obsolete `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]

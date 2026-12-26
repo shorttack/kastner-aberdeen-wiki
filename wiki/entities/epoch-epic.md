@@ -8,7 +8,7 @@ source_csv: "_master_entities.csv"
 entity_id: "epoch-epic"
 entity_type: "company"
 sector: "Healthcare IT / EHR"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s"
 occurrence_count: 0

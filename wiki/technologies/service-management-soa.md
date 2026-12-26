@@ -11,7 +11,7 @@ vendor: "industry"
 era: "2004-2012"
 lifecycle_at_study: "growth"
 lifecycle_current: "evolved-to-service-mesh"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

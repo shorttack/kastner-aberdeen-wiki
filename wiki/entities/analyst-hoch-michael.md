@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Hoch, Michael
 
-> Aberdeen Group analyst; lead analyst on 16 publications in 2002. [REVIEW]
+> Aberdeen Group analyst; lead analyst on 16 publications in 2002. (Deferred Review)
 
 
 ## Top observations

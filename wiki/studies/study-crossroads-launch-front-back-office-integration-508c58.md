@@ -40,12 +40,12 @@ _Published 1997, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- Three people in a phone booth a year ago — now launching a category
-- $1-5M per integration pair between front and back office apps
-- $50-100B annual US programmer spend on in-house integration
-- Great idea — after market validation
-- No other company doing exactly what Crossroads is doing in plug-and-play integration
-- Future of integration is an industry of collaborations across software vendors
-- Integration Promised Land is closer with Crossroads category emerging
-- Crossroads' plug-and-play integration category will succeed
-- [DEFERRED]
+- [OBS-001] Three people in a phone booth a year ago — now launching a category
+- [OBS-002] $1-5M per integration pair between front and back office apps
+- [OBS-003] $50-100B annual US programmer spend on in-house integration
+- [OBS-004] Great idea — after market validation
+- [OBS-005] No other company doing exactly what Crossroads is doing in plug-and-play integration
+- [OBS-006] Future of integration is an industry of collaborations across software vendors
+- [OBS-007] Integration Promised Land is closer with Crossroads category emerging
+- [OBS-008] Crossroads' plug-and-play integration category will succeed
+- [OBS-009] [DEFERRED]

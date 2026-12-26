@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.08
+prescience_mean: 4.11
 prescience_obs_count: 12
 ---
 
@@ -38,17 +38,30 @@ prescience_obs_count: 12
 _Published 1995, author **Peter S. Kastner / Aberdeen Group**, type **consulting-report**._
 
 
+## Summary
+
+The Aberdeen Group study examined corporate platform decision-making for ITT Hartford, grounded in a 1994 Commercial Lines Coop review [OBS-010]. The analysis covered a broad scope of technologies, including desktop operating systems, application and database OS, network OS, network management, desktop applications, groupware, office automation, 3270 emulators, email, group calendars, supply cabinets, and platform management [OBS-008]. The report served as a consulting presentation to address tough problems with unknown or conflicting answers, where the cost of a wrong decision was high [OBS-009].
+
+A key finding was that Microsoft Windows 95 was the runaway choice for the desktop operating system due to huge ISV support, compatibility with 16-bit applications, and interoperability with NT or NetWare [OBS-004]. In contrast, IBM OS/2 Warp suffered from little ISV support or commitment [OBS-005]. The study concluded that there was an overwhelming business case for ITT Hartford to adopt a common IT platform across its business units [OBS-006]. Additionally, the platform decision was characterized as having been made systematically and professionally, involving tough choices [OBS-007].
+
+Regarding workgroup operating systems, the study identified a dual strategy built around Windows NT/AS and Novell NetWare as pragmatic [OBS-002]. The report emphasized that system and network management, particularly distributed software management, deserved ongoing planning attention [OBS-003].
+
+The material notes that Windows 95 was not shipping in May 1995 and might be delayed, with general availability occurring later than required [OBS-011]. However, it also states that Windows 95 shipped on August 24, 1995, and became the dominant desktop OS [OBS-012].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- IBM OS/2 Warp: Little ISV support or commitment `[ps=5]`
-- Windows 95 not shipping in May 1995; may be delayed; general availability later than required `[ps=5]`
-- Windows 95 shipped August 24, 1995 -- became dominant desktop OS `[ps=5]`
-- Microsoft Windows 95 is runaway choice as desktop OS; general availability timing later than required `[ps=4]`
-- System and network management, particularly distributed software management, deserve on-going planning attention `[ps=4]`
-- Everybody proclaims Windows 95 the market winner; huge ISV support; works with NT or NetWare; full compatibility with 16-bit apps `[ps=4]`
-- Overwhelming business case for ITT Hartford to have Common IT Platform across business units `[ps=4]`
-- Dual workgroup-OS strategy built around Windows NT/AS and Novell NetWare is pragmatic `[ps=3]`
-- Consultant is an objective outsider for tough problems with unknown answers, conflicting answers, high risk, high cost of wrong decision `[ps=3]`
-- Platform decision was made systematically and professionally; tough choices were made `[ps=0]`
-- Desktop OS; Application/DB OS; Network OS; Network management; Desktop apps; Groupware; Desktop office automation; 3270 emulator; Email; Group calendar; Supply cabinet; Platform management `[ps=0]`
-- Background: 1994 Commercial Lines Coop review -- Stay with AT&T Cooperation? Commercial Lines platform decisions `[ps=0]`
+- [OBS-005] IBM OS/2 Warp: Little ISV support or commitment `[ps=5]`
+- [OBS-011] Windows 95 not shipping in May 1995; may be delayed; general availability later than required `[ps=5]`
+- [OBS-012] Windows 95 shipped August 24, 1995 -- became dominant desktop OS `[ps=5]`
+- [OBS-001] Microsoft Windows 95 is runaway choice as desktop OS; general availability timing later than required `[ps=4]`
+- [OBS-003] System and network management, particularly distributed software management, deserve on-going planning attention `[ps=4]`
+- [OBS-004] Everybody proclaims Windows 95 the market winner; huge ISV support; works with NT or NetWare; full compatibility with 16-bit apps `[ps=4]`
+- [OBS-006] Overwhelming business case for ITT Hartford to have Common IT Platform across business units `[ps=4]`
+- [OBS-002] Dual workgroup-OS strategy built around Windows NT/AS and Novell NetWare is pragmatic `[ps=3]`
+- [OBS-009] Consultant is an objective outsider for tough problems with unknown answers, conflicting answers, high risk, high cost of wrong decision `[ps=3]`
+- [OBS-007] Platform decision was made systematically and professionally; tough choices were made `[ps=0]`
+- [OBS-008] Desktop OS; Application/DB OS; Network OS; Network management; Desktop apps; Groupware; Desktop office automation; 3270 emulator; Email; Group calendar; Supply cabinet; Platform management `[ps=0]`
+- [OBS-010] Background: 1994 Commercial Lines Coop review -- Stay with AT&T Cooperation? Commercial Lines platform decisions `[ps=0]`

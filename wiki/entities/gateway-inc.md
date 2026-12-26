@@ -11,20 +11,32 @@ sector: "PC/Server Hardware"
 status: "acquired"
 successor: "Acer Inc. (acquired October 2007, $710M); Gateway brand discontinued ~2011"
 years_active: "1985-2007"
-occurrence_count: 40
+occurrence_count: 102
 prescience_max: 5.0
-prescience_mean: 1.23
-prescience_obs_count: 53
+prescience_mean: 3.1
+prescience_obs_count: 54
 ---
 
 # Gateway, Inc.
 
 > Sioux City/Poway/Irvine direct-sales PC maker; cow-spotted boxes; acquired eMachines 2004; acquired by Acer $710M 2007; brand continues
+>
+> [merged from gateway] Low price and excellent direct support; expanding internationally alongside Dell
 
 
 ## Summary
 
+Gateway, Inc. operated in the PC and server hardware sector from 1985 until its acquisition by Acer in October 2007 for approximately $710 million, which ended its independent operations ([[study-restructure-plans-weigh-on-gateway-marke-c5656c|OBS-009]]). Prior to this acquisition, the company faced significant challenges, including an ongoing decline in core PC sales that made business conditions difficult ([[study-dct-gateway-acquires-emachines-2004-03|OBS-007]]). In 2001, Gateway held an 8.5% share of US PC shipments with 935,000 units sold, representing a 9.1% year-over-year decline ([[study-dct-personal-it-forecast-research-2001|OBS-011]]). To address fiscal pressures, the company implemented a "Beat the lowest price" strategy alongside a 13% workforce reduction in 2001 ([[study-dct-personal-it-forecast-research-2001|OBS-032]]).
 
+The company underwent a major strategic shift in 2004, closing all 188 remaining Gateway Country Stores and laying off 2,500 employees ([[study-restructure-plans-weigh-on-gateway-marke-c5656c|OBS-010]]). This move followed an assessment that showroom results had not justified management's confidence in its retail strategy ([[study-dct-gateway-acquires-emachines-2004-03|OBS-006]]). Consequently, Gateway deemedphasized and likely exited its 170-store chain over time, transitioning into a retail-distribution brand ahead of its merger with eMachines ([[study-dct-gateway-acquires-emachines-2004-03|OBS-012]]). The closure of these stores occurred in April 2004, preceding the final acquisition by Acer ([[study-restructure-plans-weigh-on-gateway-marke-c5656c|OBS-009]]).
+
+Gateway's product portfolio included various desktop and notebook offerings with specific technical specifications and pricing strategies. In 2002, the company refreshed its Gateway 300S/300X line, upgrading processors from 1.3 GHz to 1.7 GHz Celeron at the same price, and offered the 300S at a competitive $600 price point with options for Pentium 4 upgrades ([[study-dct-dceit-observations-2002-06|OBS-018]]). The company also promoted customizable high-end configurations, such as the Profile 4 with an Intel 3.06GHz Hyper-Threading Pentium 4 ([[study-dct-kastner-wish-list-2002-12|OBS-010]]). Industrial design was considered a key factor in returning the company to fiscal health, with products like the Profile 4 noted for their aesthetic appeal ([[study-dct-kastner-wish-list-2002-12|OBS-012]]).
+
+In the notebook segment, the 2003 Gateway 450 Centrino was evaluated for its performance and portability. The device featured a 1.5 GHz Pentium M processor, 512MB DDR memory, and a 15-inch LCD with 1400x1050 resolution, weighing 6.2 lbs ([[study-dct-traveling-with-centrino-2003-05-mx|OBS-003]]). While heavier than thin-and-light alternatives, it was deemed acceptable for "corridor cruisers" and subjectively as fast as a 2 GHz Pentium 4 desktop for notebook workloads ([[study-dct-traveling-with-centrino-2003-05-mx|OBS-004]]). The standard battery provided sufficient life for a full DVD movie plus an hour of email, while the optional multibay battery allowed for a full business day with over 40% capacity remaining ([[study-dct-traveling-with-centrino-2003-05-mx|OBS-005]]).
+
+Gateway competed primarily with Best Buy and Dell in 2002 ([[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a|OBS-008]]). The company also expanded its brand into peripheral distribution, selling monitors through online stores and appearing as a preferred supplier for Samsung LCDs, entering competition with CDW.com and PCconnection ([[study-dct-weekly-2003-01-05-mx|OBS-001]]). Following the acquisition by Acer, the Gateway enterprise networking line was retired, with Acer focusing the brand on consumer PCs ([[study-technology-news-hardware-gateway-goes-gi-4af738|OBS-005]]). This strategic pivot away from commercial channels had been initiated in 2004 following the retail store closures and the eMachines acquisition ([[study-technology-news-hardware-gateway-goes-gi-4af738|OBS-004]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

@@ -9,9 +9,9 @@ entity_id: "singtel"
 entity_type: "company"
 sector: "Telecommunications"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1992-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

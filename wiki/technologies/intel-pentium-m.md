@@ -3,7 +3,7 @@ title: "Intel Pentium M mobile processor"
 slug: "intel-pentium-m"
 page_type: "technology"
 tags: ["type/technology", "category/processor", "era/2003-2007"]
-tier: 2
+tier: 1
 source_csv: "_master_technologies.csv"
 tech_id: "intel-pentium-m"
 category: "processor"
@@ -11,15 +11,28 @@ vendor: "Intel Corporation"
 era: "2003-2007"
 lifecycle_at_study: "new-launch"
 lifecycle_current: "legacy-supplanted"
-occurrence_count: 1
+occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 2.93
+prescience_mean: 4.1
 prescience_obs_count: 14
 ---
 
 # Intel Pentium M mobile processor
 
 > Banias/Dothan/Yonah low-power x86 CPU family; basis of Centrino platform; directly ancestral to Intel Core microarchitecture (2006)
+
+
+## Summary
+
+The Intel Pentium M mobile processor was introduced as the core component of the Centrino platform, which Intel launched on March 12, 2003 ([[study-dct-business-2003-03-17-pc-deals-mx|OBS-010]]). This platform was defined as a notebook architecture comprising the Pentium M processor, a chipset, and an 802.11 wireless Ethernet adapter and radio ([[study-dct-traveling-with-centrino-2003-05-mx|OBS-002]]). The technology was built from the ground up to deliver better performance than previous mobile Pentium 3 and Pentium 4 processors while achieving battery life of five hours or more ([[study-dct-business-2003-03-17-pc-deals-mx|OBS-011]]).
+
+Intel regarded the Centrino introduction as its most important launch of 2003 ([[study-dct-business-2003-03-17-pc-deals-mx|OBS-012]]). The company supported this release by spending tens of millions of dollars to construct a worldwide wireless hotspot network ([[study-dct-business-2003-03-17-pc-deals-mx|OBS-012]]). At launch, supply was constrained at retail, with expectations that availability would remain difficult for several weeks ([[study-dct-weekly-2003-03-16-mx|OBS-001]]). Analysts advised consumers to wait for supply to build and for more models to appear before seeking deals ([[study-dct-weekly-2003-03-16-mx|OBS-002]]).
+
+In terms of performance, the Pentium M was assessed as providing a subjective experience equivalent to a 2 GHz Pentium 4 desktop for notebook workloads ([[study-dct-traveling-with-centrino-2003-05|OBS-009]]). Specific testing of a Gateway 450 Centrino with a 1.5 GHz processor confirmed fast bootups and crisp response, suggesting that processor power would not be a source of helpdesk complaints ([[study-dct-traveling-with-centrino-2003-05-mx|OBS-004]]). The platform was designed to maximize performance per watt, and the accompanying Springdale chipset was noted for inaugurating an 18-month period of platform and software image stability ([[study-dct-pc-replacement-insight1-2003-04-mx|OBS-010]]).
+
+Adoption forecasts for 2003 predicted that approximately one-third of corporate PC purchases would be notebooks ([[study-dct-pc-replacement-insight1-2003-04-mx|OBS-005]]). The Centrino platform was expected to cover all notebook form factors, including thin-and-light, tablet, and executive-performance models, with new introductions anticipated in the weeks following the launch ([[study-dct-traveling-with-centrino-2003-05-mx|OBS-009]]). Consumer versions were projected to arrive during the back-to-school season ([[study-dct-weekly-2003-03-16-mx|OBS-003]]). The ecosystem supporting the technology included rapidly expanding wireless infrastructure, particularly in hotels and meeting places, with 802.11b as the current standard and 802.11a and 802.11g expected in the near future ([[study-dct-traveling-with-centrino-2003-05-mx|OBS-007]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

@@ -34,13 +34,13 @@ _Published 2009, author **Aberdeen Group corporate**, type **employer-record**._
 
 ## Top observations
 
-- James Bedard
-- Mark Vigoroso
-- Director, Vericours, Inc.
-- CEO, Obian Group
-- 125,000+ executives
-- more than 260,000
-- more than 90%
-- more than 93%
-- 260 Franklin Street, Boston, MA 02110
-- Technology Answers for the Global Value Chain: Educating Buyers to Action
+- [OBS-001] James Bedard
+- [OBS-002] Mark Vigoroso
+- [OBS-003] Director, Vericours, Inc.
+- [OBS-004] CEO, Obian Group
+- [OBS-005] 125,000+ executives
+- [OBS-006] more than 260,000
+- [OBS-007] more than 90%
+- [OBS-008] more than 93%
+- [OBS-009] 260 Franklin Street, Boston, MA 02110
+- [OBS-010] Technology Answers for the Global Value Chain: Educating Buyers to Action

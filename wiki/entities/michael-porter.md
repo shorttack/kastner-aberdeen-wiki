@@ -3,28 +3,23 @@ title: "Michael E. Porter"
 slug: "michael-porter"
 page_type: "entity"
 tags: ["type/entity", "entity-type/person"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "michael-porter"
 entity_type: "person"
 sector: "Academic / Business Strategy"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1970s-present"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Michael E. Porter
 
 > Harvard Business School professor; cited for 'Strategy and the Internet' (HBR March 2001) arguing that best-of-breed applications cannot deliver durable competitive advantage.
-
-
-## Summary
-
-
 
 
 ## Top observations

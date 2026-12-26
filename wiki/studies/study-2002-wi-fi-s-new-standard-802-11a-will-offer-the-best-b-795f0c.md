@@ -38,18 +38,31 @@ prescience_obs_count: 13
 _Published 2002, author **Isaac Ro, Peter Kastner**, type **market-study**._
 
 
+## Summary
+
+The study examined the emerging 802.11a Wi-Fi standard as a compelling alternative to 802.11b for wireless home networking [OBS-004]. It outlined 802.11a's higher bandwidth and cost-performance advantages to help consumers plan for adoption [Abstract]. The analysis also identified an opportunity for hardware vendors to deliver tomorrow's standard today [Abstract].
+
+Key findings indicated that 802.11a offered the best bandwidth for the buck compared to 802.11b [OBS-005]. The study assessed 802.11a as having a superior cost-performance ratio versus 802.11b [OBS-012]. It positioned 802.11a as a compelling alternative for consumers seeking to install a wireless home network in the coming months [OBS-011].
+
+However, the study noted that 802.11a was incompatible with 802.11b, which served as a significant adoption barrier [OBS-003]. In contrast, wireless home networking via 802.11b was quickly becoming a reality with prices coming down [OBS-001]. The technology delivered reliable high-bandwidth wireless access, and vendors were steadily improving the installation experience [OBS-002].
+
+The material states that 802.11a found only niche enterprise adoption and never achieved predicted consumer market dominance [OBS-008]. Additionally, 802.11g was ratified in June 2003 and rapidly adopted in the market starting in January 2003, even before ratification [OBS-007]. Later, 802.11n delivered 600 Mbps dual-band capability in 2009, which made 802.11a obsolete [OBS-013].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- 802.11a is incompatible with 802.11b — a significant adoption barrier `[ps=5]`
-- 802.11g ratified June 2003; rapidly adopted in market starting January 2003 before ratification `[ps=5]`
-- 802.11a found only niche enterprise adoption; never achieved predicted consumer market dominance `[ps=5]`
-- Wireless home networking via 802.11b quickly becoming a reality; prices coming down `[ps=4]`
-- Price-points have come down; technology delivers reliable high-bandwidth wireless access `[ps=4]`
-- Vendors steadily improving installation experience for 802.11b `[ps=4]`
-- 802.11n (Wi-Fi 4) delivered 600 Mbps dual-band in 2009; made 802.11a obsolete `[ps=4]`
-- Quickly becoming a reality; vendors improving installation experience `[ps=3]`
-- 802.11a presents compelling alternative for consumers installing wireless home network `[ps=2]`
-- 802.11a offers best bandwidth for the buck vs. 802.11b `[ps=2]`
-- Smart hardware vendors should deliver 802.11a as tomorrow's standard today `[ps=2]`
-- Compelling alternative for consumers seeking to install wireless home network in coming months `[ps=2]`
-- Best bandwidth for the buck — superior cost-performance ratio vs. 802.11b `[ps=2]`
+- [OBS-003] 802.11a is incompatible with 802.11b — a significant adoption barrier `[ps=5]`
+- [OBS-007] 802.11g ratified June 2003; rapidly adopted in market starting January 2003 before ratification `[ps=5]`
+- [OBS-008] 802.11a found only niche enterprise adoption; never achieved predicted consumer market dominance `[ps=5]`
+- [OBS-001] Wireless home networking via 802.11b quickly becoming a reality; prices coming down `[ps=4]`
+- [OBS-002] Price-points have come down; technology delivers reliable high-bandwidth wireless access `[ps=4]`
+- [OBS-010] Vendors steadily improving installation experience for 802.11b `[ps=4]`
+- [OBS-013] 802.11n (Wi-Fi 4) delivered 600 Mbps dual-band in 2009; made 802.11a obsolete `[ps=4]`
+- [OBS-009] Quickly becoming a reality; vendors improving installation experience `[ps=3]`
+- [OBS-004] 802.11a presents compelling alternative for consumers installing wireless home network `[ps=2]`
+- [OBS-005] 802.11a offers best bandwidth for the buck vs. 802.11b `[ps=2]`
+- [OBS-006] Smart hardware vendors should deliver 802.11a as tomorrow's standard today `[ps=2]`
+- [OBS-011] Compelling alternative for consumers seeking to install wireless home network in coming months `[ps=2]`
+- [OBS-012] Best bandwidth for the buck — superior cost-performance ratio vs. 802.11b `[ps=2]`

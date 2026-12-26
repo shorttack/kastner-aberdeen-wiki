@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: -0.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -34,6 +34,6 @@ _Published 2004, author **Aberdeen Group**, type **research-agenda**._
 
 ## Top observations
 
-- The research will correlate spending against business pressures, by company size, industry, and business function, along with performance results for best-in-class, industry norm, and industry laggards to provide insight into spending on security to meet business objectives. `[ps=0]`
-- Research on critical challenges, how firms are responding to these challenges, performance indicators, performance measurements, organizational structure, organizational procedures, technologies, and knowledge management will be employed to identify best in class, industry norm, and laggard performance characteristics. `[ps=0]`
-- This study analyzes The Security Spend Management Benchmark Report using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] The research will correlate spending against business pressures, by company size, industry, and business function, along with performance results for best-in-class, industry norm, and industry laggards to provide insight into spending on security to meet business objectives. `[ps=0]`
+- [OBS-002] Research on critical challenges, how firms are responding to these challenges, performance indicators, performance measurements, organizational structure, organizational procedures, technologies, and knowledge management will be employed to identify best in class, industry norm, and laggard performance characteristics. `[ps=0]`
+- [OBS-003] This study analyzes The Security Spend Management Benchmark Report using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

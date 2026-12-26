@@ -11,10 +11,10 @@ sector: "telecommunications"
 status: "active"
 successor: "Mitel Networks -> acquired by Searchlight Capital"
 years_active: "1972-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.76
-prescience_obs_count: 17
+prescience_mean: 3.43
+prescience_obs_count: 18
 ---
 
 # Mitel Corporation
@@ -38,6 +38,7 @@ prescience_obs_count: 17
 - Adding ports does not affect existing ones (Madge Networks LAN switching characteristic) `[ps=3]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - Must secure ATM technology to meet proposed ATM-enabled upgrade in timely fashion `[ps=2]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - Mitel can achieve CTI market leadership if it implements vision quickly and secures ATM technology `[ps=1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
+- No `[ps=0]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
 - Up to 192 voice ports per peripheral node `[ps=0]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - T1/E1 DSU links and PRI gateways via SX-2000 LIGHT DSU nodes `[ps=0]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - Survived via multiple restructurings; became significant UC vendor; acquired Aastra (2013), ShoreTel (2017); filed Ch.11 Mar 2025, exited Jun 2025 `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]

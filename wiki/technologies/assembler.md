@@ -11,9 +11,9 @@ vendor: "various"
 era: "1950s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

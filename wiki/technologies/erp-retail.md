@@ -11,7 +11,7 @@ vendor: "SAP/Oracle"
 era: "1992-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ sector: "data-warehouse"
 status: "acquired"
 successor: "NCR (1991); spun out 2007 as Teradata Corporation"
 years_active: "1979-1991"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

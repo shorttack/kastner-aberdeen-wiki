@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 1.05
+prescience_mean: 2.8
 prescience_obs_count: 40
 ---
 
@@ -38,30 +38,43 @@ prescience_obs_count: 40
 _Published 1995, author **Peter S. Kastner / Aberdeen Group**, type **consulting-report**._
 
 
+## Summary
+
+The 1995 Aberdeen Group study, titled "Welcome to the RDBMS Jungle," examined the dynamics of the relational database management system (RDBMS) market, including competitive analysis, vendor profiles, and buyer needs [Abstract]. The research characterized the overall worldwide database market as approximately $20 billion, with the RDBMS segment representing the largest portion at $5.5 billion [OBS-001] [OBS-002]. Within this landscape, the pure decision support market was valued at less than $2 billion [OBS-003]. The study noted that revenue from Unix-server DBMS had surpassed mainframe revenues, and the attach rate for RDBMS licenses stood at nine for every ten commercial multiuser servers [OBS-007] [OBS-006].
+
+Key findings highlighted rapid growth, with major RDBMS suppliers experiencing annual revenue increases of 30-70%, and the submarket growing at over 50% per year [OBS-004] [OBS-005]. Sybase, identified as the second-largest RDBMS supplier, reported $826 million in total corporate revenue for 1994, a 71% increase from 1993, with a year-to-date sales growth rate of 51.9% in mid-1995 [OBS-012] [OBS-008] [OBS-009]. Despite this growth, Sybase faced challenges, including a 41% stock price drop in the first week of April 1995 and a market capitalization of $2.4 billion as of July 28, 1995 [OBS-011] [OBS-010]. The study identified Sybase’s 1980s architecture as having poor scalability beyond four processors, noting that the company needed System 11 to address these performance issues [OBS-013] [OBS-014].
+
+The analysis provided detailed assessments of other major vendors, noting that Computer Associates, the second-largest software company behind Microsoft, held a $2.74 billion revenue and a 22.2% net profit margin, the best in the database industry [OBS-016] [OBS-017]. CA-Ingres was described as the leader in distributed and replication functionality, specifically peer-peer replication [OBS-036]. IBM’s DB2 was assessed as newly competitive due to parallel and scalable features, triggers, stored procedures, and strong proprietary replication [OBS-030]. Informix was positioned as the leader in parallel-scalable technology with proven performance for databases exceeding 100GB, though it lagged in replication [OBS-024] [OBS-035]. The study also cited Informix’s strengths in 4GL tools, price-performance, and ease of doing business, while Sybase was noted for having the best story for open access to distributed data via its OmniSQL Gateway [OBS-038] [OBS-040] [OBS-037].
+
+The study identified six key themes for the RDBMS market in 1995: replication, parallel processing for scale-up and speed-up, middleware and connectivity, higher-powered object-oriented tools, enterprise administration, and personal or workgroup databases [OBS-034]. These themes reflected the technological priorities and competitive weaknesses of the major vendors at the time, such as the need for improved scalability and distributed data access [OBS-034].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- <$2 billion (pure decision support) `[ps=4]`
-- Unix-server DBMS revenue now greater than mainframe revenues `[ps=4]`
-- Sybase needs System 11 now to fix performance problems `[ps=4]`
-- Leader in parallel-scalable (DSA) but lags in replication `[ps=4]`
-- Replication; parallel processing for scale-up/speed-up; middleware/connectivity; higher-powered OO tools; enterprise administration; personal/workgroup databases `[ps=4]`
-- 9 RDBMS licenses for every 10 commercial multiuser servers `[ps=3]`
-- Poor scalability beyond 4 processors; 1980s architecture running out of steam `[ps=3]`
-- New-found competitiveness in DB2: parallel/scalable PQS and SP2; triggers/stored procs; strong proprietary replication `[ps=3]`
-- ~$20 billion worldwide `[ps=2]`
-- 30-70% per year in revenue `[ps=2]`
-- Informix is probably best-in-class in scalability with proven parallel performance and >100GB databases `[ps=2]`
-- Sybase has best story for open access to distributed data; OmniSQL Gateway best multi-supplier distributed tech `[ps=2]`
-- Informix best at high-productivity bread-and-butter commercial apps; NewEra modernizes; wave of the future `[ps=2]`
-- Excellent 4GL tools; Workgroup/Dept/SME dominance; great scalability; price-performance leader; per-user pricing leader; easy to do business with `[ps=2]`
-- CA-Ingres leads with best functionality in distributed/replication; peer-peer replication leader `[ps=1]`
-- $5.5 billion (largest segment) `[ps=0]`
-- 50%+ per year `[ps=0]`
-- $826 million total 1994 corporate revenue; up 71% from 1993 `[ps=0]`
-- 51.9% YTD sales growth rate (mid-1995) `[ps=0]`
-- $2.4 billion (July 28, 1995) `[ps=0]`
-- 41% stock price drop -- first week April 1995 `[ps=0]`
-- Second-largest RDBMS supplier `[ps=0]`
-- unknown `[ps=0]`
-- $2.74 billion; second largest software company behind Microsoft `[ps=0]`
-- 22.2% net profit margin -- best in database industry `[ps=0]`
+- [OBS-003] <$2 billion (pure decision support) `[ps=4]`
+- [OBS-007] Unix-server DBMS revenue now greater than mainframe revenues `[ps=4]`
+- [OBS-014] Sybase needs System 11 now to fix performance problems `[ps=4]`
+- [OBS-024] Leader in parallel-scalable (DSA) but lags in replication `[ps=4]`
+- [OBS-034] Replication; parallel processing for scale-up/speed-up; middleware/connectivity; higher-powered OO tools; enterprise administration; personal/workgroup databases `[ps=4]`
+- [OBS-006] 9 RDBMS licenses for every 10 commercial multiuser servers `[ps=3]`
+- [OBS-013] Poor scalability beyond 4 processors; 1980s architecture running out of steam `[ps=3]`
+- [OBS-030] New-found competitiveness in DB2: parallel/scalable PQS and SP2; triggers/stored procs; strong proprietary replication `[ps=3]`
+- [OBS-001] ~$20 billion worldwide `[ps=2]`
+- [OBS-004] 30-70% per year in revenue `[ps=2]`
+- [OBS-035] Informix is probably best-in-class in scalability with proven parallel performance and >100GB databases `[ps=2]`
+- [OBS-037] Sybase has best story for open access to distributed data; OmniSQL Gateway best multi-supplier distributed tech `[ps=2]`
+- [OBS-038] Informix best at high-productivity bread-and-butter commercial apps; NewEra modernizes; wave of the future `[ps=2]`
+- [OBS-040] Excellent 4GL tools; Workgroup/Dept/SME dominance; great scalability; price-performance leader; per-user pricing leader; easy to do business with `[ps=2]`
+- [OBS-036] CA-Ingres leads with best functionality in distributed/replication; peer-peer replication leader `[ps=1]`
+- [OBS-002] $5.5 billion (largest segment) `[ps=0]`
+- [OBS-005] 50%+ per year `[ps=0]`
+- [OBS-008] $826 million total 1994 corporate revenue; up 71% from 1993 `[ps=0]`
+- [OBS-009] 51.9% YTD sales growth rate (mid-1995) `[ps=0]`
+- [OBS-010] $2.4 billion (July 28, 1995) `[ps=0]`
+- [OBS-011] 41% stock price drop -- first week April 1995 `[ps=0]`
+- [OBS-012] Second-largest RDBMS supplier `[ps=0]`
+- [OBS-015] unknown `[ps=0]`
+- [OBS-016] $2.74 billion; second largest software company behind Microsoft `[ps=0]`
+- [OBS-017] 22.2% net profit margin -- best in database industry `[ps=0]`

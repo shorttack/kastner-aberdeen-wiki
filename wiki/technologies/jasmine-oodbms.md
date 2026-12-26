@@ -12,8 +12,8 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "discontinued"
 occurrence_count: 1
-prescience_max: 0.0
-prescience_mean: 0.0
+prescience_max: -1.0
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -22,8 +22,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
--  `[ps=0]` — [[study-caunic-ltr98-80140d]]
--  `[ps=0]` — [[study-caunic-ltr98-80140d]]
--  `[ps=0]` — [[study-caunic-ltr98-80140d]]
--  `[ps=0]` — [[study-caunic-ltr98-80140d]]
--  `[ps=0]` — [[study-caunic-ltr98-80140d]]
+-  `[ps=-1]` — [[study-caunic-ltr98-80140d]]
+-  `[ps=-1]` — [[study-caunic-ltr98-80140d]]
+-  `[ps=-1]` — [[study-caunic-ltr98-80140d]]
+-  `[ps=-1]` — [[study-caunic-ltr98-80140d]]
+-  `[ps=-1]` — [[study-caunic-ltr98-80140d]]

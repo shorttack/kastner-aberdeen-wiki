@@ -13,7 +13,7 @@ successor: "Acer (1990)"
 years_active: "1977-1990"
 occurrence_count: 1
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

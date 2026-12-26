@@ -13,7 +13,7 @@ lifecycle_at_study: "Mature/Dominant"
 lifecycle_current: "Active (CICS TS for z/OS 6.3 released September 2025)"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

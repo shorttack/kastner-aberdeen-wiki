@@ -9,9 +9,9 @@ entity_id: "chris-jones"
 entity_type: "person"
 sector: "IT Market Research"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Chris Jones
 
-> gy managers.   _**Time frame:**_ 4Q04   _**Lead analyst:**_ Chris Jones   _© 2004_ **Aberdeen** _**Group** , Inc. 260 Franklin Stre
+> gy managers. _**Time frame:**_ 4Q04 _**Lead analyst:**_ Chris Jones _© 2004_ **Aberdeen** _**Group** , Inc. 260 Franklin Stre
 
 
 ## Top observations

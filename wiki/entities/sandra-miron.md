@@ -11,7 +11,7 @@ sector: ""
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Sandra Miron
 
-> IBM contact, Austin TX, RS/6000 Division [REVIEW]
+> IBM contact, Austin TX, RS/6000 Division (Deferred Review)
 
 
 ## Top observations

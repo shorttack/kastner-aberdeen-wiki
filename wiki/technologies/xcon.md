@@ -11,10 +11,10 @@ vendor: "DEC / Carnegie Mellon"
 era: "1980-1988"
 lifecycle_at_study: "experimental"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 2
+occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 1.67
-prescience_obs_count: 3
+prescience_mean: null
+prescience_obs_count: 1
 ---
 
 # XCON (eXpert CONfigurer)
@@ -25,5 +25,3 @@ prescience_obs_count: 3
 ## Top observations
 
 - XCON: rule-based computer configuration expert system for DEC; cited as representative commercially significant expert system of the 1980s. `[ps=5]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
-- 4 `[ps=0]` — [[study-2026-kastner-enterprise-ai-arc]]
-- 42 `[ps=0]` — [[study-2026-kastner-enterprise-ai-arc]]

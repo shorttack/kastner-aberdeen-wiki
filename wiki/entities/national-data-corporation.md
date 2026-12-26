@@ -11,7 +11,7 @@ sector: "Healthcare IT"
 status: "unknown"
 successor: "unknown"
 years_active: "1960s-2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

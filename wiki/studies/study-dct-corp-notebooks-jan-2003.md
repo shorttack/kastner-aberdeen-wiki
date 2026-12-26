@@ -34,14 +34,14 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- $2177
-- $1867
-- $2068
-- $1953
-- $1749
-- $1749
-- $1899
-- $1800
-- $2529
-- Standard; Thin & Light; Value
-- P4-M in Standard band (1.7-2.0 GHz); P3-M relegated to Value/Thin-Light
+- [OBS-001] $2177
+- [OBS-002] $1867
+- [OBS-003] $2068
+- [OBS-004] $1953
+- [OBS-005] $1749
+- [OBS-006] $1749
+- [OBS-007] $1899
+- [OBS-008] $1800
+- [OBS-009] $2529
+- [OBS-010] Standard; Thin & Light; Value
+- [OBS-011] P4-M in Standard band (1.7-2.0 GHz); P3-M relegated to Value/Thin-Light

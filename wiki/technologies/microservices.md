@@ -11,9 +11,9 @@ vendor: "industry-wide"
 era: "2014-present"
 lifecycle_at_study: "pre-emergence"
 lifecycle_current: "dominant"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 3.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

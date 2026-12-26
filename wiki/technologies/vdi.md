@@ -13,7 +13,7 @@ lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'VDI is active. Known answer applied.', 'source': 'known'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 7
 ---
 

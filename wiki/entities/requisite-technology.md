@@ -11,7 +11,7 @@ sector: "Enterprise Software / Catalog"
 status: "acquired"
 successor: "unknown"
 years_active: "1995-2004"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Requisite Technology
 
-> her break down that information into any number of relevant requisite technology categories.   This report is intended for anyone interested
+> her break down that information into any number of relevant requisite technology categories. This report is intended for anyone interested
 
 
 ## Top observations

@@ -11,9 +11,9 @@ vendor: "Aberdeen Group"
 era: "1985-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

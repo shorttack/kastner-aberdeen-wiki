@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'P2P music download (Kazaa et al.) is discontinued as a mainstream platform. Known answer applied.', 'source': 'known'}"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

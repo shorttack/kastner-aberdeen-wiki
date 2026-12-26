@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 2.08
+prescience_mean: 3.25
 prescience_obs_count: 12
 ---
 
@@ -38,17 +38,28 @@ prescience_obs_count: 12
 _Published 1979, author **Minicomputer News staff**, type **news-article**._
 
 
+## Summary
+
+The study examines the ASEP two-way power-line communications system developed by American Science & Engineering (AS&E) to facilitate utility time-of-day metering [OBS-011]. Controlled by a Data General Eclipse S-230 minicomputer, the technology allows for individual meter usage checks ranging from every 30 minutes to monthly intervals [OBS-009]. By 1979, utilities in approximately 12 states, including Florida, Wisconsin, Missouri, New Jersey, Minnesota, and California, were deploying the system on an experimental basis [OBS-003] [OBS-008].
+
+Key findings highlight both operational capabilities and customer benefits. The system enables national energy conservation by reducing the oil needed for generation through time-of-use rates [OBS-005]. It also offers brownout prevention by shedding non-essential loads during usage spikes, causing only minor inconvenience to customers [OBS-006]. For users, small lifestyle changes associated with time-of-day rating enable savings, with AS&E Vice President Ralph Abbott asserting that users would adopt these rates [OBS-001]. Specific applications included Wisconsin Electric Power controlling water heaters in 154,000 homes [OBS-004], while Florida Power and Light planned to extend control to residential air conditioning, heating, and electrical water heaters [OBS-012].
+
+The material includes a forecast from the Department of Energy regarding the adoption of time-of-use rates. The DoE predicted that most U.S. states would adopt TOU rates within five to six years, specifically by 1984-1985 [OBS-002]. Additionally, Florida Power Corp. planned to test a dynamic rate system that would charge peak rates only when peak usage was reached [OBS-007].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- TOU reduces oil needed for generation — aids national energy conservation goal `[ps=4]`
-- Can shed non-essential loads during dangerous usage spikes; only minor customer inconvenience `[ps=4]`
-- Two-way signaling over powerlines — communications medium already in place `[ps=4]`
-- Small lifestyle change enables savings; Ralph Abbott (AS&E VP) asserts users will adopt TOU `[ps=3]`
-- Utilities in ~12 states using ASEP on experimental basis in 1979 `[ps=3]`
-- Florida Power Corp. to test dynamic rate system charging peak only when peak reached `[ps=3]`
-- Individual meter usage checkable as often as every 30 minutes or as infrequently as monthly `[ps=3]`
-- Most U.S. states forecast to adopt TOU by 1984-1985 `[ps=2]`
-- 154,000 homes under ASEP water-heater load control `[ps=0]`
-- Florida, Wisconsin, Missouri, New Jersey, Minnesota, California `[ps=0]`
-- Article dates to Kastner's Arthur D. Little tenure (1972-1979); likely an ADL reference piece on utility-automation minicomputer applications relevant to ADL clients `[ps=0]`
-- Residential AC/heating systems and electrical water heaters under ASEP control `[ps=-1]`
+- [OBS-005] TOU reduces oil needed for generation — aids national energy conservation goal `[ps=4]`
+- [OBS-006] Can shed non-essential loads during dangerous usage spikes; only minor customer inconvenience `[ps=4]`
+- [OBS-011] Two-way signaling over powerlines — communications medium already in place `[ps=4]`
+- [OBS-001] Small lifestyle change enables savings; Ralph Abbott (AS&E VP) asserts users will adopt TOU `[ps=3]`
+- [OBS-003] Utilities in ~12 states using ASEP on experimental basis in 1979 `[ps=3]`
+- [OBS-007] Florida Power Corp. to test dynamic rate system charging peak only when peak reached `[ps=3]`
+- [OBS-009] Individual meter usage checkable as often as every 30 minutes or as infrequently as monthly `[ps=3]`
+- [OBS-002] Most U.S. states forecast to adopt TOU by 1984-1985 `[ps=2]`
+- [OBS-004] 154,000 homes under ASEP water-heater load control `[ps=0]`
+- [OBS-008] Florida, Wisconsin, Missouri, New Jersey, Minnesota, California `[ps=0]`
+- [OBS-010] Article dates to Kastner's Arthur D. Little tenure (1972-1979); likely an ADL reference piece on utility-automation minicomputer applications relevant to ADL clients `[ps=0]`
+- [OBS-012] Residential AC/heating systems and electrical water heaters under ASEP control `[ps=-1]`

@@ -11,7 +11,7 @@ sector: "networking-hardware"
 status: "acquired"
 successor: "Fore Systems (1996), then Marconi, then Ericsson"
 years_active: "1992-1996"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

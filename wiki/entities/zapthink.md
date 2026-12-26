@@ -11,7 +11,7 @@ sector: "industry-analyst"
 status: "acquired"
 successor: "Dovel Technologies (2011)"
 years_active: "2001-2011"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

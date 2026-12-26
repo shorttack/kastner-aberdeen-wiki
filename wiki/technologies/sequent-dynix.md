@@ -11,7 +11,7 @@ vendor: "Sequent Computer Systems"
 era: "1987-1999"
 lifecycle_at_study: "established"
 lifecycle_current: "discontinued"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

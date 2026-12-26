@@ -11,15 +11,17 @@ vendor: "Sybase"
 era: "1987-2015"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Sybase Adaptive Server Enterprise
 
 > Codebase licensed to Microsoft for original SQL Server; now SAP ASE
+>
+> [merged from tech-20] High-end report writer; IS pre-defines complex SQL (Group By, Having, Union) for business users
 
 
 ## Top observations

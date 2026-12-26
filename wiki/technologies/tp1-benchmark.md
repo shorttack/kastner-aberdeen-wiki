@@ -13,7 +13,7 @@ lifecycle_at_study: "internal-tool"
 lifecycle_current: "superseded"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 1.8
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

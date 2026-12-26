@@ -11,7 +11,7 @@ vendor: "Sun Microsystems"
 era: "1999-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "renamed-Jakarta-EE"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

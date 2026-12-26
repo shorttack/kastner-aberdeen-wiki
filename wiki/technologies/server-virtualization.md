@@ -11,7 +11,7 @@ vendor: "multi-vendor"
 era: "2000-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Server virtualization is active. Known answer applied.', 'source': 'known'}"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: 4.2
 prescience_obs_count: 5

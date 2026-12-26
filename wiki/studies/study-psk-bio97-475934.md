@@ -34,18 +34,18 @@ _Published 1997, author **Peter S. Kastner / Aberdeen Group**, type **employer-r
 
 ## Top observations
 
-- Boston, MA
-- Over 85 years of high-tech industry and financial community experience
-- Product positioning and rollout strategy; strategic audits; market-segment research; M&A advisory; investor relations; benchmark audits
-- Aberdeen Viewpoints periodicals; research reports on TP, multiprocessing, internetworking, Unix, computational chemistry; annual planning service
-- Group Vice President, Corporate Computing practice
-- OLTP, client/server architectures, distributed commercial systems development, electronic commerce, commercial benchmark auditing
-- 1988
-- Transaction Processing into the 1990s: The Hardware Suppliers
-- Evaluating Options in Microprocessor Multiprocessing
-- Clustering technology study
-- Auditor of benchmarks; now industry advisor to the Transaction Processing Council
-- Over 100 venues on behalf of over two-dozen organizations
-- Has served as expert witness in several legal cases
-- Digital Equipment, Prime Computer, Stratus Computer (marketing executive)
-- Over a decade as consultant and group manager; manufacturing, banking, financial services, health care, government sectors
+- [OBS-001] Boston, MA
+- [OBS-002] Over 85 years of high-tech industry and financial community experience
+- [OBS-003] Product positioning and rollout strategy; strategic audits; market-segment research; M&A advisory; investor relations; benchmark audits
+- [OBS-004] Aberdeen Viewpoints periodicals; research reports on TP, multiprocessing, internetworking, Unix, computational chemistry; annual planning service
+- [OBS-005] Group Vice President, Corporate Computing practice
+- [OBS-006] OLTP, client/server architectures, distributed commercial systems development, electronic commerce, commercial benchmark auditing
+- [OBS-007] 1988
+- [OBS-008] Transaction Processing into the 1990s: The Hardware Suppliers
+- [OBS-009] Evaluating Options in Microprocessor Multiprocessing
+- [OBS-010] Clustering technology study
+- [OBS-011] Auditor of benchmarks; now industry advisor to the Transaction Processing Council
+- [OBS-012] Over 100 venues on behalf of over two-dozen organizations
+- [OBS-013] Has served as expert witness in several legal cases
+- [OBS-014] Digital Equipment, Prime Computer, Stratus Computer (marketing executive)
+- [OBS-015] Over a decade as consultant and group manager; manufacturing, banking, financial services, health care, government sectors

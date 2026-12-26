@@ -16,11 +16,11 @@ source_file: "1997 Data Mining Buying Guide.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.53
+prescience_mean: 4.27
 prescience_obs_count: 30
 ---
 
@@ -38,30 +38,43 @@ prescience_obs_count: 30
 _Published 1997, author **David Hill & Robert Moran / AberdeenGroup**, type **Market Research Report**._
 
 
+## Summary
+
+The 1997 Aberdeen Group study examined eight commercial-grade data mining vendors—ANGOSS International, Data Distilleries, HyperParallel, IBM, Magnify, NeoVista Software, Syllogic, and Thinking Machines—using five evaluation dimensions: vertical focus, platforms, algorithms, qualifiers, and pricing [OBS-002] [OBS-003] [OBS-004] [OBS-005] [OBS-006]. The qualifiers dimension specifically assessed lifecycle support, architecture, ease of use, professional services, and company strength [OBS-005]. The report analyzed target vertical industries including financial services, retail, and telecommunications [OBS-007], noting that specific vendors like ANGOSS focused on financial services, retail, and telecom [OBS-015], while NeoVista targeted retail, financial, and insurance sectors [OBS-016].
+
+Key findings indicated that approximately 75% of data mining work involves data preparation [OBS-001]. The study highlighted that scalable commercial-grade tools require expert skills and careful vendor evaluation due to significant differences in tool types, expertise levels, and financial health [OBS-019]. It distinguished between scalable commercial-grade tools and research tools [OBS-014], emphasizing that data mining was an emerging technology requiring careful vendor selection [OBS-029]. The report also noted that decision trees function for prediction and classification [OBS-008], neural networks for prediction [OBS-009], and association rules for affinity grouping [OBS-010], with parallel computing offering value by scaling to large databases [OBS-011].
+
+The material states that data mining would systematize value extraction from databases [OBS-017] and that customer analytics would increase revenue and decrease costs via customer programs [OBS-018]. It further asserted that data mining became enterprise mainstream as machine learning and AI [OBS-025] and that neural networks evolved into dominant deep learning and large language models [OBS-026]. Regarding the accuracy of its initial assessment, the material notes that the finding that 80% of machine learning work is data preparation remains accurate [OBS-027].
+
+The study identified that data mining projects should be led by a line-of-business cross-functional team [OBS-013] and that the business imperative for data mining is to improve the bottom line [OBS-028]. In terms of vendor viability, the report recorded that Thinking Machines filed for Chapter 11 bankruptcy in August 1994 [OBS-012], leading to the conclusion that the company had limited viability in 1997 [OBS-020].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- will_systematize_value_extraction_from_databases `[ps=5]`
-- increased_revenue_decreased_costs_via_customer_programs `[ps=5]`
-- became_enterprise_mainstream_as_machine_learning_ai `[ps=5]`
-- still_accurate_80pct_of_ml_work_is_data_prep `[ps=5]`
-- vertical_industry_focus `[ps=4]`
-- financial_services_retail_telecom_other `[ps=4]`
-- line_of_business_led_cross_functional_team `[ps=4]`
-- financial_services_retail_telecom `[ps=4]`
-- deep_learning_llms_dominant `[ps=4]`
-- business_issue_should_improve_bottom_line `[ps=4]`
-- emerging_technology_careful_vendor_selection_needed `[ps=3]`
-- 75 `[ps=0]`
-- server_platforms `[ps=0]`
-- algorithm_breadth_and_depth `[ps=0]`
-- lifecycle_arch_ease_services_company_strength `[ps=0]`
-- pricing `[ps=0]`
-- prediction_classification `[ps=0]`
-- prediction `[ps=0]`
-- affinity_grouping `[ps=0]`
-- scales_to_large_databases `[ps=0]`
-- filed_chapter_11_august_1994 `[ps=0]`
-- scalable_commercial_grade_vs_research_tools `[ps=0]`
-- retail_financial_insurance `[ps=0]`
-- significant_differences_require_careful_evaluation `[ps=0]`
-- already_bankrupt_1994_limited_viability `[ps=0]`
+- [OBS-017] will_systematize_value_extraction_from_databases `[ps=5]`
+- [OBS-018] increased_revenue_decreased_costs_via_customer_programs `[ps=5]`
+- [OBS-025] became_enterprise_mainstream_as_machine_learning_ai `[ps=5]`
+- [OBS-027] still_accurate_80pct_of_ml_work_is_data_prep `[ps=5]`
+- [OBS-002] vertical_industry_focus `[ps=4]`
+- [OBS-007] financial_services_retail_telecom_other `[ps=4]`
+- [OBS-013] line_of_business_led_cross_functional_team `[ps=4]`
+- [OBS-015] financial_services_retail_telecom `[ps=4]`
+- [OBS-026] deep_learning_llms_dominant `[ps=4]`
+- [OBS-028] business_issue_should_improve_bottom_line `[ps=4]`
+- [OBS-029] emerging_technology_careful_vendor_selection_needed `[ps=3]`
+- [OBS-001] 75 `[ps=0]`
+- [OBS-003] server_platforms `[ps=0]`
+- [OBS-004] algorithm_breadth_and_depth `[ps=0]`
+- [OBS-005] lifecycle_arch_ease_services_company_strength `[ps=0]`
+- [OBS-006] pricing `[ps=0]`
+- [OBS-008] prediction_classification `[ps=0]`
+- [OBS-009] prediction `[ps=0]`
+- [OBS-010] affinity_grouping `[ps=0]`
+- [OBS-011] scales_to_large_databases `[ps=0]`
+- [OBS-012] filed_chapter_11_august_1994 `[ps=0]`
+- [OBS-014] scalable_commercial_grade_vs_research_tools `[ps=0]`
+- [OBS-016] retail_financial_insurance `[ps=0]`
+- [OBS-019] significant_differences_require_careful_evaluation `[ps=0]`
+- [OBS-020] already_bankrupt_1994_limited_viability `[ps=0]`

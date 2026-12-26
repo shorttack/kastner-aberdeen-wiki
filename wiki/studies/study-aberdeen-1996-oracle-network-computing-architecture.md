@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.8
+prescience_mean: 3.0
 prescience_obs_count: 30
 ---
 
@@ -38,30 +38,43 @@ prescience_obs_count: 30
 _Published 1996, author **Aberdeen Group**, type **market-study**._
 
 
+## Summary
+
+The Aberdeen Group study evaluated Oracle's Network Computing Architecture (NCA), a framework designed to integrate multi-tier client-server, Internet, and distributed-object technologies through a 'cartridge' component model and Inter-Cartridge Exchange (ICX) middleware based on CORBA [OBS-001]. The analysis concluded that NCA was not a 'marketecture' but rather a substantive extension of proven Oracle products, offering a least-cost migration path for mission-critical transaction processing [OBS-002]. The architecture supported HTTP and Netscape IIOP for cross-platform communication [OBS-023] and included components such as Application Server Cartridges to bypass CGI bottlenecks [OBS-005], Client Cartridges for Windows and Internet environments [OBS-004], and Database Server Cartridges with direct access to stored procedures [OBS-006].
+
+Key technical findings highlighted the integration of Java into CORBA, allowing developers to use Java and JavaScript alongside C/C++, VB, and PL/SQL [OBS-009]. The study noted that ICX provided location-independent component invocation and bridges to Microsoft COM, supporting both major ORB approaches in a market where COM competed with CORBA as a distributed object standard [OBS-007] [OBS-008] [OBS-026]. Additionally, the architecture allowed for the translation of legacy client-server applications written in Developer/2000 to the Internet with little effort, facilitating automatic software deployment [OBS-010] [OBS-029]. The system also featured communications multiplexing and load balancing to enhance scalability for Intranet applications [OBS-028] and integrated with HP OpenView for global systems administration via SNMP [OBS-011].
+
+The study forecasted that Oracle would integrate Microsoft COM more tightly over the next 1-2 years [OBS-014] and expected the release of vertical cartridges customized for business functions and industries, as well as more advanced tools within Developer/2000 [OBS-015] [OBS-016]. Aberdeen recommended that ISVs and enterprise IS factor NCA into their 1-2 year technology strategies, moving beyond prototyping [OBS-012]. The architecture was described as open to third-party cartridge development, enabling ISVs to sell components in a cartridge market [OBS-030].
+
+Regarding later outcomes, the material states that NCA succeeded in establishing Oracle as an enterprise internet platform, leading to a dominant position [OBS-017]. Oracle Database remained the leading enterprise RDBMS thirty years later, maintaining unbeaten breadth in parallel scalability, replication, and multimedia data types [OBS-021] [OBS-003]. In the broader technology landscape, CORBA declined rapidly by the 2000s, superseded by XML web services and REST, prompting Oracle to shift accordingly [OBS-018]. Conversely, Java became the dominant enterprise language, and Oracle acquired Sun Microsystems in 2010 [OBS-020]. ActiveX declined in the web context due to security issues, while COM persisted in the Windows desktop environment [OBS-019].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Enterprise-scale web-enabled application components; bypass CGI bottlenecks `[ps=5]`
-- ActiveX declined in web context due to security issues; COM persisted in Windows desktop `[ps=5]`
-- Oracle Database remains leading enterprise RDBMS 30 years later; active and widely deployed `[ps=5]`
-- Unbeaten RDBMS breadth: parallel scalability, replication, multimedia data types `[ps=4]`
-- Deploy on client platforms supporting Windows and Internet environments `[ps=4]`
-- Database-level cartridges with direct access to Universal Server stored procedures and query optimizer `[ps=4]`
-- Java integrated into CORBA; developers can use Java/JavaScript alongside C/C++, VB, PL/SQL `[ps=4]`
-- CORBA declined rapidly by 2000s; superseded by XML web services and REST; Oracle shifted accordingly `[ps=4]`
-- Java became dominant enterprise language; Oracle acquired Sun Microsystems (Java) in 2010 `[ps=4]`
-- COM as Microsoft ORB approach; competing with CORBA for distributed object standard `[ps=4]`
-- Communications multiplexing and load balancing bypass CGI bottlenecks for Intranet apps `[ps=4]`
-- Integrates with HP OpenView for global systems administration `[ps=3]`
-- More advanced tools within Developer/2000 for creating and distributing cartridges expected `[ps=3]`
-- Supports HTTP and Netscape IIOP for cross-platform communication `[ps=3]`
-- Allows automatic software deployment across Internet; legacy apps translatable to Internet `[ps=3]`
-- Architecture open to third-party cartridge development; ISVs can sell components in cartridge market `[ps=3]`
-- Integrate multi-tier client-server + Internet + distributed-object via unified cartridge model `[ps=2]`
-- Not a marketecture; straightforward extension of proven Oracle products `[ps=2]`
-- Location-independent component invocation across platforms; bridges Oracle NCA to Microsoft COM `[ps=2]`
-- ICX provides bridges to Microsoft COM; supports both major ORB approaches `[ps=2]`
-- Legacy client-server apps written in Developer/2000 can be translated to Internet with little effort `[ps=2]`
-- Aberdeen recommends ISVs and IS not only prototype but factor NCA into strategies for next 1-2 years `[ps=2]`
-- Aberdeen anticipates Oracle will integrate Microsoft COM more tightly over 1-2 years `[ps=2]`
-- Release of cartridges customized for business functions (finance) and vertical industries expected `[ps=2]`
-- NCA succeeded in establishing Oracle as enterprise internet platform; Oracle grew to dominant position `[ps=2]`
+- [OBS-005] Enterprise-scale web-enabled application components; bypass CGI bottlenecks `[ps=5]`
+- [OBS-019] ActiveX declined in web context due to security issues; COM persisted in Windows desktop `[ps=5]`
+- [OBS-021] Oracle Database remains leading enterprise RDBMS 30 years later; active and widely deployed `[ps=5]`
+- [OBS-003] Unbeaten RDBMS breadth: parallel scalability, replication, multimedia data types `[ps=4]`
+- [OBS-004] Deploy on client platforms supporting Windows and Internet environments `[ps=4]`
+- [OBS-006] Database-level cartridges with direct access to Universal Server stored procedures and query optimizer `[ps=4]`
+- [OBS-009] Java integrated into CORBA; developers can use Java/JavaScript alongside C/C++, VB, PL/SQL `[ps=4]`
+- [OBS-018] CORBA declined rapidly by 2000s; superseded by XML web services and REST; Oracle shifted accordingly `[ps=4]`
+- [OBS-020] Java became dominant enterprise language; Oracle acquired Sun Microsystems (Java) in 2010 `[ps=4]`
+- [OBS-026] COM as Microsoft ORB approach; competing with CORBA for distributed object standard `[ps=4]`
+- [OBS-028] Communications multiplexing and load balancing bypass CGI bottlenecks for Intranet apps `[ps=4]`
+- [OBS-011] Integrates with HP OpenView for global systems administration `[ps=3]`
+- [OBS-015] More advanced tools within Developer/2000 for creating and distributing cartridges expected `[ps=3]`
+- [OBS-023] Supports HTTP and Netscape IIOP for cross-platform communication `[ps=3]`
+- [OBS-029] Allows automatic software deployment across Internet; legacy apps translatable to Internet `[ps=3]`
+- [OBS-030] Architecture open to third-party cartridge development; ISVs can sell components in cartridge market `[ps=3]`
+- [OBS-001] Integrate multi-tier client-server + Internet + distributed-object via unified cartridge model `[ps=2]`
+- [OBS-002] Not a marketecture; straightforward extension of proven Oracle products `[ps=2]`
+- [OBS-007] Location-independent component invocation across platforms; bridges Oracle NCA to Microsoft COM `[ps=2]`
+- [OBS-008] ICX provides bridges to Microsoft COM; supports both major ORB approaches `[ps=2]`
+- [OBS-010] Legacy client-server apps written in Developer/2000 can be translated to Internet with little effort `[ps=2]`
+- [OBS-012] Aberdeen recommends ISVs and IS not only prototype but factor NCA into strategies for next 1-2 years `[ps=2]`
+- [OBS-014] Aberdeen anticipates Oracle will integrate Microsoft COM more tightly over 1-2 years `[ps=2]`
+- [OBS-016] Release of cartridges customized for business functions (finance) and vertical industries expected `[ps=2]`
+- [OBS-017] NCA succeeded in establishing Oracle as enterprise internet platform; Oracle grew to dominant position `[ps=2]`

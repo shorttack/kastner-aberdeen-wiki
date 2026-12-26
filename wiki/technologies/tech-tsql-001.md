@@ -11,7 +11,7 @@ vendor: "Sybase Inc."
 era: "1980s-1990s"
 lifecycle_at_study: "Dominant"
 lifecycle_current: "Legacy (SAP ASE)"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

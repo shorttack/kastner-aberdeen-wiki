@@ -34,28 +34,28 @@ _Published 2026, author **Peter S. Kastner (assembled with Perplexity Computer u
 
 ## Top observations
 
-- 12
-- 1606
-- 1385
-- 25
-- 6
-- 1960s-2020s
-- 944 studies / 19382 observations
-- Economic winner displaces technical winner
-- Distribution economics, network effects, and committee-driven procurement favor the lower-cost-per-unit option once the technical floor is acceptable. Engineers who pick the technical winner are overruled by procurement, finance, and committees who pick the economic winner.
-- observation_type IN ('actual-outcome','viability-prediction') AND text_contains('displace','succeed','outsell','market leadership','de facto','volume','consolidate')
-- 360 matching rows
-- obs_id=OBS-027 in study 1996-sequent-38f0b1
-- obs_id=1997-ca-s-unicenter-tng-framework-pk-apr-50d15f-OBS-017 in study 1997-ca-s-unicenter-tng-framework-pk-apr-50d15f
-- obs_id=1997-microsoft-nt-scalability-day--the-e-6460e2-OBS-017 in study 1997-microsoft-nt-scalability-day--the-e-6460e2
-- obs_id=2001-aberdeen-group-recent-publications-psk-2be54d-OBS-009 in study 2001-aberdeen-group-recent-publications-psk-2be54d
-- obs_id=edbca1-OBS-027 in study 2001-hp-cpq-merger-collection-edbca1
-- obs_id=2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2-OBS-011 in study 2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2
-- obs_id=1999-uit15p-ca-unicenter-infrastructure-psk-d88ad8-OBS-018 in study 1999-uit15p-ca-unicenter-infrastructure-psk-d88ad8
-- obs_id=dct-microsoft-homestation-notes-2002-OBS-015 in study dct-microsoft-homestation-notes-2002
-- obs_id=remarks-of-peter-kastner-to-the-massachu-96335b-OBS-013 in study remarks-of-peter-kastner-to-the-massachu-96335b
-- Proprietary platforms fund their own displacement
-- Proprietary platform revenues underwrite the broader ecosystem investment in tooling, standards, and skills that enable the commodity replacement. The cash flow that funds dominance also seeds the displacement.
-- observation_type IN ('actual-outcome','viability-prediction','strategic-recommendation') AND text_contains('open source','commodity','displace','migration','linux','wintel','x86')
-- 197 matching rows
-- obs_id=OBS-028 in study 1996-sequent-38f0b1
+- [OBS-001] 12
+- [OBS-002] 1606
+- [OBS-003] 1385
+- [OBS-004] 25
+- [OBS-005] 6
+- [OBS-006] 1960s-2020s
+- [OBS-007] 944 studies / 19382 observations
+- [OBS-008] Economic winner displaces technical winner
+- [OBS-009] Distribution economics, network effects, and committee-driven procurement favor the lower-cost-per-unit option once the technical floor is acceptable. Engineers who pick the technical winner are overruled by procurement, finance, and committees who pick the economic winner.
+- [OBS-010] observation_type IN ('actual-outcome','viability-prediction') AND text_contains('displace','succeed','outsell','market leadership','de facto','volume','consolidate')
+- [OBS-011] 360 matching rows
+- [OBS-012] obs_id=OBS-027 in study 1996-sequent-38f0b1
+- [OBS-013] obs_id=1997-ca-s-unicenter-tng-framework-pk-apr-50d15f-OBS-017 in study 1997-ca-s-unicenter-tng-framework-pk-apr-50d15f
+- [OBS-014] obs_id=1997-microsoft-nt-scalability-day--the-e-6460e2-OBS-017 in study 1997-microsoft-nt-scalability-day--the-e-6460e2
+- [OBS-015] obs_id=2001-aberdeen-group-recent-publications-psk-2be54d-OBS-009 in study 2001-aberdeen-group-recent-publications-psk-2be54d
+- [OBS-016] obs_id=edbca1-OBS-027 in study 2001-hp-cpq-merger-collection-edbca1
+- [OBS-017] obs_id=2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2-OBS-011 in study 2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2
+- [OBS-018] obs_id=1999-uit15p-ca-unicenter-infrastructure-psk-d88ad8-OBS-018 in study 1999-uit15p-ca-unicenter-infrastructure-psk-d88ad8
+- [OBS-019] obs_id=dct-microsoft-homestation-notes-2002-OBS-015 in study dct-microsoft-homestation-notes-2002
+- [OBS-020] obs_id=remarks-of-peter-kastner-to-the-massachu-96335b-OBS-013 in study remarks-of-peter-kastner-to-the-massachu-96335b
+- [OBS-021] Proprietary platforms fund their own displacement
+- [OBS-022] Proprietary platform revenues underwrite the broader ecosystem investment in tooling, standards, and skills that enable the commodity replacement. The cash flow that funds dominance also seeds the displacement.
+- [OBS-023] observation_type IN ('actual-outcome','viability-prediction','strategic-recommendation') AND text_contains('open source','commodity','displace','migration','linux','wintel','x86')
+- [OBS-024] 197 matching rows
+- [OBS-025] obs_id=OBS-028 in study 1996-sequent-38f0b1

@@ -11,15 +11,17 @@ vendor: ""
 era: ""
 lifecycle_at_study: "declining"
 lifecycle_current: "legacy-supported"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Informix Database
 
 > Relational database; acquired by IBM 2001; Safeway's prior DW platform
+>
+> [merged from tech-informix-db] Supported database in SoftBench 5.0; IBM acquired Informix 2001; IBM ended Informix continuing support April 2025
 
 
 ## Top observations

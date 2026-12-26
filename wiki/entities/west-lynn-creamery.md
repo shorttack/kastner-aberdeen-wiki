@@ -11,7 +11,7 @@ sector: "food-and-beverage"
 status: "acquired"
 successor: "Acquired by Suiza Foods / Dean Foods"
 years_active: "1930s-1990s"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

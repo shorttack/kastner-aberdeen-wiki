@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -34,6 +34,6 @@ _Published 2009, author **Peter S. Kastner**, type **personal-archive-artifact**
 
 ## Top observations
 
-- Email pskastner@gmail.com; profile URL http://www.google.com/profiles/pskastner; numeric URL http://www.google.com/profiles/110552360138965462985 `[ps=0]`
-- YouTube channel handle: catalina588 `[ps=0]`
-- Picasa Web Albums handle: pskastner `[ps=0]`
+- [OBS-001] Email pskastner@gmail.com; profile URL http://www.google.com/profiles/pskastner; numeric URL http://www.google.com/profiles/110552360138965462985 `[ps=0]`
+- [OBS-002] YouTube channel handle: catalina588 `[ps=0]`
+- [OBS-003] Picasa Web Albums handle: pskastner `[ps=0]`

@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'BAPCo SYSmark 2001 is listed on BAPCo's End of Life Products page. BAPCo retired the product; licenses terminated, results no longer accepted. Superseded by SYSmark 2002, 2004, and subsequent versions.', 'source': 'https://bapco.com/end-of-life-products/'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

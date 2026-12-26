@@ -11,7 +11,7 @@ sector: "journalist"
 status: "active"
 successor: ""
 years_active: "1980s-present"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Kevin Maney
 
 > USA Today technology columnist (1990s-2000s)
+>
+> [merged from kevin-maney-usatoday] USA Today tech columnist; later author/biographer
 
 
 ## Top observations

@@ -11,9 +11,9 @@ vendor: "IBM"
 era: "1968-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'IBM IMS (Information Management System) is actively supported. IMS 15.4 released June 2023. IBM continues to invest in IMS modernization for mainframe environments.', 'source': 'https://www.ibm.com/support/pages/ibm-information-management-system-ims154x'}"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 1.33
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

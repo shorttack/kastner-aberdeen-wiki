@@ -8,9 +8,9 @@ source_csv: "_master_entities.csv"
 entity_id: "mercury-one-2-one"
 entity_type: "company"
 sector: "telecommunications/mobile-operator"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
-years_active: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
+years_active: "Deferred Review"
 occurrence_count: 1
 prescience_max: null
 prescience_mean: null

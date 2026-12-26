@@ -9,17 +9,17 @@ entity_id: "supplychainaccess"
 entity_type: "firm"
 sector: "Online Community"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2003-2010s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # SupplyChainAccess.com
 
-> r  Sales Team Workshops<br>Research Modeling Tools<br>G5000 supplychainaccess.com<br>Benchmarking Studies Community – “Members Only”<br>drive
+> r Sales Team Workshops<br>Research Modeling Tools<br>G5000 supplychainaccess.com<br>Benchmarking Studies Community – “Members Only”<br>drive
 
 
 ## Top observations

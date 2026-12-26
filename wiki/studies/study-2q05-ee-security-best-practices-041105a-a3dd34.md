@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 3.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2005, author **Aberdeen Group**, type **benchmark**._
 
 ## Top observations
 
-- inancial losses from electronic security problems range from 1.4% of annual revenues among best-in-class firms, to as much as 8.4% of annual revenues among organizations performing Fas industry laggards. `[ps=3]`
-- This study analyzes Security Best Practices: Performance and Spend Management Results using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] inancial losses from electronic security problems range from 1.4% of annual revenues among best-in-class firms, to as much as 8.4% of annual revenues among organizations performing Fas industry laggards. `[ps=3]`
+- [OBS-002] This study analyzes Security Best Practices: Performance and Spend Management Results using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

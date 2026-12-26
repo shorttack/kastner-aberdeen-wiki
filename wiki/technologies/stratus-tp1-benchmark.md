@@ -13,7 +13,7 @@ lifecycle_at_study: "current-1985"
 lifecycle_current: "obsolete-superseded-by-tpc-a-b-c"
 occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

@@ -11,7 +11,7 @@ sector: "Semiconductors"
 status: "acquired-by-synaptics-2017"
 successor: "Synaptics (acquired July 2017)"
 years_active: "1999-present"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

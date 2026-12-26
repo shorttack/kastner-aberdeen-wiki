@@ -11,15 +11,17 @@ vendor: "various"
 era: "1997-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Analytical Applications
 
 > $543M (1999) to $1.307B (2003) at 34% CAGR; core tools segment
+>
+> [merged from analytical-applications] Data Knowledge practice market sizing: $728M in 2000
 
 
 ## Top observations

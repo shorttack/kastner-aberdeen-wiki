@@ -11,36 +11,61 @@ vendor: "Transaction Processing Performance Council"
 era: "1992-present"
 lifecycle_at_study: "dominant"
 lifecycle_current: "TPC-C benchmark still used for OLTP performance measurement"
-occurrence_count: 8
+occurrence_count: 32
 prescience_max: 5.0
-prescience_mean: 2.83
-prescience_obs_count: 12
+prescience_mean: 3.4
+prescience_obs_count: 27
 ---
 
 # TPC-C OLTP benchmark
 
 > Complex multi-table order-entry workload benchmark; became the definitive OLTP server benchmark through the 1990s and 2000s; results published quarterly in trade press.
+>
+> [merged from tech-rs6-006] S70 delivered estimated 18,000 TPM on TPC benchmarks; TPC benchmarks remain standard for OLTP performance measurement.
+>
+> [merged from tpc-c-benchmark] OLTP transaction processing benchmark; referenced for Informix (many TPC-Cs) and Microsoft SQL Server 7 (>13000 TPC-C).
+>
+> [merged from TECH-SGI-003] Industry-standard OLTP benchmark measuring transactions per minute (tpmC)
+>
+> [merged from tpcc-benchmark] OLTP benchmark; tpmC (transactions per minute C); used to segment server market by performance tier
+>
+> [merged from tpm-c] Performance rating used throughout (400-375,000 TPM-C)
 
 
 ## Summary
 
+The TPC-C benchmark, developed by the Transaction Processing Performance Council, is an OLTP performance measurement standard that was announced in 1992 but had not yet been published at that time ([[study-tpcbench92-139998|OBS-021]]). It was predicted to become very important and closely watched ([[study-1992-tpc-benchmarks-vp-745fa1|OBS-030]]). By the 1990s and into the 2000s, TPC-C had become the definitive OLTP server benchmark, with results published quarterly in the trade press and tracked like stock prices ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-040]]). The benchmark operates at a database scale of 1.3TB ([[study-tandem-himalayan-airport-commercial-tpc-c-0b1c60|OBS-004]]).
 
+Adoption of the benchmark was driven by its role in competitive market shifts. DEC, which helped create the industry standard for objective benchmarks to displace mainframes, was itself displaced by x86 vendors who used TPC benchmarks against proprietary minicomputers ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-055]]). Compaq and other x86 server vendors utilized these benchmarks, created with DEC's leadership, to displace DEC VAX and other proprietary architectures, mirroring the methodology DEC had used against IBM ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-074]]). In the mid-1990s, Informix-OnLine was frequently the highest-performing midrange-server database on TPC-C benchmarks ([[study-inforx95-3-9a45fe|OBS-017]]).
+
+The benchmark served as a critical metric for comparing system tiers and vendors. Workgroup servers were defined as having less than 2,500 tpmC for file activities, while departmental or mid-range servers, including HP 9000, DEC AlphaServer, IBM RS/6000, AS/400, and Sun Ultra, ranged from 2,500 to 15,000 tpmC ([[study-aberdeen-1996-debunking-ntsmp-scalability-myth|OBS-011]]) ([[study-aberdeen-1996-debunking-ntsmp-scalability-myth|OBS-012]]). Specific performance records included Digital Alpha systems ranging from 10,000 to 12,000 tpmC, with a Digital-Oracle record of 11,456 tpmC ([[study-aberdeen-1995-limd-technology|OBS-011]]) ([[study-aberdeen-1995-limd-technology|OBS-012]]) ([[study-aberdeen-1995-limd-technology|OBS-018]]). A general world record with Oracle exceeded 11,000 tpmC, and a score of 1,300 tpmC-per-GB was noted ([[study-aberdeen-1995-limd-technology|OBS-009]]) ([[study-aberdeen-1996-risc-unix-market|OBS-034]]). SGI cited a "barnburner" TPC-C result as proof of commercial-scale performance, and an estimated 18,000 TPM was used as a competitive benchmark for the S70 ([[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86|OBS-009]]) ([[study-1997-ibm-ships-first-64-bit-rs-6000-serv-961e2c|OBS-014]]).
+
+The credibility of TPC-C was attributed to its rigorous engineering standards. The specifications were set by a committee of engineers from Dell, HP, IBM, Sun, Oracle, and Microsoft, who competed competitively to establish the rules ([[study-open-tpc-database-benchmarks-9-058487|OBS-004]]). This process, combined with independent audits and peer review, established TPC benchmarks as the gold standard of commercial benchmarks, providing business IT seekers with confidence against misleading numbers ([[study-open-tpc-database-benchmarks-9-058487|OBS-001]]) ([[study-open-tpc-database-benchmarks-9-058487|OBS-005]]). The auditing practice evolved with TPC-C, requiring certified auditors with formal examinations under authorized firms, which was described as a productive and remunerative sideline ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-049]]).
+
+Market dynamics influenced by TPC-C included the rise of Wintel systems. In 1997, Wintel systems with SQL Server achieved 35-50% of Unix absolute throughput at one-quarter to one-tenth the cost ([[study-sap-r-3-on-wintel-servers-712986|OBS-008]]). By 1996, many IS managers claimed that NT systems with tpmC scores above 6,750 rivaled the computing power of existing mainframe systems ([[study-aberdeen-1996-debunking-ntsmp-scalability-myth|OBS-024]]). The benchmark remained in use for high-end server performance breakthroughs, such as those associated with SAP in summer 2002 ([[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa|OBS-001]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations
 
+- Will become very important and closely watched `[ps=5]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- 90% of all servers sold are 4-processor-or-less `[ps=5]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
 - TPC-C became the definitive OLTP server benchmark through the 1990s and into the 2000s; results published in trade press quarterly and tracked like stock prices in the server market. `[ps=5]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - Wintel with SQL Server: 35-50% of Unix absolute throughput at 1/4 to 1/10 the cost `[ps=4]` — [[study-sap-r-3-on-wintel-servers-712986]]
 - DEC, which showed the industry how to use objective benchmarks to displace the mainframe, was itself displaced by x86 vendors using those same TPC benchmarks against proprietary minicomputers. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - Compaq and other x86 server vendors used TPC benchmarks (created with DEC's leadership) to displace DEC VAX and other proprietary minicomputer architectures — same methodology DEC used against IBM mainframe. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
+- Many IS managers claim today's NT tpmC >6,750 rivals computing power of their existing mainframe systems `[ps=3]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
 - The TPC is a place where business IT seekers can go with greater confidence for numbers without fear of stacked configuration decks and misleading numbers. `[ps=3]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - The secret to the success of TPC benchmarks is that the specifications are set by a committee of benchmark-jaded engineers from Dell, HP, IBM, Sun, Oracle, and Microsoft. These men and women fight competitively every day — and lots of nights. `[ps=3]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - The combination of detailed benchmark standards, an independent audit, and in-the-sunlight peer review makes the TPC benchmarks the gold standard of commercial benchmarks. `[ps=3]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - Auditing practice ended with TPC-C, when council began requiring certified auditors with formal examinations under authorized firms. Described as 'a productive and pleasantly remunerative sideline.' `[ps=3]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - TPC-C era required 'certified' auditors with formal examinations operating under authorized firms; ended informal benchmark auditing practice. `[ps=3]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
+- <2,500 tpmC; file read/write/print activities `[ps=2]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
 - Informix-OnLine frequently highest performing midrange-server database on TPC-C benchmarks `[ps=2]` — [[study-inforx95-3-9a45fe]]
+- Recent barnburner TPC-C benchmark result cited as proof of commercial-scale performance `[ps=2]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
+- TPC benchmarks used to demonstrate S70 performance; estimated 18000 TPM competitive benchmark `[ps=0]` — [[study-1997-ibm-ships-first-64-bit-rs-6000-serv-961e2c]]
 - high-end server performance breakthrough `[ps=0]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
-- Coming benchmark (TPC-C WIC) announced but not yet published `[ps=0]` — [[study-tpcbench92-139998]]
--  — [[study-bull1990-d-c-benchmarks-8b5d9c]]
--  — [[study-bull1990-d-c-benchmarks-8b5d9c]]
-- TPC-C results published at 1.3TB database scale — [[study-tandem-himalayan-airport-commercial-tpc-c-0b1c60]]
+- 1300 tpmC-per-GB `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
+- 10000 tpmC `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
+- 12000 tpmC `[ps=0]` — [[study-aberdeen-1995-limd-technology]]

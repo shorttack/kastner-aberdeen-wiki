@@ -11,7 +11,7 @@ sector: "IT-trade-press"
 status: "renamed"
 successor: "eWeek (2000)"
 years_active: "1984-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

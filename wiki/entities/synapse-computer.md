@@ -11,15 +11,17 @@ sector: "fault-tolerant-computing"
 status: "defunct"
 successor: "1980s-1990s closure"
 years_active: "1980s-1990s"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Synapse Computer
 
 > FT startup competitor cited in 1982 EE-Times piece
+>
+> [merged from synapse-computer-corp] Milpitas CA; Mark Leslie president; not yet shipping mid-1982
 
 
 ## Top observations

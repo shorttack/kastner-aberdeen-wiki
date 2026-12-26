@@ -11,9 +11,9 @@ vendor: "industry"
 era: "2005-2015"
 lifecycle_at_study: "emerging"
 lifecycle_current: "evolved-to-contract-testing"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.8
+prescience_mean: 3.6
 prescience_obs_count: 20
 ---
 

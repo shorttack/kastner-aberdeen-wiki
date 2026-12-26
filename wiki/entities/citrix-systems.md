@@ -11,15 +11,17 @@ sector: "thin-client-software"
 status: "acquired"
 successor: "Vista/Evergreen → Cloud Software Group (2022)"
 years_active: "1989-present"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.18
-prescience_obs_count: 11
+prescience_mean: 4.8
+prescience_obs_count: 12
 ---
 
 # Citrix Systems
 
 > Maker of WinFrame and MetaFrame; became dominant thin-client middleware vendor on Windows NT/2000
+>
+> [merged from citrix] ........................................................ 72 Citrix Systems, Inc. (formerly Sequoia) ..................................
 
 
 ## Top observations
@@ -29,6 +31,7 @@ prescience_obs_count: 11
 - 1997 agreement paid Citrix $175M in royalties — expired May 2002 `[ps=5]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - Citrix Systems acquired by Vista Equity Partners and Evergreen Coast Capital 2022; merged with TIBCO to form Cloud Software Group; previously >$3B revenue, $23B market cap `[ps=5]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - Citrix revenue exceeded $1B by 2006 — vindicating both Templeton's commitment and Kastner's strategy-soundness call `[ps=4]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
+- manageability-partner `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - Sales $142.3M; adjusted net earnings 16¢/share `[ps=0]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - Down nearly 50% since January 2002 prior to article `[ps=0]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - Stock plunged 85% in 3 months in spring 2000 after missing earnings `[ps=0]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]

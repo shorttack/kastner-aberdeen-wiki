@@ -3,23 +3,36 @@ title: "David Hill"
 slug: "david-hill"
 page_type: "entity"
 tags: ["type/entity", "entity-type/person"]
-tier: 2
+tier: 1
 source_csv: "_master_entities.csv"
 entity_id: "david-hill"
 entity_type: "person"
 sector: "Market Research / IT Consulting"
-status: "unknown [REVIEW]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1990s-present"
-occurrence_count: 2
+occurrence_count: 18
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # David Hill
 
 > ........................................................ 29 David Hill............................................................
+>
+> [merged from ENT-HILL-001] Aberdeen Group storage analyst and author of this viewpoint.
+>
+> [merged from david-hill-aberdeen] Research Director, Storage, Aberdeen Group; 30+ years IT experience, former EMC
+
+
+## Summary
+
+David Hill served as a Research Director and was a primary contributor to the ILM/Pools strategy workshop and messaging interviews in 2003 ([[study-08-phase2-project-kickoff-2ea711|OBS-020]]). His professional background includes more than 35 years of experience in the IT sector ([[study-10-maxtor-workshop-02-09-eod-53f22b|OBS-003]]).
+
+Prior to his role at Aberdeen Group, Hill held significant leadership positions in the technology industry ([[study-10-maxtor-workshop-02-09-eod-53f22b|OBS-003]]). He previously managed Data General's IT corporate data center ([[study-10-maxtor-workshop-02-09-eod-53f22b|OBS-003]]). Additionally, he ran the market research organization at EMC ([[study-10-maxtor-workshop-02-09-eod-53f22b|OBS-003]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

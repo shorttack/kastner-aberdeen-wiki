@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 3.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2005, author **Christa M. Degnan / Aberdeen Group**, type **benchmark
 
 ## Top observations
 
-- However, a number of best-in-class firms are making telecommunications category management a strategic initiative and being rewarded with impressive results. `[ps=3]`
-- This study analyzes Best Practices: Category Spend Management in Telecommunications using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] However, a number of best-in-class firms are making telecommunications category management a strategic initiative and being rewarded with impressive results. `[ps=3]`
+- [OBS-002] This study analyzes Best Practices: Category Spend Management in Telecommunications using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

@@ -40,11 +40,11 @@ _Published 1997, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- Kastner: 'this is a clear buy versus make decision. You don't want to be making these complex collaborations. They break easily, they cost a fortune to build, and they're really hard to maintain.'
-- Kastner: 'The typical costs to tie together two major applications are in the one and a half to four million dollar range.' ($1.5-4M)
-- Kastner: 'You'll cut the cost down over the life of the application five to seven years through lower maintenance mostly by 40 to 60 percent, sometimes as much as 90 percent.'
-- Crossroads positioned as enabler for customers to mix Oracle apps + SAP financials + Vantive customer rather than locked-in single suite
-- Crossroads claims long-term maintenance savings translate into competitive advantage via faster business-process and tech adoption
-- [DEFERRED]
-- Kastner: in-house integrations 'break easily' and require ongoing maintenance throughout system life
-- Kastner appears as on-camera spokesman in Crossroads commercial -- analyst-as-vendor-validation pattern
+- [OBS-001] Kastner: 'this is a clear buy versus make decision. You don't want to be making these complex collaborations. They break easily, they cost a fortune to build, and they're really hard to maintain.'
+- [OBS-002] Kastner: 'The typical costs to tie together two major applications are in the one and a half to four million dollar range.' ($1.5-4M)
+- [OBS-003] Kastner: 'You'll cut the cost down over the life of the application five to seven years through lower maintenance mostly by 40 to 60 percent, sometimes as much as 90 percent.'
+- [OBS-004] Crossroads positioned as enabler for customers to mix Oracle apps + SAP financials + Vantive customer rather than locked-in single suite
+- [OBS-005] Crossroads claims long-term maintenance savings translate into competitive advantage via faster business-process and tech adoption
+- [OBS-006] [DEFERRED]
+- [OBS-007] Kastner: in-house integrations 'break easily' and require ongoing maintenance throughout system life
+- [OBS-008] Kastner appears as on-camera spokesman in Crossroads commercial -- analyst-as-vendor-validation pattern

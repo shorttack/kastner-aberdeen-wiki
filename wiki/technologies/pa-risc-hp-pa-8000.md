@@ -11,7 +11,7 @@ vendor: "HP's 32/64-bit PA-RISC processor planned for HP 9000 Enterprise Paralle
 era: "obsolete"
 lifecycle_at_study: "HP PA-RISC discontinued; replaced by Itanium then x86-64"
 lifecycle_current: "1986"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

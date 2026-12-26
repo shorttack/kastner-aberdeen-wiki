@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "1989-present"
 lifecycle_at_study: "growth"
 lifecycle_current: "active"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Peter Kastner stated that the turnover of middleware applications (which includes Tivoli) remained within the values of 2003, while strong growth had been expected. — [[study-numero-230-16-settembre-2004-3e292e]]

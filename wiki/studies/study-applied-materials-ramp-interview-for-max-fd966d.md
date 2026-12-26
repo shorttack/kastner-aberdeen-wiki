@@ -26,7 +26,7 @@ prescience_obs_count: 0
 
 # RAMP Interview: Applied Materials (Maxtor Midline Storage Study)
 
-> Face-to-face RAMP interview with Bill Foley, Director of Computing & Intranet Services at Applied Materials (Santa Clara CA), documenting enterprise storage practices and willingness-to-adopt ATA/low-cost disk alternatives. Applied Materials operated 16-20TB of Windows storage with 80% DAS / 20% SAN, rating high willingness for capacity at lower cost (6/7) but zero willingness for any availability reduction (1/7). The interview surfaced a foundational insight: IT managers perceive applications and availability holistically, making even marginal reliability trade-offs unacceptable — a signal that positioned the midline storage market.
+> Face-to-face RAMP interview with the Director of Computing & Intranet Services at Applied Materials (Santa Clara CA), documenting enterprise storage practices and willingness-to-adopt ATA/low-cost disk alternatives. Applied Materials operated 16-20TB of Windows storage with 80% DAS / 20% SAN, rating high willingness for capacity at lower cost (6/7) but zero willingness for any availability reduction (1/7). The interview surfaced a foundational insight: IT managers perceive applications and availability holistically, making even marginal reliability trade-offs unacceptable — a signal that positioned the midline storage market.
 
 
 _Published 2003, author **Peter S. Kastner, David Hill**, type **market-study**._

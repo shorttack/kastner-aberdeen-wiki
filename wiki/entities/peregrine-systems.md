@@ -11,7 +11,7 @@ sector: "IT Asset Management Software"
 status: "dissolved"
 successor: "HP (via CA Technologies partial)"
 years_active: "1981-2003"
-occurrence_count: 0
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

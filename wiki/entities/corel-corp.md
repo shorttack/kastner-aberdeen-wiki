@@ -11,15 +11,17 @@ sector: "software"
 status: "active"
 successor: "acquired by Vector Capital 2003, then KKR 2019 -> Alludo 2022"
 years_active: "1985-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Corel Corporation
 
 > Kastner predicted would rewrite WordPerfect in Java (didn't happen meaningfully)
+>
+> [merged from corel-corporation] Filed Chapter 11 August 1994; CM-5 massively parallel computing technology assets sold; Oracle acquired some IP
 
 
 ## Top observations

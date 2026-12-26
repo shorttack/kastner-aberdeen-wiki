@@ -11,9 +11,9 @@ sector: "technology research and advisory"
 status: "unknown"
 successor: "unknown"
 years_active: "1999-2001"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

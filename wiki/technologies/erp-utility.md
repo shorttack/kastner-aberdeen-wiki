@@ -11,17 +11,20 @@ vendor: "various"
 era: "1995-present"
 lifecycle_at_study: "early-commercial"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
-prescience_obs_count: 1
+prescience_mean: null
+prescience_obs_count: 2
 ---
 
 # ERP for Utilities
 
 > Horizontal ERP vendors (SAP JD Edwards) adapting for utility vertical; major adoption trend
+>
+> [merged from erp-utilities] Enterprise resource planning adapted for utility industry supply chains and asset management
 
 
 ## Top observations
 
 - Utilities will gradually integrate existing specialized apps over networks using new infrastructures and ERP `[ps=4]` — [[study-utilit~1-0596b5]]
+- ERP adaptation for utilities in progress with supply chain management as key application `[ps=3]` — [[study-utilities-transformed-it-696ffb]]

@@ -11,7 +11,7 @@ sector: "IT-hardware"
 status: "dissolved"
 successor: "Filed bankruptcy mid-1990s; assets dissolved"
 years_active: "1989-1997"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

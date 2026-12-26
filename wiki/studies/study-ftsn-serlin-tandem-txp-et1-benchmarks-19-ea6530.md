@@ -16,11 +16,11 @@ source_file: "Serlin-FTSN-5-15-1985.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 3.0
-prescience_mean: 0.86
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
@@ -40,10 +40,10 @@ _Published 1985, author **Omri Serlin (FTSN newsletter)**, type **industry-newsl
 
 ## Top observations
 
-- 16-CPU TXP can do 100 tps; 10-system FOX network can do 'magic 1000 tps' `[ps=3]`
-- Tandem V.2/V.5 cost/TPS substantially lower than IBM TPF2 in COBOL-vs-assembly comparison `[ps=3]`
-- 7.2-9.6 tps/CPU on 4-processor TXP; V.2 9.56 tps; V.5 7.60 tps; V.6 new 4.70 tps; V.6 old 3.17 tps `[ps=0]`
-- $33.7K / $39.2K / $58K / $80.6K per tps for V.2 / V.5 / V.6 new / V.6 old `[ps=0]`
-- 1.0-1.1 tps/CPU (cross-reference from FTSN-32) `[ps=0]`
-- 2M account records, 2K teller records, 200 branch records (1/5 anon-et-al spec) `[ps=0]`
-- Harald Sammer led 1000-tps group in Frankfurt, W. Germany `[ps=0]`
+- [OBS-004] 16-CPU TXP can do 100 tps; 10-system FOX network can do 'magic 1000 tps' `[ps=3]`
+- [OBS-005] Tandem V.2/V.5 cost/TPS substantially lower than IBM TPF2 in COBOL-vs-assembly comparison `[ps=3]`
+- [OBS-001] 7.2-9.6 tps/CPU on 4-processor TXP; V.2 9.56 tps; V.5 7.60 tps; V.6 new 4.70 tps; V.6 old 3.17 tps `[ps=0]`
+- [OBS-002] $33.7K / $39.2K / $58K / $80.6K per tps for V.2 / V.5 / V.6 new / V.6 old `[ps=0]`
+- [OBS-003] 1.0-1.1 tps/CPU (cross-reference from FTSN-32) `[ps=0]`
+- [OBS-006] 2M account records, 2K teller records, 200 branch records (1/5 anon-et-al spec) `[ps=0]`
+- [OBS-007] Harald Sammer led 1000-tps group in Frankfurt, W. Germany `[ps=0]`

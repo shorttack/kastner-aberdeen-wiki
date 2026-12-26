@@ -11,7 +11,7 @@ sector: "Industrial Manufacturing"
 status: "active"
 successor: ""
 years_active: "1871-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Microsoft Windows Vista
 
 > Required dramatically greater 3D graphics capabilities than Windows XP.
+>
+> [merged from windows-vista-dev] Windows Vista rollout cited as upcoming strategic IT undertaking; Best in Class advised to keep Vista-related development in-house for skill building.
 
 
 ## Top observations

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.75
+prescience_mean: 3.06
 prescience_obs_count: 28
 ---
 
@@ -38,30 +38,43 @@ prescience_obs_count: 28
 _Published 1993, author **Peter S. Kastner / Aberdeen Group (signed by John R. Logan, VP)**, type **consulting-report**._
 
 
+## Summary
+
+The Aberdeen Group study evaluated three RISC/Unix platform suppliers—Digital Equipment Corporation (DEC), IBM, and Hewlett-Packard—for Hercules Inc.'s planned SAP R3 implementation [OBS-001]. The analysis focused on five specific criteria: breadth of product line, supplier experience, Unix stability, upgradeable RISC processor, and ISV support [OBS-001]. Based on this evaluation, the report recommended the HP 9000 Series 800 as the sole supplier for the project [OBS-001].
+
+Key findings highlighted significant deficiencies in the alternatives, noting that DEC’s Alpha/OSF1 platform was still in beta and not ready for production, with limited multiuser support priority [OBS-009]. IBM’s RS/6000 was deemed a viable but relatively poor choice compared to HP, as its multiple deficiencies outweighed its advantages, and its RIOS processor trajectory showed an end of life with a migration to PowerPC 600 [OBS-014]. In contrast, HP was identified as the reference port for both SAP and Oracle, possessing the broadest product line with both high-end and midrange SMP options, and boasting the longest history of Unix commitment [OBS-018]. The study also advised against Hercules' planned two-tier architecture, citing fatal flaws for distributed enterprises, and instead recommended a three-tier-plus topology [OBS-002].
+
+The material states that the platform decision would be "winner-take-all," committing Hercules to one hardware supplier for the next 3-5 years if the selection was made in June 1993 [OBS-003]. Regarding performance, the HP 890-400 was found to have more throughput capability than Hercules' current IBM 3090-200 mainframe [OBS-017]. The study projected that applications would grow at 30-40% per year for the first three years after the initial SAP R3 installation [OBS-008].
+
+Later outcomes described in the material confirm several aspects of the landscape. SAP R3 became the dominant ERP platform worldwide, and SAP became the largest enterprise software company globally [OBS-028]. DEC was acquired by Compaq for $9.6B in January 1998, and its Alpha platform was discontinued, which the material notes confirms Aberdeen's 1993 concerns [OBS-026]. HP dominated the commercial RISC/Unix market through the late 1990s and later acquired Compaq, including DEC and Tandem, in 2002 for $25B [OBS-025]. Hercules Inc. was eventually acquired by Ashland Inc. for $2.6B in 2008 [OBS-027].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Implement three-tier-plus topology instead of planned two-tier; two-tier has 'fatal flaws' for distributed enterprises `[ps=5]`
-- HP 9000 Series 800 was original targeted hardware platform for SAP R3 redevelopment `[ps=5]`
-- Acquired by Compaq for $9.6B in January 1998; Alpha platform discontinued; confirms Aberdeen's 1993 concerns `[ps=5]`
-- SAP R3 became dominant ERP platform worldwide; SAP became largest enterprise software company globally `[ps=5]`
-- Original target: all R3 modules by mid-1994; rewriting proprietary mainframe database to Unix required Oracle adoption `[ps=3]`
-- Applications grow at 30-40% per year for first three years after initial SAP R3 installation `[ps=3]`
-- 7 generations of PA-RISC implementations; Hitachi developing high-end next-gen; Samsung developing low-end `[ps=3]`
-- Longest history of Unix commitment; HP PSO claimed world's largest Unix services organization `[ps=3]`
-- HP-UX in top tier for Unix stability; OpenView extensions shared with industry accelerated stable Unix acceptance `[ps=3]`
-- 7 generations of PA-RISC; proven track record; Hitachi and Samsung developing next-gen implementations `[ps=3]`
-- HP dominated commercial RISC/Unix through late 1990s; acquired Compaq (including DEC/Tandem) in 2002 for $25B `[ps=3]`
-- Still beta — not ready for production; ISVs and early adopters confirmed; no TPC-A results available `[ps=2]`
-- RS/6000 is viable but relatively poor choice vs HP 9000 Series 800; multiple deficiencies outweigh advantages `[ps=2]`
-- HP is RISC/Unix reference port for both SAP and Oracle; Oracle's most important multiuser platform in revenue `[ps=2]`
-- Only supplier with both high-end and midrange SMP; broadest product line; granular midrange by processor speed `[ps=2]`
-- SAP and Oracle reference port; majority of ISVs for multiuser Unix marketplace `[ps=2]`
-- End of RIOS processor visible; entire IBM product line (PC + RS/6000 + AS/400 + mainframes) migrating to PowerPC 600 `[ps=1]`
-- Hercules should implement SAP R3 on HP 9000 Series 800 as sole supplier `[ps=0]`
-- Decision will be winner-take-all; Hercules committed to one hardware supplier for next 3-5 years if selection made June 1993 `[ps=0]`
-- 45%+ market share in commercial RISC/Unix systems `[ps=0]`
-- 15% market share in commercial RISC/Unix systems `[ps=0]`
-- 550 applications stated by ISVs as planned ports as of March 1993; multiuser support not a priority without demand `[ps=0]`
-- HP 890-400 has more throughput capability than Hercules' current IBM 3090-200 mainframe `[ps=0]`
-- Hercules goal to remove mainframe by Q1 1996; achievable with HP 9000 Series 800 and SAP R3 `[ps=0]`
-- Acquired by Ashland Inc. for $2.6B (total transaction $3.3B including debt) in 2008; creating major global specialty chemicals company `[ps=0]`
+- [OBS-002] Implement three-tier-plus topology instead of planned two-tier; two-tier has 'fatal flaws' for distributed enterprises `[ps=5]`
+- [OBS-006] HP 9000 Series 800 was original targeted hardware platform for SAP R3 redevelopment `[ps=5]`
+- [OBS-026] Acquired by Compaq for $9.6B in January 1998; Alpha platform discontinued; confirms Aberdeen's 1993 concerns `[ps=5]`
+- [OBS-028] SAP R3 became dominant ERP platform worldwide; SAP became largest enterprise software company globally `[ps=5]`
+- [OBS-007] Original target: all R3 modules by mid-1994; rewriting proprietary mainframe database to Unix required Oracle adoption `[ps=3]`
+- [OBS-008] Applications grow at 30-40% per year for first three years after initial SAP R3 installation `[ps=3]`
+- [OBS-016] 7 generations of PA-RISC implementations; Hitachi developing high-end next-gen; Samsung developing low-end `[ps=3]`
+- [OBS-020] Longest history of Unix commitment; HP PSO claimed world's largest Unix services organization `[ps=3]`
+- [OBS-021] HP-UX in top tier for Unix stability; OpenView extensions shared with industry accelerated stable Unix acceptance `[ps=3]`
+- [OBS-022] 7 generations of PA-RISC; proven track record; Hitachi and Samsung developing next-gen implementations `[ps=3]`
+- [OBS-025] HP dominated commercial RISC/Unix through late 1990s; acquired Compaq (including DEC/Tandem) in 2002 for $25B `[ps=3]`
+- [OBS-009] Still beta — not ready for production; ISVs and early adopters confirmed; no TPC-A results available `[ps=2]`
+- [OBS-015] RS/6000 is viable but relatively poor choice vs HP 9000 Series 800; multiple deficiencies outweigh advantages `[ps=2]`
+- [OBS-018] HP is RISC/Unix reference port for both SAP and Oracle; Oracle's most important multiuser platform in revenue `[ps=2]`
+- [OBS-019] Only supplier with both high-end and midrange SMP; broadest product line; granular midrange by processor speed `[ps=2]`
+- [OBS-023] SAP and Oracle reference port; majority of ISVs for multiuser Unix marketplace `[ps=2]`
+- [OBS-014] End of RIOS processor visible; entire IBM product line (PC + RS/6000 + AS/400 + mainframes) migrating to PowerPC 600 `[ps=1]`
+- [OBS-001] Hercules should implement SAP R3 on HP 9000 Series 800 as sole supplier `[ps=0]`
+- [OBS-003] Decision will be winner-take-all; Hercules committed to one hardware supplier for next 3-5 years if selection made June 1993 `[ps=0]`
+- [OBS-004] 45%+ market share in commercial RISC/Unix systems `[ps=0]`
+- [OBS-005] 15% market share in commercial RISC/Unix systems `[ps=0]`
+- [OBS-011] 550 applications stated by ISVs as planned ports as of March 1993; multiuser support not a priority without demand `[ps=0]`
+- [OBS-017] HP 890-400 has more throughput capability than Hercules' current IBM 3090-200 mainframe `[ps=0]`
+- [OBS-024] Hercules goal to remove mainframe by Q1 1996; achievable with HP 9000 Series 800 and SAP R3 `[ps=0]`
+- [OBS-027] Acquired by Ashland Inc. for $2.6B (total transaction $3.3B including debt) in 2008; creating major global specialty chemicals company `[ps=0]`

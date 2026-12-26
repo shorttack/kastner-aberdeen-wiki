@@ -3,7 +3,7 @@ title: "Oracle InterOffice (Pegasus)"
 slug: "oracle-interoffice"
 page_type: "technology"
 tags: ["type/technology", "category/enterprise-groupware", "era/1.0 (initial release, code-named Pegasus)"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "oracle-interoffice"
 category: "enterprise-groupware"
@@ -11,20 +11,15 @@ vendor: "Oracle Corporation"
 era: "1.0 (initial release, code-named Pegasus)"
 lifecycle_at_study: "declining"
 lifecycle_current: "discontinued"
-occurrence_count: 5
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 1.55
-prescience_obs_count: 62
+prescience_mean: 2.91
+prescience_obs_count: 56
 ---
 
 # Oracle InterOffice (Pegasus)
 
 > Oracle InterOffice was discontinued in the late 1990s as Oracle shifted strategy toward Oracle Collaboration Suite and later Oracle WebCenter. Never achieved significant market penetration against Exchange and Notes. | Successor: Oracle Collaboration Suite / Oracle WebCenter
-
-
-## Summary
-
-
 
 
 ## Top observations

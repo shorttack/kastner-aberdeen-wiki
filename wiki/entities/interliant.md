@@ -13,7 +13,7 @@ successor: "NaviSite (assets)"
 years_active: "1994-2002"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.75
+prescience_mean: 3.67
 prescience_obs_count: 16
 ---
 

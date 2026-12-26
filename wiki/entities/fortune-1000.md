@@ -9,11 +9,11 @@ entity_id: "fortune-1000"
 entity_type: "institution"
 sector: "market-segment-definition"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1955-present"
 occurrence_count: 1
 prescience_max: 1.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

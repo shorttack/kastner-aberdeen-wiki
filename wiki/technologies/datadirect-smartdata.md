@@ -13,7 +13,7 @@ lifecycle_at_study: "discontinued"
 lifecycle_current: "Specific SmartData branding discontinued post-merger; metadata management capabilities absorbed into subsequent DataDirect products."
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

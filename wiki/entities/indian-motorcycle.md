@@ -13,13 +13,13 @@ successor: "Polaris Industries (2011)"
 years_active: "1901-1953, revived 1999-present"
 occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Indian Motorcycle
 
-> d been in place for years.  In contrast, mid-market company Indian Motorcycle had implemented an Oracle suite of applications in 1999 to
+> d been in place for years. In contrast, mid-market company Indian Motorcycle had implemented an Oracle suite of applications in 1999 to
 
 
 ## Top observations

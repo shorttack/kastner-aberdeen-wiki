@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "nextancesnapshot-504aed"
 author: "Aberdeen Group"
-date: "2000-01-01"
-pub_year: 2000
+date: "2004"
+pub_year: 2004
 type: "vendor-snapshot"
 subject_domain: "CRM"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > A vendor snapshot profiling Nextance, a developer of contract life cycle management solutions for Global 2000 companies, covering its NexContract, NexIP, and NexProcure application suites built on the NeXML platform. It includes company facts, financial highlights, management team, key customers (Boeing, Hewlett-Packard, Sun Microsystems), and Aberdeen's concluding assessment of the company's differentiation.
 
 
-_Published 2000, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2004, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations
 
-- This study analyzes Nextance Inc. — Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Nextance Inc. — Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

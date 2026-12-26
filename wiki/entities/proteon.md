@@ -11,7 +11,7 @@ sector: "networking"
 status: "dissolved"
 successor: "Filed bankruptcy late 1990s; assets dissolved"
 years_active: "1972-1999"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

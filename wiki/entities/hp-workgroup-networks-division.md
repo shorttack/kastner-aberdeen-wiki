@@ -13,7 +13,7 @@ successor: "HP Networking (ProCurve)"
 years_active: "1994-2002"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 3.2
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

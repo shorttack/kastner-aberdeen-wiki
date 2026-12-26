@@ -13,7 +13,7 @@ lifecycle_at_study: "Introduction"
 lifecycle_current: "Discontinued (RS64 line ended with POWER4 merger in 2001)"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 4.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

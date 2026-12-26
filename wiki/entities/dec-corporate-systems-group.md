@@ -11,9 +11,9 @@ sector: "computing/enterprise"
 status: "dissolved"
 successor: "absorbed-into-Compaq-then-HP"
 years_active: "1980s-1998"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

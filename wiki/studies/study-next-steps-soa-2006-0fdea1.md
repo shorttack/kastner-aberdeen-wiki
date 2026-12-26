@@ -20,8 +20,8 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 2.4
-prescience_obs_count: 10
+prescience_mean: 3.43
+prescience_obs_count: 11
 ---
 
 # Next Steps in SOA: Applications on the Network
@@ -38,15 +38,27 @@ prescience_obs_count: 10
 _Published 2006, author **Peter S. Kastner**, type **employer-record**._
 
 
+## Summary
+
+The 2006 Aberdeen Group study, titled "Next Steps in SOA: Applications on the Network," served as the third installment in an ongoing series of SOA reports [OBS-006]. Authored by Peter S. Kastner, this "Business Value Point of View" paper and study prospectus examined how Service-Oriented Architecture (SOA) distributes and decouples processing from the data center to the network edge and anywhere in between [OBS-001]. The research aimed to benchmark application processing on the network and survey IT organizations through a methodology that combined broad-based surveys with one-on-one interviews [OBS-010].
+
+The study argued that as network traffic evolves from data packets to XML-based content routing and Web Services request messaging, the lines between network and software architecture begin to blur [OBS-002]. Consequently, network infrastructure is taking on new application-layer roles [OBS-009]. This shift has led to SOA middleware being delivered inside XML-aware appliances [OBS-003], while a new generation of SOA-aware software emerges. The research identified SOA security in web services and XML processing as a key finding area [OBS-007].
+
+The analysis highlighted that implementing SOA on the network requires a new balance between architectural readiness and business value realization [OBS-005]. Furthermore, the study noted that this architectural shift demands new clarity regarding the roles between application architects and network architects [OBS-008]. The findings were intended to provide insights into these evolving dynamics, reaching a total of over one million value chain executives via Aberdeen's Global 5000 network and affiliate channels [OBS-004].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- distributes and decouples processing from data center to network edge and anywhere in-between `[ps=4]`
-- requires new balance between architectural readiness and business value realization `[ps=4]`
-- network infrastructure taking on new application-layer roles `[ps=4]`
-- moving from data packets to XML-based content routing and Web Services request messaging `[ps=3]`
-- SOA middleware now delivered inside XML-aware appliances `[ps=3]`
-- SOA security in web services and XML processing identified as key finding area `[ps=3]`
-- SOA on network requires new clarity of roles between application architect and network architect `[ps=3]`
-- total reach in excess of 1 million value chain executives `[ps=0]`
-- third in ongoing series of Aberdeen SOA reports `[ps=0]`
-- broad-based survey of IT organizations plus one-on-one interviews `[ps=0]`
+- [OBS-001] distributes and decouples processing from data center to network edge and anywhere in-between `[ps=4]`
+- [OBS-005] requires new balance between architectural readiness and business value realization `[ps=4]`
+- [OBS-009] network infrastructure taking on new application-layer roles `[ps=4]`
+- [OBS-002] moving from data packets to XML-based content routing and Web Services request messaging `[ps=3]`
+- [OBS-003] SOA middleware now delivered inside XML-aware appliances `[ps=3]`
+- [OBS-007] SOA security in web services and XML processing identified as key finding area `[ps=3]`
+- [OBS-008] SOA on network requires new clarity of roles between application architect and network architect `[ps=3]`
+- [OBS-001] Key findings will provide insights into: `[ps=0]`
+- [OBS-004] total reach in excess of 1 million value chain executives `[ps=0]`
+- [OBS-006] third in ongoing series of Aberdeen SOA reports `[ps=0]`
+- [OBS-010] broad-based survey of IT organizations plus one-on-one interviews `[ps=0]`

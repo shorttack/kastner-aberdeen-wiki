@@ -13,7 +13,7 @@ lifecycle_at_study: "N/A (post-study)"
 lifecycle_current: "Active and growing (dominant thin client paradigm in education)"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.25
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -38,9 +38,20 @@ prescience_obs_count: 4
 _Published 2004, author **Elizabeth Millard (reporter, MacNewsWorld); Peter Kastner (quoted source)**, type **press-article**._
 
 
+## Summary
+
+The study examines Apple's strategy for penetrating the enterprise market, noting that the company was shifting its approach to target specialized verticals such as wireless and online business sectors rather than engaging in direct confrontations with Fortune 500 IT departments [OBS-001]. This strategic pivot was driven by the observation that large-enterprise information systems staff are generally not inclined toward Apple, as their training focuses on managing complex multi-vendor stacks [OBS-002]. Consequently, small and medium-sized businesses were identified as the more natural beachhead for Apple's enterprise adoption efforts [OBS-002].
+
+Regarding product developments, the material notes that Apple's fifth version of OS X, known as Tiger, was scheduled for release within the year ahead [OBS-003]. This upcoming operating system release was part of the broader context in which Apple was attempting to increase its presence in corporate environments through these targeted vertical strategies.
+
+The material also outlines how Apple's enterprise penetration actually unfolded over time, diverging from the initial server-focused approach. Adoption ultimately occurred through iPhone and iPad bring-your-own-device (BYOD) initiatives and deployments in specific verticals such as healthcare, retail, and logistics [OBS-004]. Additionally, the material states that Apple's previous plays involving Xserve and OS X Server were exited during this period [OBS-004].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Tiger (Apple's fifth OS X version) coming in year ahead `[ps=5]`
-- Apple enterprise adoption came via iPhone/iPad BYOD and vertical deployments (healthcare, retail, logistics); Xserve/OS X Server plays exited `[ps=5]`
-- Apple will turn up the heat via specialized markets (verticals) inside enterprises, not head-on F500 plays `[ps=4]`
-- Large-enterprise IS staff not inclined toward Apple; SMBs are the natural beachhead `[ps=3]`
+- [OBS-003] Tiger (Apple's fifth OS X version) coming in year ahead `[ps=5]`
+- [OBS-004] Apple enterprise adoption came via iPhone/iPad BYOD and vertical deployments (healthcare, retail, logistics); Xserve/OS X Server plays exited `[ps=5]`
+- [OBS-001] Apple will turn up the heat via specialized markets (verticals) inside enterprises, not head-on F500 plays `[ps=4]`
+- [OBS-002] Large-enterprise IS staff not inclined toward Apple; SMBs are the natural beachhead `[ps=3]`

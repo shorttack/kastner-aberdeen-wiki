@@ -11,9 +11,9 @@ sector: "technology / data center services"
 status: "dissolved"
 successor: "Acquired by Wang Laboratories ~1979; Wang bankruptcy 1992; Getronics (1999); now defunct"
 years_active: "1960s-1970s"
-occurrence_count: 11
+occurrence_count: 15
 prescience_max: 5.0
-prescience_mean: 0.68
+prescience_mean: null
 prescience_obs_count: 19
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 19
 
 ## Summary
 
+PHI Computer Services, Inc., originally founded as Philip Hankins Inc., began operations in 1959 as a small cellar-based team of four technical specialists, though some accounts cite 1958 ([[study-phi-psd-brochure-and-kastner-engagements-1969-1972-b8d001|OBS-001]]). The company quickly established itself among Cambridge-area software pioneers, with one assessment noting it was "one of the best" in the region ([[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001|OBS-001]]). By 1965, PHI had expanded its infrastructure by leasing an IBM 360 mainframe, which faced continuous 24/7 demand ([[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001|OBS-004]]). This period also saw the company serve a prestigious client list that included NASA, IBM, and Arthur D. Little ([[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001|OBS-002]]). The firm's technical capability was highlighted when its engineers worked nonstop for four days in its ramshackle offices to repair an IBM machine just days before a public unveiling ([[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001|OBS-003]]).
 
+The company's operational environment was distinct, with headquarters located in a converted funeral home in Arlington, Massachusetts, described as having an atmosphere that was half dormitory and half NASA mission control ([[study-volume-1-ch02-physics-of-the-machine-1969-1972|OBS-005]]). By 1971, PHI had grown into one of the nation's leading full-service data processing companies, serving over 400 clients across three operating divisions ([[study-phi-psd-brochure-and-kastner-engagements-1969-1972-b8d001|OBS-002]]). A recruiting advertisement from that same year ranked the company as "third in the nation" ([[study-phi-psd-brochure-and-kastner-engagements-1969-1972-b8d001|OBS-003]]). The workforce included highly skilled programmers, referred to as "gurus," who were capable of producing more debugged software in a week than average developers could in a month ([[study-2026-kastner-appdev-tools-gui-cade|OBS-019]]). This culture emphasized extreme machine-level focus, where staff prioritized microsecond counts and disk-arm rotations, treating the machine as the universe with strict rules ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-003]]).
+
+PHI's service bureau model operated under high-cost constraints, with CPU time on its IBM System/360 Model 65 billed at $360 per hour ([[study-volume-1-appendix-career-timeline|OBS-008]]). This high cost of machine time, which was far more valuable than human labor, drove a primary skill set focused on micro-efficiency, I/O optimization, and dump reading ([[study-translating-early-skills-and-experiences-15bb2d|OBS-002]]). To manage scale and speed, the company utilized a system originally called the Customer Accounting System (CAS) and later renamed Cosmos ([[study-volume-1-ch02-physics-of-the-machine-1969-1972|OBS-026]]). This system acted as a force multiplier, allowing PHI to deploy systems at a scale and speed that conventional programming teams could not achieve ([[study-volume-1-ch02-physics-of-the-machine-1969-1972|OBS-056]]). Employees, such as applications programmer Kastner, were involved in the development of the Cosmos/CAS code generator between 1969 and 1973 ([[study-volume-1-appendix-career-timeline|OBS-013]]).
+
+The company facilitated a technological transition from traditional service bureau operations to programmatic automation using IBM 360 systems during the late 1960s and early 1970s ([[study-volume-1-appendix-career-timeline|OBS-069]]). Specific engineering achievements included modifications to the PHI Payroll system, which enabled online batch entry and concurrent master-file processing for a client with 460 customers ([[study-phi-psd-brochure-and-kastner-engagements-1969-1972-b8d001|OBS-018]]). As the industry evolved, minicomputers began to democratize access to computing power by the time Kastner left the company in 1972 ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-005]]). PHI's influence extended into the broader Route 128 professional network, with former employees maintaining connections to figures like John Cullinane as late as 1975 ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-084]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

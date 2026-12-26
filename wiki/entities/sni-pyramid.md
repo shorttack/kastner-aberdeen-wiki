@@ -13,7 +13,7 @@ successor: "Fujitsu Siemens Computers (later Fujitsu)"
 years_active: "1981-1999"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

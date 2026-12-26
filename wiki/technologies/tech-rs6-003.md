@@ -13,7 +13,7 @@ lifecycle_at_study: "Growth"
 lifecycle_current: "Discontinued (superseded by POWER3/G4/G5 lines)"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

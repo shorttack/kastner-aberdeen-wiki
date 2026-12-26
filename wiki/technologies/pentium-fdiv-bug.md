@@ -13,7 +13,7 @@ lifecycle_at_study: "active-crisis"
 lifecycle_current: "patched-in-revised-Pentium"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 1.67
+prescience_mean: 2.5
 prescience_obs_count: 9
 ---
 

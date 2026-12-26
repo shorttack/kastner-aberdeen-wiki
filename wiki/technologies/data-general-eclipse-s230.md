@@ -11,7 +11,7 @@ vendor: "Data General"
 era: "1974-1988"
 lifecycle_at_study: "production"
 lifecycle_current: "obsolete"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

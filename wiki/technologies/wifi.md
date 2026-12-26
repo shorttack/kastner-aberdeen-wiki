@@ -3,7 +3,7 @@ title: "Wi-Fi (IEEE 802.11)"
 slug: "wifi"
 page_type: "technology"
 tags: ["type/technology", "category/protocol", "era/1997-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "wifi"
 category: "protocol"
@@ -13,18 +13,13 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Wi-Fi (802.11) is fully active. Wi-Fi 7 (802.11be) is current standard. Wi-Fi Alliance actively certifying products.', 'source': 'General knowledge'}"
 occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 2.43
+prescience_mean: 3.4
 prescience_obs_count: 7
 ---
 
 # Wi-Fi (IEEE 802.11)
 
 > Wireless LAN cited as key ingredient for laptop productivity but security/cost concerns delaying enterprise adoption.
-
-
-## Summary
-
-
 
 
 ## Top observations

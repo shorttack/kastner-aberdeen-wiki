@@ -9,9 +9,9 @@ entity_id: "christopher-stevens"
 entity_type: "person"
 sector: "Market Research / IT Consulting"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1990s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Christopher Stevens
 
-> gy.   _This White Paper was written by Peter S. Kastner and Christopher Stevens of Aberdeen Group, Inc., a market research and consulting f
+> gy. _This White Paper was written by Peter S. Kastner and Christopher Stevens of Aberdeen Group, Inc., a market research and consulting f
 
 
 ## Top observations

@@ -11,7 +11,7 @@ sector: "networking"
 status: "acquired"
 successor: "Newbridge Networks (1998)"
 years_active: "1979-1998"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

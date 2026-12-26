@@ -9,9 +9,9 @@ entity_id: "infor"
 entity_type: "company"
 sector: "Enterprise Software"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2002-present"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

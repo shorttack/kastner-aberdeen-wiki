@@ -11,15 +11,17 @@ sector: "enterprise-software"
 status: "unknown"
 successor: "unknown"
 years_active: "1993-2000s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # New Era of Networks Inc. (NEON)
 
 > EAI middleware; NEONet product; focused on financial services vertical; Englewood CO
+>
+> [merged from new-era-of-networks] EAI middleware; acquired by Sybase; Sybase later acquired by SAP
 
 
 ## Top observations

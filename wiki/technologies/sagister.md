@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.35
+prescience_mean: 3.08
 prescience_obs_count: 17
 ---
 
@@ -31,7 +31,7 @@ prescience_obs_count: 17
 - HP MC/ServiceGuard may be better at clustering but HP has not undertaken ambitious mainframe-class operational functionality; relies on partners via OpenView `[ps=4]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - Digital TruCluster with Oracle 7.3 may provide highest throughput of any UNIX platform including Sagister; but Digital has not developed datacenter operational capabilities `[ps=4]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - Packaging proven best-of-class technology components (not inventing proprietary tech) with deep mainframe-discipline integration; positioning as 'UNIX Multiframe' `[ps=3]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
-- Two-fold challenge: (1) convincing experienced UNIX users of operational cost savings; (2) convincing mainframe users that UNIX operational problems are real `[ps=3]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
+- Two-fold challenge: (1) convincing experienced UNIX users of operational cost savings; (2) convincing inexperienced UNIX users that UNIX operational problems are real `[ps=3]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - Operations Base lowers datacenter support costs with less than 7% systems overhead increase; greater than 50% ROI vs alternative UNIX with add-ons `[ps=2]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - Sagister's design philosophy is on target; future MVS interoperability will make it viable for non-Bull enterprises `[ps=2]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - IS professionals consistently state UNIX is a step down from GCOS/MVS/VMS in manageability, reliability, availability, security; Sagister fills this gap `[ps=2]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]

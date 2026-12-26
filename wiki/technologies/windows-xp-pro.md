@@ -11,9 +11,9 @@ vendor: "Microsoft"
 era: "2001-2014"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 9
+occurrence_count: 18
 prescience_max: 5.0
-prescience_mean: 2.67
+prescience_mean: 3.43
 prescience_obs_count: 9
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 9
 
 ## Summary
 
+Windows XP Professional is an operating system from Microsoft that was positioned as the superior choice for power users and small-to-medium businesses compared to the Home edition ([[study-dct-why-aberdeen-follows-pc-deals-2002|OBS-013]]). By 2002, it was recommended as the only reasonable long-term option for enterprises, as Windows 2000 was considered halfway through its service life ([[study-dct-business-2002-11-pc-deals-mx|OBS-008]]). The system was also viewed as the standard configuration for managed enterprise PCs during this period ([[study-dct-at-kearney-business-pc-prices-mx|OBS-023]]).
 
+The technology first appears in the archive with observations from 2002, where it was available as an upgrade option from vendors such as Staples and Gateway for prices ranging from $25 to $30 ([[study-dct-weekly-2002-12-22-mx|OBS-007]]). During this initial phase, Service Pack 1 was noted to be out in the field and working well, with no reported stability problems ([[study-dct-pc-replacement-insight1-2003-04-mx|OBS-003]]). It was rated as a great client operating system for modern desktops and laptops ([[study-dct-pc-replacement-insight1-2003-04-mx|OBS-003]]).
+
+Adoption involved specific hardware requirements and performance benchmarks. Aberdeen Group lab tests indicated that a 2.0GHz or better processor was advisable based on experiences with Service Pack 1 and standard applications ([[study-dct-business-2002-11-pc-deals|OBS-016]]). Memory recommendations specified a minimum of 256 MB of DDR RAM, which provided at least a 10% throughput improvement over 128 MB configurations ([[study-dct-business-2002-11-pc-deals-mx|OBS-011]]). Reference specifications for enterprise deployments included Pentium 4 processors, 40 GB hard drives, and bundled software such as Microsoft Office XP and antivirus protection ([[study-dct-business-2002-12-17-pc-deals-mx|OBS-016]]).
+
+The corporate mainstreaming of Windows XP occurred by mid-2004, after which Microsoft extended its support multiple times due to slow corporate uptake of Windows Vista between 2007 and 2009 ([[study-dct-pc-replacement-insight1-2003-04|OBS-020]]). The operating system remained the dominant enterprise desktop until it was displaced by Windows 7 between 2010 and 2013 ([[study-dct-pc-replacement-insight1-2003-04|OBS-020]]). This timeline of corporate mainstreaming was accurately anticipated by the analysts ([[study-dct-pc-replacement-insight1-2003-04|OBS-020]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Four behavioral styles (Dominance, Influence, Steadiness, Conscientiousness) taught for sales conversation pacing. — [[study-ca-customer-focused-selling-curriculum-38c507]]
+- Four behavioral styles (Dominance, Influence, Steadiness, Conscientiousness) taught for sales conversation pacing. — [[study-cacustsell98-3b53c6]]

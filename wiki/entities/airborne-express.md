@@ -10,8 +10,8 @@ entity_type: "company"
 sector: "Logistics / freight"
 status: "acquired"
 successor: "DHL (acquired by Deutsche Post/DHL, closed August 15, 2003, $1.05B; airline spun off as ABX Air)"
-years_active: "unknown [REVIEW]"
-occurrence_count: 0
+years_active: "Deferred Review"
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

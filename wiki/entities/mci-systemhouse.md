@@ -13,7 +13,7 @@ successor: "EDS (1999)"
 years_active: "1974-1999"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

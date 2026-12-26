@@ -10,16 +10,16 @@ category: "supply-chain-management"
 vendor: "industry-concept"
 era: "1990s-present"
 lifecycle_at_study: "early-growth"
-lifecycle_current: "Active (Dell EMC)"
+lifecycle_current: "dominant"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 1.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Demand-chain Management / Pull-driven SCM
 
-> Tested with NonStop VLDB. Legato acquired by EMC 2003; NetWorker continues as Dell Technologies NetWorker.
+> IMI's differentiating concept; demand-driven supply chain became industry standard (S&OP, demand sensing)
 
 
 ## Top observations

@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "legacy-acquired"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -13,7 +13,7 @@ successor: "McKesson HBOC (acquired 1999); McKesson Corporation"
 years_active: "1974-1999"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

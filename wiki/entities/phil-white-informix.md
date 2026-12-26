@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "phil-white-informix"
 entity_type: "person"
 sector: "executive"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1980s-2000s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Phil White
 
 > CEO Informix at launch; later resigned amid 1997 accounting scandal.
+>
+> [merged from phil-white] Informix CEO at time of recording
 
 
 ## Top observations

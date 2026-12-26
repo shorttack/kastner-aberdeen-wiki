@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "david-hood"
 entity_type: "person"
 sector: "Analyst Relations"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1990s-"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

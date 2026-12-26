@@ -13,7 +13,7 @@ lifecycle_at_study: "new"
 lifecycle_current: "end-of-life"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.89
+prescience_mean: 3.25
 prescience_obs_count: 9
 ---
 

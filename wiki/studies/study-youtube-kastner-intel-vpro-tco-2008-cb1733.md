@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -40,5 +40,5 @@ _Published 2008, author **Intel Corporation (featuring Peter S. Kastner)**, type
 
 ## Top observations
 
-- Centrino 2 vPro mobile platform launched July 2008; positioned with Core 2 vPro for business-PC TCO `[ps=3]`
-- Industry analyst Peter Kastner discusses impact of Intel vPro technology including giving an overview of total cost of ownership benefits `[ps=0]`
+- [OBS-002] Centrino 2 vPro mobile platform launched July 2008; positioned with Core 2 vPro for business-PC TCO `[ps=3]`
+- [OBS-001] Industry analyst Peter Kastner discusses impact of Intel vPro technology including giving an overview of total cost of ownership benefits `[ps=0]`

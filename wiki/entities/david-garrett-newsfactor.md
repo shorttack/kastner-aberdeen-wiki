@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "david-garrett-newsfactor"
 entity_type: "person"
 sector: "tech-journalism"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s-present"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

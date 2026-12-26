@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 2.0
-prescience_mean: 0.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -34,6 +34,6 @@ _Published 2005, author **Peter S. Kastner / Aberdeen Group**, type **vendor-sna
 
 ## Top observations
 
-- Research is used by more than 90% of the Fortune 1000 `[ps=2]`
-- Counts more than 93% of the Software 500 as clients `[ps=0]`
-- This study analyzes Aberdeen Group Company Profile using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] Research is used by more than 90% of the Fortune 1000 `[ps=2]`
+- [OBS-002] Counts more than 93% of the Software 500 as clients `[ps=0]`
+- [OBS-003] This study analyzes Aberdeen Group Company Profile using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

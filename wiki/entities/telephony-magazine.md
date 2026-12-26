@@ -11,7 +11,7 @@ sector: "trade-press"
 status: "defunct"
 successor: "Penton/Endeavor; print discontinued"
 years_active: "1901-2010s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

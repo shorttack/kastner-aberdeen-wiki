@@ -16,11 +16,11 @@ source_file: "why-you-need-to-replace-those-windows-98-and-nt-ma-9b9622.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 32
 ---
 
@@ -40,28 +40,28 @@ _Published 2003, author **Peter S. Kastner**, type **market-study**._
 
 ## Top observations
 
-- 50000000+ `[ps=0]`
-- $1250 `[ps=0]`
-- $1400 `[ps=0]`
-- $2 `[ps=0]`
-- 33% `[ps=0]`
-- 2003-06-30 `[ps=0]`
-- 2004-01-16 `[ps=0]`
-- 5 years `[ps=0]`
-- stable `[ps=0]`
-- improved `[ps=0]`
-- pre-release `[ps=0]`
-- 18 months `[ps=0]`
-- 800 MHz `[ps=0]`
-- mainstream `[ps=0]`
-- active `[ps=0]`
-- none `[ps=0]`
-- none `[ps=0]`
-- unacceptable `[ps=0]`
-- negligence potential `[ps=0]`
-- prudent-to-stupid transition `[ps=0]`
-- Y2K remediation `[ps=0]`
-- critical `[ps=0]`
-- expected reduction `[ps=0]`
-- lower for new PCs `[ps=0]`
-- completed `[ps=0]`
+- [OBS-001] 50000000+ `[ps=0]`
+- [OBS-002] $1250 `[ps=0]`
+- [OBS-003] $1400 `[ps=0]`
+- [OBS-004] $2 `[ps=0]`
+- [OBS-005] 33% `[ps=0]`
+- [OBS-006] 2003-06-30 `[ps=0]`
+- [OBS-007] 2004-01-16 `[ps=0]`
+- [OBS-008] 5 years `[ps=0]`
+- [OBS-009] stable `[ps=0]`
+- [OBS-010] improved `[ps=0]`
+- [OBS-011] pre-release `[ps=0]`
+- [OBS-012] 18 months `[ps=0]`
+- [OBS-013] 800 MHz `[ps=0]`
+- [OBS-014] mainstream `[ps=0]`
+- [OBS-015] active `[ps=0]`
+- [OBS-016] none `[ps=0]`
+- [OBS-017] none `[ps=0]`
+- [OBS-018] unacceptable `[ps=0]`
+- [OBS-019] negligence potential `[ps=0]`
+- [OBS-020] prudent-to-stupid transition `[ps=0]`
+- [OBS-021] Y2K remediation `[ps=0]`
+- [OBS-022] critical `[ps=0]`
+- [OBS-023] expected reduction `[ps=0]`
+- [OBS-024] lower for new PCs `[ps=0]`
+- [OBS-025] completed `[ps=0]`

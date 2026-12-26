@@ -13,13 +13,13 @@ successor: ""
 years_active: "2000s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Chuck Mulloy
 
-> Sr. Manager, Corporate & Legal Affairs. [REVIEW]
+> Sr. Manager, Corporate & Legal Affairs. (Deferred Review)
 
 
 ## Top observations

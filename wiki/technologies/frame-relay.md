@@ -11,9 +11,9 @@ vendor: "ITU/ANSI standard"
 era: "1980s-2000s"
 lifecycle_at_study: "declining"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Frame Relay is discontinued. Known answer applied.', 'source': 'known'}"
-occurrence_count: 6
+occurrence_count: 9
 prescience_max: 5.0
-prescience_mean: 3.27
+prescience_mean: 4.0
 prescience_obs_count: 11
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 11
 
 ## Summary
 
+Frame Relay is a digital packet switching protocol that evolved from X.25, distinguishing itself by eliminating error correction and flow control overhead at the network layer and delegating these functions to end-user devices such as FRADs or routers ([[study-aberdeen-1996-frame-relay-access-devices|OBS-015]]). This architectural change allowed the technology to operate 30% faster than conventional packet-switched data while offering greater cost-effectiveness ([[study-aberdeen-1996-vpns-business-mfs-success-strategy|OBS-009]]). As an ITU/ANSI standard, it functioned as a foundational protocol for enterprise connectivity during its active lifecycle [Vendor].
 
+Commercial offerings for Frame Relay began in 1991, initiating a period of rapid market growth ([[study-aberdeen-1996-frame-relay-access-devices|OBS-008]]). By 1996, the service was eroding the leased-line market, with Independent Exchange Carriers (IXCs) dominating the segment while Regional Bell Operating Companies (RBOCs) were gaining a foothold ([[study-aberdeen-1996-frame-relay-access-devices|OBS-008]]). The financial scale of this adoption was significant, with U.S. Frame Relay revenues reaching $2.5 billion in 1998 ([[study-teleco~1-c01702|OBS-003]]).
+
+Aberdeen Group predicted in 1996 that Asynchronous Transfer Mode (ATM) would emerge first as a backbone transmission technology fed by Frame Relay edge networks, asserting that Frame Relay would not be displaced by ATM ([[study-aberdeen-1996-frame-relay-access-devices|OBS-009]]). The firm also noted that the convergence of Frame Relay and ATM enabled enterprises to combine voice and data networks onto a single public network connection ([[study-1998-network-integration-services-report-f75108|OBS-003]]). Additionally, the market for Network Integration Services, which included Planning, Design, Implementation, and Management (PDIM) frameworks, was expected to grow as enterprises adopted more public packet services and complexity increased ([[study-1998-network-integration-services-report-f75108|OBS-007]]), ([[study-1998-network-integration-services-report-f75108|OBS-020]]).
+
+Technical efficiency was highlighted by a statistical multiplexing bandwidth ratio of 10:1 for access to the backbone ([[study-manage~1-b299e4|OBS-006]]). However, the technology eventually faced obsolescence as enterprises migrated to Multiprotocol Label Switching (MPLS) and broadband solutions in the mid-2000s ([[study-1998-network-integration-services-report-f75108|OBS-021]]). By 2010, Frame Relay was largely obsolete ([[study-1998-network-integration-services-report-f75108|OBS-021]]). The transition away from Frame Relay to alternatives like DSL or cable offered potential savings of hundreds of dollars per site per month ([[study-goremote-profile-5-2a-8fa814|OBS-012]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

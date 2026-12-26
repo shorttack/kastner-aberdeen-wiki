@@ -11,15 +11,19 @@ vendor: "Intel"
 era: "2006-2013"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.09
-prescience_obs_count: 11
+prescience_mean: null
+prescience_obs_count: 12
 ---
 
 # Intel Classmate PC (CMPC)
 
 > Ultra-mobile education PC; 7-inch screen, Windows XP.
+>
+> [merged from classmate-pc] Intel's ~$230 educational laptop for emerging markets
+>
+> [merged from intel-classmate] Education-market netbook; discontinued ~2012; THREAD-9
 
 
 ## Top observations
@@ -27,6 +31,7 @@ prescience_obs_count: 11
 - The netbook/UMPC market boomed 2007-2011 with Intel Classmate PC, OLPC XO, ASUS Eee PC, and numerous netbooks. By 2012-2013 the market declined as tablets (iPad) and Chromebooks displaced netbooks. Chromebooks achieved dominance in K-12 education by mid-2010s as predicted. `[ps=5]` — [[study-classmate-pc-evaluation-notes-8-103667]]
 - 'It's not hard to connect the next-generation hardware dots to see a large (and potentially vast) market for this class of mobile Internet devices.' Price per unit will be key to developing-nation success. `[ps=4]` — [[study-classmate-pc-evaluation-notes-8-103667]]
 - Overall: CMPC is a fine, workable device, especially in small hands of young people. Size, packaging attractive. A complete laptop in a small package — an ultra-mobile PC. `[ps=3]` — [[study-classmate-pc-evaluation-notes-8-103667]]
+- Intel ClassMate PC discontinued ~2012 `[ps=3]` — [[study-kastner-letter-to-craig-barrett-intel-2008-1ea221]]
 - Tested in U.S. and at a teacher's college in Jacmel, Haiti, where teachers and K-12 students handled the CMPC and 'gave it high marks.' `[ps=0]` — [[study-classmate-pc-evaluation-notes-8-103667]]
 - CMPC's small 7-inch screen sometimes hides portions of Windows admin screens (e.g., wireless network setup) — increases administration difficulty. `[ps=0]` — [[study-classmate-pc-evaluation-notes-8-103667]]
 - Install Bug #1: product box shipped with international 50Hz/220V electrical cable only — PC will not charge in the U.S. without user purchasing a 3-plug adapter. `[ps=0]` — [[study-classmate-pc-evaluation-notes-8-103667]]

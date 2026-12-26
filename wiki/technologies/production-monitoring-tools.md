@@ -11,15 +11,17 @@ vendor: ""
 era: "2000s"
 lifecycle_at_study: "growth"
 lifecycle_current: "mature"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Production Monitoring and Reporting Tools
 
 > 60% BIC vs 50% Industry Average vs 45% Laggard use production monitoring and reporting tools in production
+>
+> [merged from production-monitoring] Used by Best-in-Class to understand deployed software behavior
 
 
 ## Top observations

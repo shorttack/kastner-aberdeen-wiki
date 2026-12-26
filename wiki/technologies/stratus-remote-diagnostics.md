@@ -13,7 +13,7 @@ lifecycle_at_study: "newly-launched-1982"
 lifecycle_current: "ubiquitous-as-modern-RMM"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -11,15 +11,17 @@ sector: "news-media"
 status: "acquired"
 successor: "Dow Jones / News Corp (2005)"
 years_active: "1997-present"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # MarketWatch / CBS.MarketWatch.com
 
 > Financial news site; acquired by Dow Jones 2005 for $520M; now part of News Corp
+>
+> [merged from marketwatch] Financial news site; acquired by Dow Jones 2005
 
 
 ## Top observations

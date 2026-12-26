@@ -11,9 +11,9 @@ vendor: "Microsoft Corporation"
 era: "1988-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Microsoft SQL Server is actively developed and supported. SQL Server 2022 is the current major release. Mainstream support continues through 2028.', 'source': 'https://learn.microsoft.com/en-us/sql/sql-server/end-of-support/sql-server-end-of-life-overview'}"
-occurrence_count: 9
+occurrence_count: 19
 prescience_max: 4.0
-prescience_mean: 0.77
+prescience_mean: null
 prescience_obs_count: 13
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 13
 
 ## Summary
 
+Microsoft SQL Server originated as Sybase SQLServer, a product that Microsoft remarketed after Sybase positioned itself as a client-server advocate ([[study-nti-5-development-toolsets-0e71c5|OBS-008]]). By the mid-1990s, Microsoft had established itself as the largest DBMS supplier in unit sales, driven by an overall growth rate of 25% ([[study-jungle-1-5-675c58|OBS-031]]). During this same period, the company was recognized as an emerging enterprise RDBMS supplier and was included in buying guides ([[study-aberdeen-1996-distributed-open-rdbms-buying-guide|OBS-009]]).
 
+The technology saw significant adoption at the workgroup and department levels, steadily picking up steam between 1995 and 1996 ([[study-informix-dsa-presentation-2-8d5fa3|OBS-002]]). In terms of market share, 1995 deployments consisted of 50% MS SQL Server, compared to 30% Sybase, 10% IBM DB2, 5% Oracle, and 5% other platforms ([[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology|OBS-004]]). This momentum continued into 1997, with annual revenue growth exceeding 50% ([[study-dbmspr~1-7c854e|OBS-007]]).
+
+Performance benchmarks highlighted the product's capabilities on specific hardware. In 1995, Microsoft SQL Server demonstrated excellent performance on DEC Alpha systems, achieving 2,800 tpm_C with only three CPUs, which was noted as leading in price/performance ([[study-inforx95-3-9a45fe|OBS-030]]). This result was reiterated as 2,800 tpm_C on DEC Alpha with good scalability, though the product lacked MPP capabilities and had modest scalability overall ([[study-jungle-1-5-675c58|OBS-033]]). A separate 1996 benchmark on a Compaq ProLiant 5000 running NT with a 4-way Microsoft SQL Server configuration achieved 6,671 tpmC at a cost of $90/tpmC ([[study-aberdeen-1996-digital-debunks-ntsmp-scalability-myth|OBS-002]]).
+
+Regarding high-availability features, NT Server clustering was expected to emerge in 1996 and thrive in 1997, with vendors such as Compaq, Tandem, and DEC involved ([[study-informix-dsa-presentation-2-8d5fa3|OBS-004]]). However, the specific status of NT clustering in 1997 remained unknown in the available records ([[study-informix-dsa-presentation-2-8d5fa3|OBS-005]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

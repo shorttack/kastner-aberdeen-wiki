@@ -3,7 +3,7 @@ title: "Mail-in rebate (physical paper)"
 slug: "mail-in-rebate"
 page_type: "technology"
 tags: ["type/technology", "category/financial-instrument", "era/1970s-2010s"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "mail-in-rebate"
 category: "financial-instrument"
@@ -13,18 +13,13 @@ lifecycle_at_study: "mature-but-criticized"
 lifecycle_current: "declining [DEFERRED to verify]"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 2.41
+prescience_mean: 3.9
 prescience_obs_count: 34
 ---
 
 # Mail-in rebate (physical paper)
 
 > $10B+ annual industry 2002; consumer-hostile breakage-dependent model
-
-
-## Summary
-
-
 
 
 ## Top observations

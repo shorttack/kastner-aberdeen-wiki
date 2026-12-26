@@ -11,7 +11,7 @@ sector: "Semiconductor IP"
 status: "acquired"
 successor: "NVIDIA acquisition attempt 2020-2022 blocked; SoftBank/IPO 2023"
 years_active: "1990-present"
-occurrence_count: 0
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

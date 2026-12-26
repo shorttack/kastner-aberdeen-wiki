@@ -34,16 +34,16 @@ _Published 2003, author **Peter S. Kastner**, type **authored-column**._
 
 ## Top observations
 
-- $35.4 billion
-- world's third largest computer company, also fastest growing
-- more than 22,000
-- 2,500 with petabytes of storage
-- 46%
-- 70%
-- 95%
-- expected to gain share in OLTP, messaging, data warehouse, and file/print markets
-- Dell's server market share grew from approximately 9.4% in 2004 to 10.3% revenue share (and 23.3% unit shipment share) in 2005, showing continued growth in the data warehouse, OLTP, and messaging segments. IDC data confirms Dell grew server revenue 13.3% year-over-year in 2005 while the market grew 4.4%.
-- fourth most trusted company in the U.S. per Fortune survey
-- manufactured in U.S., Ireland, and Malaysia
-- reseller program extended from U.S. to Europe and Asia
-- Dell is at the spearhead of a major market sea change toward standards-based computing
+- [OBS-001] $35.4 billion
+- [OBS-002] world's third largest computer company, also fastest growing
+- [OBS-003] more than 22,000
+- [OBS-004] 2,500 with petabytes of storage
+- [OBS-005] 46%
+- [OBS-006] 70%
+- [OBS-007] 95%
+- [OBS-008] expected to gain share in OLTP, messaging, data warehouse, and file/print markets
+- [OBS-009] Dell's server market share grew from approximately 9.4% in 2004 to 10.3% revenue share (and 23.3% unit shipment share) in 2005, showing continued growth in the data warehouse, OLTP, and messaging segments. IDC data confirms Dell grew server revenue 13.3% year-over-year in 2005 while the market grew 4.4%.
+- [OBS-010] fourth most trusted company in the U.S. per Fortune survey
+- [OBS-011] manufactured in U.S., Ireland, and Malaysia
+- [OBS-012] reseller program extended from U.S. to Europe and Asia
+- [OBS-013] Dell is at the spearhead of a major market sea change toward standards-based computing

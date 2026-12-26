@@ -11,17 +11,17 @@ sector: "industry-analyst"
 status: "active"
 successor: ""
 years_active: "1990s-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Dean McCarron
 
-> Insight 64 principal analyst; longtime semiconductor industry analyst
+> President and principal analyst, Mercury Research (semiconductor market research). The id's 'insight64' is an early mistake, kept so references stay valid.
 
 
 ## Top observations
 
-- Insight 64 analyst Dean McCarron frames AMD's split-branding strategy as clearly separating the mainstream segment where people are willing to pay more from the low-cost market where products are purchased on price. `[ps=4]` — [[study-technology-news-chips-amd-s-semprons-spa-21b184]]
+- Mercury Research president Dean McCarron frames AMD's split-branding strategy as clearly separating the mainstream segment where people are willing to pay more from the low-cost market where products are purchased on price. `[ps=4]` — [[study-technology-news-chips-amd-s-semprons-spa-21b184]]

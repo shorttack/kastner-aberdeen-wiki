@@ -13,13 +13,13 @@ successor: ""
 years_active: ""
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Motorola Broadband Communications Sector
 
-> DCP501, BMC 8000, BMC 9000 cited as STB convergence exemplars [REVIEW]
+> DCP501, BMC 8000, BMC 9000 cited as STB convergence exemplars (Deferred Review)
 
 
 ## Top observations

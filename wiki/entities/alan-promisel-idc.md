@@ -11,7 +11,7 @@ sector: "industry-analyst"
 status: "unknown"
 successor: ""
 years_active: "2000s-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Alan Promisel
 
-> IDC research director covering personal computing and workstations circa 2003 [REVIEW]
+> IDC research director covering personal computing and workstations circa 2003 (Deferred Review)
 
 
 ## Top observations

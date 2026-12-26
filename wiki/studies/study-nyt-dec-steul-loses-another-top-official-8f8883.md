@@ -16,11 +16,11 @@ source_file: "DEC-Bill-Steul-leaves-CFO-1994-5-11.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 0.91
+prescience_mean: null
 prescience_obs_count: 11
 ---
 
@@ -38,16 +38,27 @@ prescience_obs_count: 11
 _Published 1994, author **Glenn Rifkin (The New York Times)**, type **national-press-article**._
 
 
+## Summary
+
+The study examines the resignation of William M. Steul as Chief Financial Officer of Digital Equipment Corp. in May 1994 [OBS-001]. Steul had been appointed to the position by founder Ken Olsen in June 1992, just weeks before the board requested Olsen’s resignation as president [OBS-003]. This appointment was controversial because Steul had not worked in the finance operation for more than a decade [OBS-004]. Franc Romano, a former DEC finance manager and market research director with the Aberdeen Group, noted that Steul had stepped into a role that nobody in the company wanted [OBS-008] [OBS-009].
+
+The leadership transition occurred amid significant financial difficulties, including a recent $183 million third-quarter loss. Robert Palmer, who succeeded Olsen, conceded he had been caught by surprise by the severity of this loss [OBS-007]. Analysts speculated that Steul might have been a victim of this debacle, as Palmer sought stronger financial leadership [OBS-010]. Vincent J. Mullarkey, a 23-year DEC veteran and controller, was promoted to Vice President and CFO to replace Steul [OBS-002].
+
+Other executive departures accompanied Steul’s exit, including Edward Lucente, the worldwide sales and marketing vice president. DEC spokespersons stated that the departures of manufacturing vice president Edward McDonough and vice president of quality, ethics, and business practices Winston Hindle were planned retirements [OBS-005] [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- DEC CFO William M. Steul resigned May 1994 `[ps=5]`
-- DEC sold to Compaq for $9.6B in 1998 — Mullarkey served as CFO through the sale `[ps=5]`
-- Vincent J. Mullarkey, 46, controller, promoted to VP/CFO; 23-year DEC veteran `[ps=0]`
-- Steul named CFO by Ken Olsen June 1992, weeks before board asked Olsen to resign as president `[ps=0]`
-- Steul's rise had been controversial because he had not worked in the finance operation for more than a decade `[ps=0]`
-- Edward McDonough (DEC manufacturing VP) — DEC said this was a planned retirement `[ps=0]`
-- Winston Hindle (DEC VP quality/ethics/business practices) — DEC said this was a planned retirement `[ps=0]`
-- Palmer 'conceded he had been caught by surprise by the severity of the loss' `[ps=0]`
-- Steul 'had stepped into a job that nobody in the company wanted' `[ps=0]`
-- Romano was former DEC finance manager and market research director — gave him deep insight into the political vacuum at DEC corporate finance `[ps=0]`
-- Analysts speculated Steul might have been a victim of the loss debacle as Palmer sought stronger financial leadership `[ps=0]`
+- [OBS-001] DEC CFO William M. Steul resigned May 1994 `[ps=5]`
+- [OBS-011] DEC sold to Compaq for $9.6B in 1998 — Mullarkey served as CFO through the sale `[ps=5]`
+- [OBS-002] Vincent J. Mullarkey, 46, controller, promoted to VP/CFO; 23-year DEC veteran `[ps=0]`
+- [OBS-003] Steul named CFO by Ken Olsen June 1992, weeks before board asked Olsen to resign as president `[ps=0]`
+- [OBS-004] Steul's rise had been controversial because he had not worked in the finance operation for more than a decade `[ps=0]`
+- [OBS-005] Edward McDonough (DEC manufacturing VP) — DEC said this was a planned retirement `[ps=0]`
+- [OBS-006] Winston Hindle (DEC VP quality/ethics/business practices) — DEC said this was a planned retirement `[ps=0]`
+- [OBS-007] Palmer 'conceded he had been caught by surprise by the severity of the loss' `[ps=0]`
+- [OBS-008] Steul 'had stepped into a job that nobody in the company wanted' `[ps=0]`
+- [OBS-009] Romano was former DEC finance manager and market research director — gave him deep insight into the political vacuum at DEC corporate finance `[ps=0]`
+- [OBS-010] Analysts speculated Steul might have been a victim of the loss debacle as Palmer sought stronger financial leadership `[ps=0]`

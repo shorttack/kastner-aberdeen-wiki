@@ -11,7 +11,7 @@ sector: "SAP-consulting"
 status: "acquired"
 successor: "Mastech Holdings (acquired ~2011)"
 years_active: "1994-2011"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

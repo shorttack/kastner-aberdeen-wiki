@@ -13,7 +13,7 @@ successor: "Adtran Inc."
 years_active: "2000-2011"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

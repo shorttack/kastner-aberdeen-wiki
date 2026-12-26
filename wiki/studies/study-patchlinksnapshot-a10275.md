@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "patchlinksnapshot-a10275"
 author: "Aberdeen Group"
-date: "2002-01-01"
-pub_year: 2002
+date: "2003"
+pub_year: 2003
 type: "vendor-snapshot"
 subject_domain: "telecommunications"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > A vendor snapshot profiling PatchLink Corporation, a privately held supplier of automated security patch management solutions, including PatchLink Update, WebConsole Universal, and eManagement Services. It covers company facts, markets served, products, and related Aberdeen research on automated security patching.
 
 
-_Published 2002, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2003, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations
 
-- This study analyzes PatchLink Corporation: Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes PatchLink Corporation: Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

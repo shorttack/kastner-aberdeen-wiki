@@ -1,48 +1,45 @@
 ---
-title: "Commercial Data Mining Platforms"
+title: "IBM DB2"
 slug: "db2"
 page_type: "technology"
-tags: ["type/technology", "category/Unix Emulation for Windows", "era/1990s-present"]
+tags: ["type/technology", "category/rdbms", "era/unknown"]
 tier: 1
 source_csv: "_master_technologies.csv"
 tech_id: "db2"
-category: "Unix Emulation for Windows"
-vendor: "Marathon Technologies"
-era: "1990s-present"
-lifecycle_at_study: "current-generation"
-lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'IBM Db2 (DB2) is actively supported. Db2 for z/OS receives continuous updates; Db2 for distributed platforms supported through 2027+. Same as ibm-db2.', 'source': 'https://www.ibm.com/support/pages/db2-distributed-end-support-eos-dates'}"
+category: "rdbms"
+vendor: "IBM"
+era: ""
+lifecycle_at_study: ""
+lifecycle_current: ""
 occurrence_count: 10
-prescience_max: 4.0
-prescience_mean: 1.0
-prescience_obs_count: 17
+prescience_max: 5.0
+prescience_mean: null
+prescience_obs_count: 6
 ---
 
-# Commercial Data Mining Platforms
+# IBM DB2
 
-> Referenced alongside grid computing as infrastructure efficiency approach; conceptual precursor to cloud computing pay-per-use models; superseded by IaaS/PaaS cloud services
+> Record reset 2026-12-23: its fields had described a different technology.
+>
+> [merged from t5-08] Core underlying RDBMS for all IBM BI Family products. DB2 remains an active IBM product (IBM Db2 family).
 
 
 ## Summary
 
+IBM DB2 is identified as an active product within the IBM Db2 family as of 2026 ([[study-1997-ibm-business-intelligence-family-pr-43c37e|OBS-017]]). The technology is categorized as a relational database management system (RDBMS) with IBM as the vendor.
 
+The technology first appears in the provided observations in 1993, when Aberdeen recommended that the new IBM CEO prioritize RDBMS as the top product focus immediately ([[study-nti-6-rdbms-technology-48f4aa|OBS-028]]). At that time, DB2 was rated worst-in-class across all platforms, including DB2, QS/400, and OS/2 Data Manager ([[study-nti-6-rdbms-technology-48f4aa|OBS-014]]). Additionally, DB2 was noted for lacking the functionality found in midrange competitors such as Oracle, Ingres, and Sybase ([[study-nti-9-mainframe-role-1993-77fc40|OBS-012]]).
+
+Adoption and performance characteristics evolved over the following years. In 1996, the DB2 Native Driver demonstrated a 300%-500% performance advantage over ODBC-based implementations ([[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology|OBS-005]]). By 2002, IBM achieved a high-end server performance breakthrough in benchmarks ([[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa|OBS-004]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations
 
-- extroverted_apps_higher_roi_than_internal `[ps=4]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
-- web_services_soap_rest_replaced_corba `[ps=4]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
-- emerging_technology_careful_vendor_selection_needed `[ps=3]` — [[study-1997-data-mining-buying-guide-71e463]]
+- active product (IBM Db2 family) `[ps=5]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
 - Aberdeen recommends new IBM CEO focus on RDBMS as top product priority immediately `[ps=2]` — [[study-nti-6-rdbms-technology-48f4aa]]
 - DB2 does not have functionality of Oracle, Ingres, Sybase midrange competitors `[ps=2]` — [[study-nti-9-mainframe-role-1993-77fc40]]
-- will_dominate_internet_enterprise_integration `[ps=1]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Worst-in-class across all platforms (DB2, QS/400, OS/2 Data Manager) `[ps=1]` — [[study-nti-6-rdbms-technology-48f4aa]]
-- scalable_commercial_grade_vs_research_tools `[ps=0]` — [[study-1997-data-mining-buying-guide-71e463]]
-- squander_potential_and_millions_of_dollars `[ps=0]` — [[study-1997-data-mining-buying-guide-71e463]]
-- sun_netscape_ibm_microsoft_all_committed `[ps=0]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
-- recommended `[ps=0]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
-- did-not-occur `[ps=0]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
 - high-end server performance breakthrough `[ps=0]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
-- 2h 40m `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
-- 6h+ `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - 300%-500% performance advantage over ODBC-based implementations `[ps=0]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
-- qualitative `[ps=0]` — [[study-soa-aon-webinar-022206a-125e6b]]

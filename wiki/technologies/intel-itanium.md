@@ -11,9 +11,9 @@ vendor: "Intel Corporation"
 era: "2001-2020"
 lifecycle_at_study: "early-adoption"
 lifecycle_current: "discontinued"
-occurrence_count: 4
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 2.67
+prescience_mean: 3.67
 prescience_obs_count: 12
 ---
 

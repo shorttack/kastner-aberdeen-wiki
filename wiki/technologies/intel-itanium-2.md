@@ -11,9 +11,9 @@ vendor: "Intel/HP"
 era: "2002-2017"
 lifecycle_at_study: "newly-launched-2002"
 lifecycle_current: "discontinued"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 1.8
+prescience_mean: 2.25
 prescience_obs_count: 10
 ---
 

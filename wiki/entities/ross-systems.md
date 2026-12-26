@@ -11,7 +11,7 @@ sector: "midrange-ERP"
 status: "acquired"
 successor: "CDC Software / Aptean (acquired 2004)"
 years_active: "1972-2004"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

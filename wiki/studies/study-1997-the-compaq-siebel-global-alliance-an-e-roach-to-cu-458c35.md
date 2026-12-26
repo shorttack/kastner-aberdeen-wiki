@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.11
+prescience_mean: 3.17
 prescience_obs_count: 9
 ---
 
@@ -38,14 +38,25 @@ prescience_obs_count: 9
 _Published 1997, author **Aberdeen Group**, type **strategy-profile**._
 
 
+## Summary
+
+The Aberdeen Group study examined the Compaq Siebel Global Alliance, a partnership program designed for the large-scale enterprise Customer Interaction Software (CIS) market [OBS-001]. The alliance focused on enterprise-grade sales force automation and customer service and support [OBS-002]. It specifically targeted large-scale enterprise organizations [OBS-004] by bundling pre-sales, post-sales, and implementation support for Siebel Enterprise Applications running on Compaq hardware [OBS-003].
+
+The study identified that CIS deployments typically face high implementation risk, cost, and complexity when lacking vendor partnership [OBS-009]. Aberdeen concluded that the alliance provided significant advantages to organizations seeking to mitigate these specific challenges [OBS-005]. The analysis determined that the partnership would reduce the implementation risk, cost, and time associated with CIS deployments [OBS-005].
+
+Regarding market context, the material notes that Siebel achieved a peak CRM market share of 45% [OBS-006]. Later outcomes recorded in the observations include HP’s acquisition of Compaq for approximately $19-25 billion in May 2002 [OBS-008]. Additionally, Oracle acquired Siebel for $5.85 billion in January 2006 [OBS-007].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- HP acquired Compaq for approximately $19-25 billion in May 2002 `[ps=5]`
-- Enterprise-grade sales force automation and customer service/support `[ps=4]`
-- High implementation risk, cost, and complexity without vendor partnership `[ps=4]`
-- Global hardware-software partnership for enterprise CIS deployment `[ps=3]`
-- Alliance will reduce implementation risk, cost, and time for CIS deployments `[ps=2]`
-- 45% CRM market share at peak `[ps=1]`
-- Pre-sales, post-sales, and implementation support for Siebel on Compaq hardware `[ps=0]`
-- Large-scale enterprise organizations `[ps=0]`
-- Oracle acquired Siebel for $5.85 billion in January 2006 `[ps=0]`
+- [OBS-008] HP acquired Compaq for approximately $19-25 billion in May 2002 `[ps=5]`
+- [OBS-002] Enterprise-grade sales force automation and customer service/support `[ps=4]`
+- [OBS-009] High implementation risk, cost, and complexity without vendor partnership `[ps=4]`
+- [OBS-001] Global hardware-software partnership for enterprise CIS deployment `[ps=3]`
+- [OBS-005] Alliance will reduce implementation risk, cost, and time for CIS deployments `[ps=2]`
+- [OBS-006] 45% CRM market share at peak `[ps=1]`
+- [OBS-003] Pre-sales, post-sales, and implementation support for Siebel on Compaq hardware `[ps=0]`
+- [OBS-004] Large-scale enterprise organizations `[ps=0]`
+- [OBS-007] Oracle acquired Siebel for $5.85 billion in January 2006 `[ps=0]`

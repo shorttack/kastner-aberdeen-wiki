@@ -11,16 +11,20 @@ sector: "data-mining-software"
 status: "acquired"
 successor: "Datawatch / Altair"
 years_active: "1993-2018"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 3
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # Angoss Software
 
 > KnowledgeSEEKER product; acquired by Datawatch 2018; Datawatch acquired by Altair
+>
+> [merged from ENT-BO-008] Data Mining Initiative partner (KnowledgeSEEKER product)
 
 
 ## Top observations
 
+- financial_services_retail_telecom `[ps=4]` — [[study-1997-data-mining-buying-guide-71e463]]
+- peterson_2013_then_datawatch_2018_then_altair `[ps=0]` — [[study-1997-data-mining-buying-guide-71e463]]

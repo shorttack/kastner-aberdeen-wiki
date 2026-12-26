@@ -3,7 +3,7 @@ title: "Enterprise Information Integration (EII)"
 slug: "eii-platform"
 page_type: "technology"
 tags: ["type/technology", "category/data-integration", "era/2000s"]
-tier: 2
+tier: 1
 source_csv: "_master_technologies.csv"
 tech_id: "eii-platform"
 category: "data-integration"
@@ -11,15 +11,32 @@ vendor: ""
 era: "2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "evolved"
-occurrence_count: 1
+occurrence_count: 10
 prescience_max: 4.0
-prescience_mean: 2.36
-prescience_obs_count: 28
+prescience_mean: 3.18
+prescience_obs_count: 29
 ---
 
 # Enterprise Information Integration (EII)
 
 > Leaves data sources in place; real-time ETL; cross-data-source querying without copying; creates global metadata repository; distinct from EAI and ETL; market <$200M in 2003
+>
+> [merged from eii-general] Listed as enterprise integration technology; Aberdeen IT practice coverage area alongside SOA, EAI, ETL.
+>
+> [merged from enterprise-information-integration] Named as technology promising to augment traditional data warehouse technology; part of RTBI megatrend. Aberdeen's Enterprise IT Integration practice covers EII.
+>
+> [merged from sun-ultrasparc] Referenced as data center consolidation technology option alongside utility computing; emerging in 2004; largely superseded by cloud computing and containerization
+
+
+## Summary
+
+Enterprise Information Integration (EII) is described as a technology that augments traditional data warehouse capabilities, addressing the limitation that data warehouses primarily analyze older information rather than current or future business states ([[study-enterprise-integration-perspective-2-cb6165|OBS-012]]). The approach typically lacks inherent persistence technology, leading to a common architectural pattern where EII is combined with an Operational Data Store (ODS) to improve performance and data-store size management ([[study-aberdeen-eii-2003-ea3f1a|OBS-035]]). This combination enables a flexible architecture often referred to as "have it your way" ([[study-aberdeen-eii-2003-ea3f1a|OBS-035]]).
+
+The technology gained significant visibility in the early 2000s, with dramatic growth noted in 2003, particularly driven by IBM's announcement of its Information Integrator products ([[study-aberdeen-eii-2003-ea3f1a|OBS-032]]). During this period, implementation costs were substantial, with organizations spending $1.25 to $1.50 on professional services for every $1 spent on EII software licenses ([[study-aberdeen-eii-2003-ea3f1a|OBS-015]]). This high service ratio underscores the complexity of deploying the technology during its early adoption phase.
+
+The strategic importance of EII was linked to the competitive pressures of the early e-commerce era, where even a slight disadvantage in web site performance could cause 10-20% of the installed base to discontinue use ([[study-aberdeen-eii-2003-ea3f1a|OBS-014]]). This context highlights the urgency for organizations to integrate information effectively to maintain customer retention and operational efficiency.
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations
@@ -41,6 +58,6 @@ prescience_obs_count: 28
 - Partial deployment of intranet/extranet/internet applications without EII increases difficulties of implementing EII and increases costs of failing to implement EII `[ps=3]` — [[study-aberdeen-eii-2003-ea3f1a]]
 - EII enables three high-priority e-business initiatives: CRM, e-business integration across supply chain, and web-based employee productivity applications `[ps=3]` — [[study-aberdeen-eii-2003-ea3f1a]]
 - EII can serve as focal point for gathering unprecedented amount of metadata about enterprise proprietary information; potential for cross-data-source administration `[ps=3]` — [[study-aberdeen-eii-2003-ea3f1a]]
+- EII is technology that promises to augment traditional data warehouse technology; data warehouses look at older information not where business is or will be `[ps=3]` — [[study-enterprise-integration-perspective-2-cb6165]]
 - Most M&A activity over next 2 years will center on larger infrastructure solution providers acquiring newcomer EII suppliers `[ps=2]` — [[study-aberdeen-eii-2003-ea3f1a]]
 - IBM and BEA quickest to respond to EII opportunity; Oracle and Microsoft have not shown full appreciation of EII potential `[ps=2]` — [[study-aberdeen-eii-2003-ea3f1a]]
-- Progress Corp: ObjectStore XML database (mid-tier ODS), PeerDirect InnerEdge/OuterEdge replication (ETL/migration), SonicMQ XML messaging, OpenEdge embedded infrastructure — combination covers multiple EII-related categories `[ps=2]` — [[study-aberdeen-eii-2003-ea3f1a]]

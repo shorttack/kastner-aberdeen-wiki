@@ -9,11 +9,11 @@ entity_id: "bill-malik"
 entity_type: "person"
 sector: "technology-research"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1974-present"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

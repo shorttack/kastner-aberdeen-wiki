@@ -11,9 +11,9 @@ vendor: "industry"
 era: "1980s-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "legacy-supplanted"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

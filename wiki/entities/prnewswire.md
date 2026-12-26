@@ -11,7 +11,7 @@ sector: "press-release-distribution"
 status: "acquired"
 successor: "Cision (2015)"
 years_active: "1954-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

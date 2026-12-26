@@ -11,13 +11,15 @@ vendor: "Microsoft"
 era: "1997-2003"
 lifecycle_at_study: "mature"
 lifecycle_current: "retired"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
 ---
 
 # Microsoft Office 97
+
+> [merged from microsoft-office-97] Baseline for Y2K contingency planning
 
 
 ## Top observations

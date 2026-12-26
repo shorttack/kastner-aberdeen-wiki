@@ -11,10 +11,10 @@ vendor: "Business Objects"
 era: ""
 lifecycle_at_study: "active"
 lifecycle_current: "BusinessObjects survived acquisition by SAP; continues as SAP BusinessObjects BI platform."
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 2
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Business Objects BusinessObjects
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- 7 identified weaknesses `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]

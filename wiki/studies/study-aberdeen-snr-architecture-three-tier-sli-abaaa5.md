@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 3.0
-prescience_mean: 1.2
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -34,8 +34,8 @@ _Published 1992, author **Aberdeen Group / Peter S. Kastner (presenter)**, type 
 
 ## Top observations
 
-- Enterprise server + decision support; Analytical system; Replicated/departmental systems; PCs, Workstations, Macs, Terminals `[ps=3]`
-- Much hype -- minimal application implementation; at least 6 common definitions `[ps=3]`
-- Systems Software; Application Development; Acquisition; Enterprise Topology `[ps=0]`
-- Product Look-up, Pricing Information, Order Entry, Master Database, Current Inventory `[ps=0]`
-- State-of-the-art downsizing pattern characterizes 1992 enterprise transition `[ps=0]`
+- [OBS-002] Enterprise server + decision support; Analytical system; Replicated/departmental systems; PCs, Workstations, Macs, Terminals `[ps=3]`
+- [OBS-003] Much hype -- minimal application implementation; at least 6 common definitions `[ps=3]`
+- [OBS-001] Systems Software; Application Development; Acquisition; Enterprise Topology `[ps=0]`
+- [OBS-004] Product Look-up, Pricing Information, Order Entry, Master Database, Current Inventory `[ps=0]`
+- [OBS-005] State-of-the-art downsizing pattern characterizes 1992 enterprise transition `[ps=0]`

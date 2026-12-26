@@ -11,7 +11,7 @@ sector: "Consulting/SI"
 status: "transformed"
 successor: "Big 4 / merged"
 years_active: "1989-1998"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

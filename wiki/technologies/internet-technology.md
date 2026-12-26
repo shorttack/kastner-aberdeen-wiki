@@ -11,15 +11,17 @@ vendor: "Multiple"
 era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Internet/Web Technology
 
 > Aberdeen Internet Barometer tracked adoption across verticals; in 1998 adoption was accelerating but uneven
+>
+> [merged from internet-web-technology] HTTP/browser as procurement UI; enabling browser-based purchase requisition workflow vs. legacy EDI
 
 
 ## Top observations

@@ -16,11 +16,11 @@ source_file: "RB-soa-web-apps-11.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.2
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -38,10 +38,21 @@ prescience_obs_count: 5
 _Published 2007, author **Perry Donham**, type **research-brief**._
 
 
+## Summary
+
+The 2007 Aberdeen Group research brief by Perry Donham examines the specific testing and quality assurance challenges associated with Service-Oriented Architecture (SOA) and web-services applications [OBS-005]. The study draws upon prior Aberdeen research, including reports on ESB/Middleware from July 2006, SOA Middleware from June 2007, and Modernizing Legacy from 2007 [Abstract].
+
+A key finding is that traditional unit and functional tests are no longer sufficient for these applications, making integration testing critical [OBS-002]. Consequently, orchestration testing has emerged as a vital component of the overall SOA testing strategy [OBS-003]. The brief identifies that performance and versioning testing add further complexity to the mix, creating conditions for significant change within QA departments [OBS-004].
+
+Testing and quality assurance remain a primary concern for organizations, with 43% of respondents citing it as a top-of-list concern in the July 2006 ESB/Middleware Benchmark [OBS-001]. This concern persisted into 2007, as 48% of participants in the June 2007 SOA Middleware study indicated they planned to implement new testing strategies [OBS-001].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Unit and functional testing no longer enough; integration testing becomes critical for SOA applications `[ps=5]`
-- Testing/QA consistently top-of-list concern: 43% in ESB/Middleware Benchmark July 2006; 48% planned new testing strategies in SOA Middleware study June 2007 `[ps=4]`
-- Performance and versioning testing add to the mix, creating ingredients for significant QA-department change `[ps=4]`
-- Orchestration testing emerges as a critical new piece of overall SOA testing strategy `[ps=3]`
-- Perry Donham, Director, Enterprise Applications Research, perry.donham@aberdeen.com `[ps=0]`
+- [OBS-002] Unit and functional testing no longer enough; integration testing becomes critical for SOA applications `[ps=5]`
+- [OBS-001] Testing/QA consistently top-of-list concern: 43% in ESB/Middleware Benchmark July 2006; 48% planned new testing strategies in SOA Middleware study June 2007 `[ps=4]`
+- [OBS-004] Performance and versioning testing add to the mix, creating ingredients for significant QA-department change `[ps=4]`
+- [OBS-003] Orchestration testing emerges as a critical new piece of overall SOA testing strategy `[ps=3]`
+- [OBS-005] Perry Donham, Director, Enterprise Applications Research, perry.donham@aberdeen.com `[ps=0]`

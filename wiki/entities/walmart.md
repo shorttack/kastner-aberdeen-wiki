@@ -11,20 +11,28 @@ sector: "PC-retail"
 status: "unknown"
 successor: "Walmart, Inc."
 years_active: "1962-present"
-occurrence_count: 6
+occurrence_count: 10
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
 # Wal-Mart Stores, Inc.
 
-> Boomerang?**_   If there were a killer-app that eBay, Dell, Wal-Mart or FedEx would want to brag about, it’s probably their data
+> Boomerang?**_ If there were a killer-app that eBay, Dell, Wal-Mart or FedEx would want to brag about, it’s probably their data
 
 
 ## Summary
 
+Walmart established sustained dominance as the world's largest retailer through IT-driven efficiency and an integrated supply chain ([[study-1998-information-technology-in-the-retail-sector-the-in-33dc54|OBS-018]]). The company operated massive data infrastructure, running terabyte-class RDBMS workloads by 1994, with terabyte-scale systems becoming common ([[study-informix-competitive-update-kastner-rdbms-jungle-25604a|OBS-025]]). By 2002, Walmart operated the world's largest Teradata system, serving as a benchmark for competitors like Safeway and Kroger regarding data warehouse ambitions ([[study-safeway-damages-report-draft-b502f4|OBS-027]]).
 
+The organization enforced strict technology compliance standards on its supply chain, particularly regarding the Year 2000 problem. In 1996, Walmart stated it would not allow vendors near its stores without proof of Y2K readiness for integrated inventory and provisioning systems ([[study-aberdeen-1996-enterprise-executives-year-2000-solution|OBS-003]]). By 1999, major retailers including Walmart had enforced these Y2K compliance requirements on suppliers, establishing supply chain compliance as an industry standard ([[study-aberdeen-1996-enterprise-executives-year-2000-solution|OBS-014]]).
+
+In its international expansion, Walmart utilized a model of quasi-independent, locally staffed corporations ([[study-retail~1-d5de79|OBS-015]]). Within its retail operations, the company focused on competitive pricing for consumer electronics, such as offering HP desktops with 17-inch flat panel monitors for under $1,200 in 2003 ([[study-dct-weekly-2003-08-03-mx|OBS-004]]). Specific deals, like an HP Pavilion 553w-b with a 15-inch monitor for $998, were noted as good value in the $1,000 price category, though comparable to previous offers from Dell ([[study-dct-weekly-2003-01-19-mx|OBS-010]])([[study-dct-weekly-2003-01-19|OBS-010]]).
+
+Walmart's product assortment included a competitive array of HP printers compared to Best Buy, but its monitor selection was described as poor, particularly for flat panels, with only one unknown brand available ([[study-dct-weekly-2003-08-03-mx|OBS-005]]). The retail service model lacked strong sales floor support, with no visible salespeople outside of registers, making the stores suitable primarily for informed buyers ([[study-dct-weekly-2003-08-03-mx|OBS-006]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

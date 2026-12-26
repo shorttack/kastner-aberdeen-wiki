@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "jim-sherlock-staples"
 entity_type: "person"
 sector: "retail-management"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s-approx"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

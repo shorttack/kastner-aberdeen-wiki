@@ -10,10 +10,10 @@ entity_type: "company"
 sector: "Healthcare information technology"
 status: "acquired"
 successor: "Allscripts Healthcare Solutions (merged 2010, $1.3B all-stock deal)"
-years_active: "unknown [REVIEW]"
+years_active: "Deferred Review"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 0.29
+prescience_mean: null
 prescience_obs_count: 21
 ---
 

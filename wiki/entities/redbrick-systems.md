@@ -11,7 +11,7 @@ sector: "Data Warehouse RDBMS"
 status: "acquired"
 successor: "unknown"
 years_active: "1992-1999"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

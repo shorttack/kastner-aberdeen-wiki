@@ -11,7 +11,7 @@ sector: "computer-hardware"
 status: "acquired"
 successor: "Unisys (1986)"
 years_active: "1933-1986"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

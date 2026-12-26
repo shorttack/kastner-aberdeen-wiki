@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 35
 ---
 
@@ -40,28 +40,28 @@ _Published 2006, author **Rick Saia, Aberdeen Group**, type **employer-record**.
 
 ## Top observations
 
-- 70 organizations `[ps=0]`
-- 50% `[ps=0]`
-- 27% `[ps=0]`
-- 37% `[ps=0]`
-- 49% `[ps=0]`
-- 39% `[ps=0]`
-- 44% `[ps=0]`
-- 40% `[ps=0]`
-- 48% `[ps=0]`
-- 43% `[ps=0]`
-- 27% `[ps=0]`
-- 29% `[ps=0]`
-- 24% `[ps=0]`
-- 16% `[ps=0]`
-- 17% `[ps=0]`
-- 15% `[ps=0]`
-- 13% `[ps=0]`
-- 42% `[ps=0]`
-- 38% `[ps=0]`
-- 32% `[ps=0]`
-- 35% `[ps=0]`
-- 24% `[ps=0]`
-- 40% `[ps=0]`
-- 36% `[ps=0]`
-- 18% `[ps=0]`
+- [OBS-001] 70 organizations `[ps=0]`
+- [OBS-002] 50% `[ps=0]`
+- [OBS-003] 27% `[ps=0]`
+- [OBS-004] 37% `[ps=0]`
+- [OBS-005] 49% `[ps=0]`
+- [OBS-006] 39% `[ps=0]`
+- [OBS-007] 44% `[ps=0]`
+- [OBS-008] 40% `[ps=0]`
+- [OBS-009] 48% `[ps=0]`
+- [OBS-010] 43% `[ps=0]`
+- [OBS-011] 27% `[ps=0]`
+- [OBS-012] 29% `[ps=0]`
+- [OBS-013] 24% `[ps=0]`
+- [OBS-014] 16% `[ps=0]`
+- [OBS-015] 17% `[ps=0]`
+- [OBS-016] 15% `[ps=0]`
+- [OBS-017] 13% `[ps=0]`
+- [OBS-018] 42% `[ps=0]`
+- [OBS-019] 38% `[ps=0]`
+- [OBS-020] 32% `[ps=0]`
+- [OBS-021] 35% `[ps=0]`
+- [OBS-022] 24% `[ps=0]`
+- [OBS-023] 40% `[ps=0]`
+- [OBS-024] 36% `[ps=0]`
+- [OBS-025] 18% `[ps=0]`

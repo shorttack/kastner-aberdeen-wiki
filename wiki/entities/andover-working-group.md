@@ -13,7 +13,7 @@ successor: "Work absorbed into HL7 V3.0 standard"
 years_active: "1996-2000"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.64
+prescience_mean: 3.29
 prescience_obs_count: 14
 ---
 

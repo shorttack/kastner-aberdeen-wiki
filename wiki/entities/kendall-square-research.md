@@ -9,11 +9,11 @@ entity_id: "kendall-square-research"
 entity_type: "company"
 sector: "computer-systems"
 status: "defunct"
-successor: "[DEFERRED]"
-years_active: "[DEFERRED]"
+successor: "Deferred Review"
+years_active: "Deferred Review"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.43
+prescience_mean: 4.0
 prescience_obs_count: 7
 ---
 
@@ -38,12 +38,23 @@ prescience_obs_count: 7
 _Published 1993, author **Aberdeen Group (no individual presenter named on extracted slides; copyright 1993 Aberdeen Group, Inc.)**, type **consulting-presentation-deck**._
 
 
+## Summary
+
+The 1993 Aberdeen Group study examined the shifting landscape of enterprise IT strategy, characterizing the era by the assertion that up to 50% of capital expenditure was now allocated to IT [OBS-001]. The analysis posited that information had become an integral component of products and services, while computer competence was expected of all employees [Abstract]. Furthermore, the study established that access to online data for real-time decisions had transitioned from a future goal to the current standard [Abstract].
+
+Key findings included a benchmark of 1992 PC purchasing by large brokers, which involved 5,100 CPUs costing $22.8 million and delivering 95,000 MIPS and 250 WMIPs [OBS-002]. The study argued that mainframes failed to provide a competitive differentiator and were not sound long-term investments [OBS-004]. Consequently, it recommended several alternatives, including consolidating data centers, utilizing cheap MIPS from used or non-IBM sources, outsourcing static applications, freezing or lowering MIS budgets, downsizing with replicated systems, and implementing non-MIS divisional installations [OBS-005].
+
+The material identified "three-tier plus" as the state-of-the-art architecture, noting its consistency with earlier presentations from 1991 and 1992 [OBS-007]. It also forecasted that object technology would become a requirement within three to five years [OBS-003]. This strategic shift was framed as a significant business opportunity, supported by a quote from Intel CEO Andy Grove regarding the integration challenges and potential of low-cost computing units [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Simply put, the flip side of the new super-low-cost computing units being delivered by the new computing industry is a huge integration task — but also a tremendous business opportunity. The smart companies are laying the foundation now for doing this kind of integration work. `[ps=5]`
-- Three-tier plus is state-of-the-art (consistent with 1991 Logan + 1992 PSK SNR) `[ps=5]`
-- Up to 50% of capital expenditure is now for IT `[ps=4]`
-- Object technology becomes a requirement 3-5 years out `[ps=4]`
-- If MIS is the competitive advantage of the 1990s, mainframes do not provide a differentiator. New mainframes are not good long-term investment. `[ps=3]`
-- Consolidate data centers; Cheap MIPS - used or non-IBM; Outsource - particularly static applications; Freeze/lower MIS budgets; Downsize with replicated systems; Non-MIS divisional/departmental installations `[ps=3]`
-- 95,000 MIPS / 5,100 CPUs / $22.8M / 250 WMIPs `[ps=0]`
+- [OBS-006] Simply put, the flip side of the new super-low-cost computing units being delivered by the new computing industry is a huge integration task — but also a tremendous business opportunity. The smart companies are laying the foundation now for doing this kind of integration work. `[ps=5]`
+- [OBS-007] Three-tier plus is state-of-the-art (consistent with 1991 Logan + 1992 PSK SNR) `[ps=5]`
+- [OBS-001] Up to 50% of capital expenditure is now for IT `[ps=4]`
+- [OBS-003] Object technology becomes a requirement 3-5 years out `[ps=4]`
+- [OBS-004] If MIS is the competitive advantage of the 1990s, mainframes do not provide a differentiator. New mainframes are not good long-term investment. `[ps=3]`
+- [OBS-005] Consolidate data centers; Cheap MIPS - used or non-IBM; Outsource - particularly static applications; Freeze/lower MIS budgets; Downsize with replicated systems; Non-MIS divisional/departmental installations `[ps=3]`
+- [OBS-002] 95,000 MIPS / 5,100 CPUs / $22.8M / 250 WMIPs `[ps=0]`

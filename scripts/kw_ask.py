@@ -36,7 +36,8 @@ EMB_PARQUET = ROOT / "data" / "embeddings.parquet"
 WIKI_ROOT = ROOT / "wiki"
 
 DEFAULT_EMBED_MODEL = "bge-m3"
-DEFAULT_LLM = "qwen3.5:27b-mlx"
+# Picked in the 2026-12-24 bakeoff; keep in step with local_models_v1.py ("ask") in the archive repo.
+DEFAULT_LLM = "qwen3.6:27b-mlx"
 OLLAMA_HOST = "http://localhost:11434"
 PAGE_CHARS = 4000
 
@@ -70,6 +71,12 @@ def retrieve(
     exclude_types: set[str] | None = None,
     include_types: set[str] | None = None,
 ):
+    if not EMB_PARQUET.exists():
+        sys.exit(f"kw ask: {EMB_PARQUET} is missing. Run phase 5 of the pipeline.")
+    have = {c[0] for c in duckdb.sql(f"DESCRIBE SELECT * FROM '{EMB_PARQUET}'").fetchall()}
+    need = {"page_path", "page_type", "slug", "title", "vector"} - have
+    if need:
+        sys.exit(f"kw ask: embeddings.parquet lacks columns {sorted(need)}. Rebuild it with phase 5 of the pipeline.")
     qv = embed_query(query)
     df = duckdb.sql(
         f"SELECT page_path, page_type, slug, title, vector "

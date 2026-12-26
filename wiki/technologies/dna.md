@@ -11,7 +11,7 @@ vendor: "DEC"
 era: "1975-2000"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-discontinued"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

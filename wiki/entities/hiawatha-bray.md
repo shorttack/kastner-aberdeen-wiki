@@ -9,9 +9,9 @@ entity_id: "hiawatha-bray"
 entity_type: "person"
 sector: "journalism / technology press"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "long-tenured Globe technology reporter"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Hiawatha Bray
 
-> ce of information.   "I learn a lot from the Boston Globe.  Hiawatha Bray is one of the columnists who does a really good job in talk
+> ce of information. "I learn a lot from the Boston Globe. Hiawatha Bray is one of the columnists who does a really good job in talk
 
 
 ## Top observations

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 3.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2006, author **Mark Vigoroso / Aberdeen Group**, type **research-agen
 
 ## Top observations
 
-- The most important evaluation criteria best-in-class companies are using to select service outsourcing partners. `[ps=3]`
-- This study analyzes Service Network Optimization: Driving Service Chain Excellence with Effective Channel Relationships using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] The most important evaluation criteria best-in-class companies are using to select service outsourcing partners. `[ps=3]`
+- [OBS-002] This study analyzes Service Network Optimization: Driving Service Chain Excellence with Effective Channel Relationships using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

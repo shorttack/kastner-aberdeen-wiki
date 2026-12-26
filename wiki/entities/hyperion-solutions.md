@@ -11,7 +11,7 @@ sector: "Business Intelligence"
 status: "dissolved"
 successor: "acquired by Oracle 2007"
 years_active: "1976-2007"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

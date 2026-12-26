@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.1
+prescience_mean: 3.88
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,28 @@ prescience_obs_count: 10
 _Published 2003, author **Gregg Keizer, Techweb News / InformationWeek**, type **news-article**._
 
 
+## Summary
+
+The study examined Aberdeen Group’s 2003 technology trends forecast, primarily sourced from chief research officer Peter Kastner [OBS-003]. It focused on global IT spending outlooks, the shift in corporate views on technology operations, and specific market segments such as Linux and outsourcing [OBS-001]. The analysis also addressed the psychological factors influencing spending rates and the economic implications of offshore outsourcing [OBS-004].
+
+Key findings indicated that global IT spending was forecast to rise by 4% in 2003, an increase from less than 1% in 2002, with growth expected to be back-end-loaded toward the year's close [OBS-003]. Kastner asserted that psychology, rather than technology, would determine the growth rate for IT spending that year [OBS-004]. Additionally, the study noted that IT organizations increasingly concluded that technology operations were not their core competency [OBS-001].
+
+In specific market segments, Linux server growth was projected to reach 40% in 2003, down from over 50% in 2002 [OBS-005]. Conversely, the Linux desktop was not expected to break out, with the best-case scenario being that it would overtake Apple to capture roughly 3% of the enterprise market [OBS-006]. Outsourcing on-demand was identified as a bright spot, highlighted by IBM’s $2.5 billion deal with Deutsche Bank and a $5 billion deal with J.P. Morgan Chase announced in late 2002 [OBS-007].
+
+Regarding forecasts and their outcomes, the material states that Kastner’s skepticism about the Linux desktop was validated, as its global market share remained at approximately 2-3% through the 2010s and 2020s [OBS-009]. Furthermore, Kastner’s characterization of offshore outsourcing as a potential economic threat to American livelihoods was broadly borne out in narrow IT-services occupations, despite overall growth in US tech employment, as US IT employment data from 2003 to 2015 showed a substantial shift of work to India and the Philippines [OBS-010].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Aberdeen predicts modest gains in IT spending: up 4% in 2003, from less than 1% in 2002. That's inflation, plus or minus, back-end-loaded toward the close of the year. `[ps=5]`
-- More and more IT organizations are telling us that their executives have concluded that technology operations are not their core competency. `[ps=4]`
-- Growth in the Linux server sector will be 40 percent during 2003 — not as dramatic as the 50-percent-plus boost in 2002, but still substantial. `[ps=4]`
-- Don't expect 2003 to be the year of Linux on the enterprise desktop. The best that supporters can hope for is that the open-source operating system will overtake Apple Computer at roughly 3% of the market during 2003. `[ps=4]`
-- Through the 2010s and 2020s, Linux desktop market share remained ~2-3% globally (StatCounter) despite Ubuntu, ChromeOS-as-Linux-derivative, and post-Windows-8 user frustration — fully validating Kastner's 2003 skepticism. `[ps=4]`
-- US IT employment data 2003-2015 show substantial shift of application development and back-office IT work to India/Philippines; Kastner's 'economic threat' framing was broadly borne out in narrow IT-services occupations though overall US tech employment grew. `[ps=4]`
-- That's a horse of a completely different color, and a potential economic threat to the livelihood of a lot of Americans. `[ps=3]`
-- Ultimately, psychology and not technology will determine the growth rate for IT spending this year. `[ps=3]`
-- IBM announced a $2.5 billion outsourcing deal with Deutsche Bank in late 2002. `[ps=0]`
-- IBM announced a $5 billion outsourcing deal with J.P. Morgan Chase & Co. in late 2002. `[ps=0]`
+- [OBS-003] Aberdeen predicts modest gains in IT spending: up 4% in 2003, from less than 1% in 2002. That's inflation, plus or minus, back-end-loaded toward the close of the year. `[ps=5]`
+- [OBS-001] More and more IT organizations are telling us that their executives have concluded that technology operations are not their core competency. `[ps=4]`
+- [OBS-005] Growth in the Linux server sector will be 40 percent during 2003 — not as dramatic as the 50-percent-plus boost in 2002, but still substantial. `[ps=4]`
+- [OBS-006] Don't expect 2003 to be the year of Linux on the enterprise desktop. The best that supporters can hope for is that the open-source operating system will overtake Apple Computer at roughly 3% of the market during 2003. `[ps=4]`
+- [OBS-009] Through the 2010s and 2020s, Linux desktop market share remained ~2-3% globally (StatCounter) despite Ubuntu, ChromeOS-as-Linux-derivative, and post-Windows-8 user frustration — fully validating Kastner's 2003 skepticism. `[ps=4]`
+- [OBS-010] US IT employment data 2003-2015 show substantial shift of application development and back-office IT work to India/Philippines; Kastner's 'economic threat' framing was broadly borne out in narrow IT-services occupations though overall US tech employment grew. `[ps=4]`
+- [OBS-002] That's a horse of a completely different color, and a potential economic threat to the livelihood of a lot of Americans. `[ps=3]`
+- [OBS-004] Ultimately, psychology and not technology will determine the growth rate for IT spending this year. `[ps=3]`
+- [OBS-007] IBM announced a $2.5 billion outsourcing deal with Deutsche Bank in late 2002. `[ps=0]`
+- [OBS-008] IBM announced a $5 billion outsourcing deal with J.P. Morgan Chase & Co. in late 2002. `[ps=0]`

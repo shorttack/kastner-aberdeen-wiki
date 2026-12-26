@@ -3,28 +3,23 @@ title: "Time Warner Cable"
 slug: "time-warner-cable"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "time-warner-cable"
 entity_type: "company"
 sector: "cable-mso"
 status: "acquired"
 successor: "Charter Communications (Spectrum) 2016"
-years_active: "[DEFERRED]"
+years_active: "Deferred Review"
 occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 0.75
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # Time Warner Cable
 
 > .........................................................72 Time Warner Cable — Improving Customer Service Levels With Automated Workforc
-
-
-## Summary
-
-
 
 
 ## Top observations

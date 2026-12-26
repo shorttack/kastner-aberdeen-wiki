@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "Sun Microsystems (2003)"
 years_active: "2000-2003"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -38,17 +38,30 @@ prescience_obs_count: 12
 _Published 1997, author **David Hill (Aberdeen Group)**, type **Technology Viewpoint (Abstract Only)**._
 
 
+## Summary
+
+The 1997 Aberdeen Group study by David Hill examined the inadequacy of traditional server-centric storage architectures for Global 2000 enterprises [OBS-001]. The research highlighted that most of these enterprises were still utilizing decades-old storage architectures at the time [OBS-010]. The study argued that the emergence of high-data-volume applications would trigger failures in these legacy systems [OBS-011].
+
+Key findings indicated that server-dependent storage management resulted in extreme labor-intensive difficulties [OBS-004]. The study advocated for treating enterprise storage as a network independent from servers to achieve greater throughput, flexibility, and manageability [OBS-006]. These three attributes—throughput, flexibility, and manageability—were identified as key requirements for any new network storage architecture [OBS-007][OBS-008][OBS-009].
+
+The material presents forecasts that traditional storage architectures would soon become inadequate [OBS-001] and that enterprises failing to adopt network storage would overpay for storage solutions [OBS-003]. Regarding how these forecasts turned out, the study notes that traditional Direct-Attached Storage (DAS) architectures were largely displaced by Network Attached Storage (NAS) and Storage Area Networks (SAN) in Global 2000 enterprises by 2005 [OBS-002].
+
+Furthermore, the material states that NAS and SAN became the dominant forms of enterprise storage [OBS-005]. This server-independent model was later extended to internet scale with the launch of AWS S3 in 2006, which validated the original argument for server-independent storage [OBS-012].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Server-dependent storage leads to extreme labor-intensive management difficulties `[ps=5]`
-- NAS and SAN became dominant enterprise storage; cloud storage extended the model to internet scale `[ps=5]`
-- Manageability as key requirement for network storage architecture `[ps=5]`
-- AWS S3 launched 2006 extending network storage to cloud scale; validates server-independent storage model `[ps=5]`
-- Traditional storage architectures will soon become inadequate for Global 2000 enterprises `[ps=4]`
-- Enterprises that fail to adopt network storage will overpay for storage `[ps=4]`
-- New network storage facilities should have greater server independence than previous generations `[ps=4]`
-- Throughput as key requirement for network storage architecture `[ps=4]`
-- Flexibility as key requirement for network storage architecture `[ps=4]`
-- Most Global 2000 enterprises using decades-old storage architectures as of 1997 `[ps=4]`
-- New high-data-volume applications will trigger storage architecture failures `[ps=4]`
-- Traditional DAS architectures were largely displaced by NAS/SAN in Global 2000 enterprises by 2005 `[ps=3]`
+- [OBS-004] Server-dependent storage leads to extreme labor-intensive management difficulties `[ps=5]`
+- [OBS-005] NAS and SAN became dominant enterprise storage; cloud storage extended the model to internet scale `[ps=5]`
+- [OBS-009] Manageability as key requirement for network storage architecture `[ps=5]`
+- [OBS-012] AWS S3 launched 2006 extending network storage to cloud scale; validates server-independent storage model `[ps=5]`
+- [OBS-001] Traditional storage architectures will soon become inadequate for Global 2000 enterprises `[ps=4]`
+- [OBS-003] Enterprises that fail to adopt network storage will overpay for storage `[ps=4]`
+- [OBS-006] New network storage facilities should have greater server independence than previous generations `[ps=4]`
+- [OBS-007] Throughput as key requirement for network storage architecture `[ps=4]`
+- [OBS-008] Flexibility as key requirement for network storage architecture `[ps=4]`
+- [OBS-010] Most Global 2000 enterprises using decades-old storage architectures as of 1997 `[ps=4]`
+- [OBS-011] New high-data-volume applications will trigger storage architecture failures `[ps=4]`
+- [OBS-002] Traditional DAS architectures were largely displaced by NAS/SAN in Global 2000 enterprises by 2005 `[ps=3]`

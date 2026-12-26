@@ -11,15 +11,17 @@ vendor: "IBM"
 era: "1987-2006"
 lifecycle_at_study: "declining"
 lifecycle_current: "discontinued"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 4.22
-prescience_obs_count: 9
+prescience_mean: 4.7
+prescience_obs_count: 11
 ---
 
 # IBM OS/2 Warp
 
 > IBM ended OS/2 general support 2006; Kastner predicted abandonment correctly in 1995
+>
+> [merged from os2-warp] Mentioned as legacy NOS still in use at Fortune 1000 firms; discontinued 2001
 
 
 ## Top observations
@@ -31,5 +33,7 @@ prescience_obs_count: 9
 - OS/2 will continue in loyal IBM accounts for client-server through mid-decade `[ps=5]` — [[study-2026-kastner-ibm-longitudinal]]
 - IBM ended all OS/2 support December 2006 `[ps=5]` — [[study-2026-kastner-ibm-longitudinal]]
 - OS/2 Warp missed the window; can never recover `[ps=5]` — [[study-2026-kastner-ibm-longitudinal]]
+- IBM OS/2 Warp missed the window. Can never recover. `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
+- Not confirmed — OS/2 Warp never recovered; IBM discontinued OS/2 in 2001 `[ps=4]` — [[study-software-market-safegu~1-ea7453]]
 - OS/2 Warp never recovered market position; IBM ended mainstream support 2001 `[ps=3]` — [[study-2026-kastner-ibm-longitudinal]]
 - 44 matching observations `[ps=0]` — [[study-2026-kastner-ibm-longitudinal]]

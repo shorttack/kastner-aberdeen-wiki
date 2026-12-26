@@ -11,9 +11,9 @@ sector: "customer-interaction-software"
 status: "dissolved"
 successor: "Kana Communications (acquired Feb 2000 for $4.2B)"
 years_active: "1996-2000"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.0
+prescience_mean: 3.0
 prescience_obs_count: 9
 ---
 

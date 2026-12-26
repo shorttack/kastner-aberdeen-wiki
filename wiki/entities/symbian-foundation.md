@@ -11,7 +11,7 @@ sector: "mobile-OS"
 status: "dissolved"
 successor: "Nokia (2008)"
 years_active: "1998-2010"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -9,7 +9,7 @@ entity_id: "bapern"
 entity_type: "institution"
 sector: "public-safety-radio"
 status: "operating"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1974-present"
 occurrence_count: 1
 prescience_max: null

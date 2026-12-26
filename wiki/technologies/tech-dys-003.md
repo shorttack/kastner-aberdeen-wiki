@@ -13,7 +13,7 @@ lifecycle_at_study: "Established"
 lifecycle_current: "Mature/Foundation"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

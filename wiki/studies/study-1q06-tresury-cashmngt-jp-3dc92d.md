@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 3.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2006, author **Jeff Pikulik / Aberdeen Group**, type **benchmark**._
 
 ## Top observations
 
-- First in the series is a primary benchmark study to determine the current and recommended steps to improve future performance of firms at three levels of maturity: best-in-class, average and lagging. `[ps=3]`
-- This study analyzes Setting PACE in Treasury and Cash Management: Benchmark Study using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] First in the series is a primary benchmark study to determine the current and recommended steps to improve future performance of firms at three levels of maturity: best-in-class, average and lagging. `[ps=3]`
+- [OBS-002] This study analyzes Setting PACE in Treasury and Cash Management: Benchmark Study using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

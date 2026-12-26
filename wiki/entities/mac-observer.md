@@ -11,7 +11,7 @@ sector: "tech-press"
 status: "active"
 successor: ""
 years_active: "1999-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # The Mac Observer
 
 > Apple-focused online publication
+>
+> [merged from the-mac-observer] Publication
 
 
 ## Top observations

@@ -11,9 +11,9 @@ vendor: "multiple"
 era: "1968-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.6
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 1.64
+prescience_mean: 3.8
 prescience_obs_count: 11
 ---
 
@@ -32,16 +32,27 @@ prescience_obs_count: 11
 _Published 2002, author **Jim Hurley, Eric Hemmendinger**, type **market-study**._
 
 
+## Summary
+
+The Aberdeen Group study analyzed CERT security advisories issued during the first ten months of 2002, specifically from January through October [OBS-001]. The research utilized the count of these advisories as a proxy for vulnerability levels [OBS-010]. The analysis revealed that open source and Linux software accounted for more than half of all advisories during this period [OBS-002]. This prevalence made Linux a significant contributor to the majority of CERT advisories [OBS-005].
+
+The findings indicated that open source and Linux had become a major source of elevated security vulnerabilities [OBS-003]. Consequently, the study identified a shift in security vulnerability leadership from Microsoft to open source and Linux suppliers [OBS-006]. This change meant that Microsoft Windows was no longer designated as the primary security poster child [OBS-004]. The study argued that the title of the leading source of security glitches had reversed from Microsoft to open source and Linux suppliers [OBS-004].
+
+The study forecasted that open source would remain a major security concern for IT buyers [OBS-007]. Regarding the methodology, the use of CERT advisory counts was widely criticized, with active disclosure increasingly viewed as a sign of health rather than weakness [OBS-009]. In terms of later outcomes, Linux became the dominant server operating system and maintained a strong enterprise security reputation [OBS-008]. Additionally, coverage by The Register noted that 16 of the total advisories in 2002 were related to open source [OBS-011].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Linux became dominant server OS with strong enterprise security reputation `[ps=5]`
-- CERT advisory count methodology widely criticized; active disclosure seen as sign of health not weakness `[ps=5]`
-- open source will remain major security concern for IT buyers `[ps=4]`
-- major source of elevated security vulnerabilities `[ps=3]`
-- CERT/CC security advisory count as vulnerability proxy `[ps=2]`
-- January through October 2002 `[ps=0]`
-- more than half (>50%) `[ps=0]`
-- no longer the primary security poster child `[ps=0]`
-- from Microsoft to open source/Linux `[ps=0]`
-- 16 of total advisories (per The Register coverage) `[ps=0]`
-- contributor to majority of CERT advisories `[ps=-1]`
+- [OBS-008] Linux became dominant server OS with strong enterprise security reputation `[ps=5]`
+- [OBS-009] CERT advisory count methodology widely criticized; active disclosure seen as sign of health not weakness `[ps=5]`
+- [OBS-007] open source will remain major security concern for IT buyers `[ps=4]`
+- [OBS-003] major source of elevated security vulnerabilities `[ps=3]`
+- [OBS-010] CERT/CC security advisory count as vulnerability proxy `[ps=2]`
+- [OBS-001] January through October 2002 `[ps=0]`
+- [OBS-002] more than half (>50%) `[ps=0]`
+- [OBS-004] no longer the primary security poster child `[ps=0]`
+- [OBS-006] from Microsoft to open source/Linux `[ps=0]`
+- [OBS-011] 16 of total advisories (per The Register coverage) `[ps=0]`
+- [OBS-005] contributor to majority of CERT advisories `[ps=-1]`

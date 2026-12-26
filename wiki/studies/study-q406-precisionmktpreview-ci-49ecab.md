@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: -0.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2006, author **Leslie Ament / Aberdeen Group**, type **research-agend
 
 ## Top observations
 
-- How do enterprises benchmarked as “Best-in-Class” differ in their strategy, execution and results? `[ps=0]`
-- This study analyzes Real-Time Customer Interactions Through Precision Marketing using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] How do enterprises benchmarked as “Best-in-Class” differ in their strategy, execution and results? `[ps=0]`
+- [OBS-002] This study analyzes Real-Time Customer Interactions Through Precision Marketing using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

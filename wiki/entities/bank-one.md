@@ -13,7 +13,7 @@ successor: "JPMorgan Chase (2004)"
 years_active: "1868-2004"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

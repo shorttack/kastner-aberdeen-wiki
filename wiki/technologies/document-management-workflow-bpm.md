@@ -11,7 +11,7 @@ vendor: "Multiple"
 era: ""
 lifecycle_at_study: "evolved"
 lifecycle_current: "Document management and workflow concepts evolved into Business Process Management (BPM), ECM, and low-code automation platforms."
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

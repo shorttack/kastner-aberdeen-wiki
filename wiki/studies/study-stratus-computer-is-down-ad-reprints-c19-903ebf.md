@@ -16,11 +16,11 @@ source_file: "Computer-is-down-adds-Stratus-7.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.3
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,30 @@ prescience_obs_count: 10
 _Published 1985, author **Stratus Computer marketing (Kastner-era; Kastner named in copy as direct contact)**, type **advertising-collateral**._
 
 
+## Summary
+
+The provided material examines a compilation of Stratus Computer magazine advertisements from the "Continuous Processing" campaign, circa 1984-1985 [OBS-010]. These ads targeted brokers, bankers, manufacturers, and businessmen, positioning Stratus hardware against competitors by emphasizing fault tolerance and cost efficiency [OBS-006]. The campaign identified Peter Kastner as the direct marketing contact, confirming his authorial role during his employment at Stratus [OBS-008].
+
+A central theme of the study was the critique of the industry standard for reliability, which was cited as 98.5% [OBS-006]. The advertisements argued that this standard statistically implied a computer failure once every two weeks, a frequency described as "unthinkable for modern manufacturing" [OBS-006]. In contrast, Stratus claimed its systems were "designed not to fail," explicitly rejecting the notion of failure occurring once every two, 200, or 2,000 weeks [OBS-007]. This reliability was attributed to hardware-based fault tolerance derived from chip-level redundancy, which the company stated added only a fraction to their costs and nothing to the customer's purchase price [OBS-009].
+
+The study details a comparative analysis of the Stratus XA400 against the IBM 4381, HP 3000 series 68, and DEC VAX-11/782, using relative performance indices and list prices for comparably configured systems [OBS-001]. The Stratus XA400 was listed at $446,350 with a relative performance of 125, resulting in a cost of $3,571 per transaction-per-second (TPS) [OBS-001]. This metric was presented as the best among the four vendors, costing less than half of the IBM 4381, which had the highest $/TPS at $7,079 [OBS-002].
+
+The comparison further highlighted that the HP 3000 series 68, priced at $437,754 with a relative performance of 64, had a $/TPS of $6,840 [OBS-003]. The DEC VAX-11/782, with a relative performance of 109 and a list price of $656,889, recorded a $/TPS of $5,999 [OBS-004]. These figures were sourced from a Computerworld article dated August 20, 1984, which provided the relative price/performance index used in the advertisements [OBS-010].
+
+The material notes that Stratus's hardware fault-tolerant architecture, introduced in the early 1980s, continued to ship into the modern era through the ftServer line and ztC Edge [OBS-010]. This continuity is described as one of the longest-lived commercial fault-tolerant designs [OBS-010].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Stratus's hardware fault-tolerant architecture shipped continuously from early 1980s into modern ftServer line and ztC Edge — among the longest-lived commercial fault-tolerant designs `[ps=5]`
-- 98.5% reliability standard means computer goes down once every two weeks on statistical average — 'unthinkable for modern manufacturing' `[ps=4]`
-- 'Designed not to fail; not once every two weeks, or once every 200 weeks, or once every 2,000 weeks' `[ps=3]`
-- Stratus claim: hardware-based fault tolerance from chip-level redundancy adds 'a mere fraction to our cost, and absolutely nothing to your purchase price' `[ps=1]`
-- $446,350 — comparably configured (memory, disk, comm lines) plus fault tolerance INCLUDED `[ps=0]`
-- $707,897 — same comparable config; $/TPS $7,079 (highest in comparison) `[ps=0]`
-- $437,754 — same comparable config; $/TPS $6,840 `[ps=0]`
-- $656,889 — same comparable config; $/TPS $5,999 `[ps=0]`
-- $3,571 per transaction-per-second — best in 4-vendor comparison; less than half of IBM/HP `[ps=0]`
-- Ad copy reads: 'For information contact your local Stratus sales office, or call Peter Kastner in Massachusetts at (617) 460-2192 or toll-free at 1-800-752-4826' `[ps=0]`
+- [OBS-010] Stratus's hardware fault-tolerant architecture shipped continuously from early 1980s into modern ftServer line and ztC Edge — among the longest-lived commercial fault-tolerant designs `[ps=5]`
+- [OBS-006] 98.5% reliability standard means computer goes down once every two weeks on statistical average — 'unthinkable for modern manufacturing' `[ps=4]`
+- [OBS-007] 'Designed not to fail; not once every two weeks, or once every 200 weeks, or once every 2,000 weeks' `[ps=3]`
+- [OBS-009] Stratus claim: hardware-based fault tolerance from chip-level redundancy adds 'a mere fraction to our cost, and absolutely nothing to your purchase price' `[ps=1]`
+- [OBS-001] $446,350 — comparably configured (memory, disk, comm lines) plus fault tolerance INCLUDED `[ps=0]`
+- [OBS-002] $707,897 — same comparable config; $/TPS $7,079 (highest in comparison) `[ps=0]`
+- [OBS-003] $437,754 — same comparable config; $/TPS $6,840 `[ps=0]`
+- [OBS-004] $656,889 — same comparable config; $/TPS $5,999 `[ps=0]`
+- [OBS-005] $3,571 per transaction-per-second — best in 4-vendor comparison; less than half of IBM/HP `[ps=0]`
+- [OBS-008] Ad copy reads: 'For information contact your local Stratus sales office, or call Peter Kastner in Massachusetts at (617) 460-2192 or toll-free at 1-800-752-4826' `[ps=0]`

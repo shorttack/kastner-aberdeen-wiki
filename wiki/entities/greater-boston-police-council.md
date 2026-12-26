@@ -9,7 +9,7 @@ entity_id: "greater-boston-police-council"
 entity_type: "agency"
 sector: "public-safety-coordination"
 status: "operating"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1971-present"
 occurrence_count: 1
 prescience_max: null

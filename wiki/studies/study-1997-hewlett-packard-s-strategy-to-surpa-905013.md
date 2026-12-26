@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 1.57
+prescience_mean: 4.0
 prescience_obs_count: 23
 ---
 
@@ -38,28 +38,39 @@ prescience_obs_count: 23
 _Published 1997, author **Aberdeen Group**, type **white-paper**._
 
 
+## Summary
+
+The Aberdeen Group study examined Hewlett-Packard’s Simplified Enterprise Computing (SEC) strategy, which was built on three pillars: total cost of ownership reduction, joint solutions with Microsoft, and heterogeneous interoperability [OBS-009]. The analysis focused on HP’s potential to surpass Compaq as the leader in the Enterprise Windows NT marketplace, evaluating factors such as HP’s enterprise experience, service infrastructure, and its partnership with Microsoft against Compaq’s weaknesses at the enterprise level [OBS-011]. At the time of the study in 1997, HP reported $38 billion in revenue compared to Compaq’s $20 billion, although Compaq held more than double HP’s market share in the NT segment [OBS-001] [OBS-002] [OBS-003].
+
+The study forecasted that HP had a legitimate chance to become the NT market leader over Compaq by late 1998 [OBS-011]. It further predicted that it would take Compaq at least five years to match HP’s enterprise infrastructure capabilities [OBS-012]. Regarding future technology, the material stated that HP would gain a time-to-market advantage through co-development of the Merced processor [OBS-014]. However, the actual ship date for Merced/Itanium was 2001, rather than the expected 1999 or 2000 [OBS-019].
+
+The material notes that HP did not achieve independent NT leadership as predicted; instead, HP acquired Compaq for approximately $25 billion in May 2002 [OBS-017] [OBS-018]. Prior to this merger, Compaq had acquired DEC for $9.6 billion in June 1998 [OBS-016]. Additionally, the study context includes the completion of Compaq’s acquisition of Tandem in 1997, a company that processed 70% of world monetary transactions [OBS-015] [OBS-008]. By 2001, Dell surpassed Compaq in PC market share, adding further pressure to the competitive landscape [OBS-020].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Endorse Exchange; OpenMail as migration bridge `[ps=5]`
-- Compaq acquired DEC for $9.6B (June 1998) `[ps=5]`
-- HP acquired Compaq for ~$25B (completed May 2002) `[ps=5]`
-- HP did not achieve independent NT leadership; merged with Compaq instead `[ps=5]`
-- Dell surpassed Compaq in PC market share by 2001 `[ps=5]`
-- TCO reduction / HP-MS joint solutions / heterogeneous interoperability `[ps=4]`
-- Manageability + Availability + Performance `[ps=3]`
-- competitive alternatives to MS (Notes vs Exchange; DB2 vs SQL Server; Java vs ActiveX) `[ps=3]`
-- HP will have time-to-market advantage via Merced co-development `[ps=1]`
-- $38 billion `[ps=0]`
-- $20 billion `[ps=0]`
-- more than double HP marketshare `[ps=0]`
-- 9198 tpm at $50/tpm `[ps=0]`
-- $200M/year `[ps=0]`
-- 23500+ `[ps=0]`
-- 38000+ distributors/VARs `[ps=0]`
-- 70% world monetary transactions; 66% ATM/CC; 90% stock `[ps=0]`
-- potentially by late 1998 `[ps=0]`
-- at least 5 years `[ps=0]`
-- margins below 25% current level `[ps=0]`
-- completed 1997 `[ps=0]`
-- 2001 (not 1999/2000 as expected) `[ps=0]`
-- $1000 `[ps=0]`
+- [OBS-010] Endorse Exchange; OpenMail as migration bridge `[ps=5]`
+- [OBS-016] Compaq acquired DEC for $9.6B (June 1998) `[ps=5]`
+- [OBS-017] HP acquired Compaq for ~$25B (completed May 2002) `[ps=5]`
+- [OBS-018] HP did not achieve independent NT leadership; merged with Compaq instead `[ps=5]`
+- [OBS-020] Dell surpassed Compaq in PC market share by 2001 `[ps=5]`
+- [OBS-009] TCO reduction / HP-MS joint solutions / heterogeneous interoperability `[ps=4]`
+- [OBS-021] Manageability + Availability + Performance `[ps=3]`
+- [OBS-023] competitive alternatives to MS (Notes vs Exchange; DB2 vs SQL Server; Java vs ActiveX) `[ps=3]`
+- [OBS-014] HP will have time-to-market advantage via Merced co-development `[ps=1]`
+- [OBS-001] $38 billion `[ps=0]`
+- [OBS-002] $20 billion `[ps=0]`
+- [OBS-003] more than double HP marketshare `[ps=0]`
+- [OBS-004] 9198 tpm at $50/tpm `[ps=0]`
+- [OBS-005] $200M/year `[ps=0]`
+- [OBS-006] 23500+ `[ps=0]`
+- [OBS-007] 38000+ distributors/VARs `[ps=0]`
+- [OBS-008] 70% world monetary transactions; 66% ATM/CC; 90% stock `[ps=0]`
+- [OBS-011] potentially by late 1998 `[ps=0]`
+- [OBS-012] at least 5 years `[ps=0]`
+- [OBS-013] margins below 25% current level `[ps=0]`
+- [OBS-015] completed 1997 `[ps=0]`
+- [OBS-019] 2001 (not 1999/2000 as expected) `[ps=0]`
+- [OBS-022] $1000 `[ps=0]`

@@ -13,7 +13,7 @@ successor: "ZVUE Corp (renamed); company ceased operations circa 2009–2010 aft
 years_active: "2003-present"
 occurrence_count: 1
 prescience_max: 2.0
-prescience_mean: 0.4
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

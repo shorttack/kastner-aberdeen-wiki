@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 2.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -32,8 +32,17 @@ prescience_obs_count: 3
 _Published 2006, author **Vishal Patel / Aberdeen Group**, type **benchmark**._
 
 
+## Summary
+
+The 2006 Aberdeen Group study, titled "Good CFOs Count Contracts More Than Beans," examines the central role of effective contract management in the agenda of Chief Financial Officers [OBS-003]. The research focuses on both sales contracts, which relate to revenue, and supply contracts, which pertain to cost and risk [Abstract]. It argues that managing contract rules, negotiated terms, and full-term deliverables allows enterprises to improve revenue recognition and forecasting reliability while managing compliance and supply risk [Abstract].
+
+A key finding indicates that Best in Class enterprises achieve contract cycle times that are more than three times faster than their peers, with an average of 8 days compared to 26 days [OBS-001]. Additionally, the study reports that Best in Class supply management organizations with effective contract management programs hold a 28.6% performance advantage over their peers [OBS-002]. These metrics highlight the operational and financial benefits associated with robust contract management practices.
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Contract cycle times for Best in Class enterprises are _**more than three times faster**_ (8 days vs. 26 days) than their peers. `[ps=4]`
-- Also according to Aberdeen research, Best in Class supply management organizations with effective contract management programs have a _**28.6% performance advantage**_ over their peers. `[ps=4]`
-- This study analyzes Good CFOs Count Contracts More Than Beans using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] Contract cycle times for Best in Class enterprises are _**more than three times faster**_ (8 days vs. 26 days) than their peers. `[ps=4]`
+- [OBS-002] Also according to Aberdeen research, Best in Class supply management organizations with effective contract management programs have a _**28.6% performance advantage**_ over their peers. `[ps=4]`
+- [OBS-003] This study analyzes Good CFOs Count Contracts More Than Beans using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

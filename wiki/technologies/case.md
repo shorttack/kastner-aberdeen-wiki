@@ -11,9 +11,9 @@ vendor: "Multiple (KnowledgeWare, TI, Andersen, INTERSOLV)"
 era: "1982-present"
 lifecycle_at_study: "established"
 lifecycle_current: "legacy"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

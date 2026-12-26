@@ -11,15 +11,15 @@ sector: "Security Software"
 status: "acquired"
 successor: "Acquired by Intel 2011; spun off as McAfee 2017; acquired by Symphony Technology Group 2021"
 years_active: "1987-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # McAfee Associates
 
-> SG100 telecommuter/home office security appliance, ServGate/McAfee Edge Based Virus Scanning, and the ServGate VPN Client.   #
+> SG100 telecommuter/home office security appliance, ServGate/McAfee Edge Based Virus Scanning, and the ServGate VPN Client. #
 
 
 ## Top observations

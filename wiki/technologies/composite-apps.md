@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "declined"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Changing technology landscape as SOA development integrates with legacy applications and development tools `[ps=4]` — [[study-soa-aon-webinar-31973c]]
+- Changing technology landscape as SOA development integrates with legacy applications and development tools `[ps=4]` — [[study-soa-aon-webinar-022206a-125e6b]]

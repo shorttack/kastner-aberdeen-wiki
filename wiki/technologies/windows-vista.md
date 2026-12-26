@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "2006-2007"
 lifecycle_at_study: "pre-release"
 lifecycle_current: "{'lifecycle_current': 'end-of-life', 'notes': 'Windows Vista reached end-of-life April 11, 2017. Known answer applied.', 'source': 'known'}"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: 2.71
 prescience_obs_count: 7

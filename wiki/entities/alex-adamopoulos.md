@@ -9,9 +9,9 @@ entity_id: "alex-adamopoulos"
 entity_type: "person"
 sector: "IT-research"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Alex Adamopoulos
 
-> age managers and compliance managers.   _**Lead analyst:**_ Alex Adamopoulos, Research Director, Data Management Technology Research   _
+> age managers and compliance managers. _**Lead analyst:**_ Alex Adamopoulos, Research Director, Data Management Technology Research _
 
 
 ## Top observations

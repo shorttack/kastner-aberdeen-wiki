@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Parade Magazine
 
-> to avoid a telephone line connect   - Production system for Parade magazine, then a Sunday newspaper insert nationwide   - Kraft paper
+> to avoid a telephone line connect - Production system for Parade magazine, then a Sunday newspaper insert nationwide - Kraft paper
 
 
 ## Top observations

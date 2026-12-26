@@ -9,9 +9,9 @@ entity_id: "microcenter"
 entity_type: "company"
 sector: "PC-retail"
 status: "unknown"
-successor: "[DEFERRED]"
-years_active: "[DEFERRED]"
-occurrence_count: 0
+successor: "Deferred Review"
+years_active: "Deferred Review"
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

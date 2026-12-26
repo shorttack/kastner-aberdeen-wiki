@@ -11,7 +11,7 @@ sector: "industry-analyst"
 status: "acquired"
 successor: "IHS (2010) -> IHS Markit -> S&P Global"
 years_active: "1999-2010"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

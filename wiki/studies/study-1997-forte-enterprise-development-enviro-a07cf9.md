@@ -16,11 +16,11 @@ source_file: "1997 Forte Enterprise Development Environment pr.pdf"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 0.65
+prescience_mean: null
 prescience_obs_count: 20
 ---
 
@@ -38,25 +38,38 @@ prescience_obs_count: 20
 _Published 1997, author **Aberdeen Group**, type **product-profile**._
 
 
+## Summary
+
+The Aberdeen Group study examined Forte Software’s Release 3.0, Forte Express, and Forte Conductor, characterizing them as a second-generation High-end Application Development Environment (HADE) suite [Abstract]. The analysis evaluated the platform's capabilities in application partitioning, multitier client-server development, Internet/Intranet support, and workflow automation [Abstract]. Aberdeen concluded that Forte delivered significant long-term value for enterprise-critical applications and rated it a leader in second-generation HADE capabilities [Abstract].
+
+Key findings highlighted Forte’s advanced application partitioning and best-in-class deployment automation capabilities [OBS-007] [OBS-005]. The study noted that the suite supported CORBA/IIOP integration and featured design-time workflow integration [OBS-006] [OBS-008]. Additionally, the research identified strong viability in Forte’s Internet strategy and well-integrated business modeling features [OBS-010] [OBS-020]. The enterprise HADE market was assessed as viable and growing, with Uniface and Dynasty Technologies cited as the closest second-generation HADE peers [OBS-009] [OBS-016].
+
+Financially, Forte reported $43.5 million in revenue for the nine-month fiscal year 1997, representing 130% year-over-year growth, alongside a net income of $4.3 million [OBS-002] [OBS-003] [OBS-004]. The company was listed on NASDAQ under the ticker FRTE and utilized a distribution model primarily based on direct sales, with Digital acting as a reseller [OBS-015] [OBS-017]. The study identified partitioning, workflow, and lifecycle management as the key differentiators for second-generation HADE tools [OBS-014].
+
+The material states that Forte predicted the delivery of its OpenMainframe Architecture in 1998 [OBS-011]. Later outcomes indicated that Forte Software was acquired by Sun for $540 million, a deal driven by Forte’s expertise in EAI and Java/web integration [OBS-012] [OBS-018]. Following the acquisition, the Forte products were rebranded and subsequently discontinued [OBS-013]. The study also noted a joint-development partnership for legacy integration via EAS [OBS-019].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- rebranded then discontinued `[ps=5]`
-- viable/growing `[ps=3]`
-- Uniface and Dynasty Technologies cited as closest second-gen HADE peers `[ps=3]`
-- direct sales primary; Digital as reseller `[ps=2]`
-- leader `[ps=0]`
-- $43.5M `[ps=0]`
-- 130% `[ps=0]`
-- $4.3M `[ps=0]`
-- best-in-class `[ps=0]`
-- supported `[ps=0]`
-- advanced `[ps=0]`
-- design-time integration `[ps=0]`
-- strong `[ps=0]`
-- predicted delivery 1998 `[ps=0]`
-- acquired by Sun for $540M `[ps=0]`
-- partitioning+workflow+lifecycle `[ps=0]`
-- FRTE `[ps=0]`
-- EAI and Java/web integration expertise `[ps=0]`
-- joint-development partnership `[ps=0]`
-- well-integrated `[ps=0]`
+- [OBS-013] rebranded then discontinued `[ps=5]`
+- [OBS-009] viable/growing `[ps=3]`
+- [OBS-016] Uniface and Dynasty Technologies cited as closest second-gen HADE peers `[ps=3]`
+- [OBS-017] direct sales primary; Digital as reseller `[ps=2]`
+- [OBS-001] leader `[ps=0]`
+- [OBS-002] $43.5M `[ps=0]`
+- [OBS-003] 130% `[ps=0]`
+- [OBS-004] $4.3M `[ps=0]`
+- [OBS-005] best-in-class `[ps=0]`
+- [OBS-006] supported `[ps=0]`
+- [OBS-007] advanced `[ps=0]`
+- [OBS-008] design-time integration `[ps=0]`
+- [OBS-010] strong `[ps=0]`
+- [OBS-011] predicted delivery 1998 `[ps=0]`
+- [OBS-012] acquired by Sun for $540M `[ps=0]`
+- [OBS-014] partitioning+workflow+lifecycle `[ps=0]`
+- [OBS-015] FRTE `[ps=0]`
+- [OBS-018] EAI and Java/web integration expertise `[ps=0]`
+- [OBS-019] joint-development partnership `[ps=0]`
+- [OBS-020] well-integrated `[ps=0]`

@@ -11,7 +11,7 @@ sector: "mainframe business software"
 status: "merged"
 successor: "D&B Software"
 years_active: "1963-1990"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: ""
 lifecycle_at_study: "legacy"
 lifecycle_current: "OLE 2.0 succeeded by COM, then .NET, then modern web embedding standards. Still supported in Windows but no longer a primary integration approach."
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

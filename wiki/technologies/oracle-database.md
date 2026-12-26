@@ -11,9 +11,9 @@ vendor: "Oracle Corporation"
 era: "1979-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "Oracle Database still actively developed and deployed as of 2026 (Oracle 23c)."
-occurrence_count: 3
+occurrence_count: 7
 prescience_max: 4.0
-prescience_mean: 2.5
+prescience_mean: 3.0
 prescience_obs_count: 6
 ---
 

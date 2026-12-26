@@ -34,28 +34,28 @@ _Published 2026, author **Peter S. Kastner**, type **memoir**._
 
 ## Top observations
 
-- 915
-- 431
-- 161
-- 592
-- 2537
-- 4628
-- 479
-- 1979 — ADL power-line communications
-- ~2026 — SOA-BPM legacy renewal
-- 753
-- 349
-- 296
-- 284
-- 208
-- 175
-- 111
-- 77
-- 63
-- 54
-- 52
-- 46
-- 44
-- 40
-- 2033
-- 24
+- [OBS-001] 915
+- [OBS-002] 431
+- [OBS-003] 161
+- [OBS-004] 592
+- [OBS-005] 2537
+- [OBS-006] 4628
+- [OBS-007] 479
+- [OBS-008] 1979 — ADL power-line communications
+- [OBS-009] ~2026 — SOA-BPM legacy renewal
+- [OBS-010] 753
+- [OBS-011] 349
+- [OBS-012] 296
+- [OBS-013] 284
+- [OBS-014] 208
+- [OBS-015] 175
+- [OBS-016] 111
+- [OBS-017] 77
+- [OBS-018] 63
+- [OBS-019] 54
+- [OBS-020] 52
+- [OBS-021] 46
+- [OBS-022] 44
+- [OBS-023] 40
+- [OBS-024] 2033
+- [OBS-025] 24

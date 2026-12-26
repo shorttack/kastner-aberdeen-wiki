@@ -34,21 +34,21 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- 1.5%
-- 2.1%
-- 7.7%
-- 5.5%
-- 30.7%
-- 17.3%
-- 20%
-- 29%
-- 5,989,000 units
-- 19.5%
-- 15.8%
-- -6%
-- 34%
-- 5.4%
-- 15.6%
-- 34,600,000 units
-- 6.6%
-- Gartner's own 2004 retrospective showed actual 2003 worldwide IT spending growth was approximately 5.3% (vs the 6.6% forecast) — direction correct, magnitude ~1.3 points over. Forrester and Computerworld reported more cautious growth throughout 2003 consistent with the realized number.
+- [OBS-001] 1.5%
+- [OBS-002] 2.1%
+- [OBS-003] 7.7%
+- [OBS-004] 5.5%
+- [OBS-005] 30.7%
+- [OBS-006] 17.3%
+- [OBS-007] 20%
+- [OBS-008] 29%
+- [OBS-009] 5,989,000 units
+- [OBS-010] 19.5%
+- [OBS-011] 15.8%
+- [OBS-012] -6%
+- [OBS-013] 34%
+- [OBS-014] 5.4%
+- [OBS-015] 15.6%
+- [OBS-016] 34,600,000 units
+- [OBS-017] 6.6%
+- [OBS-018] Gartner's own 2004 retrospective showed actual 2003 worldwide IT spending growth was approximately 5.3% (vs the 6.6% forecast) — direction correct, magnitude ~1.3 points over. Forrester and Computerworld reported more cautious growth throughout 2003 consistent with the realized number.

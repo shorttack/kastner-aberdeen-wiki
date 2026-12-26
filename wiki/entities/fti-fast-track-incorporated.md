@@ -11,9 +11,9 @@ sector: "computing"
 status: "fictional"
 successor: ""
 years_active: "1983"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.08
+prescience_mean: 4.33
 prescience_obs_count: 24
 ---
 

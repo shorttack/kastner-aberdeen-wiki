@@ -11,7 +11,7 @@ sector: "Enterprise Security"
 status: "Acquired"
 successor: "Security Dynamics / RSA Security"
 years_active: "~1994-1997"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

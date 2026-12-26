@@ -13,13 +13,13 @@ successor: "iAnywhere/Sybase (2003)"
 years_active: "1997-2003"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # AvantGo
 
-> nts   ## **Table of Contents**   Harvard Medical School and AvantGo: Teaching Tomorrow’s Leading Physicians with Mobile Data So
+> nts ## **Table of Contents** Harvard Medical School and AvantGo: Teaching Tomorrow’s Leading Physicians with Mobile Data So
 
 
 ## Top observations

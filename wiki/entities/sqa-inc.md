@@ -11,9 +11,9 @@ sector: "software-quality-assurance"
 status: "acquired"
 successor: "Rational Software (1997) -> IBM (2003)"
 years_active: "1990-1997"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 3.43
+prescience_mean: 3.69
 prescience_obs_count: 14
 ---
 

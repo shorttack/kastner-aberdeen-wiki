@@ -13,7 +13,7 @@ lifecycle_at_study: "active"
 lifecycle_current: "Continues as IBM Db2; current versions available for cloud and on-premises"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.61
+prescience_mean: 3.68
 prescience_obs_count: 31
 ---
 

@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "1990-2010"
 lifecycle_at_study: "legacy"
 lifecycle_current: "DRDA largely superseded by modern REST APIs and JDBC/ODBC connectivity; still used in some IBM mainframe environments"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

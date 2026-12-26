@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -38,9 +38,20 @@ prescience_obs_count: 4
 _Published 2004, author **Elisa Batista (reporter); Peter Kastner (quoted source)**, type **press-article**._
 
 
+## Summary
+
+The study examines the emerging shift in personal computer design, specifically the transition from utilitarian beige boxes to smaller, design-forward form factors intended for living-room environments [OBS-001]. This analysis frames the convergence of consumer PC aesthetics and size with consumer electronics as a central competitive axis for the industry [OBS-001].
+
+Key findings indicate that design factors such as size, quietness, decor, and materials have become first-order selling points in the market [OBS-002]. The report identifies Gateway, Sony, and HP as the category leaders in this segment of stylized desktops [OBS-003].
+
+Regarding forecasts, Peter Kastner of the Aberdeen Group stated that "the next form factor battles are beginning to be fought in the living room" [OBS-001]. The material notes that this framing was later validated by the release of the Apple Mac mini in 2005, Windows Media Center HTPCs, and the Apple TV in 2007 [OBS-004].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- 'The next form factor battles are beginning to be fought in the living room' `[ps=4]`
-- Size, quietness, decor, materials have become first-order selling points `[ps=4]`
-- Apple Mac mini (2005), Windows Media Center HTPCs, and Apple TV (2007) validated Kastner's 'living-room battle' framing `[ps=4]`
-- Gateway, Sony, and HP identified as category leaders `[ps=2]`
+- [OBS-001] 'The next form factor battles are beginning to be fought in the living room' `[ps=4]`
+- [OBS-002] Size, quietness, decor, materials have become first-order selling points `[ps=4]`
+- [OBS-004] Apple Mac mini (2005), Windows Media Center HTPCs, and Apple TV (2007) validated Kastner's 'living-room battle' framing `[ps=4]`
+- [OBS-003] Gateway, Sony, and HP identified as category leaders `[ps=2]`

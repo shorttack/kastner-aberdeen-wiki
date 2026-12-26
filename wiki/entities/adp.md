@@ -9,9 +9,9 @@ entity_id: "adp"
 entity_type: "company"
 sector: "information-services"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1949-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

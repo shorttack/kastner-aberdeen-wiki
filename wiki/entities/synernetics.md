@@ -13,7 +13,7 @@ successor: "3Com Corporation (acquired 1993)"
 years_active: "1990-1993"
 occurrence_count: 1
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -8,8 +8,8 @@ source_csv: "_master_entities.csv"
 entity_id: "elizabeth-ireland"
 entity_type: "person"
 sector: "marketing"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1990s"
 occurrence_count: 1
 prescience_max: null
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Elizabeth Ireland
 
-> VP Marketing, MapInfo; DataBlade partner panelist. [REVIEW].
+> VP Marketing, MapInfo; DataBlade partner panelist. (Deferred Review)
 
 
 ## Top observations

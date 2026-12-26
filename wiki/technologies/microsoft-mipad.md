@@ -13,7 +13,7 @@ lifecycle_at_study: "research"
 lifecycle_current: "abandoned"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

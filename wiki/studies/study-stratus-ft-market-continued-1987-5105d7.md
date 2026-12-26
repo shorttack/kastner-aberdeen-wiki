@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 2.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -32,8 +32,19 @@ prescience_obs_count: 3
 _Published 1987, author **S.K. (staff)**, type **press-article**._
 
 
+## Summary
+
+The study examines the expansion of the fault-tolerant computing market in 1987, moving beyond the traditional high-end duopoly of Stratus and Tandem [Abstract]. It highlights a trajectory toward market commoditization, where larger markets attract bigger competition and new entrants target Unix-based systems and low-cost verticals [OBS-002].
+
+Key findings detail specific strategies by major players to capture this growing segment. NCR introduced low-cost fault-tolerant point-of-sale systems priced between $25,000 and $45,000, a significant reduction from the over $1 million cost of top-line Stratus and Tandem systems [OBS-001]. In response to this low-end pressure, Tandem introduced a series of low-cost systems with expandable processor counts to defend its market position [Abstract].
+
+The report also identifies emerging competitors targeting specific industries. Parallel Computers, based in Santa Cruz, California, focused on Unix-based fault-tolerant systems for the telecommunications and law enforcement sectors [Abstract]. Additionally, new entrant Tolerant Systems Inc. of San Jose aimed its low-cost systems at banking, telecommunications, manufacturing, and the federal government [OBS-003].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Larger markets mean bigger competition; new entrants targeting Unix and low-cost verticals `[ps=4]`
-- Aiming low-cost systems at banking, telecommunications, manufacturing, and federal government `[ps=4]`
-- $25,000-$45,000 NCR low-cost FT POS systems vs >$1M top-end Stratus/Tandem `[ps=0]`
+- [OBS-002] Larger markets mean bigger competition; new entrants targeting Unix and low-cost verticals `[ps=4]`
+- [OBS-003] Aiming low-cost systems at banking, telecommunications, manufacturing, and federal government `[ps=4]`
+- [OBS-001] $25,000-$45,000 NCR low-cost FT POS systems vs >$1M top-end Stratus/Tandem `[ps=0]`

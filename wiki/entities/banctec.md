@@ -11,7 +11,7 @@ sector: "workflow-software"
 status: "acquired"
 successor: "BancTec acquired by Siemens 2013; later by EPIQ Systems"
 years_active: "1972-2013"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

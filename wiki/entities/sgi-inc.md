@@ -11,7 +11,7 @@ sector: "systems-hardware"
 status: "acquired"
 successor: "HPE (2016)"
 years_active: "1981-2016"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

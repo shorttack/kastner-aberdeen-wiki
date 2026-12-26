@@ -13,7 +13,7 @@ lifecycle_at_study: "growth"
 lifecycle_current: "mature"
 occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 0.13
+prescience_mean: 3.2
 prescience_obs_count: 117
 ---
 

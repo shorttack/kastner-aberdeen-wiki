@@ -11,9 +11,9 @@ sector: "telecommunications"
 status: "merged"
 successor: "Ameritech (1984), then SBC/AT&T"
 years_active: "1878-1990s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

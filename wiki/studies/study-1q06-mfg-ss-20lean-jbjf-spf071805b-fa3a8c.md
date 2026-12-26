@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -34,4 +34,4 @@ _Published 2006, author **Jane Biddle / Aberdeen Group**, type **benchmark**._
 
 ## Top observations
 
-- This study analyzes Solution Selection: Getting Lean Initiatives Ready for Prime Time using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Solution Selection: Getting Lean Initiatives Ready for Prime Time using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

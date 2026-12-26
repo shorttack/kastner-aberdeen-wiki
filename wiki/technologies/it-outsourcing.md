@@ -3,7 +3,7 @@ title: "IT outsourcing (application development & maintenance)"
 slug: "it-outsourcing"
 page_type: "technology"
 tags: ["type/technology", "category/service-delivery-model", "era/1989-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "it-outsourcing"
 category: "service-delivery-model"
@@ -13,18 +13,13 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 1.89
+prescience_mean: 4.25
 prescience_obs_count: 18
 ---
 
 # IT outsourcing (application development & maintenance)
 
 > Core subject. Growing market per Saia: 'IT outsourcing is growing, and mid-size enterprises that want to remain competitive should at least entertain the idea.' Study focuses on mid-market oversight and relationship management failures.
-
-
-## Summary
-
-
 
 
 ## Top observations

@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "harlan-mcghan-sun"
 entity_type: "person"
 sector: "corporate-marketing"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s-2010s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

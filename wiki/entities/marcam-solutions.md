@@ -13,7 +13,7 @@ successor: "Invensys -> Wonderware -> AVEVA"
 years_active: "1980-1999"
 occurrence_count: 2
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

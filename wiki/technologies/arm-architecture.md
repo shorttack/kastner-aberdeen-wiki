@@ -11,9 +11,9 @@ vendor: "ARM Holdings"
 era: "1985-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

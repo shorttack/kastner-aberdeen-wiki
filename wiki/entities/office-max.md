@@ -10,8 +10,8 @@ entity_type: "company"
 sector: "office-supplies-retail"
 status: "unknown"
 successor: "merged with Office Depot 2013"
-years_active: "[DEFERRED]"
-occurrence_count: 0
+years_active: "Deferred Review"
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

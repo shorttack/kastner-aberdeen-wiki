@@ -11,16 +11,20 @@ sector: "Data Warehousing"
 status: "Acquired"
 successor: "Informix"
 years_active: "1990-1997"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 3
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # Stanford Technology Group
 
 > Acquired by Informix for ROLAP/multidimensional data representation capabilities.
+>
+> [merged from ent-10] Maker of Holos server-based MDB; acquired by Seagate Technology in 1996 for $84M
 
 
 ## Top observations
 
+- key ROLAP supplier `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- three vendors offer distinct dimensional modeling approaches `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]

@@ -34,18 +34,18 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- You may have already read that this year's holiday season's sales yielded the lowest rate of growth in decades. Frankly, PC Deals is not surprised.
-- e hike recorded in PC Deal's history. Last week, HP's 573n sold at Staples for $900. Loaded with an AMD Athlon 2600+ and 512MB, the 573n is a top performer. But
-- lon 2600+ and 512MB, the 573n is a top performer. But this week, expect to pay $1,418 at HP Online! Obviously, last week was the time to buy this great machine. O
-- as, that these retailers are trying to move as new models come in. Dell offers $100 off all Dimension 8250 and 4550 models, as well as CD-RW and hard drive upgrade
-- expect to pay $1,418 at HP Online! Obviously, last week was the time to buy this great machine.
-- Self-referential within the corpus: Dec 23 2002 weekly pricing confirmed as the low; Dec 30 2002 pricing higher as predicted by the retrospective call.
-- expect to pay at all other sites from Compusa.
-- Fragment lacks sufficient context to resolve; CompUSA existed through 2007 when stores closed, 2012 brand retired — prediction scope unclear.
-- we expected to see after Christmas, that these retailers are trying to move as new models come in.
-- January 2003 clearance and new-SKU introduction pattern played out in PC Deals corpus Jan 5/12/19 2003 as anticipated.
-- It is taking noticeably longer for the prices of Intel P4 2.8GHz machines - no longer the fastest Pentium 4 - to fall than did 2.53GHz PCs' prices when that chip was second best.
-- Loaded with an AMD Athlon 2600+ and 512MB, the 573n is a top performer.
-- Loaded with an AMD Athlon 2600+ and 512MB, the 573n is a top performer.
-- Additional commentary points for week of 2002-12-30; see original_text.md
-- Additional commentary points for week of 2002-12-30; see original_text.md
+- [OBS-001] You may have already read that this year's holiday season's sales yielded the lowest rate of growth in decades. Frankly, PC Deals is not surprised.
+- [OBS-002] e hike recorded in PC Deal's history. Last week, HP's 573n sold at Staples for $900. Loaded with an AMD Athlon 2600+ and 512MB, the 573n is a top performer. But
+- [OBS-003] lon 2600+ and 512MB, the 573n is a top performer. But this week, expect to pay $1,418 at HP Online! Obviously, last week was the time to buy this great machine. O
+- [OBS-004] as, that these retailers are trying to move as new models come in. Dell offers $100 off all Dimension 8250 and 4550 models, as well as CD-RW and hard drive upgrade
+- [OBS-005] expect to pay $1,418 at HP Online! Obviously, last week was the time to buy this great machine.
+- [OBS-006] Self-referential within the corpus: Dec 23 2002 weekly pricing confirmed as the low; Dec 30 2002 pricing higher as predicted by the retrospective call.
+- [OBS-007] expect to pay at all other sites from Compusa.
+- [OBS-008] Fragment lacks sufficient context to resolve; CompUSA existed through 2007 when stores closed, 2012 brand retired — prediction scope unclear.
+- [OBS-009] we expected to see after Christmas, that these retailers are trying to move as new models come in.
+- [OBS-010] January 2003 clearance and new-SKU introduction pattern played out in PC Deals corpus Jan 5/12/19 2003 as anticipated.
+- [OBS-011] It is taking noticeably longer for the prices of Intel P4 2.8GHz machines - no longer the fastest Pentium 4 - to fall than did 2.53GHz PCs' prices when that chip was second best.
+- [OBS-012] Loaded with an AMD Athlon 2600+ and 512MB, the 573n is a top performer.
+- [OBS-013] Loaded with an AMD Athlon 2600+ and 512MB, the 573n is a top performer.
+- [OBS-014] Additional commentary points for week of 2002-12-30; see original_text.md
+- [OBS-015] Additional commentary points for week of 2002-12-30; see original_text.md

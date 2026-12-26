@@ -11,7 +11,7 @@ vendor: "multiple"
 era: "1960s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # PBX (Private Branch Exchange)
 
 > Telephone switch system; core hardware in call centers; still widely deployed
+>
+> [merged from TECH-OBJ-009] VidModem switch installed next to PBX. No rewiring required. PBX itself gradually displaced by VoIP/UCaaS platforms.
 
 
 ## Top observations

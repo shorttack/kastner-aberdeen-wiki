@@ -11,9 +11,9 @@ vendor: "Oracle"
 era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-superseded"
-occurrence_count: 2
+occurrence_count: 6
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

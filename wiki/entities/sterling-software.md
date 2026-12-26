@@ -11,7 +11,7 @@ sector: "Enterprise Software / Systems Management"
 status: "acquired"
 successor: "Computer Associates (2000)"
 years_active: "1981-2000"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

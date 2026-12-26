@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2000, author **Date Withdrawn**, type **benchmark**._
 
 ## Top observations
 
-- CostDatabase Software Compaq Compaq AlphaServer GS1 5 71,863 52.42 $3,766,731 Oracle8 Enterprise E `[ps=0]`
-- This study analyzes TPC-C BENCHMARK RESULTS using Aberdeen Group research material and prepared extraction artifacts. `[ps=0]`
+- [OBS-001] CostDatabase Software Compaq Compaq AlphaServer GS1 5 71,863 52.42 $3,766,731 Oracle8 Enterprise E `[ps=0]`
+- [OBS-002] This study analyzes TPC-C BENCHMARK RESULTS using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

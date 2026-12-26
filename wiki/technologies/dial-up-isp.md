@@ -13,7 +13,7 @@ lifecycle_at_study: "declining"
 lifecycle_current: "{'lifecycle_current': 'legacy-unsupported', 'notes': 'Dial-up ISP is legacy-unsupported. Known answer applied.', 'source': 'known'}"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

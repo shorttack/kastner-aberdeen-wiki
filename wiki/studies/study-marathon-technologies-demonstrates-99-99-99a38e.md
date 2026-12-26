@@ -16,11 +16,11 @@ source_file: "Marathon-Technologies-Demonstrates-99.999-Uptime-with-Assured-Avai
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.6
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -38,10 +38,21 @@ prescience_obs_count: 5
 _Published 1999, author **Marathon Technologies Corporation (Business Wire press release); Peter Kastner and Wayne Kernochan (quoted sources)**, type **press-release**._
 
 
+## Summary
+
+The study examined the demonstration of Endurance Assured Availability nonstop systems by Marathon Technologies at SuperComm 1999 in Atlanta [OBS-001]. This event showcased a carrier-grade Intel-based Windows NT platform capable of achieving five-nines (99.999%) uptime [OBS-001]. The demonstration was conducted in partnership with HP, which provided the hardware for the joint display of this high-availability solution [OBS-004].
+
+Key findings highlighted specific technical differentiators of the system, including low cost, nonstop processing, continuous data access, uninterrupted connectivity, disaster tolerance, and component hot-swap capabilities [OBS-003]. Peter Kastner and Wayne Kernochan of the Aberdeen Group characterized the fault-tolerant NT market, specifically the application segment requiring standards-based Assured Availability, as an emerging market category [OBS-002]. Additionally, Joe Barkan of GartnerGroup provided positive commentary on the NT strategies involved [OBS-001].
+
+The material states that Marathon Technologies was later acquired by Stratus Technologies in 2012 [OBS-005].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Marathon Technologies acquired by Stratus Technologies in 2012 `[ps=5]`
-- Joint Kastner+Kernochan view: fault-tolerant NT — the application segment requiring standards-based Assured Availability — is an emerging market category `[ps=3]`
-- 99.999% (five-nines) uptime demonstrated on Windows NT at SuperComm Atlanta `[ps=0]`
-- Low cost; nonstop processing; continuous data access; uninterrupted connectivity; disaster tolerance; component hot-swap `[ps=0]`
-- HP and Marathon jointly demonstrated five-nines uptime on HP hardware with Marathon Assured Availability layer `[ps=0]`
+- [OBS-005] Marathon Technologies acquired by Stratus Technologies in 2012 `[ps=5]`
+- [OBS-002] Joint Kastner+Kernochan view: fault-tolerant NT — the application segment requiring standards-based Assured Availability — is an emerging market category `[ps=3]`
+- [OBS-001] 99.999% (five-nines) uptime demonstrated on Windows NT at SuperComm Atlanta `[ps=0]`
+- [OBS-003] Low cost; nonstop processing; continuous data access; uninterrupted connectivity; disaster tolerance; component hot-swap `[ps=0]`
+- [OBS-004] HP and Marathon jointly demonstrated five-nines uptime on HP hardware with Marathon Assured Availability layer `[ps=0]`

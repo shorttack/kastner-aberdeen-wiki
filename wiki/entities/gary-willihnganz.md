@@ -11,7 +11,7 @@ sector: "Intel Marketing"
 status: "unknown"
 successor: ""
 years_active: "2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Gary Willihnganz
 
-> Dir of Ultra Mobile Group Marketing. [REVIEW]
+> Dir of Ultra Mobile Group Marketing. (Deferred Review)
 
 
 ## Top observations

@@ -11,7 +11,7 @@ vendor: "WebEx Communications"
 era: "2000-2002"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'WebEx Event Center evolved through several iterations. The 'Webex Events' standalone product (formerly Socio) reached end-of-sale April 29, 2024 and end-of-life April 30, 2025 per Cisco EOL bulletin (EOL15310). The older 'Webex Event Center' conferencing product and related Webex Assist offerings also reached EOL in 2023-2025. Large-scale webinar functionality migrated to Webex Webinars (renamed from Webex Events New in January 2022).', 'source': 'https://www.cisco.com/c/en/us/products/collateral/unified-communications/cisco-collaboration-flex-plan/webex-event-standalone-virtual-ser-eol.html'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

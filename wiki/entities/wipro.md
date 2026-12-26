@@ -9,17 +9,17 @@ entity_id: "wipro"
 entity_type: "company"
 sector: "IT Outsourcing / Offshore Services"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1945-present"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 1.07
+prescience_mean: null
 prescience_obs_count: 14
 ---
 
 # Wipro Technologies
 
-> tsourcing Bases?**   ## **Market Event**   Unisys Corp. and Wipro Technologies have linked up in an alliance that can service the IT outso
+> tsourcing Bases?** ## **Market Event** Unisys Corp. and Wipro Technologies have linked up in an alliance that can service the IT outso
 
 
 ## Top observations

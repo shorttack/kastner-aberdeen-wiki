@@ -11,9 +11,9 @@ sector: "B2B-ecommerce"
 status: "acquired"
 successor: "Harbinger Corporation (1997) for $230M"
 years_active: "1985-1997"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

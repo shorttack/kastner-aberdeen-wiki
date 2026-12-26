@@ -11,9 +11,9 @@ sector: "enterprise-networking"
 status: "acquired"
 successor: "Extreme Networks"
 years_active: "2001-2013"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

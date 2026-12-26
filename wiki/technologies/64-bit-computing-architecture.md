@@ -11,7 +11,7 @@ vendor: "CPU architecture allowing addressable memory far beyond the 2GB limit o
 era: "ubiquitous"
 lifecycle_at_study: "64-bit is now universal in server and desktop computing; 32-bit largely obsolete for servers"
 lifecycle_current: "1992"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

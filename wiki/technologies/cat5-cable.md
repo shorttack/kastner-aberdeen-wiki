@@ -11,7 +11,7 @@ vendor: "Various"
 era: "1990s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'succeeded', 'notes': 'Cat5 succeeded by Cat5e/Cat6. Known answer applied.', 'source': 'known'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -13,7 +13,7 @@ lifecycle_at_study: "Emerging/standardizing"
 lifecycle_current: "Obsolete (standard abandoned)"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

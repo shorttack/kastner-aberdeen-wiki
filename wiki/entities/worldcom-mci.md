@@ -11,7 +11,7 @@ sector: "telecommunications"
 status: "dissolved"
 successor: "Bankruptcy 2002; Verizon (2006)"
 years_active: "1983-2002"
-occurrence_count: 0
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -13,7 +13,7 @@ lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.27
+prescience_mean: 3.57
 prescience_obs_count: 11
 ---
 
@@ -35,4 +35,3 @@ prescience_obs_count: 11
 - Aberdeen/InternetWeek survey completed by over 250 readers managing about 750,000 business PCs; top-10 respondents manage over 550,000 users. `[ps=0]` — [[study-pc-replacement-survey-one-size-fits-none-73e2e0]]
 - Six deals of 10,000+ PCs totaling 70,000 PCs were done in the last twelve months. `[ps=0]` — [[study-pc-replacement-survey-one-size-fits-none-73e2e0]]
 - Three companies are now buying 30,000 PCs each and another handful of big orders bring the forward-looking total to 160,000. `[ps=0]` — [[study-pc-replacement-survey-one-size-fits-none-73e2e0]]
-- Corporate IT managers can order a desktop machine with a 1.8-, 2.0-, 2.2-, or 2.4-GHz Pentium 4 microprocessor and pay the exact same price at checkout. — [[study-techno-news-blog-6-713812]]

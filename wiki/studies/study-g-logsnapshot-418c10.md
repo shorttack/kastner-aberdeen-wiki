@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "g-logsnapshot-418c10"
 author: "Aberdeen Group"
-date: "1999-01-01"
-pub_year: 1999
+date: "2002"
+pub_year: 2002
 type: "vendor-snapshot"
 subject_domain: "supply-chain"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > A vendor snapshot profiling G-Log, a logistics resource management (LRM) platform provider for manufacturers, retailers, and logistics service providers. It covers company overview, financial highlights, management, key partnerships, and primary functionality including multi-leg shipment scheduling, carrier sourcing, and supply chain event management.
 
 
-_Published 1999, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2002, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations
 
-- This study analyzes G-Log — Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes G-Log — Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

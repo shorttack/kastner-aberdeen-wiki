@@ -13,7 +13,7 @@ lifecycle_at_study: "Mature"
 lifecycle_current: "Active (IMS 15.4 on z/OS; actively maintained)"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

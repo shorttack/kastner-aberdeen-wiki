@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2001, author **Aberdeen Group**, type **market-study**._
 
 ## Top observations
 
-- Out-of-pocket travel and printing expenses consume 60% of the average sales training budget. `[ps=0]`
-- This study analyzes Services using Aberdeen Group research material and prepared extraction artifacts. `[ps=0]`
+- [OBS-001] Out-of-pocket travel and printing expenses consume 60% of the average sales training budget. `[ps=0]`
+- [OBS-002] This study analyzes Services using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

@@ -11,15 +11,15 @@ sector: "executive"
 status: "unknown"
 successor: ""
 years_active: "1989-present"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Roel Pieper
 
-> Dutch software executive; Unix System Labs, Software AG, Tandem CEO 1996-1997; later Compaq, Philips [REVIEW]
+> Dutch software executive; Unix System Labs, Software AG, Tandem CEO 1996-1997; later Compaq, Philips (Deferred Review)
 
 
 ## Top observations

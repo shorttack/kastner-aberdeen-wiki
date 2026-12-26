@@ -2,27 +2,25 @@
 title: "NCOS (NC Community Server OS)"
 slug: "tech-s2-007"
 page_type: "technology"
-tags: ["type/technology", "category/health-information-exchange", "era/1997-2000s"]
+tags: ["type/technology", "category/Server OS", "era/1997"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "TECH-S2-007"
-category: "health-information-exchange"
+category: "Server OS"
 vendor: "Network Computer Inc."
-era: "1997-2000s"
+era: "1997"
 lifecycle_at_study: "Emerging"
-lifecycle_current: "obsolete"
+lifecycle_current: "Defunct"
 occurrence_count: 1
-prescience_max: 4.0
-prescience_mean: 2.0
-prescience_obs_count: 2
+prescience_max: null
+prescience_mean: null
+prescience_obs_count: 0
 ---
 
 # NCOS (NC Community Server OS)
 
-> Legacy system integration and enterprise patient data consolidation; evolved into broader HIE market
+> BSD Unix-based NC server OS for small businesses. Discontinued with NCI shutdown.
 
 
 ## Top observations
 
-- Combination of EIS, benchmark analytics, clinical performance tracking with APM consulting `[ps=4]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
-- ~450 physicians linked in health network covering ~half of state covered lives `[ps=0]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]

@@ -13,7 +13,7 @@ lifecycle_at_study: "Emerging (in Windows 95/NT)"
 lifecycle_current: "Superseded by VPN"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

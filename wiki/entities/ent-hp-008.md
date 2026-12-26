@@ -11,7 +11,7 @@ sector: "Security Software"
 status: "Acquired"
 successor: "Intel Security (2011); McAfee again (2016); Trellix (2022)"
 years_active: "1987-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

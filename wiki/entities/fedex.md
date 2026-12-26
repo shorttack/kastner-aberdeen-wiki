@@ -11,7 +11,7 @@ sector: "logistics"
 status: "active"
 successor: "N/A"
 years_active: "1971-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # FedEx
 
-> _   If there were a killer-app that eBay, Dell, Wal-Mart or FedEx would want to brag about, it’s probably their data warehous
+> _ If there were a killer-app that eBay, Dell, Wal-Mart or FedEx would want to brag about, it’s probably their data warehous
 
 
 ## Top observations

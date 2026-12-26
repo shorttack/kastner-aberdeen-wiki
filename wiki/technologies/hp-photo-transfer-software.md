@@ -13,8 +13,8 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'HP Photo Transfer Software bundled with the C315 camera was a product-specific utility discontinued when HP exited the digital camera market. The specific bundled software is no longer distributed or supported.', 'source': 'General knowledge / HP camera exit'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 2
+prescience_mean: null
+prescience_obs_count: 1
 ---
 
 # HP Photo Transfer Software (C315 Bundle)
@@ -24,5 +24,4 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- HP bundled photo transfer software interferes with Windows XP native camera support; causes photo transfer failure `[ps=0]` — [[study-copy-of-hp-camera-lab-journal-prod-c103f6]]
-- Workaround (do not install bundled HP photo transfer software) not documented on HP support site `[ps=0]` — [[study-copy-of-hp-camera-lab-journal-prod-c103f6]]
+- Workaround (do not install bundled HP photo transfer software) not documented on HP support site `[ps=0]` — [[study-2001-hp-camera-lab-journal-prod-d90f3f]]

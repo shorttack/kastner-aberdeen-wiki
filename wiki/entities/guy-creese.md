@@ -11,7 +11,7 @@ sector: ""
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Guy Creese
 
-> Senior Analyst, Decision Support Research at Aberdeen Group; project lead [REVIEW]
+> Senior Analyst, Decision Support Research at Aberdeen Group; project lead (Deferred Review)
 
 
 ## Top observations

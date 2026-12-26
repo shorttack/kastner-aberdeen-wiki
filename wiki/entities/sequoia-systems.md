@@ -11,7 +11,7 @@ sector: "fault-tolerant-computing"
 status: "acquired"
 successor: "Tandem Computers (acquired 1994)"
 years_active: "1981-1996"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

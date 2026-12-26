@@ -10,10 +10,10 @@ entity_type: "company"
 sector: "Insurance / Financial Services"
 status: "wound-down"
 successor: "Beneficial Financial Group (renamed June 2004; stopped writing new policies August 2009)"
-years_active: "unknown [REVIEW]"
+years_active: "Deferred Review"
 occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 2.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

@@ -11,7 +11,7 @@ sector: "trade-press"
 status: "active"
 successor: "Online only after 1997 print closure"
 years_active: "1957-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

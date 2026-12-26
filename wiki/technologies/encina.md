@@ -11,9 +11,9 @@ vendor: "Transarc / IBM"
 era: "1991-2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "Encina TP monitor discontinued after IBM acquired Transarc"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

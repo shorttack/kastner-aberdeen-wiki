@@ -3,7 +3,7 @@ title: "Cumberland Farms"
 slug: "cumberland-farms"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "cumberland-farms"
 entity_type: "company"
@@ -11,20 +11,15 @@ sector: "convenience-store-chain"
 status: "operating"
 successor: ""
 years_active: "1939-present"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Cumberland Farms
 
 > New England gas station and convenience store chain; early PHI client for whom Kastner built a retail accounting system handling pump counter rollover at 9,999 gallons.
-
-
-## Summary
-
-
 
 
 ## Top observations

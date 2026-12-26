@@ -104,7 +104,7 @@ pip3 install duckdb pandas pyarrow
 ollama pull bge-m3
 
 # Optional: hybrid LLM workflows
-ollama pull qwen3.5:27b-mlx   # or any 7B+ model
+ollama pull qwen3.6:27b-mlx   # or any 7B+ model
 
 # Optional: install the kw CLI (one-shot RAG chatbox, see §6.5)
 mkdir -p ~/bin && cp bin/kw ~/bin/kw && chmod +x ~/bin/kw
@@ -618,7 +618,7 @@ print(df.iloc[top][["slug", "path"]])
 ## 6.5. Cookbook: `kw ask` — the RAG chatbox
 
 Shipped in v1.5.1, patched in v1.5.1+kw_ask_v3 to remove a broken cloud
-fallback. `kw ask` wraps bge-m3 retrieval + local qwen3.5 synthesis via
+fallback. `kw ask` wraps bge-m3 retrieval + local qwen3.6 synthesis via
 Ollama into a single command. It is the fastest way to ask a natural-language
 question against the entire vault.
 
@@ -631,7 +631,7 @@ question against the entire vault.
 ```bash
 ollama serve &                 # if not already running
 ollama pull bge-m3             # 1024-dim retriever, ~1.2 GB
-ollama pull qwen3.5:27b-mlx    # synthesizer, ~16 GB (or 35b-mlx, ~22 GB)
+ollama pull qwen3.6:27b-mlx    # synthesizer, ~16 GB (or 35b-mlx, ~22 GB)
 ```
 
 Confirm the kw CLI is on your `$PATH` (see §3 setup). `kw` is dispatched
@@ -663,7 +663,7 @@ Same backbone `kw ask` uses; just stops after retrieval.
 |---|---|---|
 | `--k N` | Retrieve top-N pages | 8 |
 | `--type TYPE` | Restrict to one page type (`study`, `entity`, `technology`, `code`, `decade`, `theme`, `collection`) | all |
-| `--model NAME` | Override Ollama synthesizer | `qwen3.5:27b-mlx` |
+| `--model NAME` | Override Ollama synthesizer | `qwen3.6:27b-mlx` |
 | `--cloud` | **Reserved.** Prints a clear error today; future cloud provider TBD | off |
 | `--no-stream` | Disable token-by-token streaming output | streaming on |
 | `--no-llm` | Retrieval-only (same as `kw search`) | off |
@@ -1078,9 +1078,9 @@ can be used for cross-page reasoning.
 ### Setup
 
 ```bash
-ollama pull qwen3.5:27b-mlx     # Or any 7B+ instruct model
+ollama pull qwen3.6:27b-mlx     # Or any 7B+ instruct model
 # Pre-warm so first query is fast:
-ollama run qwen3.5:27b-mlx "ready" --keepalive 30m
+ollama run qwen3.6:27b-mlx "ready" --keepalive 30m
 ```
 
 ### Example 28 — Local LLM summarizes a filtered DuckDB result

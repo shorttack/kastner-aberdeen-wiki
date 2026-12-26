@@ -11,7 +11,7 @@ sector: "Networking Software"
 status: "Defunct"
 successor: "Acquired by Gores Technology Group 2004"
 years_active: "1983-2004"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

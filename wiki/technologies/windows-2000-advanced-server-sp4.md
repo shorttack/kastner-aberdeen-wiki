@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "2000-2004"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'end-of-life', 'notes': 'Windows 2000 Advanced Server SP4 reached end of extended support on July 13, 2010. Fully end-of-life.', 'source': 'General knowledge / Microsoft lifecycle'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

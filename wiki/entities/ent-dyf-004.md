@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "ent-dyf-004"
 entity_type: "firm"
 sector: "Internet Services"
-status: "[DEFERRED]"
+status: "Deferred Review"
 successor: "EarthLink Holdings then Windstream"
-years_active: "[DEFERRED]"
-occurrence_count: 0
+years_active: "Deferred Review"
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # EarthLink
 
-> *   Partners include AT&T, Cable & Wireless, Cisco Systems, Earthlink, Ericsson, Fiberlink, Hewlett Packard, IBM, InterMute, iPas
+> * Partners include AT&T, Cable & Wireless, Cisco Systems, Earthlink, Ericsson, Fiberlink, Hewlett Packard, IBM, InterMute, iPas
 
 
 ## Top observations

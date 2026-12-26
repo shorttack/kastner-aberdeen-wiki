@@ -11,7 +11,7 @@ sector: "financial-software"
 status: "acquired"
 successor: "Paychex (via Alterna Capital Solutions acquisition)"
 years_active: "1999-2005"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -16,11 +16,11 @@ source_file: "source/_raw_text.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 100
 ---
 
@@ -40,28 +40,28 @@ _Published 2007, author **Aberdeen Group (Perry Donham)**, type **employer-recor
 
 ## Top observations
 
-- 94% `[ps=0]`
-- 76% `[ps=0]`
-- 17% `[ps=0]`
-- 61% `[ps=0]`
-- 46% `[ps=0]`
-- 18% `[ps=0]`
-- 57% `[ps=0]`
-- 31% `[ps=0]`
-- 21% `[ps=0]`
-- 71% `[ps=0]`
-- 50% `[ps=0]`
-- 13% `[ps=0]`
-- 81% `[ps=0]`
-- 48% `[ps=0]`
-- 49% `[ps=0]`
-- 70% `[ps=0]`
-- 55% `[ps=0]`
-- 60% `[ps=0]`
-- 28% `[ps=0]`
-- 20% `[ps=0]`
-- 7% `[ps=0]`
-- 51% `[ps=0]`
-- 62% `[ps=0]`
-- 38% `[ps=0]`
-- 28% `[ps=0]`
+- [OBS-001] 94% `[ps=0]`
+- [OBS-002] 76% `[ps=0]`
+- [OBS-003] 17% `[ps=0]`
+- [OBS-004] 61% `[ps=0]`
+- [OBS-005] 46% `[ps=0]`
+- [OBS-006] 18% `[ps=0]`
+- [OBS-007] 57% `[ps=0]`
+- [OBS-008] 31% `[ps=0]`
+- [OBS-009] 21% `[ps=0]`
+- [OBS-010] 71% `[ps=0]`
+- [OBS-011] 50% `[ps=0]`
+- [OBS-012] 13% `[ps=0]`
+- [OBS-013] 81% `[ps=0]`
+- [OBS-014] 48% `[ps=0]`
+- [OBS-015] 49% `[ps=0]`
+- [OBS-016] 70% `[ps=0]`
+- [OBS-017] 55% `[ps=0]`
+- [OBS-018] 60% `[ps=0]`
+- [OBS-019] 28% `[ps=0]`
+- [OBS-020] 20% `[ps=0]`
+- [OBS-021] 7% `[ps=0]`
+- [OBS-022] 51% `[ps=0]`
+- [OBS-023] 62% `[ps=0]`
+- [OBS-024] 38% `[ps=0]`
+- [OBS-025] 28% `[ps=0]`

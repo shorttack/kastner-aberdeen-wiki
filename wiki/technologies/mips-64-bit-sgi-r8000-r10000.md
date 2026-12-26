@@ -11,7 +11,7 @@ vendor: "SGI's 64-bit MIPS-based processor; 64-bit but limited to 2GB per proces
 era: "obsolete"
 lifecycle_at_study: "MIPS processors for commercial servers largely obsolete; MIPS IP discontinued by MIPS Technologies 2021"
 lifecycle_current: "1994"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

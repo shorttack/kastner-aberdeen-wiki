@@ -11,9 +11,9 @@ vendor: "PHI (Philip Hankins Inc.)"
 era: "1965-1980s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 1.25
+prescience_mean: null
 prescience_obs_count: 8
 ---
 

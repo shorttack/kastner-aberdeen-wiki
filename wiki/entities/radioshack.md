@@ -11,7 +11,7 @@ sector: "PC-retail"
 status: "dissolved"
 successor: "Filed Chapter 11 bankruptcy 2015; brand acquired and operated as online-only"
 years_active: "1921-2015"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

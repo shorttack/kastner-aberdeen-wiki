@@ -13,7 +13,7 @@ successor: "Hewlett-Packard Enterprise Systems Group"
 years_active: "1984-2002"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.33
+prescience_mean: 3.5
 prescience_obs_count: 9
 ---
 

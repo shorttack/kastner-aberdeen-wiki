@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.6
+prescience_mean: 3.71
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,28 @@ prescience_obs_count: 10
 _Published 1998, author **Aberdeen Group**, type **other-research**._
 
 
+## Summary
+
+The 1998 Aberdeen Group study examined the competitive landscape of network operating systems, specifically focusing on Novell NetWare, IBM OS/2 Warp Server, and Microsoft Windows NT Server [Abstract]. The document served as a practice summary that addressed strategic market questions regarding the viability of these platforms during a period of significant industry shift [Abstract]. It included supplier abstracts for IBM, Microsoft, and Novell, though the substantive body content was largely placeholder material [Abstract].
+
+A key finding was that most mid- and large-sized organizations operated multi-tier hardware and software environments with one or more network operating systems installed [OBS-004]. For the Fortune 1000, the core network structure consisted of a complex array of LANs, each running its own NOS [OBS-010]. The study identified the core components of these systems as File and Print Services, Directory Services, Network and Systems Management, and Security [OBS-007].
+
+The material highlighted the urgent nature of IS decisions due to the growing role of NT Server in the enterprise and the concurrent decline of other suppliers [OBS-005]. This shift prompted IS managers to review migration plans for legacy systems such as Banyan VINES and Digital PathWorks [OBS-008]. The central strategic issue was not merely which NOS to install, but how to ensure interoperability among disparate pieces and whether to pursue NOS unification [OBS-009].
+
+The study posed several critical questions regarding the future of the market, including whether Novell remained a viable company and if NetWare was still a viable product [OBS-001]. It also questioned whether IBM would abandon OS/2 Warp Server [OBS-002] and if NT Server would dominate the market in both the near and long term [OBS-003]. Additionally, the advent of the Internet and intranets led to inquiries about the evolving role of the NOS and whether it was becoming obsolete [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- IS managers reviewing plans for Banyan VINES and Digital PathWorks migrations `[ps=5]`
-- Is Novell still a viable company and is NetWare still a viable product? `[ps=4]`
-- Most mid- and large-sized organizations have multi-tier hardware and software with one or more NOSes installed `[ps=4]`
-- NT Server's growing role in enterprise and decline of other suppliers making IS decisions urgent `[ps=4]`
-- Issue is not which NOS to install but how to get pieces to interoperate and whether to pursue NOS unification `[ps=4]`
-- With advent of Internet and intranets what is the role of the NOS? Is the NOS dead? `[ps=3]`
-- Core of most Fortune 1000 networks is a welter of LANs each with its own NOS `[ps=2]`
-- Is IBM going to abandon OS/2 Warp Server? `[ps=0]`
-- Is NT Server going to rule the world near term and long term? `[ps=0]`
-- File and Print Services, Directory Services, Network and Systems Management, Security `[ps=0]`
+- [OBS-008] IS managers reviewing plans for Banyan VINES and Digital PathWorks migrations `[ps=5]`
+- [OBS-001] Is Novell still a viable company and is NetWare still a viable product? `[ps=4]`
+- [OBS-004] Most mid- and large-sized organizations have multi-tier hardware and software with one or more NOSes installed `[ps=4]`
+- [OBS-005] NT Server's growing role in enterprise and decline of other suppliers making IS decisions urgent `[ps=4]`
+- [OBS-009] Issue is not which NOS to install but how to get pieces to interoperate and whether to pursue NOS unification `[ps=4]`
+- [OBS-006] With advent of Internet and intranets what is the role of the NOS? Is the NOS dead? `[ps=3]`
+- [OBS-010] Core of most Fortune 1000 networks is a welter of LANs each with its own NOS `[ps=2]`
+- [OBS-002] Is IBM going to abandon OS/2 Warp Server? `[ps=0]`
+- [OBS-003] Is NT Server going to rule the world near term and long term? `[ps=0]`
+- [OBS-007] File and Print Services, Directory Services, Network and Systems Management, Security `[ps=0]`

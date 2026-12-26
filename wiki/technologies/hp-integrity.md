@@ -11,7 +11,7 @@ vendor: "Hewlett-Packard"
 era: "2003-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'end-of-life', 'notes': 'HP Integrity servers (Itanium-based) reached end of support December 31, 2025. HP-UX on HP 9000 EOL was March 2021. Platform is fully end-of-life.', 'source': 'https://www.stromasys.com/resources/hp-ux-end-of-support/'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

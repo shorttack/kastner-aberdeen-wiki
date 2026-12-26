@@ -11,7 +11,7 @@ sector: "IT Consulting"
 status: "unknown"
 successor: ""
 years_active: "2006-present"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

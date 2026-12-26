@@ -11,15 +11,15 @@ sector: "broadband-equipment"
 status: "acquired"
 successor: "Cisco Systems"
 years_active: "1951-2005"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Scientific Atlanta
 
-> WebStar Cable Modem Gateway, Explorer 8000 home entertainment server [REVIEW]
+> WebStar Cable Modem Gateway, Explorer 8000 home entertainment server (Deferred Review)
 
 
 ## Top observations

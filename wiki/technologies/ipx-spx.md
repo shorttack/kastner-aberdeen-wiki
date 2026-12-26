@@ -11,7 +11,7 @@ vendor: "Novell"
 era: "1983-2000s"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-unsupported"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

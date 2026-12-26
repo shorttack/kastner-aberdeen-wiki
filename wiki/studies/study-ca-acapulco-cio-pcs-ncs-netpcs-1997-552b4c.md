@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.44
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,28 @@ prescience_obs_count: 10
 _Published 1997, author **Peter S. Kastner**, type **employer-record**._
 
 
+## Summary
+
+The 1997 study by Peter S. Kastner examined the late-1990s desktop dilemma involving three competing architectures: the Microsoft/Intel Wintel PC, the Oracle/Sun Network Computer (NC), and the Microsoft/Intel NetPC compromise [OBS-001]. The analysis focused on how desktop business drivers, including intranets, extranets, just-in-time supply chains, and globalization, influenced the suitability of each client architecture [OBS-002]. Kastner also introduced an end-user decision-making model consisting of analyze, decide, transact, and report steps as the new desktop workflow framework [OBS-003].
+
+Key findings indicated that the Wintel PC remained the default choice for general enterprise desktop use, while the NC and NetPC were suited only for limited use cases [OBS-004]. Specifically, the Network Computer was deemed appropriate for narrow task-worker or kiosk applications but unlikely to displace fat-client PCs for knowledge workers [OBS-005]. Furthermore, the NetPC, viewed as a compromise between the PC and NC, was assessed as unlikely to establish a durable category [OBS-006]. Intranets were identified as a primary driver for desktop investment [OBS-010].
+
+The material states that Kastner’s predictions regarding the NC and NetPC were verified by subsequent outcomes. The Network Computer failed as a commercial category, with Oracle and Sun winding down the effort by 2000 [OBS-008]. Similarly, the NetPC failed to establish a durable commercial category, and Microsoft and Intel quietly abandoned the NetPC branding by 1999 [OBS-009].
+
+Regarding the Wintel PC, the material notes that it remained the dominant enterprise desktop architecture through the 2000s [OBS-007]. It was later complemented, rather than replaced, by thin-client/VDI, Chromebooks, and web-SaaS, which vindicated Kastner’s 1997 framing over the decade [OBS-007]. Additionally, actual enterprise intranet adoption between 1997 and 2003 was consistent with the framing of intranets as a primary desktop investment driver [OBS-010].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Kastner's implicit framing: Wintel PC remains the default for general enterprise desktop use; NC/NetPC fit limited use cases. `[ps=5]`
-- Network Computer suited for narrow task-worker / kiosk use cases; unlikely to displace fat-client PC for knowledge workers. `[ps=5]`
-- NetPC as Microsoft/Intel compromise between PC and NC unlikely to establish a durable category. `[ps=5]`
-- Network Computer failed as a commercial category; Oracle/Sun's NC effort wound down by 2000. Kastner prediction verified. `[ps=5]`
-- NetPC failed to establish a durable commercial category; Microsoft and Intel quietly abandoned NetPC branding by 1999. Kastner prediction verified. `[ps=5]`
-- Expanded internal communications (intranets); expanded external communications (extranets); JIT supply chain; globalization eliminating distances. `[ps=4]`
-- Wintel PC remained the dominant enterprise desktop architecture through the 2000s; was later complemented (not replaced) by thin-client/VDI, Chromebooks, and web-SaaS — vindicating Kastner's 1997 framing over the decade. `[ps=4]`
-- Intranets framed as a primary desktop investment driver — consistent with actual enterprise intranet adoption 1997-2003. `[ps=4]`
-- Analyze -> Decide -> Transact -> Report framework taught as the new desktop workflow model. `[ps=3]`
-- Desktop business drivers; PC/NC/NetPC choice dilemma; Microsoft/Intel approach; Network Computing approach; where each architecture is best suited. `[ps=0]`
+- [OBS-004] Kastner's implicit framing: Wintel PC remains the default for general enterprise desktop use; NC/NetPC fit limited use cases. `[ps=5]`
+- [OBS-005] Network Computer suited for narrow task-worker / kiosk use cases; unlikely to displace fat-client PC for knowledge workers. `[ps=5]`
+- [OBS-006] NetPC as Microsoft/Intel compromise between PC and NC unlikely to establish a durable category. `[ps=5]`
+- [OBS-008] Network Computer failed as a commercial category; Oracle/Sun's NC effort wound down by 2000. Kastner prediction verified. `[ps=5]`
+- [OBS-009] NetPC failed to establish a durable commercial category; Microsoft and Intel quietly abandoned NetPC branding by 1999. Kastner prediction verified. `[ps=5]`
+- [OBS-002] Expanded internal communications (intranets); expanded external communications (extranets); JIT supply chain; globalization eliminating distances. `[ps=4]`
+- [OBS-007] Wintel PC remained the dominant enterprise desktop architecture through the 2000s; was later complemented (not replaced) by thin-client/VDI, Chromebooks, and web-SaaS — vindicating Kastner's 1997 framing over the decade. `[ps=4]`
+- [OBS-010] Intranets framed as a primary desktop investment driver — consistent with actual enterprise intranet adoption 1997-2003. `[ps=4]`
+- [OBS-003] Analyze -> Decide -> Transact -> Report framework taught as the new desktop workflow model. `[ps=3]`
+- [OBS-001] Desktop business drivers; PC/NC/NetPC choice dilemma; Microsoft/Intel approach; Network Computing approach; where each architecture is best suited. `[ps=0]`

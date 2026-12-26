@@ -3,7 +3,7 @@ title: "Coopers & Lybrand"
 slug: "coopers-lybrand"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "coopers-lybrand"
 entity_type: "company"
@@ -13,18 +13,13 @@ successor: "PricewaterhouseCoopers (1998)"
 years_active: "1854-1998"
 occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 1.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Coopers & Lybrand
 
-> lpha is Ready|Sloane, Tim|Technology<br>Viewpoint|| |Jun-96|Coopers & Lybrand:  SAP America Global Logo Partner|Irving, Susan|Profile|| |
-
-
-## Summary
-
-
+> lpha is Ready|Sloane, Tim|Technology<br>Viewpoint|| |Jun-96|Coopers & Lybrand: SAP America Global Logo Partner|Irving, Susan|Profile|| |
 
 
 ## Top observations

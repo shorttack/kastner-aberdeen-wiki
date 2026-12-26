@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "hy-tek-mfg"
 entity_type: "company"
 sector: "PC-manufacturing"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: ""
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

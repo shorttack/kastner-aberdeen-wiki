@@ -11,9 +11,9 @@ vendor: "MySQL AB / Sun / Oracle"
 era: "1995-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

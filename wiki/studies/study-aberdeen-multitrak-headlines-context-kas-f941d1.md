@@ -16,11 +16,11 @@ source_file: "Dev-DOPS-1991-09-Multitrak-9.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.8
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,26 @@ prescience_obs_count: 10
 _Published 1991, author **Peter S. Kastner — Vice-President, Aberdeen Group, Inc.**, type **conference-presentation**._
 
 
+## Summary
+
+The 1991 conference presentation by Peter S. Kastner, Vice-President of the Aberdeen Group [OBS-007], examined the concepts of downsizing and cooperative processing within the context of corporate IT strategy [OBS-002]. Kastner introduced his signature Spoke-Node-Ring planning model, which structures the organization into a Corporate Data Node, Spoke Nodes, a Middle Manager Ring, and Data Collection nodes [OBS-001]. The study defined downsizing both operationally, as moving MIS functions down the organizational hierarchy, and technically, as migrating computer-based functions from central mainframes to dispersed systems [OBS-002].
+
+Key findings were illustrated through three case histories involving banking, manufacturing, and automotive sectors. In the banking sector, a regional bank increased its corporate cash-management share by utilizing multiple minicomputers [OBS-006]. The manufacturing case described a three-year migration from a central 4381 system to plant rings, executed with a systems integrator that assumed development risk [OBS-005]. The automotive case involved moving program development from mainframes to desktop systems, which initially caused a programmer revolt but eventually led to acceptance [OBS-004].
+
+Despite the shift to desktop systems in the automotive example, the outcome revealed that while more applications were released, demand increased correspondingly, resulting in no reduction of the development backlog [OBS-004]. The presentation also addressed cooperative processing, outlining four IBM models including Remote Presentation, Remote Database, IBM’s definition involving OS/2 R2, CICS, and DB2, and a user-desired model featuring SAA with DB2 circa 1994 [OBS-009]. Additionally, the study highlighted application development tools, referencing a quote from IBM Senior VP George H. Conrades regarding the disparity between processing power and code production rates [OBS-003].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- migrating-computer-functions-from-central-mainframe-to-dispersed-systems `[ps=5]`
-- more-apps-released-more-demanded-no-backlog-reduction `[ps=5]`
-- Cross-Life-Cycle-Application-Development-Platform-Repository `[ps=4]`
-- CASE-workstation-on-LAN `[ps=4]`
-- deck-page-Spoke-Node-Ring-Planning-Model `[ps=0]`
-- 100-MIPS-vs-10-LOC-per-day `[ps=0]`
-- three-year-migration-with-SI-taking-dev-risk `[ps=0]`
-- low-cost-spoiler-for-mainframe-competitors `[ps=0]`
-- Vice-President-Aberdeen-Group `[ps=0]`
-- DEC-Prime-Computer-Stratus-Computer-Arthur-D-Little `[ps=0]`
+- [OBS-002] migrating-computer-functions-from-central-mainframe-to-dispersed-systems `[ps=5]`
+- [OBS-004] more-apps-released-more-demanded-no-backlog-reduction `[ps=5]`
+- [OBS-008] Cross-Life-Cycle-Application-Development-Platform-Repository `[ps=4]`
+- [OBS-010] CASE-workstation-on-LAN `[ps=4]`
+- [OBS-001] deck-page-Spoke-Node-Ring-Planning-Model `[ps=0]`
+- [OBS-003] 100-MIPS-vs-10-LOC-per-day `[ps=0]`
+- [OBS-005] three-year-migration-with-SI-taking-dev-risk `[ps=0]`
+- [OBS-006] low-cost-spoiler-for-mainframe-competitors `[ps=0]`
+- [OBS-007] Vice-President-Aberdeen-Group `[ps=0]`
+- [OBS-009] DEC-Prime-Computer-Stratus-Computer-Arthur-D-Little `[ps=0]`

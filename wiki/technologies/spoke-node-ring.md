@@ -11,9 +11,9 @@ vendor: "Aberdeen Group"
 era: "1990-1995"
 lifecycle_at_study: "active-Aberdeen-framework"
 lifecycle_current: "conceptually-superseded-by-cloud-edge"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

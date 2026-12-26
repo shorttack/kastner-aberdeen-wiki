@@ -11,9 +11,9 @@ sector: "tech-magazine"
 status: "defunct-print"
 successor: "IDG (online only since 2013)"
 years_active: "1983-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

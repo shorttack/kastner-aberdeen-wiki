@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "lou-gerstner"
 entity_type: "person"
 sector: "IBM-executive"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1993-2002"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

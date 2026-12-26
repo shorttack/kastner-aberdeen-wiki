@@ -2,16 +2,16 @@
 title: "MVIP (Multi-Vendor Integration Protocol)"
 slug: "tech-s1-006"
 page_type: "technology"
-tags: ["type/technology", "category/networking-protocol", "era/1990s-2000s"]
+tags: ["type/technology", "category/CT Hardware Bus", "era/1990s"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "TECH-S1-006"
-category: "networking-protocol"
+category: "CT Hardware Bus"
 vendor: "Natural MicroSystems (champion)"
-era: "1990s-2000s"
+era: "1990s"
 lifecycle_at_study: "Mature"
 lifecycle_current: "Obsolete"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

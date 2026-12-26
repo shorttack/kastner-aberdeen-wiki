@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "dan-tanner"
 entity_type: "person"
 sector: "Market Research / IT Consulting"
-status: "unknown [REVIEW]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1990s-2000s"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

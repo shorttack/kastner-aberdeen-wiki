@@ -16,11 +16,11 @@ source_file: "Analyst-market-1998-03-WSJ-9.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 1.74
+prescience_mean: 3.3
 prescience_obs_count: 19
 ---
 
@@ -38,24 +38,37 @@ prescience_obs_count: 19
 _Published 1998, author **William M. Bulkeley (The Wall Street Journal)**, type **news-article**._
 
 
+## Summary
+
+The Wall Street Journal article examines the rapid growth and business models of U.S. computer-industry research firms, noting that revenue for these firms was forecast to rise approximately 28% in 1998 to reach $3 billion [OBS-001]. The piece profiles major players in this emerging industry, including Gartner Group, Forrester, Meta Group, Aberdeen, Giga Group, International Data Corporation, Intelliquest, and Yankee Group, detailing their analyst counts, positioning, and primary customer bases [OBS-002][OBS-003][OBS-004][OBS-005][OBS-006][OBS-007][OBS-008][OBS-009][OBS-010].
+
+Key findings highlight the financial attractiveness of the analyst business model, which generates 80% recurring revenue and maintains 15-20% pretax operating margins [OBS-011]. The article contrasts this with traditional consulting firms like McKinsey, which Forrester president George Colony described as merely selling time like dentists, whereas firms like Forrester boost profits through leverage via publishing and conferences [OBS-012]. Client value is derived from accessing expertise that is not cost-effective to maintain full-time on staff, though some organizations, such as IPL Energy, have cut subscriptions to gather equivalent content from the Internet [OBS-015][OBS-016].
+
+Vendor spending on these services is portrayed as a necessity, with HP’s computer division spending $4 million annually on analyst subscriptions due to pressure from salespeople who view it as a basic ransom [OBS-013]. The article also notes specific revenue growth for major firms in 1997, with Gartner reaching $511.2 million, Meta Group at $51.2 million, and Forrester at $40.4 million [OBS-002][OBS-003][OBS-004]. Additionally, the text mentions that Gideon Gartner left his former firm to establish the Giga Group in 1995, creating a direct competitor [OBS-018].
+
+The material includes a forecast that worldwide sales of IT computers and software would reach $835 billion in 1998, representing a 10% increase [OBS-019]. It also references a 1986 prediction by a Gartner analyst that IBM, AT&T, Fujitsu, and Hitachi would dominate the computer universe by 1996, noting that only IBM remained a significant player at the time of writing [OBS-017].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- 80% recurring revenue; 15-20% pretax operating margins — 'very attractive business model' `[ps=4]`
-- HP computer division $4M/year analyst subscriptions; salespeople pressure vendors ('pay your basic ransom') `[ps=4]`
-- You're buying expertise that it doesn't make sense to have full time on staff `[ps=4]`
-- In 1986 a Gartner analyst predicted 4 companies (IBM, AT&T, Fujitsu, Hitachi) would dominate the computer universe by 1996 — only IBM remains a player `[ps=4]`
-- 135 analysts; 'Best market numbers, building consulting'; main buyer = computer makers, Wall St. `[ps=3]`
-- 75 analysts; 'Internet delivery, sharp analysis'; main buyer = CIOs and below `[ps=3]`
-- The giant; tries to cover all IT issues; main buyer = everyone in IT `[ps=3]`
-- Traditional consultants like McKinsey 'are only selling their time — they're like dentists'; Forrester boosts profit via publishing/conference leverage `[ps=3]`
-- If Hewitt had followed Meta/Gartner advice to replace IBM mainframes with distributed Unix 5 years ago, we couldn't do what we're doing today `[ps=3]`
-- Cut $60,000/year Gartner subscription; gathers equivalent content from the Internet `[ps=2]`
-- U.S. computer-industry research firms' revenue to rise ~28% in 1998 to $3 billion `[ps=0]`
-- $511.2M 1997 revenue, +30% YoY; 550 analysts; Stamford CT `[ps=0]`
-- $51.2M 1997 revenue, +38% YoY; 111 analysts; Stamford CT `[ps=0]`
-- $40.4M 1997 revenue, +62% YoY; 75 analysts; Cambridge MA `[ps=0]`
-- 35 analysts/researchers; positioned as 'marketing consulting, training'; main buyer = computer makers `[ps=0]`
-- 100 analysts; 'Opinionated telecom experts'; main buyer = telecom/network buyers `[ps=0]`
-- 75 analysts; 'Trend-spotting'; main buyer = CIOs, marketers `[ps=0]`
-- Gideon Gartner left and set up Giga Group in 1995; competes with his former firm `[ps=0]`
-- Worldwide sales of IT computers/software to reach $835 billion in 1998, +10% `[ps=0]`
+- [OBS-011] 80% recurring revenue; 15-20% pretax operating margins — 'very attractive business model' `[ps=4]`
+- [OBS-013] HP computer division $4M/year analyst subscriptions; salespeople pressure vendors ('pay your basic ransom') `[ps=4]`
+- [OBS-015] You're buying expertise that it doesn't make sense to have full time on staff `[ps=4]`
+- [OBS-017] In 1986 a Gartner analyst predicted 4 companies (IBM, AT&T, Fujitsu, Hitachi) would dominate the computer universe by 1996 — only IBM remains a player `[ps=4]`
+- [OBS-006] 135 analysts; 'Best market numbers, building consulting'; main buyer = computer makers, Wall St. `[ps=3]`
+- [OBS-007] 75 analysts; 'Internet delivery, sharp analysis'; main buyer = CIOs and below `[ps=3]`
+- [OBS-010] The giant; tries to cover all IT issues; main buyer = everyone in IT `[ps=3]`
+- [OBS-012] Traditional consultants like McKinsey 'are only selling their time — they're like dentists'; Forrester boosts profit via publishing/conference leverage `[ps=3]`
+- [OBS-014] If Hewitt had followed Meta/Gartner advice to replace IBM mainframes with distributed Unix 5 years ago, we couldn't do what we're doing today `[ps=3]`
+- [OBS-016] Cut $60,000/year Gartner subscription; gathers equivalent content from the Internet `[ps=2]`
+- [OBS-001] U.S. computer-industry research firms' revenue to rise ~28% in 1998 to $3 billion `[ps=0]`
+- [OBS-002] $511.2M 1997 revenue, +30% YoY; 550 analysts; Stamford CT `[ps=0]`
+- [OBS-003] $51.2M 1997 revenue, +38% YoY; 111 analysts; Stamford CT `[ps=0]`
+- [OBS-004] $40.4M 1997 revenue, +62% YoY; 75 analysts; Cambridge MA `[ps=0]`
+- [OBS-005] 35 analysts/researchers; positioned as 'marketing consulting, training'; main buyer = computer makers `[ps=0]`
+- [OBS-008] 100 analysts; 'Opinionated telecom experts'; main buyer = telecom/network buyers `[ps=0]`
+- [OBS-009] 75 analysts; 'Trend-spotting'; main buyer = CIOs, marketers `[ps=0]`
+- [OBS-018] Gideon Gartner left and set up Giga Group in 1995; competes with his former firm `[ps=0]`
+- [OBS-019] Worldwide sales of IT computers/software to reach $835 billion in 1998, +10% `[ps=0]`

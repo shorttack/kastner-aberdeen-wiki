@@ -9,9 +9,9 @@ entity_id: "wells-fargo"
 entity_type: "company"
 sector: "Banking / Financial Services"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1852-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

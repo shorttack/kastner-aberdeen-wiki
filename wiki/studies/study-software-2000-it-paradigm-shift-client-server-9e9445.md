@@ -40,14 +40,14 @@ _Published 1994, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- Multi-year IT projects are like a boxing match — by round 12, both sides are exhausted; paradigm shifts make this worse
-- Companies must start over with some applications — incremental adaptation isn't enough across paradigm shifts
-- Mainframes aren't going away — role shifts to managing large-scale data networks
-- Mainframes will remain in production indefinitely managing large-scale data networks
-- [DEFERRED]
-- If users don't figure out where they want to be in 3 years, they're in deep trouble
-- MIS organizations face a forking choice: technological-overlord roles (security, corporate comms, network, training) versus business-close roles delivering competitive advantage
-- MIS roles will increasingly bifurcate into infrastructure-overlord and business-partner tracks
-- [DEFERRED]
-- Future MIS roles include security, corporate comms infrastructure, network management, and training
-- The MIS career choice between technological overlord and business-close role determines whether IT delivers competitive advantage
+- [OBS-001] Multi-year IT projects are like a boxing match — by round 12, both sides are exhausted; paradigm shifts make this worse
+- [OBS-002] Companies must start over with some applications — incremental adaptation isn't enough across paradigm shifts
+- [OBS-003] Mainframes aren't going away — role shifts to managing large-scale data networks
+- [OBS-004] Mainframes will remain in production indefinitely managing large-scale data networks
+- [OBS-005] [DEFERRED]
+- [OBS-006] If users don't figure out where they want to be in 3 years, they're in deep trouble
+- [OBS-007] MIS organizations face a forking choice: technological-overlord roles (security, corporate comms, network, training) versus business-close roles delivering competitive advantage
+- [OBS-008] MIS roles will increasingly bifurcate into infrastructure-overlord and business-partner tracks
+- [OBS-009] [DEFERRED]
+- [OBS-010] Future MIS roles include security, corporate comms infrastructure, network management, and training
+- [OBS-011] The MIS career choice between technological overlord and business-close role determines whether IT delivers competitive advantage

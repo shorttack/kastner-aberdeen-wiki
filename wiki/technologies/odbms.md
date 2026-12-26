@@ -11,9 +11,9 @@ vendor: "Multiple (ObjectStore, Versant, etc.)"
 era: "1990s-present"
 lifecycle_at_study: "declining"
 lifecycle_current: "obsolete"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.78
+prescience_mean: 4.86
 prescience_obs_count: 9
 ---
 

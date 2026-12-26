@@ -13,7 +13,7 @@ lifecycle_at_study: "declining"
 lifecycle_current: "legacy-end-of-life"
 occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 3.29
+prescience_mean: 3.83
 prescience_obs_count: 7
 ---
 

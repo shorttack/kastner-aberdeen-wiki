@@ -11,7 +11,7 @@ sector: "trade-media"
 status: "merged-into-edn"
 successor: "Folded into EDN/EE Times umbrella"
 years_active: "1957-2005"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

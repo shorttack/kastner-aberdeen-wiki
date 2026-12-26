@@ -13,7 +13,7 @@ successor: "Motorola Inc."
 years_active: "2001-2008"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 4.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

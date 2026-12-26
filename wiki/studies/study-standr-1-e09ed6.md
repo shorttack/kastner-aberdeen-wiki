@@ -34,5 +34,5 @@ _Published 2026, author **Peter S. Kastner**, type **other-research**._
 
 ## Top observations
 
-- Personal fax cover sheet template; recipient Michael Lindgren; subject 'Claim'; 5 pages total
-- Peter S. Kastner; St. Andrew's Episcopal; Wellesley MA 02409; 617-854-5221 (days); 781-237-6537 (fax)
+- [OBS-001] Personal fax cover sheet template; recipient Michael Lindgren; subject 'Claim'; 5 pages total
+- [OBS-002] Peter S. Kastner; St. Andrew's Episcopal; Wellesley MA 02409; 617-854-5221 (days); 781-237-6537 (fax)

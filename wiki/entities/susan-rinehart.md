@@ -8,7 +8,7 @@ source_csv: "_master_entities.csv"
 entity_id: "susan-rinehart"
 entity_type: "person"
 sector: "Aberdeen Marketing"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1990s"
 occurrence_count: 0

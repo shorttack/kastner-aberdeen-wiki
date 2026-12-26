@@ -11,7 +11,7 @@ sector: "journalist"
 status: "active"
 successor: ""
 years_active: "1980s-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Ronald Rosenberg
 
 > Boston Globe Staff reporter; 1987 XA2000 launch piece
+>
+> [merged from ronald-rosenberg-bg] Boston Globe Emerging Business columnist; bylined the listing
 
 
 ## Top observations

@@ -11,9 +11,9 @@ sector: "consumer-protection"
 status: "reorganized"
 successor: "BBB National Programs 2019"
 years_active: "1912-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -9,9 +9,9 @@ entity_id: "agenda-computing"
 entity_type: "company"
 sector: "mobile-computing"
 status: "dissolved"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1999-2003"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

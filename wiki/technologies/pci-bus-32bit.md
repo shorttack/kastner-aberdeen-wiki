@@ -11,7 +11,7 @@ vendor: "PCI-SIG"
 era: "1993-2010"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-replaced-by-PCIe"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ sector: "standards"
 status: "dissolved"
 successor: "Dissolved ~1993 after COSE agreement unified Unix camps"
 years_active: "1988-1993"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

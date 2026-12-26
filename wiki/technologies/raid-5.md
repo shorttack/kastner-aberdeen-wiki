@@ -11,9 +11,9 @@ vendor: "Industry Standard"
 era: "1990s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'RAID 5 use has declined (dropped to 12% of Linux RAID deployments in 2025 from 30% in 2020) as organizations move to RAID 6/10 for large arrays. Still in active use, particularly for smaller arrays.', 'source': 'https://commandlinux.com/statistics/raid-configuration-usage-statistics-on-linux-servers/'}"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

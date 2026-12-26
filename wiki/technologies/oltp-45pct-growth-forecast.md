@@ -13,7 +13,7 @@ lifecycle_at_study: "forecast-1987"
 lifecycle_current: "directionally-correct"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 1.71
+prescience_mean: null
 prescience_obs_count: 7
 ---
 

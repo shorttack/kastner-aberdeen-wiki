@@ -9,17 +9,19 @@ entity_id: "sanjay-kumar"
 entity_type: "person"
 sector: "enterprise-software"
 status: "resigned-indicted"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1980s-2006"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Sanjay Kumar
 
-> used on meeting customer requirements.   ## **Who’s Who**   Sanjay Kumar, Chairman and CEO; Russell Artzt, EVP Alliances and eTrust
+> used on meeting customer requirements. ## **Who’s Who** Sanjay Kumar, Chairman and CEO; Russell Artzt, EVP Alliances and eTrust
+>
+> [merged from sanjay-kumar-ca] CA CEO 2000-2004; convicted of accounting fraud 2006
 
 
 ## Top observations

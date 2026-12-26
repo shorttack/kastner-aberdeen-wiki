@@ -11,7 +11,7 @@ sector: "software"
 status: "dissolved"
 successor: "Dissolved late 1990s; Galaxy framework discontinued"
 years_active: "1988-1998"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

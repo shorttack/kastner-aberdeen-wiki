@@ -11,7 +11,7 @@ sector: "consumer-services"
 status: "dissolved"
 successor: "supplanted by online dating services"
 years_active: "1965-late-1960s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

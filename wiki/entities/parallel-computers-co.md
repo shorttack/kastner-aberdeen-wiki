@@ -11,15 +11,17 @@ sector: "fault-tolerant-computing"
 status: "defunct"
 successor: "Santa Cruz CA; defunct early 1990s"
 years_active: "1980s-1990s"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Parallel Computers Co.
 
 > Unix-based fault-tolerant systems; cited 1987 Computerworld article
+>
+> [merged from parallel-computers-inc] Santa Cruz CA; Unix-based FT for telecom and law enforcement
 
 
 ## Top observations

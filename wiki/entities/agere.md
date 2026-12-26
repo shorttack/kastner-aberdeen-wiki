@@ -11,7 +11,7 @@ sector: "semiconductor"
 status: "acquired"
 successor: "LSI Corporation"
 years_active: "2000-2007"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Agere Systems
 
 > Target account
+>
+> [merged from agere-systems] .........................................................39 Agere Systems Inc. ......................................................
 
 
 ## Top observations

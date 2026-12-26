@@ -11,7 +11,7 @@ sector: "Technology"
 status: "Evolved"
 successor: "SaaS e-commerce platforms (Shopify Magento etc.)"
 years_active: "1996-2005"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

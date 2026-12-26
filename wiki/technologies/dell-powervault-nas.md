@@ -13,13 +13,15 @@ lifecycle_at_study: "active"
 lifecycle_current: "obsolete"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Dell PowerVault NAS
 
 > PowerVault 775N, 770N (midrange file servers), 745N (entry-level); Windows Storage Server 2003 based.
+>
+> [merged from powervault-nas] PowerVault 775N, 770N (midrange), 745N (entry-level) NAS servers.
 
 
 ## Top observations

@@ -11,9 +11,9 @@ sector: "interactive-TV, digital-broadcasting"
 status: "dissolved"
 successor: "unknown"
 years_active: "1993-1998"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 1.24
+prescience_mean: 3.0
 prescience_obs_count: 17
 ---
 
@@ -33,7 +33,7 @@ prescience_obs_count: 17
 - Point-of-sale model with direct private phone line to financial institution; no SSL required `[ps=2]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]
 - 4x lower bandwidth at equivalent picture quality `[ps=0]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]
 - Up to 100:1 `[ps=0]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]
-- $300 retail PC add-in board (1998 estimate) `[ps=0]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]
+- $300 retail CD-ROM recorder (1998 estimate) `[ps=0]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]
 - Up to 60% according to Aberdeen research `[ps=0]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]
 - $100 million+ `[ps=0]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]
 - Internet launch mid-1997; cable TV to follow `[ps=0]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]

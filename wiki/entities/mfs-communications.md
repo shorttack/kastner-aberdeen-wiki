@@ -13,7 +13,7 @@ successor: "WorldCom / MCI / Verizon Business"
 years_active: "1988-1996"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.71
+prescience_mean: 3.0
 prescience_obs_count: 14
 ---
 

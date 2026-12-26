@@ -7,13 +7,13 @@ tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "vm-os"
 category: "platform"
-vendor: "ibm-corporation"
+vendor: "ibm"
 era: "1972-2000"
 lifecycle_at_study: "declining"
 lifecycle_current: "[DEFERRED]"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

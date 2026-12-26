@@ -13,7 +13,7 @@ successor: "Acquired by Lucent Technologies for $246M in August 1999"
 years_active: "1994-1999"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.14
+prescience_mean: null
 prescience_obs_count: 7
 ---
 

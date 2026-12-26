@@ -10,10 +10,10 @@ entity_type: "end-user"
 sector: "technology distribution / research"
 status: "dissolved"
 successor: "General Electric -> acquired by Ingram Micro"
-years_active: "[DEFERRED]"
-occurrence_count: 3
+years_active: "Deferred Review"
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 1.44
+prescience_mean: 4.8
 prescience_obs_count: 16
 ---
 
@@ -24,7 +24,13 @@ prescience_obs_count: 16
 
 ## Summary
 
+Intelligent Electronics, Inc. (IE) operated in the PC distribution sector during a period of significant industry consolidation. In 1994, the industry was shrinking from more than ten players to two or three major full-line distributors, a shift that squeezed mid-tier competitors through margin compression ([[study-kastner-ie-v-andersen-expert-report-3de98a|OBS-036]]). Within this environment, IE’s long-term viability was considered questionable regardless of its IT outcomes, as the market structure favored larger entities ([[study-kastner-ie-v-andersen-expert-report-3de98a|OBS-010]]). Consequently, IE experienced a decline in market share as competitors Ingram Micro and Tech Data leveraged scale advantages and lower margins to gain ground ([[study-kastner-ie-v-andersen-expert-report-3de98a|OBS-042]]).
 
+The company became the subject of high-profile litigation, IE v. Andersen Consulting LLP, which centered on a failed $17 million ERP project involving order management, inventory, warehouse, and financial accounting systems ([[study-psk-litigation-b452e6|OBS-011]]). A key legal issue concerned whether Andersen should have recommended replacing IE’s existing HP 3000 computer system, raising questions about technology maturity and fitness for purpose in the mid-1990s ([[study-psk-litigation-b452e6|OBS-012]]). Kastner served as a fact expert witness for the defendant, Andersen Consulting, producing a 129-page report for the case, which was settled the day before trial ([[study-psk-litigation-b452e6|OBS-011]]). This involvement was also noted in the context of Kastner’s expert witness practice in 1993 ([[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015|OBS-056]]).
+
+Analysts assessed that even a successful IT implementation would likely not have ensured IE’s survival due to structural industry dynamics ([[study-kastner-ie-v-andersen-expert-report-3de98a|OBS-045]]). The consensus was that while IT improvements were necessary, they were not sufficient to counter the pressures of consolidation, leading to the prediction that IE would likely be acquired or dissolved ([[study-kastner-ie-v-andersen-expert-report-3de98a|OBS-045]]). The entity is currently listed with a status of dissolved [Status].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

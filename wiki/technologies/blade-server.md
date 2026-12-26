@@ -11,9 +11,9 @@ vendor: "Multiple (RLX, HP, IBM, Dell)"
 era: "2001-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.62
+prescience_mean: null
 prescience_obs_count: 8
 ---
 

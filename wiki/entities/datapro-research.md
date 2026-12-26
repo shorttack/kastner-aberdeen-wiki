@@ -11,7 +11,7 @@ sector: "IT-research"
 status: "acquired"
 successor: "Gartner (1997)"
 years_active: "1969-1997"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

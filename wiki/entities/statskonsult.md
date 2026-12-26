@@ -11,7 +11,7 @@ sector: "government-consulting"
 status: "merged"
 successor: "DIFI/Digdir (2007)"
 years_active: "1989-2007"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

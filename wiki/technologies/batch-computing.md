@@ -11,9 +11,9 @@ vendor: "IBM/Burroughs/UNIVAC"
 era: "1950s-1970s"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

@@ -11,7 +11,7 @@ sector: "IT-research-and-advisory"
 status: "defunct"
 successor: "Aberdeen Group (acquired by Harte-Hanks 2006)"
 years_active: "~2001"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

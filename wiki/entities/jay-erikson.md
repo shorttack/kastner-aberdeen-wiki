@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "jay-erikson"
 entity_type: "person"
 sector: "Software Development"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

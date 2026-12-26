@@ -11,9 +11,9 @@ vendor: "Industry Standard"
 era: "2003-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.77
+prescience_mean: 3.6
 prescience_obs_count: 13
 ---
 

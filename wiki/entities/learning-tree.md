@@ -11,7 +11,7 @@ sector: "IT-training"
 status: "active"
 successor: "[none]"
 years_active: "1974-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

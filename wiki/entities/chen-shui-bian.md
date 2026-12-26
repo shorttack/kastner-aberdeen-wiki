@@ -8,8 +8,8 @@ source_csv: "_master_entities.csv"
 entity_id: "chen-shui-bian"
 entity_type: "person"
 sector: "politics"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "2000-2008"
 occurrence_count: 1
 prescience_max: null

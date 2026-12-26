@@ -3,7 +3,7 @@ title: "John J. Cullinane"
 slug: "john-cullinane"
 page_type: "entity"
 tags: ["type/entity", "entity-type/person"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "john-cullinane"
 entity_type: "person"
@@ -11,20 +11,15 @@ sector: "technology-executive"
 status: "unknown"
 successor: ""
 years_active: "1960s-present"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # John J. Cullinane
 
 > Former PHI salesman who saw payroll-package commercial potential; founded Cullinet. | Source: Referenced in Aberdeen archive context; current status not publicly verifiable
-
-
-## Summary
-
-
 
 
 ## Top observations

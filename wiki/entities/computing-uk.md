@@ -11,7 +11,7 @@ sector: "tech-publishing"
 status: "active"
 successor: "Incisive Media/CCM"
 years_active: "1973-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

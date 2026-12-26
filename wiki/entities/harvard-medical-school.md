@@ -9,17 +9,17 @@ entity_id: "harvard-medical-school"
 entity_type: "institution"
 sector: "higher-education"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1782-present"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Harvard Medical School
 
-> ficant Mobile Data Deployments   ## **Table of Contents**   Harvard Medical School and AvantGo: Teaching Tomorrow’s Leading Physicians with Mo
+> ficant Mobile Data Deployments ## **Table of Contents** Harvard Medical School and AvantGo: Teaching Tomorrow’s Leading Physicians with Mo
 
 
 ## Top observations

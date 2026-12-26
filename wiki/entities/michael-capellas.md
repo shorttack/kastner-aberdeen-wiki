@@ -3,28 +3,23 @@ title: "Michael Capellas"
 slug: "michael-capellas"
 page_type: "entity"
 tags: ["type/entity", "entity-type/person"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "michael-capellas"
 entity_type: "person"
 sector: "enterprise-computing"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1998-present"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Michael Capellas
 
-> Stands Up to be Counted**   ## **November 15, 2002**   With Michael Capellas' resignation as president of Hewlett-Packard, the stock mar
-
-
-## Summary
-
-
+> Stands Up to be Counted** ## **November 15, 2002** With Michael Capellas' resignation as president of Hewlett-Packard, the stock mar
 
 
 ## Top observations

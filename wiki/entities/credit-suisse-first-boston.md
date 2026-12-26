@@ -11,15 +11,15 @@ sector: "Financial Services"
 status: "rebranded"
 successor: "Credit Suisse (2006) -> UBS (2023)"
 years_active: "1978-2005"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Credit Suisse First Boston
 
-> keep such projects to a minimum.  The larger companies like Credit Suisse First Boston, which uses the PeopleSoft suite, and Beneficial Life, an O
+> keep such projects to a minimum. The larger companies like Credit Suisse First Boston, which uses the PeopleSoft suite, and Beneficial Life, an O
 
 
 ## Top observations

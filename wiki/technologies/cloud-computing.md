@@ -3,7 +3,7 @@ title: "Cloud Computing / SaaS Platforms"
 slug: "cloud-computing"
 page_type: "technology"
 tags: ["type/technology", "category/paradigm", "era/2005-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "cloud-computing"
 category: "paradigm"
@@ -11,7 +11,7 @@ vendor: "Amazon, Microsoft, Google"
 era: "2005-present"
 lifecycle_at_study: "early-mainstream"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Cloud computing is the dominant infrastructure paradigm. AWS, Azure, Google Cloud all posting strong growth. Worldwide cloud market exceeds $600B annually.', 'source': 'General knowledge'}"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
 prescience_mean: 4.0
 prescience_obs_count: 11
@@ -20,11 +20,6 @@ prescience_obs_count: 11
 # Cloud Computing / SaaS Platforms
 
 > A significant analytical miss for Kastner: he understood compute commoditization but did not anticipate infrastructure migrating to shared utility services rather than enterprise-owned commodity hardware.
-
-
-## Summary
-
-
 
 
 ## Top observations

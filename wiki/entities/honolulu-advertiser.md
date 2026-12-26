@@ -11,7 +11,7 @@ sector: "news-media"
 status: "dissolved"
 successor: "Merged into Honolulu Star-Advertiser (2010)"
 years_active: "1856-2010"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

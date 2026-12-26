@@ -11,15 +11,17 @@ vendor: "IBM"
 era: "1986-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # IBM NetView
 
 > IBM network management; became Tivoli NetView; IBM NetView for z/OS still active
+>
+> [merged from netview] Mentioned as part of whole RS/6000 story
 
 
 ## Top observations

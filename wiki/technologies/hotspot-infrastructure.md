@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Public Wi-Fi hotspot infrastructure is active and growing. Global market ~$5.6B in 2024, projected CAGR of 15.4% through 2034. Wi-Fi 6 hotspots expanding significantly.', 'source': 'https://www.researchandmarkets.com/reports/6112977/wi-fi-hotspot-market-report-forecast'}"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

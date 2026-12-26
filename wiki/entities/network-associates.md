@@ -11,9 +11,9 @@ sector: "Network Security / IT Management"
 status: "dissolved"
 successor: "Intel -> TPG -> McAfee -> STG"
 years_active: "1997-2004"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

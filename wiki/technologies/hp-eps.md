@@ -11,9 +11,9 @@ vendor: "Hewlett-Packard"
 era: "1995-2002"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.09
+prescience_mean: 2.88
 prescience_obs_count: 11
 ---
 
@@ -35,3 +35,4 @@ prescience_obs_count: 11
 - 17,826 tpmC at $396/tpmC (48 processors, T-Class SMP nodes, Oracle 7.3); second highest published result as of July 1996 `[ps=0]` — [[study-aberdeen-1996-hp-enterprise-parallel-server-scalable-performance]]
 - H2 1998: support for 768 processors (64 SMP nodes x 12 processors); interconnect target 10 km by 3Q97 `[ps=0]` — [[study-aberdeen-1996-hp-enterprise-parallel-server-scalable-performance]]
 - Each K-Class or T-Class SMP node: multi-processor, high-performance compute unit; T-Class supports up to 14-way SMP `[ps=0]` — [[study-aberdeen-1996-hp-enterprise-parallel-server-scalable-performance]]
+- HP's Enterprise Parallel Server posted the second-highest TPC-C result published at the time, yet most decision makers Aberdeen interviewed did not know it existed. — [[study-2026-kastner-hp-after-minicomputer]]

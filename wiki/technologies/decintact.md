@@ -11,9 +11,9 @@ vendor: "Digital Equipment Corporation"
 era: "1980s-1990s"
 lifecycle_at_study: "active-product"
 lifecycle_current: "legacy-discontinued"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 1.75
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

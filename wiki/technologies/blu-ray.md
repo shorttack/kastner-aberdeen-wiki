@@ -11,7 +11,7 @@ vendor: "Sony/Blu-ray-Disc-Association"
 era: "2003-present"
 lifecycle_at_study: "pre-launch"
 lifecycle_current: "mature-but-streaming-displaced"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Blu-ray Disc
 
 > BDZ-S77 launch 2003-04-10 verified.
+>
+> [merged from blu-ray-format] Won format war 2008; remains niche media format
 
 
 ## Top observations

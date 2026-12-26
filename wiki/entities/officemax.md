@@ -11,9 +11,9 @@ sector: "PC-retail"
 status: "acquired"
 successor: "Merged with Office Depot 2013"
 years_active: "1988-2013"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

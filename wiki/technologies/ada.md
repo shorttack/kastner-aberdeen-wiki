@@ -11,7 +11,7 @@ vendor: "US DoD"
 era: "1983-present"
 lifecycle_at_study: "niche"
 lifecycle_current: "niche"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Ada
 
 > Confined to federal government; DoD mandate sustained installed base
+>
+> [merged from ada-language] Ranked #8 in Prime future language priority — emerging at time of writing.
 
 
 ## Top observations

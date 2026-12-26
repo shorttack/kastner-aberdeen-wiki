@@ -13,7 +13,7 @@ successor: "OpenText (acquired January 2023)"
 years_active: "1976-present"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- no `[ps=0]` — [[study-2004-03-intelitaniummfewp11.doc-618d4a]]
+- no `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]

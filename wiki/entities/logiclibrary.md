@@ -13,7 +13,7 @@ successor: "Serena Software (2006), then Micro Focus (2016)"
 years_active: "1999-2001"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

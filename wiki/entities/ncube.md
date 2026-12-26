@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "ncube"
 entity_type: "company"
 sector: "massively parallel computing"
-status: "[DEFERRED]"
+status: "Deferred Review"
 successor: "nVIDIA / MediaBin (2003 renamed)"
-years_active: "[DEFERRED]"
+years_active: "Deferred Review"
 occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

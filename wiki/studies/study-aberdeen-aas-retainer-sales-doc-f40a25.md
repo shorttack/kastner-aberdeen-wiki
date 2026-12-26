@@ -34,23 +34,23 @@ _Published 2000, author **Aberdeen Group**, type **employer-record**._
 
 ## Top observations
 
-- Retainer-based interactive program providing one-on-one access to an Analyst or team
-- Core Access Deliverables (CAD): free for all active clients; ad hoc analyst access + e-mail/phone + trade show dialogue + Impacts/Profiles/White Papers
-- Six-Month Introductory AAS: $6,000; invoiced on signing; one-time only for first-time clients
-- Twelve-Month Multi-Day AAS: $7,000/year + per-diem analyst rate; min 2 consulting days; invoiced quarterly
-- Associate: $10,200 ($7,000 + $1,600 × 2 days)
-- Analyst: $13,000 ($7,000 + $3,000 × 2)
-- Senior Analyst: $16,000 ($7,000 + $4,500 × 2)
-- Director: $17,400 ($7,000 + $5,200 × 2)
-- Vice President: $19,000 ($7,000 + $6,000 × 2)
-- Executive: $21,000 ($7,000 + $7,000 × 2)
-- +$2,000 MAS service add-on (20% discount) when AAS bundled with practice MAS research
-- Forrester/Gartner = subscription service; Aberdeen = personal service putting research into client's exact context
-- Six-Month Introductory AAS renews free if client commits to: consulting project, MAS service ($22,500), publication/amplification project ($15K+), or RAMP/Strategy Acceleration/custom research
-- AAS is the desired entry product on which other paid engagements are built
-- Analysts should pitch AAS at close of research briefing
-- Key qualifying Qs: talking with Gartner/Forrester? marketing budget? staff size? funding/M&A/IPO activity?
-- Objection 'I don't have any money' — $500/month for 6 months is discretionary; access plus half-day consulting
-- Objection 'working with Gartner/Forrester' — 'we don't do what they do; they do subscription, we put research in your exact context'
-- Objection 'just write me a Profile' — 'A Profile is market amplification; AAS is building/buffing/polishing the go-to-market strategy'
-- 'More than a decade' / 'over thirteen years' of AAS track record (dates doc ~2001)
+- [OBS-001] Retainer-based interactive program providing one-on-one access to an Analyst or team
+- [OBS-002] Core Access Deliverables (CAD): free for all active clients; ad hoc analyst access + e-mail/phone + trade show dialogue + Impacts/Profiles/White Papers
+- [OBS-003] Six-Month Introductory AAS: $6,000; invoiced on signing; one-time only for first-time clients
+- [OBS-004] Twelve-Month Multi-Day AAS: $7,000/year + per-diem analyst rate; min 2 consulting days; invoiced quarterly
+- [OBS-005] Associate: $10,200 ($7,000 + $1,600 × 2 days)
+- [OBS-006] Analyst: $13,000 ($7,000 + $3,000 × 2)
+- [OBS-007] Senior Analyst: $16,000 ($7,000 + $4,500 × 2)
+- [OBS-008] Director: $17,400 ($7,000 + $5,200 × 2)
+- [OBS-009] Vice President: $19,000 ($7,000 + $6,000 × 2)
+- [OBS-010] Executive: $21,000 ($7,000 + $7,000 × 2)
+- [OBS-011] +$2,000 MAS service add-on (20% discount) when AAS bundled with practice MAS research
+- [OBS-012] Forrester/Gartner = subscription service; Aberdeen = personal service putting research into client's exact context
+- [OBS-013] Six-Month Introductory AAS renews free if client commits to: consulting project, MAS service ($22,500), publication/amplification project ($15K+), or RAMP/Strategy Acceleration/custom research
+- [OBS-014] AAS is the desired entry product on which other paid engagements are built
+- [OBS-015] Analysts should pitch AAS at close of research briefing
+- [OBS-016] Key qualifying Qs: talking with Gartner/Forrester? marketing budget? staff size? funding/M&A/IPO activity?
+- [OBS-017] Objection 'I don't have any money' — $500/month for 6 months is discretionary; access plus half-day consulting
+- [OBS-018] Objection 'working with Gartner/Forrester' — 'we don't do what they do; they do subscription, we put research in your exact context'
+- [OBS-019] Objection 'just write me a Profile' — 'A Profile is market amplification; AAS is building/buffing/polishing the go-to-market strategy'
+- [OBS-020] 'More than a decade' / 'over thirteen years' of AAS track record (dates doc ~2001)

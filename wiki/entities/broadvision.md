@@ -11,9 +11,9 @@ sector: "Enterprise Software / e-Commerce"
 status: "active"
 successor: "BVSN (NASDAQ)"
 years_active: "1993-present"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.09
+prescience_mean: 3.83
 prescience_obs_count: 11
 ---
 

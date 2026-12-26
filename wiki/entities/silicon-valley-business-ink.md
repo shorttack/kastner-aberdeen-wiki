@@ -11,7 +11,7 @@ sector: "business-press"
 status: "active"
 successor: "American City Business Journals"
 years_active: "1983-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

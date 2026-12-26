@@ -2,24 +2,24 @@
 title: "IBM Systems Management Family (Tivoli TME10)"
 slug: "tech-s4-008"
 page_type: "technology"
-tags: ["type/technology", "category/Parallelization Tool", "era/1994-present"]
+tags: ["type/technology", "category/systems-management", "era/1994-present"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "TECH-S4-008"
-category: "Parallelization Tool"
-vendor: "Kuck & Associates / DEC"
+category: "systems-management"
+vendor: "IBM/Tivoli"
 era: "1994-present"
-lifecycle_at_study: "Mature"
-lifecycle_current: "Succeeded"
+lifecycle_at_study: "growth"
+lifecycle_current: "active"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # IBM Systems Management Family (Tivoli TME10)
 
-> Automatic parallelization preprocessor for SMP servers. Technology evolved into Intel KAP products.
+> TME10 - 10th version; IBM Tivoli brand continues; evolved into IBM Cloud and AI Ops tools
 
 
 ## Top observations

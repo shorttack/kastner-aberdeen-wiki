@@ -8,18 +8,18 @@ source_csv: "_master_entities.csv"
 entity_id: "stan-elbaum"
 entity_type: "person"
 sector: "Market Research / IT Consulting"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: "unknown"
 years_active: "2000s"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Stanley D. Elbaum
 
-> ng and CPOs.   _**Time frame:**_ 4Q04   _**Lead analyst:**_ Stan Elbaum   _© 2004_ **Aberdeen** _**Group** , Inc. 260 Franklin Stre
+> ng and CPOs. _**Time frame:**_ 4Q04 _**Lead analyst:**_ Stan Elbaum _© 2004_ **Aberdeen** _**Group** , Inc. 260 Franklin Stre
 
 
 ## Top observations

@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: -0.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -34,6 +34,6 @@ _Published 2006, author **Jim Brown / Aberdeen Group**, type **research-agenda**
 
 ## Top observations
 
-- Consequently, we are planning a benchmark study to determine what best-in-class companies are doing to better enable their product innovation, product development, and engineering processes through collaboration. `[ps=0]`
-- _**Research approach:**_ Aberdeen will execute a survey-based benchmark study to find out the forms of collaboration companies are pursuing; the challenges and risks they face; how they overcome the obstacles; the collaborative approaches of best-in-class companies; the improvements companies are achieving; and the business capabilities and technology enablers successful companies put in place to  `[ps=0]`
-- This study analyzes Product Lifecycle Collaboration Benchmark: Is PLM Collaboration Delivering on Its Promise? using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] Consequently, we are planning a benchmark study to determine what best-in-class companies are doing to better enable their product innovation, product development, and engineering processes through collaboration. `[ps=0]`
+- [OBS-002] _**Research approach:**_ Aberdeen will execute a survey-based benchmark study to find out the forms of collaboration companies are pursuing; the challenges and risks they face; how they overcome the obstacles; the collaborative approaches of best-in-class companies; the improvements companies are achieving; and the business capabilities and technology enablers successful companies put in place to  `[ps=0]`
+- [OBS-003] This study analyzes Product Lifecycle Collaboration Benchmark: Is PLM Collaboration Delivering on Its Promise? using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

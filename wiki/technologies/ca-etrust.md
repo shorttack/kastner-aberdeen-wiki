@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: 2.86
 prescience_obs_count: 8
 ---
 
@@ -30,5 +30,5 @@ prescience_obs_count: 8
 - CA is 'one of the only suppliers that can realistically be considered a trusted, one-stop, enterprise-class supplier of security solutions' `[ps=2]` — [[study-2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413]]
 - CA eTrust is 'well ahead of what most other suppliers can offer' for integrated enterprise security `[ps=2]` — [[study-2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413]]
 - IS can transform security from disconnected piece-parts into production-grade risk management whole by deploying eTrust `[ps=2]` — [[study-2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413]]
-- CA is staking its claim as the dominant enterprise-class, one-stop security supplier `[ps=2]` — [[study-2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413]]
+- CA is staking its claim as one of the only suppliers that can realistically be considered a trusted, one-stop, enterprise-class supplier of security solutions `[ps=2]` — [[study-2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413]]
 - Covers: security, policy, risk, management, PKI, antivirus, intrusion detection, certificate, signature, VPN, filtering, authentication, authorization, firewall, sandbox `[ps=0]` — [[study-2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413]]

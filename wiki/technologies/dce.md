@@ -11,15 +11,17 @@ vendor: "Open Software Foundation"
 era: "1990-2000"
 lifecycle_at_study: "declining"
 lifecycle_current: "legacy-supported"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 3.0
-prescience_mean: 1.29
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
 # OSF Distributed Computing Environment (DCE)
 
 > NOS-market product providing directories and APIs for location independence; does not provide direct messaging APIs; hundred-million range submarket
+>
+> [merged from tech-dce] OSF/Open Group standard for distributed computing; largely replaced by web services and REST; technically maintained by The Open Group but rarely deployed
 
 
 ## Top observations

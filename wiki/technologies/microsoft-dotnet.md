@@ -11,9 +11,9 @@ vendor: "Microsoft"
 era: "2002-present"
 lifecycle_at_study: "launching"
 lifecycle_current: "shipping"
-occurrence_count: 3
+occurrence_count: 7
 prescience_max: 4.0
-prescience_mean: 2.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

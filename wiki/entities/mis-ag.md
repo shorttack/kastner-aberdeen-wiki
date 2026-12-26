@@ -11,7 +11,7 @@ sector: "financial-software"
 status: "dissolved"
 successor: "acquired by Cartesis 2004"
 years_active: "1994-2004"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

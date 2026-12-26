@@ -13,7 +13,7 @@ successor: "Security Dynamics Inc. (July 1997, $115M)"
 years_active: "1984-1997"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 1.2
+prescience_mean: null
 prescience_obs_count: 10
 ---
 

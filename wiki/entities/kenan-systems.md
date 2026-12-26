@@ -11,10 +11,10 @@ sector: "telecom-billing-software"
 status: "acquired"
 successor: "Lucent Technologies (1999)"
 years_active: "1982-1999"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 2
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # Kenan Systems (EC/Arbor)
@@ -24,3 +24,6 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Unified multi-service billing from single mechanism `[ps=4]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]
+- Lucent acquired Kenan Systems for approximately $1.48 billion in stock in 1999. Kenan was later transferred to Amdocs. The acquisition validated Aberdeen's view of Kenan as premium telecom billing software. `[ps=3]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]
+- 50% faster on Alpha `[ps=0]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]

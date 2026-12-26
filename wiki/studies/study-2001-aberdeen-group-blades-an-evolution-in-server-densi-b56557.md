@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.0
+prescience_mean: 3.33
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,26 @@ prescience_obs_count: 10
 _Published 2001, author **Tom Manter**, type **market-study**._
 
 
+## Summary
+
+The Aberdeen Group study "Blades: An Evolution in Server Density" examines blade servers as an emerging form factor that offers 30% to 50% cost savings over conventional rack designs when deployed as edge solutions [OBS-001]. The report defines blade servers as plug-in server cards that provide better control and utilization of processing power [OBS-002]. It highlights that these servers offer economic relief for IT executives [OBS-007].
+
+The study asserts that the long-term success of blade servers depends on how effectively suppliers and IS buyers design blade-server and back-end storage architectures [OBS-003]. Specifically, the back-end SAN architecture is identified as critical to the success of blade server deployments [OBS-006]. Consequently, the report recommends that blade servers and SAN virtualization should be planned together [OBS-008].
+
+Regarding market outcomes, the material notes that RLX Technologies was acquired by HP in October 2005 for an undisclosed sum [OBS-005]. By the first quarter of 2011, blade servers accounted for 15.2% of quarterly worldwide server revenues [OBS-004]. During that same period, HP held 50% of worldwide blade server factory revenue [OBS-010]. The study was published in November 2001 and is among the earliest analyst assessments of the blade server category [OBS-009].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- 15.2% of quarterly worldwide server revenues by Q1 2011 `[ps=5]`
-- Blade servers and SAN virtualization should be planned together (companion InSight title) `[ps=4]`
-- Plug-in server cards offering better control and utilization of processing power `[ps=3]`
-- Back-end SAN architecture critical to blade server success `[ps=3]`
-- Blade servers provide economic relief for IT executives `[ps=3]`
-- 30% to 50% cost savings for edge deployments `[ps=2]`
-- Success depends on effective supplier and IS buyer design of blade-server and back-end storage architectures `[ps=0]`
-- Acquired by HP in October 2005 for undisclosed sum `[ps=0]`
-- Free research with sponsor registration disclosure `[ps=0]`
-- 50% of worldwide blade server factory revenue by Q1 2011 `[ps=0]`
+- [OBS-004] 15.2% of quarterly worldwide server revenues by Q1 2011 `[ps=5]`
+- [OBS-008] Blade servers and SAN virtualization should be planned together (companion InSight title) `[ps=4]`
+- [OBS-002] Plug-in server cards offering better control and utilization of processing power `[ps=3]`
+- [OBS-006] Back-end SAN architecture critical to blade server success `[ps=3]`
+- [OBS-007] Blade servers provide economic relief for IT executives `[ps=3]`
+- [OBS-001] 30% to 50% cost savings for edge deployments `[ps=2]`
+- [OBS-003] Success depends on effective supplier and IS buyer design of blade-server and back-end storage architectures `[ps=0]`
+- [OBS-005] Acquired by HP in October 2005 for undisclosed sum `[ps=0]`
+- [OBS-009] Free research with sponsor registration disclosure `[ps=0]`
+- [OBS-010] 50% of worldwide blade server factory revenue by Q1 2011 `[ps=0]`

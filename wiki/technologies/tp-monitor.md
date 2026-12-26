@@ -11,9 +11,9 @@ vendor: "Multiple (Novell Tuxedo, IBM/Transarc Encina, IBM CICS)"
 era: "1970s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

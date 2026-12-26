@@ -1,25 +1,25 @@
 ---
-title: "Intelligent agents / alerts"
+title: "CA-Ingres"
 slug: "ca-ingres"
 page_type: "technology"
-tags: ["type/technology", "category/application", "era/1980-present"]
+tags: ["type/technology", "category/rdbms", "era/unknown"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "ca-ingres"
-category: "application"
+category: "rdbms"
 vendor: "Computer Associates"
-era: "1980-present"
-lifecycle_at_study: "active-declining"
-lifecycle_current: "active-open-source"
-occurrence_count: 5
+era: ""
+lifecycle_at_study: ""
+lifecycle_current: ""
+occurrence_count: 6
 prescience_max: 4.0
-prescience_mean: 1.14
+prescience_mean: 3.12
 prescience_obs_count: 22
 ---
 
-# Intelligent agents / alerts
+# CA-Ingres
 
-> Study's home vendor RDBMS; architecture described as behind with no parallel/scalable story; noted as number four trailing.
+> Record reset 2026-12-23: its fields had described a different technology.
 
 
 ## Top observations

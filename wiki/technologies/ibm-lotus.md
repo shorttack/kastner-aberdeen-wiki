@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "2000s"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'IBM Lotus Notes/Domino sold to HCL Technologies in 2019, rebranded as HCL Notes and HCL Domino. Versions 9.x and 10.x lost support June 1, 2024. HCL Notes v12 is current. The IBM Lotus brand is effectively discontinued; product lives on as HCL Notes.', 'source': 'https://www.crowcanyon.com/blog/lotus-notes-migration-replacement-made-easy-with-nitro-studio/'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

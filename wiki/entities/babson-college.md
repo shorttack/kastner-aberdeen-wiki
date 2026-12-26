@@ -9,9 +9,9 @@ entity_id: "babson-college"
 entity_type: "institution"
 sector: "academic"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1919-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Babson College
 
-> a global perspective to Aberdeen.   Patel holds an MBA from Babson College and a B.S. in Finance and International Business from Penn
+> a global perspective to Aberdeen. Patel holds an MBA from Babson College and a B.S. in Finance and International Business from Penn
 
 
 ## Top observations

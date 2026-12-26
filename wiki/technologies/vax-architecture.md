@@ -13,7 +13,7 @@ lifecycle_at_study: "production-shipping"
 lifecycle_current: "discontinued-superseded-by-Alpha-then-Itanium"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

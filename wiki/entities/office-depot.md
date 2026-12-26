@@ -11,15 +11,17 @@ sector: "PC-retail"
 status: "active"
 successor: "The ODP Corporation (renamed 2020); merged with OfficeMax 2013"
 years_active: ""
-occurrence_count: 0
+occurrence_count: 5
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Office Depot
 
 > PC retail channel tracked in 2002-2003 pricing data; sku listings: 10
+>
+> [merged from officedepot] Retailer covered in weekly commentary 2002-11-03 (Deferred Review)
 
 
 ## Top observations

@@ -11,7 +11,7 @@ vendor: "Dell; EMC"
 era: "2000s"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'EMC Navisphere was the management software for CLARiiON arrays. With CX arrays EOL, Navisphere is discontinued. Succeeded by Unisphere management software on VNX/Unity platforms.', 'source': 'General knowledge / EMC product history'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

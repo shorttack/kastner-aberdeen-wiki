@@ -11,15 +11,17 @@ vendor: "Novell"
 era: "1983-2009"
 lifecycle_at_study: "declining"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.92
-prescience_obs_count: 12
+prescience_mean: 4.22
+prescience_obs_count: 13
 ---
 
 # Novell NetWare
 
 > NetWare 3.x/4.x held 70%+ LAN OS share in 1990; displaced by Windows NT/2000 Server by ~2000. EOL NetWare 6.5 in 2015.
+>
+> [merged from t91-05] Dominant LAN OS; Macintosh support for Netware 286 exists but unknown to MIS; Netware 386 Mac support delayed.
 
 
 ## Top observations
@@ -32,6 +34,7 @@ prescience_obs_count: 12
 - further erosion of Novell enterprise position projected `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
 - revenue declines confirmed; Aberdeen analysis confirms declining trend `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
 - IT executives advised to carefully evaluate NetWare use for medium and long term `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
+- Novell NetWare is dominant LAN OS; Mac-NetWare 286 support unknown to MIS; Netware 386 Mac connectivity delayed `[ps=3]` — [[study-1991-apple-c-s-e9ffd7]]
 - SMP, distributed print, systems management, improved IP support `[ps=0]` — [[study-aberdeen-1995-novell-predicament]]
 - Volume 9/Number 14, August 9, 1995 `[ps=0]` — [[study-aberdeen-1995-novell-predicament]]
 - enviable marketshare, strong worldwide service/support, established indirect channel, fast file/print servers `[ps=0]` — [[study-aberdeen-1995-novell-predicament]]

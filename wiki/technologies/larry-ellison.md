@@ -13,7 +13,7 @@ lifecycle_at_study: "active"
 lifecycle_current: "active-as-cto"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: 3.6
 prescience_obs_count: 6
 ---
 

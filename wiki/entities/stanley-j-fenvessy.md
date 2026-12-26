@@ -11,7 +11,7 @@ sector: "industry-consultant"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Stanley J. Fenvessy
 
-> Fulfillment consultant and author of Fenvessy on Fulfillment; cited on 9-step fulfillment process [REVIEW]
+> Fulfillment consultant and author of Fenvessy on Fulfillment; cited on 9-step fulfillment process (Deferred Review)
 
 
 ## Top observations

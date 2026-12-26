@@ -9,7 +9,7 @@ entity_id: "hans-nijkamp"
 entity_type: "person"
 sector: "ADL-project-leader"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1970s"
 occurrence_count: 1
 prescience_max: null

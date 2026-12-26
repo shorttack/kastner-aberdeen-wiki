@@ -11,9 +11,9 @@ vendor: "EMC (via Symmetrix)"
 era: "1990s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'RAID 1 (mirroring) remains widely used. As of 2025 RAID 1 represents 28% of Linux server RAID deployments. Standard data protection technique in servers, NAS, and storage arrays.', 'source': 'https://commandlinux.com/statistics/raid-configuration-usage-statistics-on-linux-servers/'}"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 1.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

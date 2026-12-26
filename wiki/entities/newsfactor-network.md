@@ -9,9 +9,9 @@ entity_id: "newsfactor-network"
 entity_type: "company"
 sector: "media-technology"
 status: "dissolved"
-successor: "domain redirects [REVIEW]"
+successor: "domain redirects (Deferred Review)"
 years_active: "1998-2010s-approx"
-occurrence_count: 0
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

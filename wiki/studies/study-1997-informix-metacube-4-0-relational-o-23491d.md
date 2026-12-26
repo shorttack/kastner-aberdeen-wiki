@@ -16,11 +16,11 @@ source_file: "1997 Informix MetaCube 4.0_ Relational OLAP ...S Create an Integra
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.53
+prescience_mean: 3.79
 prescience_obs_count: 15
 ---
 
@@ -38,20 +38,33 @@ prescience_obs_count: 15
 _Published 1997, author **Bob Moran / Aberdeen Group**, type **Product Profile**._
 
 
+## Summary
+
+The Aberdeen Group study examines Informix MetaCube 4.0, a Relational OLAP environment built on the Informix Dynamic Scalable Architecture (DSA) [OBS-001]. The profile argues that emerging customer-centric applications require RDBMS-native ROLAP solutions that offer speed, scalability, and adaptability to changing data models and intranet strategies [OBS-002]. MetaCube 4.0 is positioned as a competitive ROLAP solution for enterprise decision support systems by sharing critical tasks between the RDBMS and OLAP layers to enhance manageability [OBS-008].
+
+Key findings indicate that decision support requires an RDBMS foundation to handle routine large-scale access with greater speed and scalability [OBS-003]. The study identifies intranet adoption as a driver for adaptive ROLAP tools, noting that these tools must quickly adapt to user population growth and increasing data volumes [OBS-004]. The Informix DSA capability enables the intelligent sharing of resource-intensive tasks between the RDBMS and OLAP components, creating a manageability advantage by combining DSS with RDBMS administration [OBS-007].
+
+The study forecasts that the RDBMS-leveraging ROLAP approach will be preferred over standalone MOLAP for large-scale deployments [OBS-011]. It also predicts that intranet strategies will increasingly drive enterprise ROLAP requirements [OBS-014]. Regarding outcomes, the material states that ROLAP largely won for large-scale enterprise deployments, while Microsoft SSAS won the SME market and Essbase/Oracle maintained a niche [OBS-012]. Additionally, web-based BI reporting became the dominant delivery mode by 2000-2003, with tools like Cognos ReportNet and Business Objects XI being web-native [OBS-015]. Scalability and automatic metadata management became top BI tool criteria, validated by platforms such as Tableau, Looker, and SSAS [OBS-006].
+
+The material notes that Informix MetaCube was discontinued after IBM acquired the Informix database division for $1B in 2001, with IBM subsequently focusing on DB2 and Cognos for business intelligence [OBS-009].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- RDBMS-leveraging ROLAP approach will be preferred over standalone MOLAP for large-scale deployments `[ps=5]`
-- Emerging customer-centric applications demand more from data warehouses `[ps=4]`
-- Decision support requires RDBMS foundation with greater speed and scalability `[ps=4]`
-- Intranet adoption increases requirements for adaptive ROLAP tools `[ps=4]`
-- ROLAP tools must adapt quickly to user population growth and data volume increases `[ps=4]`
-- DSA enables intelligent sharing of resource-intensive tasks between RDBMS and OLAP `[ps=4]`
-- MetaCube discontinued after IBM acquired Informix database division for $1B in 2001; IBM focused on DB2+Cognos for BI `[ps=4]`
-- Combining DSS with RDBMS administration creates manageability advantage `[ps=4]`
-- ROLAP largely won for large-scale enterprise deployments; Microsoft SSAS (MOLAP) won SME; Essbase/Oracle maintained niche `[ps=4]`
-- Routine large-scale decision support access requires RDBMS foundation with scalability `[ps=4]`
-- Confirmed: web-based BI reporting became dominant delivery mode by 2000-2003; Cognos ReportNet, Business Objects XI all web-native `[ps=4]`
-- Confirmed: scalability and automatic metadata management became top BI tool criteria; Tableau/Looker/SSAS validated `[ps=3]`
-- Intranet strategies will increasingly drive enterprise ROLAP requirements `[ps=3]`
-- MetaCube 4.0 positioned as competitive ROLAP solution for enterprise DSS `[ps=2]`
-- Forthcoming release leveraging Informix DSA `[ps=0]`
+- [OBS-011] RDBMS-leveraging ROLAP approach will be preferred over standalone MOLAP for large-scale deployments `[ps=5]`
+- [OBS-002] Emerging customer-centric applications demand more from data warehouses `[ps=4]`
+- [OBS-003] Decision support requires RDBMS foundation with greater speed and scalability `[ps=4]`
+- [OBS-004] Intranet adoption increases requirements for adaptive ROLAP tools `[ps=4]`
+- [OBS-005] ROLAP tools must adapt quickly to user population growth and data volume increases `[ps=4]`
+- [OBS-007] DSA enables intelligent sharing of resource-intensive tasks between RDBMS and OLAP `[ps=4]`
+- [OBS-009] MetaCube discontinued after IBM acquired Informix database division for $1B in 2001; IBM focused on DB2+Cognos for BI `[ps=4]`
+- [OBS-010] Combining DSS with RDBMS administration creates manageability advantage `[ps=4]`
+- [OBS-012] ROLAP largely won for large-scale enterprise deployments; Microsoft SSAS (MOLAP) won SME; Essbase/Oracle maintained niche `[ps=4]`
+- [OBS-013] Routine large-scale decision support access requires RDBMS foundation with scalability `[ps=4]`
+- [OBS-015] Confirmed: web-based BI reporting became dominant delivery mode by 2000-2003; Cognos ReportNet, Business Objects XI all web-native `[ps=4]`
+- [OBS-006] Confirmed: scalability and automatic metadata management became top BI tool criteria; Tableau/Looker/SSAS validated `[ps=3]`
+- [OBS-014] Intranet strategies will increasingly drive enterprise ROLAP requirements `[ps=3]`
+- [OBS-008] MetaCube 4.0 positioned as competitive ROLAP solution for enterprise DSS `[ps=2]`
+- [OBS-001] Forthcoming release leveraging Informix DSA `[ps=0]`

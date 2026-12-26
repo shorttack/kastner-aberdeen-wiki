@@ -11,9 +11,9 @@ vendor: "industry"
 era: "1964-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 2.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

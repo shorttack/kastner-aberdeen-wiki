@@ -8,8 +8,8 @@ source_csv: "_master_entities.csv"
 entity_id: "jeffrey-brewer"
 entity_type: "person"
 sector: "executive"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1990s"
 occurrence_count: 1
 prescience_max: null
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Jeffrey Brewer
 
-> VP Technology, CitySearch; beta customer panelist. [REVIEW].
+> VP Technology, CitySearch; beta customer panelist. (Deferred Review)
 
 
 ## Top observations

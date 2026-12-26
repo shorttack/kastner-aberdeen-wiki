@@ -11,15 +11,17 @@ sector: "market-research"
 status: "active"
 successor: ""
 years_active: ""
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Caroline S. Kastner
 
 > Ran Aberdeen weekly retail PC tracking research; author of the Weekly PC Deals program documentation
+>
+> [merged from caroline-kastner] PC Deals writer who authored many of the Aug 2003 weekly commentaries being reassessed; distinct Kastner-family contributor
 
 
 ## Top observations

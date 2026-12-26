@@ -34,13 +34,13 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- <18, 18-24, 24-30, 30-36, 36-42, 42-48, 48-54, >54 months; when they break; by application refresh cycle; when need justified; other
-- <12, 12-18, 18-24, 24-30, 30-36, 36-42, 42-48, 48-54, >54 months; when they break; by application refresh cycle; when need justified; other
-- Processor: <1.6 to >3.0 GHz; Memory: 128-1GB; HDD: <20 to >120 GB; Optical: None/CD-ROM/CD-RW/DVD-ROM/DVD-RW; LAN: None/10/100/1Gbps/802.11; OS: WinXP Pro/Home/Win2K/Linux/Mac OSX; Monitor: None(reuse)/15in CRT/17in CRT/>17in CRT/15in LCD/17in LCD/>17in LCD
-- <$700, $700, $800, $900, $1000, $1100, $1200, $1300, >$1300
-- <100, <250, 500, 1000, 2500, 5000, 10000, 20000, 30000, >30000 units
-- 0-10%, 11-20%, 21-30%, 31-40%, 41-50%, 51-60%, 61-70%, 71-80%, >80%
-- 0-10%, 11-20%, 21-30%, 31-40%, 41-50%, 51-60%, 61-70%, 71-80%, >80%
-- <$800, $1000, $1200, $1400, $1600, $1800, $2000, >$2000
-- Purchased; Leased; Both (purchased and leased); Don't Know
-- Survey compares past replacement policy against next-12-months plans to capture stated-vs-intended gap; fielded in partnership with CMP Media as input to Kastner DCT corporate PC lifecycle commentary
+- [OBS-001] <18, 18-24, 24-30, 30-36, 36-42, 42-48, 48-54, >54 months; when they break; by application refresh cycle; when need justified; other
+- [OBS-002] <12, 12-18, 18-24, 24-30, 30-36, 36-42, 42-48, 48-54, >54 months; when they break; by application refresh cycle; when need justified; other
+- [OBS-003] Processor: <1.6 to >3.0 GHz; Memory: 128-1GB; HDD: <20 to >120 GB; Optical: None/CD-ROM/CD-RW/DVD-ROM/DVD-RW; LAN: None/10/100/1Gbps/802.11; OS: WinXP Pro/Home/Win2K/Linux/Mac OSX; Monitor: None(reuse)/15in CRT/17in CRT/>17in CRT/15in LCD/17in LCD/>17in LCD
+- [OBS-004] <$700, $700, $800, $900, $1000, $1100, $1200, $1300, >$1300
+- [OBS-005] <100, <250, 500, 1000, 2500, 5000, 10000, 20000, 30000, >30000 units
+- [OBS-006] 0-10%, 11-20%, 21-30%, 31-40%, 41-50%, 51-60%, 61-70%, 71-80%, >80%
+- [OBS-007] 0-10%, 11-20%, 21-30%, 31-40%, 41-50%, 51-60%, 61-70%, 71-80%, >80%
+- [OBS-008] <$800, $1000, $1200, $1400, $1600, $1800, $2000, >$2000
+- [OBS-009] Purchased; Leased; Both (purchased and leased); Don't Know
+- [OBS-010] Survey compares past replacement policy against next-12-months plans to capture stated-vs-intended gap; fielded in partnership with CMP Media as input to Kastner DCT corporate PC lifecycle commentary

@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "tom-willmott"
 entity_type: "Analyst"
 sector: "Market Research / IT Consulting"
-status: "unknown [REVIEW]"
-successor: "[DEFERRED]"
-years_active: "[DEFERRED]"
-occurrence_count: 2
+status: "Deferred Review"
+successor: "Deferred Review"
+years_active: "Deferred Review"
+occurrence_count: 4
 prescience_max: 2.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

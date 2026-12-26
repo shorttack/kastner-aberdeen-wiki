@@ -13,7 +13,7 @@ successor: "Computer Associates then CA ERwin then erwin Inc."
 years_active: "1983-1999"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

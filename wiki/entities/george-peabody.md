@@ -11,7 +11,7 @@ sector: "IT market research"
 status: "unknown"
 successor: "unknown"
 years_active: "1999-2000+"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

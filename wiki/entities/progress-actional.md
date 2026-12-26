@@ -11,7 +11,7 @@ sector: "SOA / Web Services Governance"
 status: "acquired"
 successor: "Progress Software / Sonic Software (2006)"
 years_active: "2000-2007"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

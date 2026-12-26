@@ -3,7 +3,7 @@ title: "Customer Relationship Management (CRM) Software"
 slug: "crm-software"
 page_type: "technology"
 tags: ["type/technology", "category/application", "era/1993-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "crm-software"
 category: "application"
@@ -11,20 +11,15 @@ vendor: "Multiple (Siebel, Convergys, Microsoft, Talisma)"
 era: "1993-present"
 lifecycle_at_study: "emerging-maturing"
 lifecycle_current: "active"
-occurrence_count: 6
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 3.15
+prescience_mean: 3.96
 prescience_obs_count: 34
 ---
 
 # Customer Relationship Management (CRM) Software
 
 > Aberdeen's CRM category-creation for Siebel is the strategic analogy cited for the midline category plan
-
-
-## Summary
-
-
 
 
 ## Top observations

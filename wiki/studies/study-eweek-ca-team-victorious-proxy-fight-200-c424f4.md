@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.27
+prescience_mean: 3.57
 prescience_obs_count: 11
 ---
 
@@ -38,16 +38,29 @@ prescience_obs_count: 11
 _Published 2001, author **Stan Gibson (eWeek)**, type **trade-press-article**._
 
 
+## Summary
+
+The provided material is a trade-press article by Stan Gibson for eWeek, not an Aberdeen Group study, though it cites Peter Kastner, an analyst at The Aberdeen Group [OBS-009]. The article examines Computer Associates International's victory in a 2001 proxy battle against investor Sam Wyly's Ranger Governance Ltd. [OBS-002]. Wyly had argued that CA's stock was underperforming and that Chairman Charles Wang and President/CEO Sanjay Kumar enriched themselves while alienating employees and disaffection customers [OBS-002]. Wyly initially proposed ousting all 10 directors, including Wang and Kumar, in favor of a new slate [OBS-003].
+
+CA management secured support from 75% of votes cast in a preliminary tally [OBS-001]. To elicit this shareholder support, CA implemented several governance reforms, including hiring outside consultants to monitor governance and employee-relations practices and seeking additional outside board members [OBS-004]. CEO Sanjay Kumar stated, "We want to be good governance people. We should have governance folks come to the board meeting" [OBS-005]. Additionally, CA introduced a new licensing plan that allowed customers to sign long-term contracts while adding or subtracting specific packages, offering subscription flexibility ahead of its time [OBS-007].
+
+Peter Kastner of The Aberdeen Group commented that CA's management had changed because the imbroglio gave institutional investors the chance to ask CA what was going on [OBS-006]. This quote is part of Aberdeen's 2001 enterprise-software analyst coverage and aligns with the firm's broader governance and practices research portfolio [OBS-009]. Following these changes, customer Lane noted that CA became more willing to negotiate contracts and that he had no complaints about CA support [OBS-008].
+
+The material states that the 2001 governance reform package failed to prevent further upheaval, leading to CA Technologies' acquisition by Broadcom in 2018 for $18.9 billion, which ended CA's independent existence [OBS-011]. Sanjay Kumar pleaded guilty in 2006 to obstruction of justice and securities fraud charges relating to CA accounting practices and was sentenced to 12 years in prison [OBS-010].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Sanjay Kumar pleaded guilty 2006 to obstruction of justice and securities fraud charges relating to CA accounting practices; sentenced to 12 years prison (2006) `[ps=5]`
-- CA Technologies (renamed 2010) acquired by Broadcom 2018 for $18.9B — ending CA's independent existence after the 2001 governance reform package failed to prevent further upheaval `[ps=5]`
-- CA stock underperforming; Wang/Kumar enriched themselves; CA employees alienated; CA customers disaffected `[ps=4]`
-- New plan lets customers sign long-term contracts but add or subtract specific packages — subscription-flexibility ahead of its time `[ps=4]`
-- 'CA's management has changed because the imbroglio gave institutional investors the chance to ask CA, what is going on here?' `[ps=3]`
-- 'We want to be good governance people. We should have governance folks come to the board meeting.' `[ps=2]`
-- Customer Lane: 'I've seen they're a little more willing to negotiate contracts. And I've got no complaints about CA support.' `[ps=2]`
-- 75% of votes cast (preliminary) supported Wang, Kumar, and board nominees `[ps=0]`
-- Initially proposed ousting entire board of 10 directors including Wang and Kumar in favor of new slate `[ps=0]`
-- Hired outside consultants to monitor governance and employee-relations practices; seeking additional outside board members `[ps=0]`
-- Kastner's eWeek quote part of Aberdeen's 2001 enterprise-software analyst coverage; aligns with broader Aberdeen governance/practices research portfolio `[ps=0]`
+- [OBS-010] Sanjay Kumar pleaded guilty 2006 to obstruction of justice and securities fraud charges relating to CA accounting practices; sentenced to 12 years prison (2006) `[ps=5]`
+- [OBS-011] CA Technologies (renamed 2010) acquired by Broadcom 2018 for $18.9B — ending CA's independent existence after the 2001 governance reform package failed to prevent further upheaval `[ps=5]`
+- [OBS-002] CA stock underperforming; Wang/Kumar enriched themselves; CA employees alienated; CA customers disaffected `[ps=4]`
+- [OBS-007] New plan lets customers sign long-term contracts but add or subtract specific packages — subscription-flexibility ahead of its time `[ps=4]`
+- [OBS-006] 'CA's management has changed because the imbroglio gave institutional investors the chance to ask CA, what is going on here?' `[ps=3]`
+- [OBS-005] 'We want to be good governance people. We should have governance folks come to the board meeting.' `[ps=2]`
+- [OBS-008] Customer Lane: 'I've seen they're a little more willing to negotiate contracts. And I've got no complaints about CA support.' `[ps=2]`
+- [OBS-001] 75% of votes cast (preliminary) supported Wang, Kumar, and board nominees `[ps=0]`
+- [OBS-003] Initially proposed ousting entire board of 10 directors including Wang and Kumar in favor of new slate `[ps=0]`
+- [OBS-004] Hired outside consultants to monitor governance and employee-relations practices; seeking additional outside board members `[ps=0]`
+- [OBS-009] Kastner's eWeek quote part of Aberdeen's 2001 enterprise-software analyst coverage; aligns with broader Aberdeen governance/practices research portfolio `[ps=0]`

@@ -11,7 +11,7 @@ sector: "semiconductor"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Equator Technologies
 
-> Tetra Chipset; paired with Liberate TV platform for VOD/PVR [REVIEW]
+> Tetra Chipset; paired with Liberate TV platform for VOD/PVR (Deferred Review)
 
 
 ## Top observations

@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "stephen-gold"
 entity_type: "person"
 sector: "executive"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

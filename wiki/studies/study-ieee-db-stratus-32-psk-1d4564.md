@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.64
+prescience_mean: 3.89
 prescience_obs_count: 28
 ---
 
@@ -38,30 +38,43 @@ prescience_obs_count: 28
 _Published 1983, author **Peter S. Kastner — Stratus Computer, Inc.**, type **technical-article**._
 
 
+## Summary
+
+The study examines the architecture of the Stratus/32 multiprocessor system, designed for commercial on-line transaction processing (OLTP) [Abstract]. The hardware consists of up to 32 processing modules connected via a high-speed coaxial StrataLINK, where each module contains paired self-checking logic, including Motorola 68000 CPUs, memory, and disk controllers [Abstract], [OBS-001], [OBS-002]. The system’s Virtual Operating System (VOS) presents this federation as a single virtual computer, ensuring that all modules are equal and that local networking remains transparent to programs and users [OBS-005].
+
+Key findings detail the mechanisms for fault tolerance and transaction integrity. Hardware failures are handled by redundant pair-and-spare partners, such as dual StrataLINKs that retransmit data if one fails, and self-checking boards that take themselves off-line upon detecting mismatches without affecting other components [OBS-008], [OBS-013]. The Transaction Processing Facility (TPF) supports multi-tasking servers and uses START, COMMIT, and ABORT primitives, with ABORT restoring files to their pre-START state regardless of data distribution [OBS-017], [OBS-020]. Disk mirroring ensures write durability by sending writes to duplicate disks on separate controllers, while reads are directed to the less busy or better-positioned disk [OBS-012].
+
+The material states that location-transparent distributed file systems, where paths resolve to remote storage, became universal in later systems such as NFS, AFS, DFS, and modern object stores [OBS-025]. It also notes that the two-phase commit protocol, including the Phase I Commit flag, became the textbook standard for distributed commits, with modern systems still implementing prepare-flag durability [OBS-026]. Additionally, the study observes that automatic call-home telemetry for predictive maintenance, exemplified by Stratus’s ability to notify service centers within a minute of a failure, became ubiquitous in enterprise hardware [OBS-014], [OBS-027].
+
+Regarding storage redundancy, the material indicates that disk mirroring, formalized as RAID-1, became the default redundancy mode for transactional systems through the 2010s, though SSD/NVMe and erasure coding later dominated at hyperscale [OBS-028]. The study emphasizes that multiple modules are used solely to achieve greater system capacity and never serve as backup for other modules [OBS-004]. The synergy of this hardware-based fault tolerance with high data integrity system software is described as creating an efficient transaction processing environment that eliminates the need for checkpoint/restart programming [Abstract], [OBS-024].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Each disk can have a duplicate on a separate controller; writes go to both; reads come from the disk that is not busy or whose heads are best positioned; read errors retried from mirror `[ps=5]`
-- Single message queue can connect any number of servers with any number of requesters; queues redirect dynamically by changing the pathname to point to another module — applications scale without recompile `[ps=5]`
-- Verified: location transparency (paths resolve to remote storage) became universal in NFS, AFS, DFS, modern object stores and global file systems `[ps=5]`
-- Verified: 2PC is the textbook distributed-commit protocol in 2026; XA standard, modern systems still implement Phase I/Phase II with prepare-flag durability `[ps=5]`
-- Verified: automatic call-home telemetry for predictive maintenance is now ubiquitous in enterprise hardware (HPE, Dell EMC, NetApp, IBM, Cisco, hyperscalers) `[ps=5]`
-- Verified: disk mirroring (RAID-1) was formalized by Patterson/Gibson/Katz 1988 and became the default redundancy mode for transactional systems through the 2010s; SSD/NVMe and erasure coding now dominate at hyperscale but mirroring remains in transactional tiers `[ps=5]`
-- Fully redundant / partially redundant / non-redundant; configurable per module; reconfiguration on-line without affecting running programs `[ps=4]`
-- All VOS service requests have a uniform interface independent of which module performs the work (e.g., file open is identical regardless of disk location) `[ps=4]`
-- On hard failure, maintenance software process automatically calls the Stratus national service center and transmits a data packet with site and failure info; 'Stratus service people know within a minute of customer failures' `[ps=4]`
-- A failed board can be replaced in a running system by a non-technical person without special tools and without affecting any user's program; VOS dynamically reconfigures `[ps=4]`
-- Multi-tasking, multiple transaction servers, large program address space; terminal-handling requesters and application servers can reside anywhere within a system or network of systems `[ps=4]`
-- START / COMMIT / ABORT primitives in TPF; ABORT restores all files to pre-START state regardless of whether data is on a single processing module or distributed `[ps=4]`
-- System administrator can permit, permit-after-network-password, or deny incoming requests on each system node; access-control lists enforced across the network `[ps=4]`
-- Every file has an access-control list of (user-id, rights ∈ {execute, read, read/write}); per-user or per-group; no embedded passwords in programs; enforced regardless of access program/command `[ps=4]`
-- VOS runs in every module; all modules equal; transparent local networking makes the federation appear as a single virtual computer to programs, programmers and users `[ps=3]`
-- Dual StrataLINKs run as parallel separate links; on failure of one, data are retransmitted over the survivor without affecting users `[ps=3]`
-- 'The synergy of hardware-based fault tolerance and high data integrity system software creates an efficient and friendly transaction processing environment.' `[ps=3]`
-- Single CPU board = 4 Motorola 68000s organized as 2 software-visible CPUs; redundant virtual/physical address-translation maps; redundant partner CPU board for board-level fault tolerance `[ps=2]`
-- 'Multiple modules are used only to achieve greater system capacity; they never serve as backup for other modules.' `[ps=1]`
-- Up to 32 processing modules per Stratus system, connected via StrataLINK high-speed coax `[ps=0]`
-- Memory + 2 Motorola 68000 CPUs (software-visible) + ≥1 disk + peripheral controllers; CPU board contains 4 actual 68000 dies (2 self-checking pairs) `[ps=0]`
-- Single 125 nsec cycle-time high-speed bus implemented as two parallel buses with independent data and control-logic paths `[ps=0]`
-- Each board runs two parallel sets of logic; on output, results are compared; mismatch lights red LED, raises bus interrupt, takes board off-line; redundant partner continues; no other component is aware `[ps=0]`
-- Approximately $100 per Motorola 68000 in 1983 `[ps=0]`
-- Redundant config: N MB program-visible memory implemented as 2N MB physical, split across 2 controllers; 64K RAMs on 2MB boards; 375 nsec read cycle; 4-way interleaved; redundancy can be turned on/off dynamically `[ps=0]`
+- [OBS-012] Each disk can have a duplicate on a separate controller; writes go to both; reads come from the disk that is not busy or whose heads are best positioned; read errors retried from mirror `[ps=5]`
+- [OBS-018] Single message queue can connect any number of servers with any number of requesters; queues redirect dynamically by changing the pathname to point to another module — applications scale without recompile `[ps=5]`
+- [OBS-025] Verified: location transparency (paths resolve to remote storage) became universal in NFS, AFS, DFS, modern object stores and global file systems `[ps=5]`
+- [OBS-026] Verified: 2PC is the textbook distributed-commit protocol in 2026; XA standard, modern systems still implement Phase I/Phase II with prepare-flag durability `[ps=5]`
+- [OBS-027] Verified: automatic call-home telemetry for predictive maintenance is now ubiquitous in enterprise hardware (HPE, Dell EMC, NetApp, IBM, Cisco, hyperscalers) `[ps=5]`
+- [OBS-028] Verified: disk mirroring (RAID-1) was formalized by Patterson/Gibson/Katz 1988 and became the default redundancy mode for transactional systems through the 2010s; SSD/NVMe and erasure coding now dominate at hyperscale but mirroring remains in transactional tiers `[ps=5]`
+- [OBS-003] Fully redundant / partially redundant / non-redundant; configurable per module; reconfiguration on-line without affecting running programs `[ps=4]`
+- [OBS-006] All VOS service requests have a uniform interface independent of which module performs the work (e.g., file open is identical regardless of disk location) `[ps=4]`
+- [OBS-014] On hard failure, maintenance software process automatically calls the Stratus national service center and transmits a data packet with site and failure info; 'Stratus service people know within a minute of customer failures' `[ps=4]`
+- [OBS-015] A failed board can be replaced in a running system by a non-technical person without special tools and without affecting any user's program; VOS dynamically reconfigures `[ps=4]`
+- [OBS-017] Multi-tasking, multiple transaction servers, large program address space; terminal-handling requesters and application servers can reside anywhere within a system or network of systems `[ps=4]`
+- [OBS-020] START / COMMIT / ABORT primitives in TPF; ABORT restores all files to pre-START state regardless of whether data is on a single processing module or distributed `[ps=4]`
+- [OBS-021] System administrator can permit, permit-after-network-password, or deny incoming requests on each system node; access-control lists enforced across the network `[ps=4]`
+- [OBS-022] Every file has an access-control list of (user-id, rights ∈ {execute, read, read/write}); per-user or per-group; no embedded passwords in programs; enforced regardless of access program/command `[ps=4]`
+- [OBS-005] VOS runs in every module; all modules equal; transparent local networking makes the federation appear as a single virtual computer to programs, programmers and users `[ps=3]`
+- [OBS-013] Dual StrataLINKs run as parallel separate links; on failure of one, data are retransmitted over the survivor without affecting users `[ps=3]`
+- [OBS-024] 'The synergy of hardware-based fault tolerance and high data integrity system software creates an efficient and friendly transaction processing environment.' `[ps=3]`
+- [OBS-009] Single CPU board = 4 Motorola 68000s organized as 2 software-visible CPUs; redundant virtual/physical address-translation maps; redundant partner CPU board for board-level fault tolerance `[ps=2]`
+- [OBS-004] 'Multiple modules are used only to achieve greater system capacity; they never serve as backup for other modules.' `[ps=1]`
+- [OBS-001] Up to 32 processing modules per Stratus system, connected via StrataLINK high-speed coax `[ps=0]`
+- [OBS-002] Memory + 2 Motorola 68000 CPUs (software-visible) + ≥1 disk + peripheral controllers; CPU board contains 4 actual 68000 dies (2 self-checking pairs) `[ps=0]`
+- [OBS-007] Single 125 nsec cycle-time high-speed bus implemented as two parallel buses with independent data and control-logic paths `[ps=0]`
+- [OBS-008] Each board runs two parallel sets of logic; on output, results are compared; mismatch lights red LED, raises bus interrupt, takes board off-line; redundant partner continues; no other component is aware `[ps=0]`
+- [OBS-010] Approximately $100 per Motorola 68000 in 1983 `[ps=0]`
+- [OBS-011] Redundant config: N MB program-visible memory implemented as 2N MB physical, split across 2 controllers; 64K RAMs on 2MB boards; 375 nsec read cycle; 4-way interleaved; redundancy can be turned on/off dynamically `[ps=0]`

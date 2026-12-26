@@ -11,9 +11,9 @@ vendor: "open-standard"
 era: "1988-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "SNMP remains widely used for network management"
-occurrence_count: 2
+occurrence_count: 7
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

@@ -13,7 +13,7 @@ successor: "3Com (acquired June 1995)"
 years_active: "1991-1995"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'GoRemote TierOne Global Network was the managed global connectivity network operated by GoRemote Communications. Absorbed into iPass network infrastructure following the 2006 acquisition. The GoRemote brand and this network branding were discontinued.', 'source': 'https://www.rcrwireless.com/20051212/archived-articles/ipass-to-purchase-rival-goremote-for-76-5m'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

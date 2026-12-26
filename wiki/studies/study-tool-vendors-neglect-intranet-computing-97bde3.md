@@ -38,14 +38,27 @@ prescience_obs_count: 9
 _Published 1996, author **Douglas Hayward**, type **news-article**._
 
 
+## Summary
+
+The study, based on a 1996 interview with Aberdeen Group VP Peter Kastner, examined the state of intranet development and IT infrastructure trends. Kastner argued that the advancement of intranet environments was being hindered because tool vendors failed to treat browsers as equals to Windows clients, forcing IT departments to duplicate development efforts for existing client-server systems and new web-based applications [OBS-001]. He also assessed the competitive landscape for directory services and the economic impact of emerging technologies on IT ownership costs.
+
+Kastner predicted that Novell would struggle because corporate intranets with white pages facilities would render Novell Directory Services (NDS) unnecessary, expressing distress over Novell’s failure to recognize these threats [OBS-003]. Regarding costs, he forecasted that while object-oriented and Internet-based technologies would initially raise IT ownership costs due to a lack of proper methodologies and a steep learning curve, these costs would eventually decrease significantly [OBS-005]. He further stated that no single request-broker architecture would dominate the industry [OBS-005].
+
+The material confirms that Novell’s market share collapsed between 1996 and 2003 as Windows NT, 2000, and Active Directory displaced NetWare and NDS in corporate directories, leading to Novell’s eventual acquisition by Attachmate, Micro Focus, and OpenText [OBS-004]. Additionally, the prediction that browsers would become the primary client was validated by the rise of SaaS and web applications from 1999 onwards, with browsers and Chromium becoming the dominant medium for enterprise application delivery [OBS-002].
+
+Kastner also predicted that network computer vendors would bundle WordPerfect after Corel rewrote the application in Java [OBS-006]. However, the material states this did not occur; Corel’s brief Java-office initiative was abandoned, the network computer market collapsed by 2000, and WordPerfect remained a native Win32 application [OBS-007]. The article concludes by noting Kastner’s admission that he wrote non-year-2000-compliant code while working at Chase Manhattan Bank in 1973 [OBS-008].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Yes — Novell market share collapsed 1996-2003 as Windows NT/2000/Active Directory displaced NetWare/NDS in corporate directories. Novell acquired by Attachmate 2011, then Micro Focus 2014, then OpenText 2023. NDS rebranded eDirectory and exists in legacy niche. `[ps=5]`
-- No — Corel's brief 1996-1997 Java-office initiative (Corel Office for Java) was abandoned. NC market itself collapsed by 2000. WordPerfect remained Win32 native. `[ps=5]`
-- 'Development of intranet environments will be delayed until tools vendors treat browsers as the equal of Windows clients. IT departments dont have enough resources to develop applications that people want, because they are having to develop them twice — once for existing client-server, and once for intranet. Thats just mad. People are going to have to put pressure on tools developers to create new `[ps=4]`
-- Yes — SaaS/web-app dominance from ~1999 onwards (Salesforce 1999, Gmail 2004, Microsoft 365 web 2010s), capped by Electron/Chromium desktop adoption. Browsers/Chromium now dominant enterprise-app delivery medium. `[ps=4]`
-- 'Object-oriented and Internet-based technology will help to bring down IT ownership costs in the short term, but costs will initially rise... No single request-broker architecture will dominate the industry.' — Kastner `[ps=4]`
-- 'Kastner flew into London last week with a guilty secret. While working at Chase Manhattan Bank in 1973, he wrote a system which he knew would not be year 2000-compliant.' — Computing `[ps=4]`
-- 'We are dealing with new technologies for which the industry doesnt yet have proper methodologies. That means costs will increase briefly as we go through the learning curve, but they will come down significantly over the longer term.' — Kastner `[ps=4]`
-- 'You wont necessarily need Novells Directory Services if you have a corporate intranet with a white pages facility that lists all your users and their email addresses. I am distressed with Novells inability to see the threats to its position over the last few years.' — Kastner `[ps=3]`
-- 'Network computer vendors will bundle WordPerfect with their devices after Corel rewrites the application in Java.' — Kastner `[ps=2]`
+- [OBS-004] Yes — Novell market share collapsed 1996-2003 as Windows NT/2000/Active Directory displaced NetWare/NDS in corporate directories. Novell acquired by Attachmate 2011, then Micro Focus 2014, then OpenText 2023. NDS rebranded eDirectory and exists in legacy niche. `[ps=5]`
+- [OBS-007] No — Corel's brief 1996-1997 Java-office initiative (Corel Office for Java) was abandoned. NC market itself collapsed by 2000. WordPerfect remained Win32 native. `[ps=5]`
+- [OBS-001] 'Development of intranet environments will be delayed until tools vendors treat browsers as the equal of Windows clients. IT departments dont have enough resources to develop applications that people want, because they are having to develop them twice — once for existing client-server, and once for intranet. Thats just mad. People are going to have to put pressure on tools developers to create new `[ps=4]`
+- [OBS-002] Yes — SaaS/web-app dominance from ~1999 onwards (Salesforce 1999, Gmail 2004, Microsoft 365 web 2010s), capped by Electron/Chromium desktop adoption. Browsers/Chromium now dominant enterprise-app delivery medium. `[ps=4]`
+- [OBS-005] 'Object-oriented and Internet-based technology will help to bring down IT ownership costs in the short term, but costs will initially rise... No single request-broker architecture will dominate the industry.' — Kastner `[ps=4]`
+- [OBS-008] 'Kastner flew into London last week with a guilty secret. While working at Chase Manhattan Bank in 1973, he wrote a system which he knew would not be year 2000-compliant.' — Computing `[ps=4]`
+- [OBS-009] 'We are dealing with new technologies for which the industry doesnt yet have proper methodologies. That means costs will increase briefly as we go through the learning curve, but they will come down significantly over the longer term.' — Kastner `[ps=4]`
+- [OBS-003] 'You wont necessarily need Novells Directory Services if you have a corporate intranet with a white pages facility that lists all your users and their email addresses. I am distressed with Novells inability to see the threats to its position over the last few years.' — Kastner `[ps=3]`
+- [OBS-006] 'Network computer vendors will bundle WordPerfect with their devices after Corel rewrites the application in Java.' — Kastner `[ps=2]`

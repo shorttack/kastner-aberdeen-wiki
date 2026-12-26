@@ -11,7 +11,7 @@ sector: "Developer Tools / Middleware"
 status: "acquired"
 successor: "Borland/Inprise (1997)"
 years_active: "1993-1997"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

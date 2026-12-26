@@ -11,9 +11,9 @@ vendor: "Microsoft"
 era: "2000-2010"
 lifecycle_at_study: "pre-beta"
 lifecycle_current: "obsolete-superseded"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

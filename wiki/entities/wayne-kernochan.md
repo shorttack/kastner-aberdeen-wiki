@@ -11,9 +11,9 @@ sector: "technology research and advisory"
 status: "unknown"
 successor: "unknown"
 years_active: "1990s-present"
-occurrence_count: 4
+occurrence_count: 9
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -24,7 +24,13 @@ prescience_obs_count: 4
 
 ## Summary
 
+Wayne Kernochan was the first analyst hired by the organization, bringing deep expertise in database systems and data management ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-025]]). His technical proficiency included the ability to identify lock-escalation patterns that caused performance degradation at scale ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-025]]).
 
+In 1993, Kernochan co-authored the vendor-by-vendor scoring section of the RDBMS Report Card ([[study-2026-kastner-database-decade-rdbms|OBS-032]]). This report graded Ingres, Oracle, Sybase, and IBM's DB2 as best-in-class or worst-in-class across various categories ([[study-2026-kastner-database-decade-rdbms|OBS-032]]).
+
+By the year 2000, Kernochan served as the sole Practice Coordinator ([[study-aberdeen-practice-definitions-compendium-2000-b7a001|OBS-005]]). During this period, he focused on a Platform Infrastructure thesis that emphasized scalability, flexibility, Web robustness, the handling of ever-increasing workloads, and rapid online upgradeability ([[study-aberdeen-practice-definitions-compendium-2000-b7a001|OBS-006]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

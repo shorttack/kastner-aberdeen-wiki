@@ -40,8 +40,8 @@ _Published 1997, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- No US company had fully integrated front-and-back-office applications as of mid-1997
-- $1-5M per integration pair (consistent with primary cut)
-- Future of integration is an industry of collaborations
-- Kastner endorses Crossroads' approach in alternate phrasing
-- Variant cut of crossroads-launch-front-back-office-integration-508c58 — same launch event
+- [OBS-001] No US company had fully integrated front-and-back-office applications as of mid-1997
+- [OBS-002] $1-5M per integration pair (consistent with primary cut)
+- [OBS-003] Future of integration is an industry of collaborations
+- [OBS-004] Kastner endorses Crossroads' approach in alternate phrasing
+- [OBS-005] Variant cut of crossroads-launch-front-back-office-integration-508c58 — same launch event

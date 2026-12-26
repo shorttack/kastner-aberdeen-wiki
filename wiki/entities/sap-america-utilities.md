@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "active"
 successor: "SAP SE (parent)"
 years_active: "1972-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

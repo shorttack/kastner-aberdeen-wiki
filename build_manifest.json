@@ -1,30 +1,30 @@
 {
-  "build_completed_at": "2026-12-22T13:28:21.287080+00:00",
+  "build_completed_at": "2026-12-26T01:44:47.039325+00:00",
   "phase_1": {
     "archive_masters": "/Users/scott/Archive/aberdeen-group-archive",
     "derived": {
       "collections_aggregated": 9,
-      "entities_with_occurrences": 1456,
-      "obs_with_prescience_score": 21399,
-      "studies_with_prescience_obs": 1326,
-      "studies_with_pub_year": 1508,
-      "techs_with_occurrences": 3088
+      "entities_with_occurrences": 2761,
+      "obs_with_prescience_score": 20569,
+      "studies_with_prescience_obs": 1215,
+      "studies_with_pub_year": 1559,
+      "techs_with_occurrences": 3986
     },
     "masters_loaded": {
       "_collection_stats.csv": {
         "cols": 12,
         "file": "_collection_stats.csv",
-        "rows": 953
+        "rows": 924
       },
       "_known_entities.csv": {
         "cols": 9,
         "file": "_known_entities.csv",
-        "rows": 3329
+        "rows": 2805
       },
       "_known_technologies.csv": {
         "cols": 9,
         "file": "_known_technologies.csv",
-        "rows": 4396
+        "rows": 4037
       },
       "_master_codes.csv": {
         "cols": 4,
@@ -34,84 +34,84 @@
       "_master_entities.csv": {
         "cols": 8,
         "file": "_master_entities.csv",
-        "rows": 3324
+        "rows": 2797
       },
       "_master_entity_studies.csv": {
         "cols": 2,
         "file": "_master_entity_studies.csv",
-        "rows": 4035
+        "rows": 10098
       },
       "_master_observations.csv": {
         "cols": 17,
         "file": "_master_observations.csv",
-        "rows": 24994
+        "rows": 25588
       },
       "_master_prescience_scores.csv": {
         "cols": 12,
         "file": "_master_prescience_scores.csv",
-        "rows": 21652
+        "rows": 20822
       },
       "_master_prescience_short_horizon.csv": {
         "cols": 16,
         "file": "_master_prescience_short_horizon.csv",
-        "rows": 16976
+        "rows": 16566
       },
       "_master_studies.csv": {
         "cols": 20,
         "file": "_master_studies.csv",
-        "rows": 1508
+        "rows": 1559
       },
       "_master_tech_studies.csv": {
         "cols": 2,
         "file": "_master_tech_studies.csv",
-        "rows": 5496
+        "rows": 8454
       },
       "_master_technologies.csv": {
         "cols": 8,
         "file": "_master_technologies.csv",
-        "rows": 4401
+        "rows": 4041
       }
     },
     "parquet_written": [
       {
         "cols": 24,
         "name": "studies",
-        "rows": 1508
+        "rows": 1559
       },
       {
         "cols": 9,
         "name": "entities",
-        "rows": 3324
+        "rows": 2797
       },
       {
         "cols": 9,
         "name": "technologies",
-        "rows": 4401
+        "rows": 4041
       },
       {
         "cols": 22,
         "name": "observations",
-        "rows": 24994
+        "rows": 25588
       },
       {
         "cols": 12,
         "name": "prescience_scores",
-        "rows": 21652
+        "rows": 20822
       },
       {
         "cols": 9,
         "name": "known_entities",
-        "rows": 3329
+        "rows": 2805
       },
       {
         "cols": 9,
         "name": "known_technologies",
-        "rows": 4396
+        "rows": 4037
       },
       {
         "cols": 12,
         "name": "collection_stats",
-        "rows": 953
+        "rows": 924
       },
       {
         "cols": 6,
@@ -126,22 +126,22 @@
       {
         "cols": 2,
         "name": "entity_studies",
-        "rows": 4035
+        "rows": 10098
       },
       {
         "cols": 2,
         "name": "tech_studies",
-        "rows": 5496
+        "rows": 8454
       },
       {
         "cols": 16,
         "name": "short_horizon",
-        "rows": 16976
+        "rows": 16566
       }
     ],
     "phase": 1,
     "phase_name": "load_csvs",
-    "ran_at": "2026-12-22T13:09:47.067529+00:00",
+    "ran_at": "2026-12-26T13:36:07.833024+00:00",
     "version": "v3",
     "wiki": "/Users/scott/Repos/kastner-aberdeen-wiki"
   },
@@ -149,62 +149,69 @@
     "duckdb_path": "db/kastner.duckdb",
     "phase": 2,
     "phase_name": "build_data_layer",
-    "ran_at": "2026-12-22T13:09:47.242287+00:00",
+    "ran_at": "2026-12-26T13:36:07.955161+00:00",
     "version": "v5",
     "view_rowcounts": {
       "v_codes": 1297,
       "v_codes_by_type": 34,
       "v_collection_overview": 9,
-      "v_collection_stats": 953,
-      "v_entities": 3324,
-      "v_entities_with_observation_count": 3324,
-      "v_entity_studies": 4035,
-      "v_high_holistic_prescience": 139,
+      "v_collection_stats": 924,
+      "v_entities": 2797,
+      "v_entities_with_observation_count": 2797,
+      "v_entity_studies": 10098,
+      "v_high_holistic_prescience": 65,
       "v_holistic_prescience_distribution": 4,
-      "v_known_entities": 3329,
-      "v_known_technologies": 4396,
-      "v_low_confidence_prescience": 1998,
+      "v_known_entities": 2805,
+      "v_known_technologies": 4037,
+      "v_low_confidence_prescience": 1893,
       "v_methodology_codes": 408,
-      "v_observations": 24994,
-      "v_observations_by_year": 114,
-      "v_observations_with_prescience": 21399,
-      "v_observations_with_sh": 24994,
+      "v_observations": 25588,
+      "v_observations_by_year": 115,
+      "v_observations_with_prescience": 20569,
+      "v_observations_with_sh": 25588,
       "v_prescience_by_decade": 6,
-      "v_prescience_raw": 21652,
-      "v_prescience_sh": 16976,
+      "v_prescience_raw": 20822,
+      "v_prescience_sh": 16566,
       "v_sh_3y_distribution": 6,
       "v_sh_5y_distribution": 6,
-      "v_studies": 1508,
+      "v_studies": 1559,
       "v_studies_by_decade": 6,
-      "v_studies_with_high_prescience": 906,
-      "v_studies_with_prescience": 1326,
-      "v_studies_with_sh_verdicts": 795,
-      "v_tech_studies": 5496,
-      "v_technologies": 4401,
-      "v_technologies_by_lifecycle": 4401,
+      "v_studies_with_high_prescience": 864,
+      "v_studies_with_prescience": 1215,
+      "v_studies_with_sh_verdicts": 770,
+      "v_tech_studies": 8454,
+      "v_technologies": 4041,
+      "v_technologies_by_lifecycle": 4041,
       "v_technology_category_codes": 8,
-      "v_top_prescient_studies": 673
+      "v_top_prescient_studies": 655
     }
   },
   "phase_3": {
     "by_type": {
       "code": 1297,
-      "entity": 3324,
-      "study": 1517,
-      "technology": 4401
+      "entity": 2797,
+      "study": 1558,
+      "technology": 4041
     },
     "limit_llm": 0,
-    "pages_emitted": 10539,
+    "pages_emitted": 9693,
     "phase": 3,
     "phase_name": "generate_vault",
-    "ran_at": "2026-12-17T19:28:24.643011+00:00",
+    "ran_at": "2026-12-26T01:39:20.336824+00:00",
     "skip_llm": false,
+    "summaries": {
+      "citations_removed": 2,
+      "failed": 0,
+      "nothing_to_summarize": 13,
+      "ok": 1201
+    },
     "tier1_counts_planned": {
       "entity": 200,
-      "study": 913,
+      "study": 864,
       "technology": 150
     },
-    "version": "v2"
+    "version": "v5",
+    "wiki_model": "qwen3.6:27b-mlx"
   },
   "phase_4": {
     "pages": {
@@ -217,19 +224,20 @@
     },
     "phase": 4,
     "phase_name": "generate_indices",
-    "ran_at": "2026-12-22T13:10:44.239416+00:00",
+    "ran_at": "2026-12-26T01:39:21.218480+00:00",
     "version": "v2"
   },
   "phase_5": {
-    "elapsed_sec": 287.3,
+    "elapsed_sec": 323.2,
     "model": "bge-m3",
-    "pages_embedded": 10935,
-    "pages_with_page_type": 10935,
-    "pages_with_title": 10935,
-    "pages_with_vector": 10935,
+    "pages_embedded": 11140,
+    "pages_reused": 0,
+    "pages_with_page_type": 11140,
+    "pages_with_title": 11140,
+    "pages_with_vector": 11140,
     "phase": 5,
     "phase_name": "embeddings",
-    "ran_at": "2026-12-23T11:09:02.556508+00:00",
+    "ran_at": "2026-12-26T01:44:46.898914+00:00",
     "schema_columns": [
       "page_path",
       "page_type",
@@ -252,6 +260,6 @@
     ],
     "phase": 6,
     "phase_name": "emit_scaffolding",
-    "ran_at": "2026-12-22T13:28:21.286962+00:00"
+    "ran_at": "2026-12-26T01:44:47.039118+00:00"
   }
 }

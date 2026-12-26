@@ -34,7 +34,7 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- <18 mo, 18-24, 24-30, 30-36, 36-42, 42-48, 48-54, >54, 'when they break'
-- Past policy vs Next 12 months (paired)
-- Past policy vs Next 12 months (paired)
-- Corporate PC replacement intervals are lengthening from the traditional 3-year cycle as post-bubble IT budget pressure combines with diminished year-over-year performance gains.
+- [OBS-001] <18 mo, 18-24, 24-30, 30-36, 36-42, 42-48, 48-54, >54, 'when they break'
+- [OBS-002] Past policy vs Next 12 months (paired)
+- [OBS-003] Past policy vs Next 12 months (paired)
+- [OBS-004] Corporate PC replacement intervals are lengthening from the traditional 3-year cycle as post-bubble IT budget pressure combines with diminished year-over-year performance gains.

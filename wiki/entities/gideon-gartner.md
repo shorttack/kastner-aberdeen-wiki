@@ -11,7 +11,7 @@ sector: "technology research and advisory"
 status: "deceased"
 successor: ""
 years_active: "1935-2017"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

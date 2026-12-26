@@ -8,7 +8,7 @@ source_csv: "_master_entities.csv"
 entity_id: "nexsan"
 entity_type: "company"
 sector: "Enterprise Storage"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1999-present"
 occurrence_count: 0

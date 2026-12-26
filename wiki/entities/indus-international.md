@@ -11,7 +11,7 @@ sector: "asset-management-software"
 status: "dissolved"
 successor: "ABB Group (2006)"
 years_active: "1978-2006"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Indus International
 
-> **==> picture [123 x 51] intentionally omitted <==**  ## **Indus International, Inc.**   Indus is a leading Service Delivery Management (S
+> **==> picture [123 x 51] intentionally omitted <==** ## **Indus International, Inc.** Indus is a leading Service Delivery Management (S
 
 
 ## Top observations

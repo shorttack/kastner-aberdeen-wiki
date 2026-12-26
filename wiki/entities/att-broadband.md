@@ -11,7 +11,7 @@ sector: "telecommunications"
 status: "acquired"
 successor: "comcast"
 years_active: "1998-2002"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # AT&T Broadband
 
-> s, Acquisitions, Divestitures**   Partners include Alcatel, AT&T Broadband, Check Point, Cisco Systems, Enterasys Networks, Everdream,
+> s, Acquisitions, Divestitures** Partners include Alcatel, AT&T Broadband, Check Point, Cisco Systems, Enterasys Networks, Everdream,
 
 
 ## Top observations

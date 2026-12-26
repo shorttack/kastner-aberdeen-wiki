@@ -9,9 +9,9 @@ entity_id: "shell"
 entity_type: "company"
 sector: "Energy / Oil & Gas"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1907-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Shell (Royal Dutch Shell)
 
-> stomers overall.  MySAP SRM customers include Novo Nordisk, Shell International, Ltd., and Steelcase.   Hosted and license op
+> stomers overall. MySAP SRM customers include Novo Nordisk, Shell International, Ltd., and Steelcase. Hosted and license op
 
 
 ## Top observations

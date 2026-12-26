@@ -11,9 +11,9 @@ vendor: "IBM / Industry"
 era: "2001-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'IBM Autonomic Computing (self-managing IT concept) evolved into modern AIOps, self-healing infrastructure, and AI-driven operations. The original IBM initiative/brand has been subsumed into AI/ML-driven IT management.', 'source': 'https://www.ibm.com/docs/en/db2/11.5.x?topic=servers-autonomic-computing-overview'}"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

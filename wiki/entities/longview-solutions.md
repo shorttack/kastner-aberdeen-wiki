@@ -11,9 +11,9 @@ sector: "enterprise-performance-management"
 status: "dissolved"
 successor: "Exact Software (2007) -> Marlin Equity (2014) -> insightsoftware (2020)"
 years_active: "1994-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 2.11
+prescience_mean: 3.64
 prescience_obs_count: 19
 ---
 

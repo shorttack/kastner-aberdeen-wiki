@@ -13,7 +13,7 @@ successor: "IBM (division closed; product became NetVista then discontinued)"
 years_active: "1996-2002"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.55
+prescience_mean: 3.4
 prescience_obs_count: 20
 ---
 
@@ -40,7 +40,7 @@ prescience_obs_count: 20
 - Network Station running Microsoft Office via WinCenter Pro delivers better performance than native PC `[ps=1]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
 - Windows 95, Windows NT, OS/2, Mac OS to be obsoleted by supplier next-generation OS within 18 months `[ps=1]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
 - $695 (quantity 1 `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
-- $2 `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
-- $4 `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
+- $2,000 (often exceeds) `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
+- $4,000-$15,000 `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
 - Diskless; no moving parts; PowerPC 403 processor; no CD-ROM/hard disk/cooling fan `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
 - 5250, 3270, ASCII, X-terminal emulators `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]

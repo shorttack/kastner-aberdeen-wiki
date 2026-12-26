@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Solid State Drives are the dominant storage medium for performance applications. NVMe PCIe Gen 4/5 SSDs are current technology. Rapidly displacing HDDs in laptops and servers.', 'source': 'General knowledge'}"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

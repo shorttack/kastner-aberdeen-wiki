@@ -11,9 +11,9 @@ vendor: "IBM"
 era: "1976-"
 lifecycle_at_study: "active"
 lifecycle_current: "RACF remains IBM's mainframe security manager"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

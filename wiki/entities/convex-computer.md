@@ -11,15 +11,17 @@ sector: "minisupercomputer"
 status: "dissolved"
 successor: "Acquired by Hewlett-Packard 1995"
 years_active: "1982-1995"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Convex Computer Corporation
 
 > Profiled minisupercomputer supplier.
+>
+> [merged from e2-02] HP acquired Convex in 1995; V-Class HyperPlane crossbar backplane derived from Convex supercomputing technology.
 
 
 ## Top observations

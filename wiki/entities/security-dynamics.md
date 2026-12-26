@@ -11,9 +11,9 @@ sector: "Authentication / Token Security"
 status: "acquired"
 successor: "RSA Security (merged with RSA Data Security 1996)"
 years_active: "1984-1996"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

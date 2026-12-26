@@ -13,7 +13,7 @@ lifecycle_at_study: "hyped-1992"
 lifecycle_current: "ubiquitous-as-modern-3-tier"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

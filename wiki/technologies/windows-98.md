@@ -11,9 +11,9 @@ vendor: "Microsoft"
 era: "1998-2006"
 lifecycle_at_study: "end-of-life"
 lifecycle_current: "end-of-life"
-occurrence_count: 6
+occurrence_count: 9
 prescience_max: 4.0
-prescience_mean: 2.14
+prescience_mean: 3.33
 prescience_obs_count: 14
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 14
 
 ## Summary
 
+Microsoft Windows 98 is an operating system that, by 2003, had an installed base of more than 50,000,000 units worldwide, often grouped with Windows NT 4 in corporate environments ([[study-dct-pc-replacement-insight1-2003-04|OBS-001]]). Many of these machines were purchased around 1998, a period driven by anticipated Y2K problems associated with older Microsoft DOS and Windows 3.1 systems ([[study-pc-replacements-lawyers-auditors-and-com-ce8ebb|OBS-003]]).
 
+Adoption of upgrades was hindered by financial resistance from CFOs and CEOs who preferred to retain cash by postponing capital asset replacement, despite IT managers recognizing that the PCs were past their prime ([[study-pc-replacements-lawyers-auditors-and-com-ce8ebb|OBS-002]]). This delay created significant operational liabilities, as workers on these obsolescent machines were unable to utilize productivity improvements found in the latest software ([[study-moore-s-law-true-but-irrelevant-internet-661e40|OBS-003]]). Furthermore, the systems lacked facilities to indicate if a machine had been hacked, creating an auditability gap ([[study-dct-pc-replacement-insight1-2003-04|OBS-006]]).
+
+The material highlights that software wears out, noting that Microsoft supports an operating system for only five years after its release, similar to how Ford guarantees spare parts for five years ([[study-pc-replacements-lawyers-auditors-and-com-ce8ebb|OBS-004]]). Consequently, Microsoft ended support for Windows 98 in July 2006, while support for Windows NT 4 Workstation ended in December 2004 ([[study-pc-replacements-lawyers-auditors-and-com-ce8ebb|OBS-007]]). Corporations largely migrated to Windows XP by 2005-2006 ([[study-pc-replacements-lawyers-auditors-and-com-ce8ebb|OBS-007]]).
+
+Regarding the timeline of support termination, the material presents conflicting dates from 2003 sources. One observation states that Microsoft was ending Windows 98 support in 2003 ([[study-topic-iia-pc-management-best-practices-2003-10|OBS-008]]), while another specifies that Windows 98 and SE support ended on January 16, 2004 ([[study-dct-pc-replacement-insight1-2003-04|OBS-003]]). This specific end-of-support date is reiterated as 2004-01-16 in another entry ([[study-why-you-need-to-replace-those-windows-98-and-nt-ma-9b9622|OBS-007]]). The material also notes that the hack detection capability for these systems was none ([[study-why-you-need-to-replace-those-windows-98-and-nt-ma-9b9622|OBS-016]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

@@ -9,11 +9,11 @@ entity_id: "cornell-university"
 entity_type: "institution"
 sector: "higher education"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1865-present"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 0.67
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

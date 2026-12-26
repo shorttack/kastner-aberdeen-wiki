@@ -13,7 +13,7 @@ lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'IBM zSeries z990 hardware reached end of support. IBM Z platform continues as z15/z16/z17, but z990 itself is long discontinued.', 'source': 'https://www.ibm.com/support/pages/product-end-service-dates'}"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

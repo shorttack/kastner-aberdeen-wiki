@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Hauppauge Digital
 
-> WinTV, WinTV Theater [REVIEW]
+> WinTV, WinTV Theater (Deferred Review)
 
 
 ## Top observations

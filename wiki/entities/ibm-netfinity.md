@@ -11,7 +11,7 @@ sector: "Intel-server-line"
 status: "rebranded"
 successor: "IBM eServer xSeries (2000); IBM System x (2005); Lenovo (2014)"
 years_active: "1995-2000"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

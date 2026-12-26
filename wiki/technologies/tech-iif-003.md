@@ -13,7 +13,7 @@ lifecycle_at_study: "Introduction"
 lifecycle_current: "Discontinued (superseded by IBM WebSphere Application Server; JSP/servlet model)"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 3.75
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

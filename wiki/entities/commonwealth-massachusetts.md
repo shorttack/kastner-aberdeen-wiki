@@ -11,7 +11,7 @@ sector: "government"
 status: "active"
 successor: ""
 years_active: "1780-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Commonwealth of Massachusetts
 
 > Governing law jurisdiction for the NDA
+>
+> [merged from commonwealth-of-massachusetts] Governing law jurisdiction for all three proposal templates; arbitration also under Massachusetts rules
 
 
 ## Top observations

@@ -11,7 +11,7 @@ sector: "Defense/Technology"
 status: "acquired"
 successor: "Verizon (GTE merged 2000)"
 years_active: "1980s-1990s"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

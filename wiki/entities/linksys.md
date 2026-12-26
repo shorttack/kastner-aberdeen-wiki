@@ -9,9 +9,9 @@ entity_id: "linksys"
 entity_type: "company"
 sector: "networking"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1988-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

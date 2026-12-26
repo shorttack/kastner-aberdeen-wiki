@@ -13,7 +13,7 @@ successor: ""
 years_active: "1956-2019"
 occurrence_count: 2
 prescience_max: 2.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

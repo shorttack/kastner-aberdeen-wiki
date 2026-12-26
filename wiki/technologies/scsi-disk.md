@@ -3,7 +3,7 @@ title: "SCSI Hard Disk Drive"
 slug: "scsi-disk"
 page_type: "technology"
 tags: ["type/technology", "category/hardware", "era/1980s-2000s"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "scsi-disk"
 category: "hardware"
@@ -11,20 +11,15 @@ vendor: "Multiple"
 era: "1980s-2000s"
 lifecycle_at_study: "dominant"
 lifecycle_current: "unknown"
-occurrence_count: 6
+occurrence_count: 7
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
 # SCSI Hard Disk Drive
 
 > High-performance spinning disk; one of three disk technology types in interview taxonomy (SCSI / FC / ATA).
-
-
-## Summary
-
-
 
 
 ## Top observations

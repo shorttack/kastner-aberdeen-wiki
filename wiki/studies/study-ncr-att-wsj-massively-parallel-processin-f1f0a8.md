@@ -16,11 +16,11 @@ source_file: "NCR-1993-11-psk-quote-WSJ-full-page-ad.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 0.57
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
@@ -38,12 +38,23 @@ prescience_obs_count: 7
 _Published 1993, author **NCR Corporation / AT&T Company (advertiser)**, type **full-page-print-ad**._
 
 
+## Summary
+
+The 1993 NCR/AT&T advertisement in the Wall Street Journal served as a platform for an Aberdeen Group endorsement regarding commercial massively-parallel processing [OBS-007]. The study material highlights a quote from Peter S. Kastner of the Aberdeen Group, which asserted that NCR demonstrated parallel processing was ready for commercial applications and represented an attractive alternative [OBS-002]. This endorsement emphasized that the technology met modern user demands for a robust computing environment, an open operating system, interoperability, flexible expansion, and attractive price-to-performance ratios [OBS-002].
+
+The advertisement cited specific metrics to substantiate NCR’s market position, claiming an installed base of more than 400 System 3600 and DBC/1012 systems at over 180 successful companies worldwide [OBS-001]. NCR positioned itself as having ten years of experience in commercial massively-parallel processing, distinguishing itself by announcing fifth-generation hardware and software while competitors had not yet released their first generation [OBS-005]. The ad further included a callout regarding the share of the commercial parallel processing market, citing the Aberdeen Group as the source for this data [OBS-004].
+
+The material identifies NCR as an AT&T Company through a specific tagline in the advertisement [OBS-006]. The endorsement was anchored by Peter S. Kastner, whose attribution to the Aberdeen Group was explicitly stated [OBS-003]. The advertisement appeared on page B9 of the Monday, November 8, 1993, edition of the Wall Street Journal [OBS-007].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- ready for commercial applications now; attractive alternative `[ps=4]`
-- >400 System 3600 and DBC/1012 systems `[ps=0]`
-- Peter S. Kastner, Aberdeen Group `[ps=0]`
-- Aberdeen Group `[ps=0]`
-- boost performance/reliability/functionality `[ps=0]`
-- An AT&T Company tagline `[ps=0]`
-- Page B9 Monday November 8 1993 `[ps=0]`
+- [OBS-002] ready for commercial applications now; attractive alternative `[ps=4]`
+- [OBS-001] >400 System 3600 and DBC/1012 systems `[ps=0]`
+- [OBS-003] Peter S. Kastner, Aberdeen Group `[ps=0]`
+- [OBS-004] Aberdeen Group `[ps=0]`
+- [OBS-005] boost performance/reliability/functionality `[ps=0]`
+- [OBS-006] An AT&T Company tagline `[ps=0]`
+- [OBS-007] Page B9 Monday November 8 1993 `[ps=0]`

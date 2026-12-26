@@ -34,10 +34,10 @@ _Published 1996, author **Khaleej Times**, type **memoir**._
 
 ## Top observations
 
-- Aberdeen Group from Boston attended DubTech '96 technology show in Dubai
-- Aberdeen Group hosted/attended reception at Holiday Inn Crowne Plaza during DubTech '96
-- Sultan bin Sulayem (chairman of Dubai Ports Authority and Jebel Ali Free Zone Authority) served as chief guest at Aberdeen Group reception
-- Delegation of four: Peter Kastner, John Logan, James Hurley, Ali Kamali represented Aberdeen Group at DubTech '96
-- Aberdeen Group presence at DubTech '96 in Dubai indicates Gulf region business development activity in 1996
-- Dubai Ports Authority and Jebel Ali Free Zone Authority leadership engaged with US IT research firms at DubTech '96
-- Ali Kamali listed among Aberdeen Group representatives; name suggests possible local UAE partner or representative
+- [OBS-001] Aberdeen Group from Boston attended DubTech '96 technology show in Dubai
+- [OBS-002] Aberdeen Group hosted/attended reception at Holiday Inn Crowne Plaza during DubTech '96
+- [OBS-003] Sultan bin Sulayem (chairman of Dubai Ports Authority and Jebel Ali Free Zone Authority) served as chief guest at Aberdeen Group reception
+- [OBS-004] Delegation of four: Peter Kastner, John Logan, James Hurley, Ali Kamali represented Aberdeen Group at DubTech '96
+- [OBS-005] Aberdeen Group presence at DubTech '96 in Dubai indicates Gulf region business development activity in 1996
+- [OBS-006] Dubai Ports Authority and Jebel Ali Free Zone Authority leadership engaged with US IT research firms at DubTech '96
+- [OBS-007] Ali Kamali listed among Aberdeen Group representatives; name suggests possible local UAE partner or representative

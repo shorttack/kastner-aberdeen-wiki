@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'NetBench was a file serving benchmark from Ziff Davis; the benchmark program has been discontinued and is no longer actively maintained or used for current systems.', 'source': 'General benchmark history'}"
 occurrence_count: 1
 prescience_max: 1.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

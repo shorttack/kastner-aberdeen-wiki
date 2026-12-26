@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 1.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -32,8 +32,19 @@ prescience_obs_count: 3
 _Published 2006, author **Jane Biddle / Aberdeen Group**, type **benchmark**._
 
 
+## Summary
+
+The 2006 Lean Benchmark Study, led by analyst Jane Biddle, served as a follow-up to Aberdeen’s previous Lean studies from 2004 and 2005 [Abstract]. The research examined the adoption of Lean manufacturing and benchmarked paths toward improved operational performance [Abstract]. A central focus of the study was understanding how best-in-class companies were implementing Lean methodologies [OBS-003].
+
+The study highlighted that best-in-class companies were extending Lean processes beyond manufacturing to include both internal and external supply chains [OBS-001]. This broader application of Lean principles allowed these leading organizations to achieve more dramatic results in their operational performance [OBS-001].
+
+Regarding the state of technology adoption, the study referenced earlier data indicating that in 2004, 93% of manufacturers still relied on paper-based systems for Lean-related functions [OBS-002]. Additionally, that same 2004 data showed that 67% of manufacturers were using Lean only sporadically [OBS-002]. The 2006 study cited these figures to contextualize the ongoing challenges in Lean adoption, noting that 93% of surveyed operations remained paper-based [Abstract].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Best-in-class companies are also extending Lean processes beyond manufacturing across both their internal and external supply chains, achieving even more dramatic results. `[ps=4]`
-- In 2004, the _Aberdeen Lean Benchmark Study_ reported that 93% of manufacturers still relied on paper-based systems to perform Lean-related functions and that 67% were using Lean only sporadically. `[ps=0]`
-- How are best-in-class implementing Lean? `[ps=0]`
+- [OBS-001] Best-in-class companies are also extending Lean processes beyond manufacturing across both their internal and external supply chains, achieving even more dramatic results. `[ps=4]`
+- [OBS-002] In 2004, the _Aberdeen Lean Benchmark Study_ reported that 93% of manufacturers still relied on paper-based systems to perform Lean-related functions and that 67% were using Lean only sporadically. `[ps=0]`
+- [OBS-003] How are best-in-class implementing Lean? `[ps=0]`

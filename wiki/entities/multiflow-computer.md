@@ -13,7 +13,7 @@ successor: "Defunct 1990"
 years_active: "1984-1990"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

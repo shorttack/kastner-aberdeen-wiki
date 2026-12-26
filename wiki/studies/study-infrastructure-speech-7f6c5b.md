@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 4.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -32,8 +32,19 @@ prescience_obs_count: 3
 _Published 1995, author **Management Console**, type **market-study**._
 
 
+## Summary
+
+The study examines the state of IT infrastructure within U.S. enterprises, specifically analyzing how organizations allocate resources between ongoing operations and new acquisitions [OBS-001]. It investigates whether these spending patterns contribute to structural chaos or a more organized cosmos within the supply chain context [OBS-001].
+
+Key findings indicate that U.S. enterprises spend approximately 3% of their revenue or value-added on information systems [OBS-001]. The majority of this expenditure, roughly 85%, is directed toward ongoing operations, while only about 15% is allocated for new application acquisitions [OBS-002].
+
+The material cites a forecast from Forrester stating that 95% of Fortune 1000 companies will have intranets by the year 2000 [OBS-003].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- _**“95% of Fortune 1000 Will Have Intranets By 2000” -- Forrester**_ `[ps=5]`
-- U.S. enterprises spend ~3% of revenue or value-added on IS `[ps=4]`
-- ~ 85% of IS spending is for on-going operations — ~15% for new application acquisitions `[ps=4]`
+- [OBS-003] _**“95% of Fortune 1000 Will Have Intranets By 2000” -- Forrester**_ `[ps=5]`
+- [OBS-001] U.S. enterprises spend ~3% of revenue or value-added on IS `[ps=4]`
+- [OBS-002] ~ 85% of IS spending is for on-going operations — ~15% for new application acquisitions `[ps=4]`

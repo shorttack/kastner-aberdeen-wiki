@@ -11,7 +11,7 @@ vendor: "HP"
 era: "1986-2000s"
 lifecycle_at_study: "mature"
 lifecycle_current: "discontinued-superseded-by-Itanium"
-occurrence_count: 0
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

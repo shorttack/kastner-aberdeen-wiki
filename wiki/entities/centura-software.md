@@ -11,7 +11,7 @@ sector: "Embedded DBMS / Dev Tools"
 status: "dissolved"
 successor: "unknown"
 years_active: "1984-2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

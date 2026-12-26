@@ -11,9 +11,9 @@ vendor: "Digital Equipment Corporation"
 era: "1980s-1990s"
 lifecycle_at_study: "strategic OLTP initiative"
 lifecycle_current: "legacy-discontinued"
-occurrence_count: 7
+occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 0.98
+prescience_mean: 2.82
 prescience_obs_count: 49
 ---
 
@@ -24,7 +24,17 @@ prescience_obs_count: 49
 
 ## Summary
 
+DECtp, or Digital Transaction Processing, was a major product initiative launched by Digital Equipment Corporation in 1987, described internally as the most important launch following the VAX ([[study-volume-1-appendix-career-timeline|OBS-084]]). The initiative was led by marketing executive Peter S. Kastner, who arrived at DEC eight months before the launch and became the chair of the DECtp Task Force ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-011]]). Kastner directed the marketing strategy from 1987 to 1988, aiming to position Digital as a leader in transaction processing with enterprise-wide networking and the VAXcluster family ([[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954|OBS-032]]). The launch was characterized by a significant investment in proving the system's capabilities, including a secret midnight benchmark against IBM’s largest mainframes that became a widely discussed competitive move ([[study-volume-1-about-the-author|OBS-034]]).
 
+The marketing campaign heavily utilized benchmark evidence, specifically the Debit-Credit benchmark, to demonstrate performance advantages over competitors ([[study-2026-kastner-fault-tolerant-wars|OBS-008]]). At the Plaza Hotel launch in July 1988, DEC presented data showing that the VAX 8830 achieved up to 27 transactions per second, compared to 38 transactions per second for the IBM 3090/200E, while claiming half the cost of a comparable IBM system ([[study-dectp-press-conference-transcript-and-benchmark-charts-plaza-5e5836|OBS-018]]). DEC also highlighted that mid-range IBM systems like the AS/400 and 9370 Model 90 had a limited performance range of four to seven transactions per second ([[study-dectp-press-conference-transcript-and-benchmark-charts-plaza-5e5836|OBS-011]]). This benchmark discipline was intended to escape vendor specmanship and quantify the mainframe cost-performance advantage ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-087]]).
+
+Technologically, DECtp involved the convergence of two monitors: ACMS and DECintact ([[study-dtj-v03-01-tp-and-fault-tolerant-1991-cf078c|OBS-037]]). ACMS utilized a 4GL task definition language, whereas DECintact relied on 3GL library calls, creating a persistent difference in application programming interfaces ([[study-dtj-v03-01-tp-and-fault-tolerant-1991-cf078c|OBS-008]]). However, the two systems shared an increasing set of common features, with external convergence fostered by internal code sharing, ensuring that investment in either monitor was protected ([[study-dtj-v03-01-tp-and-fault-tolerant-1991-cf078c|OBS-037]]). DEC positioned itself as the only company capable of integrating transaction processing, office, decision support, and timesharing in a single environment without requiring software changes ([[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954|OBS-035]]).
+
+Adoption efforts included the establishment of a TP University training program to create experts who could train others, alongside Application Centers for Technology demonstrations ([[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954|OBS-036]]). The campaign resulted in measurable improvements in sales into OLTP accounts following the presentation of benchmark results to the press and analysts ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-032]]). The initiative also contributed to the founding of the Transaction Processing Performance Council (TPC) ([[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988|OBS-087]]). By 1991, the strategy remained focused on leadership in transaction processing, although the broader market context showed that older centralized TP systems were becoming less flexible as businesses expanded beyond geographic boundaries ([[study-dtj-v03-01-tp-and-fault-tolerant-1991-cf078c|OBS-039]]).
+
+Retrospective analysis from 2026 characterizes DECtp as a serious enterprise OLTP challenge rather than merely a minicomputer engineering story ([[study-2026-kastner-dec-longitudinal-22d177|OBS-029]]). While DEC correctly anticipated that OLTP would not remain confined to special-purpose machines and that benchmarks would matter, the company faced a platform war as platform economics shifted ([[study-2026-kastner-fault-tolerant-wars|OBS-009]]). Although DEC was a serious participant in OLTP benchmarks and architecture, enterprise database and application economics eventually consolidated around other vendors ([[study-2026-kastner-dec-longitudinal-22d177|OBS-053]]). In the 64-bit field, which was previously dominated by DEC with Sun as a newer entrant, the landscape continued to evolve ([[study-2026-kastner-dec-longitudinal-22d177|OBS-045]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

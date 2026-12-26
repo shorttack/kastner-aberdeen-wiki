@@ -1,27 +1,26 @@
 ---
-title: "ERP (Enterprise Resource Planning)"
+title: "Macintosh OS (Classic Mac OS)"
 slug: "macintosh-os"
 page_type: "technology"
-tags: ["type/technology", "category/business-application", "era/System 7 / Mac OS 7"]
+tags: ["type/technology", "category/operating-system", "era/unknown"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "macintosh-os"
-category: "business-application"
+category: "operating-system"
 vendor: "Apple Computer"
-era: "System 7 / Mac OS 7"
-lifecycle_at_study: "evolved"
-lifecycle_current: "Classic Mac OS superseded by Mac OS X (now macOS) in 2001; macOS Sequoia current as of 2026."
-occurrence_count: 1
-prescience_max: 3.0
-prescience_mean: 3.0
-prescience_obs_count: 1
+era: ""
+lifecycle_at_study: ""
+lifecycle_current: ""
+occurrence_count: 2
+prescience_max: null
+prescience_mean: null
+prescience_obs_count: 0
 ---
 
-# ERP (Enterprise Resource Planning)
+# Macintosh OS (Classic Mac OS)
 
-> Oracle InterOffice Macintosh client supported; Classic Mac OS superseded by Mac OS X (now macOS) in 2001; macOS Sequoia current as of 2026. | Successor: macOS Sequoia
+> Record reset 2026-12-23: its fields had described a different technology.
 
 
 ## Top observations
 
-- Pre-installed and pre-tuned ERP on AS/400e `[ps=3]` — [[study-1998as400-1-146289]]

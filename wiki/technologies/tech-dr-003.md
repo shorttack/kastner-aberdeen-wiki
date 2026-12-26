@@ -11,15 +11,17 @@ vendor: "Various"
 era: "1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Data Warehousing
 
 > Central repository for integrated data supporting decision making; term popularized by Bill Inmon in early 1990s
+>
+> [merged from tech-data-warehousing] Business intelligence and data warehousing for CIS; HP OpenWarehouse program; evolved into modern analytics
 
 
 ## Top observations

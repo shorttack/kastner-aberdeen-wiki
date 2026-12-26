@@ -11,7 +11,7 @@ vendor: "Aberdeen Group"
 era: "1998-2001"
 lifecycle_at_study: "active"
 lifecycle_current: "discontinued"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

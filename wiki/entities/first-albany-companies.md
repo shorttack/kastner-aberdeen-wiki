@@ -11,7 +11,7 @@ sector: "investment-bank"
 status: "renamed"
 successor: "Gleacher & Company (2009) -> Broadpoint Gleacher (2010) -> defunct"
 years_active: "1953-2011"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -16,11 +16,11 @@ source_file: "SARS-High-Tech-Monday-Update-Monday-April-7-2003.webarchive"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 1.43
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
@@ -38,12 +38,23 @@ prescience_obs_count: 7
 _Published 2003, author **Thomson Financial Corporate Group (via PR Newswire)**, type **news-article**._
 
 
+## Summary
+
+The study examines the impact of the SARS epidemic on the technology sector in early 2003, focusing on supply chain vulnerabilities and market reactions [OBS-001]. It highlights specific operational disruptions, noting that Motorola temporarily closed a Singapore factory after an employee exhibited SARS-like symptoms [OBS-003]. Additionally, both Intel and Hewlett-Packard briefly shut their Hong Kong offices during this period [OBS-004]. [OBS-005].
+
+Peter Kastner of the Aberdeen Group provided the central analysis regarding these events, warning that the epidemic would cause schedule slippages and disrupt aggressive growth plans for global electronics companies in affected regions [OBS-001]. He further cautioned that the worst-case scenario could involve major supply-chain disruptions and create another downdraft for an industry already facing challenges [OBS-002]. These concerns arose against a backdrop of declining industry performance, with worldwide semiconductor sales falling 3.3% year-over-year in February 2003 according to the Semiconductor Industry Association [OBS-006].
+
+The material states that the COVID-19 pandemic from 2020 to 2022 caused far greater IT supply-chain disruption than the 2003 SARS outbreak [OBS-007]. This later period involved factory shutdowns in China, Taiwan, and Malaysia, multi-quarter semiconductor shortages, and backlogs for power supplies and finished PCs [OBS-007]. The text asserts that these events directly validated Kastner’s worst-case framing from the SARS era [OBS-007].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- COVID-19 pandemic (2020-2022) caused far greater IT supply-chain disruption than SARS 2003 — factory shutdowns in China, Taiwan, and Malaysia; multi-quarter semiconductor shortages; power-supply and finished-PC backlogs — directly validating Kastner's SARS-era worst-case framing. `[ps=5]`
-- At a minimum, the SARS epidemic will cause schedule slippages and disrupt the aggressive growth plans that global electronics companies have for the affected geographies. `[ps=3]`
-- Worst case, it could result in major supply-chain disruptions and another downdraft for an already challenged industry. `[ps=2]`
-- Motorola was ordered by Singapore officials to temporarily close its factory when an employee developed SARS-like symptoms. `[ps=0]`
-- Intel briefly shut its Hong Kong offices. `[ps=0]`
-- Hewlett-Packard briefly shut its Hong Kong offices. `[ps=0]`
-- Worldwide semiconductor sales fell 3.3% in February 2003 according to the Semiconductor Industry Association. `[ps=0]`
+- [OBS-007] COVID-19 pandemic (2020-2022) caused far greater IT supply-chain disruption than SARS 2003 — factory shutdowns in China, Taiwan, and Malaysia; multi-quarter semiconductor shortages; power-supply and finished-PC backlogs — directly validating Kastner's SARS-era worst-case framing. `[ps=5]`
+- [OBS-001] At a minimum, the SARS epidemic will cause schedule slippages and disrupt the aggressive growth plans that global electronics companies have for the affected geographies. `[ps=3]`
+- [OBS-002] Worst case, it could result in major supply-chain disruptions and another downdraft for an already challenged industry. `[ps=2]`
+- [OBS-003] Motorola was ordered by Singapore officials to temporarily close its factory when an employee developed SARS-like symptoms. `[ps=0]`
+- [OBS-004] Intel briefly shut its Hong Kong offices. `[ps=0]`
+- [OBS-005] Hewlett-Packard briefly shut its Hong Kong offices. `[ps=0]`
+- [OBS-006] Worldwide semiconductor sales fell 3.3% in February 2003 according to the Semiconductor Industry Association. `[ps=0]`

@@ -16,11 +16,11 @@ source_file: "DEC-Bill-Steul-leaves-1994-5-BGlobe-10.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 0.9
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,26 @@ prescience_obs_count: 10
 _Published 1994, author **Aaron Zitner (The Boston Globe)**, type **trade-press-article**._
 
 
+## Summary
+
+The provided material is a 1994 trade press article by Aaron Zitner for The Boston Globe, not an Aberdeen Group study. It examines the resignation of Digital Equipment Corporation (DEC) Chief Financial Officer William M. Steul following a significant financial setback and leadership turmoil within the company. The report details the context of Steul's departure, noting that he resigned in May 1994, just one month after DEC announced an unexpected $183 million third-quarter loss on April 15, 1994, which caused the company's stock to plummet [OBS-001]. This event marked the second high-level executive departure since the loss announcement, as worldwide sales chief and second-in-command Edward E. Lucente had left days earlier [OBS-003].
+
+The article highlights the internal promotion of Vincent J. Mullarkey, a 46-year-old corporate controller who had joined DEC in 1971, to the position of VP/CFO [OBS-004]. This transition drew contrasting commentary from industry analysts. Franc Romano of the Aberdeen Group, a former DEC employee, criticized Mullarkey’s appointment, stating that Mullarkey lacked broad financial perspective and necessary cash management skills because his only experience was with Digital [OBS-005]. Romano’s critique was informed by his insider perspective on the company's financial-organization politics [OBS-007]. Conversely, Richard Buchanan of Forrester Research argued that DEC’s accounting system was so arcane and specific to its history that an outsider would struggle to decipher it, though he acknowledged the system was broken and needed fixing [OBS-006].
+
+The report provides background on Steul’s tenure, noting he was a 22-year DEC veteran who had served as CFO since June 1992 [OBS-002]. His appointment had been controversial because he had not worked in the finance operation for more than a decade, and it occurred weeks before the board asked then-president Ken Olsen to resign [OBS-009]. Steul succeeded James Osterhoff, a recruit from Ford Motor Company who was highly regarded for imposing financial discipline [OBS-008]. The material also notes that DEC was eventually sold to Compaq Computer in 1998 for $9.6 billion, a consolidation that extended a prediction made by Kastner in 1989 [OBS-010].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- DEC sold to Compaq Computer in 1998 for $9.6B — the consolidation Kastner predicted in 1989 WSJ quote (Honeywell Bull article) extended to DEC `[ps=5]`
-- DEC's financial accounting system 'is so arcane and quite specific to the history that Digital has passed through. To bring in an outsider to decipher that would be tough to do.' Also: 'is broken in many ways and needs to be fixed.' `[ps=4]`
-- $183M loss announced April 15, 1994; stock plummeted; analysts criticized DEC's inability to predict its own results `[ps=0]`
-- DEC CFO William M. Steul, 51, resigned May 1994; 22-year DEC veteran; CFO since June 1992 `[ps=0]`
-- DEC worldwide sales chief Edward E. Lucente (also #2 exec) left days after April 15 loss `[ps=0]`
-- Vincent J. Mullarkey, 46, corporate controller (joined DEC 1971), promoted to VP/CFO `[ps=0]`
-- 'The only financial experience Vin has ever had was with Digital. I don't believe he brings the broad perspective that is necessary there or the cash management skills the company is going to need.' `[ps=0]`
-- Romano was a former DEC employee — gives him insider perspective on the financial-organization politics `[ps=0]`
-- Steul's predecessor at DEC was James Osterhoff (Ford Motor recruit) — 'highly regarded for imposing financial discipline' `[ps=0]`
-- Steul named CFO by Olsen in June 1992, weeks before board asked Olsen to resign as president — 'rise had been controversial because he had not worked in the finance operation for more than a decade' `[ps=0]`
+- [OBS-010] DEC sold to Compaq Computer in 1998 for $9.6B — the consolidation Kastner predicted in 1989 WSJ quote (Honeywell Bull article) extended to DEC `[ps=5]`
+- [OBS-006] DEC's financial accounting system 'is so arcane and quite specific to the history that Digital has passed through. To bring in an outsider to decipher that would be tough to do.' Also: 'is broken in many ways and needs to be fixed.' `[ps=4]`
+- [OBS-001] $183M loss announced April 15, 1994; stock plummeted; analysts criticized DEC's inability to predict its own results `[ps=0]`
+- [OBS-002] DEC CFO William M. Steul, 51, resigned May 1994; 22-year DEC veteran; CFO since June 1992 `[ps=0]`
+- [OBS-003] DEC worldwide sales chief Edward E. Lucente (also #2 exec) left days after April 15 loss `[ps=0]`
+- [OBS-004] Vincent J. Mullarkey, 46, corporate controller (joined DEC 1971), promoted to VP/CFO `[ps=0]`
+- [OBS-005] 'The only financial experience Vin has ever had was with Digital. I don't believe he brings the broad perspective that is necessary there or the cash management skills the company is going to need.' `[ps=0]`
+- [OBS-007] Romano was a former DEC employee — gives him insider perspective on the financial-organization politics `[ps=0]`
+- [OBS-008] Steul's predecessor at DEC was James Osterhoff (Ford Motor recruit) — 'highly regarded for imposing financial discipline' `[ps=0]`
+- [OBS-009] Steul named CFO by Olsen in June 1992, weeks before board asked Olsen to resign as president — 'rise had been controversial because he had not worked in the finance operation for more than a decade' `[ps=0]`

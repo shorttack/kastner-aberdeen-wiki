@@ -11,7 +11,7 @@ sector: "EAM Software"
 status: "acquired"
 successor: "IBM (Maximo)"
 years_active: "1968-2006"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

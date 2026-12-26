@@ -11,9 +11,9 @@ vendor: "IBM"
 era: "1996-2000"
 lifecycle_at_study: "Introduction"
 lifecycle_current: "Discontinued (renamed NetVista 2000; withdrawn April 2002)"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.29
+prescience_mean: 3.25
 prescience_obs_count: 17
 ---
 
@@ -37,7 +37,7 @@ prescience_obs_count: 17
 - Combination of AS/400, NT, Office for NT/SmartSuite, and Network Stations will deliver real Network Computing benefits described by IBM senior executives `[ps=2]` — [[study-aberdeen-1997-as400-nt-server-ibm-microsoft-working-together]]
 - Windows 95, Windows NT, OS/2, Mac OS to be obsoleted by supplier next-generation OS within 18 months `[ps=1]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
 - $695 (quantity 1 `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
-- $2 `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
-- $4 `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
+- $2,000 (often exceeds) `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
+- $4,000-$15,000 `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
 - Diskless; no moving parts; PowerPC 403 processor; no CD-ROM/hard disk/cooling fan `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
 - 5250, 3270, ASCII, X-terminal emulators `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]

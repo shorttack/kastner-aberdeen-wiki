@@ -3,7 +3,7 @@ title: "WorldCom, Inc."
 slug: "worldcom"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "worldcom"
 entity_type: "company"
@@ -11,20 +11,15 @@ sector: "telecommunications"
 status: "dissolved"
 successor: "MCI (renamed post-bankruptcy) / Verizon Business"
 years_active: "1983-2002"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # WorldCom, Inc.
 
 > Acquired MFS for ~$14B Aug 1996; filed largest US bankruptcy (then) July 2002 ($107B assets); emerged as MCI, acquired by Verizon 2006
-
-
-## Summary
-
-
 
 
 ## Top observations

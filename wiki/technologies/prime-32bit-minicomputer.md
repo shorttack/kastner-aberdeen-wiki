@@ -11,7 +11,7 @@ vendor: "Prime Computer"
 era: "1972-1983"
 lifecycle_at_study: "growing"
 lifecycle_current: "legacy-discontinued"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

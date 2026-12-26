@@ -11,7 +11,7 @@ sector: "Banking / Financial Services"
 status: "dissolved"
 successor: "Bank of New York Mellon (2007)"
 years_active: "1869-2007"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

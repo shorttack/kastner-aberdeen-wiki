@@ -11,7 +11,7 @@ sector: "consumer-software"
 status: "acquired"
 successor: "Sonic Solutions (2004); Napster brand sold to Best Buy (2008)"
 years_active: "2001-2004"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

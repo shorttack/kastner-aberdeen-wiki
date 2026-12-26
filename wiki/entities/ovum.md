@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "ovum"
 entity_type: "firm"
 sector: "IT-market-research"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
-years_active: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
+years_active: "Deferred Review"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

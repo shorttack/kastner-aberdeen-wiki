@@ -11,9 +11,9 @@ vendor: "Microsoft/industry"
 era: "2002-2009"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supplanted"
-occurrence_count: 12
+occurrence_count: 13
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -24,7 +24,13 @@ prescience_obs_count: 2
 
 ## Summary
 
+Windows Media Center PCs were positioned as a form factor designed to play music, video, and other media in ways that previous computers could not, a capability supported by new chipsets ([[study-technology-news-hardware-intel-ships-gra-47f656|OBS-002]]). The technology first appeared in late 2002, with early promotional efforts encouraging consumers to trade in older desktops to purchase new machines ([[study-dct-weekly-2002-10-27|OBS-014]]). By December 2002, specific models such as the HP Pavilion 893 Media Center PC were already available, featuring integrated memory media centers ([[study-dct-weekly-2002-12-15|OBS-012]]).
 
+Adoption was driven primarily by hardware vendors partnering with Microsoft, with HP receiving the first access to Microsoft Media Center extensions for Windows XP in October 2003 ([[study-dct-weekly-2003-01-19|OBS-024]]). HP subsequently launched its second generation of media-oriented desktops in March 2003, featuring the Media Center edition of Windows XP ([[study-dct-weekly-2003-03-23|OBS-018]]). These systems were offered in both retail and online customized versions, with prices starting under $999 ([[study-dct-weekly-2003-06-22|OBS-025]]). Throughout the summer of 2003, HP expanded its lineup with the M200 series, though analysts noted that pricing for these fully released units was less impressive than anticipated ([[study-dct-weekly-2003-07-26|OBS-024]])([[study-dct-weekly-2003-08-03|OBS-022]])([[study-dct-weekly-2003-08-10|OBS-022]])([[study-dct-weekly-2003-08-17|OBS-020]])([[study-dct-weekly-2003-08-24|OBS-020]]).
+
+The lifecycle of the Windows Media Center PC peaked between 2005 and 2010, during which time it was supported by Windows XP Media Center Edition and Windows Vista and 7 Media Center editions ([[study-technology-news-hardware-intel-ships-gra-47f656|OBS-007]]). Following this peak, the category declined as Microsoft discontinued Media Center in Windows 10 in 2015 ([[study-technology-news-hardware-intel-ships-gra-47f656|OBS-007]]). This decline was attributed to displacement by streaming services such as Netflix, Hulu, and Amazon Prime Video, as well as the rise of smart TVs ([[study-technology-news-hardware-intel-ships-gra-47f656|OBS-007]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

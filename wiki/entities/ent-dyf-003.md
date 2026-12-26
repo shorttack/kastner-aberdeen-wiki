@@ -13,7 +13,7 @@ successor: "Various (AOL EarthLink AT&T etc.)"
 years_active: "1993-2000s"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.56
+prescience_mean: 3.83
 prescience_obs_count: 9
 ---
 

@@ -11,7 +11,7 @@ sector: "CAD-workstation"
 status: "acquired"
 successor: "Schlumberger (1980), then Augur (1992), then UGS/Siemens lineage"
 years_active: "1969-1990s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

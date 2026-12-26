@@ -11,7 +11,7 @@ sector: "Storage Software"
 status: "renamed"
 successor: "Rebranded as Double-Take Software; acquired by Vision Solutions (2010); then acquired by Carbonite (2017)"
 years_active: "1990s-2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # NSI Software
 
 > A Second Look|Kernochan, Wayne|Product Viewpoint|| |Aug-97|NSI Software Offers Performance and Availability Options for Windows NT
+>
+> [merged from nsi-double-take] Data replication software for smaller configurations offered by Dell.
 
 
 ## Top observations

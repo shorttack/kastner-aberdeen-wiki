@@ -11,9 +11,9 @@ vendor: "VERITAS; Legato; CA; Boole & Babbage"
 era: "1990s"
 lifecycle_at_study: "growing"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -26,3 +26,4 @@ prescience_obs_count: 2
 
 - software will be key differentiator over hardware `[ps=5]` — [[study-storag~1-262bc7]]
 - must integrate with HP OpenView / Tivoli / Unicenter TNG `[ps=2]` — [[study-storag~1-262bc7]]
+- Aberdeen Group states that HP has good storage management software including OpenView and Omniback among others. — [[study-09010006-f43488]]

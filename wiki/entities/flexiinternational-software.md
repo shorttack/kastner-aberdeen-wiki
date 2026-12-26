@@ -11,15 +11,17 @@ sector: "financial-software"
 status: "active"
 successor: ""
 years_active: "1991-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 1.9
+prescience_mean: 3.08
 prescience_obs_count: 21
 ---
 
 # FlexiInternational Software, Inc.
 
 > Shelton CT; also known as Flexi Software; received strategic investment from Quality Standard in 2025; survived as niche insurance/financial-sector ERP vendor
+>
+> [merged from flexi-international] Financial accounting solutions vendor; sponsor; SOA-enabled financial software for mid/enterprise markets; Naples, FL; web services and COM+
 
 
 ## Top observations

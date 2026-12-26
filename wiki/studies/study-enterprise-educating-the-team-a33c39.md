@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "enterprise-educating-the-team-a33c39"
 author: "Aberdeen Group"
-date: "2005-01-01"
-pub_year: 2005
+date: "2006"
+pub_year: 2006
 type: "vendor-snapshot"
 subject_domain: "employer/aberdeen-group"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > Brief promotional description of Aberdeen's Research Education Access programs (Team Access, Group Access, Enterprise Access, and Customized Education Workshops) for enrolling teams or companies in research subscription and training services. Not a research study; it is services/licensing collateral.
 
 
-_Published 2005, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2006, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations
 
-- This study analyzes Educating the Team: Enterprise Solutions & Licensing Options using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Educating the Team: Enterprise Solutions & Licensing Options using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

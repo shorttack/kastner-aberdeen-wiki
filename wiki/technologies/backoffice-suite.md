@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "1994-2002"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: 3.0
 prescience_obs_count: 5

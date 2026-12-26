@@ -11,9 +11,9 @@ sector: "business-intelligence-OLAP"
 status: "acquired"
 successor: "SAP AG (via Platinum Equity -> Accrue Software)"
 years_active: "1986-2007"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.94
+prescience_mean: 3.18
 prescience_obs_count: 18
 ---
 

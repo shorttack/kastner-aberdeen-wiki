@@ -11,15 +11,17 @@ sector: "supply chain / ERP software"
 status: "active"
 successor: "Aptean (2020s)"
 years_active: "1970-present"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # American Software, Inc.
 
 > Atlanta, GA; publicly traded NASDAQ: AMSWA; 1995 revenues $79.5M (APET ~$20M); 300+ installed sites. Renamed Logility for supply chain products.
+>
+> [merged from american-software-inc] Defendant in GTE Products v. American Software
 
 
 ## Top observations

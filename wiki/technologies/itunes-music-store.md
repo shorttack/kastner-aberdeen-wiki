@@ -11,9 +11,9 @@ vendor: "Apple"
 era: "2003-present"
 lifecycle_at_study: "new"
 lifecycle_current: "active-as-Apple-Music"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 3.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -27,3 +27,4 @@ prescience_obs_count: 3
 - With Apple shooting off the starting gun the rest of the year will be a catch-up scramble to get product to market and grab Windows PC market share at all costs `[ps=4]` — [[study-usatoday-reuters-pc-music-deals-gateway--b3a303]]
 - Catch-up scramble to grab Windows PC market share `[ps=4]` — [[study-usatoday-reuters-pc-music-deals-gateway--b3a303]]
 - Apple referenced as first online music store to garner major label support; also upgraded iPod line and notebooks. `[ps=3]` — [[study-music-tv-central-to-dell-consumer-push-m-57e733]]
+- Steve Jobs said Apple has now sold more than 30 million songs through its iTunes Music Store and holds 70 percent of the market of legally downloadable songs. — [[study-apple-unveils-smaller-personal-music-pla-60cbc7]]

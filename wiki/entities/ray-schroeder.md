@@ -11,7 +11,7 @@ sector: "academic"
 status: "active"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Ray Schroeder
 
 > OTEL UIS editor; curated Techno-News Blog
+>
+> [merged from ray-schroeder-uis] Director of the Office of Technology-Enhanced Learning (OTEL), University of Illinois at Springfield; higher-ed educational technology leader; Techno-News Blog editor
 
 
 ## Top observations

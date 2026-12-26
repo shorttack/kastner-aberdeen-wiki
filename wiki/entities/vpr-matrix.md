@@ -3,7 +3,7 @@ title: "VPR Matrix (Best Buy house brand)"
 slug: "vpr-matrix"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 2
+tier: 1
 source_csv: "_master_entities.csv"
 entity_id: "vpr-matrix"
 entity_type: "company"
@@ -11,15 +11,28 @@ sector: "PC-manufacturing"
 status: "dissolved"
 successor: "Best Buy discontinued the VPR Matrix private-label brand ~2005"
 years_active: "2001-2005"
-occurrence_count: 1
+occurrence_count: 7
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # VPR Matrix (Best Buy house brand)
 
 > U.S. PC maker tracked in 2002-2003 pricing data; sku count in this study: 23
+
+
+## Summary
+
+VPR Matrix was a PC-manufacturing entity that operated as a house brand for Best Buy from 2001 to 2005 before dissolving. In 2003, the brand offered various Pentium 4-based systems, including the VPR Matrix 3110, which was priced at $900 in January ([[study-dct-access-pc-deals-2002-2003|OBS-242]]). This specific model, featuring a 2.66 GHz P4 processor, 512 MB DDR memory, and an 80 GB hard drive, was promoted as the overall winner of the week for PC deals when bundled with a monitor for under $900 ([[study-dct-weekly-2003-01-12-mx|OBS-002]]).
+
+The company utilized a pricing strategy that involved bundling hardware to achieve competitive market positions. For instance, the VPR Matrix FT3110, equipped with a 2.8 GHz P4, 512 MB DDR, 100 GB HDD, and a 15-inch LCD flat panel monitor, was sold for under $1,400 at Best Buy ([[study-dct-weekly-2003-01-19-mx|OBS-004]]). This bundled price point was lower than the previous non-bundled price for the same model ([[study-dct-weekly-2003-01-19-mx|OBS-004]]). During this period, VPR Matrix machines won their respective price categories for two consecutive weeks when offered as bundled weekly flyer deals ([[study-dct-weekly-2003-01-26-mx|OBS-002]]).
+
+Price adjustments were observed across different models in early 2003. The VPR Matrix FT5110-PE saw a price reduction of $200, dropping from $1,400 to $1,200 between late January and early February ([[study-dct-access-pc-deals-2002-2003|OBS-244]]). Conversely, the VPR Matrix FT3110 remained stable at $1,000 during the same timeframe ([[study-dct-access-pc-deals-2002-2003|OBS-243]]), and the high-end VPR Matrix FT9100 held steady at $1,900 in February and March, though its price had ranged between $1,800 and $1,900 over four observations ([[study-dct-access-pc-deals-2002-2003|OBS-245]]).
+
+The VPR Matrix FT9100 was positioned as a cost-effective alternative to more expensive competitors. Featuring a 3.06 GHz Pentium 4 HT processor and DDR memory, it included a slightly smaller hard drive than competitors priced above $2,000 ([[study-dct-weekly-2003-01-26-mx|OBS-001]]). The system was described as a more affordable way to purchase Intel's latest technology compared to these higher-priced rivals ([[study-dct-weekly-2003-01-26-mx|OBS-020]]). Additionally, the online unbundled prices for the FT9100 were noted as competitive ([[study-dct-weekly-2003-01-26-mx|OBS-001]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

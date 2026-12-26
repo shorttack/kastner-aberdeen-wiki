@@ -11,7 +11,7 @@ vendor: "Informix parallel RDBMS with 64-bit support for LIMD hardware; 8.0 in b
 era: "evolved"
 lifecycle_at_study: "Acquired by IBM 2001; continues as IBM Informix 14.x"
 lifecycle_current: "1995"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

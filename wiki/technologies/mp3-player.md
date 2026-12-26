@@ -11,9 +11,9 @@ vendor: "industry"
 era: "1997-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'MP3 players as dedicated devices are discontinued. Known answer applied.', 'source': 'known'}"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

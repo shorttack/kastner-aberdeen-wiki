@@ -34,15 +34,15 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- $714 avg (range $600-$1000); 36 snapshots
-- $773 avg (range $600-$1200); 37 snapshots
-- $1185 avg (range $900-$1350); 13 snapshots
-- $827 avg (range $600-$1200); 33 snapshots
-- $873 avg (range $750-$1200); 22 snapshots
-- $1004 avg (range $900-$1600); 14 snapshots
-- $600 on 2002-01-05 → $600 on 2003-12-22 (delta $+0)
-- $750 on 2002-01-05 → $900 on 2003-12-22 (delta $+150)
-- $1200 on 2002-07-14 → $1100 on 2002-10-06 (delta $-100)
-- $900 on 2002-01-05 → $750 on 2003-12-22 (delta $-150)
-- $1050 on 2002-01-05 → $750 on 2003-04-06 (delta $-300)
-- $1600 on 2002-12-29 → $900 on 2003-12-22 (delta $-700)
+- [OBS-001] $714 avg (range $600-$1000); 36 snapshots
+- [OBS-002] $773 avg (range $600-$1200); 37 snapshots
+- [OBS-003] $1185 avg (range $900-$1350); 13 snapshots
+- [OBS-004] $827 avg (range $600-$1200); 33 snapshots
+- [OBS-005] $873 avg (range $750-$1200); 22 snapshots
+- [OBS-006] $1004 avg (range $900-$1600); 14 snapshots
+- [OBS-007] $700 on 2002-07-07 → $600 on 2003-03-23 (delta $-100)
+- [OBS-008] $1200 on 2002-07-07 → $600 on 2003-04-06 (delta $-600)
+- [OBS-009] $1200 on 2002-07-14 → $1100 on 2002-10-06 (delta $-100)
+- [OBS-010] $1200 on 2002-08-25 → $600 on 2003-04-06 (delta $-600)
+- [OBS-011] $1050 on 2002-10-28 → $750 on 2003-04-06 (delta $-300)
+- [OBS-012] $900 on 2002-12-22 → $900 on 2003-04-06 (delta $+0)

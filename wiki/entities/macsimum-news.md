@@ -11,7 +11,7 @@ sector: "media-apple-coverage"
 status: "dissolved"
 successor: ""
 years_active: "2003-2013"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

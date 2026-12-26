@@ -11,20 +11,27 @@ vendor: "Palm (primarily)"
 era: "1990s-2003"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'PDA is discontinued. Known answer applied.', 'source': 'known'}"
-occurrence_count: 2
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.0
-prescience_obs_count: 4
+prescience_mean: 4.4
+prescience_obs_count: 9
 ---
 
 # Personal Digital Assistant (PDA)
 
 > Palm Pilots cited; used primarily for work scheduling/directories. Only wireless digital data transfer method in use among respondents was Palm-to-Palm beam.
+>
+> [merged from pda-hardware] Dedicated handheld computing devices; category superseded by smartphones after 2007
 
 
 ## Top observations
 
+- integrated wireless functionality `[ps=5]` — [[study-2002-second-generation-pdas-it-s-high-time-for-wireless-c6563f]]
 - Dell discontinued entire Axim PDA line in April 2007 `[ps=5]` — [[study-2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1]]
 - Smartphone category (iPhone 2007) displaced PDA market entirely `[ps=5]` — [[study-2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1]]
+- pdas-replaced-by-smartphones `[ps=5]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - Enterprise PDA adoption expected to accelerate with lower price points `[ps=2]` — [[study-2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1]]
+- personal information management (PIM) in mobile form factor `[ps=0]` — [[study-2002-second-generation-pdas-it-s-high-time-for-wireless-c6563f]]
+- clear return on investment for enterprise customers `[ps=0]` — [[study-2002-second-generation-pdas-it-s-high-time-for-wireless-c6563f]]
+- pda-meeting-participation `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - Laptop, PDA `[ps=0]` — [[study-dct-segment-priorities-matrix-2003]]

@@ -11,7 +11,7 @@ sector: "Banking"
 status: "Merged"
 successor: "Fleet Financial then Bank of America (2004)"
 years_active: "1784-1999"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

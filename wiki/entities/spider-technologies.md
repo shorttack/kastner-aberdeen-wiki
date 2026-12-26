@@ -11,15 +11,15 @@ sector: "internet-middleware"
 status: "dissolved"
 successor: "Sun Microsystems (July 1998, ~$160-170M)"
 years_active: "1994-2000"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.79
+prescience_mean: 3.55
 prescience_obs_count: 14
 ---
 
 # Spider Technologies, Inc.
 
-> ted, Automated Testing Tools|Moser, Karen|Profile|| |Aug-96|Spider Technologies:  The Artful Way They Weave:  Spider Technologies' NetDynam
+> ted, Automated Testing Tools|Moser, Karen|Profile|| |Aug-96|Spider Technologies: The Artful Way They Weave: Spider Technologies' NetDynam
 
 
 ## Top observations

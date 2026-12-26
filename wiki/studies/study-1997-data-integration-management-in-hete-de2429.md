@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.86
+prescience_mean: 4.0
 prescience_obs_count: 28
 ---
 
@@ -38,30 +38,41 @@ prescience_obs_count: 28
 _Published 1997, author **AberdeenGroup**, type **Vendor Profile**._
 
 
+## Summary
+
+The Aberdeen Group study examines Evolutionary Technologies International (ETI) and its ETI•EXTRACT Tool Suite, positioning it as a comprehensive data integration management solution for data warehousing, client/server migration, Year 2000 conversion, heterogeneous-platform integration, SAP/ERP implementation, and data migration [Abstract]. The profile highlights ETI’s market position, noting $25.5 million in FY1997 revenue [OBS-001] and an annual growth rate of 50-100% [OBS-002]. The company served Fortune 1000 clients such as Procter & Gamble, Hallmark, PHH, and Neodata Services, and maintained an IBM reseller and joint development agreement [Abstract].
+
+Key findings detail the technical capabilities and strategic drivers of the tool. ETI•EXTRACT supports virtually any DBMS or file system [OBS-006] and utilizes a scripting engine to drive automation [OBS-011], alongside a graphical point-and-click interface [OBS-012] and enterprise scalability [OBS-013]. The study identifies data warehousing, Y2K, ERP implementation, and acquisitions as strategic drivers for data integration [OBS-010], with Y2K data migration demand serving as a major driver for ETI•EXTRACT specifically [OBS-019]. The tool is recommended for large-scale data transformation and migration projects [Abstract], particularly for large-scale migration, legacy access, and mergers [OBS-026].
+
+The material states that the Y2K issue was largely averted and significant migration occurred [OBS-023]. It further notes that the ETL market evolved to ELT in the cloud era [OBS-022] and that data warehousing became mainstream with cloud data warehouses becoming dominant [OBS-021]. Additionally, the study records that ETI was acquired and the market consolidated [OBS-020]. These statements describe later outcomes rather than forecasts made at the time of the study.
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- integral_part_of_it_infrastructure `[ps=5]`
-- etl_evolved_to_elt_in_cloud_era `[ps=5]`
-- y2k_largely_averted_significant_migration_occurred `[ps=5]`
-- virtually_any_dbms_or_file_system `[ps=4]`
-- scripting_engine_power_drives_automation `[ps=4]`
-- graphical_point_and_click_interface `[ps=4]`
-- enterprise_scalability_effective_integration `[ps=4]`
-- must_support_distributed_programming_environments `[ps=4]`
-- acquired_market_consolidated `[ps=4]`
-- became_mainstream_cloud_dw_dominant `[ps=4]`
-- data_warehousing_y2k_erp_implementation_acquisitions `[ps=3]`
-- large_scale_migration_legacy_access_mergers `[ps=3]`
-- evaluate_for_project_and_persistent_enterprise_value `[ps=3]`
-- 25.5 `[ps=0]`
-- 50_to_100 `[ps=0]`
-- 13 `[ps=0]`
-- 12 `[ps=0]`
-- c_cobol_rpg_abap4_and_proprietary `[ps=0]`
-- metastore_mdx_browsing_reporting `[ps=0]`
-- bidirectional_legacy_access_scripting_metadata `[ps=0]`
-- reseller_joint_development_advanced_CDC `[ps=0]`
-- data_integration_management_specialist `[ps=0]`
-- success_first_methodology `[ps=0]`
-- strategic_alliance_partners_program `[ps=0]`
-- major_driver_for_eti_extract `[ps=0]`
+- [OBS-017] integral_part_of_it_infrastructure `[ps=5]`
+- [OBS-022] etl_evolved_to_elt_in_cloud_era `[ps=5]`
+- [OBS-023] y2k_largely_averted_significant_migration_occurred `[ps=5]`
+- [OBS-006] virtually_any_dbms_or_file_system `[ps=4]`
+- [OBS-011] scripting_engine_power_drives_automation `[ps=4]`
+- [OBS-012] graphical_point_and_click_interface `[ps=4]`
+- [OBS-013] enterprise_scalability_effective_integration `[ps=4]`
+- [OBS-018] must_support_distributed_programming_environments `[ps=4]`
+- [OBS-020] acquired_market_consolidated `[ps=4]`
+- [OBS-021] became_mainstream_cloud_dw_dominant `[ps=4]`
+- [OBS-010] data_warehousing_y2k_erp_implementation_acquisitions `[ps=3]`
+- [OBS-026] large_scale_migration_legacy_access_mergers `[ps=3]`
+- [OBS-027] evaluate_for_project_and_persistent_enterprise_value `[ps=3]`
+- [OBS-001] 25.5 `[ps=0]`
+- [OBS-002] 50_to_100 `[ps=0]`
+- [OBS-003] 13 `[ps=0]`
+- [OBS-004] 12 `[ps=0]`
+- [OBS-005] c_cobol_rpg_abap4_and_proprietary `[ps=0]`
+- [OBS-007] metastore_mdx_browsing_reporting `[ps=0]`
+- [OBS-008] bidirectional_legacy_access_scripting_metadata `[ps=0]`
+- [OBS-009] reseller_joint_development_advanced_CDC `[ps=0]`
+- [OBS-014] data_integration_management_specialist `[ps=0]`
+- [OBS-015] success_first_methodology `[ps=0]`
+- [OBS-016] strategic_alliance_partners_program `[ps=0]`
+- [OBS-019] major_driver_for_eti_extract `[ps=0]`

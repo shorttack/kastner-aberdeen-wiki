@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.6
+prescience_mean: 3.47
 prescience_obs_count: 20
 ---
 
@@ -38,25 +38,40 @@ prescience_obs_count: 20
 _Published 1996, author **Aberdeen Group**, type **market-study**._
 
 
+## Summary
+
+The Aberdeen Group study evaluates Baan Company’s April 1996 release of BAAN IV, an enterprise resource planning suite featuring Dynamic Enterprise Modeling (DEM) and Orgware technology [Abstract]. The report classifies BAAN IV as a 'Dynamic-ERP' system, contrasting it with competitors categorized as 'Static-ERP' [OBS-001]. This classification is based on the assertion that true Dynamic-ERP must encompass a continually changing business model, including new, reconfigured, or time-phased scenarios [OBS-006]. The study identifies three key evaluation criteria for ERP systems: they must be process-oriented, best-practices-based, and support continuous business improvement [OBS-002].
+
+The analysis highlights that static ERP systems suffer from three specific failure modes: elongated configuration and implementation times, rigidly imposed predefined practices, and a plethora of configuration parameters [OBS-018]. Consequently, static ERP customers often invest in upfront modeling that fails to carry through to the implemented system due to a serial, disconnected process [OBS-009]. In contrast, BAAN IV’s architecture includes four components: the Business Function Model, Business Process Model, Business Organization Model, and the BAAN IV Configurator [OBS-005]. This architecture allows the system to generate up to 450 customer-specific production-ready business objects, functions, and workflows [OBS-004].
+
+A core requirement for Dynamic-ERP, as defined in the study, is the ability to completely re-generate and link underlying business objects encompassing application logic flow [OBS-007]. Furthermore, the system must generate a customized executable system without manually setting system parameters, authorization codes, or user interfaces [OBS-008]. The study notes that Orgware serves as an important decision factor for companies choosing Baan solutions [OBS-003], with two model types available: the Reference Model for industry best practices and the Project Model for company-specific needs [OBS-017]. BAAN IV covers application domains including manufacturing, finance, distribution, transportation, services, and project management [OBS-020].
+
+Aberdeen asserts that static ERP must give way to Dynamic-ERP with internet enablement capabilities [OBS-016]. The report concludes that inherently dynamic business process modeling capability is the key value-added technology for next-century manufacturing ERP [OBS-015]. Based on this technological advantage, Aberdeen believes Baan enjoys at least a 12-month competitive lead over major ERP competitors [OBS-010]. This lead is attributed to a strategy combining technology leadership, marketing agility, and strategic wins, such as Boeing’s selection of Baan over SAP and Oracle in 1994 [OBS-014], [OBS-019].
+
+The material states that Baan’s competitive lead evaporated by 1998 due to a revenue manipulation scandal, which caused its share price to drop 95% from its peak and led customers like Siemens and Carrier to switch to SAP [OBS-011]. Regarding the company's viability, Baan was sold to Invensys for $700M in 2000, despite a peak market capitalization of approximately $7B [OBS-013]. It was subsequently sold to SSA Global for $135M in 2003 and absorbed into Infor LN by 2006 [OBS-013].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Baan's lead evaporated by 1998: revenue manipulation scandal, share price dropped 95% from peak, customers (Siemens, Carrier) switched to SAP `[ps=5]`
-- Baan sold to Invensys for $700M in 2000 (peak market cap was ~$7B); then sold to SSA Global for $135M in 2003; absorbed into Infor LN by 2006 `[ps=5]`
-- Three failure modes: elongated config/implementation times, rigidly imposed predefined practices, plethora of configuration parameters `[ps=5]`
-- Boeing selected Baan over SAP and Oracle in 1994 in landmark competitive win for Baan `[ps=5]`
-- Three key criteria: process-oriented, best-practices-based, supports continuous business improvement `[ps=4]`
-- True Dynamic-ERP must encompass a continually changing business model (new, reconfigured or time-phased) `[ps=4]`
-- Static ERP customers invest in upfront modeling that does not carry through to implemented system due to serial, disconnected process `[ps=4]`
-- Aberdeen asserts Static-ERP must give way to Dynamic-ERP with internet enablement capabilities `[ps=4]`
-- Aberdeen concludes that inherently dynamic BPM capability is 'the key value-added technology' for next-century manufacturing ERP `[ps=3]`
-- Two model types: Reference Model (industry best practices) and Project Model (company-specific) `[ps=3]`
-- BAAN IV classified as 'Dynamic-ERP'; competitors classified as 'Static-ERP' `[ps=2]`
-- Must generate customized executable system without manually setting system parameters, auth codes or user interfaces `[ps=2]`
-- Aberdeen believes Baan enjoys at least a 12-month advantage over major ERP competitors `[ps=2]`
-- Aberdeen recommends Baan be on every serious ERP evaluation shortlist `[ps=2]`
-- Technology leadership + marketing agility + strategic wins (Boeing) to displace incumbent ERP vendors `[ps=2]`
-- Orgware is an important decision factor for companies choosing Baan solutions `[ps=0]`
-- Up to 450 customer-specific production-ready business objects, functions and workflows `[ps=0]`
-- Four components: Business Function Model, Business Process Model, Business Organization Model, BAAN IV Configurator `[ps=0]`
-- Must completely re-generate and link underlying business objects encompassing application logic flow `[ps=0]`
-- Covers manufacturing, finance, distribution, transportation, services, and project management `[ps=0]`
+- [OBS-011] Baan's lead evaporated by 1998: revenue manipulation scandal, share price dropped 95% from peak, customers (Siemens, Carrier) switched to SAP `[ps=5]`
+- [OBS-013] Baan sold to Invensys for $700M in 2000 (peak market cap was ~$7B); then sold to SSA Global for $135M in 2003; absorbed into Infor LN by 2006 `[ps=5]`
+- [OBS-018] Three failure modes: elongated config/implementation times, rigidly imposed predefined practices, plethora of configuration parameters `[ps=5]`
+- [OBS-019] Boeing selected Baan over SAP and Oracle in 1994 in landmark competitive win for Baan `[ps=5]`
+- [OBS-002] Three key criteria: process-oriented, best-practices-based, supports continuous business improvement `[ps=4]`
+- [OBS-006] True Dynamic-ERP must encompass a continually changing business model (new, reconfigured or time-phased) `[ps=4]`
+- [OBS-009] Static ERP customers invest in upfront modeling that does not carry through to implemented system due to serial, disconnected process `[ps=4]`
+- [OBS-016] Aberdeen asserts Static-ERP must give way to Dynamic-ERP with internet enablement capabilities `[ps=4]`
+- [OBS-015] Aberdeen concludes that inherently dynamic BPM capability is 'the key value-added technology' for next-century manufacturing ERP `[ps=3]`
+- [OBS-017] Two model types: Reference Model (industry best practices) and Project Model (company-specific) `[ps=3]`
+- [OBS-001] BAAN IV classified as 'Dynamic-ERP'; competitors classified as 'Static-ERP' `[ps=2]`
+- [OBS-008] Must generate customized executable system without manually setting system parameters, auth codes or user interfaces `[ps=2]`
+- [OBS-010] Aberdeen believes Baan enjoys at least a 12-month advantage over major ERP competitors `[ps=2]`
+- [OBS-012] Aberdeen recommends Baan be on every serious ERP evaluation shortlist `[ps=2]`
+- [OBS-014] Technology leadership + marketing agility + strategic wins (Boeing) to displace incumbent ERP vendors `[ps=2]`
+- [OBS-003] Orgware is an important decision factor for companies choosing Baan solutions `[ps=0]`
+- [OBS-004] Up to 450 customer-specific production-ready business objects, functions and workflows `[ps=0]`
+- [OBS-005] Four components: Business Function Model, Business Process Model, Business Organization Model, BAAN IV Configurator `[ps=0]`
+- [OBS-007] Must completely re-generate and link underlying business objects encompassing application logic flow `[ps=0]`
+- [OBS-020] Covers manufacturing, finance, distribution, transportation, services, and project management `[ps=0]`

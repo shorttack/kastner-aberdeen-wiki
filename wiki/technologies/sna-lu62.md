@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "1985-2000"
 lifecycle_at_study: "legacy"
 lifecycle_current: "SNA largely replaced by TCP/IP in enterprise networks"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

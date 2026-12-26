@@ -13,7 +13,7 @@ successor: "Bull HN Information Systems (1991)"
 years_active: "1987-1991"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 0.83
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

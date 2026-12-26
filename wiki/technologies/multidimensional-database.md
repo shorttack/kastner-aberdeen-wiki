@@ -11,7 +11,7 @@ vendor: "Multiple"
 era: "1985-present"
 lifecycle_at_study: "evolved"
 lifecycle_current: "Dedicated MDDBs largely replaced by columnar databases with OLAP extensions; concept persists in cloud OLAP engines."
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

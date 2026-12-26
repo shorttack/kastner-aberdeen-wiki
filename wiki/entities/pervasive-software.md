@@ -11,7 +11,7 @@ sector: "Embedded DBMS Software"
 status: "dissolved"
 successor: "Actian (2013)"
 years_active: "1994-2012"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

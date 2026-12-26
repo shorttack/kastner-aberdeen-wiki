@@ -11,7 +11,7 @@ sector: "energy"
 status: "active"
 successor: "PanEnergy merged with Duke Power 1997"
 years_active: "1904-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

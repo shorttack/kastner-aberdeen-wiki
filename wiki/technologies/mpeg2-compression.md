@@ -11,15 +11,17 @@ vendor: "MPEG consortium (ISO/IEC)"
 era: "1994-2010"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # MPEG-2 Video Compression
 
 > OmniBox claimed 4x better compression than MPEG-2
+>
+> [merged from mpeg2] Industry standard competitor; OmniBox claimed superior performance vs MPEG-2
 
 
 ## Top observations

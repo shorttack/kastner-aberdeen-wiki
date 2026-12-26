@@ -38,16 +38,29 @@ prescience_obs_count: 11
 _Published 2001, author **Peter S. Kastner**, type **market-study**._
 
 
+## Summary
+
+The study examined Microsoft’s Windows XP operating system, specifically evaluating its digital media capabilities and wireless LAN support [OBS-002] [OBS-003]. The analysis focused on features such as digital audio, video playing, moviemaking, and photography, alongside the ease of connecting to wireless networks [OBS-002] [OBS-003]. Microsoft positioned the operating system as a platform for Personal Information Technology and digital home networking [OBS-009].
+
+Key findings indicated that Microsoft delivered on its launch marketing promises regarding these specific features [OBS-001] [OBS-011]. The study noted that wireless LAN connection was simplified to a "snap" through zero-configuration support [OBS-003]. However, a practical friction point was identified regarding WEP security, where passwords required conversion into hexadecimal, creating user difficulty [OBS-004].
+
+The author predicted that almost all previous Windows users would enjoy living with Windows XP [OBS-006]. In hindsight, the material states that XP achieved a 12-14% adoption rate in its first year, with less than 10% of Microsoft's installed base upgrading by the end of 2002 [OBS-007]. Corporate adoption was similarly slow, with 75% of corporate PCs still running Windows 95, 98, or NT Workstation by the end of 2002 [OBS-010].
+
+Regarding long-term outcomes, the material notes that XP eventually became the most-used Windows version, maintaining a share of over 35% a decade after its launch [OBS-008]. It remained in use on more than 1.44% of devices as of 2022 [OBS-008]. Additionally, the WEP security protocol discussed in the study was proven cryptographically broken and was replaced by the WPA standard in 2003 [OBS-005].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- WEP proven cryptographically broken; replaced by WPA (Wi-Fi Protected Access) standard in 2003 `[ps=5]`
-- Almost all previous Windows users are going to enjoy living with Windows XP `[ps=5]`
-- XP achieved 12-14% adoption in first year; less than 10% of Microsoft's installed base upgraded by end of 2002 per Gartner `[ps=5]`
-- Microsoft delivers on its launch marketing promises for Windows XP `[ps=4]`
-- New high level of support for digital audio, digital video playing, digital moviemaking, and digital photography `[ps=4]`
-- XP makes connecting to wireless LANs 'a snap' — zero-configuration wireless `[ps=4]`
-- XP became most-used Windows version; maintained 35%+ share a decade after launch; still 1.44%+ of devices in 2022 `[ps=4]`
-- For all of the launch marketing hype, this time Microsoft delivers `[ps=4]`
-- Microsoft positioned XP as Personal Information Technology and digital home networking platform `[ps=3]`
-- WEP passwords must be converted into hexadecimal — practical user friction point noted `[ps=2]`
-- 75% of corporate PCs still running Windows 95, 98, or NT Workstation by end of 2002 (Gartner) `[ps=2]`
+- [OBS-005] WEP proven cryptographically broken; replaced by WPA (Wi-Fi Protected Access) standard in 2003 `[ps=5]`
+- [OBS-006] Almost all previous Windows users are going to enjoy living with Windows XP `[ps=5]`
+- [OBS-007] XP achieved 12-14% adoption in first year; less than 10% of Microsoft's installed base upgraded by end of 2002 per Gartner `[ps=5]`
+- [OBS-001] Microsoft delivers on its launch marketing promises for Windows XP `[ps=4]`
+- [OBS-002] New high level of support for digital audio, digital video playing, digital moviemaking, and digital photography `[ps=4]`
+- [OBS-003] XP makes connecting to wireless LANs 'a snap' — zero-configuration wireless `[ps=4]`
+- [OBS-008] XP became most-used Windows version; maintained 35%+ share a decade after launch; still 1.44%+ of devices in 2022 `[ps=4]`
+- [OBS-011] For all of the launch marketing hype, this time Microsoft delivers `[ps=4]`
+- [OBS-009] Microsoft positioned XP as Personal Information Technology and digital home networking platform `[ps=3]`
+- [OBS-004] WEP passwords must be converted into hexadecimal — practical user friction point noted `[ps=2]`
+- [OBS-010] 75% of corporate PCs still running Windows 95, 98, or NT Workstation by end of 2002 (Gartner) `[ps=2]`

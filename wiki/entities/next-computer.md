@@ -11,15 +11,15 @@ sector: "IT-hardware-software"
 status: "acquired"
 successor: "Apple Computer (acquired 1997 for $429M); NeXTSTEP became basis of Mac OS X"
 years_active: "1985-1997"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # NeXT Computer
 
-> computer, pop it in, transfer the information, walk to the next computer, pop it in and transfer it again.  You didn't have to go th
+> computer, pop it in, transfer the information, walk to the next computer, pop it in and transfer it again. You didn't have to go th
 
 
 ## Top observations

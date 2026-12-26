@@ -8,8 +8,8 @@ source_csv: "_master_entities.csv"
 entity_id: "erin-kinneken"
 entity_type: "person"
 sector: "product-management"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1990s"
 occurrence_count: 1
 prescience_max: null
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Erin Kinneken
 
-> Director, Server Product Management, Informix; ran Horizon Insurance DataBlade demo. [REVIEW].
+> Director, Server Product Management, Informix; ran Horizon Insurance DataBlade demo. (Deferred Review)
 
 
 ## Top observations

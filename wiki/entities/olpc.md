@@ -13,13 +13,13 @@ successor: ""
 years_active: "2005-2014"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 4.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # One Laptop Per Child (OLPC)
 
-> Nicholas Negroponte's child-laptop program; evaluated by Kastner [REVIEW]
+> Nicholas Negroponte's child-laptop program; evaluated by Kastner (Deferred Review)
 
 
 ## Top observations

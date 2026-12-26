@@ -11,15 +11,17 @@ sector: "Enterprise Software / EDI"
 status: "dissolved"
 successor: "unknown"
 years_active: "1990s-2000s"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 1.08
+prescience_mean: null
 prescience_obs_count: 13
 ---
 
 # The EC Company
 
 > Founded 1994 as Buena Vista Software Inc.; rebranded to The EC Company; targeted mid-market EDI; status after late 1990s unclear — likely failed or quietly acquired given EDI market consolidation
+>
+> [merged from ec-company] EC automation supplier profiled; fate unknown
 
 
 ## Top observations

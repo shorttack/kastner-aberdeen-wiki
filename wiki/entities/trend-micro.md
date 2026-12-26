@@ -9,9 +9,9 @@ entity_id: "trend-micro"
 entity_type: "company"
 sector: "IT-security"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1988-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Trend Micro
 
-> NEC, Nortel, Prodigy, PromiseMark, SafeNet, Tivoli Systems, Trend Micro, Verizon, Visa, and Westell among others.   ## **Who’s Who*
+> NEC, Nortel, Prodigy, PromiseMark, SafeNet, Tivoli Systems, Trend Micro, Verizon, Visa, and Westell among others. ## **Who’s Who*
 
 
 ## Top observations

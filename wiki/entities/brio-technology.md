@@ -11,7 +11,7 @@ sector: "Business Intelligence / Analytics"
 status: "acquired"
 successor: "unknown"
 years_active: "1990-2003"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Brio Technology Inc.
 
 > Client/server and web-based query/reporting/analysis; strong OLAP analysis via browser; used in large household-name companies
+>
+> [merged from ENT-PS-008] BI tool vendor integrated with Prism metadata; acquired by Hyperion 2003 then Oracle
 
 
 ## Top observations

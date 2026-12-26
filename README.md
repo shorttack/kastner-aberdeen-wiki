@@ -5,7 +5,7 @@ master CSVs. Built by `kastner-wiki-builder` skill v2.
 
 ## What's new in v1.5
 
-- **Prescience scores** from local `qwen3.5:27b-mlx` Pass C run (2026-05-26)
+- **Prescience scores** from `sonar-reasoning-pro` (Pass C, May to December 2026)
 - New 8th master ingested: `_master_prescience_scores.csv`
 - New DuckDB views: `v_studies_with_prescience`, `v_top_prescient_studies`,
   `v_prescience_by_decade`, `v_low_confidence_prescience`

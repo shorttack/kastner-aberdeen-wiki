@@ -13,7 +13,7 @@ lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- MSD upgrade (Issue 1) was a reasonable interim step — keeping legacy operational while building new system was standard practice `[ps=4]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
-- MSD was IE's core distribution system — RPG-based on AS/400; functional but aging and difficult to extend `[ps=-1]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
+- Upgrading MSD (Issue 1) was not the right course: building a new system on so poor a foundation was an enormous business risk, and Option 2, the interim CDF/1 and CDF/2 systems, was the right option to pursue `[ps=4]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
+- MSD was IE's order management system on the HP 3000, a highly modified and largely undocumented version of an MTI package, in a poor state of construction and disrepair `[ps=-1]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]

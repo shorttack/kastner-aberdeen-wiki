@@ -11,10 +11,10 @@ vendor: "Compaq"
 era: "1996-2004"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
-prescience_mean: 2.5
-prescience_obs_count: 2
+prescience_mean: null
+prescience_obs_count: 3
 ---
 
 # TruCluster Server
@@ -26,3 +26,4 @@ prescience_obs_count: 2
 
 - Provides scalability and high availability advantages for parallel database workloads `[ps=3]` — [[study-2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2]]
 - TruCluster + Oracle9i RAC delivers reduced total cost of ownership vs. alternative clustering solutions `[ps=2]` — [[study-2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2]]
+- Crossbar switch Memory Channel `[ps=0]` — [[study-1997-digital-ramps-up-for-the-leadership-fb5854]]

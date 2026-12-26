@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.79
+prescience_mean: 4.05
 prescience_obs_count: 117
 ---
 
@@ -38,30 +38,45 @@ prescience_obs_count: 117
 _Published 2026, author **Peter S. Kastner (assembled with Perplexity Computer using archival-ingest v16)**, type **topic-analysis**._
 
 
+## Summary
+
+This longitudinal study examines IBM Corporation through the lens of the Kastner IT Research Archive, analyzing 1,054 observations across 174 distinct studies spanning from 1967 to 2026 [Abstract]. The research decomposes IBM’s history into eleven thematic threads, including mainframe survival, the AS/400 midrange strategy, the exit from OS/2 and PCs, and the transformation into a services and hybrid cloud provider [Abstract]. By computing confidence histograms and auditing actual outcomes against documented predictions, the study highlights IBM as the single most-referenced company in the archive, noting its unique institutional durability compared to peers like Intel [Abstract].
+
+Key findings reveal that IBM’s mainframe, despite being documented as "doomed" in 1987, remains the archive’s most durable technology-survival story, with the z16 actively sold in 2022 and a z17 roadmap confirmed [Abstract, OBS-016, OBS-017]. The study confirms that IBM successfully pivoted from a hardware-centric firm to the world’s largest IT services company, with services exceeding 50% of revenue by the early 2000s following Lou Gerstner’s cancellation of a planned breakup in 1993 [Abstract, OBS-051, OBS-054, OBS-055]. Conversely, the Watson AI initiative is noted to have significantly underdelivered on its 2013-era promises, leading to the sale of Watson Health and a refocus on hybrid cloud and AI post-Kyndryl spinout [Abstract, OBS-011, OBS-057, OBS-058].
+
+The material documents specific forecasts regarding IBM’s operating systems and market positions. Analysts predicted that OS/2 Warp would miss its window and never recover market share from Windows 95, leading to a permanent ceding of the client OS market due to a lack of developer marketing and ISV support [OBS-033] [OBS-035]. Another forecast suggested that while OS/2 was being abandoned, it would continue in loyal IBM accounts for client-server applications through the mid-decade [OBS-034] [OBS-040]. These predictions were validated when IBM ended all OS/2 support in December 2006 and subsequently sold its ThinkPad and PC division to Lenovo in 2005 [OBS-037] [OBS-038].
+
+Regarding hardware and software divestitures, the study records that IBM exited the commodity x86 server market by selling its Netfinity business to Lenovo for $2.1B in 2014, while maintaining its POWER architecture through the rebranding of iSeries into IBM i in 2008 [OBS-028] [OBS-039] [OBS-026]. In the software domain, IBM discontinued VisualAge in 2007, preserving its Eclipse IDE lineage, and sold Lotus Notes/Domino to HCL Technologies in 2019 [OBS-048] [OBS-050]. The study also notes that IBM’s acquisition of Red Hat for $34B in 2019 established OpenShift as its primary hybrid-cloud delivery vehicle, serving over 4,000 customers by 2026 [OBS-064] [OBS-065].
+
+The archive contains zero formally-tagged IBM refutations in viability-prediction rows, a statistic that contrasts with Intel’s 9.7% refutation rate and underscores IBM’s status as a durable analyst subject [Abstract]. The analysis concludes that IBM’s journey from a hardware giant to a services and hybrid cloud leader was largely predicted correctly, despite the significant underperformance of its Watson AI ambitions [Abstract].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Gerstner cancels breakup; services pivot; AS/400 survival; OS/2 abandoned; Linux bet; IBM buys PwC Consulting `[ps=5]`
-- Watson AI over-promised; Watson Health sold; Red Hat acquisition; Kyndryl spinout; hybrid cloud / quantum bets active `[ps=5]`
-- IBM mainframe evolved to zSeries (2000) then IBM Z; never discontinued; 2022 z16 still actively sold `[ps=5]`
-- IBM z16 (2022) active; z17 roadmap confirmed; mainframe revenue still $2B+ annually `[ps=5]`
-- iSeries merged into Power Systems as IBM i in 2008; architecture continues on POWER hardware `[ps=5]`
-- IBM sold x86/Netfinity server business to Lenovo for $2.1B in 2014; exited commodity x86 `[ps=5]`
-- AIX 7.3 released 2022; actively maintained; AIX on POWER10 current 2026 `[ps=5]`
-- IBM OS/2 Warp missed the window; can never recover market from Windows 95 `[ps=5]`
-- OS/2 is being abandoned despite operational stability; enterprise installed base will dwindle without ISV support `[ps=5]`
-- IBM's OS/2 vs NT strategy and lack of developer marketing will permanently cede the client OS market `[ps=5]`
-- IBM ended all OS/2 support in December 2006; confirmed OS/2 exit `[ps=5]`
-- IBM sold ThinkPad and PC division to Lenovo for $1.75B in 2005 `[ps=5]`
-- IBM sold Netfinity/x86 server business to Lenovo for $2.1B in 2014; second Lenovo divestiture `[ps=5]`
-- OS/2 will continue in loyal IBM accounts for client-server through mid-decade `[ps=5]`
-- IBM VisualAge discontinued April 30 2007; Eclipse IDE lineage preserved `[ps=5]`
-- IBM sold Notes/Domino to HCL Technologies in 2019; HCL Domino 14 current 2026 `[ps=5]`
-- IBM would pivot from hardware firm to services-led company, with services becoming majority of revenue `[ps=5]`
-- Lou Gerstner became IBM CEO 1993 and reversed the planned company breakup; pivoted to services strategy `[ps=5]`
-- By early 2000s IBM became the world's largest IT services firm; services exceeded 50% of revenue `[ps=5]`
-- IBM spun out managed infrastructure services as Kyndryl in November 2021; NYSE: KD `[ps=5]`
-- Post-Kyndryl IBM focused on hybrid cloud and AI; IBM Consulting retained professional services `[ps=5]`
-- IBM acquired Red Hat for $34B in 2019; largest IBM acquisition; Red Hat operating independently `[ps=5]`
-- Red Hat OpenShift is IBM's primary hybrid-cloud delivery vehicle 2026; 4,000+ customers `[ps=5]`
-- IBM Deep Blue defeated world chess champion Garry Kasparov in May 1997 match `[ps=5]`
-- IBM Watson defeated Jeopardy champions Ken Jennings and Brad Rutter in February 2011 `[ps=5]`
+- [OBS-010] Gerstner cancels breakup; services pivot; AS/400 survival; OS/2 abandoned; Linux bet; IBM buys PwC Consulting `[ps=5]`
+- [OBS-011] Watson AI over-promised; Watson Health sold; Red Hat acquisition; Kyndryl spinout; hybrid cloud / quantum bets active `[ps=5]`
+- [OBS-016] IBM mainframe evolved to zSeries (2000) then IBM Z; never discontinued; 2022 z16 still actively sold `[ps=5]`
+- [OBS-017] IBM z16 (2022) active; z17 roadmap confirmed; mainframe revenue still $2B+ annually `[ps=5]`
+- [OBS-026] iSeries merged into Power Systems as IBM i in 2008; architecture continues on POWER hardware `[ps=5]`
+- [OBS-028] IBM sold x86/Netfinity server business to Lenovo for $2.1B in 2014; exited commodity x86 `[ps=5]`
+- [OBS-030] AIX 7.3 released 2022; actively maintained; AIX on POWER10 current 2026 `[ps=5]`
+- [OBS-033] IBM OS/2 Warp missed the window; can never recover market from Windows 95 `[ps=5]`
+- [OBS-034] OS/2 is being abandoned despite operational stability; enterprise installed base will dwindle without ISV support `[ps=5]`
+- [OBS-035] IBM's OS/2 vs NT strategy and lack of developer marketing will permanently cede the client OS market `[ps=5]`
+- [OBS-037] IBM ended all OS/2 support in December 2006; confirmed OS/2 exit `[ps=5]`
+- [OBS-038] IBM sold ThinkPad and PC division to Lenovo for $1.75B in 2005 `[ps=5]`
+- [OBS-039] IBM sold Netfinity/x86 server business to Lenovo for $2.1B in 2014; second Lenovo divestiture `[ps=5]`
+- [OBS-040] OS/2 will continue in loyal IBM accounts for client-server through mid-decade `[ps=5]`
+- [OBS-048] IBM VisualAge discontinued April 30 2007; Eclipse IDE lineage preserved `[ps=5]`
+- [OBS-050] IBM sold Notes/Domino to HCL Technologies in 2019; HCL Domino 14 current 2026 `[ps=5]`
+- [OBS-051] IBM would pivot from hardware firm to services-led company, with services becoming majority of revenue `[ps=5]`
+- [OBS-054] Lou Gerstner became IBM CEO 1993 and reversed the planned company breakup; pivoted to services strategy `[ps=5]`
+- [OBS-055] By early 2000s IBM became the world's largest IT services firm; services exceeded 50% of revenue `[ps=5]`
+- [OBS-057] IBM spun out managed infrastructure services as Kyndryl in November 2021; NYSE: KD `[ps=5]`
+- [OBS-058] Post-Kyndryl IBM focused on hybrid cloud and AI; IBM Consulting retained professional services `[ps=5]`
+- [OBS-064] IBM acquired Red Hat for $34B in 2019; largest IBM acquisition; Red Hat operating independently `[ps=5]`
+- [OBS-065] Red Hat OpenShift is IBM's primary hybrid-cloud delivery vehicle 2026; 4,000+ customers `[ps=5]`
+- [OBS-068] IBM Deep Blue defeated world chess champion Garry Kasparov in May 1997 match `[ps=5]`
+- [OBS-069] IBM Watson defeated Jeopardy champions Ken Jennings and Brad Rutter in February 2011 `[ps=5]`

@@ -11,15 +11,17 @@ vendor: "Multiple"
 era: "1984-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "dominant"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Graphical User Interface (GUI)
 
 > Requirement in 1990s; reduces training time; coaches casual users; complex to build
+>
+> [merged from graphical-user-interface] Mainframe apps lacked GUI vs client-server
 
 
 ## Top observations

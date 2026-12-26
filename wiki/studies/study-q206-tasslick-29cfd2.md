@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -34,4 +34,4 @@ _Published 2006, author **Madeline Tarquinio / Aberdeen Group**, type **research
 
 ## Top observations
 
-- This study analyzes Talent Acquisition Strategies: Sourcing and Assessing the Best of the Best using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Talent Acquisition Strategies: Sourcing and Assessing the Best of the Best using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

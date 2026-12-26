@@ -11,9 +11,9 @@ vendor: "Progress Software"
 era: "1990s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

@@ -3,7 +3,7 @@ title: "Object-Oriented Programming / Databases"
 slug: "object-oriented"
 page_type: "technology"
 tags: ["type/technology", "category/software development", "era/1980-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "object-oriented"
 category: "software development"
@@ -13,18 +13,13 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "dominant"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 1.91
+prescience_mean: 3.5
 prescience_obs_count: 11
 ---
 
 # Object-Oriented Programming / Databases
 
 > Will revolutionize industry by end of 1990s; not market but method; OO databases from BKS Poet, Object Design, Objectivity, Ontos, Servio, Versant
-
-
-## Summary
-
-
 
 
 ## Top observations

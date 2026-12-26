@@ -13,7 +13,7 @@ lifecycle_at_study: "disrupted"
 lifecycle_current: "mature-resilient"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

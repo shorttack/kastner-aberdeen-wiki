@@ -11,7 +11,7 @@ sector: "journalist"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Barbara DePompa
 
-> InformationWeek mid-1990s writer covering fault-tolerant and enterprise systems [REVIEW]
+> InformationWeek mid-1990s writer covering fault-tolerant and enterprise systems (Deferred Review)
 
 
 ## Top observations

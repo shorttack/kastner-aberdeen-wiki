@@ -13,7 +13,7 @@ successor: "Pervasive Software (renamed 1994)"
 years_active: "1982-1994"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

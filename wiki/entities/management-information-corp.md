@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "management-information-corp"
 entity_type: "firm"
 sector: "IT-market-research"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1980s-1990s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

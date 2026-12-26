@@ -11,7 +11,7 @@ vendor: "interbank"
 era: "1970s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "superseded"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

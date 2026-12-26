@@ -11,15 +11,17 @@ sector: "middleware-software"
 status: "acquired"
 successor: "Excelon/ObjectStore via Progress Software"
 years_active: "1989-2002"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Object Design, Inc.
 
 > Competitor offering object-to-relational mapping requiring ODBMS purchase.
+>
+> [merged from object-design-inc] ObjectStore pure ODBMS; revenue leader in ODBMS market; strong in telecom, finance, healthcare; extensive distributed object standards support
 
 
 ## Top observations

@@ -8,7 +8,7 @@ source_csv: "_master_entities.csv"
 entity_id: "robert-sakakeeney"
 entity_type: "person"
 sector: "IT-analyst"
-status: "[DEFERRED]"
+status: "Deferred Review"
 successor: ""
 years_active: ""
 occurrence_count: 1

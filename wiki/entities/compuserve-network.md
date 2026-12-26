@@ -11,7 +11,7 @@ sector: "managed-services"
 status: "dissolved"
 successor: "WorldCom -> MCI"
 years_active: "1982-2000"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # CompuServe Network Services
 
 > Online/managed network provider; acquired by WorldCom Jan 1998
+>
+> [merged from compuserve-network-services] Data networking division of CompuServe; profiled managed service provider
 
 
 ## Top observations

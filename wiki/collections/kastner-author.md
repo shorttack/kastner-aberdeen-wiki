@@ -3,14 +3,14 @@ title: "kastner-author"
 slug: "collection-kastner-author"
 page_type: collection
 tier: 1
-study_count: 369
+study_count: 343
 ---
 
 
 # kastner-author
 
 
-**369** studies, ~3926 entity refs, ~3453 tech refs, ~8356 observations.
+**343** studies, ~3712 entity refs, ~3195 tech refs, ~8104 observations.
 
 
 ```dataview

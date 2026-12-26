@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging-1982"
 lifecycle_current: "subsumed-into-HA-clusters"
 occurrence_count: 1
 prescience_max: 2.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

@@ -34,20 +34,20 @@ _Published 2003, author **Peter Kastner, David Hill, John Boyne, Beth Conant**, 
 
 ## Top observations
 
-- Phase Three: Message Testing
-- 100-250 internet surveys plus 5-8 face-to-face or telephone interviews
-- April 2003 Aberdeen survey results on midline storage
-- Report on market survey intelligence and Aberdeen's recommended approach to the market
-- Short white paper as Pools of Storage talking piece for press and evangelization collateral
-- Re-align proposed messages with market intelligence from survey
-- Confirm internal lead for survey
-- Confirm format of survey — internet or phone
-- Assemble targets (survey population)
-- Plan development and execution timeline
-- Discuss extension of survey dates and potential project impacts
-- Peter/Brian to identify internal resources to develop/conduct survey
-- Is storing data getting easier or more complicated?
-- How much additional storage capacity did you purchase in 2003?
-- Have you ever purchased the wrong type of storage for your needs?
-- What do you believe will be the next big thing in storage management?
-- Does your storage reseller provide a complete solution?
+- [OBS-001] Phase Three: Message Testing
+- [OBS-002] 100-250 internet surveys plus 5-8 face-to-face or telephone interviews
+- [OBS-003] April 2003 Aberdeen survey results on midline storage
+- [OBS-004] Report on market survey intelligence and Aberdeen's recommended approach to the market
+- [OBS-005] Short white paper as Pools of Storage talking piece for press and evangelization collateral
+- [OBS-006] Re-align proposed messages with market intelligence from survey
+- [OBS-007] Confirm internal lead for survey
+- [OBS-008] Confirm format of survey — internet or phone
+- [OBS-009] Assemble targets (survey population)
+- [OBS-010] Plan development and execution timeline
+- [OBS-011] Discuss extension of survey dates and potential project impacts
+- [OBS-012] Peter/Brian to identify internal resources to develop/conduct survey
+- [OBS-013] Is storing data getting easier or more complicated?
+- [OBS-014] How much additional storage capacity did you purchase in 2003?
+- [OBS-015] Have you ever purchased the wrong type of storage for your needs?
+- [OBS-016] What do you believe will be the next big thing in storage management?
+- [OBS-017] Does your storage reseller provide a complete solution?

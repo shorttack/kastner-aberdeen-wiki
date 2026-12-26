@@ -11,7 +11,7 @@ vendor: "HomeRF Working Group"
 era: "1998-2003"
 lifecycle_at_study: "mature"
 lifecycle_current: "discontinued"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

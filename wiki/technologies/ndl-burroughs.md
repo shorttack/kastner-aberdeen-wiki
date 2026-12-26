@@ -11,7 +11,7 @@ vendor: "Burroughs"
 era: "1972-1980s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

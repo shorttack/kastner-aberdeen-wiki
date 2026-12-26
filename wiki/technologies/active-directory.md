@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "1997-present"
 lifecycle_at_study: "pre-release"
 lifecycle_current: "mainstream"
-occurrence_count: 3
+occurrence_count: 7
 prescience_max: 5.0
 prescience_mean: 4.71
 prescience_obs_count: 7

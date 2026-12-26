@@ -11,7 +11,7 @@ sector: "investment-banking"
 status: "acquired"
 successor: "Deutsche Bank (1999)"
 years_active: "1800-1999"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

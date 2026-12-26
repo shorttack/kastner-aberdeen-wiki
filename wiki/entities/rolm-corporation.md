@@ -11,15 +11,17 @@ sector: "telecommunications / digital PBX"
 status: "acquired"
 successor: "IBM (acquired 1984)"
 years_active: "1969-1988"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Rolm Corporation
 
 > Kastner identified Rolm's digital PBX systems as a fault-tolerant market opportunity in a men's room pivot observation.
+>
+> [merged from ent-rolm] PBX vendor supported via Dialogic CT Connect; acquired by IBM then Siemens
 
 
 ## Top observations

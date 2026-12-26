@@ -11,7 +11,7 @@ sector: "IBM-product-marketing"
 status: "active-then"
 successor: ""
 years_active: "1980s-1990s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

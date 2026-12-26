@@ -11,7 +11,7 @@ vendor: ""
 era: "2001-2010"
 lifecycle_at_study: "emerging"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 9
+occurrence_count: 10
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,7 +24,13 @@ prescience_obs_count: 0
 
 ## Summary
 
+DVD+RW and DVD+R are storage technologies that appeared in the market by late 2002, when OfficeMax sold Verbatim drives for approximately $200, a price point about $100 lower than the prevailing cost for DVD writers ([[study-dct-weekly-2002-12-22|OBS-018]]). By early 2003, these drives were integrated into consumer desktop systems, such as the HP Pavilion 864n, which launched at $1,700 and included a DVD+RW/CD-RW combo drive alongside other multimedia features ([[study-dct-weekly-2003-03-23|OBS-020]]).
 
+Adoption accelerated through 2003 as manufacturers began offering DVD+RW capabilities as standard or low-cost upgrade options. HP updated its PCV line, replacing the PCV-RS100 with the PCV-RS220, which added DVD+RW/+R capabilities for less than $100 more than the previous model ([[study-dct-weekly-2003-04-06|OBS-025]]). HP also positioned its media center lineup as its high-end desktop offering, featuring DVD+RW drives and media software as standard equipment ([[study-dct-weekly-2003-08-03|OBS-024]]). This positioning was reiterated in multiple observations throughout August 2003, emphasizing the inclusion of these drives in the high-end segment ([[study-dct-weekly-2003-08-17|OBS-022]]).
+
+Competitors followed suit by making the technology more accessible through promotional incentives. Dell offered free upgrades to a DVD+RW/+R drive in the second optical bay, along with free shipping, on all its models ([[study-dct-weekly-2003-08-10|OBS-024]]). Similarly, other vendors provided free DVD+RW/+R drives in the second bay for most models, excluding specific configurations like the 2350 ([[study-dct-weekly-2003-04-20|OBS-022]]). By mid-2003, it became common for consumers to obtain a free DVD+RW/+R drive in the second bay across most available models ([[study-dct-weekly-2003-06-08|OBS-025]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

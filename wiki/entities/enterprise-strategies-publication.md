@@ -11,7 +11,7 @@ sector: "news-media"
 status: "dissolved"
 successor: "Rolled into ESJ / 1105 Media"
 years_active: "2003-2010"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

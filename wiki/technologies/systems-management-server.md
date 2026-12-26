@@ -11,15 +11,17 @@ vendor: "Microsoft"
 era: "1994-2007"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supplanted"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Microsoft Systems Management Server (SMS)
 
 > Microsoft desktop/server inventory, software distribution, and remote-control tool; renamed System Center Configuration Manager 2007; later Microsoft Intune cloud
+>
+> [merged from microsoft-sms] Integrated with DEC ClientWORKS for asset management; later became SCCM/MECM
 
 
 ## Top observations

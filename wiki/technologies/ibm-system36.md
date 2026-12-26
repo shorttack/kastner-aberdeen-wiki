@@ -13,7 +13,7 @@ lifecycle_at_study: "declining"
 lifecycle_current: "obsolete"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.5
+prescience_mean: 3.33
 prescience_obs_count: 8
 ---
 

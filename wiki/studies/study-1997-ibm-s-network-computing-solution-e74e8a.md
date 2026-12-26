@@ -16,11 +16,11 @@ source_file: "1997 IBM's Network Computing Solution_ _Energize Your Enterprise p
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.67
+prescience_mean: 4.12
 prescience_obs_count: 18
 ---
 
@@ -38,23 +38,36 @@ prescience_obs_count: 18
 _Published 1997, author **Aberdeen Group**, type **profile**._
 
 
+## Summary
+
+The Aberdeen Group study profiles IBM’s "Energize Your Enterprise" solution, a comprehensive network computing strategy designed to help enterprises migrate from legacy architectures to Intranets, Web-enabled applications, and n-tier client-server models [OBS-002]. The solution comprises six product families: Personal Communications, Business Intelligence, Information Integration, Application Development, Systems Management, and Extended Transaction Services [OBS-001]. Aberdeen evaluates key technologies within this framework, including DB2, MQSeries, Tivoli, VisualAge, CICS/Encina, and IBM's AnyNet multiprotocol middleware [OBS-002].
+
+Key findings highlight IBM’s integrated approach as superior to point-solution competitors for providing a migration path [OBS-003]. The study identifies information integration and legacy data access as critical for achieving network computing ROI [OBS-011]. Business Intelligence is designated as a core value proposition, emphasizing data warehousing and analytics [OBS-010]. Additionally, the study notes that CICS was the most commonly implemented transaction processing environment worldwide, while MQSeries supported over 20 industry platforms [OBS-008]. The architecture relies on n-tier client-server models, distributed objects, and Internet thin-clients [OBS-009].
+
+The material states that automated e-commerce and supply-chain integration were predicted as major benefits of network computing [OBS-004]. Regarding this forecast, the study notes that e-commerce became a multi-trillion dollar global sector, rendering Aberdeen’s prediction highly accurate [OBS-007]. Furthermore, the study indicates that Internet thin-client and web-based architecture became dominant, confirming IBM’s prediction as accurate [OBS-012].
+
+In contrast, the study observes that CORBA, which IBM endorsed alongside Java Beans for distributed object architecture, failed to dominate the market [OBS-005]. Instead, CORBA was displaced by XML Web Services (SOAP) and subsequently by REST APIs [OBS-006]. The material also records later outcomes for specific technologies, noting that MQSeries was renamed WebSphere MQ in 2002 and IBM MQ in 2014, remaining an active enterprise messaging platform [OBS-018]. Additionally, Oracle acquired Sun Microsystems in 2010 for $7.4 billion, including Java and MySQL [OBS-013].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Automated e-commerce and supply-chain integration predicted as major benefit of network computing `[ps=5]`
-- CORBA failed to dominate; displaced by XML Web Services (SOAP), then REST APIs `[ps=5]`
-- E-commerce became multi-trillion dollar global sector; Aberdeen prediction highly accurate `[ps=5]`
-- Legacy data access and integration identified as critical for network computing ROI `[ps=5]`
-- Oracle acquired Sun Microsystems in 2010 for $7.4B including Java and MySQL `[ps=5]`
-- MQSeries renamed WebSphere MQ 2002; renamed IBM MQ 2014; active enterprise messaging platform `[ps=5]`
-- Personal Comms, Business Intelligence, Information Integration, App Dev, Systems Mgmt, Extended Transaction Services `[ps=4]`
-- Most commonly implemented TP environment worldwide (CICS); MQ 20+ industry platforms `[ps=4]`
-- N-tier client-server cited as key new architecture alongside distributed-object and Internet thin-client `[ps=4]`
-- BI identified as core network computing value proposition; data warehousing and analytics `[ps=4]`
-- Internet thin-client and web-based architecture became dominant; IBM's prediction accurate `[ps=4]`
-- Comprehensive integrated suite vs point-solutions; migration path from legacy; service-led `[ps=4]`
-- IBM endorsing Java server-to-client development with VisualAge; opposing ActiveX/Microsoft `[ps=4]`
-- IBM comprehensive suite provides superior migration path vs fragmented competitors `[ps=3]`
-- Strategic intelligence, organizational connectivity, global solution delivery, legacy leverage `[ps=3]`
-- IBM endorsing CORBA + Java Beans for distributed object architecture `[ps=2]`
-- Web browsers/servers/applets; TP-monitor scaling; Intranet migration; legacy integration `[ps=0]`
-- Manages mixed heterogeneous environments; integrates SMS, NetView, OpenView, NetManager `[ps=0]`
+- [OBS-004] Automated e-commerce and supply-chain integration predicted as major benefit of network computing `[ps=5]`
+- [OBS-006] CORBA failed to dominate; displaced by XML Web Services (SOAP), then REST APIs `[ps=5]`
+- [OBS-007] E-commerce became multi-trillion dollar global sector; Aberdeen prediction highly accurate `[ps=5]`
+- [OBS-011] Legacy data access and integration identified as critical for network computing ROI `[ps=5]`
+- [OBS-013] Oracle acquired Sun Microsystems in 2010 for $7.4B including Java and MySQL `[ps=5]`
+- [OBS-018] MQSeries renamed WebSphere MQ 2002; renamed IBM MQ 2014; active enterprise messaging platform `[ps=5]`
+- [OBS-001] Personal Comms, Business Intelligence, Information Integration, App Dev, Systems Mgmt, Extended Transaction Services `[ps=4]`
+- [OBS-008] Most commonly implemented TP environment worldwide (CICS); MQ 20+ industry platforms `[ps=4]`
+- [OBS-009] N-tier client-server cited as key new architecture alongside distributed-object and Internet thin-client `[ps=4]`
+- [OBS-010] BI identified as core network computing value proposition; data warehousing and analytics `[ps=4]`
+- [OBS-012] Internet thin-client and web-based architecture became dominant; IBM's prediction accurate `[ps=4]`
+- [OBS-015] Comprehensive integrated suite vs point-solutions; migration path from legacy; service-led `[ps=4]`
+- [OBS-016] IBM endorsing Java server-to-client development with VisualAge; opposing ActiveX/Microsoft `[ps=4]`
+- [OBS-003] IBM comprehensive suite provides superior migration path vs fragmented competitors `[ps=3]`
+- [OBS-017] Strategic intelligence, organizational connectivity, global solution delivery, legacy leverage `[ps=3]`
+- [OBS-005] IBM endorsing CORBA + Java Beans for distributed object architecture `[ps=2]`
+- [OBS-002] Web browsers/servers/applets; TP-monitor scaling; Intranet migration; legacy integration `[ps=0]`
+- [OBS-014] Manages mixed heterogeneous environments; integrates SMS, NetView, OpenView, NetManager `[ps=0]`

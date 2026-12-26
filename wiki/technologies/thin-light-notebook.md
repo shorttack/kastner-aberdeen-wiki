@@ -11,15 +11,17 @@ vendor: "multiple"
 era: "2000s"
 lifecycle_at_study: "mature"
 lifecycle_current: "current"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Thin-and-Light Notebook
 
 > LifeBook S Series (4.5 lbs) and B/P ultraportable (2.2-3.4 lbs) form factors
+>
+> [merged from thin-and-light-notebook] ~4lb class
 
 
 ## Top observations

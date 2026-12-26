@@ -8,7 +8,7 @@ source_csv: "_master_entities.csv"
 entity_id: "al-ramadan"
 entity_type: "person"
 sector: "Software / Technology"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s"
 occurrence_count: 0

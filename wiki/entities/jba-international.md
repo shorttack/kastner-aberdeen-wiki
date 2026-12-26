@@ -11,9 +11,9 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "Geac Computer (1999)"
 years_active: "1982-1999"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

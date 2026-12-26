@@ -16,11 +16,11 @@ source_file: "NCR-Oracle-speech-psk-199x-10.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 0.57
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
@@ -38,12 +38,25 @@ prescience_obs_count: 7
 _Published 1993, author **Oracle Corporation (sponsor); AT&T/NCR (co-sponsor); Peter S. Kastner (Aberdeen Group, keynote speaker)**, type **seminar-tour-brochure**._
 
 
+## Summary
+
+The study examined the strategic shift toward customer-driven information solutions through a seminar tour titled 'Transitioning to Customer-Driven Information Solutions' [OBS-001]. Sponsored by Oracle Corporation and co-presented with AT&T/NCR, the event took place in the fall of 1993 across eight US cities [OBS-001]. The initiative was framed around the concept that competitive organizations must get, move, and use information with the customer in mind [OBS-007].
+
+Peter S. Kastner, Vice President of the Aberdeen Group, served as the keynote speaker for the tour [OBS-002]. At the time, the Aberdeen Group described itself as a Boston-based consulting and research organization specializing in computer systems, software, and communications [OBS-004]. Kastner was responsible for the group's Corporate Computing practice and brought experience from industry clusters including manufacturing, banking, financial services, healthcare, and government [OBS-003].
+
+The seminar agenda followed a structured schedule beginning with registration at 8:30 and an introduction at 9:00 [OBS-005]. Kastner delivered his keynote at 9:10, followed by a break and a session at 10:15 where AT&T-NCR and Oracle presented on customer-driven information solutions [OBS-005]. The day concluded with case studies from AT&T-NCR and Oracle at 11:15, a Q&A session at 11:45, and a closing at 12:00 noon [OBS-005].
+
+The material identifies this tour as part of the AT&T-NCR alliance era, which was marketed under the AT&T/NCR name in fall 1993 brochures [OBS-006]. The seminar tour functioned as a channel marketing effort, linking Kastner’s role as a keynote anchor with the promotional activities of the AT&T-NCR and Oracle partnership [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Competitive organizations get, move, and use information with the customer in mind `[ps=4]`
-- Pittsburgh 10/12; Dallas 10/14; LA 10/19; Seattle 10/21; Cincinnati 10/28; Atlanta 11/2; Boston 11/4; NY 11/9 `[ps=0]`
-- Vice President, Aberdeen Group; responsible for Aberdeen's Corporate Computing practice `[ps=0]`
-- manufacturing / banking / financial services / healthcare / government `[ps=0]`
-- Boston-based computer-systems, software, and communications consulting and research organization `[ps=0]`
-- 8:30 registration / 9:00 intro / 9:10 Kastner keynote / 10:15 AT&T-NCR + Oracle / 11:15 case studies / 11:45 Q&A / 12:00 close `[ps=0]`
-- marketed as AT&T/NCR in fall 1993 brochures `[ps=0]`
+- [OBS-007] Competitive organizations get, move, and use information with the customer in mind `[ps=4]`
+- [OBS-001] Pittsburgh 10/12; Dallas 10/14; LA 10/19; Seattle 10/21; Cincinnati 10/28; Atlanta 11/2; Boston 11/4; NY 11/9 `[ps=0]`
+- [OBS-002] Vice President, Aberdeen Group; responsible for Aberdeen's Corporate Computing practice `[ps=0]`
+- [OBS-003] manufacturing / banking / financial services / healthcare / government `[ps=0]`
+- [OBS-004] Boston-based computer-systems, software, and communications consulting and research organization `[ps=0]`
+- [OBS-005] 8:30 registration / 9:00 intro / 9:10 Kastner keynote / 10:15 AT&T-NCR + Oracle / 11:15 case studies / 11:45 Q&A / 12:00 close `[ps=0]`
+- [OBS-006] marketed as AT&T/NCR in fall 1993 brochures `[ps=0]`

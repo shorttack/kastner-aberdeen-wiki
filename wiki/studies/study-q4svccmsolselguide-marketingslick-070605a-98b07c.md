@@ -16,12 +16,12 @@ source_file: "q4svccmsolselguide_marketingslick_070605a.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: -0.5
-prescience_obs_count: 2
+prescience_mean: null
+prescience_obs_count: 3
 ---
 
 # The Service Chain Management Solution Selection Series: Evaluating and Selecting Technology to Drive Business Value
@@ -34,5 +34,6 @@ _Published 2005, author **Mark Vigoroso / Aberdeen Group**, type **research-agen
 
 ## Top observations
 
-- Benchmark solution selection criteria against those of best-in-class companies; `[ps=0]`
-- This study analyzes The Service Chain Management Solution Selection Series: Evaluating and Selecting Technology to Drive Business Value using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] Benchmark solution selection criteria against those of best-in-class companies; `[ps=0]`
+- [OBS-003] Benchmark solution selection criteria against best-in-class companies `[ps=0]`
+- [OBS-002] This study analyzes The Service Chain Management Solution Selection Series: Evaluating and Selecting Technology to Drive Business Value using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

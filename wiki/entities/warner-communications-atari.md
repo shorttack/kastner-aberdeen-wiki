@@ -13,7 +13,7 @@ successor: "Atari Inc. sold to Jack Tramiel (1984); Warner merged with Time Inc.
 years_active: "1976-1984"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

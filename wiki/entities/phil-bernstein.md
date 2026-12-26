@@ -11,7 +11,7 @@ sector: "database-systems-research"
 status: "active"
 successor: ""
 years_active: "1970s-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Philip A. Bernstein
 
 > DEC Cambridge Research Lab; later Microsoft Research; transaction processing/2PC pioneer
+>
+> [merged from philip-a-bernstein] Senior consultant engineer and architecture consultant in DEC Transaction Processing Systems Group and Cambridge Research Lab; prior professor at Wang Institute and Harvard; co-author DECdta architecture paper; lead author on seminal distributed database textbook
 
 
 ## Top observations

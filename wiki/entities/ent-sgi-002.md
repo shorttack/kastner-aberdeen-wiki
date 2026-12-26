@@ -13,7 +13,7 @@ successor: "Rackable Systems acquired SGI assets from bankruptcy for $42.5M in 2
 years_active: "1982-2009"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 1.14
+prescience_mean: null
 prescience_obs_count: 7
 ---
 

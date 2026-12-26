@@ -3,7 +3,7 @@ title: "Aberdeen Advisory Access Service (AAS)"
 slug: "aberdeen-aas"
 page_type: "technology"
 tags: ["type/technology", "category/application", "era/1990s-2001"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "aberdeen-aas"
 category: "application"
@@ -11,20 +11,15 @@ vendor: "Aberdeen Group"
 era: "1990s-2001"
 lifecycle_at_study: "active"
 lifecycle_current: "legacy-discontinued"
-occurrence_count: 6
+occurrence_count: 7
 prescience_max: 4.0
-prescience_mean: 1.46
+prescience_mean: 3.17
 prescience_obs_count: 13
 ---
 
 # Aberdeen Advisory Access Service (AAS)
 
 > Core retainer service rebranded and launched Aug 2001; master price list effective Sept 1, 2001
-
-
-## Summary
-
-
 
 
 ## Top observations

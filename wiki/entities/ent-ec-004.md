@@ -11,7 +11,7 @@ sector: "Cross-industry"
 status: "Legacy/Niche"
 successor: "Web EDI then B2B integration platforms"
 years_active: "1970s-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

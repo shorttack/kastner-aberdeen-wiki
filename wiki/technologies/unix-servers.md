@@ -1,30 +1,25 @@
 ---
-title: "Internet serving / web hosting"
+title: "Unix Servers"
 slug: "unix-servers"
 page_type: "technology"
-tags: ["type/technology", "category/operating system / hardware", "era/OLE 2.0 / OCX (pre-ActiveX)"]
-tier: 1
+tags: ["type/technology", "category/server-hardware", "era/unknown"]
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "unix-servers"
-category: "operating system / hardware"
-vendor: "Microsoft Corporation"
-era: "OLE 2.0 / OCX (pre-ActiveX)"
-lifecycle_at_study: "early-adoption"
-lifecycle_current: "discontinued"
-occurrence_count: 5
+category: "server-hardware"
+vendor: "Multiple"
+era: ""
+lifecycle_at_study: ""
+lifecycle_current: ""
+occurrence_count: 4
 prescience_max: 4.0
-prescience_mean: 1.38
-prescience_obs_count: 8
+prescience_mean: null
+prescience_obs_count: 6
 ---
 
-# Internet serving / web hosting
+# Unix Servers
 
-> OLE Automation and OCX evolved into ActiveX (renamed 1996), then into COM/DCOM and .NET COM Interop. OCX concept continues in modern Windows development as COM components. | Successor: ActiveX, COM, .NET
-
-
-## Summary
-
-
+> Record reset 2026-12-23: its fields had described a different technology.
 
 
 ## Top observations
@@ -35,5 +30,3 @@ prescience_obs_count: 8
 - Surprisingly missing from 1991 TPC-A leadership `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - Now leading TPC-A in Q1 1992 `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - Slightly over 23,000 tpm `[ps=0]` — [[study-1997-the-new-as-400e-series-aa9cac]]
-- dominant-protocol `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- local ISPs (example: Yahoo) `[ps=0]` — [[study-marathon-d186ab]]

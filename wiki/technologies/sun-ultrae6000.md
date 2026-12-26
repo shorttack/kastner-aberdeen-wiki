@@ -11,10 +11,10 @@ vendor: "Sun Microsystems"
 era: "1996-2004"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 1
+prescience_mean: null
+prescience_obs_count: 3
 ---
 
 # Sun UltraEnterprise 6000
@@ -24,4 +24,6 @@ prescience_obs_count: 1
 
 ## Top observations
 
+- 31147 `[ps=0]` — [[study-1998as400-1-146289]]
+- $109 `[ps=0]` — [[study-1998as400-1-146289]]
 - 1,800 users; 20-way UltraSPARC 167MHz SMP; 5,632 MB RAM; Oracle7; 9x8-way application servers `[ps=0]` — [[study-sap-r-3-on-wintel-servers-712986]]

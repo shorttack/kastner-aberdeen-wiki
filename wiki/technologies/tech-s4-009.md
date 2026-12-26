@@ -2,24 +2,24 @@
 title: "Electronic Commerce / Web Commerce"
 slug: "tech-s4-009"
 page_type: "technology"
-tags: ["type/technology", "category/Parallel Computing Library", "era/1995-present"]
+tags: ["type/technology", "category/e-commerce", "era/1995-present"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "TECH-S4-009"
-category: "Parallel Computing Library"
-vendor: "Industry Standard"
+category: "e-commerce"
+vendor: "industry"
 era: "1995-present"
 lifecycle_at_study: "early-growth"
 lifecycle_current: "dominant"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Electronic Commerce / Web Commerce
 
-> Industry-standard library for message-passing parallel applications. Still foundational to HPC; MPI-4.0 standardized 2021.
+> Aberdeen explicitly cites electronic commerce as benefit; became one of largest economic sectors
 
 
 ## Top observations

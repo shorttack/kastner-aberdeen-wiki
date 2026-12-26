@@ -3,7 +3,7 @@ title: "U.S. Federal Trade Commission (FTC)"
 slug: "us-ftc"
 page_type: "entity"
 tags: ["type/entity", "entity-type/government"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "us-ftc"
 entity_type: "government"
@@ -13,18 +13,13 @@ successor: ""
 years_active: "1914-present"
 occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # U.S. Federal Trade Commission (FTC)
 
 > Filed antitrust suit against Intel; referenced as government scrutiny risk.
-
-
-## Summary
-
-
 
 
 ## Top observations

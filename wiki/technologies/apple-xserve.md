@@ -11,9 +11,9 @@ vendor: "Apple Computer"
 era: "2002-2011"
 lifecycle_at_study: "emerging"
 lifecycle_current: "discontinued"
-occurrence_count: 4
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 2.24
+prescience_mean: 3.43
 prescience_obs_count: 21
 ---
 

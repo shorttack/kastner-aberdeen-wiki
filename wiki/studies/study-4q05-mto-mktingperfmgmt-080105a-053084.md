@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 2.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -32,8 +32,17 @@ prescience_obs_count: 3
 _Published 2005, author **Leslie Ament / Aberdeen Group**, type **benchmark**._
 
 
+## Summary
+
+The 2005 Aberdeen Group study, led by Leslie Ament, examined marketing performance management with a focus on identifying the metrics, processes, and technologies that drive measurable business value [Abstract]. The research aimed to evaluate how organizations select, develop, and deploy these elements to enhance their marketing ecosystems [OBS-003].
+
+Key findings indicated that best-in-class companies increased revenues, share of customer, and profitability by investing in technology that automated and refined processes while developing meaningful metrics [OBS-001]. These organizations were also better able to demonstrate the correlation between marketing performance metrics, corporate goals, and higher profitability [OBS-002].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Recent Aberdeen research indicates that best-in-class companies are increasing revenues, share of customer, and enhancing profitability by investing in technology that empowers them to automate, refine processes, and develop meaningful metrics within their marketing ecosystems. `[ps=4]`
-- Our research suggests that best-in-class companies are better able to show the correlation between marketing performance metrics, corporate goals, and higher profitability. `[ps=4]`
-- Understand how best-in-class companies select, develop, and deploy key processes and technologies to measure meaningful performance metrics; `[ps=0]`
+- [OBS-001] Recent Aberdeen research indicates that best-in-class companies are increasing revenues, share of customer, and enhancing profitability by investing in technology that empowers them to automate, refine processes, and develop meaningful metrics within their marketing ecosystems. `[ps=4]`
+- [OBS-002] Our research suggests that best-in-class companies are better able to show the correlation between marketing performance metrics, corporate goals, and higher profitability. `[ps=4]`
+- [OBS-003] Understand how best-in-class companies select, develop, and deploy key processes and technologies to measure meaningful performance metrics; `[ps=0]`

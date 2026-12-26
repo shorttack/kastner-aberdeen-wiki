@@ -3,7 +3,7 @@ title: "Internet Security Systems Inc. (ISS)"
 slug: "internet-security-systems"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 2
+tier: 1
 source_csv: "_master_entities.csv"
 entity_id: "internet-security-systems"
 entity_type: "company"
@@ -11,15 +11,28 @@ sector: "Intrusion Detection / Security"
 status: "acquired"
 successor: "IBM Security (2006)"
 years_active: "1994-2006"
-occurrence_count: 2
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 2.06
+prescience_mean: 3.0
 prescience_obs_count: 16
 ---
 
 # Internet Security Systems Inc. (ISS)
 
 > Founded 1994 by Christopher Klaus at Georgia Tech; IPO 1998; acquired by IBM for $1.36B in October 2006; product lines (SAFESuite, RealSecure, Internet Scanner) integrated into IBM Security Systems Division then Q1 Labs/IBM QRadar
+>
+> [merged from iss] c Functionalities:_ Customers include The Bombay Company, Internet Security Systems, Kimberly-Clark, McKesson Corp., Museum of Modern Art, and
+
+
+## Summary
+
+Internet Security Systems Inc. (ISS) positioned itself as a leader in the intrusion detection and security sector through its RealSecure capability, which provided real-time monitoring of packet flows to recognize attack patterns and execute responses ranging from email notifications to connection termination ([[study-aberdeen-1996-iss-internet-security-systems|OBS-015]]). The company differentiated its market strategy by offering a commercial, ready-to-install packaged security scanner that required no Unix expertise, contrasting with the free, Unix-based approach of tools like SATAN ([[study-aberdeen-1996-iss-internet-security-systems|OBS-001]]). This technology was viewed as leading the industry, with continuous development of new capabilities reflecting the ongoing arms race nature of security ([[study-aberdeen-1996-iss-internet-security-systems|OBS-010]]).
+
+By 1997, ISS was predicted to hold the pole position as the leading vulnerability assessment vendor, with its SAFESuite product deemed worthy of serious enterprise evaluation ([[study-vulnerability-assessment-empowering-is-754d9a|OBS-021]]). The accessibility of these solutions allowed normal IS administrators and auditors, rather than specialized security experts, to operate and maintain them ([[study-vulnerability-assessment-empowering-is-754d9a|OBS-020]]). This ease of use contributed to the adoption of ISS products even within high-security enterprises that possessed knowledgeable staff and larger budgets ([[study-vulnerability-assessment-empowering-is-754d9a|OBS-029]]). Consequently, ISS emerged as a new category leader alongside other suppliers such as VeriSign ([[study-information-security-market-and-supplier-f4b9e1|OBS-015]]).
+
+The company's strategic value and technology leadership were confirmed when IBM acquired ISS in October 2006 ([[study-aberdeen-1996-iss-internet-security-systems|OBS-011]]). Reports indicate the acquisition price was either $1.93 billion or $1.36 billion, with the entity subsequently integrated into the IBM Security Systems Division ([[study-aberdeen-1996-iss-internet-security-systems|OBS-011]])([[study-vulnerability-assessment-empowering-is-754d9a|OBS-022]]). This acquisition served as a validation of ISS's market leadership position ([[study-vulnerability-assessment-empowering-is-754d9a|OBS-022]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations
@@ -40,3 +53,4 @@ prescience_obs_count: 16
 - Customers include AMP, Chevron, Department of Energy, First Union, Intel, IBM, JC Penney, Lockheed-Martin, MCI, Merck, Motorola, NASA, the Pentagon, Texas Instruments `[ps=0]` — [[study-aberdeen-1996-iss-internet-security-systems]]
 - Privately held, venture-capital backed; does not release financial results at time of study `[ps=0]` — [[study-aberdeen-1996-iss-internet-security-systems]]
 - Leading supplier of third-generation detection and assessment tools; pole position ahead of several other suppliers `[ps=0]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
+- Some suppliers emerge as new category leaders, including Internet Security Systems and VeriSign. — [[study-information-security-market-and-supplier-f4b9e1]]

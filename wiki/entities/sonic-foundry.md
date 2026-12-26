@@ -9,9 +9,9 @@ entity_id: "sonic-foundry"
 entity_type: "company"
 sector: "software"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1991-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Sonic Foundry
 
-> as Adobe Premier and Photoshop, Macromedia Dreamweaver, and Sonic Foundry’s Sound Forge;   - Entertainment/3D Gaming—3D Winbench, 3DM
+> as Adobe Premier and Photoshop, Macromedia Dreamweaver, and Sonic Foundry’s Sound Forge; - Entertainment/3D Gaming—3D Winbench, 3DM
 
 
 ## Top observations

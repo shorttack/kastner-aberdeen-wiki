@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "PeopleSoft (2003) -> Oracle (2005)"
 years_active: "1977-2003"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

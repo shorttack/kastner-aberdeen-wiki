@@ -11,18 +11,24 @@ vendor: "Microsoft"
 era: "2000-2010"
 lifecycle_at_study: "pre-beta"
 lifecycle_current: "obsolete-superseded"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 3.5
-prescience_obs_count: 2
+prescience_mean: null
+prescience_obs_count: 4
 ---
 
 # Windows 2000 Datacenter Server
 
 > 32-CPU/64GB high-end SKU; not in beta as of April 1999; shipped September 2000
+>
+> [merged from windows-2000-datacenter] Enterprise OS supporting up to 32-way SMP; end of support June 2010
+>
+> [merged from windows-datacenter-2000] High-availability Windows Server edition for mission-critical; succeeded by Windows Server 2003 Datacenter
 
 
 ## Top observations
 
+- Running on Datacenter 2000 and SQL Server 2000 for mission-critical configurations `[ps=4]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
 - Datacenter Server will pique IT's interest; their response will be — Call me when it's ready `[ps=4]` — [[study-informationweek-windows-2000-high-end-am-4ccdae]]
+- Key OS platform for high-end x86 multi-processor consolidation `[ps=3]` — [[study-2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2]]
 - Datacenter Server has not begun beta testing and isn't due until three months after Microsoft ships the initial Windows 2000 releases, which have been delayed `[ps=3]` — [[study-informationweek-windows-2000-high-end-am-4ccdae]]

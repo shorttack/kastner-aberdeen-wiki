@@ -13,7 +13,7 @@ lifecycle_at_study: "current-1993"
 lifecycle_current: "ended-1996-spinoff"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

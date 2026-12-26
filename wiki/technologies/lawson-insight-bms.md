@@ -11,7 +11,7 @@ vendor: "Lawson Software"
 era: "1996-2012"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
 prescience_mean: 2.5
 prescience_obs_count: 6
@@ -20,6 +20,8 @@ prescience_obs_count: 6
 # Lawson Insight Business Management System
 
 > Version 7.0 introduced at study time; process-centric architecture; succeeded by Lawson S3, then Infor S3
+>
+> [merged from lawson-insight] Web-deployable; multi-level cross-organizational workflow; non-manufacturing focus; Minneapolis MN
 
 
 ## Top observations

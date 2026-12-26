@@ -11,7 +11,7 @@ sector: "education"
 status: "renamed"
 successor: "University of Lynchburg (2018)"
 years_active: "1903-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

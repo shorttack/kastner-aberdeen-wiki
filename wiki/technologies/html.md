@@ -11,9 +11,9 @@ vendor: "W3C"
 era: "1991-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "dominant"
-occurrence_count: 2
+occurrence_count: 5
 prescience_max: 3.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

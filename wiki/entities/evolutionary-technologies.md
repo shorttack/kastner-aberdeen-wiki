@@ -11,10 +11,10 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "Versata (May 2008)"
 years_active: "1980s-2000s"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 14
 ---
 
 # Evolutionary Technologies International (ETI)
@@ -24,3 +24,17 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- integral_part_of_it_infrastructure `[ps=5]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- virtually_any_dbms_or_file_system `[ps=4]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- acquired_market_consolidated `[ps=4]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- 25.5 `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- 50_to_100 `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- 13 `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- 12 `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- c_cobol_rpg_abap4_and_proprietary `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- metastore_mdx_browsing_reporting `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- bidirectional_legacy_access_scripting_metadata `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- data_integration_management_specialist `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- success_first_methodology `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- strategic_alliance_partners_program `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- users_should_take_close_look_at_eti_today `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]

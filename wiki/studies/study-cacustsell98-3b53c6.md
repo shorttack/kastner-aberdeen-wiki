@@ -34,15 +34,21 @@ _Published 1998, author **Peter S. Kastner / Aberdeen Group**, type **training-m
 
 ## Top observations
 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
+- [OBS-001] Intro (1h) + Behavior Styles/DiSC (4h) + Establishing Credibility & Trust (3h).
+- [OBS-002] Customer-Focused Selling value proposition, price-vs-value framing, qualifying, closing, and roleplay.
+- [OBS-003] Four behavioral styles (Dominance, Influence, Steadiness, Conscientiousness) taught for sales conversation pacing.
+- [OBS-004] Four Elements of Trust; pacing techniques for common ground; Personal Listening Profile; Active Listening.
+- [OBS-005] Aberdeen packaged a structured 2-day curriculum combining behavioral assessment (DiSC) with consultative-selling skills for enterprise-software sales teams.
+- [OBS-006] Sales-force education seminars were a named Aberdeen Consulting Service line (confirmed in 1999 retainer proposal).
+- [OBS-001] 
+- [OBS-002] 
+- [OBS-003] 
+- [OBS-004] 
+- [OBS-005] 
+- [OBS-006] 
+- [OBS-007] 
+- [OBS-008] 
+- [OBS-009] 
+- [OBS-010] 
+- [OBS-011] 
+- [OBS-012] 

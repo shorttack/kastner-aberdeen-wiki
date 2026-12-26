@@ -11,7 +11,7 @@ sector: "systems-hardware"
 status: "dissolved"
 successor: "VA Software -> Geeknet -> acquired by DHI Group 2012"
 years_active: "1993-present-as-Geeknet"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

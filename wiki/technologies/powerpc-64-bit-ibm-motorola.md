@@ -11,7 +11,7 @@ vendor: "IBM and Motorola's planned 64-bit PowerPC chipset for upgrading existin
 era: "evolved"
 lifecycle_at_study: "IBM POWER architecture continues as POWER9/POWER10; used in IBM mainframes and HPC; PowerPC in consumer devices largely replaced by ARM"
 lifecycle_current: "1994"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

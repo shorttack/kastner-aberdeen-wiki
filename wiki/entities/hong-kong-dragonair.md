@@ -11,7 +11,7 @@ sector: "airline"
 status: "dissolved"
 successor: "Cathay Pacific (merged into as Cathay Dragon 2016, brand dissolved 2020)"
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

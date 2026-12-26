@@ -11,9 +11,9 @@ vendor: "Tandem (primarily)"
 era: "1970s-present"
 lifecycle_at_study: "production"
 lifecycle_current: "mainstream"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

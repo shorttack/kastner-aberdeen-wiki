@@ -10,11 +10,11 @@ entity_type: "company"
 sector: "Asset disposition / consulting"
 status: "acquired"
 successor: "GoIndustry DoveBid (combined entity); acquired by Liquidity Services Inc. (completed September 2011)"
-years_active: "unknown [REVIEW]"
-occurrence_count: 0
-prescience_max: null
+years_active: "Deferred Review"
+occurrence_count: 1
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Dovebid/Viant
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- confirmed `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]

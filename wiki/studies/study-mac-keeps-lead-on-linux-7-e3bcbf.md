@@ -16,11 +16,11 @@ source_file: "Mac-Keeps-Lead-on-Linux-7.webarchive"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -38,9 +38,20 @@ prescience_obs_count: 4
 _Published 2004, author **Leander Kahney (reporter, Wired); Peter Kastner and Tim Deal (quoted sources)**, type **press-article**._
 
 
+## Summary
+
+The study examined claims regarding desktop operating system market share, specifically comparing Mac and Linux. Peter Kastner of the Aberdeen Group estimated that Mac desktop share was approximately 3% [OBS-001]. He characterized Linux desktop share as considerably lower than that of Mac [OBS-002].
+
+These estimates were supported by additional data sources and industry analysis. Google browser access logs corroborated the figure of roughly 3% for Mac share [OBS-003]. Furthermore, Tim Deal of Technology Business Research dismissed higher figures for Linux share, aligning with the view that Linux presence was minimal compared to Mac [OBS-002].
+
+The material includes a long-run forecast stating that Mac share would reach 15-20% of the global desktop market by 2020-2025 [OBS-004]. This forecast also projected that Linux desktop share would remain between 2% and 4% during that same period [OBS-004].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Mac share ~15-20% global desktop by 2020-2025; Linux desktop remains 2-4% `[ps=5]`
-- Considerably lower than Mac ~3% `[ps=4]`
-- Google browser access logs support ~3% Mac figure `[ps=3]`
-- Approximately 3% (Kastner estimate) `[ps=0]`
+- [OBS-004] Mac share ~15-20% global desktop by 2020-2025; Linux desktop remains 2-4% `[ps=5]`
+- [OBS-002] Considerably lower than Mac ~3% `[ps=4]`
+- [OBS-003] Google browser access logs support ~3% Mac figure `[ps=3]`
+- [OBS-001] Approximately 3% (Kastner estimate) `[ps=0]`

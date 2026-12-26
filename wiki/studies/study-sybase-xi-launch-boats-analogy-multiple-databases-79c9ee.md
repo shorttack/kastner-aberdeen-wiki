@@ -40,9 +40,9 @@ _Published 1996, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- Kastner: 'There are all kinds of boats. There's solings for Olympic class racing. There are tenders for moving people around. There are cruisers for people who want to sail, but then get somewhere. You know, that's a lot like Sybase's approach.'
-- Kastner: Sybase needs 'different databases, different capabilities, because people have different kinds of applications. Online transaction processing, data warehousing, disconnected users, and the mass distributed replicated systems that Aberdeen talks about.'
-- Kastner: 'Sybase has a very intelligent approach to what people actually need today. Different databases, different platforms for different applications.'
-- Implicit prediction: workload-specialized DB portfolios (OLTP, DW, edge, replicated) will continue to be the right architecture
-- [DEFERRED]
-- Kastner credits 'the mass distributed replicated systems that Aberdeen talks about' -- Aberdeen-coined market category
+- [OBS-001] Kastner: 'There are all kinds of boats. There's solings for Olympic class racing. There are tenders for moving people around. There are cruisers for people who want to sail, but then get somewhere. You know, that's a lot like Sybase's approach.'
+- [OBS-002] Kastner: Sybase needs 'different databases, different capabilities, because people have different kinds of applications. Online transaction processing, data warehousing, disconnected users, and the mass distributed replicated systems that Aberdeen talks about.'
+- [OBS-003] Kastner: 'Sybase has a very intelligent approach to what people actually need today. Different databases, different platforms for different applications.'
+- [OBS-004] Implicit prediction: workload-specialized DB portfolios (OLTP, DW, edge, replicated) will continue to be the right architecture
+- [OBS-005] [DEFERRED]
+- [OBS-006] Kastner credits 'the mass distributed replicated systems that Aberdeen talks about' -- Aberdeen-coined market category

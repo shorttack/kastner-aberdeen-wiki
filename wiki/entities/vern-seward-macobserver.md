@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "vern-seward-macobserver"
 entity_type: "person"
 sector: "journalism"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

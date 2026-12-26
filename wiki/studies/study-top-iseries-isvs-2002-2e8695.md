@@ -34,22 +34,22 @@ _Published 2002, author **Peter Kastner (compiler)**, type **market-study**._
 
 ## Top observations
 
-- IBM Developer Business Partner
-- Maitland, Florida, USA
-- IBM Developer Business Partner
-- DWL Customer, DWL Unifi
-- Toronto, Ontario, Canada
-- IBM Developer Business Partner
-- e-BX Bill Presentment Switch v3.0, e-BX BSP v3.0, e-BX TradePlus v3.1.1
-- Georgetown, Malaysia
-- IBM Developer Business Partner
-- E3 Marketplace.com, E3CRISP, E3SLIM, E3TRIM
-- Marietta, Georgia, USA
-- Calgary, Alberta, Canada
-- Equator clearance/settlement, Horizon automated trading
-- IBM Developer Business Partner
-- Studley, Warwickshire, UK
-- System21 across Apparel/Footwear, Automotive, Beverage, Food industries
-- IBM Developer Business Partner
-- Acquired by Oracle for $3.3B
-- Acquired by IBM in 2005
+- [OBS-001] IBM Developer Business Partner
+- [OBS-002] Maitland, Florida, USA
+- [OBS-003] IBM Developer Business Partner
+- [OBS-004] DWL Customer, DWL Unifi
+- [OBS-005] Toronto, Ontario, Canada
+- [OBS-006] IBM Developer Business Partner
+- [OBS-007] e-BX Bill Presentment Switch v3.0, e-BX BSP v3.0, e-BX TradePlus v3.1.1
+- [OBS-008] Georgetown, Malaysia
+- [OBS-009] IBM Developer Business Partner
+- [OBS-010] E3 Marketplace.com, E3CRISP, E3SLIM, E3TRIM
+- [OBS-011] Marietta, Georgia, USA
+- [OBS-012] Calgary, Alberta, Canada
+- [OBS-013] Equator clearance/settlement, Horizon automated trading
+- [OBS-014] IBM Developer Business Partner
+- [OBS-015] Studley, Warwickshire, UK
+- [OBS-016] System21 across Apparel/Footwear, Automotive, Beverage, Food industries
+- [OBS-017] IBM Developer Business Partner
+- [OBS-018] Acquired by Oracle for $3.3B
+- [OBS-019] Acquired by IBM in 2005

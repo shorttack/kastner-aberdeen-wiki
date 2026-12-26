@@ -11,7 +11,7 @@ sector: "PC-retail"
 status: "active"
 successor: "operates as dell.com under Dell Technologies"
 years_active: "1996-present"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # www.dell.com
 
-> ._   **One Dell Way Round Rock, TX 78682 (800) 999-3355 www.dell.com**   Dell: Applying Its Business Value Model to Storage   ##
+> ._ **One Dell Way Round Rock, TX 78682 (800) 999-3355 www.dell.com** Dell: Applying Its Business Value Model to Storage ##
 
 
 ## Top observations

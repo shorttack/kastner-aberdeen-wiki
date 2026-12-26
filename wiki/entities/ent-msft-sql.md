@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "ent-msft-sql"
 entity_type: "product"
 sector: "database-software"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1989-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Microsoft SQL Server
 
-> ers.  Databases typically include IBM DB2, with some use of Microsoft SQL Server (for ported applications) and IBM DL/1.   ## **Changeover t
+> ers. Databases typically include IBM DB2, with some use of Microsoft SQL Server (for ported applications) and IBM DL/1. ## **Changeover t
 
 
 ## Top observations

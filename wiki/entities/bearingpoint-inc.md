@@ -11,7 +11,7 @@ sector: "IT-consulting"
 status: "wound-down"
 successor: "split into BearingPoint Inc. (Europe), PwC (US assets)"
 years_active: "2002-2009"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

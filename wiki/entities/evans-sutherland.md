@@ -9,7 +9,7 @@ entity_id: "evans-sutherland"
 entity_type: "company"
 sector: "graphics-workstation"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1968-"
 occurrence_count: 1
 prescience_max: null

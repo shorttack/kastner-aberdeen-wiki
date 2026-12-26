@@ -11,9 +11,9 @@ vendor: "Digital Equipment Corporation"
 era: "1984-1990s"
 lifecycle_at_study: "production-shipping"
 lifecycle_current: "legacy-OpenVMS-Cluster-on-Itanium-then-x86"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 1.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

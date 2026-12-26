@@ -13,7 +13,7 @@ lifecycle_at_study: "Introduction"
 lifecycle_current: "Discontinued (withdrawn December 13"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 0.67
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

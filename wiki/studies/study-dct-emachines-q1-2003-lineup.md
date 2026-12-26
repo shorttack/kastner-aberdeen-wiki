@@ -34,9 +34,9 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- $399
-- $499
-- $599
-- $649
-- $399 entry point (T1842) defines sub-$500 consumer PC category
-- Celeron in $399-499 tier; Athlon XP in $599-649 tier
+- [OBS-001] $399
+- [OBS-002] $499
+- [OBS-003] $599
+- [OBS-004] $649
+- [OBS-005] $399 entry point (T1842) defines sub-$500 consumer PC category
+- [OBS-006] Celeron in $399-499 tier; Athlon XP in $599-649 tier

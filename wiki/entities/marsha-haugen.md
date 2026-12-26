@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "marsha-haugen"
 entity_type: "person"
 sector: "IT-market-research"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1990s-2000s"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

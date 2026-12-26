@@ -13,13 +13,13 @@ successor: ""
 years_active: "1980s-present"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Linda Sanford
 
-> IBM senior executive; relationship leveraged by Kastner; offered to brief her on Aberdeen's HP-Compaq analysis via Sept 5 voicemail. [REVIEW]
+> IBM senior executive; relationship leveraged by Kastner; offered to brief her on Aberdeen's HP-Compaq analysis via Sept 5 voicemail. (Deferred Review)
 
 
 ## Top observations

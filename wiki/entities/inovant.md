@@ -11,9 +11,9 @@ sector: "Financial Technology / Payment Processing"
 status: "absorbed-into-visa"
 successor: "Visa Inc. (reabsorbed ~2005)"
 years_active: "1974-2005"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 0.72
+prescience_mean: 2.88
 prescience_obs_count: 32
 ---
 

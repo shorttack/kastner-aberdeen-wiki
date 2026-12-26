@@ -16,11 +16,11 @@ source_file: "Stratus-ad-1985-6.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 1.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -38,8 +38,21 @@ prescience_obs_count: 3
 _Published 1985, author **Stratus Computer (corporate marketing — Kastner-era)**, type **advertisement**._
 
 
+## Summary
+
+The provided material does not describe an Aberdeen Group study; rather, it details a 1985 full-page magazine advertisement by Stratus Computer. This artifact, titled "FOUR LITTLE WORDS THAT STRIKE FEAR ON THE PLANT FLOOR," positioned the Stratus XA400 as the fault-tolerant standard for modern manufacturing [OBS-001]. The advertisement served as a primary-source record of Peter Kastner’s role, identifying him as the named contact for manufacturing-vertical sales-development queries [OBS-003].
+
+The study examined the competitive landscape of fault-tolerant computing through a price and performance comparison sourced from Computerworld, dated August 20, 1984. This comparison evaluated the Stratus XA400 against the IBM 4381, HP 3000/68, and DEC VAX 11/782 [OBS-001]. The data presented indicated that the Stratus XA400 offered the best price-to-performance ratio among the competitors when fault tolerance was included [OBS-001].
+
+Key findings highlighted in the advertisement framed the industry-standard reliability of 98.5% as unacceptable for modern manufacturing needs. This statistic implied that a computerized manufacturing system would statistically go down once every two weeks, a frequency described as "unthinkable" [OBS-002]. The ad argued that such downtime was incompatible with the demands of contemporary plant-floor operations [OBS-002].
+
+The material contains no forecasts regarding future market trends or technological developments. Consequently, there are no predictions to evaluate against later outcomes. The document serves strictly as a historical marketing artifact from the Kastner era, providing contact information for Peter Kastner in Massachusetts for further inquiries [OBS-003].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- 98.5% reliability standard means computerized manufacturing system goes down once every two weeks on statistical average — 'unthinkable' for modern manufacturing `[ps=4]`
-- Stratus XA400: $446,350 / 125 perf / $3,571 per unit. IBM 4381: $707,897 / 100 / $7,079. HP 3000/68: $437,754 / 64 / $6,840. DEC VAX 11/782: $656,889 / 109 / $5,999. Stratus best on price/performance with FT included. `[ps=0]`
-- Peter Kastner in Massachusetts at (617) 460-2192 or toll-free 1-800-752-4826 — named contact for manufacturing-sales inquiries `[ps=0]`
+- [OBS-002] 98.5% reliability standard means computerized manufacturing system goes down once every two weeks on statistical average — 'unthinkable' for modern manufacturing `[ps=4]`
+- [OBS-001] Stratus XA400: $446,350 / 125 perf / $3,571 per unit. IBM 4381: $707,897 / 100 / $7,079. HP 3000/68: $437,754 / 64 / $6,840. DEC VAX 11/782: $656,889 / 109 / $5,999. Stratus best on price/performance with FT included. `[ps=0]`
+- [OBS-003] Peter Kastner in Massachusetts at (617) 460-2192 or toll-free 1-800-752-4826 — named contact for manufacturing-sales inquiries `[ps=0]`

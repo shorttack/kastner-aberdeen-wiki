@@ -11,7 +11,7 @@ sector: "Enterprise Software / e-Procurement"
 status: "dissolved"
 successor: "Perfect Commerce (acquired 2006) → Proactis (2017)"
 years_active: "1994-2004"
-occurrence_count: 4
+occurrence_count: 7
 prescience_max: 5.0
 prescience_mean: 4.14
 prescience_obs_count: 7
@@ -24,7 +24,13 @@ prescience_obs_count: 7
 
 ## Summary
 
+Commerce One operated as a provider of B2B e-marketplace and catalog software, specifically targeting indirect procurement ([[study-1998-internet-procurement-cdc4a6|OBS-013]]). In 1998, the company launched a catalog containing five million products and was identified as a new entrant in the internet electronic commerce marketplace sector with high growth potential ([[study-1998-internet-procurement-cdc4a6|OBS-013]])([[study-dollars-and-sense-b2b-ec-eb8c9d|OBS-014]]). By 2001, the company’s platform supported BayanTrade virtual verticals, which delivered private trading exchanges ([[study-2001-aberdeen-group-recent-publications-psk-2be54d|OBS-028]]).
 
+Despite its early market positioning, the company’s BayanTrade model failed to scale ([[study-2001-aberdeen-group-recent-publications-psk-2be54d|OBS-028B]]). The firm ultimately filed for bankruptcy in October 2004 ([[study-1998-internet-procurement-cdc4a6|OBS-008]])([[study-2001-aberdeen-group-recent-publications-psk-2be54d|OBS-028B]])([[study-2001-sap-the-once-and-future-king-fe2827|OBS-015]])([[study-dollars-and-sense-b2b-ec-eb8c9d|OBS-019]]). During this dissolution process, its patents were auctioned for $15.5 million ([[study-dollars-and-sense-b2b-ec-eb8c9d|OBS-019]]).
+
+The company’s failure to sustain operations occurred despite previous success with its initial public offering ([[study-1998-internet-procurement-cdc4a6|OBS-008]]). In the broader market context, SAP’s approach to B2B exchanges outlasted Commerce One’s model ([[study-2001-sap-the-once-and-future-king-fe2827|OBS-015]]). The company was subsequently acquired by Perfect Commerce in 2006 ([[study-1998-internet-procurement-cdc4a6|OBS-008]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

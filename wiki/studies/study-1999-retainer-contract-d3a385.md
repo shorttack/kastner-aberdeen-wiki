@@ -34,12 +34,12 @@ _Published 1998, author **Peter S. Kastner**, type **employer-record**._
 
 ## Top observations
 
-- Aberdeen offers Consulting Services (white papers, market surveys, sales-force seminars, management consulting) AND Strategic Analysis Retainer Services across multiple Knowledge Centers.
-- Information Security; Internet Infrastructures; Application Development and Strategic Data Management; Middleware; Network Operating Systems (NOS); Systems and Network Management.
-- Electronic Commerce; Enterprise Resource Planning (ERP); NT Systems.
-- Industry-vertical retainer services covering specific industries.
-- Proposal structure covered five Knowledge Center retainers for calendar year 1999, targeting Herb Siegel's Analyst Relations function at CA.
-- Peter S. Kastner signed as Executive Vice President, Aberdeen Group, Inc., Boston MA.
-- Vice President, Analyst Relations, Computer Associates International, Inc., Islandia NY.
-- One Boston Place, Boston, MA 02108 USA.
-- One Computer Associates Plaza, Islandia, NY 11788-7000.
+- [OBS-001] Aberdeen offers Consulting Services (white papers, market surveys, sales-force seminars, management consulting) AND Strategic Analysis Retainer Services across multiple Knowledge Centers.
+- [OBS-002] Information Security; Internet Infrastructures; Application Development and Strategic Data Management; Middleware; Network Operating Systems (NOS); Systems and Network Management.
+- [OBS-003] Electronic Commerce; Enterprise Resource Planning (ERP); NT Systems.
+- [OBS-004] Industry-vertical retainer services covering specific industries.
+- [OBS-005] Proposal structure covered five Knowledge Center retainers for calendar year 1999, targeting Herb Siegel's Analyst Relations function at CA.
+- [OBS-006] Peter S. Kastner signed as Executive Vice President, Aberdeen Group, Inc., Boston MA.
+- [OBS-007] Vice President, Analyst Relations, Computer Associates International, Inc., Islandia NY.
+- [OBS-008] One Boston Place, Boston, MA 02108 USA.
+- [OBS-009] One Computer Associates Plaza, Islandia, NY 11788-7000.

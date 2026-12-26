@@ -11,9 +11,9 @@ sector: "software-development-tools"
 status: "dissolved"
 successor: "Merged with Daegis (2010); acquired Gupta Technologies; then OpenText acquired (2015)"
 years_active: "1980-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 2.17
+prescience_mean: 2.7
 prescience_obs_count: 12
 ---
 

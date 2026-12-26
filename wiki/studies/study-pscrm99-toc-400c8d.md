@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 0.0
-prescience_mean: 0.0
+prescience_max: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -34,4 +34,4 @@ _Published 1999, author **Supplier Profiles**, type **topic-analysis**._
 
 ## Top observations
 
-- This study analyzes A Guide To Customer Relationship Management Professional Services: 1999 Edition using Aberdeen Group research material and prepared extraction artifacts. `[ps=0]`
+- [OBS-001] This study analyzes A Guide To Customer Relationship Management Professional Services: 1999 Edition using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

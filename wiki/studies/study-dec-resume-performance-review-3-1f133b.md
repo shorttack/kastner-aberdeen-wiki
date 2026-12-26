@@ -34,23 +34,23 @@ _Published 1987, author **Peter S. Kastner**, type **employer-record**._
 
 ## Top observations
 
-- 1969
-- 1969-1971
-- 1971-1979
-- 1979-1981
-- Oct 1981-1987 (present at time of document)
-- From zero to $200M sales level
-- Unprecedented IBM OEM agreement resulting in IBM System/88 (Stratus product)
-- Competitive analysis, consultant relations, major opportunity sales planning, product introduction
-- Manages performance and competition marketing for CSG; emphasis on distributed commercial systems
-- Corporate committee for commercial market programs involving performance and/or competitive positioning
-- Press, consultants, and financial analysts briefings
-- DECtp is Digital's Most Important Announcement Since We Introduced the VAX
-- Managed external competitor benchmark projects; coordinated internal Debit/Credit tests across 4 labs
-- Devised marketing strategy for high TPS benchmark; convinced others to stage and run big tps benchmark
-- Articulated and sold technical and marketing merits of Style 3 Debit-Credit to Engineering
-- Sales Update editing; four Competitive Update articles; DVN script; DECtp Performance brochure
-- Initiated CSG Quarterly Competitive Assessment report program
-- Over 19 years as of c.1987
-- 8 Lincoln Circle, Wellesley MA 02181; (617) 237-0903
-- Fault tolerant transaction processing computers
+- [OBS-001] 1969
+- [OBS-002] 1969-1971
+- [OBS-003] 1971-1979
+- [OBS-004] 1979-1981
+- [OBS-005] Oct 1981-1987 (present at time of document)
+- [OBS-006] From zero to $200M sales level
+- [OBS-007] Unprecedented IBM OEM agreement resulting in IBM System/88 (Stratus product)
+- [OBS-008] Competitive analysis, consultant relations, major opportunity sales planning, product introduction
+- [OBS-009] Manages performance and competition marketing for CSG; emphasis on distributed commercial systems
+- [OBS-010] Corporate committee for commercial market programs involving performance and/or competitive positioning
+- [OBS-011] Press, consultants, and financial analysts briefings
+- [OBS-012] DECtp is Digital's Most Important Announcement Since We Introduced the VAX
+- [OBS-013] Managed external competitor benchmark projects; coordinated internal Debit/Credit tests across 4 labs
+- [OBS-014] Devised marketing strategy for high TPS benchmark; convinced others to stage and run big tps benchmark
+- [OBS-015] Articulated and sold technical and marketing merits of Style 3 Debit-Credit to Engineering
+- [OBS-016] Sales Update editing; four Competitive Update articles; DVN script; DECtp Performance brochure
+- [OBS-017] Initiated CSG Quarterly Competitive Assessment report program
+- [OBS-018] Over 19 years as of c.1987
+- [OBS-019] 8 Lincoln Circle, Wellesley MA 02181; (617) 237-0903
+- [OBS-020] Fault tolerant transaction processing computers

@@ -11,10 +11,10 @@ vendor: "Intel"
 era: "2003-present"
 lifecycle_at_study: "pre-market"
 lifecycle_current: "active"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 2
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Intel Trusted Execution Technology (formerly LaGrande)
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- limited `[ps=0]` — [[study-2003-intel-consumer-lt-10-5-8c346e]]

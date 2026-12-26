@@ -11,9 +11,9 @@ vendor: "AMD"
 era: "2003-present"
 lifecycle_at_study: "new"
 lifecycle_current: "mature"
-occurrence_count: 3
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 3.8
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

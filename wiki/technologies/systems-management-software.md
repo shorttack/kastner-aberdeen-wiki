@@ -11,15 +11,17 @@ vendor: "multiple"
 era: "1990-"
 lifecycle_at_study: "emerging"
 lifecycle_current: "current"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 4.67
-prescience_obs_count: 3
+prescience_mean: null
+prescience_obs_count: 4
 ---
 
 # Systems Management Software
 
 > Cited as future source of application-level failover improvement
+>
+> [merged from systems-management] CA Unicenter was flagship systems management platform; part of ITRM ecosystem
 
 
 ## Top observations
@@ -27,3 +29,4 @@ prescience_obs_count: 3
 - Confirmed — systems management/monitoring became multi-billion-dollar market (Tivoli, BMC, CA, now Datadog, Splunk, Dynatrace) `[ps=5]` — [[study-ft-mitfor~1-a56a9d]]
 - Systems management tools down to application-object level represent opportunity `[ps=5]` — [[study-ft-mitfor~1-a56a9d]]
 - Most future availability improvements will depend on system software enabling application failover without dramatic cost/complexity increase `[ps=4]` — [[study-ft-mitfor~1-a56a9d]]
+- CA ITRM is 'shining light at the end of the IT tunnel' for unified business-entity IT management `[ps=2]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]

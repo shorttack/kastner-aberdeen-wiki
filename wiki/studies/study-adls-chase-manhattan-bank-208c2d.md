@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -34,6 +34,6 @@ _Published 1972, author **Aberdeen Group**, type **market-study**._
 
 ## Top observations
 
-- Turns out David Rockefeller, chairman of the bank, required more than $99,999,999.99 for his quarterly Exxon dividends. `[ps=0]`
-- 2 The Burroughs smart terminals place at each of the four major cranberry processing centers were the state-of-the-art idea in 1972 they were keyboard based, could print complicated order forms with multiple copies, were programmable, and had cassette storage so work could be done offline without tying up a phone line to run the 300 bps modem (long distance phone calls cost more than $1 a minute). `[ps=0]`
-- This study analyzes ADLS Chase Manhattan bank using Aberdeen Group research material and prepared extraction artifacts. `[ps=0]`
+- [OBS-001] Turns out David Rockefeller, chairman of the bank, required more than $99,999,999.99 for his quarterly Exxon dividends. `[ps=0]`
+- [OBS-002] 2 The Burroughs smart terminals place at each of the four major cranberry processing centers were the state-of-the-art idea in 1972 they were keyboard based, could print complicated order forms with multiple copies, were programmable, and had cassette storage so work could be done offline without tying up a phone line to run the 300 bps modem (long distance phone calls cost more than $1 a minute). `[ps=0]`
+- [OBS-003] This study analyzes ADLS Chase Manhattan bank using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

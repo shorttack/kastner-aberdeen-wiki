@@ -7,7 +7,7 @@
 # Set KW_ROOT to point at your wiki clone if it's not at ~/Repos/kastner-aberdeen-wiki.
 #
 # Usage:
-#   kw ask "your question"              # RAG chatbox via bge-m3 + qwen3.5:27b-mlx
+#   kw ask "your question"              # RAG chatbox via bge-m3 + qwen3.6:27b-mlx
 #   kw ask "..." --cloud                # use Claude Sonnet for synthesis
 #   kw ask "..." --no-llm               # retrieval only (semantic search)
 #   kw ask "..." --type study           # restrict to one page type
@@ -102,7 +102,7 @@ case "$cmd" in
 kw — Kastner Aberdeen Wiki launcher (v3)
 
 Subcommands:
-  ask QUESTION              RAG chatbox: bge-m3 retrieval + qwen3.5:27b synthesis
+  ask QUESTION              RAG chatbox: bge-m3 retrieval + qwen3.6:27b synthesis
   search QUESTION           Semantic search only (no LLM)
   note --title "..."        Create a permanent note via CLI
   console                   Launch browser annotation UI (recommended for poor typists)
@@ -113,7 +113,7 @@ Subcommands:
 
 Common flags for 'ask':
   --k N                     Sources to retrieve (default 6)
-  --model NAME              Local Ollama model (default qwen3.5:27b-mlx)
+  --model NAME              Local Ollama model (default qwen3.6:27b-mlx)
   --cloud                   Use Claude Sonnet via pplx ask
   --type TYPE               study|entity|technology|theme|chapter|note|...
   --no-notes                Exclude permanent notes (pure archive research)

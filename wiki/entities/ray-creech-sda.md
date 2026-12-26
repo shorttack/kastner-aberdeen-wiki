@@ -11,7 +11,7 @@ sector: "executive"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Ray Creech
 
-> President of SD Card Association, 2003 era [REVIEW]
+> President of SD Card Association, 2003 era (Deferred Review)
 
 
 ## Top observations

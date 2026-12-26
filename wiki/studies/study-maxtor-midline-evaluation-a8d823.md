@@ -34,18 +34,18 @@ _Published 2026, author **Perplexity Computer (AI-generated for Peter S. Kastner
 
 ## Top observations
 
-- 38 studies and 1,042 observations spanning the complete lifecycle of the Aberdeen-Maxtor midline storage engagement 2002-2004
-- Most complete surviving record of analyst-led category creation in enterprise IT
-- Confirmed: SATA became dominant secondary storage medium by 2006-2008
-- Confirmed: every major storage vendor launched ILM programs; tiered storage became standard architecture
-- Confirmed: EMC Data Domain and NetApp ONTAP automated tiering matured 2009-2011 matching the predicted 2008-2009 window
-- Confirmed: by 2008-2010 disk-to-disk backup was enterprise standard with tape relegated to deep archive
-- Confirmed: HIPAA enforcement and SEC Rule 17a-4 drove fixed-content storage demand as predicted
-- Confirmed: EMC HDS IBM experienced storage hardware revenue headwinds 2004-2006
-- Hill's 2002 four-pool taxonomy (Online/Midline/Nearline/Offline) maps directly to AWS S3 storage classes (Standard/Intelligent-Tiering/Glacier/Deep Archive)
-- Face-to-face interviews with State Street Kaiser Permanente Visa/Inovant Applied Materials and Timex provide detailed enterprise storage snapshots with exact capacity utilization and growth figures
-- Survey finding that enterprise storage utilization ran at 60%+ directly contradicted vendor-promoted low-utilization narrative — genuine independent analysis not sponsored validation
-- Pools of Storage Decision Tool (four-stage workflow: Solution + Competitive Maturity Grid + Financial Framework + Case for Action) anticipated SaaS assessment-tool category
-- Midline category was broadly adopted but Maxtor acquired by Seagate 2006 before achieving category leadership — Siebel/CRM analogy did not fully complete
-- $60K Phase 1 + $128K Phase 2 = approximately $188K total contracted work; 150 days actual vs 60 days planned; 16-person project team
-- Project succeeded in defining the category and failed to install the sponsor as permanent leader — documents the boundary between market engineering and competitive execution
+- [OBS-001] 38 studies and 1,042 observations spanning the complete lifecycle of the Aberdeen-Maxtor midline storage engagement 2002-2004
+- [OBS-002] Most complete surviving record of analyst-led category creation in enterprise IT
+- [OBS-003] Confirmed: SATA became dominant secondary storage medium by 2006-2008
+- [OBS-004] Confirmed: every major storage vendor launched ILM programs; tiered storage became standard architecture
+- [OBS-005] Confirmed: EMC Data Domain and NetApp ONTAP automated tiering matured 2009-2011 matching the predicted 2008-2009 window
+- [OBS-006] Confirmed: by 2008-2010 disk-to-disk backup was enterprise standard with tape relegated to deep archive
+- [OBS-007] Confirmed: HIPAA enforcement and SEC Rule 17a-4 drove fixed-content storage demand as predicted
+- [OBS-008] Confirmed: EMC HDS IBM experienced storage hardware revenue headwinds 2004-2006
+- [OBS-009] Hill's 2002 four-pool taxonomy (Online/Midline/Nearline/Offline) maps directly to AWS S3 storage classes (Standard/Intelligent-Tiering/Glacier/Deep Archive)
+- [OBS-010] Face-to-face interviews with State Street Kaiser Permanente Visa/Inovant Applied Materials and Timex provide detailed enterprise storage snapshots with exact capacity utilization and growth figures
+- [OBS-011] Survey finding that enterprise storage utilization ran at 60%+ directly contradicted vendor-promoted low-utilization narrative — genuine independent analysis not sponsored validation
+- [OBS-012] Pools of Storage Decision Tool (four-stage workflow: Solution + Competitive Maturity Grid + Financial Framework + Case for Action) anticipated SaaS assessment-tool category
+- [OBS-013] Midline category was broadly adopted but Maxtor acquired by Seagate 2006 before achieving category leadership — Siebel/CRM analogy did not fully complete
+- [OBS-014] $60K Phase 1 + $128K Phase 2 = approximately $188K total contracted work; 150 days actual vs 60 days planned; 16-person project team
+- [OBS-015] Project succeeded in defining the category and failed to install the sponsor as permanent leader — documents the boundary between market engineering and competitive execution

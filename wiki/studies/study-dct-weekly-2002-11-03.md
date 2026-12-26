@@ -34,18 +34,18 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- AMD ruled the retail ads this week with an abundance of Athlon machines at great prices. AMD Athlon PCs offer competitive machines that cost less than their Intel counterparts.
-- competitive machines that cost less than their Intel counterparts. Winning the $600, $750, and $900 category with processors that far exceed their Intel Celeron com
-- itive machines that cost less than their Intel counterparts. Winning the $600, $750, and $900 category with processors that far exceed their Intel Celeron competito
-- ines that cost less than their Intel counterparts. Winning the $600, $750, and $900 category with processors that far exceed their Intel Celeron competitors, consi
-- of the best configured AMD Athlon machines. If you can afford the jump from the $900 to the $1050 price point, your $150 will go a long way. $900 gets you a fast A
-- configured AMD Athlon machines. If you can afford the jump from the $900 to the $1050 price point, your $150 will go a long way. $900 gets you a fast AMD Athlon mac
-- chines. If you can afford the jump from the $900 to the $1050 price point, your $150 will go a long way. $900 gets you a fast AMD Athlon machine, but a little more
-- the jump from the $900 to the $1050 price point, your $150 will go a long way. $900 gets you a fast AMD Athlon machine, but a little more money gets you an Intel P
-- an Intel P4 2.53GHz without a monitor or a 2.4GHz machine with a monitor. The $1050 price point is really PC Deal's sweet spot, as the $1200 range stagnates at P4
-- will drop, or the consumer will get more for the same price, as the holiday season nears.
-- Holiday-season price compression is a structural retail pattern; Nov-Dec 2002 PC Deals weeklies in the corpus show exactly the expected price drops and circular frequency increase.
-- AMD Athlon PCs offer competitive machines that cost less than their Intel counterparts.
-- AMD Athlon PCs offer competitive machines that cost less than their Intel counterparts.
-- This Week's Analysis of PC Deals PC Deal Trends AMD ruled the retail ads this week with an abundance of Athlon machines at great prices.
-- Additional commentary points for week of 2002-11-03; see original_text.md
+- [OBS-001] AMD ruled the retail ads this week with an abundance of Athlon machines at great prices. AMD Athlon PCs offer competitive machines that cost less than their Intel counterparts.
+- [OBS-002] competitive machines that cost less than their Intel counterparts. Winning the $600, $750, and $900 category with processors that far exceed their Intel Celeron com
+- [OBS-003] itive machines that cost less than their Intel counterparts. Winning the $600, $750, and $900 category with processors that far exceed their Intel Celeron competito
+- [OBS-004] ines that cost less than their Intel counterparts. Winning the $600, $750, and $900 category with processors that far exceed their Intel Celeron competitors, consi
+- [OBS-005] of the best configured AMD Athlon machines. If you can afford the jump from the $900 to the $1050 price point, your $150 will go a long way. $900 gets you a fast A
+- [OBS-006] configured AMD Athlon machines. If you can afford the jump from the $900 to the $1050 price point, your $150 will go a long way. $900 gets you a fast AMD Athlon mac
+- [OBS-007] chines. If you can afford the jump from the $900 to the $1050 price point, your $150 will go a long way. $900 gets you a fast AMD Athlon machine, but a little more
+- [OBS-008] the jump from the $900 to the $1050 price point, your $150 will go a long way. $900 gets you a fast AMD Athlon machine, but a little more money gets you an Intel P
+- [OBS-009] an Intel P4 2.53GHz without a monitor or a 2.4GHz machine with a monitor. The $1050 price point is really PC Deal's sweet spot, as the $1200 range stagnates at P4
+- [OBS-010] will drop, or the consumer will get more for the same price, as the holiday season nears.
+- [OBS-011] Holiday-season price compression is a structural retail pattern; Nov-Dec 2002 PC Deals weeklies in the corpus show exactly the expected price drops and circular frequency increase.
+- [OBS-012] AMD Athlon PCs offer competitive machines that cost less than their Intel counterparts.
+- [OBS-013] AMD Athlon PCs offer competitive machines that cost less than their Intel counterparts.
+- [OBS-014] This Week's Analysis of PC Deals PC Deal Trends AMD ruled the retail ads this week with an abundance of Athlon machines at great prices.
+- [OBS-015] Additional commentary points for week of 2002-11-03; see original_text.md

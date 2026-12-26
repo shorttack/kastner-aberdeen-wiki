@@ -11,9 +11,9 @@ vendor: "Prime Computer"
 era: "1972-1990s"
 lifecycle_at_study: "growing"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

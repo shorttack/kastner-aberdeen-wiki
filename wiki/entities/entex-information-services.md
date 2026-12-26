@@ -11,15 +11,17 @@ sector: "IT Reseller/Services"
 status: "acquired"
 successor: "Siemens AG (2000)"
 years_active: "1993-2000"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Entex Information Services
 
 > Entex acquired by Siemens for ~$105M in March 2000
+>
+> [merged from entex] orporate Resources|Dines, David|Impact|| |Oct-98|<br>HP and ENTEX Tackle the Desktop Together: Chiron Diagnosticx Pilot|O'Con
 
 
 ## Top observations

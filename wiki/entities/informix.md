@@ -11,41 +11,71 @@ sector: "relational database software"
 status: "dissolved"
 successor: "IBM Corporation (2001)"
 years_active: "1980-2001"
-occurrence_count: 12
+occurrence_count: 66
 prescience_max: 5.0
-prescience_mean: 2.5
-prescience_obs_count: 26
+prescience_mean: 3.18
+prescience_obs_count: 77
 ---
 
 # Informix Software Corp.
 
 > role=competitor; status_note=Informix acquired by IBM in 2001 for $1 billion; continued as IBM Informix; active development delegated to HCLSoftware in 2017; hq_country=US; parent_entity=IBM
+>
+> [merged from ENT-INF-001] Sold database subsidiary to IBM for $1 billion in April 2001 after 1997 accounting fraud scandal. Renamed Ascential Software; Ascential acquired by IBM in 2005. Now IBM Informix, active development by HCLSoftware since 2017.
+>
+> [merged from ENT-INFMX] Database assets acquired by IBM for $1B in 2001; remainder renamed Ascential Software.
+>
+> [merged from ENT-INFORMIX] IBM acquired Informix database assets for $1B in 2001; Informix products merged into IBM DB2 product line. Informix-IDS still sold as IBM Informix.
+>
+> [merged from ENT-MC-001] Vendor of MetaCube; founded as Relational Database Systems 1980; database division acquired by IBM for $1B in 2001
+>
+> [merged from ENT-O2-002] Acquired O2 Technology in 1998. Informix itself acquired Illustra (object-relational) in 1996. IBM acquired Informix Software for $1 billion in 2001.
+>
+> [merged from ENT-PS-003] Acquired Ardent (and thus Prism) in March 2000; sold database business to IBM 2001; remainder became Ascential Software
+>
+> [merged from ENT-SGI-001] Developer of Informix-OnLine Dynamic Server 7.3 used in benchmark; suffered accounting fraud scandal 1997; later sold to IBM
+>
+> [merged from informix-corp] Q1 1996 revenue warning — stock plunged 28% in one day
+>
+> [merged from informix-corporation] role=technology-partner; status_note=Acquired by IBM in 2001 for approximately $1 billion; Informix database product line continues under IBM.; hq_location=Menlo Park, CA, USA
+>
+> [merged from informix-software] rformance|Gruener, James|Executive White<br>Paper|| |Oct-97|Informix Software -- MetaCube 4.0: Relational OLAP and RDBMS Create an Integr
 
 
 ## Summary
 
+Informix Software Corp. operated in the relational database software sector from 1980 until its dissolution in 2001 [Entity]. The company was recognized for technical capabilities, including superior SMP scalability compared to Sybase System 11 and leadership in parallel scalability for TPC benchmarking ([[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0|OBS-008]]) ([[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade|OBS-024]]). In 1995, Informix was noted for its VLDB support, parallel loading and indexing, and its Universal Server offering, which provided efficient access to complex and user-defined data types ([[study-aberdeen-1995-data-warehouse-olap|OBS-028]]) ([[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade|OBS-003]]). The firm was also considered best-in-class for data extensibility alongside Ingres in 1993 ([[study-nti-6-rdbms-technology-48f4aa|OBS-018]]).
 
+Despite technical merits, Informix faced significant strategic and operational challenges. In 1994, the company was described as betting heavily on parallel RDBMS technology but lacking board-room visibility ([[study-1994-surfing-the-parallel-architectures--c52d66|OBS-031]]). By 1996, weaknesses included a no-consulting policy that hindered large enterprise growth, a late entry into the desktop and workgroup markets, lagging replication capabilities, and a slow build-out of a direct sales force ([[study-rdbms-for-ibm-powera~1-7a44be|OBS-014]]). Service revenues were significantly lower than Oracle’s, standing at 25% compared to Oracle’s 52%, indicating limited scope ([[study-rdbms-for-ibm-powera~1-7a44be|OBS-042]]). The company also suffered from limited visibility and experience at the CIO level ([[study-cab199-1-2-0cb163|OBS-019]]).
+
+A pivotal event occurred in 1997 when an accounting fraud scandal undermined the company, leading to the conviction of CEO Phillip White ([[study-1997-informix-and-silicon-graphics-reach-98e6ea|OBS-013]]) ([[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0|OBS-023]]). This financial stumble damaged Informix’s credibility and curtailed benchmark activity, alongside commercial difficulties faced by partner SGI ([[study-1997-informix-and-silicon-graphics-reach-98e6ea|OBS-022]]) ([[study-cab199-1-2-0cb163|OBS-017]]). Although Informix was considered a strong candidate to remain a long-term player in the RDBMS market in 1997, the scandal severely impacted its standing ([[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0|OBS-005]]). The company was named alongside Computer Associates as an entity where executives faced legal consequences for revenue manipulation ([[study-volume-1-ch04-prime-computer-1979-1981|OBS-020]]).
+
+Informix attempted to adapt through partnerships and product integrations, such as a ROLAP partnership with MicroStrategy in 1995 and the planned merger of Illustra DataBlades into its object-relational solution by 1997 ([[study-aberdeen-1996-computer-telephony-integration|OBS-009]]) ([[study-aberdeen-1995-data-warehouse-olap|OBS-025]]). The resulting Informix Universal Server successfully integrated Illustra DataBlades, validating earlier predictions ([[study-aberdeen-1996-computer-telephony-integration|OBS-010]]). However, the company continued to lose ground after 1996, struggling in commoditized NT segments while attempting to capture high-end OLTP, BI, and ERP markets ([[study-upgrades-boost-database-market-iweek-fol-f19804|OBS-004]]) ([[study-dbmspr~1-7c854e|OBS-010]]).
+
+The company’s independent existence ended in 2001 when IBM acquired Informix’s database assets for approximately $1 billion ([[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0|OBS-006]]) ([[study-aberdeen-1996-distributed-open-rdbms-buying-guide|OBS-017]]). This acquisition led to the discontinuation of the MetaCube product, as IBM focused its business intelligence efforts on DB2 and Cognos ([[study-1997-informix-metacube-4.0--relational-o-23491d|OBS-009]]). The sale marked the end of Informix leadership and validated earlier decisions by customers like Safeway to migrate away from the platform ([[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade|OBS-012]]) ([[study-safeway-damages-report-draft-b502f4|OBS-022]]). The acquisition was consistent with the view that the non-Oracle RDBMS tier was losing market share ([[study-sap-sybase-face-off-f2612e|OBS-006]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations
 
+- Informix benchmark leadership proven by TPC-C result but accounting fraud scandal (1997) undermined company `[ps=5]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
+- Limited follow-through; Informix accounting scandal and SGI commercial difficulties curtailed benchmark activity `[ps=5]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
+- Informix database sold to IBM for $1 billion in 2001 after accounting fraud scandal `[ps=5]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Informix accounting fraud scandal in 1997; CEO Phillip White later convicted `[ps=5]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - Ingres's fate is the clearest lesson of the jungle: in enterprise software, technical superiority is necessary but nowhere near sufficient to survive; the market rewarded Oracle's salesforce over Ingres's engineering. `[ps=5]` — [[study-2026-kastner-database-decade-rdbms]]
 - Informix + Illustra DataBlades object-relational solution to be merged by 1997 `[ps=5]` — [[study-aberdeen-1996-computer-telephony-integration]]
 - Acquired by IBM in 2001 for approximately $1 billion; product line continues as IBM Informix `[ps=5]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
+- Partially right on category, wrong on Informix specifically — Informix continued to lose ground post-1996, declared accounting issues 1997, acquired by IBM 2001 for $1B in database assets only (as IBM Informix). `[ps=5]` — [[study-upgrades-boost-database-market-iweek-fol-f19804]]
 - Named alongside Computer Associates as Aberdeen clients where executives faced legal consequences for revenue manipulation; contrasted with Prime’s compliance. `[ps=5]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
+- Informix is betting the company on parallel RDBMS; the technology is good, but the company lacks board-room visibility. `[ps=4]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
+- MetaCube discontinued after IBM acquired Informix database division for $1B in 2001; IBM focused on DB2+Cognos for BI `[ps=4]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
+- Strong candidate to be a long-term RDBMS market player `[ps=4]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - ROLAP partnership with MicroStrategy `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - VLDB support and parallel loading/indexing `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- RDBMS offering efficient access to complex data types and open extensible user-defined data types `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
+- IBM acquired Informix database assets for $1B in April 2001; Informix leadership ended `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
 - Informix Universal Server (1996) integrated Illustra DataBlades; prediction accurate; Informix acquired by IBM 2001 `[ps=4]` — [[study-aberdeen-1996-computer-telephony-integration]]
+- Financial stumble in 1997 hurts credibility `[ps=4]` — [[study-cab199-1-2-0cb163]]
+- Limited visibility/experience at CIO level `[ps=4]` — [[study-cab199-1-2-0cb163]]
 - Can capture high-end OLTP/BI/ERP but will struggle in commoditized NT segments `[ps=4]` — [[study-dbmspr~1-7c854e]]
-- No-consulting policy slowed large enterprise growth; late with desktop/workgroup; behind in replication; slow to build direct sales force `[ps=4]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
-- Oracle service revenues 52%; Informix service revenues 25% — Informix limited in scope `[ps=4]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
-- Informix cited as RDBMS competitor offering application development tools `[ps=3]` — [[study-1997-oracle-developer-2000-client-server-development-en-5f98ce]]
-- Described Informix as 'an Aerostar van — practical, profitable, room to grow' in sales-audience talks. `[ps=3]` — [[study-2026-kastner-database-decade-rdbms]]
-- Informix and Ingres best; Progress least capable `[ps=3]` — [[study-nti-6-rdbms-technology-48f4aa]]
-- Informix acquired by IBM in 2001 for $1B — validating Safeway's decision to migrate away `[ps=3]` — [[study-safeway-damages-report-draft-b502f4]]
-- Informix Software was acquired by IBM in 2001 for approximately $1 billion — consistent with Kastner"s implied view that the entire non-Oracle RDBMS tier was losing share. `[ps=3]` — [[study-sap-sybase-face-off-f2612e]]
-- Informix and Sybase offer no integrated design tool—Oracle differentiates via Designer/2000 + Developer/2000 integration `[ps=2]` — [[study-1997-oracle-designer-2000-3201a7]]
-- Called Informix practical and profitable via the 'Aerostar van' framing and could not foresee the accounting fraud that later gutted the company. `[ps=2]` — [[study-2026-kastner-database-decade-rdbms]]
-- Unix RDBMS standard; champion of speed and portability; VAR tool of choice at low end `[ps=2]` — [[study-nti-6-rdbms-technology-48f4aa]]
-- Informix put one of the author's quotes in an annual report. `[ps=0]` — [[study-2026-kastner-database-decade-rdbms]]
-- Viable independent enterprise RDBMS competitor with strong distributed capabilities `[ps=0]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]

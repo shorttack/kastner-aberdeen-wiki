@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'standard-current', 'notes': 'Sarbanes-Oxley Section 404 remains a current and active legal compliance requirement for publicly traded companies in the US. SOX 404(a) applies to all SEC-registered public companies; 404(b) requires independent auditor attestation for accelerated filers. No changes to the law's validity; continues to drive significant IT and financial compliance investment.', 'source': 'https://www.cbh.com/insights/articles/sox-404/'}"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

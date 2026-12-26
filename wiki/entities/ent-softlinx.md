@@ -11,7 +11,7 @@ sector: "fax-software"
 status: "acquired"
 successor: "Captaris"
 years_active: "1993-2001"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

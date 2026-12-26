@@ -11,7 +11,7 @@ sector: "graphics-hardware"
 status: "acquired"
 successor: "Evans & Sutherland / generic GPU market"
 years_active: "1994-1999"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

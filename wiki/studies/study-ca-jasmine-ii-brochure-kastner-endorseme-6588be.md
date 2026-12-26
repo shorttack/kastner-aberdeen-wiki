@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 1.88
+prescience_mean: 2.5
 prescience_obs_count: 8
 ---
 
@@ -38,13 +38,24 @@ prescience_obs_count: 8
 _Published 1999, author **Computer Associates International — corporate marketing brochure (1999)**, type **vendor-marketing-brochure**._
 
 
+## Summary
+
+The provided material is a 1999 vendor marketing brochure from Computer Associates International promoting Jasmine ii, also referred to as Jasmine TND or The Intelligent Information Infrastructure [OBS-007]. The document positions this platform as a solution for delivering 'intelligence everywhere' across application development, deployment, and integration [OBS-001]. It highlights the Internet as the ultimate platform for customer-focused e-commerce applications [OBS-007].
+
+The brochure includes endorsements from industry figures to support its claims. Tony Picardi, Group Senior Vice President Worldwide Software at IDC, described Jasmine TND as a compelling advance in application development, deployment, and integration due to its ability to add smarts to applications and the development process [OBS-003]. Ulma Gonzalez, Division Director of Data Administration at Miami Dade County, endorsed the platform's learning capabilities, specifically citing CA's Neugents technology used in a contract-monitoring system [OBS-004].
+
+Peter Kastner, Vice President at the Aberdeen Group, provided a forecast regarding the platform's market position [OBS-002]. He stated that with Jasmine TND, Computer Associates signaled its awareness that true Business Intelligence requires an intelligent and open infrastructure [OBS-001]. Kastner predicted that, equipped with an arsenal of Business Intelligence tools and forthcoming pattern recognition and predictive agents, Aberdeen expected Jasmine TND to make CA a one-stop-shop for businesses seeking to integrate intelligence into their applications [OBS-008].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Internet-as-ultimate-platform-for-customer-focused-e-commerce `[ps=4]`
-- forthcoming-pattern-recognition-predictive-agents `[ps=4]`
-- intelligence-everywhere-makes-CA-one-stop-shop `[ps=2]`
-- compelling-advance-in-application-dev-deployment-integration `[ps=2]`
-- contract-monitoring-system-using-Neugents `[ps=2]`
-- Charles-Wang-Sanjay-Kumar-leadership `[ps=1]`
-- Vice-President-Aberdeen-Group `[ps=0]`
-- MP78610799 `[ps=0]`
+- [OBS-007] Internet-as-ultimate-platform-for-customer-focused-e-commerce `[ps=4]`
+- [OBS-008] forthcoming-pattern-recognition-predictive-agents `[ps=4]`
+- [OBS-001] intelligence-everywhere-makes-CA-one-stop-shop `[ps=2]`
+- [OBS-003] compelling-advance-in-application-dev-deployment-integration `[ps=2]`
+- [OBS-004] contract-monitoring-system-using-Neugents `[ps=2]`
+- [OBS-006] Charles-Wang-Sanjay-Kumar-leadership `[ps=1]`
+- [OBS-002] Vice-President-Aberdeen-Group `[ps=0]`
+- [OBS-005] MP78610799 `[ps=0]`

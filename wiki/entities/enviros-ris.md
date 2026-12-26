@@ -13,13 +13,13 @@ successor: ""
 years_active: ""
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Enviros RIS
 
-> Canadian environmental consulting firm cited for 1999 e-waste tonnage and 2005 projection. [REVIEW]
+> Canadian environmental consulting firm cited for 1999 e-waste tonnage and 2005 projection. (Deferred Review)
 
 
 ## Top observations

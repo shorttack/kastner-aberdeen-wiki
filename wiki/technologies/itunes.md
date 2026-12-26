@@ -11,7 +11,7 @@ vendor: "Apple"
 era: "2001-2003"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'iTunes is active (evolved, split into separate apps on Mac). Known answer applied.', 'source': 'known'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ vendor: "Intel"
 era: "2006-2010"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete-superseded"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

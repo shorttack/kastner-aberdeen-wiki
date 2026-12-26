@@ -13,7 +13,7 @@ lifecycle_at_study: "research"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Intel Terascale was a research many-core architecture project (~2007-2012). It was a research initiative that produced prototypes (48-core and 80-core experimental chips) but never reached commercial production. The research contributed to Xeon Phi.', 'source': 'General knowledge / Intel research publications'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

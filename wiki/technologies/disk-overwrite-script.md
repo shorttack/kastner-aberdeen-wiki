@@ -11,7 +11,7 @@ vendor: "Dell"
 era: "early 2000s"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'Basic disk overwrite scripts (writing 0s and 1s) remain in use for basic HDD sanitization. Modern equivalents are implemented by professional tools (Blancco, DBAN, Eraser). The specific script approach is technically sound for magnetic drives but superseded by standardized tools for compliance purposes.', 'source': 'https://blancco.com/resources/resources/blog-dod-5220-22-m-wiping-standard-method/'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

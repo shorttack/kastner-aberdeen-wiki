@@ -13,13 +13,13 @@ successor: "Sears Holdings → bankrupt 2018"
 years_active: "1892-2018"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Sears
 
-> , Neiman Marcus, 7-11, IRS, Fagor, Achilles, Kodak, Revlon, Sears, and U.S. Department of Energy.  Oracle’s reverse auction a
+> , Neiman Marcus, 7-11, IRS, Fagor, Achilles, Kodak, Revlon, Sears, and U.S. Department of Energy. Oracle’s reverse auction a
 
 
 ## Top observations

@@ -13,7 +13,7 @@ successor: "eB2B Commerce, Inc. (bankrupt 2004)"
 years_active: "1994-2000"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

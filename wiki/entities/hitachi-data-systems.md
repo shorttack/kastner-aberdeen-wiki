@@ -8,18 +8,20 @@ source_csv: "_master_entities.csv"
 entity_id: "hitachi-data-systems"
 entity_type: "company"
 sector: "Enterprise Storage"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: "Hitachi Vantara (2017)"
 years_active: "2003-2012"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Hitachi Data Systems
 
 > .................................. 75 Hitachi America Ltd./ Hitachi Data Systems................................................ 78 MainStre
+>
+> [merged from hitachi-hds] #4 external storage vendor 2003; rebranded as Hitachi Vantara 2017
 
 
 ## Top observations

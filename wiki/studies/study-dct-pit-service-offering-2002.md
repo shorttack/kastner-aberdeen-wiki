@@ -34,16 +34,16 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- $19,500
-- $24,500
-- $24,500 + $4,000/day + expenses
-- 5 (Gateways, Media Servers/PC-CE, Networks, Displays/UI, Internet/Cable)
-- 15 analyses (top 3 in 5 categories)
-- Every 6 months; content quarterly
-- 2 days
-- 2+ hours initial phone or Boston Office
-- 5 named firms (Sony, Matsushita, Samsung, Philips, LG)
-- 8 named firms (Microsoft, HP, Dell, IBM, Apple, Gateway, eMachines, Sony)
-- Motorola, Scientific Atlanta
-- Over 20 firms
-- Profile purchasable; Contender analysis chosen on merit only
+- [OBS-001] $19,500
+- [OBS-002] $24,500
+- [OBS-003] $24,500 + $4,000/day + expenses
+- [OBS-004] 5 (Gateways, Media Servers/PC-CE, Networks, Displays/UI, Internet/Cable)
+- [OBS-005] 15 analyses (top 3 in 5 categories)
+- [OBS-006] Every 6 months; content quarterly
+- [OBS-007] 2 days
+- [OBS-008] 2+ hours initial phone or Boston Office
+- [OBS-009] 5 named firms (Sony, Matsushita, Samsung, Philips, LG)
+- [OBS-010] 8 named firms (Microsoft, HP, Dell, IBM, Apple, Gateway, eMachines, Sony)
+- [OBS-011] Motorola, Scientific Atlanta
+- [OBS-012] Over 20 firms
+- [OBS-013] Profile purchasable; Contender analysis chosen on merit only

@@ -3,7 +3,7 @@ title: "Aberdeen eLearning Division"
 slug: "aberdeen-elearning"
 page_type: "technology"
 tags: ["type/technology", "category/platform", "era/2000s"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "aberdeen-elearning"
 category: "platform"
@@ -11,20 +11,15 @@ vendor: "Aberdeen Group"
 era: "2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 4.0
-prescience_mean: 3.2
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
 # Aberdeen eLearning Division
 
 > Fort Collins CO division offering web-based sales and channel partner education; mentioned as optional service
-
-
-## Summary
-
-
 
 
 ## Top observations

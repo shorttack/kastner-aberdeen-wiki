@@ -11,15 +11,17 @@ vendor: "Multiple"
 era: "1998-2005"
 lifecycle_at_study: "declining"
 lifecycle_current: "obsolete"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 4.83
-prescience_obs_count: 6
+prescience_mean: 4.86
+prescience_obs_count: 7
 ---
 
 # Application Service Provider (ASP) Model
 
 > Time-share computing model for CRM; direct predecessor to SaaS; term obsolete but model succeeded (Salesforce)
+>
+> [merged from asp-delivery-model] Precursor to SaaS/cloud delivery; term ASP replaced by SaaS around 2005
 
 
 ## Top observations
@@ -27,6 +29,7 @@ prescience_obs_count: 6
 - Time-share computing: CRM application rentals as cost-effective rapid deployment alternative `[ps=5]` — [[study-1999-crm-professional-services-rpt-96bf13]]
 - CRM application rentals offer cost-effective rapid deployment alternative to in-house implementation `[ps=5]` — [[study-1999-crm-professional-services-rpt-96bf13]]
 - Salesforce.com became dominant CRM vendor; SaaS/cloud delivery became industry standard `[ps=5]` — [[study-1999-crm-professional-services-rpt-96bf13]]
+- ASP delivery will gain significant traction especially in mid-market `[ps=5]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
 - Significant majority of ASPs will be seeking additional funding rounds; many will fail `[ps=5]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - Most first-generation ASPs did fail; model pivoted to SaaS by mid-2000s `[ps=5]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - HSP market at crossroads: slow adoption and strategy changes opening door for market reordering `[ps=4]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]

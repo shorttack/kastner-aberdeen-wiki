@@ -13,7 +13,7 @@ successor: "RedPrairie"
 years_active: "1993-2005"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 1.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "andrew-winer-myers"
 entity_type: "person"
 sector: "customer-executive"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "circa-2001"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

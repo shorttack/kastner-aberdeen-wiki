@@ -11,7 +11,7 @@ vendor: "industry"
 era: "2005-present"
 lifecycle_at_study: "new"
 lifecycle_current: "legacy-supplanted"
-occurrence_count: 0
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Peter S. Kastner stated that interest in Ajax and Enterprise Web 2.0 technology among medium and large enterprises has increased dramatically in the last 6 months. — [[study-aberdeen-group-nexaweb-to-host-econferen-d1efa6]]

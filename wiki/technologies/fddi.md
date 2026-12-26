@@ -11,9 +11,9 @@ vendor: "ANSI standard"
 era: "1987-present"
 lifecycle_at_study: "established"
 lifecycle_current: "obsolete"
-occurrence_count: 3
+occurrence_count: 7
 prescience_max: 4.0
-prescience_mean: 1.75
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

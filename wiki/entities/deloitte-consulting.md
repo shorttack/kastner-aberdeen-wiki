@@ -11,7 +11,7 @@ sector: "it-professional-services"
 status: "active"
 successor: "Deloitte Consulting"
 years_active: "1845-present"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

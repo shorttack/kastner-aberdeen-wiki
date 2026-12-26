@@ -11,15 +11,17 @@ vendor: "Hewlett-Packard"
 era: "early 1990s-2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # HP OpenMail
 
 > Messaging APIs for multi-standard e-mail integration; focused on e-mail market; transaction support planned within 2 years of study
+>
+> [merged from tech-openmail] HP email platform; provides communication capabilities to CSRs and administrators
 
 
 ## Top observations

@@ -13,7 +13,7 @@ lifecycle_at_study: "superseded"
 lifecycle_current: "Superseded by web services (SOAP/REST), SOA, and microservices architectures; OMG CORBA standard technically maintained but rarely used in new development."
 occurrence_count: 1
 prescience_max: 1.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

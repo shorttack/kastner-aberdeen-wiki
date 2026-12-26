@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "deon-babiuk"
 entity_type: "person"
 sector: "IT-analyst"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "1990s-present"
 occurrence_count: 1
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

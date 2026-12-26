@@ -13,7 +13,7 @@ successor: "Exodus -> C&W (assets acquired 2001)"
 years_active: "1994-2001"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

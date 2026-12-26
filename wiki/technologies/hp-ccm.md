@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- HP's CCM is the most important element; partner software integrated around HP's proprietary middleware layer `[ps=2]` — [[study-hp-smart-contact-b3c359]]
+- Aberdeen calls HP's ability to bring a complete solution, acting as umbrella integrator of partner software, the most important element; CCM is HP's own middleware within it `[ps=2]` — [[study-hp-smart-contact-b3c359]]

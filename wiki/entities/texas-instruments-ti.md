@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "active"
 successor: "TI IEF sold to Sterling Software (1997) -> CA Technologies"
 years_active: "1951-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

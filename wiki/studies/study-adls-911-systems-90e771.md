@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -34,7 +34,7 @@ _Published 2024, author **Aberdeen Group**, type **benchmark**._
 
 ## Top observations
 
-- 2014: Boston launched a $17 million dispatch modernization (using an Intergraph CAD platform) integrating real-time GPS, ShotSpotter gunfire detection, and seamless service for police, fire, and EMS. `[ps=0]`
-- ## **Detail “2014: Boston launched a $17 million dispatch modernization”** `[ps=0]`
-- In June 2014, Boston launched a $17 million overhaul of its 911 and public safety dispatch system, replacing two-decade-old technology to boost emergency response and officer safety. `[ps=0]`
-- **Budget:** Originally budgeted at $17.1 million with $11.7 million spent at launch time (records management enhancements were still pending).[156] `[ps=0]`
+- [OBS-001] 2014: Boston launched a $17 million dispatch modernization (using an Intergraph CAD platform) integrating real-time GPS, ShotSpotter gunfire detection, and seamless service for police, fire, and EMS. `[ps=0]`
+- [OBS-002] ## **Detail “2014: Boston launched a $17 million dispatch modernization”** `[ps=0]`
+- [OBS-003] In June 2014, Boston launched a $17 million overhaul of its 911 and public safety dispatch system, replacing two-decade-old technology to boost emergency response and officer safety. `[ps=0]`
+- [OBS-004] **Budget:** Originally budgeted at $17.1 million with $11.7 million spent at launch time (records management enhancements were still pending).[156] `[ps=0]`

@@ -11,9 +11,9 @@ vendor: "industry-standard"
 era: "1980s-1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 5
+occurrence_count: 9
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 4.0
 prescience_obs_count: 8
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 8
 
 ## Summary
 
+Client-server computing architecture emerged in the 1980s and 1990s, characterized by a taxonomy that included remote presentation, remote database, cooperative processing, and distributed database models ([[study-aberdeen-trends-90s-logan-1991-648c68|OBS-005]]). The proliferation of low-cost computing units during this period created a significant integration challenge, which early adopters viewed as a major business opportunity for laying foundational integration capabilities ([[study-aberdeen-megatrends-mfa-cs-mis-1993-05-98fc87|OBS-006]]).
 
+The development of applications within this architecture was accelerated by fourth-generation language (4GL) tools, which reduced the application development cycle from two to three years to less than one year ([[study-aberdeen-1996-sqa-suite-50-automated-testing|OBS-004]]). However, effective implementation required testing to be an integral part of the development cycle; without continuous testing, applications were predicted to become more costly, delayed, and prone to bugs ([[study-aberdeen-1996-sqa-suite-50-automated-testing|OBS-019]]).
+
+By the late 1990s, the client-server architecture was considered mature but faced threats from emerging internet-native architectures ([[study-1999-managing-customers-with-next-generation-software-a-a5adc4|OBS-019]]). This shift was driven by the necessity for tools to support Java and internet capabilities, as those lacking such support were forecast to become obsolete or lose enterprise relevance ([[study-1997-unify-vision-8fcfc3|OBS-011]]). Consequently, the architecture was viewed as approaching obsolescence as internet architectures gained prominence ([[study-1997-unify-vision-8fcfc3|OBS-003]]).
+
+The predicted decline of non-Java-ready toolsets materialized in the early 2000s, with products such as Sybase’s PowerBuilder and Gupta’s SQLWindows experiencing sharp declines after 2000 ([[study-1997-unify-vision-8fcfc3|OBS-012]]). These 4GL tools were subsequently displaced by J2EE frameworks, marking the transition away from traditional client-server development environments ([[study-1997-unify-vision-8fcfc3|OBS-012]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

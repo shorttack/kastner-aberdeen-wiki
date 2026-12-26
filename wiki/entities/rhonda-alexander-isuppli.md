@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "rhonda-alexander-isuppli"
 entity_type: "person"
 sector: "industry-analyst"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "2000s-2010s"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 0.75
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

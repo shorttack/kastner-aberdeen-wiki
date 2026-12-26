@@ -11,7 +11,7 @@ sector: "telecom-equipment"
 status: "dissolved"
 successor: "Alcatel-Lucent -> Nokia"
 years_active: "1898-2006"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Alcatel
 
 > ........................................................ 42 Alcatel Optronics..................................................
+>
+> [merged from ent-alcatel] Supported via Dialogic CT Connect; later acquired Genesys 2000; merged with Nokia 2016
 
 
 ## Top observations

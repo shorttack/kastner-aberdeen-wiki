@@ -13,13 +13,13 @@ successor: ""
 years_active: "2000s-present"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Erik Reid
 
-> Dir of Mobile Products Group Marketing. [REVIEW]
+> Dir of Mobile Products Group Marketing. (Deferred Review)
 
 
 ## Top observations

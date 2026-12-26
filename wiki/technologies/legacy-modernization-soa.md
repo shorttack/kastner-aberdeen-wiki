@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Q2 2006: Integrating the Data Center: New Architectures and Opportunities `[ps=0]` — [[study-soa-aon-webinar-31973c]]
+- Q2 2006: Integrating the Data Center: New Architectures and Opportunities `[ps=0]` — [[study-soa-aon-webinar-022206a-125e6b]]

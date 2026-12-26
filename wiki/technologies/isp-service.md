@@ -13,7 +13,7 @@ lifecycle_at_study: "growth-1999"
 lifecycle_current: "evolved-to-cloud"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

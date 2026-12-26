@@ -11,7 +11,7 @@ vendor: "Digital Equipment Corporation"
 era: "1983-1998"
 lifecycle_at_study: "production-shipping"
 lifecycle_current: "legacy-superseded-by-Memory-Channel-and-Ethernet"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

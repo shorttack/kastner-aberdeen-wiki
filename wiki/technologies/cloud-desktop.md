@@ -11,7 +11,7 @@ vendor: "Various"
 era: "2010-2011"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Cloud-based desktop/DaaS is active (evolved). Known answer applied.', 'source': 'known'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

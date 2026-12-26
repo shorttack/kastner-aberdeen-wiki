@@ -11,7 +11,7 @@ sector: "Storage Networking / HBA"
 status: "acquired"
 successor: "Cavium Inc. (acquired August 2016); Cavium then acquired by Marvell Technology (2018)"
 years_active: "1992-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

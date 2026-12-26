@@ -11,7 +11,7 @@ sector: "retail-technology"
 status: "active"
 successor: ""
 years_active: "1990s-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ sector: "Telecommunications"
 status: "acquired"
 successor: "MCI WorldCom -> WorldCom -> Verizon Business (2006)"
 years_active: "1963-2006"
-occurrence_count: 0
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

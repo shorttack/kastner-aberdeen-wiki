@@ -11,7 +11,7 @@ vendor: "Tandem's fault-tolerant RDBMS for its Himalaya line designed for high-a
 era: "evolved"
 lifecycle_at_study: "Continues as HPE NonStop SQL / NonStop Advanced Server; still used in financial OLTP"
 lifecycle_current: "1976"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

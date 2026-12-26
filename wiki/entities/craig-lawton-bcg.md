@@ -11,7 +11,7 @@ sector: "industry-analyst"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Craig Lawton
 
-> Boston Consulting Group VP quoted 2002 on IT-spending forecasts [REVIEW]
+> Boston Consulting Group VP quoted 2002 on IT-spending forecasts (Deferred Review)
 
 
 ## Top observations

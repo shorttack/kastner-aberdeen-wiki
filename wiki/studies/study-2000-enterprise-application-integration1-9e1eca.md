@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.8
+prescience_mean: 4.0
 prescience_obs_count: 10
 ---
 
@@ -38,15 +38,28 @@ prescience_obs_count: 10
 _Published 2000, author **Tom Dwyer**, type **market-study**._
 
 
+## Summary
+
+The 2000 Aberdeen Group report, titled "Enterprise Application Integration: Evolving to Meet e-Business Demands," examines the Enterprise Application Integration (EAI) market as it adapts to early 2000 e-Business demands [Abstract]. The study identifies EAI and e-Commerce as the two most critical initiatives for Global 2000 CIOs in the year 2000 [OBS-001]. It further analyzes the convergence of e-Business Integration (eBI) with traditional EAI, noting that this shift is reshaping best practices for the Extended Enterprise [OBS-003].
+
+The report highlights that e-Commerce represents the greatest challenge currently facing traditional EAI suppliers [OBS-002]. Consequently, it argues that EAI suppliers must evolve their strategies to incorporate e-Business capabilities [OBS-005]. The Third Edition of the study expands its scope significantly, profiling 50 EAI suppliers, an increase from the 19 profiles included in the prior edition [OBS-004].
+
+Regarding forecasts, the study predicts that the EAI market will consolidate as e-Business demands reshape the supplier landscape [OBS-006]. The material states that this consolidation occurred through specific acquisitions, such as Software AG acquiring webMethods for $546M in 2007 and Vista Equity taking TIBCO private in 2014, while IBM MQ remained dominant [OBS-008]. Additionally, the report notes that the eBI vision was fulfilled by cloud integration platforms like MuleSoft and Boomi, with MuleSoft subsequently acquired by Salesforce for $6.5B in 2018 [OBS-009].
+
+The study also reviews how 1998 predictions played out in 1999 [OBS-007]. The 203-page market study was priced at $2000 [OBS-010].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- EAI market will consolidate as e-Business demands reshape supplier landscape `[ps=5]`
-- EAI and e-Commerce are the two most important CIO initiatives in the Global 2000 for 2000 `[ps=4]`
-- Convergence between e-Business Integration (eBI) and traditional EAI is reshaping best practices for the Extended Enterprise `[ps=4]`
-- EAI suppliers must evolve strategies to incorporate e-Business capabilities `[ps=4]`
-- webMethods acquired by Software AG for $546M (2007); TIBCO taken private by Vista Equity (2014); IBM MQ remained dominant `[ps=4]`
-- Cloud integration platforms (MuleSoft founded 2006; Boomi founded 2000; Dell Boomi acquired 2010) fulfilled eBI vision; MuleSoft acquired by Salesforce for $6.5B in 2018 `[ps=4]`
-- e-Commerce is the greatest challenge currently facing traditional EAI suppliers `[ps=3]`
-- 50 EAI supplier profiles in Third Edition (up from 19 in prior edition) `[ps=0]`
-- Report reviews 1998 predictions for 1999 and how they played out `[ps=0]`
-- Report priced at $2000 for 203-page market study `[ps=0]`
+- [OBS-006] EAI market will consolidate as e-Business demands reshape supplier landscape `[ps=5]`
+- [OBS-001] EAI and e-Commerce are the two most important CIO initiatives in the Global 2000 for 2000 `[ps=4]`
+- [OBS-003] Convergence between e-Business Integration (eBI) and traditional EAI is reshaping best practices for the Extended Enterprise `[ps=4]`
+- [OBS-005] EAI suppliers must evolve strategies to incorporate e-Business capabilities `[ps=4]`
+- [OBS-008] webMethods acquired by Software AG for $546M (2007); TIBCO taken private by Vista Equity (2014); IBM MQ remained dominant `[ps=4]`
+- [OBS-009] Cloud integration platforms (MuleSoft founded 2006; Boomi founded 2000; Dell Boomi acquired 2010) fulfilled eBI vision; MuleSoft acquired by Salesforce for $6.5B in 2018 `[ps=4]`
+- [OBS-002] e-Commerce is the greatest challenge currently facing traditional EAI suppliers `[ps=3]`
+- [OBS-004] 50 EAI supplier profiles in Third Edition (up from 19 in prior edition) `[ps=0]`
+- [OBS-007] Report reviews 1998 predictions for 1999 and how they played out `[ps=0]`
+- [OBS-010] Report priced at $2000 for 203-page market study `[ps=0]`

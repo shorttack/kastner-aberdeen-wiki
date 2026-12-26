@@ -11,7 +11,7 @@ sector: "IT-research"
 status: "acquired"
 successor: "Gartner 2009 (~$64M)"
 years_active: "1986-2009"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

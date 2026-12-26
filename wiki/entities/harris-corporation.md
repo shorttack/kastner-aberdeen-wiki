@@ -11,7 +11,7 @@ sector: "computer-hardware"
 status: "merged"
 successor: "L3Harris Technologies (merger with L3 Technologies 2019)"
 years_active: "1895-2019"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

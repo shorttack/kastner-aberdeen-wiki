@@ -13,13 +13,13 @@ successor: "iPass Inc. (2006)"
 years_active: "1994-2000s"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 0.6
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
 # GoRemote Communications, Inc.
 
-> nally omitted <==**  ## Aberdeen _Group_   ## Profile   ## _GoRemote Communications, Inc._   **1421 McCarthy Blvd. Milpitas, CA 95035 (408) 955-1920
+> nally omitted <==** ## Aberdeen _Group_ ## Profile ## _GoRemote Communications, Inc._ **1421 McCarthy Blvd. Milpitas, CA 95035 (408) 955-1920
 
 
 ## Top observations

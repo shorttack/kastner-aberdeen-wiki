@@ -11,7 +11,7 @@ sector: "e-learning"
 status: "acquired"
 successor: "Convergys (2004)"
 years_active: "1996-2004"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

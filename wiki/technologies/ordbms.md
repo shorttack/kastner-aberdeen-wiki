@@ -11,9 +11,9 @@ vendor: "Oracle, IBM, Informix"
 era: "1994-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "dominant"
-occurrence_count: 5
+occurrence_count: 10
 prescience_max: 5.0
-prescience_mean: 2.33
+prescience_mean: 2.8
 prescience_obs_count: 6
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 6
 
 ## Summary
 
+Object-Relational DBMS (ORDBMS) emerged as a technology category with early predictions pointing to a 1996 delivery by a partnership between CA Ingres and Fujitsu ([[study-rdbms-for-ibm-powera~1-7a44be|OBS-043]]) ([[study-jungle-6-7af8b7|OBS-030]]). However, the first actual deliveries occurred in 1997, with Informix Universal Server and Oracle 8 leading the market, while Fujitsu only shipped some features ([[study-rdbms-for-ibm-powera~1-7a44be|OBS-044]]). This timeline marked the beginning of the era, which has persisted from 1994 to the present [Era].
 
+The technology was characterized by a strategic split among vendors regarding database architecture. IBM, Oracle, and Informix advocated for the ORDBMS approach, whereas Microsoft, CA, and Sybase supported maintaining separate relational and object databases ([[study-dbmspr~1-7c854e|OBS-019]]). By 1998, ORDBMS had achieved significant market penetration, accounting for more than 50% of new DBMS revenue, marking the first year that ORDBMS revenue exceeded that of pure RDBMS ([[study-dbmspr~1-7c854e|OBS-004]]).
+
+Adoption patterns varied by industry, with complex-data platforms like ORDBMS experiencing slow uptake in the insurance sector as of 1998 ([[study-199x-us-insurance-industry-overview-saga-6ce857|OBS-018]]). Despite this specific lag, the broader market context suggested a shift away from traditional relational models. Phil White noted in 1996 that while the relational database market was valued at $8-10 billion, only 15-20% of organizational data consisted of numbers and characters, with 70-80% comprising text, video, spatial, and time-series data ([[study-informix-universal-server-launch-object-relational-fb2cd4|OBS-004]]).
+
+Forecasting the technology's trajectory, Michael Stonebraker predicted in 1996 that object-relational systems would replace relational databases as the mainstream technology within the next few years ([[study-informix-universal-server-launch-object-relational-fb2cd4|OBS-005]]). This forecast was reiterated in 2001, stating that object-relational DBMS would replace pure relational systems as the mainstream within the next few years, referencing Stonebraker's earlier assertion ([[study-informix-universal-server-launch-object-relational-fb2cd4|OBS-006]]). The material also notes a deferred status regarding this replacement narrative in 2001 ([[study-informix-universal-server-launch-object-relational-fb2cd4|OBS-007]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

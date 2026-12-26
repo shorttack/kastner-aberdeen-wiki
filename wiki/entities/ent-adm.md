@@ -13,7 +13,7 @@ successor: "Scrum.org holds ADM trademark portfolio"
 years_active: "1993-2005"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 4.0
 prescience_obs_count: 8
 ---
 

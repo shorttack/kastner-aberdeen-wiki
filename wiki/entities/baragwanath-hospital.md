@@ -10,8 +10,8 @@ entity_type: "institution"
 sector: "Healthcare"
 status: "renamed"
 successor: "Chris Hani Baragwanath Academic Hospital (renamed 1997; official full name added 'Academic' designation)"
-years_active: "unknown [REVIEW]"
-occurrence_count: 0
+years_active: "Deferred Review"
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

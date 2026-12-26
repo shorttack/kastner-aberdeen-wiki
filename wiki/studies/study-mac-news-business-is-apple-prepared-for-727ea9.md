@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
@@ -32,9 +32,20 @@ prescience_obs_count: 4
 _Published 2004, author **Blane Warrene (reporter, MacNewsWorld); Peter Kastner, Chad Mader (quoted sources)**, type **press-article**._
 
 
+## Summary
+
+The study examined Apple's leadership continuity following Steve Jobs's disclosure of pancreatic cancer and his subsequent 30-day medical leave in August 2004 [OBS-001]. The analysis focused on the immediate governance implications of this absence, noting that the head of sales was running the company during the critical back-to-school season [OBS-002].
+
+A key finding was that Peter Kastner, an executive vice president at the Aberdeen Group, downplayed the near-term governance risk associated with Jobs's limited-duration leave [OBS-001]. Despite this reassurance regarding the short-term impact, the article broadly raised concerns about Apple's lack of a publicly disclosed succession plan, identifying this as a significant governance gap [OBS-003].
+
+The material states that Tim Cook became CEO on August 24, 2011, and that Jobs died on October 5, 2011 [OBS-004]. This transition was widely regarded as orderly [OBS-004].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- No major management issues anticipated during limited-duration leave `[ps=5]`
-- Tim Cook became CEO on Aug 24, 2011; Jobs died Oct 5, 2011. Transition widely regarded as orderly `[ps=5]`
-- Head of sales running company during back-to-school season `[ps=2]`
-- Article thesis: Apple has not publicly discussed succession; governance gap `[ps=2]`
+- [OBS-001] No major management issues anticipated during limited-duration leave `[ps=5]`
+- [OBS-004] Tim Cook became CEO on Aug 24, 2011; Jobs died Oct 5, 2011. Transition widely regarded as orderly `[ps=5]`
+- [OBS-002] Head of sales running company during back-to-school season `[ps=2]`
+- [OBS-003] Article thesis: Apple has not publicly discussed succession; governance gap `[ps=2]`

@@ -11,7 +11,7 @@ vendor: "Stratus"
 era: "1987-late-1980s"
 lifecycle_at_study: "newly-launched-1987"
 lifecycle_current: "obsolete"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,20 +11,32 @@ vendor: "Microsoft"
 era: "2002-2008"
 lifecycle_at_study: "emerging"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 5
+occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 3.11
+prescience_mean: 4.67
 prescience_obs_count: 9
 ---
 
 # Windows XP Media Center Edition
 
 > Consumer-focused Windows XP variant optimized for living-room PCs with TV tuners and media playback; folded into Windows Vista/7 Home Premium
+>
+> [merged from windows-media-center] HP/Sony MCE rollout tracked in DCT weekly.
 
 
 ## Summary
 
+Windows XP Media Center Edition was an operating system variant from Microsoft, first revealed by Bill Gates at the Consumer Electronics Show in January 2002 under the codename 'Freestyle' ([[study-dct-microsoft-media-center-rollout-2002-08|OBS-002]]). The product was announced in 2002 with a distribution strategy that limited sales to selected original equipment manufacturers (OEMs) ([[study-dct-microsoft-media-center-rollout-2002-08|OBS-001]]). Market entry was timed for the Christmas season of 2002 ([[study-dct-microsoft-media-center-rollout-2002-08|OBS-008]]).
 
+Adoption involved several major hardware vendors, including HP, Dell, Gateway, Sony, and Toshiba, which shipped Media Center Edition SKUs between 2003 and 2005 ([[study-dct-microsoft-media-center-rollout-2002-08|OBS-013]]). Specific hardware implementations included the Profile 4 XL, identified as a suitable platform for the OS ([[study-dct-kastner-wish-list-2002-12|OBS-011]]), and the Gateway 901 Family Room Media Center, a high-end unit priced between $1,000 and $2,000 that featured HDTV and audio connectors ([[study-small-is-huge-in-pcs-these-days-blog-arc-655851|OBS-004]]). HP also released a second-generation media-oriented desktop running the edition in March 2003 ([[study-dct-weekly-2003-03-23|OBS-022]]).
+
+Marketing efforts during the launch period included trade-in incentives, encouraging customers to exchange existing Windows-based desktops with 300MHz or faster processors for savings on new machines in late 2002 ([[study-dct-weekly-2002-10-27|OBS-018]]). The standalone version of the software reached its final iteration with the 2005 Edition ([[study-dct-microsoft-media-center-rollout-2002-08|OBS-013]]).
+
+Following the 2005 release, Microsoft integrated Media Center functionality into mainstream operating systems, folding it into Windows Vista Home Premium and Ultimate in 2007, and subsequently into Windows 7 in 2009 ([[study-dct-microsoft-media-center-rollout-2002-08|OBS-013]]). The dedicated "Windows Media Center" application was eventually removed from the platform, with Microsoft discontinuing the feature in Windows 10 ([[study-dct-microsoft-media-center-rollout-2002-08|OBS-013]]).
+
+The broader market context for this technology shifted over time, with the "living room battle" ultimately being won by dedicated streaming devices such as Roku, Apple TV, Chromecast, and Fire TV, as well as smart TVs with built-in apps ([[study-small-is-huge-in-pcs-these-days-blog-arc-655851|OBS-009]]). This shift superseded the Windows Media Center PC paradigm that had been established in the early 2000s ([[study-small-is-huge-in-pcs-these-days-blog-arc-655851|OBS-009]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

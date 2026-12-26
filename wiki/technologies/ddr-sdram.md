@@ -11,9 +11,9 @@ vendor: "Industry"
 era: "2000-2007"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "legacy-supplanted"
-occurrence_count: 27
+occurrence_count: 36
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 2
 
 ## Summary
 
+DDR SDRAM is a memory technology that offers approximately twice the bandwidth of ordinary SDRAM, with specific speeds such as DDR266, DDR333, and DDR400 providing peak bandwidths of 2.1 GB/s, 2.6 GB/s, and 3.2 GB/s per channel, respectively ([[study-planningforemergingindustry-6-40decb|OBS-012]]). These modules were often utilized in dual-channel configurations to achieve peak bandwidths of up to 6.4 GB/s ([[study-planningforemergingindustry-6-40decb|OBS-012]]). The technology was positioned as faster than plain SDRAM ([[study-dct-why-aberdeen-follows-pc-deals-2002|OBS-005]]).
 
+The material indicates that DDR SDRAM began to gain significant market traction in 2002, as RDRAM machines were priced hundreds of dollars higher than their DDR equivalents, signaling that consumers would soon need to learn about the idiosyncrasies of different DDR speeds ([[study-dct-weekly-2002-08-24-pc-deals-analysis|OBS-022]]) ([[study-dct-weekly-2002-08-24-pc-deals-script|OBS-018]]). By late 2002, DDR memory had replaced SDRAM in systems like the Dell 2300, which was described as now-obsolescent ([[study-dct-weekly-2002-12-01|OBS-012]]). Aberdeen Group’s corporate PC specifications from November and December 2002 recommended 256 MB of DDR memory for mainstream desktops ([[study-dct-business-2002-11-pc-deals|OBS-015]]) ([[study-dct-business-2002-12-pc-deals|OBS-015]]).
+
+Adoption was driven by major vendors including Dell, HP, Compaq, and eMachines, who integrated DDR memory into their desktop offerings throughout 2002 and 2003 ([[study-dct-weekly-2002-11-17|OBS-019]]) ([[study-dct-weekly-2002-12-15|OBS-014]]) ([[study-dct-weekly-2002-12-22|OBS-020]]) ([[study-dct-weekly-2003-01-12|OBS-023]]) ([[study-dct-weekly-2003-03-02|OBS-019]]) ([[study-dct-weekly-2003-03-09|OBS-025]]) ([[study-dct-weekly-2003-03-16|OBS-025]]) ([[study-dct-weekly-2003-03-23|OBS-021]]) ([[study-dct-weekly-2003-04-20|OBS-023]]) ([[study-dct-weekly-2003-05-11|OBS-023]]) ([[study-dct-weekly-2003-05-18|OBS-021]]) ([[study-dct-weekly-2003-07-06|OBS-022]]) ([[study-dct-weekly-2003-08-03|OBS-025]]) ([[study-dct-weekly-2003-08-10|OBS-025]]) ([[study-dct-weekly-2003-08-17|OBS-024]]) ([[study-dct-weekly-2003-08-24|OBS-023]]). For instance, Compaq’s 6310US was noted for using DDR grade memory compared to SDRAM in other PCs ([[study-dct-weekly-2002-11-17|OBS-019]]). Dell frequently promoted DDR memory upgrades in its Dimension 2350 and 4550 series, often bundling 256 MB or 512 MB of DDR with processors like the Pentium 4 ([[study-dct-weekly-2003-03-02|OBS-019]]) ([[study-dct-weekly-2003-03-16|OBS-025]]) ([[study-dct-weekly-2003-04-20|OBS-023]]) ([[study-dct-weekly-2003-05-11|OBS-023]]) ([[study-dct-weekly-2003-05-18|OBS-021]]) ([[study-dct-weekly-2003-08-10|OBS-025]]). HP and Compaq also featured DDR memory in their Pavilion and Creation Station desktops sold through retailers like Best Buy ([[study-dct-weekly-2003-03-09|OBS-025]]) ([[study-dct-weekly-2003-03-23|OBS-021]]) ([[study-dct-weekly-2003-08-03|OBS-025]]) ([[study-dct-weekly-2003-08-17|OBS-024]]) ([[study-dct-weekly-2003-08-24|OBS-023]]).
+
+The technology was supported by chipsets that enabled dual data paths to DDR memory ([[study-dct-weekly-2003-04-13|OBS-022]]). Throughout 2002 and 2003, DDR memory became a standard component in recommended enterprise and consumer desktop configurations, with capacities ranging from 256 MB to 512 MB being common in systems priced between $800 and $1,700 ([[study-dct-business-2002-11-pc-deals|OBS-015]]) ([[study-dct-business-2002-12-pc-deals|OBS-015]]) ([[study-dct-weekly-2002-10-06|OBS-024]]) ([[study-dct-weekly-2002-11-17|OBS-019]]) ([[study-dct-weekly-2002-12-15|OBS-014]]) ([[study-dct-weekly-2002-12-22|OBS-020]]) ([[study-dct-weekly-2003-01-12|OBS-023]]) ([[study-dct-weekly-2003-03-02|OBS-019]]) ([[study-dct-weekly-2003-03-09|OBS-025]]) ([[study-dct-weekly-2003-03-16|OBS-025]]) ([[study-dct-weekly-2003-03-23|OBS-021]]) ([[study-dct-weekly-2003-04-20|OBS-023]]) ([[study-dct-weekly-2003-05-11|OBS-023]]) ([[study-dct-weekly-2003-05-18|OBS-021]]) ([[study-dct-weekly-2003-07-06|OBS-022]]) ([[study-dct-weekly-2003-08-03|OBS-025]]) ([[study-dct-weekly-2003-08-10|OBS-025]]) ([[study-dct-weekly-2003-08-17|OBS-024]]) ([[study-dct-weekly-2003-08-24|OBS-023]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

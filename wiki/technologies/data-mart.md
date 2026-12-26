@@ -11,22 +11,29 @@ vendor: "multiple"
 era: "1990s-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "mainstream"
-occurrence_count: 2
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 3.92
-prescience_obs_count: 13
+prescience_mean: 4.27
+prescience_obs_count: 16
 ---
 
 # Data Mart
 
 > Subject-specific analytical environment; $50K-$400K; 2 weeks to 6 months implementation; NT driving down costs and becoming platform-of-choice
+>
+> [merged from TECH-MC-005] Subject-area subset of data warehouse
+>
+> [merged from TECH-PS-007] Departmental data marts proliferating in 1997; became standard BI delivery pattern; modern equivalent is data lakehouse subject areas
 
 
 ## Top observations
 
+- Developers ought to leverage content and labor used to create one data mart in others `[ps=5]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
 - Aberdeen field experience: enterprises that build uncontrolled standalone data marts end up with contradictory business rules and enterprise-crippling data requests `[ps=5]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
 - Standalone data marts: frequently commandeered by business units; adequately answer short-term objectives but prove shortsighted; risk of contradictory business rules `[ps=5]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
 - Aberdeen identifies distinct data mart themes: sales/marketing, financial, manufacturing, supply chain — each requiring subject-specific modeling with common enterprise metrics `[ps=5]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
+- Data mart proliferation could choke enterprises relying on non-scalable warehousing techniques `[ps=4]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
+- Routine large-scale decision support access requires RDBMS foundation with scalability `[ps=4]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
 - Begin with one data mart addressing a single subject area that links into an RDBMS-driven enterprise whole `[ps=4]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
 - Use iterative method of building a road map for the enterprise to follow; each data mart funds the next `[ps=4]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
 - Involve end users throughout design; data marts must reflect business drivers embedded in end-user behavior `[ps=4]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]

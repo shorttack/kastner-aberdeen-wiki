@@ -13,7 +13,7 @@ successor: "Merged into X/Open (1995)"
 years_active: "1989-1995"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

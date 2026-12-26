@@ -16,11 +16,11 @@ source_file: "NCR-Top-End-1992-brochure-4.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 3.0
-prescience_mean: 0.5
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -40,9 +40,9 @@ _Published 1992, author **NCR Corporation (vendor product brochure)**, type **ve
 
 ## Top observations
 
-- CICS interoperability for migrating mainframe TP workloads `[ps=3]`
-- Full ACID transaction properties supported `[ps=0]`
-- X/Open DTP / XA compliant `[ps=0]`
-- POSIX compliance claimed `[ps=0]`
-- OSI communications-stack compliant `[ps=0]`
-- OSF DCE compliance claimed `[ps=0]`
+- [OBS-006] CICS interoperability for migrating mainframe TP workloads `[ps=3]`
+- [OBS-001] Full ACID transaction properties supported `[ps=0]`
+- [OBS-002] X/Open DTP / XA compliant `[ps=0]`
+- [OBS-003] POSIX compliance claimed `[ps=0]`
+- [OBS-004] OSI communications-stack compliant `[ps=0]`
+- [OBS-005] OSF DCE compliance claimed `[ps=0]`

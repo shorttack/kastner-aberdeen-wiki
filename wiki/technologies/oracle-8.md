@@ -11,9 +11,9 @@ vendor: "Oracle"
 era: "1996-planned"
 lifecycle_at_study: "pre-release"
 lifecycle_current: "legacy"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 3.25
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

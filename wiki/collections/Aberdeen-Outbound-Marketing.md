@@ -3,14 +3,14 @@ title: "Aberdeen Outbound Marketing"
 slug: "collection-Aberdeen-Outbound-Marketing"
 page_type: collection
 tier: 1
-study_count: 3
+study_count: 2
 ---
 
 
 # Aberdeen Outbound Marketing
 
 
-**3** studies, ~16 entity refs, ~12 tech refs, ~40 observations.
+**2** studies, ~4 entity refs, ~0 tech refs, ~26 observations.
 
 
 ```dataview

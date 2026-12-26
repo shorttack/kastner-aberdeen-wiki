@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 1.75
+prescience_mean: 2.8
 prescience_obs_count: 8
 ---
 
@@ -38,13 +38,26 @@ prescience_obs_count: 8
 _Published 2001, author **Vincent Ryan (Telephony staff)**, type **trade-press-feature**._
 
 
+## Summary
+
+The study examined whether the surge in demand for conferencing, hosting, and wireless services following the September 11 attacks would provide lasting relief to the battered telecommunications market [Abstract]. It explored the potential for shifting business communication habits and the immediate infrastructure responses to the crisis, such as the setup of backup carrier services [Abstract].
+
+Key findings highlighted the economic incentive for adopting videoconferencing, with PSK noting that full-motion video cost approximately $30 an hour, a fraction of the price of a coast-to-coast flight [OBS-002]. Despite this cost advantage, Christine Hartman cautioned that changing established business communication habits would not be easy [OBS-004]. The report also noted that AT&T and WorldCom frame relay network outages were a significant topic of discussion during this period [OBS-008].
+
+The material presents a forecast that vendors selling videoconferencing equipment could see their sales expand by as much as 35 percent in the fourth quarter of 2001 [OBS-003]. In contrast, Edward Jackson of Piper Jaffray predicted that the overall impact on the telecom sector would be negligible, citing that companies were already trading at 1-1.5x tangible book value [OBS-007].
+
+Regarding industry consolidation, the Department of Justice decided not to block the merger between Polycom and PictureTel, an event cited as an indicator for the videoconferencing sector [OBS-005]. Additionally, NEON Communications provided an example of geographic redundancy by setting up an OC-12 fiber connection at 60 Hudson Street to restore dial-tone service to New York City Hall [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- It costs about $30 an hour for full-motion video. That's dirt cheap compared with a coast-to-coast flight. `[ps=4]`
-- Changing the communications habits of businesses won't be easy `[ps=4]`
-- Our [telecom] world has been so depressed and beat up that the impact from these [terrorism] events is going to be negligible `[ps=3]`
-- chief research officer for Aberdeen Group `[ps=2]`
-- AT&T and WorldCom frame relay network outages were a hot topic `[ps=1]`
-- Vendors selling videoconferencing equipment could see their sales expand by as much as 35 percent in the fourth quarter of 2001 `[ps=0]`
-- Department of Justice decides not to block Polycom/PictureTel merger `[ps=0]`
-- OC-12 set up at 60 Hudson St. to bring dial-tone service to New York's City Hall (NEON Communications, pro bono) `[ps=0]`
+- [OBS-002] It costs about $30 an hour for full-motion video. That's dirt cheap compared with a coast-to-coast flight. `[ps=4]`
+- [OBS-004] Changing the communications habits of businesses won't be easy `[ps=4]`
+- [OBS-007] Our [telecom] world has been so depressed and beat up that the impact from these [terrorism] events is going to be negligible `[ps=3]`
+- [OBS-001] chief research officer for Aberdeen Group `[ps=2]`
+- [OBS-008] AT&T and WorldCom frame relay network outages were a hot topic `[ps=1]`
+- [OBS-003] Vendors selling videoconferencing equipment could see their sales expand by as much as 35 percent in the fourth quarter of 2001 `[ps=0]`
+- [OBS-005] Department of Justice decides not to block Polycom/PictureTel merger `[ps=0]`
+- [OBS-006] OC-12 set up at 60 Hudson St. to bring dial-tone service to New York's City Hall (NEON Communications, pro bono) `[ps=0]`

@@ -13,13 +13,15 @@ lifecycle_at_study: "active"
 lifecycle_current: "legacy"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Dell PowerVault Tape Products
 
 > PowerVault 122 tape autoloader; 132T and 136T libraries; 160T enterprise library. DLT and LTO derivatives.
+>
+> [merged from powervault-tape] Tape autoloaders and libraries: 122T, 132T, 136T, 160T.
 
 
 ## Top observations

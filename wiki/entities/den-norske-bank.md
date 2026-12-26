@@ -13,7 +13,7 @@ successor: "DNB ASA (2003 merger)"
 years_active: "1990-2003"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

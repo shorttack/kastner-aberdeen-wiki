@@ -11,7 +11,7 @@ sector: ""
 status: "unknown"
 successor: "BBN Technologies -> Raytheon BBN Technologies (acquired 2009)"
 years_active: ""
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # BBN Advanced Computers, Inc.
 
-> Referenced indirectly through overlapping content from BBN report [REVIEW]
+> Referenced indirectly through overlapping content from BBN report (Deferred Review)
 
 
 ## Top observations

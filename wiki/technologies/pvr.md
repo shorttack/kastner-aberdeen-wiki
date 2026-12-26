@@ -11,9 +11,9 @@ vendor: "TiVo/Motorola/Scientific Atlanta"
 era: "2000-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 3.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

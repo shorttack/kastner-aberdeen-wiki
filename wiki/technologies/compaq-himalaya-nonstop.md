@@ -13,7 +13,7 @@ lifecycle_at_study: "production"
 lifecycle_current: "mature"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.14
+prescience_mean: 3.2
 prescience_obs_count: 7
 ---
 

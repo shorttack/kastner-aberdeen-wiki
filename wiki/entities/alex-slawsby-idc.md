@@ -13,13 +13,13 @@ successor: ""
 years_active: ""
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Alex Slawsby
 
-> IDC analyst 2003; later MIT CSAIL, McKinsey [REVIEW]
+> IDC analyst 2003; later MIT CSAIL, McKinsey (Deferred Review)
 
 
 ## Top observations

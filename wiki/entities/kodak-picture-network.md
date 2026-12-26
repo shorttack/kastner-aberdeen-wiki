@@ -11,7 +11,7 @@ sector: "imaging"
 status: "acquired"
 successor: "Kodak filed bankruptcy 2012; emerged 2013 as smaller company"
 years_active: "1892-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

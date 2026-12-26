@@ -11,7 +11,7 @@ sector: "CRM-software"
 status: "acquired"
 successor: "CDC Software (via Chinadotcom)"
 years_active: "1994-2004"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

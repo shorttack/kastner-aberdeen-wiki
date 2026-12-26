@@ -9,11 +9,11 @@ entity_id: "stacey-quandt-aberdeen"
 entity_type: "person"
 sector: "industry-analyst"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2000s-present"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

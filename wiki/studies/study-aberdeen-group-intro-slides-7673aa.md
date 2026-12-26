@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 3.0
-prescience_mean: 0.43
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
@@ -40,10 +40,10 @@ _Published 2000, author **Peter S. Kastner / Aberdeen Group**, type **employer-r
 
 ## Top observations
 
-- 1:1 relationship between clients and experienced consultant-level analysts; focus on business-user opportunities from technology-market change `[ps=3]`
-- 1988 `[ps=0]`
-- Services to technology suppliers establishing leadership in emerging technology markets `[ps=0]`
-- Boston, Palo Alto, Ft. Collins, Amsterdam `[ps=0]`
-- RAMP and Advisory Access Service mentioned as core engagement types `[ps=0]`
-- Technology supplier product and market expertise; versed in product lifecycle, distribution channels, competitive landscapes `[ps=0]`
-- Business technology suppliers seeking leadership in emerging markets `[ps=0]`
+- [OBS-004] 1:1 relationship between clients and experienced consultant-level analysts; focus on business-user opportunities from technology-market change `[ps=3]`
+- [OBS-001] 1988 `[ps=0]`
+- [OBS-002] Services to technology suppliers establishing leadership in emerging technology markets `[ps=0]`
+- [OBS-003] Boston, Palo Alto, Ft. Collins, Amsterdam `[ps=0]`
+- [OBS-005] RAMP and Advisory Access Service mentioned as core engagement types `[ps=0]`
+- [OBS-006] Technology supplier product and market expertise; versed in product lifecycle, distribution channels, competitive landscapes `[ps=0]`
+- [OBS-007] Business technology suppliers seeking leadership in emerging markets `[ps=0]`

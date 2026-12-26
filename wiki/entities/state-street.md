@@ -11,9 +11,9 @@ sector: "Banking / Financial Services"
 status: "active"
 successor: "[none]"
 years_active: "1792-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 0.43
+prescience_mean: null
 prescience_obs_count: 35
 ---
 

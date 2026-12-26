@@ -8,18 +8,18 @@ source_csv: "_master_entities.csv"
 entity_id: "ent-ibm-db2"
 entity_type: "product"
 sector: "database-software"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1983-present"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # IBM DB2
 
-> ped COBOL programs for others.  Databases typically include IBM DB2, with some use of Microsoft SQL Server (for ported applicat
+> ped COBOL programs for others. Databases typically include IBM DB2, with some use of Microsoft SQL Server (for ported applicat
 
 
 ## Top observations

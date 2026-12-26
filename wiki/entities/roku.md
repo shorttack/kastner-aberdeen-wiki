@@ -9,17 +9,17 @@ entity_id: "roku"
 entity_type: "company"
 sector: "Consumer Electronics / Streaming"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "2002-present"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.8
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
 # Roku
 
-> ime for Christmas**   Keywords: Consumer Electronics, Sony, Roku, NEC, fuel cell, laptop, ZVUE, Panasonic, Thompson, SD Memo
+> ime for Christmas** Keywords: Consumer Electronics, Sony, Roku, NEC, fuel cell, laptop, ZVUE, Panasonic, Thompson, SD Memo
 
 
 ## Top observations

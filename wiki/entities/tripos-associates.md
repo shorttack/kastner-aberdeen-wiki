@@ -8,7 +8,7 @@ source_csv: "_master_entities.csv"
 entity_id: "tripos-associates"
 entity_type: "company"
 sector: "molecular-modeling-software"
-status: "[DEFERRED]"
+status: "Deferred Review"
 successor: "Tripos -> Certara"
 years_active: "1979-2000s"
 occurrence_count: 1

@@ -11,9 +11,9 @@ vendor: "multi-vendor"
 era: "1988-2000s"
 lifecycle_at_study: "emerging architecture"
 lifecycle_current: "absorbed into distributed computing"
-occurrence_count: 3
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

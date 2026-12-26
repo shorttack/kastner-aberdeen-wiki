@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "entrustsnapshot-f78f15"
 author: "Aberdeen Group"
-date: "2001-01-01"
-pub_year: 2001
+date: "2003"
+pub_year: 2003
 type: "vendor-snapshot"
 subject_domain: "technology-market-analysis"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > Vendor snapshot profiling Entrust, Incorporated, a security and identity management software provider with over 700 employees and $117.9 million in fiscal 2001 revenue. Covers markets, products (Entrust Authority, Entelligence, GetAccess, TruePass, etc.), partnerships, and executives led by CEO Bill Conner.
 
 
-_Published 2001, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2003, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations
 
-- This study analyzes Entrust, Incorporated using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Entrust, Incorporated using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

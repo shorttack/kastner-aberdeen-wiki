@@ -16,11 +16,11 @@ source_file: "HPtpc92.docx"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "not-applicable"
 prescience_5y_enum: "not-applicable"
-prescience_max: 0.0
-prescience_mean: 0.0
+prescience_max: -1.0
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
@@ -40,10 +40,10 @@ _Published 1992, author **Peter S. Kastner / Aberdeen Group**, type **market-stu
 
 ## Top observations
 
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
+- [OBS-001]  `[ps=-1]`
+- [OBS-002]  `[ps=-1]`
+- [OBS-003]  `[ps=-1]`
+- [OBS-004]  `[ps=-1]`
+- [OBS-005]  `[ps=-1]`
+- [OBS-006]  `[ps=-1]`
+- [OBS-007]  `[ps=-1]`

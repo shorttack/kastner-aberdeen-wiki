@@ -11,7 +11,7 @@ sector: "digital-payments"
 status: "acquired"
 successor: "YOUcentric (2001)"
 years_active: "1999-2001"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # RocketCash Corporation
 
-> tional/Mondex International Media DNA Microsoft Qpass, Inc. RocketCash Corporation Trivnet Visa International Wave Systems WorldPay   ## **App
+> tional/Mondex International Media DNA Microsoft Qpass, Inc. RocketCash Corporation Trivnet Visa International Wave Systems WorldPay ## **App
 
 
 ## Top observations

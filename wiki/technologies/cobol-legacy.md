@@ -11,7 +11,7 @@ vendor: "Various"
 era: "1959-present"
 lifecycle_at_study: "declining"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'COBOL legacy application maintenance is a large market. Organizations actively maintain existing COBOL codebases but rarely build new systems in COBOL. IBM Enterprise COBOL for z/OS actively supported.', 'source': 'https://zmainframes.com/zlog/cobol-in-2024-is-it-still-relevant-or-a-dying-language/'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

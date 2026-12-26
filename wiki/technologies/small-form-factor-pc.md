@@ -3,7 +3,7 @@ title: "Small Form Factor PC (Media Center / Living Room)"
 slug: "small-form-factor-pc"
 page_type: "technology"
 tags: ["type/technology", "category/form-factor", "era/2001-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "small-form-factor-pc"
 category: "form-factor"
@@ -13,18 +13,13 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supplanted"
 occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 2.64
+prescience_mean: 3.7
 prescience_obs_count: 14
 ---
 
 # Small Form Factor PC (Media Center / Living Room)
 
 > Shuttle XPC and similar compact desktops; later displaced by Mac mini, Intel NUC, laptops, and eventually smartphones/tablets
-
-
-## Summary
-
-
 
 
 ## Top observations

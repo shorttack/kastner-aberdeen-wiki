@@ -13,7 +13,7 @@ lifecycle_at_study: "N/A (post-study)"
 lifecycle_current: "Active and growing (Windows 365 Cloud PC; Amazon WorkSpaces; Citrix)"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

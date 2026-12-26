@@ -11,15 +11,17 @@ vendor: "Microsoft"
 era: "1993-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "current"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Microsoft VBA (Visual Basic for Applications)
 
 > Y2K contingency approach: build around VBA + Office 97 + Access + Outlook
+>
+> [merged from microsoft-vba] Cited as workgroup-contingency scripting layer
 
 
 ## Top observations

@@ -24,4 +24,3 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- SAS/SATA backplane enabling plug/play/population of any mix of SAS & SATA drives — [[study-contract-aberdeen-engaglementltr-rev1-02-d5e80a]]

@@ -34,6 +34,6 @@ _Published 2008, author **channelintel (Intel Corporation)**, type **video-promo
 
 ## Top observations
 
-- Industry analysts discuss benefits of Intel Anti-Theft Technology and why this technology is an important milestone that will help with notebook PC theft deterrence in the future
-- Peter Kastner appears in YouTube video tag list among recognized analysts on Intel AT-d / Centrino 2 vPro
-- Anti-Theft Technology positioned as a key Centrino 2 vPro enterprise differentiator in 2008
+- [OBS-001] Industry analysts discuss benefits of Intel Anti-Theft Technology and why this technology is an important milestone that will help with notebook PC theft deterrence in the future
+- [OBS-002] Peter Kastner appears in YouTube video tag list among recognized analysts on Intel AT-d / Centrino 2 vPro
+- [OBS-003] Anti-Theft Technology positioned as a key Centrino 2 vPro enterprise differentiator in 2008

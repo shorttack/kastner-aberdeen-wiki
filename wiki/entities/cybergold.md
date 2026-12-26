@@ -9,11 +9,11 @@ entity_id: "cybergold"
 entity_type: "company"
 sector: "digital-payments"
 status: "dissolved"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1996-2001"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

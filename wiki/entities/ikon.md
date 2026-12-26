@@ -11,7 +11,7 @@ sector: "IT-services"
 status: "acquired"
 successor: "Ricoh (2008)"
 years_active: "1967-2008"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # IKON Office Solutions
 
-> bile Field Service Update   leading companies such as, ADT, IKON Office Solutions, Maytag, Samsung, and Ferrellgas are leveraging Agentek's t
+> bile Field Service Update leading companies such as, ADT, IKON Office Solutions, Maytag, Samsung, and Ferrellgas are leveraging Agentek's t
 
 
 ## Top observations

@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "dissolved"
 successor: "OnDisplay (Jan 2000, $181M stock swap); subsequently Vignette (2000), Open Text (2009)"
 years_active: "1995-2000"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

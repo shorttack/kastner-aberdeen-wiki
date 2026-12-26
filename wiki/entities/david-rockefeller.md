@@ -9,11 +9,11 @@ entity_id: "david-rockefeller"
 entity_type: "person"
 sector: "banking-executive"
 status: "deceased"
-successor: "[DEFERRED]"
-years_active: "[DEFERRED]"
+successor: "Deferred Review"
+years_active: "Deferred Review"
 occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

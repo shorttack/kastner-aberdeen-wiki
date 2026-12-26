@@ -11,15 +11,17 @@ vendor: "Microsoft"
 era: "1993-discontinued"
 lifecycle_at_study: "pre-announced"
 lifecycle_current: "discontinued"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.0
-prescience_obs_count: 7
+prescience_mean: 3.83
+prescience_obs_count: 8
 ---
 
 # Microsoft Cairo
 
 > Object-based successor to Windows NT; if 1994 delivery could make NT merely interim
+>
+> [merged from cairo] Object-oriented successor to NT; never shipped as described; absorbed into Windows 2000
 
 
 ## Top observations
@@ -29,5 +31,6 @@ prescience_obs_count: 7
 - Microsoft Windows 95 is runaway choice as desktop OS; general availability timing later than required `[ps=4]` — [[study-itthar-1-4-32f824]]
 - Everybody proclaims Windows 95 the market winner; huge ISV support; works with NT or NetWare; full compatibility with 16-bit apps `[ps=4]` — [[study-itthar-1-4-32f824]]
 - Transition path: Windows -> Windows for Workgroups -> NT -> Chicago -> Cairo future OO OS `[ps=3]` — [[study-nti-12-client-server-goals-1993-15a519]]
+- Migration from NT Server to Cairo will not be transparent upgrade; will require new hardware and applications `[ps=2]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - Anytime in 1994 to compete against Taligent `[ps=0]` — [[study-nti-3-pc-and-ws-1993-17d49b]]
 - [UNVERIFIED] `[ps=0]` — [[study-nti-3-pc-and-ws-1993-17d49b]]

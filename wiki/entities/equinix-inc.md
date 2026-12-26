@@ -9,11 +9,11 @@ entity_id: "equinix-inc"
 entity_type: "company"
 sector: "data-center"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1998-present"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

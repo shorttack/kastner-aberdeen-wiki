@@ -9,9 +9,9 @@ entity_id: "stephen-lane"
 entity_type: "analyst"
 sector: "it-professional-services-research"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1990s-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Stephen Lane
 
-> ........................................................ 65 Stephen Lane,  Research Director........................................
+> ........................................................ 65 Stephen Lane, Research Director........................................
 
 
 ## Top observations

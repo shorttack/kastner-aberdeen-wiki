@@ -11,9 +11,9 @@ vendor: "Apple Computer/Apple Inc."
 era: "2001-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active (macOS)"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 1.62
+prescience_mean: null
 prescience_obs_count: 8
 ---
 

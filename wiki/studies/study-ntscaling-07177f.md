@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 1.71
+prescience_mean: 2.4
 prescience_obs_count: 7
 ---
 
@@ -38,12 +38,25 @@ prescience_obs_count: 7
 _Published 1997, author **Peter S. Kastner / Aberdeen Group**, type **market-study**._
 
 
+## Summary
+
+This 1997 Aberdeen Group study by Peter S. Kastner examines Microsoft’s claims regarding Windows NT scalability during its Scalability Day event. The analysis focuses on the suitability of Windows NT for enterprise environments, particularly within Fortune 500 companies, and assesses whether the platform could serve as a comprehensive solution from desktop to enterprise levels [OBS-001].
+
+The study concludes that Windows NT is not a panacea for complex enterprise environments and is best suited for departmental applications only [OBS-004]. Kastner notes considerable difficulty in finding sites with more than a few hundred concurrent users, indicating limitations in large-scale deployments [OBS-002]. Consequently, the study argues that Unix, AS/400, and mainframes remain the legitimate platforms for the high-end enterprise sector [OBS-005].
+
+Regarding strategy, the report recommends that organizations use Microsoft partners for enterprise-class software and services rather than relying on all-Microsoft solutions [OBS-003]. This approach is suggested to achieve the necessary high transaction rates, availability, and fault tolerance that NT alone could not provide at the time.
+
+The material includes a forecast that NT would be better in 1998 than it was at the time of the study [OBS-006]. However, the outcome of this improvement trajectory is stated as unknown [OBS-007].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Not a panacea from desktop to enterprise, particularly for Fortune 500 complex environments `[ps=4]`
-- Unix, AS/400, and mainframe legitimately remain the province of the enterprise high-end `[ps=3]`
-- Considerable difficulty finding sites with more than a few hundred users `[ps=2]`
-- Use Microsoft partners for enterprise-class software and services; beware all-Microsoft solutions `[ps=2]`
-- Best suited to departmental applications only `[ps=1]`
-- NT will be better in 1998 than it is now `[ps=0]`
-- unknown `[ps=0]`
+- [OBS-001] Not a panacea from desktop to enterprise, particularly for Fortune 500 complex environments `[ps=4]`
+- [OBS-005] Unix, AS/400, and mainframe legitimately remain the province of the enterprise high-end `[ps=3]`
+- [OBS-002] Considerable difficulty finding sites with more than a few hundred users `[ps=2]`
+- [OBS-003] Use Microsoft partners for enterprise-class software and services; beware all-Microsoft solutions `[ps=2]`
+- [OBS-004] Best suited to departmental applications only `[ps=1]`
+- [OBS-006] NT will be better in 1998 than it is now `[ps=0]`
+- [OBS-007] unknown `[ps=0]`

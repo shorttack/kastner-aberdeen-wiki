@@ -13,7 +13,7 @@ lifecycle_at_study: "vendor-marketing-claim"
 lifecycle_current: "superseded"
 occurrence_count: 2
 prescience_max: 2.0
-prescience_mean: 0.2
+prescience_mean: null
 prescience_obs_count: 10
 ---
 

@@ -11,7 +11,7 @@ sector: "retail"
 status: "acquired"
 successor: "Systemax -> closed 2015"
 years_active: "1987-2015"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

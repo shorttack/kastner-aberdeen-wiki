@@ -3,7 +3,7 @@ title: "Marine Midland Bank"
 slug: "marine-midland-bank"
 page_type: "entity"
 tags: ["type/entity", "entity-type/institution"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "marine-midland-bank"
 entity_type: "institution"
@@ -13,18 +13,13 @@ successor: "HSBC (1999)"
 years_active: "1850-1999"
 occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 1.2
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
 # Marine Midland Bank
 
 > based applications. Mary Ellen, known as Mel, had worked at marine Midland bank with cosmos and notably was the first woman to graduate fro
-
-
-## Summary
-
-
 
 
 ## Top observations

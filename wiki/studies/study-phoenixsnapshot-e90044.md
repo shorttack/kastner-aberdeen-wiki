@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "phoenixsnapshot-e90044"
 author: "Aberdeen Group"
-date: "2001-01-01"
-pub_year: 2001
+date: "2003"
+pub_year: 2003
 type: "vendor-snapshot"
 subject_domain: "technology-market-analysis"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > A vendor snapshot profiling Phoenix Technologies, Limited, a publicly traded leader in device-enabled management and BIOS software, including products such as FirstBIOS, FirstAuthority, and Server BIOS GRID Edition. It covers company facts, markets, products, executives, and related Aberdeen research on identity and access management.
 
 
-_Published 2001, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2003, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations
 
-- This study analyzes Phoenix Technologies, Limited: Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Phoenix Technologies, Limited: Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

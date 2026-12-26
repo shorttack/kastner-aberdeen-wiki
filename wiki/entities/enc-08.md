@@ -11,7 +11,7 @@ sector: "information-services"
 status: "active"
 successor: "Telerate acquired by Reuters 1993; Reuters merged with Thomson 2008"
 years_active: "varies"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

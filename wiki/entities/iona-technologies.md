@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "Progress Software (August 2008)"
 years_active: "1991-2008"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

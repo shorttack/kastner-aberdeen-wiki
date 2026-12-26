@@ -3,7 +3,7 @@ title: "Three-tier (and 'three-tier plus') architecture"
 slug: "three-tier-architecture"
 page_type: "technology"
 tags: ["type/technology", "category/system-architecture", "era/1990s-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "three-tier-architecture"
 category: "system-architecture"
@@ -11,20 +11,15 @@ vendor: "industry-standard"
 era: "1990s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "shipping"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 3.57
+prescience_mean: 3.73
 prescience_obs_count: 23
 ---
 
 # Three-tier (and 'three-tier plus') architecture
 
 > New architectural pattern requiring CADE support; Centura Application Server targeted at 3-tier development.
-
-
-## Summary
-
-
 
 
 ## Top observations

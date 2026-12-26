@@ -11,15 +11,17 @@ sector: "company"
 status: "Y2K-remediation-software"
 successor: "acquired"
 years_active: "Allen Systems Group (2000)"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.4
-prescience_obs_count: 10
+prescience_mean: 3.0
+prescience_obs_count: 11
 ---
 
 # Viasoft
 
 > 1997-viasoft-y2k-c2e540, Founded 1983 as Software Renovation Technology; HQ Phoenix AZ; NASDAQ: VIAS; IPO 1995; revenues $113.7M in 1998 peak; acquired by Allen Systems Group for $152M in April 2000. After Y2K revenues collapsed.
+>
+> [merged from viasoft] Y2K and legacy code management tools; acquired by Isogon Corporation circa 2000
 
 
 ## Top observations
@@ -34,3 +36,4 @@ prescience_obs_count: 10
 - Organizations use c.era as single point of contact for all Y2K vendor selection and management `[ps=1]` — [[study-1997-viasoft-y2k-c2e540]]
 - Includes process model plus Rochade repository plus enabling technology infrastructure across all major platforms `[ps=0]` — [[study-1997-viasoft-y2k-c2e540]]
 - Founded 1983 as Software Renovation Technology; 14 years helping Global 5000 organizations manage software assets before Y2K `[ps=0]` — [[study-1997-viasoft-y2k-c2e540]]
+- Profiled as strong Y2K tools provider `[ps=0]` — [[study-1998-y2k-report-f512fb]]

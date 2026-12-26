@@ -11,7 +11,7 @@ sector: "Enterprise Software / EDI"
 status: "acquired"
 successor: "Mercator Software -> Sterling Commerce -> IBM"
 years_active: "1981-2000s"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -9,9 +9,9 @@ entity_id: "avnet"
 entity_type: "company"
 sector: "Electronics Distribution"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1921-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Avnet
 
 > ny already boasts an enterprise customer list that includes Avnet, Lockheed Martin, Matsushita, Proctor & Gamble, SaintGobain
+>
+> [merged from avnet-inc] Global electronic components distributor
 
 
 ## Top observations

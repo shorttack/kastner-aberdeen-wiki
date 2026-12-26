@@ -13,7 +13,7 @@ lifecycle_at_study: "active-remediation"
 lifecycle_current: "legacy-end-of-life"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 3.67
+prescience_mean: 4.12
 prescience_obs_count: 9
 ---
 

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.29
+prescience_mean: 3.8
 prescience_obs_count: 24
 ---
 
@@ -38,29 +38,42 @@ prescience_obs_count: 24
 _Published 1996, author **Aberdeen Group**, type **white-paper**._
 
 
+## Summary
+
+The 1996 Aberdeen Group study examined the scalability of Windows NT in symmetric multiprocessing (SMP) environments, arguing that perceived limitations were deliberate market strategies by Microsoft rather than engineering constraints [OBS-017]. The analysis focused on the mid-range server market, noting that 90% of servers sold were four-processor-or-less systems [OBS-001]. It categorized server tiers by performance, defining workgroup servers as under 2,500 tpmC, mid-range servers between 2,500 and 15,000 tpmC, and enterprise servers above 15,000 tpmC [OBS-011][OBS-012][OBS-013].
+
+Key findings highlighted significant improvements in NT performance and efficiency. By November 1996, 4-way NT servers achieved 6,712 tpmC at $65 per tpmC, a substantial increase from 2,454 tpmC at $242 per tpmC in November 1995 [OBS-002][OBS-003]. Scaling efficiency varied by vendor experience, ranging from 50% for PC vendors to approximately 90% for enterprise-experienced vendors like NCR [OBS-006][OBS-007]. The study identified Microsoft’s strategy as a three-phase approach: maximizing 4-way performance, continuing SMP non-aggressively, and targeting the high-end via performance clustering [OBS-009]. It also noted that while hardware tuning was progressing, application tuning would become the next bottleneck [OBS-022], and that IS managers prioritized reliability over performance in mission-critical environments [OBS-023].
+
+The study projected that 4-way NT servers would reach 11,000 to 16,000 tpmC by the end of 1998 [OBS-014]. It forecasted that NT performance clusters, consisting of two 4-way servers, would exceed 20,000 tpmC by early 1999 [OBS-016]. Additionally, it predicted that well-scaling 8-way NT servers would arrive by early 1997 [OBS-018] and that more than 100,000 NT high-availability servers would be sold by the end of 1998 [OBS-015]. The release of MSCS (Wolfpack) in Q4 1997 was cited as occurring as predicted [OBS-020].
+
+Regarding outcomes, the material states that Compaq and Microsoft exceeded 16,000 tpmC on 4-way NT by 1998, verifying the earlier performance prediction [OBS-019]. Furthermore, Windows 2000 and 2003 Server became the market leaders in the mid-range segment by 2002, while Unix share declined by 3 percentage points according to IDC [OBS-021].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- 90% of all servers sold are 4-processor-or-less `[ps=5]`
-- HA clusters first (1997 Wolfpack), then performance clusters (late 1997 to 1999) `[ps=5]`
-- NT/SMP scalability should no longer prevent adoption of NT in enterprise; NT will dominate mid-range `[ps=5]`
-- Microsoft released MSCS (Wolfpack) in Windows NT 4.0 Enterprise Edition in Q4 1997 as predicted `[ps=5]`
-- ~90% utilization across 4 processors on NT 4.0 `[ps=4]`
-- 3-phase: (1) Maximize 4-way performance, (2) Continue SMP non-aggressively, (3) High-end via performance clustering `[ps=4]`
-- 4-way NT servers will reach 11,000-16,000 tpmC range by end of 1998 `[ps=4]`
-- Windows 2000/2003 Server became market leader in mid-range by 2002; Unix declined by 3 percentage points per IDC `[ps=4]`
-- Applications tuning to take advantage of NT SMP will be the next bottleneck after hardware is tuned `[ps=4]`
-- Performance is secondary to reliability in mission-critical environments `[ps=4]`
-- 50% (PC vendors learning) to 90% (enterprise-experienced SMP vendors) `[ps=3]`
-- NT 8-way servers that scale well are imminent; probably by early 1997 `[ps=3]`
-- Many IS managers claim today's NT tpmC >6,750 rivals computing power of their existing mainframe systems `[ps=3]`
-- <2,500 tpmC; file read/write/print activities `[ps=2]`
-- More than 100,000 NT/HA servers will have been sold by end 1998 `[ps=2]`
-- 2,454 tpmC at $242/tpmC (Compaq 4-way Intel) `[ps=0]`
-- 6,712 tpmC at $65/tpmC (4-way NT Server 4.0 / SQL Server 6.5) `[ps=0]`
-- >20,000 tpmC at $305/tpmC (AlphaServer 5/35) `[ps=0]`
-- >20,000 tpmC at $396/tpmC `[ps=0]`
-- Sequent: 28 processors; sold 14-processor NT systems; NCR: 16 processors `[ps=0]`
-- 2,500-15,000 tpmC; HP 9000, DEC AlphaServer, IBM RS/6000, AS/400, Sun Ultra `[ps=0]`
-- Compaq/Microsoft exceeded 16,000 tpmC on 4-way NT by 1998; prediction verified `[ps=0]`
-- >15,000 tpmC; DEC 32-way AlphaServer, HP 48-way EPS30; up to 50,000 tpmC for heaviest OLTP `[ps=-1]`
-- NT performance clusters (two 4-way servers) will exceed 20,000 tpmC by early 1999 `[ps=-1]`
+- [OBS-001] 90% of all servers sold are 4-processor-or-less `[ps=5]`
+- [OBS-010] HA clusters first (1997 Wolfpack), then performance clusters (late 1997 to 1999) `[ps=5]`
+- [OBS-017] NT/SMP scalability should no longer prevent adoption of NT in enterprise; NT will dominate mid-range `[ps=5]`
+- [OBS-020] Microsoft released MSCS (Wolfpack) in Windows NT 4.0 Enterprise Edition in Q4 1997 as predicted `[ps=5]`
+- [OBS-006] ~90% utilization across 4 processors on NT 4.0 `[ps=4]`
+- [OBS-009] 3-phase: (1) Maximize 4-way performance, (2) Continue SMP non-aggressively, (3) High-end via performance clustering `[ps=4]`
+- [OBS-014] 4-way NT servers will reach 11,000-16,000 tpmC range by end of 1998 `[ps=4]`
+- [OBS-021] Windows 2000/2003 Server became market leader in mid-range by 2002; Unix declined by 3 percentage points per IDC `[ps=4]`
+- [OBS-022] Applications tuning to take advantage of NT SMP will be the next bottleneck after hardware is tuned `[ps=4]`
+- [OBS-023] Performance is secondary to reliability in mission-critical environments `[ps=4]`
+- [OBS-007] 50% (PC vendors learning) to 90% (enterprise-experienced SMP vendors) `[ps=3]`
+- [OBS-018] NT 8-way servers that scale well are imminent; probably by early 1997 `[ps=3]`
+- [OBS-024] Many IS managers claim today's NT tpmC >6,750 rivals computing power of their existing mainframe systems `[ps=3]`
+- [OBS-011] <2,500 tpmC; file read/write/print activities `[ps=2]`
+- [OBS-015] More than 100,000 NT/HA servers will have been sold by end 1998 `[ps=2]`
+- [OBS-002] 2,454 tpmC at $242/tpmC (Compaq 4-way Intel) `[ps=0]`
+- [OBS-003] 6,712 tpmC at $65/tpmC (4-way NT Server 4.0 / SQL Server 6.5) `[ps=0]`
+- [OBS-004] >20,000 tpmC at $305/tpmC (AlphaServer 5/35) `[ps=0]`
+- [OBS-005] >20,000 tpmC at $396/tpmC `[ps=0]`
+- [OBS-008] Sequent: 28 processors; sold 14-processor NT systems; NCR: 16 processors `[ps=0]`
+- [OBS-012] 2,500-15,000 tpmC; HP 9000, DEC AlphaServer, IBM RS/6000, AS/400, Sun Ultra `[ps=0]`
+- [OBS-019] Compaq/Microsoft exceeded 16,000 tpmC on 4-way NT by 1998; prediction verified `[ps=0]`
+- [OBS-013] >15,000 tpmC; DEC 32-way AlphaServer, HP 48-way EPS30; up to 50,000 tpmC for heaviest OLTP `[ps=-1]`
+- [OBS-016] NT performance clusters (two 4-way servers) will exceed 20,000 tpmC by early 1999 `[ps=-1]`

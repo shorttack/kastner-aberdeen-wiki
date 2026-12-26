@@ -9,7 +9,7 @@ entity_id: "first-data-corp"
 entity_type: "company"
 sector: "Financial Technology / Payment Processing"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1971-present"
 occurrence_count: 0
 prescience_max: null

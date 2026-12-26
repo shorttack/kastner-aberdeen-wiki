@@ -11,7 +11,7 @@ sector: "journalist"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # James Powell
 
-> Enterprise Systems Journal (ESJ) editor/writer; longtime trade-press integration/BI coverage [REVIEW]
+> Enterprise Systems Journal (ESJ) editor/writer; longtime trade-press integration/BI coverage (Deferred Review)
 
 
 ## Top observations

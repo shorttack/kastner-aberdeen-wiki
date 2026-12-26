@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.05
+prescience_mean: 3.9
 prescience_obs_count: 40
 ---
 
@@ -38,30 +38,43 @@ prescience_obs_count: 40
 _Published 2026, author **Peter S. Kastner (memoir); Perplexity AI (research context)**, type **memoir**._
 
 
+## Summary
+
+The provided material is a memoir by Peter S. Kastner regarding his role as an expert witness in a 1988–1989 bid protest between Unisys and IBM/EDS for the Florida Department of Health and Rehabilitative Services [OBS-004]. Kastner examined the technical viability of the proposed systems, specifically searching through computer paper to locate a single IBM performance estimate sheet that demonstrated the proposed mainframe and IMS architecture could not support the required terminal counts and average response times [OBS-001]. His testimony, delivered in the Florida Senate Chamber in Tallahassee, highlighted that the centralized architecture would create bottleneck effects and suffer from network latency multiplication, whereas Unisys proposed a distributed open architecture [OBS-003].
+
+Despite Kastner’s evidence that the IBM/EDS proposal contained fundamental scalability red flags regarding peak loads across 1,000+ sites, Unisys lost the bid [OBS-004]. The IBM/EDS strategy had relied on the reputation that "no one ever got fired for buying IBM," promising that mainframe power and IMS maturity could handle the volume [OBS-021]. However, the implementation failed catastrophically, with initial response times measured in minutes and system crashes occurring during food stamp distribution [OBS-022]. The system eventually achieved response times of 3–4 seconds after remediation efforts, which remained slow for interactive casework [OBS-018].
+
+The failure resulted in a $200 million fiasco, setting national records for error rates and leading EDS to sue for $46 million in unpaid bills [OBS-022]. This outcome, alongside other high-profile IT failures such as the Denver International Airport baggage system and the FoxMeyer Drug ERP bankruptcy, illustrated the risks of relying on waterfall development methods in rapidly changing technology environments [OBS-029]. The material notes that IBM posted losses exceeding $8 billion in 1993 as its mainframe-centric business model collapsed [OBS-026].
+
+The fallout from these procurement disasters helped motivate Congress to pass Senator William Cohen’s IT-procurement reform legislation, known jointly as the Clinger-Cohen Act of 1996 [OBS-027]. This legislation combined the Information Technology Management Reform Act and the Federal Acquisition Reform Act, establishing requirements for CIOs, capital planning, and performance-based IT management [OBS-039]. The material states that these provisions remain in force as of 2026, thirty years after their passage [OBS-039].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Congress eventually passed two pieces of Cohen legislation that stand to this day `[ps=5]`
-- Combines Information Technology Management Reform Act and Federal Acquisition Reform Act; sponsored by Sen. William Cohen (R-ME) and Rep. William Clinger (R-PA); established CIO requirements, capital planning, performance-based IT management; still in force 2026 `[ps=5]`
-- FBI Virtual Case File abandoned April 2005 after $170 million spent; 318-page Aerospace Corp report found system incomplete, inadequate, essentially unusable under real-world conditions `[ps=5]`
-- Government procurement relied almost exclusively on waterfall development methods; requirements frozen before development began; catastrophic for software in rapidly changing technology environments `[ps=5]`
-- Established CIO requirements, capital planning, and performance-based management in federal IT; active 30 years after passage `[ps=5]`
-- Response times eventually improved to 3-4 seconds after heroic effort and schedule changes — still slow for interactive casework `[ps=4]`
-- IBM/EDS strategy leaned on 'no one ever got fired for buying IBM' reputation; promised mainframe power and IMS maturity could handle volume `[ps=4]`
-- FAILED: response times initially in minutes; system crashed during food stamp distribution; CPU at 95-100% capacity; national food stamp error records set `[ps=4]`
-- IBM posted losses exceeding $8 billion in 1993 as mainframe-centric business model collapsed `[ps=4]`
-- Denver DIA fully automated baggage system: 16-month opening delay, approximately $600 million cost; opened February 1995 using manual baggage handling instead `[ps=4]`
-- UK National Health Service National Programme for IT dismantled September 2011; initial budget £6.2 billion; actual costs exceeded £10 billion; only £2.6 billion in benefits identified `[ps=4]`
-- Empirical benchmarking; architecture-suitability-for-use-case; total cost of ownership (TCO); vendor lock-in risk assessment `[ps=4]`
-- The 'no one ever got fired for buying IBM' safe-bet narrative was becoming dangerously obsolete advice as IBM architectural strengths increasingly misaligned with emerging requirements `[ps=4]`
-- Aberdeen focused on technical architecture evaluations rather than market positioning; Gartner did Magic Quadrant; IDC did market share statistics; Aberdeen did deep-dive technical assessments `[ps=4]`
-- Conflict between traditional mainframe architectures and emerging demands of distributed high-performance systems in early 1990s; state stuck with underperforming system because switching mid-stream is politically and financially devastating `[ps=4]`
-- Touted as first of its kind in the world; massive centralized computer system to determine eligibility and issue welfare benefits across entire state `[ps=3]`
-- System response times initially measured in minutes — completely unacceptable for interactive welfare processing `[ps=3]`
-- Unisys proposed more distributed open architecture using BNA and DCA peer-to-peer systems arguing centralized IMS processing would create bottleneck effect in state-wide distributed network `[ps=3]`
-- FoxMeyer Drug ($5B pharmaceutical distributor) went bankrupt 1996 after SAP R/3 ERP implementation; SAP designed for manufacturers not wholesalers; system processed only 10,000 orders/night vs 420,000 on mainframe `[ps=3]`
-- Every transaction in centralized architecture incurs: network round-trip to Tallahassee + mainframe processing time + IMS query processing + return network transmission `[ps=3]`
-- Whether single mainframe in Tallahassee could scale to handle peak load across 1000+ sites simultaneously was a fundamental red flag in the IBM/EDS proposal `[ps=2]`
-- Went through a box of computer paper to find the single IBM performance estimate sheet that proved the mainframe + IMS architecture could not support the required terminal counts and average response time `[ps=0]`
-- Single IBM performance estimate sheet proved that the proposed mainframe plus IMS architecture could not support the required terminal counts and average response time `[ps=0]`
-- Testified as expert witness in a hearing in the Florida Senate Chamber, Tallahassee `[ps=0]`
-- Unisys lost the bid despite Kastner's testimony `[ps=0]`
+- [OBS-006] Congress eventually passed two pieces of Cohen legislation that stand to this day `[ps=5]`
+- [OBS-027] Combines Information Technology Management Reform Act and Federal Acquisition Reform Act; sponsored by Sen. William Cohen (R-ME) and Rep. William Clinger (R-PA); established CIO requirements, capital planning, performance-based IT management; still in force 2026 `[ps=5]`
+- [OBS-031] FBI Virtual Case File abandoned April 2005 after $170 million spent; 318-page Aerospace Corp report found system incomplete, inadequate, essentially unusable under real-world conditions `[ps=5]`
+- [OBS-033] Government procurement relied almost exclusively on waterfall development methods; requirements frozen before development began; catastrophic for software in rapidly changing technology environments `[ps=5]`
+- [OBS-039] Established CIO requirements, capital planning, and performance-based management in federal IT; active 30 years after passage `[ps=5]`
+- [OBS-018] Response times eventually improved to 3-4 seconds after heroic effort and schedule changes — still slow for interactive casework `[ps=4]`
+- [OBS-021] IBM/EDS strategy leaned on 'no one ever got fired for buying IBM' reputation; promised mainframe power and IMS maturity could handle volume `[ps=4]`
+- [OBS-022] FAILED: response times initially in minutes; system crashed during food stamp distribution; CPU at 95-100% capacity; national food stamp error records set `[ps=4]`
+- [OBS-026] IBM posted losses exceeding $8 billion in 1993 as mainframe-centric business model collapsed `[ps=4]`
+- [OBS-029] Denver DIA fully automated baggage system: 16-month opening delay, approximately $600 million cost; opened February 1995 using manual baggage handling instead `[ps=4]`
+- [OBS-032] UK National Health Service National Programme for IT dismantled September 2011; initial budget £6.2 billion; actual costs exceeded £10 billion; only £2.6 billion in benefits identified `[ps=4]`
+- [OBS-034] Empirical benchmarking; architecture-suitability-for-use-case; total cost of ownership (TCO); vendor lock-in risk assessment `[ps=4]`
+- [OBS-037] The 'no one ever got fired for buying IBM' safe-bet narrative was becoming dangerously obsolete advice as IBM architectural strengths increasingly misaligned with emerging requirements `[ps=4]`
+- [OBS-038] Aberdeen focused on technical architecture evaluations rather than market positioning; Gartner did Magic Quadrant; IDC did market share statistics; Aberdeen did deep-dive technical assessments `[ps=4]`
+- [OBS-040] Conflict between traditional mainframe architectures and emerging demands of distributed high-performance systems in early 1990s; state stuck with underperforming system because switching mid-stream is politically and financially devastating `[ps=4]`
+- [OBS-009] Touted as first of its kind in the world; massive centralized computer system to determine eligibility and issue welfare benefits across entire state `[ps=3]`
+- [OBS-013] System response times initially measured in minutes — completely unacceptable for interactive welfare processing `[ps=3]`
+- [OBS-020] Unisys proposed more distributed open architecture using BNA and DCA peer-to-peer systems arguing centralized IMS processing would create bottleneck effect in state-wide distributed network `[ps=3]`
+- [OBS-030] FoxMeyer Drug ($5B pharmaceutical distributor) went bankrupt 1996 after SAP R/3 ERP implementation; SAP designed for manufacturers not wholesalers; system processed only 10,000 orders/night vs 420,000 on mainframe `[ps=3]`
+- [OBS-035] Every transaction in centralized architecture incurs: network round-trip to Tallahassee + mainframe processing time + IMS query processing + return network transmission `[ps=3]`
+- [OBS-036] Whether single mainframe in Tallahassee could scale to handle peak load across 1000+ sites simultaneously was a fundamental red flag in the IBM/EDS proposal `[ps=2]`
+- [OBS-001] Went through a box of computer paper to find the single IBM performance estimate sheet that proved the mainframe + IMS architecture could not support the required terminal counts and average response time `[ps=0]`
+- [OBS-002] Single IBM performance estimate sheet proved that the proposed mainframe plus IMS architecture could not support the required terminal counts and average response time `[ps=0]`
+- [OBS-003] Testified as expert witness in a hearing in the Florida Senate Chamber, Tallahassee `[ps=0]`
+- [OBS-004] Unisys lost the bid despite Kastner's testimony `[ps=0]`

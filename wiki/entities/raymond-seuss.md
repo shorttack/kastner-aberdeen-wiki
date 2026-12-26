@@ -8,9 +8,9 @@ source_csv: "_master_entities.csv"
 entity_id: "raymond-seuss"
 entity_type: "person"
 sector: "travel-services"
-status: "[DEFERRED]"
+status: "Deferred Review"
 successor: "n/a"
-years_active: "[DEFERRED]"
+years_active: "Deferred Review"
 occurrence_count: 1
 prescience_max: null
 prescience_mean: null

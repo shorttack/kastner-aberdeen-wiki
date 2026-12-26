@@ -11,9 +11,9 @@ vendor: "IBM"
 era: "1993-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "legacy"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 3.0
+prescience_mean: 3.5
 prescience_obs_count: 7
 ---
 

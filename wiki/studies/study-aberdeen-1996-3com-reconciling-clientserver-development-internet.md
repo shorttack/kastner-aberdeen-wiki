@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.2
+prescience_mean: 3.67
 prescience_obs_count: 25
 ---
 
@@ -38,30 +38,41 @@ prescience_obs_count: 25
 _Published 1996, author **Aberdeen Group**, type **impact-report**._
 
 
+## Summary
+
+The 1996 Aberdeen Group impact report, sponsored by 3Com [OBS-017], examined how corporations should reconcile their existing client/server development investments with emerging Internet-based application deployment [OBS-001]. The study argued against dual-tool strategies, instead advocating for Web-enabled client/server tools rather than pure Internet or Java-based approaches [OBS-015]. It identified that massive enterprise investments in client/server infrastructure required protection [OBS-001], while noting that the Internet was becoming a competitive imperative for information services [OBS-019].
+
+Key findings distinguished the optimal use cases for different technologies, identifying browsers as ideal for simple data viewing, printing, and email [OBS-002], whereas client/server systems were best suited for complex OLAP and OLTP data management [OBS-003]. The report highlighted that Java was not suited for complex transactions at the time [OBS-004] and that sessions were intrinsic to client/server environments rather than browsers [OBS-020]. It also noted that browsers served as the universal client for the masses in the 1990s [OBS-014] and were particularly advantageous for catalogs and product literature due to rich graphics [OBS-021].
+
+The study forecasted that Web-enabled client/server tools would win over pure alternatives [OBS-008] and predicted a five-year timeline for the migration of EDI to the Internet [OBS-006]. It anticipated a trend toward application server partitioning, moving away from CGI [OBS-010], and suggested that the future best-of-breed tools would blend client/server ergonomics with free network data [OBS-025]. The material states that these forecasts turned out as follows: mixed client/server tools evolved into Web-enabled solutions [OBS-009], J2EE dominated the enterprise [OBS-005], and the AS2 IETF standard for Internet EDI was confirmed in 2002 [OBS-007]. Additionally, the dominance of J2EE, IIS, and Apache in application servers was confirmed [OBS-011].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- net_development_seeming_important `[ps=5]`
-- acquired_by_hp_2_7b `[ps=5]`
-- internet_info_services_becoming_imperative `[ps=5]`
-- j2ee_dominates_enterprise `[ps=4]`
-- web_enabled_cs_tools_will_win `[ps=4]`
-- moving_to_app_server_partitioning `[ps=4]`
-- j2ee_iis_apache_confirmed `[ps=4]`
-- web_enable_cs_tools_single_strategy `[ps=4]`
-- ideal_for_catalogs_product_literature `[ps=4]`
-- tcp_ip_opens_doors_to_suppliers `[ps=4]`
-- blend_cs_ergonomics_with_free_net_data `[ps=4]`
-- mixed_cs_tools_evolved_web_enabled `[ps=3]`
-- sessions_intrinsic_to_cs_not_browser `[ps=3]`
-- not_suited_for_complex_transactions `[ps=1]`
-- as2_ietf_standard_2002 `[ps=1]`
-- massive_enterprise_investments `[ps=0]`
-- simple_data_viewing_printing_email `[ps=0]`
-- complex_olap_oltp_data_management `[ps=0]`
-- 5_years `[ps=0]`
-- predefined_db_queries_hr `[ps=0]`
-- emerging_labor_saving_hybrid_apps `[ps=0]`
-- 1990s_client_for_the_masses `[ps=0]`
-- 3com_sponsored_report `[ps=0]`
-- look_anew_at_best_cs_tool_suppliers `[ps=0]`
-- web_server_to_app_server_partitioning `[ps=0]`
+- [OBS-016] net_development_seeming_important `[ps=5]`
+- [OBS-018] acquired_by_hp_2_7b `[ps=5]`
+- [OBS-019] internet_info_services_becoming_imperative `[ps=5]`
+- [OBS-005] j2ee_dominates_enterprise `[ps=4]`
+- [OBS-008] web_enabled_cs_tools_will_win `[ps=4]`
+- [OBS-010] moving_to_app_server_partitioning `[ps=4]`
+- [OBS-011] j2ee_iis_apache_confirmed `[ps=4]`
+- [OBS-015] web_enable_cs_tools_single_strategy `[ps=4]`
+- [OBS-021] ideal_for_catalogs_product_literature `[ps=4]`
+- [OBS-024] tcp_ip_opens_doors_to_suppliers `[ps=4]`
+- [OBS-025] blend_cs_ergonomics_with_free_net_data `[ps=4]`
+- [OBS-009] mixed_cs_tools_evolved_web_enabled `[ps=3]`
+- [OBS-020] sessions_intrinsic_to_cs_not_browser `[ps=3]`
+- [OBS-004] not_suited_for_complex_transactions `[ps=1]`
+- [OBS-007] as2_ietf_standard_2002 `[ps=1]`
+- [OBS-001] massive_enterprise_investments `[ps=0]`
+- [OBS-002] simple_data_viewing_printing_email `[ps=0]`
+- [OBS-003] complex_olap_oltp_data_management `[ps=0]`
+- [OBS-006] 5_years `[ps=0]`
+- [OBS-012] predefined_db_queries_hr `[ps=0]`
+- [OBS-013] emerging_labor_saving_hybrid_apps `[ps=0]`
+- [OBS-014] 1990s_client_for_the_masses `[ps=0]`
+- [OBS-017] 3com_sponsored_report `[ps=0]`
+- [OBS-022] look_anew_at_best_cs_tool_suppliers `[ps=0]`
+- [OBS-023] web_server_to_app_server_partitioning `[ps=0]`

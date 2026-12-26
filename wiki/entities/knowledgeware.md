@@ -11,7 +11,7 @@ sector: "software"
 status: "acquired"
 successor: "Sterling Software (acquired 1994 for $74M); Sterling then acquired by Computer Associates (2000 for $3.3B)"
 years_active: "1979-1994"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

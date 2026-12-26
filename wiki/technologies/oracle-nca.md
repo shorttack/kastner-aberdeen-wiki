@@ -3,7 +3,7 @@ title: "Oracle Network Computing Architecture (NCA)"
 slug: "oracle-nca"
 page_type: "technology"
 tags: ["type/technology", "category/framework", "era/1996-2001"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "oracle-nca"
 category: "framework"
@@ -11,20 +11,17 @@ vendor: "Oracle Corporation"
 era: "1996-2001"
 lifecycle_at_study: "declining"
 lifecycle_current: "discontinued"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 2.57
+prescience_mean: 2.68
 prescience_obs_count: 23
 ---
 
 # Oracle Network Computing Architecture (NCA)
 
 > Ellison's vision of thin-client NC replacing PC; Java cartridge model; partially right on Java; NC hardware failed
-
-
-## Summary
-
-
+>
+> [merged from tech-17] Server-based MDB listed alongside Essbase and Express; acquired into Seagate/Crystal/Business Objects
 
 
 ## Top observations

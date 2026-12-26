@@ -11,10 +11,10 @@ vendor: "Intel Corporation"
 era: "1999-2003"
 lifecycle_at_study: "production-shipping"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 1
-prescience_max: null
+occurrence_count: 4
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # Intel Pentium III
@@ -24,4 +24,6 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- 9.6%/month `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- $368/year `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - These machines include the price cuts and processors from Intel's August announcements, albeit nine weeks after the announcement leaked. — [[study-dct-weekly-2002-10-06]]

@@ -11,9 +11,9 @@ vendor: "IBM"
 era: "1994-2000"
 lifecycle_at_study: "declining"
 lifecycle_current: "legacy-unsupported"
-occurrence_count: 3
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 1.87
+prescience_mean: 2.55
 prescience_obs_count: 15
 ---
 

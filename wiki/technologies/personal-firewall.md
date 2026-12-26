@@ -11,9 +11,9 @@ vendor: "Various"
 era: "1998-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Personal firewall software remains active and standard security practice. Built into Windows Defender, also available as standalone products (Sophos, Palo Alto, etc.). Evolved into next-generation firewalls (NGFW) but the category is active.', 'source': 'https://start.paloaltonetworks.com/forrester-wave-firewall-2024'}"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 2.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

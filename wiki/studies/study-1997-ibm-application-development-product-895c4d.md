@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 1.9
+prescience_mean: 3.8
 prescience_obs_count: 20
 ---
 
@@ -38,25 +38,36 @@ prescience_obs_count: 20
 _Published 1997, author **Aberdeen Group**, type **product-profile**._
 
 
+## Summary
+
+The 1997 Aberdeen Group study profiles IBM’s Application Development product family, which is anchored by the VisualAge suite, FlowMark workflow, IBM Business Process Modeler, DataAtlas, and Team Connection [OBS-001]. The research evaluates the suitability of these tools for IBM shops migrating legacy COBOL and 3GL applications to network computing architectures [OBS-007]. Aberdeen concludes that the IBM AD tools offer a solid mix of emerging and established technologies, providing particular value for migrations within the IBM installed base [OBS-008].
+
+Key findings highlight the strategic importance of VisualAge for Java, which was an upcoming release at the time, as central to IBM’s network-computing success [OBS-009]. The study notes that skills in VisualAge Smalltalk were transferable to Java [OBS-020], while also identifying that the VisualAge Generator required enhancements such as a cross-platform partitioning repository and auto-deployment capabilities [OBS-010]. The profile further details that IBM SOM enabled cross-language interop through a common pipe [OBS-005] and that FlowMark supported various server and client platforms including OS/2, AIX, Windows NT, and HP-UX [OBS-003].
+
+The material states that IBM SOM and DSOM were eventually discontinued because CORBA and J2EE won the enterprise middleware market [OBS-016]. VisualAge Smalltalk was transferred to Instantiations in 2005, becoming VA Smalltalk [OBS-015], and the broader VisualAge product line was discontinued on April 30, 2007 [OBS-013]. Additionally, the VisualAge Micro Edition evolved into Eclipse, which was donated to open source in 2001 [OBS-014], while FlowMark and IBM BPM evolved into IBM WebSphere Business Process Manager [OBS-017].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- any-language object sharing via common pipe `[ps=4]`
-- IBM installed base with COBOL/3GL legacy; migrating to network computing `[ps=4]`
-- leverage IBM network-computing ecosystem; not standalone tech `[ps=4]`
-- needs cross-platform partitioning repository and auto-deployment `[ps=4]`
-- VisualAge Micro Edition evolved into Eclipse; donated to open source 2001 `[ps=4]`
-- scalability + flexibility + lifecycle + new-tech support `[ps=4]`
-- comm multiplexing and load-balancing for web bottlenecks `[ps=4]`
-- Smalltalk skills transferable to Java `[ps=4]`
-- key to IBM network-computing success `[ps=3]`
-- discontinued; CORBA and J2EE won enterprise middleware `[ps=3]`
-- COBOL, BASIC, C++, Smalltalk, Java (upcoming), Generator `[ps=0]`
-- upcoming 1997 release `[ps=0]`
-- OS/2, AIX, Windows NT, HP-UX servers; OS/2, Win3.1, AIX, NT clients `[ps=0]`
-- platform-independent spec with multi-environment instantiation `[ps=0]`
-- included but declining `[ps=0]`
-- improved productivity and cost savings vs CSP `[ps=0]`
-- application-performance scalability achieved `[ps=0]`
-- discontinued April 30 2007 `[ps=0]`
-- transferred 2005 as VA Smalltalk `[ps=0]`
-- evolved to IBM WebSphere Business Process Manager `[ps=0]`
+- [OBS-005] any-language object sharing via common pipe `[ps=4]`
+- [OBS-007] IBM installed base with COBOL/3GL legacy; migrating to network computing `[ps=4]`
+- [OBS-008] leverage IBM network-computing ecosystem; not standalone tech `[ps=4]`
+- [OBS-010] needs cross-platform partitioning repository and auto-deployment `[ps=4]`
+- [OBS-014] VisualAge Micro Edition evolved into Eclipse; donated to open source 2001 `[ps=4]`
+- [OBS-018] scalability + flexibility + lifecycle + new-tech support `[ps=4]`
+- [OBS-019] comm multiplexing and load-balancing for web bottlenecks `[ps=4]`
+- [OBS-020] Smalltalk skills transferable to Java `[ps=4]`
+- [OBS-009] key to IBM network-computing success `[ps=3]`
+- [OBS-016] discontinued; CORBA and J2EE won enterprise middleware `[ps=3]`
+- [OBS-001] COBOL, BASIC, C++, Smalltalk, Java (upcoming), Generator `[ps=0]`
+- [OBS-002] upcoming 1997 release `[ps=0]`
+- [OBS-003] OS/2, AIX, Windows NT, HP-UX servers; OS/2, Win3.1, AIX, NT clients `[ps=0]`
+- [OBS-004] platform-independent spec with multi-environment instantiation `[ps=0]`
+- [OBS-006] included but declining `[ps=0]`
+- [OBS-011] improved productivity and cost savings vs CSP `[ps=0]`
+- [OBS-012] application-performance scalability achieved `[ps=0]`
+- [OBS-013] discontinued April 30 2007 `[ps=0]`
+- [OBS-015] transferred 2005 as VA Smalltalk `[ps=0]`
+- [OBS-017] evolved to IBM WebSphere Business Process Manager `[ps=0]`

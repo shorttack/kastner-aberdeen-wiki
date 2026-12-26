@@ -13,7 +13,7 @@ successor: "Went private via Advent acquisition at $2.5B (Dec 2025)"
 years_active: "1982-2025"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: 3.39
 prescience_obs_count: 24
 ---
 

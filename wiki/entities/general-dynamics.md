@@ -9,17 +9,17 @@ entity_id: "general-dynamics"
 entity_type: "company"
 sector: "defense"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1952-present"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # General Dynamics
 
-> neca, Bristol-Myers Squibb, Dutch Railways, The Home Depot, General Dynamics, Honeywell FM&T, and Saks.   All print and electronic right
+> neca, Bristol-Myers Squibb, Dutch Railways, The Home Depot, General Dynamics, Honeywell FM&T, and Saks. All print and electronic right
 
 
 ## Top observations

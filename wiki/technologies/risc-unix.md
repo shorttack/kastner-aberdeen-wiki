@@ -13,7 +13,7 @@ lifecycle_at_study: "pre-commercial"
 lifecycle_current: "legacy-supported"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.85
+prescience_mean: 4.11
 prescience_obs_count: 20
 ---
 

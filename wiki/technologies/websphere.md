@@ -11,9 +11,9 @@ vendor: "IBM"
 era: "1998-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'IBM WebSphere Application Server Traditional (tWAS) v8.5.5 and v9.0 remain supported through 2030 (no v10 planned). IBM pushing migration to WebSphere Liberty. Actively receiving fix packs but not new features.', 'source': 'https://www.ibm.com/support/pages/recommended-updates-websphere-application-server'}"
-occurrence_count: 1
+occurrence_count: 5
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

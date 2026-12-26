@@ -11,7 +11,7 @@ sector: "telecom-services"
 status: "dissolved"
 successor: "Verizon Communications"
 years_active: "1934-2000"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

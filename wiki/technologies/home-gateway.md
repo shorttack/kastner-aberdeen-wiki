@@ -11,9 +11,9 @@ vendor: "Thomson/Netopia/2Wire"
 era: "2000-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.11
+prescience_mean: 3.8
 prescience_obs_count: 9
 ---
 

@@ -11,9 +11,9 @@ vendor: "Linus Torvalds / various"
 era: "1991-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mainstream"
-occurrence_count: 5
+occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 3.19
+prescience_mean: 4.0
 prescience_obs_count: 16
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 16
 
 ## Summary
 
+Linux is an operating system that, by 2001, was developing faster than any other commercial OS, a speed that contributed to its suitability for high-performance computing ([[study-2001-is-linux-domination-of-the-high-perform-computing--0d06ef|OBS-006]]) ([[study-2001-linux-is-on-the-move-up-6bf089|OBS-001]]). During this period, the HP acquisition of Compaq was viewed as enhancing the Linux business for the combined entity ([[study-2001-hp-cpq-merger-collection-edbca1|OBS-008]]). By the fourth quarter of fiscal year 2002, HP reported its 18th consecutive quarter of market-share leadership in Linux ([[study-2001-hp-cpq-merger-collection-edbca1|OBS-009]]).
 
+Adoption on servers grew significantly, with Linux server revenue reaching $1.6 billion quarterly by 2005, marking the 14th consecutive quarter of double-digit growth ([[study-2001-linux-is-on-the-move-up-6bf089|OBS-005]]). This growth allowed Linux to displace Unix; while IDC had predicted Windows would overtake Unix by 2008, Linux instead grew its server share from 8.4% to 14.9% by that year, while Unix declined from 39.6% to 31.9% ([[study-2001-linux-is-on-the-move-up-6bf089|OBS-003]]). By 2010, Linux had become the dominant operating system in the public cloud and held the status of the primary server OS ([[study-2001-linux-is-on-the-move-up-6bf089|OBS-005]]).
+
+Regarding security, Linux developed a strong enterprise security reputation as it became the dominant server OS ([[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674|OBS-008]]). However, in 2002, Linux was noted as a contributor to the majority of CERT advisories ([[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674|OBS-005]]). In contrast to its server success, Linux desktop share remained marginal, staying below 5% for 20 years ([[study-processor-editorial-article-much-in-stor-660f27|OBS-010]]). This outcome validated skepticism regarding earlier assessments that Linux posed a significant threat to desktop dominance, which did not materialize ([[study-processor-editorial-article-much-in-stor-660f27|OBS-010]]).
+
+Forecasts from the era included a prediction that Linux would leapfrog Windows to replace Unix on the high end within seven to eight years, specifically by 2008–2009 ([[study-2001-linux-is-on-the-move-up-6bf089|OBS-002]]). Conversely, in 2004, it was stated that Microsoft would not open-source Windows because doing so would help a competitor and cause significant financial loss, given that there was no proven mass market for Linux at that time ([[study-processor-editorial-article-much-in-stor-660f27|OBS-002]]). Despite this, concerns were raised in 2004 that Microsoft’s stance would hurt its standing with customers as companies began experimenting with Linux on the desktop ([[study-processor-editorial-article-much-in-stor-660f27|OBS-008]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

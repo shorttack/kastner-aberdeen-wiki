@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- InternetWeek was shuttered by CMP Media in 2003 as part of a consolidation of CMP's enterprise-IT publications around InformationWeek and related brands — the original URL for this Kastner column no longer resolves; the Techno-News Blog reblog is one of the few preserved copies. — [[study-techno-news-blog-6-713812]]
+- InternetWeek was shuttered by CMP Media in 2003 as part of a consolidation of CMP's enterprise-IT publications around InformationWeek and related brands — the original URL for this Kastner column no longer resolves; the Techno-News Blog reblog is one of the few preserved copies. — [[study-pc-buying-guide-guest-column-take-her-up-1be957]]

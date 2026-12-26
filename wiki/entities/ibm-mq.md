@@ -11,7 +11,7 @@ sector: "EAI-middleware"
 status: "active"
 successor: "IBM (rebranded IBM MQ)"
 years_active: "1993-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

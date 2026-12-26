@@ -11,15 +11,17 @@ sector: "credit-rating"
 status: "active"
 successor: ""
 years_active: "1909-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Moody's Investors Service
 
 > Byron Walker cited 1990 Wang Boston Globe piece
+>
+> [merged from moodys] Wang Labs B-stock-offering analyst presentation venue.
 
 
 ## Top observations

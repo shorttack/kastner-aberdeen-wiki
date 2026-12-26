@@ -11,7 +11,7 @@ vendor: "Oracle Corporation"
 era: "1988-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
 prescience_mean: 3.29
 prescience_obs_count: 7

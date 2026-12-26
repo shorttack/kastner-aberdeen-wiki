@@ -11,7 +11,7 @@ sector: "press"
 status: "retired"
 successor: ""
 years_active: "long-tenured WSJ technology reporter"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,10 @@ prescience_obs_count: 0
 # William M. Bulkeley
 
 > Wall Street Journal technology reporter; long-running press partnership with Kastner.
+>
+> [merged from william-bulkeley] Wall Street Journal technology journalist; press partner referenced in chapter context.
+>
+> [merged from william-m-bulkeley] WSJ staff reporter covering technology
 
 
 ## Top observations

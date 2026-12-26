@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'AMD True Performance Initiative (TPI) was a circa 2001-2002 AMD program to address perceived benchmarking bias in SYSmark 2001. It was a short-lived marketing/technical initiative tied to the Athlon XP era. AMD abandoned TPI when moving to Athlon 64 and model number ratings system.', 'source': 'https://www.realworldtech.com/sysmark-2001/'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

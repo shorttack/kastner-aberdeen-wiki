@@ -11,7 +11,7 @@ sector: "telecom-equipment"
 status: "rebranded"
 successor: "Fujitsu"
 years_active: "1847-present"
-occurrence_count: 0
+occurrence_count: 5
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

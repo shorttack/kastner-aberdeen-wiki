@@ -11,7 +11,7 @@ sector: "Test & Measurement / Scientific Instruments"
 status: "active"
 successor: "Keysight (for T&M)"
 years_active: "1999-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

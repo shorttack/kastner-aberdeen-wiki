@@ -11,9 +11,9 @@ vendor: "IBM"
 era: "1988-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 1.27
+prescience_mean: 3.54
 prescience_obs_count: 67
 ---
 

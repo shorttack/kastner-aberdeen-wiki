@@ -34,26 +34,26 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- 1162
-- 1085
-- 1210
-- 1079
-- 1089
-- 1202
-- 1009
-- 1163
-- 1184
-- 1004
-- 1204
-- 1359
-- 977
-- 1286
-- 1310
-- 1263.25
-- 1320
-- 1245
-- 1124
-- 1288
-- 1268
-- 2.4 GHz Pentium 4 (changed December 2002 — free upgrade to 2.4 at Dell, IBM, maybe Compaq)
-- Windows XP Pro
+- [OBS-001] 1162
+- [OBS-002] 1085
+- [OBS-003] 1210
+- [OBS-004] 1079
+- [OBS-005] 1089
+- [OBS-006] 1202
+- [OBS-007] 1009
+- [OBS-008] 1163
+- [OBS-009] 1184
+- [OBS-010] 1004
+- [OBS-011] 1204
+- [OBS-012] 1359
+- [OBS-013] 977
+- [OBS-014] 1286
+- [OBS-015] 1310
+- [OBS-016] 1263.25
+- [OBS-017] 1320
+- [OBS-018] 1245
+- [OBS-019] 1124
+- [OBS-020] 1288
+- [OBS-021] 1268
+- [OBS-022] 2.4 GHz Pentium 4 (changed December 2002 — free upgrade to 2.4 at Dell, IBM, maybe Compaq)
+- [OBS-023] Windows XP Pro

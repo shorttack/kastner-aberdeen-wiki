@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "matured-into-XA-and-cloud-microservices"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.31
+prescience_mean: 3.75
 prescience_obs_count: 13
 ---
 

@@ -11,15 +11,17 @@ sector: "internet-services"
 status: "dissolved"
 successor: "WorldCom / MCI / Verizon Business"
 years_active: "1987-1996"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # UUNET Technologies, Inc.
 
 > Internet backbone provider; acquired by MFS for $2B shortly before MFS-WorldCom deal; key to WorldCom's internet strategy
+>
+> [merged from uunet] Internet backbone provider used for EC Network infrastructure; acquired by MCI WorldCom
 
 
 ## Top observations

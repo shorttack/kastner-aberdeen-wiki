@@ -16,11 +16,11 @@ source_file: "17-Maxtor-Tool-Decision-Components.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 2.0
-prescience_mean: 0.25
+prescience_mean: null
 prescience_obs_count: 16
 ---
 
@@ -40,19 +40,19 @@ _Published 2003, author **Aberdeen Group (Peter Kastner)**, type **employer-reco
 
 ## Top observations
 
-- Approach other storage component makers to sell customization of HH tool; participate in storage COE `[ps=2]`
-- How much do we value our long-term business relationship with Maxtor? `[ps=2]`
-- Hardware Hawker tool is Aberdeen IP; Maxtor has no rights other than what Aberdeen grants `[ps=0]`
-- Laptop-only initially; webifying is part of scope `[ps=0]`
-- Accompany Aberdeen on sales calls to other component makers; granted independent laptop tool usage until COE established `[ps=0]`
-- Penetrate up chain of command; leverage Milpitas (HQ) over Shrewsbury `[ps=0]`
-- Spread the PoS/midline message; influence component-maker partners `[ps=0]`
-- Is Aberdeen's new IT business direction congruous with owning a storage COE? `[ps=0]`
-- Aberdeen.com: Yes; Maxtor internal: Yes; Maxtor.com: Yes; SerialStorage.com: No `[ps=0]`
-- Aberdeen.com: Yes; Maxtor internal: Yes; Maxtor.com: Yes; SerialStorage.com: No `[ps=0]`
-- Aberdeen.com: 90 days hosting; Maxtor internal: post-90 days; Maxtor.com: post-90 days; SerialStorage.com: No `[ps=0]`
-- Aberdeen.com: laptop then 90 days; Maxtor: laptops only; Maxtor.com: post-90 day option; SerialStorage.com: via Maxtor.com `[ps=0]`
-- HP; EMC; Intel; Sun; IBM; NetApp; Permabit will subscribe to Aberdeen Storage COE `[ps=0]`
-- [UNVERIFIED] `[ps=0]`
-- Drives eyeballs via Aberdeen.com and Maxtor.com; HH displayed to component makers via press tour and sales calls `[ps=0]`
-- Risk: may part over how to use IP which Maxtor paid Aberdeen to develop `[ps=0]`
+- [OBS-003] Approach other storage component makers to sell customization of HH tool; participate in storage COE `[ps=2]`
+- [OBS-007] How much do we value our long-term business relationship with Maxtor? `[ps=2]`
+- [OBS-001] Hardware Hawker tool is Aberdeen IP; Maxtor has no rights other than what Aberdeen grants `[ps=0]`
+- [OBS-002] Laptop-only initially; webifying is part of scope `[ps=0]`
+- [OBS-004] Accompany Aberdeen on sales calls to other component makers; granted independent laptop tool usage until COE established `[ps=0]`
+- [OBS-005] Penetrate up chain of command; leverage Milpitas (HQ) over Shrewsbury `[ps=0]`
+- [OBS-006] Spread the PoS/midline message; influence component-maker partners `[ps=0]`
+- [OBS-008] Is Aberdeen's new IT business direction congruous with owning a storage COE? `[ps=0]`
+- [OBS-009] Aberdeen.com: Yes; Maxtor internal: Yes; Maxtor.com: Yes; SerialStorage.com: No `[ps=0]`
+- [OBS-010] Aberdeen.com: Yes; Maxtor internal: Yes; Maxtor.com: Yes; SerialStorage.com: No `[ps=0]`
+- [OBS-011] Aberdeen.com: 90 days hosting; Maxtor internal: post-90 days; Maxtor.com: post-90 days; SerialStorage.com: No `[ps=0]`
+- [OBS-012] Aberdeen.com: laptop then 90 days; Maxtor: laptops only; Maxtor.com: post-90 day option; SerialStorage.com: via Maxtor.com `[ps=0]`
+- [OBS-013] HP; EMC; Intel; Sun; IBM; NetApp; Permabit will subscribe to Aberdeen Storage COE `[ps=0]`
+- [OBS-014] [UNVERIFIED] `[ps=0]`
+- [OBS-015] Drives eyeballs via Aberdeen.com and Maxtor.com; HH displayed to component makers via press tour and sales calls `[ps=0]`
+- [OBS-016] Risk: may part over how to use IP which Maxtor paid Aberdeen to develop `[ps=0]`

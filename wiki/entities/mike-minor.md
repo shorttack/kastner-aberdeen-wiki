@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "mike-minor"
 entity_type: "person"
 sector: "software-tools"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1990s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

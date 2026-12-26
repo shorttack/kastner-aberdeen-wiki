@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: -0.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2005, author **Aberdeen Group**, type **research-agenda**._
 
 ## Top observations
 
-- Finding an appropriate balance between providing unlimited access to information and appropriate limits is being achieved by best-in-class companies. `[ps=0]`
-- This study analyzes The 2005 Security Research Agenda using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] Finding an appropriate balance between providing unlimited access to information and appropriate limits is being achieved by best-in-class companies. `[ps=0]`
+- [OBS-002] This study analyzes The 2005 Security Research Agenda using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

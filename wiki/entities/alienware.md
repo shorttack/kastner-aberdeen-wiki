@@ -3,7 +3,7 @@ title: "Alienware"
 slug: "alienware"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "alienware"
 entity_type: "company"
@@ -11,20 +11,15 @@ sector: "PC-manufacturing"
 status: "acquired"
 successor: "Dell (2006); operates as Dell gaming subsidiary"
 years_active: "1996-present"
-occurrence_count: 2
+occurrence_count: 5
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Alienware
 
 > U.S. PC maker tracked in 2002-2003 pricing data; sku count in this study: 34
-
-
-## Summary
-
-
 
 
 ## Top observations

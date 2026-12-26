@@ -11,10 +11,10 @@ sector: "Data Mining Software"
 status: "unknown"
 successor: "unknown"
 years_active: "1990s"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 2
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # HyperParallel Inc.
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- acquired_by_yahoo_1996 `[ps=0]` — [[study-1997-data-mining-buying-guide-71e463]]

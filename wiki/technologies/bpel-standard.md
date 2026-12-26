@@ -11,15 +11,17 @@ vendor: ""
 era: "2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # BPEL (Business Process Execution Language)
 
 > Platform-independent programming tool for BPM; challenging proprietary products; allows analysts and users to define steps/conditions/rules
+>
+> [merged from bpel] SOA standard for business process orchestration; part of WS-* standards family used in composite app development
 
 
 ## Top observations

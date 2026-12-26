@@ -11,7 +11,7 @@ vendor: "ITU-T (ex CCITT)"
 era: "1976-2000s"
 lifecycle_at_study: "industry-standard"
 lifecycle_current: "obsolete-replaced-by-frame-relay-then-IP"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

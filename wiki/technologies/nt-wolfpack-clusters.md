@@ -11,15 +11,17 @@ vendor: "Microsoft"
 era: "1997-2003"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.75
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # Microsoft Wolfpack NT Clustering
 
 > NT cluster standard released 1997 as MSCS (Microsoft Cluster Server); evolved into Windows Server Failover Clustering
+>
+> [merged from t3-06] HP endorsed Wolfpack as strategic NT HA clustering. Wolfpack became Microsoft Cluster Service (MSCS) in Windows 2000; now Windows Server Failover Clustering.
 
 
 ## Top observations

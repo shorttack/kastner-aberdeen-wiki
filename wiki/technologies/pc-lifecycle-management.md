@@ -11,9 +11,9 @@ vendor: "industry"
 era: "1990s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "evolved-to-uem"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: 4.0
 prescience_obs_count: 6
 ---
 

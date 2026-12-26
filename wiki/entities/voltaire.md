@@ -11,7 +11,7 @@ sector: "High-Performance Networking"
 status: "acquired"
 successor: "Mellanox Technologies (acquired February 2011)"
 years_active: "2000-2011"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Voltaire
 
-> s of this switching and routing hardware include InfiniCon, Voltaire, InfiniSwitch, and QLogic.   ## **InfiniBand for Server Sca
+> s of this switching and routing hardware include InfiniCon, Voltaire, InfiniSwitch, and QLogic. ## **InfiniBand for Server Sca
 
 
 ## Top observations

@@ -11,9 +11,9 @@ vendor: "Intel"
 era: "2002-2008"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 20
+occurrence_count: 40
 prescience_max: 5.0
-prescience_mean: 1.85
+prescience_mean: 3.55
 prescience_obs_count: 20
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 20
 
 ## Summary
 
+The Intel Pentium 4 with Hyper-Threading (HT) is a processor technology that provides hardware support for a second executing compute task, allowing a single CPU to handle fast task switching and reducing cycles spent on operating system-level context switching ([[study-dct-weekly-2002-11-14-p4-ht-mx|OBS-002]]). This technology was introduced on November 14, 2002, with the arrival of the 3.06 GHz Pentium 4 model ([[study-dct-weekly-2002-11-17-mx|OBS-001]]). Although it added only a trivial number of transistors, the processor performed significantly better than its 200 MHz speed increase over the 2.8 GHz Pentium 4 would suggest ([[study-dct-weekly-2002-11-17-mx|OBS-001]]). In many application mixes, particularly those with fast memory, the 3.06 GHz HT model demonstrated an 80-90% performance improvement compared to the 2.0 GHz Pentium 4 ([[study-dct-weekly-2002-11-17-mx|OBS-002]]).
 
+In 2002, Kastner forecasted that Hyper-Threading technology would push down the Intel product line as the company rolled out more speed improvements in 2003 ([[study-dct-weekly-2002-11-14-p4-ht-mx|OBS-006]]). He also predicted that machines equipped with the 3.06 GHz HT processor would reach the $1,350 price band by April 1, 2003 ([[study-dct-weekly-2002-11-17-mx|OBS-003]]). At launch, the 3.06 GHz HT Pentium 4 created a new high-end price category, with machines costing between $2,200 and $3,000, without suppressing the pricing of existing 2.66 GHz and 2.8 GHz models ([[study-dct-intel-processor-prices-2003-01-mx|OBS-005]]). Kastner’s long-term view held that the Pentium 4 with HT would make a great next desktop ([[study-dct-weekly-2002-11-14-p4-ht-mx|OBS-010]]).
+
+By 2003, the Pentium 4 with Hyper-Threading had become mainstream, offering better multi-tasking capabilities and support for thread-aware applications ([[study-dct-pc-replacement-insight1-2003-04|OBS-013]]). This mainstream status coincided with the introduction of the Springdale chipset, which inaugurated an 18-month platform stability period featuring an 800 MHz front-side bus, improved graphics, and more efficient Ethernet ([[study-dct-pc-replacement-insight1-2003-04-mx|OBS-004]]). Kastner predicted that HT processors would not immediately eliminate middle-range 533 MHz Pentium 4 models, such as the 2.53 GHz variant, citing precedent from front-side bus bifurcation ([[study-dct-intel-processor-prices-2003-01-mx|OBS-008]]). He also expected Intel to follow its traditional pattern of reducing prices in February 2003, with faster HT chips taking the top spot and older models like the 2.0A GHz becoming obsolescent ([[study-dct-weekly-2003-01-19-mx|OBS-002]]).
+
+Adoption involved various vendors offering systems with this technology at different price points. Alienware offered Area 51 hybrid and customized systems with Pentium 4 HT processors, with prices fluctuating between $2,025 and $3,201 in early 2003 ([[study-dct-access-pc-deals-2002-2003|OBS-001]]). VPR Matrix offered the FT9100 system with a 3.06 GHz HT processor, DDR memory, and a smaller hard drive than competitors, positioning it as a more affordable option compared to machines costing over $2,000 ([[study-dct-weekly-2003-01-26-mx|OBS-001]]). Compaq sold the 6000T configuration with a 3.06 GHz HT processor for $1,369.99 at BestBuy ([[study-dct-weekly-2003-03-09-mx|OBS-001]]). However, Compaq’s 8000 series with the same processor cost over $300 more than equivalent HP 700 series machines, which explained Compaq’s absence from certain price categories ([[study-dct-weekly-2003-04-06-mx|OBS-010]]). By April 2003, vendors like EMachines, HP, and Compaq had stocked $900 and lower price categories with Pentium 4 machines, not just Intel Celeron models ([[study-dct-weekly-2003-04-06|OBS-018]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

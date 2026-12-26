@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: -0.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -34,5 +34,5 @@ _Published 2007, author **Aberdeen Group**, type **research-agenda**._
 
 ## Top observations
 
-- _**Outcome:**_ This study will identify how best-in-class companies are responding to the challenges of globalization, increased customer demand and open technologies, and make recommendations on how all companies can best prepare for the future. `[ps=0]`
-- This study analyzes 2007 ERP Research Channel Calendar using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] _**Outcome:**_ This study will identify how best-in-class companies are responding to the challenges of globalization, increased customer demand and open technologies, and make recommendations on how all companies can best prepare for the future. `[ps=0]`
+- [OBS-002] This study analyzes 2007 ERP Research Channel Calendar using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

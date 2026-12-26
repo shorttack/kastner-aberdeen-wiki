@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging-2002"
 lifecycle_current: "ubiquitous-via-amazon-walmart"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 1.17
+prescience_mean: null
 prescience_obs_count: 6
 ---
 

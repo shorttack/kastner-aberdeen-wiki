@@ -11,7 +11,7 @@ vendor: "Tandem Computers"
 era: "1986-late-1980s"
 lifecycle_at_study: "current-1987"
 lifecycle_current: "obsolete"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

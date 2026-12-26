@@ -13,7 +13,7 @@ lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'IT governance frameworks (COBIT, ITIL, ISO 38500) remain active and widely adopted. Expanded to include cloud governance, AI governance.', 'source': 'pre-verified'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

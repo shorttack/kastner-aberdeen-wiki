@@ -16,11 +16,11 @@ source_file: "source/_raw_text.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 62
 ---
 
@@ -40,28 +40,28 @@ _Published 2006, author **Peter S. Kastner, Aberdeen Group**, type **employer-re
 
 ## Top observations
 
-- 18% `[ps=0]`
-- 10% `[ps=0]`
-- 9% `[ps=0]`
-- 12% `[ps=0]`
-- 2x `[ps=0]`
-- 94% `[ps=0]`
-- 87% `[ps=0]`
-- 30% `[ps=0]`
-- 35% `[ps=0]`
-- 20% `[ps=0]`
-- 24% `[ps=0]`
-- 25% `[ps=0]`
-- 18% `[ps=0]`
-- More than 50% `[ps=0]`
-- 42% `[ps=0]`
-- 50% `[ps=0]`
-- #1 `[ps=0]`
-- $101K-$500K `[ps=0]`
-- 65% `[ps=0]`
-- 67% `[ps=0]`
-- 65% `[ps=0]`
-- 80% `[ps=0]`
-- 75% `[ps=0]`
-- 58% `[ps=0]`
-- 40% `[ps=0]`
+- [OBS-001] 18% `[ps=0]`
+- [OBS-002] 10% `[ps=0]`
+- [OBS-003] 9% `[ps=0]`
+- [OBS-004] 12% `[ps=0]`
+- [OBS-005] 2x `[ps=0]`
+- [OBS-006] 94% `[ps=0]`
+- [OBS-007] 87% `[ps=0]`
+- [OBS-008] 30% `[ps=0]`
+- [OBS-009] 35% `[ps=0]`
+- [OBS-010] 20% `[ps=0]`
+- [OBS-011] 24% `[ps=0]`
+- [OBS-012] 25% `[ps=0]`
+- [OBS-013] 18% `[ps=0]`
+- [OBS-014] More than 50% `[ps=0]`
+- [OBS-015] 42% `[ps=0]`
+- [OBS-016] 50% `[ps=0]`
+- [OBS-017] #1 `[ps=0]`
+- [OBS-018] $101K-$500K `[ps=0]`
+- [OBS-019] 65% `[ps=0]`
+- [OBS-020] 67% `[ps=0]`
+- [OBS-021] 65% `[ps=0]`
+- [OBS-022] 80% `[ps=0]`
+- [OBS-023] 75% `[ps=0]`
+- [OBS-024] 58% `[ps=0]`
+- [OBS-025] 40% `[ps=0]`

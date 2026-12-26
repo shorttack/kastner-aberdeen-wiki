@@ -15,8 +15,10 @@ by Pete Kastner. Three persistent layers:
 ## Prescience scoring (v1.5)
 
 Every observation in `_master_observations.csv` may have a prescience score
-0-5 assigned by `qwen3.5:27b-mlx` (Pass C, 2026-05-26). Calibration kappa
-vs Claude Sonnet: **0.853**. Confidence is 1 (low) to 3 (high).
+0-5 assigned by `sonar-reasoning-pro` (Pass C, May to December 2026); 85 of
+them came from `claude-sonnet-4.6`. The `model` column in
+`_master_prescience_scores.csv` names the scorer of each row. Confidence is
+1 (low) to 3 (high).
 
 | Score | Meaning |
 |---:|---|

@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -34,4 +34,4 @@ _Published 2004, author **Peter S. Kastner / Aberdeen Group**, type **market-stu
 
 ## Top observations
 
-- ~~ Aberdeen ~~ ~~ Group ~~ Dell Services Dell Services Dell Services Discussion Materials 5/19/2004 Peter Kastner Executive VP - Research Dell Services Dell Services Aberdeen Group Boston • Palo Alto • Ft. Collins Dell Services ~~ Aberdeen ~~ ~~ Group ~~ Market-wide Point of View - Service organizations just beginning a major cost restructuring a la U.S. manufacturing 30 years ago - IT service sec `[ps=-1]`
+- [OBS-001] ~~ Aberdeen ~~ ~~ Group ~~ Dell Services Dell Services Dell Services Discussion Materials 5/19/2004 Peter Kastner Executive VP - Research Dell Services Dell Services Aberdeen Group Boston • Palo Alto • Ft. Collins Dell Services ~~ Aberdeen ~~ ~~ Group ~~ Market-wide Point of View - Service organizations just beginning a major cost restructuring a la U.S. manufacturing 30 years ago - IT service sec `[ps=-1]`

@@ -16,11 +16,11 @@ source_file: "Launch-BW-11-16-1981-5.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 0.42
+prescience_mean: null
 prescience_obs_count: 12
 ---
 
@@ -38,17 +38,28 @@ prescience_obs_count: 12
 _Published 1981, author **BusinessWeek (McGraw-Hill)**, type **trade-press-launch-feature**._
 
 
+## Summary
+
+The study examines the 1981 launch of Stratus Computer Inc. as a competitor in the fault-tolerant computing market, specifically positioning itself as an alternative to Tandem [OBS-010]. It highlights Stratus's pricing strategy, noting a starting price of $148,000 for the Stratus/32 system compared to Tandem's approximate starting price of $264,000 [OBS-004] [OBS-005]. The analysis also contextualizes the cost of redundancy, stating that equivalent redundancy in 1974 cost more than $12,000 [OBS-006].
+
+Key findings include Stratus's performance advantages, with the company claiming its systems were up to 21% faster than Tandem's [OBS-009]. The report details the financial backing of Stratus, which had raised a total of $6.7 million in venture capital prior to launch, including a $1.7 million investment from IVP [OBS-007] [OBS-008]. In contrast, the study notes Tandem's established market presence, citing sales of $109 million in 1980 and a three-year compound annual growth rate of 142% [OBS-001] [OBS-002].
+
+The material presents specific forecasts regarding market growth and company performance. It projects that the fault-tolerant market would reach $5 billion by 1985 [OBS-003]. Additionally, Stratus expected to generate approximately $10 million in revenue by 1982 and achieve profitability [OBS-011]. The company also set an aspiration to reach approximately $100 million in revenue by 1986 [OBS-012].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- alternative to Tandem `[ps=5]`
-- $109 million `[ps=0]`
-- 142% `[ps=0]`
-- $5 billion `[ps=0]`
-- $148,000 `[ps=0]`
-- ~$264,000 `[ps=0]`
-- >$12,000 `[ps=0]`
-- $6.7 million `[ps=0]`
-- $1.7 million `[ps=0]`
-- up to 21% faster `[ps=0]`
-- ~$10 million expected, profitable `[ps=0]`
-- ~$100 million `[ps=0]`
+- [OBS-010] alternative to Tandem `[ps=5]`
+- [OBS-001] $109 million `[ps=0]`
+- [OBS-002] 142% `[ps=0]`
+- [OBS-003] $5 billion `[ps=0]`
+- [OBS-004] $148,000 `[ps=0]`
+- [OBS-005] ~$264,000 `[ps=0]`
+- [OBS-006] >$12,000 `[ps=0]`
+- [OBS-007] $6.7 million `[ps=0]`
+- [OBS-008] $1.7 million `[ps=0]`
+- [OBS-009] up to 21% faster `[ps=0]`
+- [OBS-011] ~$10 million expected, profitable `[ps=0]`
+- [OBS-012] ~$100 million `[ps=0]`

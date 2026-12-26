@@ -16,11 +16,11 @@ source_file: "2001 kickoff - research.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 3.0
-prescience_mean: 0.21
+prescience_mean: null
 prescience_obs_count: 14
 ---
 
@@ -40,17 +40,17 @@ _Published 2001, author **Peter S. Kastner / Aberdeen Group**, type **employer-r
 
 ## Top observations
 
-- Content N to N+1; Go-To Person roles; Practice Collateral; Granese (Forecasts); Retainers (Analyst/Sales renewal); Surveys (Hurley); Video (Haughton); Launch/Webcast (Wright, Granese, Bishop); Viewpoint/Insight (MDs/Research Council) `[ps=3]`
-- Chief Research Officer > Sr. VP Operations > VP Advanced R&D; Research Council; Research Director > Senior Analyst > Research Analyst; Managing Director; VP and Practice Director; Technical Editing; Research Associates; Thought Leadership; Operational Management `[ps=0]`
-- Research Council Chairperson `[ps=0]`
-- Recommend new research initiatives; identify trends; establish practice standards and quality; review/approve new analyst practice launches; approve thought-leadership initiatives `[ps=0]`
-- Establishes product definition, content, pricing; reviews product ideas for efficacy; ensures coordination between research, marketing, ETI, sales when products launched or revised `[ps=0]`
-- Drive research methodologies (internal/external); training and new-analyst development; new technology practice and business opportunity development; product development within Research; market forecasts; research content reuse `[ps=0]`
-- $18.7 million `[ps=0]`
-- $26.0 million `[ps=0]`
-- Manage GROWTH; emphasize Thought Leadership; enhance Training and Development; create consistency and methodological approaches; develop performance standards; increase productivity and quality `[ps=0]`
-- Over $0.5 million plus $0.5 million transferred to Core `[ps=0]`
-- Over $0.7 million `[ps=0]`
-- $1.270 million; major objective: exceed break-even to accretive `[ps=0]`
-- Establish significant European presence for CEC, E-BEA, CRM, Professional Services practice areas; train new analysts quickly; publish to enhance revenue; leverage Aberdeen resources `[ps=0]`
-- Organic growth; Divisional revenue transfers; New-hire revenue `[ps=0]`
+- [OBS-013] Content N to N+1; Go-To Person roles; Practice Collateral; Granese (Forecasts); Retainers (Analyst/Sales renewal); Surveys (Hurley); Video (Haughton); Launch/Webcast (Wright, Granese, Bishop); Viewpoint/Insight (MDs/Research Council) `[ps=3]`
+- [OBS-001] Chief Research Officer > Sr. VP Operations > VP Advanced R&D; Research Council; Research Director > Senior Analyst > Research Analyst; Managing Director; VP and Practice Director; Technical Editing; Research Associates; Thought Leadership; Operational Management `[ps=0]`
+- [OBS-002] Research Council Chairperson `[ps=0]`
+- [OBS-003] Recommend new research initiatives; identify trends; establish practice standards and quality; review/approve new analyst practice launches; approve thought-leadership initiatives `[ps=0]`
+- [OBS-004] Establishes product definition, content, pricing; reviews product ideas for efficacy; ensures coordination between research, marketing, ETI, sales when products launched or revised `[ps=0]`
+- [OBS-005] Drive research methodologies (internal/external); training and new-analyst development; new technology practice and business opportunity development; product development within Research; market forecasts; research content reuse `[ps=0]`
+- [OBS-006] $18.7 million `[ps=0]`
+- [OBS-007] $26.0 million `[ps=0]`
+- [OBS-008] Manage GROWTH; emphasize Thought Leadership; enhance Training and Development; create consistency and methodological approaches; develop performance standards; increase productivity and quality `[ps=0]`
+- [OBS-009] Over $0.5 million plus $0.5 million transferred to Core `[ps=0]`
+- [OBS-010] Over $0.7 million `[ps=0]`
+- [OBS-011] $1.270 million; major objective: exceed break-even to accretive `[ps=0]`
+- [OBS-012] Establish significant European presence for CEC, E-BEA, CRM, Professional Services practice areas; train new analysts quickly; publish to enhance revenue; leverage Aberdeen resources `[ps=0]`
+- [OBS-014] Organic growth; Divisional revenue transfers; New-hire revenue `[ps=0]`

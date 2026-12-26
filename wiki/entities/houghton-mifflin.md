@@ -13,7 +13,7 @@ successor: "HarperCollins (trade) / Houghton Mifflin Harcourt (education)"
 years_active: "1832-present"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 2.4
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -24,7 +24,15 @@ prescience_obs_count: 5
 
 ## Summary
 
+Houghton Mifflin operated as a Honeywell shop utilizing 2000-series mainframe hardware ([[study-adl-commercial-engagements-kastner-1972-1979-b8b001|OBS-020]]). The company faced a severe crisis with its new order-entry and inventory system, which was so flawed that bookstores refused to pay invoices and physical inventory counts failed audits ([[study-adl-commercial-engagements-kastner-1972-1979-b8b001|OBS-021]]). This operational failure left Houghton Mifflin unable to close its books, placing the company at risk of suspension from the New York Stock Exchange ([[study-adl-commercial-engagements-kastner-1972-1979-b8b001|OBS-021]]).
 
+The crisis was exacerbated by management decisions, including the firing of the IT manager and the decision to launch the new system on January 1 for accounting convenience ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-037]]). This timing left the company weeks away from being unable to close its books ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-069]]). The situation required significant remediation, including the re-running of more than 100 days of production data to satisfy New York Stock Exchange reporting requirements ([[study-adl-commercial-engagements-kastner-1972-1979-b8b001|OBS-022]]).
+
+The project environment was described as having a "Watergate" atmosphere, necessitating meticulous personal record-keeping to serve as a forensic trail in anticipation of litigation ([[study-management-skills-learned-1969-3e75d0|OBS-002]]). This context served as a formative example for reading corporate health signals ([[study-translating-early-skills-and-experiences-15bb2d|OBS-012]]). The operational instability was further illustrated by an incident where a teenager driving cards, tapes, and disks to the Honeywell regional data center on Route 128 flipped a van ([[study-adl-commercial-engagements-kastner-1972-1979-b8b001|OBS-023]]).
+
+Kastner, while at Arthur D. Little, rescued the troubled IT project for Houghton Mifflin ([[study-volume-1-appendix-career-timeline|OBS-018]]). The engagement highlighted that the root cause of technology project failure is rarely technical, but rather political, managerial, and financial misalignment surrounding mis-scoped or mis-governed projects ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-039]]). The experience also underscored the incompatibility of tools and habits developed on IBM hardware when transitioning to Honeywell systems ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-038]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

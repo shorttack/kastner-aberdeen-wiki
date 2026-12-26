@@ -3,7 +3,7 @@ title: "Digital Alpha Microprocessor"
 slug: "alpha-processor"
 page_type: "technology"
 tags: ["type/technology", "category/platform", "era/1992-2004"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "alpha-processor"
 category: "platform"
@@ -13,18 +13,13 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 7
 prescience_max: 4.0
-prescience_mean: 1.1
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
 # Digital Alpha Microprocessor
 
 > 10-50% performance advantage over Intel for floating-point NT workstations; future uncertain post-Compaq merger
-
-
-## Summary
-
-
 
 
 ## Top observations

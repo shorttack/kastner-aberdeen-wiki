@@ -16,11 +16,11 @@ source_file: "DECtp-on-VAXclusters-thoughts-1988-03-5.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -40,11 +40,11 @@ _Published 1988, author **Bill Zahavi, DEC TP Systems Performance Analysis (HYPE
 
 ## Top observations
 
-- major-obstacle-for-VAXcluster-Debit-Credit `[ps=0]`
-- 15 `[ps=0]`
-- 7.5 `[ps=0]`
-- flat-files-only-RMS-Hash `[ps=0]`
-- not-available-in-DEC-stack `[ps=0]`
-- excluded-from-Style-3 `[ps=0]`
-- TP-Databases-VMS `[ps=0]`
-- HYPER-BZAHAVI-MRO1-1-A65 `[ps=0]`
+- [OBS-001] major-obstacle-for-VAXcluster-Debit-Credit `[ps=0]`
+- [OBS-002] 15 `[ps=0]`
+- [OBS-003] 7.5 `[ps=0]`
+- [OBS-004] flat-files-only-RMS-Hash `[ps=0]`
+- [OBS-005] not-available-in-DEC-stack `[ps=0]`
+- [OBS-006] excluded-from-Style-3 `[ps=0]`
+- [OBS-007] TP-Databases-VMS `[ps=0]`
+- [OBS-008] HYPER-BZAHAVI-MRO1-1-A65 `[ps=0]`

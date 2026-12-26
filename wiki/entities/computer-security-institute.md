@@ -11,7 +11,7 @@ sector: "infosec-research"
 status: "dissolved"
 successor: "ceased 2011"
 years_active: "1974-2011"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

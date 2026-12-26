@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 1.5
+prescience_mean: 3.4
 prescience_obs_count: 10
 ---
 
@@ -32,15 +32,30 @@ prescience_obs_count: 10
 _Published 1987, author **Computerworld (staff reporter)**, type **trade-press-news-feature**._
 
 
+## Summary
+
+The study examines the U.S. fault-tolerant computer market in 1987, characterizing the competitive landscape as a "two-man fight" between Stratus Computer, Inc. and Tandem Computers, Inc. [OBS-005]. IBM was described as being "on the edge" and unable to land a solid punch in this sector [OBS-005]. The analysis highlights various market participants, including NCR, Parallel Computers Co., and new entrant Tolerant Systems Inc., each pursuing specific low-cost or niche strategies [OBS-006][OBS-007][OBS-008][OBS-009].
+
+Pete Kastner, identified as the manager of marketing development at Stratus, provided a primary forecast for the industry [OBS-001]. He predicted that the U.S. fault-tolerant market would reach $2 billion in 1987 and grow at a rate of 40-50% per year through 1990 [OBS-002]. Kastner attributed this growth to drivers such as financial services, brokerage, point-of-sale, and shop-floor applications [OBS-002].
+
+In contrast, International Resource Development offered a more conservative estimate, projecting the market at $1 billion for 1987 and rising to $1.2 billion by 1990 [OBS-003]. Van Weathers of Dataquest provided a parallel analysis, citing the expansion of target markets, such as telecommunications and point-of-sale, alongside continuing price and performance pressure on transaction processing systems [OBS-004].
+
+The material details specific product strategies, including Tandem’s introduction of low-cost systems with expandable processor counts [OBS-006]. NCR was noted for its low-cost fault-tolerant point-of-sale systems priced between $25,000 and $45,000 [OBS-007]. Parallel Computers Co. targeted Unix-based systems for telecommunications and niche applications like law enforcement [OBS-008]. Tolerant Systems Inc. aimed its low-cost systems at banking, telecommunications, manufacturing, and the federal government [OBS-009].
+
+An example of market application cited is Illinois Bell's Networker telephone-network monitoring system, which was built on a Parallel Computers fault-tolerant system and included battery backup [OBS-010].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Two big developments: target-market expansion and price/performance pressure on TPS `[ps=4]`
-- Targeting Unix-based systems at telecom and niche apps like law enforcement `[ps=4]`
-- Two-man fight: Stratus vs Tandem; IBM on edge unable to land solid punch `[ps=3]`
-- Recently introduced series of low-cost systems with expandable processor counts `[ps=3]`
-- $25,000-$45,000 low-cost fault-tolerant POS systems `[ps=3]`
-- Pete Kastner, manager of marketing development at Stratus `[ps=0]`
-- banking, telecommunications, manufacturing, federal government `[ps=0]`
-- Telephone-network trouble monitoring; battery backup; FT system core `[ps=0]`
-- U.S. fault-tolerant market $2B in 1987, growing 40-50% per year through 1990 `[ps=-1]`
-- $1B in 1987, $1.2B by 1990 (more conservative) `[ps=-1]`
+- [OBS-004] Two big developments: target-market expansion and price/performance pressure on TPS `[ps=4]`
+- [OBS-008] Targeting Unix-based systems at telecom and niche apps like law enforcement `[ps=4]`
+- [OBS-005] Two-man fight: Stratus vs Tandem; IBM on edge unable to land solid punch `[ps=3]`
+- [OBS-006] Recently introduced series of low-cost systems with expandable processor counts `[ps=3]`
+- [OBS-007] $25,000-$45,000 low-cost fault-tolerant POS systems `[ps=3]`
+- [OBS-001] Pete Kastner, manager of marketing development at Stratus `[ps=0]`
+- [OBS-009] banking, telecommunications, manufacturing, federal government `[ps=0]`
+- [OBS-010] Telephone-network trouble monitoring; battery backup; FT system core `[ps=0]`
+- [OBS-002] U.S. fault-tolerant market $2B in 1987, growing 40-50% per year through 1990 `[ps=-1]`
+- [OBS-003] $1B in 1987, $1.2B by 1990 (more conservative) `[ps=-1]`

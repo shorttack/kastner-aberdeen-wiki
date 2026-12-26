@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -34,6 +34,6 @@ _Published 2005, author **Aberdeen Group**, type **vendor-snapshot**._
 
 ## Top observations
 
-- **M** embership dues for **Aberdeen** _**Access**_ are a modest $399, making the program available to executives, managers, and change leaders alike. `[ps=0]`
-- **Save** $150 during this _Grand Opening_ period, ending October 15[th] . `[ps=0]`
-- ESPECIALLY FOR CHANGE LEADERS WHAT YOU GET HOW TO JOIN **T** he **Aberdeen** _**Access**_ program gives you all **I** n addition to the benefits mentioned above, Membership dues For **Aberdeen** _**Access**_ are a the frameworks and data for turning insights **Aberdeen** _**Access**_ members are offered tools modest $399, making the program available to into plans that will help your company that  `[ps=0]`
+- [OBS-001] **M** embership dues for **Aberdeen** _**Access**_ are a modest $399, making the program available to executives, managers, and change leaders alike. `[ps=0]`
+- [OBS-002] **Save** $150 during this _Grand Opening_ period, ending October 15[th] . `[ps=0]`
+- [OBS-003] ESPECIALLY FOR CHANGE LEADERS WHAT YOU GET HOW TO JOIN **T** he **Aberdeen** _**Access**_ program gives you all **I** n addition to the benefits mentioned above, Membership dues For **Aberdeen** _**Access**_ are a the frameworks and data for turning insights **Aberdeen** _**Access**_ members are offered tools modest $399, making the program available to into plans that will help your company that  `[ps=0]`

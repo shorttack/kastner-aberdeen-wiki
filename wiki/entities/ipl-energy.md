@@ -11,7 +11,7 @@ sector: "energy-pipelines"
 status: "renamed"
 successor: "Enbridge Inc. (2001)"
 years_active: "1949-2001"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

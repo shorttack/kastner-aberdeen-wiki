@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "1996-present"
 lifecycle_at_study: "growth"
 lifecycle_current: "legacy"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 3.0
-prescience_obs_count: 2
+prescience_mean: null
+prescience_obs_count: 5
 ---
 
 # ActiveX / COM / DCOM
@@ -25,4 +25,7 @@ prescience_obs_count: 2
 ## Top observations
 
 - Microsoft succeeded on client but .NET replaced COM/DCOM; CORBA declined on both tiers `[ps=4]` — [[study-develo~1-d25652]]
+- ole_automation_integrated `[ps=2]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Microsoft DCOM will by default become primary means of communications between objects; CORBA will bridge to DCOM on client-side `[ps=2]` — [[study-develo~1-d25652]]
+- linkworks_will_leverage_dcom_as_microsoft_delivers `[ps=1]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
+- evolved_to_dotnet_then_deprecated `[ps=0]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]

@@ -11,20 +11,26 @@ sector: "management consulting"
 status: "dissolved"
 successor: "Dissolved as ADL division; assets distributed within ADL parent"
 years_active: "1970s-1980s"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 1.75
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # Arthur D. Little Systems, Inc. (ADLS)
 
-> Custom-systems division of ADL responsible for fault-tolerant minicomputer dispatch systems for police/fire (911 CAD).
+> Custom-systems division of ADL responsible for fault-tolerant minicomputer dispatch systems for police/fire (911 CAD). Related record: arthur-d-little (Arthur D. Little, Inc.), the parent firm.
 
 
 ## Summary
 
+Arthur D. Little Systems, Inc. (ADLS) operated as a management consulting firm in Cambridge, Massachusetts, during the 1970s and 1980s ([[study-volume-1-about-the-author|OBS-019]]). The organization attracted specific talent groups, such as several alumni from PHI who joined in 1972 ([[study-volume-1-ch02-physics-of-the-machine-1969-1972|OBS-037]]). These hires described themselves as a "small, seasoned rescue squad" rather than traditional consultants, noting they were recruited for their practical knowledge of how systems actually functioned rather than theoretical expectations ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-002]]).
 
+The firm’s practice scope included specialized technical and public safety engagements. In 1975, the ADLS Public Safety Group developed custom fault-tolerant minicomputer systems for police dispatching in cities including Boston, Philadelphia, Minneapolis, Aurora, Colorado, and St. Petersburg, Florida ([[study-adl-public-safety-911-cad-systems-1973-1979-b8a001|OBS-019]]). Individual consultants within the firm, such as Kastner, handled diverse projects during this period, including work for a federal university hospital in Rio de Janeiro in 1972 ([[study-volume-1-about-the-author|OBS-021]]), municipal police departments in Florida and Virginia in 1973 ([[study-volume-1-about-the-author|OBS-022]]), and a paper mill in Louisiana in 1974 ([[study-volume-1-about-the-author|OBS-023]]).
+
+By 1978, the firm faced significant accounting irregularities related to its OEM contracts. Management had been booking volume discounts as instant profit before the necessary sales volume to generate those discounts was achieved ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-045]]). This practice constituted a classic case of earnings inflation and created a pending liability ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-045]]). A midyear audit that same year revealed this structure, identifying the pre-booked discounts as a liability that would eventually need to be reversed ([[study-volume-1-ch03-physics-of-consulting-1972-1979|OBS-061]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

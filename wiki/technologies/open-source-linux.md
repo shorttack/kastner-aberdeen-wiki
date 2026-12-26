@@ -11,7 +11,7 @@ vendor: "Open Source Community"
 era: "2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Open source / Linux development is extremely active. Linux kernel, open-source ecosystem, and Linux-based development continue to dominate cloud, embedded, and server markets.', 'source': 'https://www.kernel.org/'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

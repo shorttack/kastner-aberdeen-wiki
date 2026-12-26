@@ -34,15 +34,15 @@ _Published 1996, author **Peter S. Kastner (Aberdeen Group)**, type **employer-r
 
 ## Top observations
 
-- Founded in 1988 to provide custom consulting with a realistic business perspective.
-- Aberdeen says its emphasis is identifying and advancing the enterprise value of computing technologies.
-- Aberdeen states that it provides market and technology dynamics assessment to both technology user and supplier clients.
-- Aberdeen contrasts its custom-research orientation with what it calls the one-size-fits-all approach of other market researchers and presents itself as an industry resource quoted by business, industry, and financial media.
-- The presentation is explicitly customized for Mercury One-2-One as the client audience.
-- Aberdeen organizes its practice taxonomy around Enterprise Topology, Application Development & Acquisition, Networking & Systems Management, Systems Software, and Hardware.
-- Aberdeen says customers are focusing planning energy on RDBMS and supply chain management topics.
-- Aberdeen lists client-server tools and objects among the solution areas where customers are concentrating planning effort.
-- Aberdeen lists ERP and workflow among the solution areas where customers are concentrating planning effort.
-- Aberdeen lists OLAP, electronic commerce, and wireless among the solution areas where customers are concentrating planning effort.
-- Aberdeen describes its research methods as RAMP, focus groups, surveys, ongoing consultation through Professional Executive Services clients, and regular briefings with cross-industry IT supplier executives.
-- Aberdeen says its custom consulting for IT users and business executives includes IT audits and reviews, evaluation of new market opportunities, strategic and tactical IT planning, acquisition and evaluation support, and implementation strategies.
+- [OBS-001] Founded in 1988 to provide custom consulting with a realistic business perspective.
+- [OBS-002] Aberdeen says its emphasis is identifying and advancing the enterprise value of computing technologies.
+- [OBS-003] Aberdeen states that it provides market and technology dynamics assessment to both technology user and supplier clients.
+- [OBS-004] Aberdeen contrasts its custom-research orientation with what it calls the one-size-fits-all approach of other market researchers and presents itself as an industry resource quoted by business, industry, and financial media.
+- [OBS-005] The presentation is explicitly customized for Mercury One-2-One as the client audience.
+- [OBS-006] Aberdeen organizes its practice taxonomy around Enterprise Topology, Application Development & Acquisition, Networking & Systems Management, Systems Software, and Hardware.
+- [OBS-007] Aberdeen says customers are focusing planning energy on RDBMS and supply chain management topics.
+- [OBS-008] Aberdeen lists client-server tools and objects among the solution areas where customers are concentrating planning effort.
+- [OBS-009] Aberdeen lists ERP and workflow among the solution areas where customers are concentrating planning effort.
+- [OBS-010] Aberdeen lists OLAP, electronic commerce, and wireless among the solution areas where customers are concentrating planning effort.
+- [OBS-011] Aberdeen describes its research methods as RAMP, focus groups, surveys, ongoing consultation through Professional Executive Services clients, and regular briefings with cross-industry IT supplier executives.
+- [OBS-012] Aberdeen says its custom consulting for IT users and business executives includes IT audits and reviews, evaluation of new market opportunities, strategic and tactical IT planning, acquisition and evaluation support, and implementation strategies.

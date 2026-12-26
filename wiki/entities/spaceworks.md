@@ -11,9 +11,9 @@ sector: "Internet Software / e-Commerce"
 status: "dissolved"
 successor: "unknown"
 years_active: "1990s-2000s"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.38
+prescience_mean: 3.8
 prescience_obs_count: 8
 ---
 

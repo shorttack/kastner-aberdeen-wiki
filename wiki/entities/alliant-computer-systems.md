@@ -9,11 +9,11 @@ entity_id: "alliant-computer-systems"
 entity_type: "company"
 sector: "minisupercomputer"
 status: "dissolved"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1982-1992"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

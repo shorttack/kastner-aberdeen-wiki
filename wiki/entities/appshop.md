@@ -9,9 +9,9 @@ entity_id: "appshop"
 entity_type: "company"
 sector: "application-service-providers"
 status: "dissolved"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1999-2002"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

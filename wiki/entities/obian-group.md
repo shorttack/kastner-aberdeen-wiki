@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "obian-group"
 entity_type: "company"
 sector: "technology consulting"
-status: "unknown [REVIEW]"
+status: "Deferred Review"
 successor: ""
 years_active: "post-Aberdeen"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -11,7 +11,7 @@ sector: "state-public-safety"
 status: "unknown"
 successor: ""
 years_active: "1970s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

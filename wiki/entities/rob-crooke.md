@@ -13,13 +13,13 @@ successor: ""
 years_active: "1990s-2020s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Rob Crooke
 
-> VP; GM of Business Client Group. [REVIEW]
+> VP; GM of Business Client Group. (Deferred Review)
 
 
 ## Top observations

@@ -13,7 +13,7 @@ lifecycle_at_study: "prerelease"
 lifecycle_current: "acquired-product"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

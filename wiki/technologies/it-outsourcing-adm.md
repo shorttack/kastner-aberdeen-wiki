@@ -13,7 +13,7 @@ lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Application Development & Maintenance (ADM) outsourcing is an active, large market. IT services firms (Wipro, Infosys, TCS, Accenture) actively provide ADM services. Market continues to grow.', 'source': 'General IT services market'}"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.6
+prescience_mean: null
 prescience_obs_count: 10
 ---
 

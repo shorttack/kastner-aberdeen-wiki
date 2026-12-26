@@ -11,9 +11,9 @@ sector: "computer-executive"
 status: "retired"
 successor: ""
 years_active: "1970s-present"
-occurrence_count: 3
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -24,7 +24,11 @@ prescience_obs_count: 5
 
 ## Summary
 
+William E. Foster served as the Chief Executive Officer of Stratus ([[study-computerworld-stratus-xa2000-launch-1987-d9d143|OBS-003]]). In 1981, he described the company’s strategic positioning as an alternative to Tandem ([[study-businessweek-stratus-launch-fail-safe-ba-82c028|OBS-010]]). By 1987, Foster reported that Stratus had tripled the high end of its computer performance while simultaneously reducing the cost per transaction by half ([[study-boston-globe-stratus-xa2000-launch-1987--218ffd|OBS-005]]).
 
+Regarding market dynamics, Foster forecasted that the transaction processing systems (TPS) market possessed an insatiable appetite, predicting 45% annual growth over the subsequent five years ([[study-computerworld-stratus-xa2000-launch-1987-d9d143|OBS-004]]). He also identified Digital as an increasingly significant factor in the competitive landscape, expecting them to become Stratus’s biggest competitor over time ([[study-boston-globe-stratus-xa2000-launch-1987--218ffd|OBS-006]]).
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations

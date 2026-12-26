@@ -11,21 +11,29 @@ vendor: "SAP AG"
 era: "1996-2015"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 2.88
-prescience_obs_count: 16
+prescience_mean: 3.75
+prescience_obs_count: 20
 ---
 
 # AcceleratedSAP (ASAP)
 
 > Evolved into SAP Activate methodology; ASAP branding retired ~2015
+>
+> [merged from acceleratedsap] Implementation methodology with Road Map, best practices, templates; predecessor to SAP Activate; still referenced in S/4HANA migration
+>
+> [merged from sap-acceleratedsap] Rapid implementation methodology addressing protracted implementation complaints; supports middle market
+>
+> [merged from sap-asap] Rapid implementation methodology added by SAP to address protracted implementation complaints
 
 
 ## Top observations
 
+- AcceleratedSAP evolved into SAP Activate methodology (2015); continues as standard SAP implementation framework for S/4HANA `[ps=5]` — [[study-1997-teamsap-a3591b]]
 - Not suitable for large-scale reengineering; optimal for standard process adoption `[ps=5]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - ASAP became global standard; superseded by SAP Activate methodology for S/4HANA in 2015 `[ps=5]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
+- First branded implementation solutions directly supported by SAP; SAP-derived resource estimates; shared project strategies; standardized across geographies `[ps=4]` — [[study-1997-teamsap-a3591b]]
 - Project Preparation — Organizational Readiness `[ps=4]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - Simulation — R/3 Knowledge Transfer To Customers `[ps=4]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - Final Preparation — Testing interfaces and end-user acceptance `[ps=4]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
@@ -34,6 +42,8 @@ prescience_obs_count: 16
 - First branded implementation solution developed and directly supported by SAP `[ps=4]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - Most National Implementation Partners strongly embraced ASAP and plan to incorporate into service offerings `[ps=4]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - ASAP will become the standard implementation path for mid-market R/3 globally `[ps=4]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
+- AcceleratedSAP Partner; Powered By AcceleratedSAP (Global Logo); Certified Business Solutions (sub-$200M revenue) `[ps=3]` — [[study-1997-teamsap-a3591b]]
+- Ability to turn on a dime — simultaneously reengineer and gain rapid operational improvements `[ps=2]` — [[study-1997-teamsap-a3591b]]
 - Business Blueprint — Define Business Requirements (3-4 weeks in 6-month project) `[ps=2]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - Companies completing ASAP Phase 1 will need far fewer external resources for subsequent ASAP phases `[ps=2]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - Validation — Configuration Finalized and Knowledge Transfer Continued `[ps=0]` — [[study-aberdeen-1997-acceleratedsap-strategy]]

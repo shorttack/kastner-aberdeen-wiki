@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 0.29
+prescience_mean: null
 prescience_obs_count: 35
 ---
 
@@ -38,30 +38,43 @@ prescience_obs_count: 35
 _Published 1998, author **Peter Kastner; Thomas Willmott; John Logan**, type **advisory-report**._
 
 
+## Summary
+
+The Aberdeen Group study examined Hewlett-Packard’s high availability (HA) marketing strategy following a meeting with HP personnel in October 1998 [Abstract]. Field research conducted for the report confirmed that more than 40% of commercial server buyers considered availability an important buying attribute across both NT and Unix markets [OBS-001]. The analysis also covered competitive positioning against IBM, Sun, and Compaq, noting that IBM and Compaq were not pursuing end-to-end HA, while Sun’s clustering capability was rated poor to fair and lacked an end-to-end HA concept [OBS-012], [OBS-013], [OBS-014], [OBS-016].
+
+Key findings indicated that an end-to-end HA message was credible and offered a defendable, sustainable position for HP [OBS-002], [OBS-004]. However, the study noted that a single Unix system’s HA rating was average [OBS-005]. The report recommended that HP broaden the application scope of HA beyond Unix OLTP [OBS-018] and transition away from the "five nines" terminology, as executive understanding of this term was low [OBS-010], [OBS-011]. Additionally, the study identified high value in differentiating through HAO remote monitoring, though it noted a high barrier related to the services component [OBS-021], [OBS-022].
+
+The report advised HP to bundle ServiceGuard, recommending its continuation, although it noted that an NT version of ServiceGuard was unavailable at the time [OBS-006], [OBS-007], [OBS-031]. It also recommended the acquisition of Marathon Technologies to address NT fault tolerance [OBS-008]. The material states that this acquisition by HP did not occur [OBS-009].
+
+Regarding forecasts, the study projected that the end-to-end HA message would have a lifespan of 12 to 18 months [OBS-003]. It also forecasted that parity between NT and Unix HA capabilities would be a longer-term development, with NT HA improvements confirmed as gradual [OBS-019], [OBS-020].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- broaden-beyond-unix-oltp `[ps=4]`
-- continued-as-hpe-serviceguard `[ps=4]`
-- defendable-and-sustainable `[ps=2]`
-- 40 `[ps=0]`
-- credible `[ps=0]`
-- 12-18 `[ps=0]`
-- average `[ps=0]`
-- recommended `[ps=0]`
-- unavailable `[ps=0]`
-- recommended `[ps=0]`
-- did-not-occur `[ps=0]`
-- transition-away-recommended `[ps=0]`
-- low-among-executives `[ps=0]`
-- not-pursued `[ps=0]`
-- poor-to-fair `[ps=0]`
-- absent `[ps=0]`
-- rack-mounted-clusters-only `[ps=0]`
-- not-pursued `[ps=0]`
-- installed-base-only `[ps=0]`
-- longer-term `[ps=0]`
-- confirmed-gradual `[ps=0]`
-- high `[ps=0]`
-- high `[ps=0]`
-- direct-and-indirect `[ps=0]`
-- telcos-finance-retail `[ps=0]`
+- [OBS-018] broaden-beyond-unix-oltp `[ps=4]`
+- [OBS-031] continued-as-hpe-serviceguard `[ps=4]`
+- [OBS-004] defendable-and-sustainable `[ps=2]`
+- [OBS-001] 40 `[ps=0]`
+- [OBS-002] credible `[ps=0]`
+- [OBS-003] 12-18 `[ps=0]`
+- [OBS-005] average `[ps=0]`
+- [OBS-006] recommended `[ps=0]`
+- [OBS-007] unavailable `[ps=0]`
+- [OBS-008] recommended `[ps=0]`
+- [OBS-009] did-not-occur `[ps=0]`
+- [OBS-010] transition-away-recommended `[ps=0]`
+- [OBS-011] low-among-executives `[ps=0]`
+- [OBS-012] not-pursued `[ps=0]`
+- [OBS-013] poor-to-fair `[ps=0]`
+- [OBS-014] absent `[ps=0]`
+- [OBS-015] rack-mounted-clusters-only `[ps=0]`
+- [OBS-016] not-pursued `[ps=0]`
+- [OBS-017] installed-base-only `[ps=0]`
+- [OBS-019] longer-term `[ps=0]`
+- [OBS-020] confirmed-gradual `[ps=0]`
+- [OBS-021] high `[ps=0]`
+- [OBS-022] high `[ps=0]`
+- [OBS-023] direct-and-indirect `[ps=0]`
+- [OBS-024] telcos-finance-retail `[ps=0]`

@@ -13,13 +13,15 @@ successor: ""
 years_active: "1999-2007"
 occurrence_count: 1
 prescience_max: 1.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Xcelera.com
 
 > Publicly traded Internet holding company (Amex: XLA); parent of Mirror Image Internet
+>
+> [merged from xcelera-com] unded in 1997, Mirror Image is a wholly owned subsidiary of Xcelera.com, a publicly traded Internet holding company (Amex: XLA). Mi
 
 
 ## Top observations

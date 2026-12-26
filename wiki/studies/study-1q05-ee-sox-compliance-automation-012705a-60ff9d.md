@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 2.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -32,8 +32,19 @@ prescience_obs_count: 3
 _Published 2005, author **Aberdeen Group**, type **benchmark**._
 
 
+## Summary
+
+The 2005 benchmark report, led by analyst Jim Hurley in the first quarter of that year, examined how enterprises invested in and automated Sarbanes-Oxley (SOX) compliance processes [OBS-003]. The study specifically benchmarked spending on compliance automation against organizational performance outcomes to understand the relationship between financial investment and operational results [OBS-003].
+
+Early findings indicated that best-in-class companies were instituting a continuous operational excellence program throughout the firm, including business units, finance, and IT [OBS-001]. This approach aimed to link business strategy with execution in order to improve operating results [OBS-001].
+
+The benchmark results were intended to enable firms to make improvements that accelerate results from laggard status to industry norm and then to best-in-class performance [OBS-002]. Additionally, the study provided insight into which automation solutions were appropriate for these improvements [OBS-002].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- The early findings also indicate that best-in-class companies are instituting a continuous operational excellence program throughout the firm — business units, finance, and IT — to link business strategy with execution to improve operating results. `[ps=4]`
-- The benchmark results will enable firms to make improvements to accelerate results from laggards, to industry norm, to best-in-class; while providing insight into which automation solutions are appropriate. `[ps=4]`
-- This study analyzes SOX Compliance & Automation Benchmark Report using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] The early findings also indicate that best-in-class companies are instituting a continuous operational excellence program throughout the firm — business units, finance, and IT — to link business strategy with execution to improve operating results. `[ps=4]`
+- [OBS-002] The benchmark results will enable firms to make improvements to accelerate results from laggards, to industry norm, to best-in-class; while providing insight into which automation solutions are appropriate. `[ps=4]`
+- [OBS-003] This study analyzes SOX Compliance & Automation Benchmark Report using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

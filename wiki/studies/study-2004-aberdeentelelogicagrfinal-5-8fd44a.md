@@ -34,18 +34,18 @@ _Published 2004, author **Aberdeen Group**, type **consulting-report**._
 
 ## Top observations
 
-- $25,000
-- Gold
-- 50% on execution; 50% on delivery of first white paper draft (by Aug 31) or per schedule
-- 2 hours per month
-- 2 webinars (includes replay rights for 1 year)
-- Quarterly
-- Press quotes, press inquiries, VC inquiries, Snapshot, webinars, newsletter advertising
-- 5-6 page executive white paper on UML; 5 Telelogic user interviews
-- Aberdeen retains copyright; client gets 1-year non-exclusive license to post on intranet/extranet/web
-- 30 days from invoice date; USD; applicable state/local taxes apply
-- Services not cancelable unless agreed in writing; Aberdeen retains sums paid
-- Commonwealth of Massachusetts; MA state or federal courts; exclusive jurisdiction
-- Maximum: actual payments received for the deliverable; no consequential/indirect damages
-- Webinar (hosted): $6,000; Webinar (with leads): $10,000; White paper: $30,000-$40,000; Profile: $20,000-$25,000; 1-day consulting: $6,000; Speaking: $6,000+expenses
-- 1-year license from delivery of final HTML/PDF; intranet or WWW posting rights
+- [OBS-001] $25,000
+- [OBS-002] Gold
+- [OBS-003] 50% on execution; 50% on delivery of first white paper draft (by Aug 31) or per schedule
+- [OBS-004] 2 hours per month
+- [OBS-005] 2 webinars (includes replay rights for 1 year)
+- [OBS-006] Quarterly
+- [OBS-007] Press quotes, press inquiries, VC inquiries, Snapshot, webinars, newsletter advertising
+- [OBS-008] 5-6 page executive white paper on UML; 5 Telelogic user interviews
+- [OBS-009] Aberdeen retains copyright; client gets 1-year non-exclusive license to post on intranet/extranet/web
+- [OBS-010] 30 days from invoice date; USD; applicable state/local taxes apply
+- [OBS-011] Services not cancelable unless agreed in writing; Aberdeen retains sums paid
+- [OBS-012] Commonwealth of Massachusetts; MA state or federal courts; exclusive jurisdiction
+- [OBS-013] Maximum: actual payments received for the deliverable; no consequential/indirect damages
+- [OBS-014] Webinar (hosted): $6,000; Webinar (with leads): $10,000; White paper: $30,000-$40,000; Profile: $20,000-$25,000; 1-day consulting: $6,000; Speaking: $6,000+expenses
+- [OBS-015] 1-year license from delivery of final HTML/PDF; intranet or WWW posting rights

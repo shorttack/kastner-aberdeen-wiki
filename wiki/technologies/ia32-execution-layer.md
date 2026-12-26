@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'The IA-32 Execution Layer was a software layer for running 32-bit code on Itanium. Intel removed hardware x86 support from Itanium 2 (Montecito) in 2006. Itanium itself discontinued 2021.', 'source': 'https://www.channelinsider.com/tech-companies/intel-drops-hardware-based-32-bit-capabilties-in-itanium/'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

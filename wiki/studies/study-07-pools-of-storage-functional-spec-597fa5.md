@@ -34,23 +34,23 @@ _Published 2003, author **Peter Kastner (executive sponsor); Jay Erikson (primar
 
 ## Top observations
 
-- Aberdeen internal use only — under no circumstances to be shared with client Maxtor; separate sanitized version is the official public functional specification
-- Stage 1: Solution Workflow (recommend business process); Stage 2: Competitive Workflow (maturity grid positioning); Stage 3: Financial Framework (KPI analysis); Stage 4: Case for Action (ROI/TCO output)
-- $23101.55 planned development cost (strictly for development and review; excludes content development support and maintenance)
-- 6 weeks: Monday November 24 2003 to Friday January 16 2004
-- Microsoft ASP connecting to SQL Server 2000 on Windows 2000 Servers; IE 5.5+ on Windows; no plugins required
-- Tool generates spreadsheet of registration data and user activity; business case printout/PDF for user's assumptions inputs and recommendations
-- No user persistence; if user terminates before completing all stages user must start over; sequential navigation only
-- Aberdeen provides 3 months hosting; Maxtor can assume hosting or initiate extended agreement with Aberdeen
-- 18 maturity grids required for tool; developed by David Hill Beth Conant and contractor; due December 31 2003
-- Stan Elbaum responsible for Solution Workflow questions (5 questions/5 pools of answers); KPI indicators and calculations; all due December 31 2003
-- What is your ecosystem? What is your role in that ecosystem? What is the asset base of your company? What is your geographical supply chain footprint? How customized are your solutions?
-- User enters two numbers (numerator and denominator of KPI ratio); system displays KPI boundaries for maturity positions; risk/return analysis with conservative/normal/aggressive options
-- Displays optimal financial results (operating profit + annual cash flow + one-time cash flow); desired to-be state; action items; Pools of Storage storage recommendations; generates PDF take-away
-- Future version of tool may superimpose benchmark data on Competitive Framework Diffusion chart if user chooses — design for this future now
-- Content updates may be sold as an update service to Maxtor — no content management system; all content manually entered into database
-- Demonstrate PoS ROI/TCO best practices; reinforce Maxtor's PoS strategy and lexicon; perform at Aberdeen/Maxtor quality level; generate highly qualified information-rich leads from users; build credibility with Maxtor
-- System calculates survey position by adding characteristic weightings for all answers then dividing by total possible points; position with highest percent is Survey Position
-- Living document; version changes tracked in Version Control table; document renamed by appending latest version number; original: PoS Functional Spec v1.0.doc dated 11/25/03
-- Designed to run on 52Kbps dial-up; server holds X user threads; 15-minute session timeout per screen
-- Feedback to Jay Erikson at 970-232-7008 or Jay.Erikson@Aberdeen.com
+- [OBS-001] Aberdeen internal use only — under no circumstances to be shared with client Maxtor; separate sanitized version is the official public functional specification
+- [OBS-002] Stage 1: Solution Workflow (recommend business process); Stage 2: Competitive Workflow (maturity grid positioning); Stage 3: Financial Framework (KPI analysis); Stage 4: Case for Action (ROI/TCO output)
+- [OBS-003] $23101.55 planned development cost (strictly for development and review; excludes content development support and maintenance)
+- [OBS-004] 6 weeks: Monday November 24 2003 to Friday January 16 2004
+- [OBS-005] Microsoft ASP connecting to SQL Server 2000 on Windows 2000 Servers; IE 5.5+ on Windows; no plugins required
+- [OBS-006] Tool generates spreadsheet of registration data and user activity; business case printout/PDF for user's assumptions inputs and recommendations
+- [OBS-007] No user persistence; if user terminates before completing all stages user must start over; sequential navigation only
+- [OBS-008] Aberdeen provides 3 months hosting; Maxtor can assume hosting or initiate extended agreement with Aberdeen
+- [OBS-009] 18 maturity grids required for tool; developed by David Hill Beth Conant and contractor; due December 31 2003
+- [OBS-010] Stan Elbaum responsible for Solution Workflow questions (5 questions/5 pools of answers); KPI indicators and calculations; all due December 31 2003
+- [OBS-011] What is your ecosystem? What is your role in that ecosystem? What is the asset base of your company? What is your geographical supply chain footprint? How customized are your solutions?
+- [OBS-012] User enters two numbers (numerator and denominator of KPI ratio); system displays KPI boundaries for maturity positions; risk/return analysis with conservative/normal/aggressive options
+- [OBS-013] Displays optimal financial results (operating profit + annual cash flow + one-time cash flow); desired to-be state; action items; Pools of Storage storage recommendations; generates PDF take-away
+- [OBS-014] Future version of tool may superimpose benchmark data on Competitive Framework Diffusion chart if user chooses — design for this future now
+- [OBS-015] Content updates may be sold as an update service to Maxtor — no content management system; all content manually entered into database
+- [OBS-016] Demonstrate PoS ROI/TCO best practices; reinforce Maxtor's PoS strategy and lexicon; perform at Aberdeen/Maxtor quality level; generate highly qualified information-rich leads from users; build credibility with Maxtor
+- [OBS-017] System calculates survey position by adding characteristic weightings for all answers then dividing by total possible points; position with highest percent is Survey Position
+- [OBS-018] Living document; version changes tracked in Version Control table; document renamed by appending latest version number; original: PoS Functional Spec v1.0.doc dated 11/25/03
+- [OBS-019] Designed to run on 52Kbps dial-up; server holds X user threads; 15-minute session timeout per screen
+- [OBS-020] Feedback to Jay Erikson at 970-232-7008 or Jay.Erikson@Aberdeen.com

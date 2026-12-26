@@ -11,15 +11,17 @@ vendor: "Microsoft"
 era: "2001-2010s"
 lifecycle_at_study: "novel"
 lifecycle_current: "evolved-into-Surface-Pro"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.36
-prescience_obs_count: 11
+prescience_mean: 2.67
+prescience_obs_count: 12
 ---
 
 # Microsoft Tablet PC
 
 > Subject of cover story; planned 2H 2002 launch
+>
+> [merged from tablet-pc-ms] Windows XP Tablet PC Edition form factor; never mainstreamed; replaced conceptually by iPad 2010
 
 
 ## Top observations
@@ -29,6 +31,7 @@ prescience_obs_count: 11
 - incredibly invested in success `[ps=3]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]
 - huge positioning mistake if narrow appliance `[ps=2]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]
 - $2,000-$2,500 per unit `[ps=1]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]
+- trends will help move the tablet form factor into the mainstream by 2006, when one-third of all corporate notebooks will include tablet capabilities. `[ps=1]` — [[study-technology-news-trends-desktop-pcs-decli-7993aa]]
 - second half 2002 `[ps=0]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]
 - every 8-9 years for most of careers `[ps=0]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]
 - Crusoe family `[ps=0]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]

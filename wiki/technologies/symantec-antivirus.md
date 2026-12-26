@@ -11,7 +11,7 @@ vendor: "Symantec"
 era: "1990s-2010s"
 lifecycle_at_study: "mature"
 lifecycle_current: "rebranded"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

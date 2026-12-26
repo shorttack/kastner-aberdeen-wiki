@@ -11,9 +11,9 @@ vendor: "Oracle/Informix/Sybase/IBM-DB2"
 era: "1980s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.27
+prescience_mean: 3.79
 prescience_obs_count: 22
 ---
 

@@ -11,7 +11,7 @@ sector: "consumer-electronics"
 status: "active"
 successor: "TP Vision (TV division); Philips rebranded to Koninklijke Philips"
 years_active: "1891-present"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Philips Electronics
 
-> al Air Transport Association (IATA), Merck & Co., and Royal Philips Electronics.   ## **Who’s Who**   Gonzalo Naranjo, President and CEO; L
+> al Air Transport Association (IATA), Merck & Co., and Royal Philips Electronics. ## **Who’s Who** Gonzalo Naranjo, President and CEO; L
 
 
 ## Top observations

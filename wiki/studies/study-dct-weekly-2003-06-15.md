@@ -34,24 +34,24 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- Not all that much to comment on this week. With Father's Day past, the best deals are dwindling in number.
-- At Best Buy stores this week, save $100 with Best Buy's mail-in rebate on all computer packages. Also receive no interest financing for 18 months on all these CPU bundles.
-- Save up to $350 on select clearance Desktop Computer Packages and enjoy no interest for 12 months. Circuitcity.com has free shipping on all its online items.
-- CompUSA.com tends to continue selling "older" PC models after BestBuy.com and CircuitCity.com have removed them. This means you can get better deals on models that retailers want off the shelves to make room for the newer versions.
-- Dell's deals include free shipping on all models and free hard drive upgrades. Also look for $50 off instantly on the 4600 line and $100 the 8300 and XPS models.
-- EMachines has once again revamped its line of models. EMachine's newest models launched at the same price points as its former brethren.
-- Gateway.com seems to change its online graphics and layout almost weekly. While these frequent changes are initially confusing, Gateway does endeavor to make its website as user-friendly as possible.
-- Sony.com offers a plethora of models right now, although, like eMachines, the best deals usually come from bundled retail offers. Receive free shipping, and a free Epson C42UX printer after mail-in rebate at Sony Online this week.
-- HP Online offers competitive prices on its retail models, although national retailers usually carry well-priced bundled deals. For a few weeks www.hpshopping.com had the best prices on both HP and Compaq PCs.
-- 1.5" think? All these items can be found at the very affordable price of under $300. This Week's Buying Tips BestBuy At Best Buy stores this week, save $100 wi
-- er $300. This Week's Buying Tips BestBuy At Best Buy stores this week, save $100 with Best Buy's mail-in rebate on all computer packages. Also receive no inter
-- rs free shipping and no interest until January 2004. Circuit City Save up to $350 on select clearance Desktop Computer Packages and enjoy no interest for 12 mont
-- , HP, and Sony. Many of these models are clearance items, but with prices like $369.99 for HP's 505n you should give these PCs a look. CompUSA CompUSA.com tends to
-- free hard drive upgrades. Also look for $50 off instantly on the 4600 line and $100 the 8300 and XPS models. Dell has new 15" and 17" flat panel monitors. This m
-- y Online this week. Sony's newest addition to the RZ line is the PCV-RZ32G for $1299.99 and can only be found at Sony's online site. Customizing a PC at Sony Online
-- will be prime time to get rock-bottom prices on the older PC models.
-- Clearance pricing on pre-refresh models visible in PC Deals corpus Jun 22/29 2003 matching the prediction.
-- Expect to see many of HP-Compaq's current models disappear from online sites except for vendors like http://www.
-- HP announced Compaq brand consolidation June 2003 (CNET 2003-06-16); many pre-merger Compaq-branded online SKUs were retired through Q3 2003 as predicted, with remaining inventory appearing only at third-party liquidators.
-- Circuit City Save up to $350 on select clearance Desktop Computer Packages and enjoy no interest for 12 months.
-- This means you can buy the older E151FPb 15" LCD monitor at a bargain price.
+- [OBS-001] Not all that much to comment on this week. With Father's Day past, the best deals are dwindling in number.
+- [OBS-002] At Best Buy stores this week, save $100 with Best Buy's mail-in rebate on all computer packages. Also receive no interest financing for 18 months on all these CPU bundles.
+- [OBS-003] Save up to $350 on select clearance Desktop Computer Packages and enjoy no interest for 12 months. Circuitcity.com has free shipping on all its online items.
+- [OBS-004] CompUSA.com tends to continue selling "older" PC models after BestBuy.com and CircuitCity.com have removed them. This means you can get better deals on models that retailers want off the shelves to make room for the newer versions.
+- [OBS-005] Dell's deals include free shipping on all models and free hard drive upgrades. Also look for $50 off instantly on the 4600 line and $100 the 8300 and XPS models.
+- [OBS-006] EMachines has once again revamped its line of models. EMachine's newest models launched at the same price points as its former brethren.
+- [OBS-007] Gateway.com seems to change its online graphics and layout almost weekly. While these frequent changes are initially confusing, Gateway does endeavor to make its website as user-friendly as possible.
+- [OBS-008] Sony.com offers a plethora of models right now, although, like eMachines, the best deals usually come from bundled retail offers. Receive free shipping, and a free Epson C42UX printer after mail-in rebate at Sony Online this week.
+- [OBS-009] HP Online offers competitive prices on its retail models, although national retailers usually carry well-priced bundled deals. For a few weeks www.hpshopping.com had the best prices on both HP and Compaq PCs.
+- [OBS-010] 1.5" think? All these items can be found at the very affordable price of under $300. This Week's Buying Tips BestBuy At Best Buy stores this week, save $100 wi
+- [OBS-011] er $300. This Week's Buying Tips BestBuy At Best Buy stores this week, save $100 with Best Buy's mail-in rebate on all computer packages. Also receive no inter
+- [OBS-012] rs free shipping and no interest until January 2004. Circuit City Save up to $350 on select clearance Desktop Computer Packages and enjoy no interest for 12 mont
+- [OBS-013] , HP, and Sony. Many of these models are clearance items, but with prices like $369.99 for HP's 505n you should give these PCs a look. CompUSA CompUSA.com tends to
+- [OBS-014] free hard drive upgrades. Also look for $50 off instantly on the 4600 line and $100 the 8300 and XPS models. Dell has new 15" and 17" flat panel monitors. This m
+- [OBS-015] y Online this week. Sony's newest addition to the RZ line is the PCV-RZ32G for $1299.99 and can only be found at Sony's online site. Customizing a PC at Sony Online
+- [OBS-016] will be prime time to get rock-bottom prices on the older PC models.
+- [OBS-017] Clearance pricing on pre-refresh models visible in PC Deals corpus Jun 22/29 2003 matching the prediction.
+- [OBS-018] Expect to see many of HP-Compaq's current models disappear from online sites except for vendors like http://www.
+- [OBS-019] HP announced Compaq brand consolidation June 2003 (CNET 2003-06-16); many pre-merger Compaq-branded online SKUs were retired through Q3 2003 as predicted, with remaining inventory appearing only at third-party liquidators.
+- [OBS-020] Circuit City Save up to $350 on select clearance Desktop Computer Packages and enjoy no interest for 12 months.
+- [OBS-021] This means you can buy the older E151FPb 15" LCD monitor at a bargain price.

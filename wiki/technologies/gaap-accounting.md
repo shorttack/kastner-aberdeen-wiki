@@ -13,7 +13,7 @@ lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active-standard', 'source': 'https://xbrl.us/xbrl-taxonomy/2024-us-gaap/ — GAAP remains the active US accounting standard framework maintained by FASB; 2024 taxonomy accepted and supported'}"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 4.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

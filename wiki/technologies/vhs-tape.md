@@ -11,7 +11,7 @@ vendor: "Various"
 era: "1976-2003"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'VHS tape is discontinued. Known answer applied.', 'source': 'known'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

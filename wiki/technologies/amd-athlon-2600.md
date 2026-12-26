@@ -25,4 +25,4 @@ prescience_obs_count: 0
 ## Top observations
 
 - $1004 avg (range $900-$1600); 14 snapshots — [[study-dct-amd-athlon-weekly-prices-2002-03]]
-- $1600 on 2002-12-29 → $900 on 2003-12-22 (delta $-700) — [[study-dct-amd-athlon-weekly-prices-2002-03]]
+- $900 on 2002-12-22 → $900 on 2003-04-06 (delta $+0) — [[study-dct-amd-athlon-weekly-prices-2002-03]]

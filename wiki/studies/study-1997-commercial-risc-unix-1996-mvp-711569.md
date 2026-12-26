@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 1.0
+prescience_mean: 2.33
 prescience_obs_count: 35
 ---
 
@@ -38,30 +38,45 @@ prescience_obs_count: 35
 _Published 1997, author **AberdeenGroup**, type **Market Viewpoint**._
 
 
+## Summary
+
+The Aberdeen Group’s 1997 study examined the commercial multiuser RISC/Unix marketplace, documenting 28% revenue growth to $18.2 billion in 1996 [OBS-001] [OBS-002]. This expansion occurred while global PC sales grew by 17% and mainframe revenue declined by 5% [OBS-004] [OBS-005]. The report noted that this 28% growth rate was lower than the 43% growth seen in the prior year [OBS-003].
+
+Hewlett-Packard achieved a 52% market share, driven by strong PA-8000 processor performance and customer loyalty, with its revenue growing by 34% [OBS-006] [OBS-007]. IBM held an 18% share, supported by 20% revenue growth in its RS/6000 line due to LAN-consolidation wins [OBS-008] [OBS-009]. Sun Microsystems experienced a 73% revenue increase, attributed to demand for Internet and web servers and its role as a Java pioneer [OBS-010] [OBS-014].
+
+The report forecasted continued RISC/Unix dominance for enterprise-level production applications through 1998-1999 [OBS-026]. It also projected that Intel’s IA-64 would become a shared future processor platform for both Unix and NT, with a majority of servers adopting IA-64 [OBS-025] [OBS-027]. The study anticipated that NT would not replace Unix but rather coexist in parallel, with Unix preferred for large enterprises and NT for workgroups [OBS-022] [OBS-033].
+
+Later outcomes indicated that the RISC/Unix market contracted rather than grew in 1997, contrary to the trajectory implied by previous growth [OBS-031]. The market subsequently declined after 2001 as Linux and x86 systems displaced RISC/Unix [OBS-026]. Intel’s IA-64, known as Itanium, shipped in 2001 rather than the anticipated 1998 timeframe and remained a niche market [OBS-027].
+
+Additional observations noted that no enterprises were abandoning RISC/Unix for NT at the time of the study [OBS-034]. DEC was acquired by Compaq in June 1998 for $9.6 billion [OBS-029]. HP maintained its positioning as the first choice for datacenter enterprises, while Sun was expected to overcome the threat posed by NT [OBS-012] [OBS-024]. IBM’s strategy relied on professional services pull-through [OBS-013], and Data General was expected to return with IA-64 [OBS-021]. HP-UX support ended in December 2025 [OBS-030].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- end_of_support_dec_2025 `[ps=5]`
-- parallel_not_replacement `[ps=4]`
-- declined_post_2001_linux_x86_displaced `[ps=4]`
-- 2001_not_1998_itanium_niche_market `[ps=4]`
-- professional_services_pull_through `[ps=3]`
-- unix_for_large_enterprise_nt_for_workgroup `[ps=3]`
-- datacenter_enterprise_first_choice `[ps=2]`
-- web_champion_java_pioneer `[ps=2]`
-- workgroup_departmental_small_business `[ps=2]`
-- return_with_ia64 `[ps=1]`
-- sun_will_overcome_nt_threat `[ps=1]`
-- majority_servers_ia64 `[ps=1]`
-- acquired_compaq_june_1998_9.6B `[ps=1]`
-- market_contracted_not_grew `[ps=1]`
-- zero_enterprise_abandoning_risc_unix_for_nt `[ps=1]`
-- 18.2 `[ps=0]`
-- 28 `[ps=0]`
-- 43 `[ps=0]`
-- 17 `[ps=0]`
-- -5 `[ps=0]`
-- 52 `[ps=0]`
-- 34 `[ps=0]`
-- 18 `[ps=0]`
-- 20 `[ps=0]`
-- 73 `[ps=0]`
+- [OBS-030] end_of_support_dec_2025 `[ps=5]`
+- [OBS-022] parallel_not_replacement `[ps=4]`
+- [OBS-026] declined_post_2001_linux_x86_displaced `[ps=4]`
+- [OBS-027] 2001_not_1998_itanium_niche_market `[ps=4]`
+- [OBS-013] professional_services_pull_through `[ps=3]`
+- [OBS-033] unix_for_large_enterprise_nt_for_workgroup `[ps=3]`
+- [OBS-012] datacenter_enterprise_first_choice `[ps=2]`
+- [OBS-014] web_champion_java_pioneer `[ps=2]`
+- [OBS-015] workgroup_departmental_small_business `[ps=2]`
+- [OBS-021] return_with_ia64 `[ps=1]`
+- [OBS-024] sun_will_overcome_nt_threat `[ps=1]`
+- [OBS-025] majority_servers_ia64 `[ps=1]`
+- [OBS-029] acquired_compaq_june_1998_9.6B `[ps=1]`
+- [OBS-031] market_contracted_not_grew `[ps=1]`
+- [OBS-034] zero_enterprise_abandoning_risc_unix_for_nt `[ps=1]`
+- [OBS-001] 18.2 `[ps=0]`
+- [OBS-002] 28 `[ps=0]`
+- [OBS-003] 43 `[ps=0]`
+- [OBS-004] 17 `[ps=0]`
+- [OBS-005] -5 `[ps=0]`
+- [OBS-006] 52 `[ps=0]`
+- [OBS-007] 34 `[ps=0]`
+- [OBS-008] 18 `[ps=0]`
+- [OBS-009] 20 `[ps=0]`
+- [OBS-010] 73 `[ps=0]`

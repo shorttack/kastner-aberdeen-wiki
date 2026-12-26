@@ -11,9 +11,9 @@ sector: "Enterprise Linux Services"
 status: "dissolved"
 successor: "became Levanta 2002"
 years_active: "1998-2001"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 1.38
+prescience_mean: 3.0
 prescience_obs_count: 13
 ---
 

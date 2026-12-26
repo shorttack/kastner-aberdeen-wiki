@@ -8,8 +8,8 @@ source_csv: "_master_entities.csv"
 entity_id: "hassan-nied"
 entity_type: "person"
 sector: "media-executive"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1990s"
 occurrence_count: 1
 prescience_max: null
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Hassan Nied
 
-> Head of New Media, Creative Artists Agency; beta customer panelist. [REVIEW].
+> Head of New Media, Creative Artists Agency; beta customer panelist. (Deferred Review)
 
 
 ## Top observations

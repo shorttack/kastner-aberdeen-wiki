@@ -11,7 +11,7 @@ sector: "consumer-finance"
 status: "active"
 successor: "America's Credit Unions (2024 merger with NAFCU)"
 years_active: "1934-2024"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

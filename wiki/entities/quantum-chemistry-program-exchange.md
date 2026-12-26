@@ -8,8 +8,8 @@ source_csv: "_master_entities.csv"
 entity_id: "quantum-chemistry-program-exchange"
 entity_type: "institution"
 sector: "academic-software"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1962-"
 occurrence_count: 1
 prescience_max: null

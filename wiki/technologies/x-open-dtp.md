@@ -11,9 +11,9 @@ vendor: "X/Open"
 era: "1990-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "superseded-by-XA-and-WS-AT"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

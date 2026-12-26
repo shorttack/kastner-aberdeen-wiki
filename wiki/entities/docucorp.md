@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # DocuCorp
 
-> Client company receiving consulting engagement; document output solutions provider [REVIEW]
+> Client company receiving consulting engagement; document output solutions provider (Deferred Review)
 
 
 ## Top observations

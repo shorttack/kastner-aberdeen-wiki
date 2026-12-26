@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "2003-compaqsnapshot-5924f7"
 author: "Aberdeen Group"
-date: "2003-01-01"
-pub_year: 2003
+date: "2002"
+pub_year: 2002
 type: "vendor-snapshot"
 subject_domain: "telecommunications"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -29,9 +29,9 @@ prescience_obs_count: 1
 > This one-page Aberdeen vendor snapshot profiles Compaq Computer Corporation, summarizing company facts, product lines, and the company's pending merger with Hewlett-Packard. The snapshot is copyrighted Aberdeen Group, 2002.
 
 
-_Published 2003, author **Aberdeen Group**, type **vendor-snapshot**._
+_Published 2002, author **Aberdeen Group**, type **vendor-snapshot**._
 
 
 ## Top observations
 
-- This study analyzes Compaq Computer Corporation using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes Compaq Computer Corporation using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

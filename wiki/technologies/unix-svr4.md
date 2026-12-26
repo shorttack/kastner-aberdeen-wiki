@@ -11,9 +11,9 @@ vendor: "AT&T USL"
 era: "1989-1990s"
 lifecycle_at_study: "mainstream-rising"
 lifecycle_current: "obsolete-as-svr4-mature-into-solaris-aix-hpux"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

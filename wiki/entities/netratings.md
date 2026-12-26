@@ -11,7 +11,7 @@ sector: "internet-measurement"
 status: "acquired"
 successor: "Nielsen"
 years_active: "1999-2007"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

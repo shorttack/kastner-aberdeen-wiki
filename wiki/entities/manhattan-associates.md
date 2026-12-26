@@ -9,11 +9,11 @@ entity_id: "manhattan-associates"
 entity_type: "company"
 sector: "warehouse-management-systems"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1990-present"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

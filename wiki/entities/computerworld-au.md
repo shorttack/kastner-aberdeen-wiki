@@ -11,7 +11,7 @@ sector: "news-media"
 status: "active"
 successor: ""
 years_active: "1967-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Computerworld Australia (IDG)
 
 > Australian IT trade publication; IDG property
+>
+> [merged from computerworld-australia] Publisher; IDG subsidiary
 
 
 ## Top observations

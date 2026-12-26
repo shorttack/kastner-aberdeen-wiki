@@ -13,7 +13,7 @@ lifecycle_at_study: "Introduction"
 lifecycle_current: "Discontinued (Sun acquired by Oracle 2010)"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

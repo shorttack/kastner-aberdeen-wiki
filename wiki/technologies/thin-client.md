@@ -11,15 +11,17 @@ vendor: "multiple (Oracle, Sun, others)"
 era: "1990s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Thin client is active (niche). Known answer applied.', 'source': 'known'}"
-occurrence_count: 3
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Thin Client Computing
 
 > Device requiring server to fulfill most computing; no hard drive; consumes as little as 15W vs. 100-150W for full desktop. 45% of virtualizing companies use thin or stateless clients.
+>
+> [merged from thin-client-computing] Application execution on central server; client device is display-only; foundational to Citrix's products
 
 
 ## Top observations

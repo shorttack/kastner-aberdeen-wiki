@@ -11,16 +11,21 @@ vendor: "TPC"
 era: "1995-"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy"
-occurrence_count: 0
-prescience_max: null
+occurrence_count: 3
+prescience_max: 2.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # TPC-D Benchmark
 
 > Decision support benchmark; mentioned as 1996 RDBMS theme
+>
+> [merged from t2-08] Decision support benchmark cited for competitive comparisons. Superseded by TPC-H.
+>
+> [merged from tech-30] Decision support benchmark referenced as 1997 RDBMS industry theme; superseded by TPC-H in 1999.
 
 
 ## Top observations
 
+- TPC-D equals decision support — industry theme `[ps=2]` — [[study-cab199-1-2-0cb163]]

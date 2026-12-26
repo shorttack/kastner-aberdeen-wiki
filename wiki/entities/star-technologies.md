@@ -9,7 +9,7 @@ entity_id: "star-technologies"
 entity_type: "company"
 sector: "array-processor"
 status: "dissolved"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1980s-1990s"
 occurrence_count: 1
 prescience_max: null

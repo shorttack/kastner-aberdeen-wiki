@@ -34,9 +34,9 @@ _Published 2011, author **Aimee Groth**, type **topic-analysis**._
 
 ## Top observations
 
-- $5 per client
-- More than 100 questions per client
-- Five blue cards (for women) or five pink cards (for men) listing matches
-- Brooklyn Board noticed students filling out 'questionable' dating surveys; Brooklyn DA Aaron Koota convened grand jury on invitation to 'Pick em cuter by computer'
-- Business Insider frames 1965 TACT and Operation Match as precursors to the ~20M-member Match.com of 2011; 46-year lineage from batch IBM 1400 to web-scale dating
-- ~20 million members
+- [OBS-001] $5 per client
+- [OBS-002] More than 100 questions per client
+- [OBS-003] Five blue cards (for women) or five pink cards (for men) listing matches
+- [OBS-004] Brooklyn Board noticed students filling out 'questionable' dating surveys; Brooklyn DA Aaron Koota convened grand jury on invitation to 'Pick em cuter by computer'
+- [OBS-005] Business Insider frames 1965 TACT and Operation Match as precursors to the ~20M-member Match.com of 2011; 46-year lineage from batch IBM 1400 to web-scale dating
+- [OBS-006] ~20 million members

@@ -11,15 +11,17 @@ vendor: "multiple"
 era: "1970-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Energy Management Systems (EMS)
 
 > Software for monitoring and controlling power grids; still dominant
+>
+> [merged from ems-utility] Online/offline control modeling and analysis for utilities; being replaced with next-gen real-time software
 
 
 ## Top observations

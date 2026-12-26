@@ -11,7 +11,7 @@ sector: "industry-analyst"
 status: "active"
 successor: ""
 years_active: "1979-present"
-occurrence_count: 0
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Technology Business Research
 
 > New Hampshire-based IT research firm
+>
+> [merged from technology-business-research] Tim Deal skeptical of IDC figure
 
 
 ## Top observations

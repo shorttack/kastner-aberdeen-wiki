@@ -8,10 +8,10 @@ source_csv: "_master_entities.csv"
 entity_id: "vic-jipson"
 entity_type: "person"
 sector: "NAS / Enterprise Storage"
-status: "unknown [REVIEW]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "2002-2008"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Vic Jipson
 
-> dent, operations; Ralph Clark, chief financial officer; and Vic Jipson, vice president, engineering.   ## **Key Partnerships and A
+> dent, operations; Ralph Clark, chief financial officer; and Vic Jipson, vice president, engineering. ## **Key Partnerships and A
 
 
 ## Top observations

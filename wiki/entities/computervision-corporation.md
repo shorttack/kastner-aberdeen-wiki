@@ -11,7 +11,7 @@ sector: "computing"
 status: "dissolved"
 successor: "acquired by Prime Computer 1989; then PTC Inc."
 years_active: "1969-1998"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Computervision Corporation
 
 > AI report: Prime acquired Computervision in 1989 to transform into CAD company; faced financial hurdles contributing to Prime's bankruptcy 1992.
+>
+> [merged from computervision] Stand-alone CAD competitor; ironically, Prime ended up subsumed by/merged with Computervision after the 1988 J.H. Whitney LBO of Prime.
 
 
 ## Top observations

@@ -34,28 +34,28 @@ _Published 2026, author **Peter S. Kastner (subject/reviewer) and Perplexity Com
 
 ## Top observations
 
-- 100
-- 360
-- equal-within-theme
-- $237.7 billion
-- $108.6 billion
-- $57.8 billion
-- $47.4 billion
-- $8,044.3 billion
-- Yes; ties are by design under equal allocation
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $237.71 billion (per-study allocation)
-- $108.59 billion (per-study allocation)
-- $108.59 billion (per-study allocation)
-- $108.59 billion (per-study allocation)
-- $108.59 billion (per-study allocation)
+- [OBS-001] 100
+- [OBS-002] 360
+- [OBS-003] equal-within-theme
+- [OBS-004] $237.7 billion
+- [OBS-005] $108.6 billion
+- [OBS-006] $57.8 billion
+- [OBS-007] $47.4 billion
+- [OBS-008] $8,044.3 billion
+- [OBS-009] Yes; ties are by design under equal allocation
+- [OBS-010] $237.71 billion (per-study allocation)
+- [OBS-011] $237.71 billion (per-study allocation)
+- [OBS-012] $237.71 billion (per-study allocation)
+- [OBS-013] $237.71 billion (per-study allocation)
+- [OBS-014] $237.71 billion (per-study allocation)
+- [OBS-015] $237.71 billion (per-study allocation)
+- [OBS-016] $237.71 billion (per-study allocation)
+- [OBS-017] $237.71 billion (per-study allocation)
+- [OBS-018] $237.71 billion (per-study allocation)
+- [OBS-019] $237.71 billion (per-study allocation)
+- [OBS-020] $237.71 billion (per-study allocation)
+- [OBS-021] $237.71 billion (per-study allocation)
+- [OBS-022] $108.59 billion (per-study allocation)
+- [OBS-023] $108.59 billion (per-study allocation)
+- [OBS-024] $108.59 billion (per-study allocation)
+- [OBS-025] $108.59 billion (per-study allocation)

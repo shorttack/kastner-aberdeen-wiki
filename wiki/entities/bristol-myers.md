@@ -9,11 +9,11 @@ entity_id: "bristol-myers"
 entity_type: "company"
 sector: "pharmaceuticals"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1887-present"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

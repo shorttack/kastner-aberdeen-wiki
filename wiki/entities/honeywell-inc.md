@@ -11,7 +11,7 @@ sector: "industrial-controls-and-computers"
 status: "active"
 successor: "Honeywell International (1999); divested computer business 1986"
 years_active: "1906-present"
-occurrence_count: 0
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -8,12 +8,12 @@ source_csv: "_master_entities.csv"
 entity_id: "ent-dyf-001"
 entity_type: "Technology Vendor"
 sector: "Internet Email / ISP Solutions"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "~1995-late 1990s"
 occurrence_count: 1
 prescience_max: 1.0
-prescience_mean: 0.4
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

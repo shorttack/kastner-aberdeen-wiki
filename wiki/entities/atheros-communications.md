@@ -11,9 +11,9 @@ sector: "semiconductor"
 status: "acquired"
 successor: "Qualcomm Atheros (Qualcomm)"
 years_active: "1998-2011"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -27,3 +27,4 @@ prescience_obs_count: 3
 - Acquired by Qualcomm for $3.1B `[ps=5]` — [[study-2002-802-11a-b-wireless-comes-of-age-6a071d]]
 - Front-runner; implied survivor of shakeout `[ps=4]` — [[study-2002-802-11a-b-wireless-comes-of-age-6a071d]]
 - Market leader / vendor to beat `[ps=0]` — [[study-2002-802-11a-b-wireless-comes-of-age-6a071d]]
+- Chipmaker Atheros Communications is working to extend 802.11b's range to 900 feet. — [[study-is-the-wi-fi-end-nigh-826260]]

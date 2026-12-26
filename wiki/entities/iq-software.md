@@ -11,9 +11,9 @@ sector: "business-intelligence"
 status: "acquired"
 successor: "Information Advantage (1998) -> Sterling (1999) -> CA Technologies (2000)"
 years_active: "1984-1998"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.0
+prescience_mean: 3.11
 prescience_obs_count: 14
 ---
 

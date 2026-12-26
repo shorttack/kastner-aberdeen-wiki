@@ -11,7 +11,7 @@ sector: "industrial-automation"
 status: "active"
 successor: "Valmet -> Metso Automation"
 years_active: "1951-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.18
+prescience_mean: 4.0
 prescience_obs_count: 11
 ---
 
@@ -38,16 +38,29 @@ prescience_obs_count: 11
 _Published 1993, author **Peter S. Kastner — Vice President, Aberdeen Group, Inc.**, type **sponsored-seminar-deck**._
 
 
+## Summary
+
+The 1993 seminar deck, sponsored by AT&T/NCR and Oracle Corp [OBS-001], was delivered by Peter S. Kastner, Vice President of the Aberdeen Group [OBS-001]. The presentation defined Customer-Driven Information Systems as the process of getting, moving, and using information to leverage customers' goals while refocusing information systems on a customer-centric world [OBS-002]. The agenda covered definitions, business dynamics, challenges, the role of IT, and a wrap-up with Q&A [OBS-001].
+
+The study identified specific regional drivers for global change, citing U.S. rules and regulations [OBS-005], European reconstruction and open markets [OBS-006], and Japanese oligopoly and pyramid-scheme financing [OBS-007]. These factors contributed to a shift from national corporations to global entities, fragmented markets, compressed product development cycles, and a performance focus moving from short-term to long-term [OBS-001]. The material noted that 5,000,000 Fortune-1000 jobs were lost since 1990 and that the CIO turnover rate stood at 30% per year [OBS-003] [OBS-004].
+
+Key business challenges included the need for companies to know their customers, react faster, differentiate themselves, and control costs intelligently [OBS-001]. The presentation highlighted a shift in the role of computers from accounting machines to decision-support tools [OBS-010]. To address these issues, the study proposed approaches such as the strategic leverage of information, enterprise empowerment, and business reengineering [OBS-009].
+
+A specific case study illustrated these concepts using a scenario involving 1,000 red summer dresses, where the decision was whether to keep a discount or ship the items to Boston [OBS-008]. The material noted that NCR was acquired in 1991 while it was owned by AT&T [OBS-011].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Computer-as-Accounting-Machine-to-Decision-Support `[ps=5]`
-- NCR-acquired-1991-while-owned-by-AT-and-T `[ps=5]`
-- getting-moving-using-information-to-leverage-customers-goals `[ps=4]`
-- Rules-and-Regulations `[ps=4]`
-- Reconstruction-and-Open-Markets `[ps=3]`
-- Oligopoly-and-Pyramid-scheme-financing `[ps=3]`
-- AT-and-T-NCR-and-Oracle-Corp `[ps=0]`
-- 5000000 `[ps=0]`
-- 30 `[ps=0]`
-- 1000-red-summer-dresses-keep-discount-or-ship-to-Boston `[ps=0]`
-- strategic-leverage-empowerment-reengineering `[ps=0]`
+- [OBS-010] Computer-as-Accounting-Machine-to-Decision-Support `[ps=5]`
+- [OBS-011] NCR-acquired-1991-while-owned-by-AT-and-T `[ps=5]`
+- [OBS-002] getting-moving-using-information-to-leverage-customers-goals `[ps=4]`
+- [OBS-005] Rules-and-Regulations `[ps=4]`
+- [OBS-006] Reconstruction-and-Open-Markets `[ps=3]`
+- [OBS-007] Oligopoly-and-Pyramid-scheme-financing `[ps=3]`
+- [OBS-001] AT-and-T-NCR-and-Oracle-Corp `[ps=0]`
+- [OBS-003] 5000000 `[ps=0]`
+- [OBS-004] 30 `[ps=0]`
+- [OBS-008] 1000-red-summer-dresses-keep-discount-or-ship-to-Boston `[ps=0]`
+- [OBS-009] strategic-leverage-empowerment-reengineering `[ps=0]`

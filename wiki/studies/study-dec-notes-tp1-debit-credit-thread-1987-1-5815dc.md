@@ -16,11 +16,11 @@ source_file: "DECtp-debit-credit-thoughts-1987-RDB-4.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 1.27
+prescience_mean: null
 prescience_obs_count: 11
 ---
 
@@ -38,16 +38,29 @@ prescience_obs_count: 11
 _Published 1987, author **Multiple DEC engineers (Saghagen, Rowlands, Mascall, Hammond, Kittell, Smith)**, type **internal-discussion-thread**._
 
 
+## Summary
+
+The study examined an internal discussion thread within DEC’s VAX Rdb/VMS NOTES file, specifically Note 461, captured in December 1987 [OBS-001]. The thread was initiated by Arild Saghagen to gather RDB performance data for a finance company sale where DEC and Wang were the final vendors, and the customer requested TP1 transaction rates against a 2x8550 cluster [OBS-006]. Participants clarified that TP1, Debit-Credit, and Gray were synonyms for the same benchmark [OBS-001].
+
+Key findings highlighted significant ambiguities in the benchmark specification, which Tony Mascall warned allowed for "artistic interpretation" [OBS-002]. Charlie Hammond detailed specific inconsistencies, such as whether to use 95th percentile response times, 1-second versus 2-second intervals, back-end versus terminal response, and partitioning tricks [OBS-001]. Richard Kittell analogized stating TPS without specifying percentile and time to listing stereo frequency response without limits [OBS-008].
+
+The discussion also addressed the need for standardized metrics, referencing an April 1987 draft by Kevin Smith that defined DBS Standard Metrics for FY87 and FY88 [OBS-003]. These proposed metrics included TPS for Debit-Credit, batch, end-to-end, qualified, and peak scenarios, as well as cost-per-TPS metrics comparing host versus back-end systems [OBS-003]. Additional metrics covered database size, offline backup rates in gross MB per second, and physical I/Os per transaction [OBS-010].
+
+The material notes that Rudy Downs was hired as the DBS Performance Manager during this period [OBS-005]. The document is described as contemporaneous with the Kohler/Hsu Debit-Credit Guidelines memo and reflects DEC's broader DBS group converging on standardized benchmark metrics eight months before the TPC was founded [OBS-007].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- TP1=Debit-Credit=Gray `[ps=4]`
-- scope-for-artistic-interpretation `[ps=4]`
-- stating-TPS-without-percentile-and-time-is-like-stereo-without-frequency-response `[ps=4]`
-- TPS-MIP `[ps=2]`
-- TPS-D-C-end-to-end-qualified-and-peak `[ps=0]`
-- DBS-Performance-Manager `[ps=0]`
-- finalist-vs-DEC-in-finance-sale `[ps=0]`
-- anonymous-benchmark-author `[ps=0]`
-- TPS-(benchmark-environment-characterization) `[ps=0]`
-- offline-backup-gross-MB-per-sec `[ps=0]`
-- physical-IOs-per-transaction `[ps=0]`
+- [OBS-001] TP1=Debit-Credit=Gray `[ps=4]`
+- [OBS-002] scope-for-artistic-interpretation `[ps=4]`
+- [OBS-008] stating-TPS-without-percentile-and-time-is-like-stereo-without-frequency-response `[ps=4]`
+- [OBS-004] TPS-MIP `[ps=2]`
+- [OBS-003] TPS-D-C-end-to-end-qualified-and-peak `[ps=0]`
+- [OBS-005] DBS-Performance-Manager `[ps=0]`
+- [OBS-006] finalist-vs-DEC-in-finance-sale `[ps=0]`
+- [OBS-007] anonymous-benchmark-author `[ps=0]`
+- [OBS-009] TPS-(benchmark-environment-characterization) `[ps=0]`
+- [OBS-010] offline-backup-gross-MB-per-sec `[ps=0]`
+- [OBS-011] physical-IOs-per-transaction `[ps=0]`

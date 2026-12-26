@@ -16,11 +16,11 @@ source_file: "Intel-Itanium-quote-2002-3-USA-Today-3.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.73
+prescience_mean: 3.8
 prescience_obs_count: 11
 ---
 
@@ -38,16 +38,29 @@ prescience_obs_count: 11
 _Published 2002, author **Michelle Kessler (USA Today)**, type **trade-press-feature**._
 
 
+## Summary
+
+The study examined the commercial challenges facing Intel’s Itanium processor line, specifically highlighting a $1 billion investment made over six years by Intel and HP [OBS-002]. The analysis focused on the high cost of the technology, with chip prices ranging from $1,000 to $4,000 [OBS-003], and the resulting slow market uptake, evidenced by an installed base of only a few thousand first-generation units [OBS-004].
+
+Key findings centered on a severe software adoption problem described as a "chicken-and-egg" scenario, where independent software vendors, OEMs, and buyers were all reluctant to commit [OBS-010]. This reluctance was attributed to the incompatibility of Itanium’s 64-bit architecture with existing 32-bit Intel systems, which required businesses to spend months rewriting programs [OBS-008]. Peter Kastner of the Aberdeen Group summarized this isolation by stating that Intel and HP were "holding a party, and nobody's coming" [OBS-001].
+
+Additional risks to Itanium’s volume were identified, including the consolidation of server lines following the HP-Compaq merger [OBS-006]. The competitive landscape was also noted to include other manufacturers such as Sun and IBM, who produced their own 64-bit processors [OBS-009]. In response to these headwinds, Intel reportedly developed a backup plan to create a 64-bit version of its existing 32-bit processor line, according to industry watchers [OBS-005].
+
+The material states that Intel committed to releasing a new version of Itanium every year through 2005 [OBS-007].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Intel and H-P holding party, nobody's coming `[ps=5]`
-- ISVs reluctant, OEMs reluctant, buyers reluctant `[ps=5]`
-- consolidation reduces server lines `[ps=4]`
-- Sun and IBM also make 64-bit `[ps=3]`
-- new version every year through 2005 `[ps=2]`
-- ~$1 billion, six years `[ps=0]`
-- $1,000-$4,000 per chip `[ps=0]`
-- few thousand first-gen units `[ps=0]`
-- yes per industry watchers `[ps=0]`
-- months per business-grade program `[ps=0]`
-- USA Today McLean VA, circ 2,241,677 `[ps=0]`
+- [OBS-001] Intel and H-P holding party, nobody's coming `[ps=5]`
+- [OBS-010] ISVs reluctant, OEMs reluctant, buyers reluctant `[ps=5]`
+- [OBS-006] consolidation reduces server lines `[ps=4]`
+- [OBS-009] Sun and IBM also make 64-bit `[ps=3]`
+- [OBS-007] new version every year through 2005 `[ps=2]`
+- [OBS-002] ~$1 billion, six years `[ps=0]`
+- [OBS-003] $1,000-$4,000 per chip `[ps=0]`
+- [OBS-004] few thousand first-gen units `[ps=0]`
+- [OBS-005] yes per industry watchers `[ps=0]`
+- [OBS-008] months per business-grade program `[ps=0]`
+- [OBS-011] USA Today McLean VA, circ 2,241,677 `[ps=0]`

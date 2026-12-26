@@ -3,7 +3,7 @@ title: "Fault-Tolerant Computing"
 slug: "fault-tolerant-computing"
 page_type: "technology"
 tags: ["type/technology", "category/computing-paradigm", "era/1970s-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "fault-tolerant-computing"
 category: "computing-paradigm"
@@ -13,18 +13,13 @@ lifecycle_at_study: "mainstream"
 lifecycle_current: "legacy-supported"
 occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 2.69
+prescience_mean: 4.3
 prescience_obs_count: 16
 ---
 
 # Fault-Tolerant Computing
 
 > Kastner spent six years marketing fault-tolerant computing at Stratus, competing against Tandem and IBM.
-
-
-## Summary
-
-
 
 
 ## Top observations

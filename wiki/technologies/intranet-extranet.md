@@ -11,9 +11,9 @@ vendor: "multiple"
 era: "1994-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 3.25
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'ZVUE portable media players were made by HandHeld Entertainment (ZVUE Corp). The company was delisted from NASDAQ in 2008 due to heavy losses. ZVUE is an inactive brand; the product and company are defunct.', 'source': 'https://en.wikipedia.org/wiki/Zvue'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

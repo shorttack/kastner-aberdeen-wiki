@@ -11,10 +11,10 @@ vendor: "Silicon Graphics"
 era: "1996-2002"
 lifecycle_at_study: "Current"
 lifecycle_current: "Obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 4
+prescience_mean: null
+prescience_obs_count: 6
 ---
 
 # Silicon Graphics Origin2000 Server
@@ -28,3 +28,5 @@ prescience_obs_count: 4
 - 13 gigabytes main memory `[ps=0]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
 - 2.4237 terabytes (576 4.2-GB SCSI disk adapters) `[ps=0]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
 - 21500 Silicon Graphics workstations `[ps=0]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
+- 25309 `[ps=0]` — [[study-1998as400-1-146289]]
+- $140 `[ps=0]` — [[study-1998as400-1-146289]]

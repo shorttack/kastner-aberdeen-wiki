@@ -11,7 +11,7 @@ sector: "e-learning"
 status: "acquired"
 successor: "iLinc Communications (acquired 2002)"
 years_active: "1989-2002"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

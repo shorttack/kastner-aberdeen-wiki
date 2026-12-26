@@ -11,10 +11,10 @@ vendor: "Transaction Processing Performance Council"
 era: "1990-1994"
 lifecycle_at_study: "production"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 1
-prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 7
+occurrence_count: 3
+prescience_max: 4.0
+prescience_mean: null
+prescience_obs_count: 8
 ---
 
 # TPC-B Benchmark
@@ -24,6 +24,7 @@ prescience_obs_count: 7
 
 ## Top observations
 
+- TPC-B has no terminal network; lower cost but less real-world relevance `[ps=4]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - Compaq 486/50L: ~$110K 5-year cost at 39.7-46 tps-B `[ps=0]` — [[study-aberdeen-dops-tpc-1992-deck-bbe78e]]
 - DECsystem 5500: ~$160K — outlier high-cost `[ps=0]` — [[study-aberdeen-dops-tpc-1992-deck-bbe78e]]
 - HP 9000 807S: ~$105K at 39.7-46 tps-B `[ps=0]` — [[study-aberdeen-dops-tpc-1992-deck-bbe78e]]

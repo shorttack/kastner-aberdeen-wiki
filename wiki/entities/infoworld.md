@@ -13,7 +13,7 @@ successor: "InfoWorld.com (IDG, print ended 2007)"
 years_active: "1978-present"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 5.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -13,7 +13,7 @@ lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Vendor Management / IT Governance is an active discipline. ITIL, COBIT, and ISO frameworks actively used. Vendor management platforms and processes are standard enterprise practice.', 'source': 'General IT governance'}"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

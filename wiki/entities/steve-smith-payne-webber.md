@@ -8,18 +8,18 @@ source_csv: "_master_entities.csv"
 entity_id: "steve-smith-payne-webber"
 entity_type: "person"
 sector: "financial-services-analyst"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
 years_active: "1980s"
 occurrence_count: 1
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Steve Smith
 
-> Payne-Webber technology analyst; speaks on DEC TP role at Blue Monday. [REVIEW] for full bio.
+> Payne-Webber technology analyst; speaks on DEC TP role at Blue Monday. (Deferred Review) for full bio.
 
 
 ## Top observations

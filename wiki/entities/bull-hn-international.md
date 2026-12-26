@@ -11,7 +11,7 @@ sector: "Enterprise IT / Systems Management"
 status: "unknown"
 successor: "Atos (acquired Bull SA 2014)"
 years_active: "1990s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

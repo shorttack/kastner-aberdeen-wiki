@@ -1,28 +1,26 @@
 ---
-title: "Microsoft SQL Server 7"
+title: "Lotus Approach"
 slug: "lotus-approach"
 page_type: "technology"
-tags: ["type/technology", "category/personal-database", "era/1992-1998"]
+tags: ["type/technology", "category/personal-database", "era/unknown"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "lotus-approach"
 category: "personal-database"
 vendor: "Lotus Development"
-era: "1992-1998"
-lifecycle_at_study: "pre-release"
-lifecycle_current: "Lotus Approach discontinued; Lotus suite absorbed into IBM products"
-occurrence_count: 1
-prescience_max: 0.0
-prescience_mean: 0.0
-prescience_obs_count: 2
+era: ""
+lifecycle_at_study: ""
+lifecycle_current: ""
+occurrence_count: 2
+prescience_max: null
+prescience_mean: null
+prescience_obs_count: 0
 ---
 
-# Microsoft SQL Server 7
+# Lotus Approach
 
-> lifecycle_note=Lotus Approach discontinued; Lotus suite absorbed into IBM products; standard_body=Lotus/IBM; introduced_approx=1992; role=ecosystem
+> Record reset 2026-12-23: its fields had described a different technology.
 
 
 ## Top observations
 
-- Greater than 13000 TPC-C on NT `[ps=0]` — [[study-cab199-1-2-0cb163]]
-- Highly aggressive pricing `[ps=0]` — [[study-cab199-1-2-0cb163]]

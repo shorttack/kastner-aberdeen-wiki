@@ -11,9 +11,9 @@ vendor: "Sun Microsystems/Oracle"
 era: "1992-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "declining"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

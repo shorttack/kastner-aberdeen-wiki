@@ -11,15 +11,17 @@ sector: "computing"
 status: "acquired"
 successor: "Silicon Graphics (1992)"
 years_active: "1984-1992"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # MIPS Computer Systems
 
 > MIPS 3330 in TPC-B chart
+>
+> [merged from mips-computer-systems] R4000 64-bit; ACE consortium collapsed; acquired by SGI 1992
 
 
 ## Top observations

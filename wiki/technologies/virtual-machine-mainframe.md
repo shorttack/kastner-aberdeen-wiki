@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "1972-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Virtual machine technology on IBM Z mainframes (z/VM) is actively supported and used. IBM z/VM continues to receive updates. Core technology for running multiple Linux instances on mainframe hardware.', 'source': 'https://www.ibm.com/products/zvm'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

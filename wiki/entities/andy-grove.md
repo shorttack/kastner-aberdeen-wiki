@@ -3,7 +3,7 @@ title: "Andrew S. Grove"
 slug: "andy-grove"
 page_type: "entity"
 tags: ["type/entity", "entity-type/person"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "andy-grove"
 entity_type: "person"
@@ -13,18 +13,13 @@ successor: "Died 2016"
 years_active: "1936-2016"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Andrew S. Grove
 
 > Intel CEO; quoted Jan 1993 WSJ in 1993 Aberdeen MFA deck
-
-
-## Summary
-
-
 
 
 ## Top observations

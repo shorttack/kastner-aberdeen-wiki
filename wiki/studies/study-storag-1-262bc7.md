@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.32
+prescience_mean: 3.92
 prescience_obs_count: 22
 ---
 
@@ -38,27 +38,40 @@ prescience_obs_count: 22
 _Published 1998, author **Aberdeen Group**, type **other-research**._
 
 
+## Summary
+
+The 1998 Aberdeen Group study examined the enterprise storage market, arguing that storage must be treated as a system-level architectural decision rather than a commodity [OBS-022]. The report introduced the concept of 'network storage,' defined as any storage accessed over a network, and covered technologies including SANs, NAS, Fibre Channel, RAID, tape, and storage management software [Abstract]. It posited that storage had achieved organizational status equal to servers and architecture, shifting the industry focus from a "Big 2" to a "Big 3" [OBS-010].
+
+Key findings indicated that while RAID on LAN servers had become commonplace due to lower disk prices, the market for Unix and NT disk storage remained largely captive to server sales [OBS-002] [OBS-012]. The study highlighted that the per-megabyte cost decline disguised the true total cost of storage, noting that storage unable to perform is expensive [OBS-019]. Furthermore, it identified significant challenges in storage administration, stating that finding sufficient management staff was too difficult and expensive [OBS-018]. The analysis also noted that network storage complexity becomes a threshold issue beyond 20 servers, 100 GB, or multiple databases [OBS-001].
+
+The study forecasted that 1998 would not be the year of Fibre Channel or SANs, predicting that adoption would become common by 1999 [OBS-003]. It also predicted that storage management software would serve as the critical differentiator over hardware [OBS-008]. Regarding specific technologies, the report stated that SANs and Fibre Channel would become mainstream, a prediction that proved accurate as Fibre Channel SANs began mainstream adoption between 1999 and 2001 [OBS-004].
+
+Additional observations included the strategic role of tape backup for archiving and disaster recovery, despite the presence of RAID [OBS-006]. The study noted that both NAS and SAN provided greater flexibility than server-dependent storage [OBS-013]. In terms of market positions, EMC was identified as the leading enterprise storage hardware vendor, while VERITAS led in storage management and backup software, and Legato specialized in backup and recovery via Networker [OBS-014] [OBS-015] [OBS-016]. StorageTek was noted as a specialist in tape libraries and enterprise storage [OBS-017].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Prediction proved accurate; Fibre Channel SAN began mainstream adoption 1999-2001. `[ps=5]`
-- software will be key differentiator over hardware `[ps=5]`
-- software agents and predictive systems will enable preventative maintenance `[ps=5]`
-- essential despite RAID; required for archiving disaster recovery non-hardware losses `[ps=4]`
-- 250 Gbits/in2 `[ps=4]`
-- storage is now equal to servers and architecture — Big 2 is Big 3 `[ps=4]`
-- both provide greater flexibility than server-dependent storage `[ps=4]`
-- finding sufficient storage management staff too difficult and too expensive `[ps=4]`
-- per-megabyte cost decline disguises true total cost; storage that cannot perform is expensive `[ps=4]`
-- must treat storage as part of overall system — not commodity `[ps=4]`
-- 1998 is not the year of Fibre Channel or SANs; adoption common by 1999 `[ps=3]`
-- non-mainframe HSM implementation cited as strategic question `[ps=3]`
-- must integrate with HP OpenView / Tivoli / Unicenter TNG `[ps=2]`
-- beyond 20 servers / 100 GB / multiple databases `[ps=0]`
-- now commonplace due to lower disk prices `[ps=0]`
-- 100 MB per second `[ps=0]`
-- Quantum Super DLTtape; HP/IBM/Seagate Linear Tape-Open (LTO) `[ps=0]`
-- mostly captive as part of server sale `[ps=0]`
-- leading enterprise storage hardware vendor `[ps=0]`
-- leading storage management and backup software `[ps=0]`
-- backup and recovery software via Networker `[ps=0]`
-- tape libraries and enterprise storage specialist `[ps=0]`
+- [OBS-004] Prediction proved accurate; Fibre Channel SAN began mainstream adoption 1999-2001. `[ps=5]`
+- [OBS-008] software will be key differentiator over hardware `[ps=5]`
+- [OBS-021] software agents and predictive systems will enable preventative maintenance `[ps=5]`
+- [OBS-006] essential despite RAID; required for archiving disaster recovery non-hardware losses `[ps=4]`
+- [OBS-007] 250 Gbits/in2 `[ps=4]`
+- [OBS-010] storage is now equal to servers and architecture — Big 2 is Big 3 `[ps=4]`
+- [OBS-013] both provide greater flexibility than server-dependent storage `[ps=4]`
+- [OBS-018] finding sufficient storage management staff too difficult and too expensive `[ps=4]`
+- [OBS-019] per-megabyte cost decline disguises true total cost; storage that cannot perform is expensive `[ps=4]`
+- [OBS-022] must treat storage as part of overall system — not commodity `[ps=4]`
+- [OBS-003] 1998 is not the year of Fibre Channel or SANs; adoption common by 1999 `[ps=3]`
+- [OBS-020] non-mainframe HSM implementation cited as strategic question `[ps=3]`
+- [OBS-009] must integrate with HP OpenView / Tivoli / Unicenter TNG `[ps=2]`
+- [OBS-001] beyond 20 servers / 100 GB / multiple databases `[ps=0]`
+- [OBS-002] now commonplace due to lower disk prices `[ps=0]`
+- [OBS-005] 100 MB per second `[ps=0]`
+- [OBS-011] Quantum Super DLTtape; HP/IBM/Seagate Linear Tape-Open (LTO) `[ps=0]`
+- [OBS-012] mostly captive as part of server sale `[ps=0]`
+- [OBS-014] leading enterprise storage hardware vendor `[ps=0]`
+- [OBS-015] leading storage management and backup software `[ps=0]`
+- [OBS-016] backup and recovery software via Networker `[ps=0]`
+- [OBS-017] tape libraries and enterprise storage specialist `[ps=0]`

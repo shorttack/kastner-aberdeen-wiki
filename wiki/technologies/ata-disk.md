@@ -3,7 +3,7 @@ title: "ATA (IDE) Disk / Low-Cost Disk"
 slug: "ata-disk"
 page_type: "technology"
 tags: ["type/technology", "category/hardware", "era/1990s-2000s"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "ata-disk"
 category: "hardware"
@@ -11,10 +11,10 @@ vendor: "Various (Maxtor; WD)"
 era: "1990s-2000s"
 lifecycle_at_study: "emerging-enterprise"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'ATA/IDE disk interface (IDE/ATA-100) is legacy but parallel ATA drives still exist in some legacy systems. SATA largely superseded parallel ATA. The ATA-100 interface specifically is discontinued in new hardware.', 'source': 'General storage technology evolution'}"
-occurrence_count: 8
+occurrence_count: 7
 prescience_max: 4.0
-prescience_mean: 0.62
-prescience_obs_count: 21
+prescience_mean: null
+prescience_obs_count: 20
 ---
 
 # ATA (IDE) Disk / Low-Cost Disk
@@ -22,15 +22,9 @@ prescience_obs_count: 21
 > Proposed midline disk technology for MaXLine; subject of study. ATA later superseded by Serial ATA (SATA) after 2003; midline SATA became mainstream enterprise tier.
 
 
-## Summary
-
-
-
-
 ## Top observations
 
 - Snap storage appliances use inexpensive ATA disks in variety of redundancy configurations — key cost advantage `[ps=4]` — [[study-snap-appliance-snapshot-2003]]
-- ATA (inexpensive) `[ps=4]` — [[study-snap-appliances-snapshot-10-15pk-f183fe]]
 - Q10: Would you accept (a) higher-capacity/slightly-less-performance or (b) same-size/similar-performance for cold data migration? `[ps=3]` — [[study-aberdeen-group-disk-storage-usage-questi-c8ffe9]]
 - SCSI / Fibre Channel / ATA — three technology types; size (GB) and rotational speed `[ps=2]` — [[study-maxtor-ramp-interview-guide-first-draft-c68ebd]]
 - High willingness: ~55%; moderate: ~25%; little/no: ~20% `[ps=0]` — [[study-maxtor-survey-report-5-20c-0f458e]]
@@ -49,3 +43,4 @@ prescience_obs_count: 21
 - [UNVERIFIED] `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - 2 out of 7 `[ps=0]` — [[study-timex-ramp-interview-for-maxtor-project-8c1b71]]
 - 2 out of 7 `[ps=0]` — [[study-timex-ramp-interview-for-maxtor-project-8c1b71]]
+- 2 out of 7 — unlikely `[ps=0]` — [[study-timex-ramp-interview-for-maxtor-project-8c1b71]]

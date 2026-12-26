@@ -11,17 +11,20 @@ sector: "PC-manufacturing"
 status: "active"
 successor: ""
 years_active: "1984-"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 4.0
-prescience_obs_count: 1
+prescience_mean: null
+prescience_obs_count: 2
 ---
 
 # Compal Electronics
 
 > Major Taiwanese ODM for Dell and HP laptops.
+>
+> [merged from compal-electronics] Major manufacturer of laptops for Dell and HP; barred employees from Hong Kong and PRC due to SARS
 
 
 ## Top observations
 
 - Barred employee travel to PRC and HK until epidemic controlled `[ps=4]` — [[study-2003-sars-electronics-supply-chain-ec0375]]
+- yes - barred employees `[ps=0]` — [[study-sars2-hot-topic-cf91d4]]

@@ -3,7 +3,7 @@ title: "RDRAM (Rambus DRAM)"
 slug: "rdram"
 page_type: "technology"
 tags: ["type/technology", "category/platform", "era/1999-2003"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "rdram"
 category: "platform"
@@ -11,7 +11,7 @@ vendor: "Rambus"
 era: "1999-2003"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 5
+occurrence_count: 7
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,11 +20,6 @@ prescience_obs_count: 0
 # RDRAM (Rambus DRAM)
 
 > Referenced in weekly PC Deals commentary 2002-08-24
-
-
-## Summary
-
-
 
 
 ## Top observations

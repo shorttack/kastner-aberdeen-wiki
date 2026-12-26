@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Systems on a Chip (SoC) is one of the fastest-growing semiconductor design paradigms. Apple Silicon (M-series), Qualcomm Snapdragon, ARM-based SoCs for mobile/embedded/automotive, and RISC-V SoCs all active.', 'source': 'General knowledge'}"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

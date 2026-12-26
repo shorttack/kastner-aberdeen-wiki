@@ -11,9 +11,9 @@ vendor: "Microsoft"
 era: "2003-present"
 lifecycle_at_study: "current-generation"
 lifecycle_current: "{'lifecycle_current': 'end-of-life', 'notes': 'Windows Server 2003 reached end-of-life July 14, 2015. Known answer applied.', 'source': 'known'}"
-occurrence_count: 3
+occurrence_count: 7
 prescience_max: 4.0
-prescience_mean: 1.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

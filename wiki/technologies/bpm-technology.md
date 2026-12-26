@@ -11,7 +11,7 @@ vendor: "Various"
 era: "2004-2008"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Business Process Management technology is actively growing. BPM market projected at $14.4B by 2025. Evolving with AI, low-code/no-code, and process mining integration.', 'source': 'https://www.processexcellencenetwork.com/business-process-management-bpm/articles/6-trends-that-will-shape-bpm-in-2024'}"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

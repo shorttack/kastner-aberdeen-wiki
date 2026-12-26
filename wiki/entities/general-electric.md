@@ -11,9 +11,9 @@ sector: "industrials / conglomerate"
 status: "active"
 successor: "Restructured/split 2024"
 years_active: "1892-present"
-occurrence_count: 2
+occurrence_count: 5
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

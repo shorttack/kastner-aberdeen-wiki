@@ -13,7 +13,7 @@ lifecycle_at_study: "dominant"
 lifecycle_current: "legacy"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.0
+prescience_mean: 3.6
 prescience_obs_count: 9
 ---
 

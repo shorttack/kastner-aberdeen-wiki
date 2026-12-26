@@ -9,11 +9,11 @@ entity_id: "ecredit-com"
 entity_type: "company"
 sector: "financial-services-software"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "late-1990s-2000s"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

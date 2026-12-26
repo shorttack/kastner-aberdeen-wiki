@@ -11,15 +11,19 @@ vendor: "Intel"
 era: "2004-present"
 lifecycle_at_study: "not-yet-launched"
 lifecycle_current: "active"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 3.14
+prescience_mean: 4.4
 prescience_obs_count: 7
 ---
 
 # Intel EM64T (64-bit extensions)
 
 > x86-64 extensions on Xeon and Pentium 4; 4GB memory ceiling on P4, 16GB on Xeon; uncompromised 32-bit performance; simultaneous 32- & 64-bit application execution.
+>
+> [merged from em64t] Natural migration of IA-32 to 64-bit; 64-bit pointers/registers, additional SSE registers, 64-bit integer support
+>
+> [merged from em64t-intel64] Intel-licensed AMD64 extension; shipped 2004-2005; THREAD-1 vindication
 
 
 ## Top observations

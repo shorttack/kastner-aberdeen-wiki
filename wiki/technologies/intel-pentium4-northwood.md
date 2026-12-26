@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Intel Pentium 4 Northwood (130nm) was a key P4 variant from 2002-2004, replaced by Prescott. The entire Pentium 4 line was discontinued by August 2008.', 'source': 'https://en.wikipedia.org/wiki/Pentium_4'}"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

@@ -9,17 +9,17 @@ entity_id: "us-department-of-energy"
 entity_type: "agency"
 sector: "energy-research"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1977-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 2.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # U.S. Department of Energy
 
-> rcus, 7-11, IRS, Fagor, Achilles, Kodak, Revlon, Sears, and U.S. Department of Energy.  Oracle’s reverse auction and sourcing capabilities are al
+> rcus, 7-11, IRS, Fagor, Achilles, Kodak, Revlon, Sears, and U.S. Department of Energy. Oracle’s reverse auction and sourcing capabilities are al
 
 
 ## Top observations

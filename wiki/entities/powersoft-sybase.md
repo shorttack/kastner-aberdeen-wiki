@@ -13,7 +13,7 @@ successor: "SAP SE (acquired Sybase 2010 for $5.8B)"
 years_active: "1984-2010"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

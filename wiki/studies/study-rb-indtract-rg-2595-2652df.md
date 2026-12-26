@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: -0.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -34,6 +34,6 @@ _Published 2006, author **Mark Vigoroso / Aberdeen Group**, type **benchmark**._
 
 ## Top observations
 
-- For their parts, telecommunications equipment providers represent the highest proportion of respondents that are leveraging service-based value propositions as competitive differentiation (Figure 1). `[ps=0]`
-- **Figure 1: Industry Adoption of Strategic Service Management Objectives** `[ps=-1]`
-- This study analyzes Can Post-Sales Service Drive Profitable Business for All OEMs? using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] For their parts, telecommunications equipment providers represent the highest proportion of respondents that are leveraging service-based value propositions as competitive differentiation (Figure 1). `[ps=0]`
+- [OBS-002] **Figure 1: Industry Adoption of Strategic Service Management Objectives** `[ps=-1]`
+- [OBS-003] This study analyzes Can Post-Sales Service Drive Profitable Business for All OEMs? using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

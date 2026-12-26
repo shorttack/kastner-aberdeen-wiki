@@ -13,7 +13,7 @@ successor: "ICSA Labs (acquired by TruSecure, later Verizon Business)"
 years_active: "1989-2000"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 2.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -32,8 +32,19 @@ prescience_obs_count: 3
 _Published 2005, author **Aberdeen Group**, type **research-agenda**._
 
 
+## Summary
+
+The 2005 Aberdeen Group study served as a research agenda outlining planned Human Capital Management topics from the first quarter of 2005 through the first quarter of 2006 [Abstract]. The scope of this agenda included Enterprise Talent Management, Workforce Optimization in Retail, the HR Executive's Agenda, Retention, and Enterprise Information Management [Abstract].
+
+Regarding workforce optimization in retail, the material noted that while policies and technologies can be poorly articulated and haphazard, best-in-class retailers were combining strategy and technology to better optimize their investment in their labor force [OBS-002]. This focus on optimization was contextualized by the significant financial scale of the sector, where hourly in-store payroll for US retailers exceeded $250 billion [OBS-001].
+
+The study also addressed the persistent challenge of talent retention, identifying it as a constant issue for organizations [OBS-003]. Specifically, it highlighted that 85% of employees reported a likelihood of leaving their jobs when the economy improved [OBS-003].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- While workforce management policies, procedures and technologies in retail can be poorly articulated and haphazard, best in class retailers today are combining strategy and technology to better optimize their investment in their labor force. `[ps=4]`
-- Retention of talent is always an issue, especially when 85% of employees report a likelihood of jumping ship when the economy improves. `[ps=4]`
-- For US retailers, hourly in-store payroll exceeds $250 billion. `[ps=0]`
+- [OBS-002] While workforce management policies, procedures and technologies in retail can be poorly articulated and haphazard, best in class retailers today are combining strategy and technology to better optimize their investment in their labor force. `[ps=4]`
+- [OBS-003] Retention of talent is always an issue, especially when 85% of employees report a likelihood of jumping ship when the economy improves. `[ps=4]`
+- [OBS-001] For US retailers, hourly in-store payroll exceeds $250 billion. `[ps=0]`

@@ -11,7 +11,7 @@ sector: "broadband-equipment"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Netopia
 
-> Smart DSL Gateway and services [REVIEW]
+> Smart DSL Gateway and services (Deferred Review)
 
 
 ## Top observations

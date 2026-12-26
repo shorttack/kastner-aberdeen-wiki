@@ -11,7 +11,7 @@ vendor: "Industry"
 era: "1988-1996"
 lifecycle_at_study: "active-strategy-trend"
 lifecycle_current: "evolved-into-three-tier-then-microservices"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

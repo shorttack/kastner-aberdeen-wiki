@@ -3,7 +3,7 @@ title: "KPMG Consulting LLC"
 slug: "kpmg-consulting"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "kpmg-consulting"
 entity_type: "company"
@@ -11,20 +11,15 @@ sector: "it-professional-services"
 status: "dissolved"
 successor: "BearingPoint (2002) → BearingPoint Inc. bankrupt 2009; European MBO survives as BearingPoint"
 years_active: "1987-2009"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 1.43
+prescience_mean: null
 prescience_obs_count: 7
 ---
 
 # KPMG Consulting LLC
 
 > esearch and consulting roles. Most recently, she worked for KPMG Consulting, focusing on e-Business strategy, business planning, and ma
-
-
-## Summary
-
-
 
 
 ## Top observations

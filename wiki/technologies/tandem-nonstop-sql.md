@@ -11,15 +11,17 @@ vendor: "Tandem Computers / HPE"
 era: "1980s-1990s"
 lifecycle_at_study: "shipping"
 lifecycle_current: "legacy-supported"
-occurrence_count: 1
+occurrence_count: 7
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Tandem NonStop SQL
 
 > NonStop SQL (now NonStop SQL/MX) continues under HPE NonStop division; highly durable
+>
+> [merged from nonstop-sql] Tandem's relational DBMS; Kastner critiqued TopGun's relative-record-key extensions
 
 
 ## Top observations

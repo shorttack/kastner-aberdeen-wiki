@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "2002-2010s"
 lifecycle_at_study: "launching"
 lifecycle_current: "superseded-by-modern-tablets"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

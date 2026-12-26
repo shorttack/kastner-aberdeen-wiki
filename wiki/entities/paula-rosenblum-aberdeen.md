@@ -3,7 +3,7 @@ title: "Paula Rosenblum"
 slug: "paula-rosenblum-aberdeen"
 page_type: "entity"
 tags: ["type/entity", "entity-type/person"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "paula-rosenblum-aberdeen"
 entity_type: "person"
@@ -13,18 +13,13 @@ successor: "RSR Research (co-founded 2007)"
 years_active: "2000s-present"
 occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Paula Rosenblum
 
 > Former Aberdeen retail analyst; co-founder & Managing Partner, RSR Research; recognized top retail technology analyst 2014-2018+ (verified 2026-04 via rsrresearch.com)
-
-
-## Summary
-
-
 
 
 ## Top observations

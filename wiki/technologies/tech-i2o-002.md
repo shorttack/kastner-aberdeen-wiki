@@ -13,7 +13,7 @@ lifecycle_at_study: "Mainstream"
 lifecycle_current: "Evolved to x86-64/modern servers"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

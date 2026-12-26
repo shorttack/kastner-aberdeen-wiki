@@ -2,18 +2,18 @@
 title: "Java applets / Object Request Broker (ORB)"
 slug: "tech-s5-008"
 page_type: "technology"
-tags: ["type/technology", "category/distributed-objects", "era/1993–2004"]
+tags: ["type/technology", "category/distributed-objects", "era/1996-2003"]
 tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "TECH-S5-008"
 category: "distributed-objects"
-vendor: "Digital Equipment Corporation"
-era: "1993–2004"
-lifecycle_at_study: "Mature"
+vendor: "Sun/OMG"
+era: "1996-2003"
+lifecycle_at_study: "launch"
 lifecycle_current: "obsolete"
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

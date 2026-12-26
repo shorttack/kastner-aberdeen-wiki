@@ -34,9 +34,9 @@ _Published 2001, author **Aberdeen Group**, type **employer-record**._
 
 ## Top observations
 
-- Three offices: Boston, Palo Alto, Amsterdam
-- aberdeen.com
-- Dedicated slide to Aberdeen's Market Positioning (visual)
-- Dedicated slide to Aberdeen's Competitive Landscape (visual)
-- Two primary audiences: IT Supplier Executives, Private Equity
-- Services, Practice Areas, Surveys and Field Instruments, Emerging Market Intelligence, Webcasts/Conferences/Seminars, aberdeen.com aggregation, Supplier Meetings, e-Learning, Field Sales, Marketing Consulting
+- [OBS-001] Three offices: Boston, Palo Alto, Amsterdam
+- [OBS-002] aberdeen.com
+- [OBS-003] Dedicated slide to Aberdeen's Market Positioning (visual)
+- [OBS-004] Dedicated slide to Aberdeen's Competitive Landscape (visual)
+- [OBS-005] Two primary audiences: IT Supplier Executives, Private Equity
+- [OBS-006] Services, Practice Areas, Surveys and Field Instruments, Emerging Market Intelligence, Webcasts/Conferences/Seminars, aberdeen.com aggregation, Supplier Meetings, e-Learning, Field Sales, Marketing Consulting

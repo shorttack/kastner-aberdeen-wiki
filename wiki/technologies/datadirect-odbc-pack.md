@@ -13,7 +13,7 @@ lifecycle_at_study: "active"
 lifecycle_current: "ODBC driver product line continues under Progress DataDirect brand, supporting modern databases and cloud sources."
 occurrence_count: 1
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

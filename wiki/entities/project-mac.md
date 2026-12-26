@@ -13,7 +13,7 @@ successor: "MIT CSAIL"
 years_active: "1963-1999"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 4.33
+prescience_mean: null
 prescience_obs_count: 3
 ---
 

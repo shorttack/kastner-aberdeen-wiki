@@ -11,9 +11,9 @@ vendor: "Sun Microsystems / Various"
 era: "1995-present"
 lifecycle_at_study: "growth"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'J2EE evolved into Java EE, then Jakarta EE (now at Jakarta EE 11). The J2EE brand is retired but the platform lives on as Jakarta EE under Eclipse Foundation. Active development continues.', 'source': 'https://jakarta.ee/'}"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

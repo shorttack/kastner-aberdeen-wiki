@@ -11,15 +11,17 @@ sector: "CRM Software"
 status: "dissolved"
 successor: "Baan (acquired May 1997)"
 years_active: "1990-1997"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Aurum Software, Inc.
 
 > SFA/CRM software vendor; acquired by Baan Co. (Dutch ERP) for ~$250M in stock (May 1997, concurrent with this report); became BaanFrontOffice Suite; Baan itself filed bankruptcy (1999) and was acquired by Invensys then SSA GT.
+>
+> [merged from ent-aurum] CIS ISV partner listed in Figure 2; acquired by Baan 1997
 
 
 ## Top observations

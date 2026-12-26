@@ -34,8 +34,8 @@ _Published 1998, author **Aberdeen Group**, type **other-research**._
 
 ## Top observations
 
-- Chap Title → Heading 1; Major Heading → Heading 2; Minor Heading → Level 3; Section Head Bold/Italic → not in outline; Company Name → Level 2
-- DBMS needs Roman page numbers restarted at 1; Systems Management preface page numbers in footer not next to Aberdeen Group; Managed Services main body page number formatting wrong; Middleware page numbers wrong
-- Electronic Commerce: lost page header on page 5 (preface last page)
-- Systems Management practice definition (Preface) talks about application management but rest of report does not; definition to be changed
-- Heading 1 style used instead of Chapter # in EC Professional Services; TOC builder reset attempted but failed; document given back to Andy Bochman
+- [OBS-001] Chap Title → Heading 1; Major Heading → Heading 2; Minor Heading → Level 3; Section Head Bold/Italic → not in outline; Company Name → Level 2
+- [OBS-002] DBMS needs Roman page numbers restarted at 1; Systems Management preface page numbers in footer not next to Aberdeen Group; Managed Services main body page number formatting wrong; Middleware page numbers wrong
+- [OBS-003] Electronic Commerce: lost page header on page 5 (preface last page)
+- [OBS-004] Systems Management practice definition (Preface) talks about application management but rest of report does not; definition to be changed
+- [OBS-005] Heading 1 style used instead of Chapter # in EC Professional Services; TOC builder reset attempted but failed; document given back to Andy Bochman

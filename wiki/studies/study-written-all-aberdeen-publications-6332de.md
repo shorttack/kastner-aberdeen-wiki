@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -34,4 +34,4 @@ _Published 1998, author **Aberdeen Group**, type **benchmark**._
 
 ## Top observations
 
-- Dec-98 Xacct: Mediation for IP: Provisioning and Billing for IP-Based Services Taylor, Bart Profile --- --- --- --- --- Dec-98 Webmethods, Tightening the Links in the Extended Supply Chain: The Extraordinary<br>Potential of XML Peabody, Mark White Paper Dec-98 The Unisys Metamorphosis Clabby, Joe Profile - Strategy Dec-98 Sun Connect Enterprise Architecture Sakakeeny, Bob White Paper Dec-98 Solid  `[ps=0]`
+- [OBS-001] Dec-98 Xacct: Mediation for IP: Provisioning and Billing for IP-Based Services Taylor, Bart Profile --- --- --- --- --- Dec-98 Webmethods, Tightening the Links in the Extended Supply Chain: The Extraordinary<br>Potential of XML Peabody, Mark White Paper Dec-98 The Unisys Metamorphosis Clabby, Joe Profile - Strategy Dec-98 Sun Connect Enterprise Architecture Sakakeeny, Bob White Paper Dec-98 Solid  `[ps=0]`

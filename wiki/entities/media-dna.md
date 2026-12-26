@@ -9,9 +9,9 @@ entity_id: "media-dna"
 entity_type: "company"
 sector: "digital-rights"
 status: "dissolved"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1998-2002"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

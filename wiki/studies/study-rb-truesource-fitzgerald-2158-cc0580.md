@@ -20,7 +20,7 @@ study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: -1.0
-prescience_mean: -1.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -34,4 +34,4 @@ _Published 2005, author **Kevin Fitzgerald / Aberdeen Group**, type **vendor-sna
 
 ## Top observations
 
-- This study analyzes True Source: The Dark Horse in Spend & Supplier Management Race? using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] This study analyzes True Source: The Dark Horse in Spend & Supplier Management Race? using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

@@ -13,8 +13,8 @@ lifecycle_at_study: "end-of-life"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Pentium III processor was Intel's flagship consumer CPU from 1999-2001. Succeeded by Pentium 4, then Core 2, then Core i-series. Fully discontinued by Intel circa 2003.', 'source': 'General knowledge'}"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 2.0
-prescience_obs_count: 9
+prescience_mean: 3.8
+prescience_obs_count: 8
 ---
 
 # Pentium III PC
@@ -31,5 +31,4 @@ prescience_obs_count: 9
 - Each PC contains lead (CRTs), cadmium, mercury and other hazardous materials requiring special disposal handling `[ps=3]` — [[study-2003-dell-asset-recovery-services-white--142827]]
 - 9.6% per month based on resale/recycling value `[ps=0]` — [[study-2003-dell-asset-recovery-services-white--142827]]
 - $368 per PC per year `[ps=0]` — [[study-2003-dell-asset-recovery-services-white--142827]]
-- $368 per year `[ps=0]` — [[study-dell-ars-white-paper-prod-7-11m-c60434]]
 - Can exceed 25% of initial PC acquisition cost; up to 32% for $1,200 PC and monitor `[ps=-1]` — [[study-2003-dell-asset-recovery-services-white--142827]]

@@ -11,7 +11,7 @@ sector: "Internet Software / e-Commerce"
 status: "acquired"
 successor: "Harbinger (1998)"
 years_active: "1993-2000s"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

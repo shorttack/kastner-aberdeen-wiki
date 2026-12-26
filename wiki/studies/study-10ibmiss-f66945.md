@@ -16,11 +16,11 @@ source_file: "10IBMiss.docx"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: 0.0
-prescience_mean: 0.0
+prescience_max: -1.0
+prescience_mean: null
 prescience_obs_count: 30
 ---
 
@@ -40,28 +40,28 @@ _Published 1991, author **Peter S. Kastner**, type **white-paper**._
 
 ## Top observations
 
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
--  `[ps=0]`
+- [OBS-001]  `[ps=-1]`
+- [OBS-002]  `[ps=-1]`
+- [OBS-003]  `[ps=-1]`
+- [OBS-004]  `[ps=-1]`
+- [OBS-005]  `[ps=-1]`
+- [OBS-006]  `[ps=-1]`
+- [OBS-007]  `[ps=-1]`
+- [OBS-008]  `[ps=-1]`
+- [OBS-009]  `[ps=-1]`
+- [OBS-010]  `[ps=-1]`
+- [OBS-011]  `[ps=-1]`
+- [OBS-012]  `[ps=-1]`
+- [OBS-013]  `[ps=-1]`
+- [OBS-014]  `[ps=-1]`
+- [OBS-015]  `[ps=-1]`
+- [OBS-016]  `[ps=-1]`
+- [OBS-017]  `[ps=-1]`
+- [OBS-018]  `[ps=-1]`
+- [OBS-019]  `[ps=-1]`
+- [OBS-020]  `[ps=-1]`
+- [OBS-021]  `[ps=-1]`
+- [OBS-022]  `[ps=-1]`
+- [OBS-023]  `[ps=-1]`
+- [OBS-024]  `[ps=-1]`
+- [OBS-025]  `[ps=-1]`

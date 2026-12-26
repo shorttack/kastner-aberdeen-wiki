@@ -3,7 +3,7 @@ title: "SAP America Inc."
 slug: "sap-america"
 page_type: "entity"
 tags: ["type/entity", "entity-type/subsidiary"]
-tier: 1
+tier: 2
 source_csv: "_master_entities.csv"
 entity_id: "sap-america"
 entity_type: "subsidiary"
@@ -13,18 +13,13 @@ successor: "part of SAP SE"
 years_active: "1992-present"
 occurrence_count: 3
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 4
 ---
 
 # SAP America Inc.
 
 > US subsidiary at 701 Lee Road Wayne PA 19087 | status_note=Continues as SAP America Inc. subsidiary of SAP SE; hq_location=Wayne, PA USA; as_of_study_date=1995
-
-
-## Summary
-
-
 
 
 ## Top observations

@@ -9,17 +9,17 @@ entity_id: "visa-international"
 entity_type: "company"
 sector: "financial-services"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1958-present"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Visa International
 
-> nture Partners, Riverside Management, Sun Microsystems, and Visa International.   ## **Markets**   Tripwire sells its solutions globally t
+> nture Partners, Riverside Management, Sun Microsystems, and Visa International. ## **Markets** Tripwire sells its solutions globally t
 
 
 ## Top observations

@@ -40,10 +40,10 @@ _Published 1996, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- Oracle presents complete-view warehouse: client tools, development, analysis, and population from production systems
-- Adds multimedia, spatial, and text data types to the warehouse
-- Kastner: data warehousing is fundamentally systems integration
-- Cleansing data for the warehouse forces operational systems to clean up their own data
-- Oracle one-stop-shop story is a key competitive advantage in warehouse market
-- Multimedia and spatial data will become standard warehouse content
-- [DEFERRED]
+- [OBS-001] Oracle presents complete-view warehouse: client tools, development, analysis, and population from production systems
+- [OBS-002] Adds multimedia, spatial, and text data types to the warehouse
+- [OBS-003] Kastner: data warehousing is fundamentally systems integration
+- [OBS-004] Cleansing data for the warehouse forces operational systems to clean up their own data
+- [OBS-005] Oracle one-stop-shop story is a key competitive advantage in warehouse market
+- [OBS-006] Multimedia and spatial data will become standard warehouse content
+- [OBS-007] [DEFERRED]

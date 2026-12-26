@@ -11,7 +11,7 @@ vendor: "various"
 era: "1960s-2000s"
 lifecycle_at_study: "declining"
 lifecycle_current: "obsolete"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: 4.14
 prescience_obs_count: 7

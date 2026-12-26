@@ -11,7 +11,7 @@ sector: "Unix Operating Systems"
 status: "Acquired/Restructured"
 successor: "X/Open / later SCO Group (litigious successor)"
 years_active: "1978-2011"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

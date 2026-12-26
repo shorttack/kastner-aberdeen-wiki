@@ -11,9 +11,9 @@ sector: "trade-standards"
 status: "active"
 successor: ""
 years_active: "2000-present"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

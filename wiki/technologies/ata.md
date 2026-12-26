@@ -11,9 +11,9 @@ vendor: "Industry Standard"
 era: "1986-2003"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy"
-occurrence_count: 2
+occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 3.36
+prescience_mean: 4.27
 prescience_obs_count: 14
 ---
 

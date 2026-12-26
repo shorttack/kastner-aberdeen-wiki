@@ -13,7 +13,7 @@ successor: "NIQ (NielsenIQ / NIQ Global Intelligence plc)"
 years_active: "1923-present"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Real-time click tracking replacing survey/Nielsen panel methods `[ps=4]` — [[study-technology-themes-ee5ba4]]
+- Real-time click tracking replacing survey/Nielsen panel methods `[ps=4]` — [[study-technology-themes-2003-04]]

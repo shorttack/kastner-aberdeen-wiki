@@ -3,7 +3,7 @@ title: "SD Memory Card (Secure Digital)"
 slug: "sd-memory-card"
 page_type: "technology"
 tags: ["type/technology", "category/platform", "era/1999-present"]
-tier: 1
+tier: 2
 source_csv: "_master_technologies.csv"
 tech_id: "sd-memory-card"
 category: "platform"
@@ -13,18 +13,13 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Secure Digital (SD) memory cards remain the dominant removable flash storage format. SD Express (PCIe) is the current standard; microSD is ubiquitous in smartphones. SD Association actively developing new standards.', 'source': 'General knowledge'}"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 2.89
+prescience_mean: 3.69
 prescience_obs_count: 37
 ---
 
 # SD Memory Card (Secure Digital)
 
 > Subject of study; portable storage for digital info transfer between devices. Key differentiator: interoperability across cameras, camcorders, printers, PCs, PDAs, DVDs. Consumer preferred capacity range 256MB-1GB.
-
-
-## Summary
-
-
 
 
 ## Top observations

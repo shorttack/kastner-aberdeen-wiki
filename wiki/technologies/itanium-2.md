@@ -11,15 +11,17 @@ vendor: "Intel"
 era: "2002-2017"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Intel discontinued Itanium shipments July 29, 2021. HPE ended Itanium/Integrity server support December 31, 2025. Architecture is fully discontinued.', 'source': 'https://www.theregister.com/2019/02/01/intel_kills_itanium_again/'}"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.0
+prescience_mean: 2.22
 prescience_obs_count: 20
 ---
 
 # Intel Itanium 2 Processor
 
 > Primary subject; 64-bit IA-64 architecture; 30-100% better performance than Xeon per Intel estimate; multi-processor capable; Madison chip at 1.5+ GHz
+>
+> [merged from itanium2] 64-bit EPIC architecture processor; primary subject of Perspective; assessed as ready for mainframe-class workloads; superior to Xeon in performance/scalability per interviewees; ultimately discontinued.
 
 
 ## Top observations

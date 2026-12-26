@@ -16,11 +16,11 @@ source_file: "NCR-System-3000-1992-brochure-3.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 1.33
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -38,11 +38,22 @@ prescience_obs_count: 6
 _Published 1992, author **NCR Corporation (vendor product brochure)**, type **vendor-product-brochure**._
 
 
+## Summary
+
+The provided material is a 1992 vendor product brochure from NCR Corporation, not an Aberdeen Group study. It describes the NCR System 3000 family, specifically highlighting the Model 3550 as the most powerful tightly-coupled system in that line [OBS-006]. The brochure positions the System 3000 as offering the broadest range of open, scalable systems in the computer industry at that time, spanning from uniprocessor to multiprocessor and from tightly-coupled to loosely-coupled architectures [OBS-004].
+
+The technical specifications for the Model 3550 include a dual 64-bit system bus operating at 25 MHz, providing 200 MB/sec aggregate bandwidth per bus and 400 MB/sec total [OBS-001]. The system supports up to eight Intel486 50 MHz CPUs, with a claimed aggregate performance of 320 MIPS [OBS-002]. It runs on the UNIX System V Release 4 operating system, which is consistent across the System 3000 family [OBS-005].
+
+Reliability, availability, and serviceability (RAS) features are emphasized, including hot-pluggable disks, RAID storage, dual-port memory, and a fault-resilient design [OBS-003]. The brochure asserts that the Model 3550 delivers several times the performance traditionally found in mainframe computers for less cost [OBS-006].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Hot-pluggable disks; RAID; dual-port memory; fault-resilient design `[ps=4]`
-- Several times mainframe performance for less cost `[ps=4]`
-- 200 MB/sec aggregate bandwidth at 25 MHz `[ps=0]`
-- Up to 8x Intel486 50 MHz; aggregate ~320 MIPS `[ps=0]`
-- Uniprocessor through multiprocessor; tightly to loosely coupled `[ps=0]`
-- UNIX System V Release 4 across System 3000 family `[ps=0]`
+- [OBS-003] Hot-pluggable disks; RAID; dual-port memory; fault-resilient design `[ps=4]`
+- [OBS-006] Several times mainframe performance for less cost `[ps=4]`
+- [OBS-001] 200 MB/sec peak per bus, 400 MB/sec total for two 64-bit buses at 25 MHz `[ps=0]`
+- [OBS-002] Up to 8x Intel486 50 MHz; aggregate ~320 MIPS `[ps=0]`
+- [OBS-004] Uniprocessor through multiprocessor; tightly to loosely coupled `[ps=0]`
+- [OBS-005] UNIX System V Release 4 across System 3000 family `[ps=0]`

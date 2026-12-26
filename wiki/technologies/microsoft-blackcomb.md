@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "2001-2003"
 lifecycle_at_study: "preview"
 lifecycle_current: "rolled-into-longhorn-then-7"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

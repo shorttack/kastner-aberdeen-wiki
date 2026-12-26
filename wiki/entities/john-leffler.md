@@ -11,7 +11,7 @@ sector: "IBM"
 status: "unknown"
 successor: ""
 years_active: "2000s"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # John Leffler
 
-> IBM leadership contact for the alignment meeting. [REVIEW]
+> IBM leadership contact for the alignment meeting. (Deferred Review)
 
 
 ## Top observations

@@ -13,7 +13,7 @@ lifecycle_at_study: "growing"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Managed IT Services is a large, rapidly growing market. Cloud MSPs, network MSPs, and security MSPs all actively operating. Global managed services market exceeds $300B.', 'source': 'General managed services market'}"
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 1.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

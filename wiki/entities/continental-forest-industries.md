@@ -9,17 +9,19 @@ entity_id: "continental-forest-industries"
 entity_type: "company"
 sector: "manufacturing/paper"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1960s-1990s"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 1.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
 # Continental Forest Industries
 
-> wspaper insert nationwide   - Kraft paper manufacturing for Continental Forest Industries: trees to cardboard at thousands of feet per second.   Houg
+> wspaper insert nationwide - Kraft paper manufacturing for Continental Forest Industries: trees to cardboard at thousands of feet per second. Houg
+>
+> [merged from citibank-c] Kraft paper manufacturing study client. | Source: Continental Forest Industries was a subsidiary of Continental Group; sold in 1984 when Continental Group was acquired. https://ccchistory.net/continental-forest-industries/; https://www.nytimes.com/1984/06/30/business/continental-group-sets-merger.html
 
 
 ## Top observations

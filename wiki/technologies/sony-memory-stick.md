@@ -11,15 +11,17 @@ vendor: "Sony"
 era: "1998-2006"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Sony Memory Stick is discontinued. Known answer applied.', 'source': 'known'}"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 
 # Sony Memory Stick
 
 > Sony Memory Stick users most brand-aware among memory card users; cited as proprietary format competing with SD. SD vs. Memory Stick format war relevant context.
+>
+> [merged from memory-stick] Sony proprietary flash card; discontinued in favor of SD
 
 
 ## Top observations

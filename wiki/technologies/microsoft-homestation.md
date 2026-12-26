@@ -13,7 +13,7 @@ lifecycle_at_study: "forthcoming"
 lifecycle_current: "vaporware"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 4
 ---
 

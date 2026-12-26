@@ -11,15 +11,17 @@ vendor: "Multiple"
 era: "1992-2010"
 lifecycle_at_study: "Dominant (WAN)"
 lifecycle_current: "Obsolete (replaced by MPLS/broadband)"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Frame Relay
 
 > Most widely used WAN transmission uplink technology cited by Aberdeen; Access Point first release supports Frame Relay; declined as MPLS and broadband alternatives grew
+>
+> [merged from TECH-FRM-001] Standard WAN protocol at time of study. Customer testimonial involved 10-county frame relay network.
 
 
 ## Top observations

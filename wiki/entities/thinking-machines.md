@@ -8,19 +8,24 @@ source_csv: "_master_entities.csv"
 entity_id: "thinking-machines"
 entity_type: "company"
 sector: "computer-systems"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
-years_active: "[DEFERRED]"
-occurrence_count: 1
-prescience_max: null
+status: "Deferred Review"
+successor: "Deferred Review"
+years_active: "Deferred Review"
+occurrence_count: 3
+prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # Thinking Machines Corporation
 
 > Named as an early MPP example in text retrieval.
+>
+> [merged from enc-09] Massively parallel system installed at Dow Jones for full-text retrieval.
 
 
 ## Top observations
 
+- Thinking Machines installed at Dow Jones for full-text retrieval; early commercial deployment `[ps=3]` — [[study-1988-encore-oltp-market-tps-needs-deee45]]
+- filed_chapter_11_august_1994 `[ps=0]` — [[study-1997-data-mining-buying-guide-71e463]]
+- already_bankrupt_1994_limited_viability `[ps=0]` — [[study-1997-data-mining-buying-guide-71e463]]

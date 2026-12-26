@@ -7,8 +7,8 @@ tier: 2
 source_csv: "_master_studies.csv"
 study_id: "rp-idandaccmgmt-hd-061130-4791a9"
 author: "Mounil Patel / Aberdeen Group"
-date: "2005-01-01"
-pub_year: 2005
+date: "2006-11-30"
+pub_year: 2006
 type: "research-agenda"
 subject_domain: "information-security"
 methodology: "industry-analysis, prepared-candidate-finalization"
@@ -20,7 +20,7 @@ study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0
-prescience_mean: -0.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -29,10 +29,10 @@ prescience_obs_count: 2
 > This research preview/sponsor prospectus outlines Aberdeen's planned benchmark on identity and authentication management, addressing how organizations verify identity and manage trust as network boundaries blur with SOA, mobile, and outsourcing trends. It covers privacy considerations for protecting customer, partner, and employee information, and describes sponsor benefits rather than presenting completed research findings.
 
 
-_Published 2005, author **Mounil Patel / Aberdeen Group**, type **research-agenda**._
+_Published 2006, author **Mounil Patel / Aberdeen Group**, type **research-agenda**._
 
 
 ## Top observations
 
-- Aberdeen Group will explore the successful methods, in terms of process and technology, used by Best in Class organizations to address the challenges of identity and authentication security and mitigate the risks of potential threats. `[ps=0]`
-- This study analyzes The Identity and Authentication Management Benchmark: Know Your Friends and Partners using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] Aberdeen Group will explore the successful methods, in terms of process and technology, used by Best in Class organizations to address the challenges of identity and authentication security and mitigate the risks of potential threats. `[ps=0]`
+- [OBS-002] This study analyzes The Identity and Authentication Management Benchmark: Know Your Friends and Partners using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

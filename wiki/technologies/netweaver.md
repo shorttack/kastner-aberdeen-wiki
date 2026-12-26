@@ -11,18 +11,21 @@ vendor: "SAP"
 era: "2003-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 3.0
-prescience_mean: 3.0
-prescience_obs_count: 2
+prescience_mean: null
+prescience_obs_count: 3
 ---
 
 # SAP NetWeaver
 
 > Web-services-based application platform integrating SAP with .Net, J2EE, WebSphere; software layer below mySAP and R/3 Enterprise.
+>
+> [merged from sap-netweaver] Listed in 'Part of a platform' ESB vendor segment; good fit for service-oriented business applications development; inherent latency and cost overhead from monolithic nature.
 
 
 ## Top observations
 
 - Web-services application platform integrating applications while providing extensibility with .Net, J2EE, and WebSphere de facto standards. `[ps=3]` — [[study-dell-sap-v6-d08820]]
 - NetWeaver eliminates much of the EAI cost that accompanied the predecessor architecture. `[ps=3]` — [[study-dell-sap-v6-d08820]]
+- SAP (NetWeaver): 16% primary SOA vendor; 4% primary ESB vendor; 1/6 view SAP as primary SOA vendor `[ps=3]` — [[study-esb-0617-5cc5fa]]

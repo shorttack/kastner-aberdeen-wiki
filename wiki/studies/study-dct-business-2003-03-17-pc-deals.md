@@ -34,28 +34,28 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- These are our current recommendation for mainstream desktop personal computers that offer the best combination of price, value, and longevity is: • Microprocessor: Pentium 4 at 2.4 GHz (533 MHz front-side bus) • Memory: 256 MB DDR SDRAM (minimum) • Hard Drive: 7200 RPM 20 GB o...
-- izing on Microsoft Office Small Business Edition at an imputed price of roughly $200 per seat. Buy Office XP Pro for those users who will actually use Access and P
-- PC Maker Model SKU Price w/ Shipping and Rebates Delta $ Dell Optiplex GX260 $1,167 $78 Gateway E-4000 Special Deluxe $1,359 $155 HP Compaq Evo D510 minitower SB
-- d Rebates Delta $ Dell Optiplex GX260 $1,167 $78 Gateway E-4000 Special Deluxe $1,359 $155 HP Compaq Evo D510 minitower SB $1,310 $24 IBM NetVista M42 8303 $1,268
-- es Delta $ Dell Optiplex GX260 $1,167 $78 Gateway E-4000 Special Deluxe $1,359 $155 HP Compaq Evo D510 minitower SB $1,310 $24 IBM NetVista M42 8303 $1,268 ($20)
-- $78 Gateway E-4000 Special Deluxe $1,359 $155 HP Compaq Evo D510 minitower SB $1,310 $24 IBM NetVista M42 8303 $1,268 ($20) Source: Supplier web sites and Aberdee
-- $1,359 $155 HP Compaq Evo D510 minitower SB $1,310 $24 IBM NetVista M42 8303 $1,268 ($20) Source: Supplier web sites and Aberdeen Group Based on the corporate PC
-- same configurations as priced above for small business as: Dell Optiplex 260 at $884, the IBM NetVista M42 at $900 and the HP Evo D510 at $914 in quantities up to 50
-- above for small business as: Dell Optiplex 260 at $884, the IBM NetVista M42 at $900 and the HP Evo D510 at $914 in quantities up to 50,000 PCs. This is a price re
-- we think a CD-RW per department has a lot of valid uses.
-- CD-RW did become ubiquitous in office desktops 2003-2006 (standard across HP, Dell, eMachines business lines), validating the 'valid uses per department' thesis. However, CD-RW was superseded by DVD±RW (2004+), USB flash drives (2005+), and network/cloud storage (2008+) faster than the multi-year 'per department' framing implied. Direction correct, durability overstated.
-- we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
-- Intel's quarterly price-cut cadence is a structural feature of the industry (cuts typically February/May/August/November). Commentary's expectation of flow-through to retail PC prices in the named quarter materialized as described across Q1-Q3 2003; price declines visible in the PC Deals corpus itself.
-- will be under five pounds, have at least four hours of meeting life before a battery swap or recharge is needed, and be a one-stop portable office.
-- Sub-5-lb notebooks with 4+ hour battery life became mainstream 2003-2005 as Centrino/Banias rolled out (Intel launch March 2003); category captured by IBM ThinkPad X-series, HP/Compaq NC4000, Dell Latitude D-family.
-- next quarter, we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
-- Intel's quarterly price-cut cadence is a structural feature of the industry (cuts typically February/May/August/November). Commentary's expectation of flow-through to retail PC prices in the named quarter materialized as described across Q1-Q3 2003; price declines visible in the PC Deals corpus itself.
-- Over the next quarter, we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
-- Over the next quarter, we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
-- Over the next quarter, we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
-- We consider an AMD Athlon 2000+ as functionally equivalent for business applications.
-- We consider an AMD Athlon 2000+ as functionally equivalent for business applications.
-- We have been advising clients to adopt the following specifications for their general business desktops: Form Factor - We like the small desktop form-factor (SFF) machines that have proliferated over the past year.
-- I'd marry Dothan with a convertible form factor and Microsoft's Tablet PC software.
-- However, Dell's jewel-like SFF Optiplex 260 uses notebook components, and is thus slower than its slightly bigger rivals.
+- [OBS-001] These are our current recommendation for mainstream desktop personal computers that offer the best combination of price, value, and longevity is: • Microprocessor: Pentium 4 at 2.4 GHz (533 MHz front-side bus) • Memory: 256 MB DDR SDRAM (minimum) • Hard Drive: 7200 RPM 20 GB o...
+- [OBS-002] izing on Microsoft Office Small Business Edition at an imputed price of roughly $200 per seat. Buy Office XP Pro for those users who will actually use Access and P
+- [OBS-003] PC Maker Model SKU Price w/ Shipping and Rebates Delta $ Dell Optiplex GX260 $1,167 $78 Gateway E-4000 Special Deluxe $1,359 $155 HP Compaq Evo D510 minitower SB
+- [OBS-004] d Rebates Delta $ Dell Optiplex GX260 $1,167 $78 Gateway E-4000 Special Deluxe $1,359 $155 HP Compaq Evo D510 minitower SB $1,310 $24 IBM NetVista M42 8303 $1,268
+- [OBS-005] es Delta $ Dell Optiplex GX260 $1,167 $78 Gateway E-4000 Special Deluxe $1,359 $155 HP Compaq Evo D510 minitower SB $1,310 $24 IBM NetVista M42 8303 $1,268 ($20)
+- [OBS-006] $78 Gateway E-4000 Special Deluxe $1,359 $155 HP Compaq Evo D510 minitower SB $1,310 $24 IBM NetVista M42 8303 $1,268 ($20) Source: Supplier web sites and Aberdee
+- [OBS-007] $1,359 $155 HP Compaq Evo D510 minitower SB $1,310 $24 IBM NetVista M42 8303 $1,268 ($20) Source: Supplier web sites and Aberdeen Group Based on the corporate PC
+- [OBS-008] same configurations as priced above for small business as: Dell Optiplex 260 at $884, the IBM NetVista M42 at $900 and the HP Evo D510 at $914 in quantities up to 50
+- [OBS-009] above for small business as: Dell Optiplex 260 at $884, the IBM NetVista M42 at $900 and the HP Evo D510 at $914 in quantities up to 50,000 PCs. This is a price re
+- [OBS-010] we think a CD-RW per department has a lot of valid uses.
+- [OBS-011] CD-RW did become ubiquitous in office desktops 2003-2006 (standard across HP, Dell, eMachines business lines), validating the 'valid uses per department' thesis. However, CD-RW was superseded by DVD±RW (2004+), USB flash drives (2005+), and network/cloud storage (2008+) faster than the multi-year 'per department' framing implied. Direction correct, durability overstated.
+- [OBS-012] we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
+- [OBS-013] Intel's quarterly price-cut cadence is a structural feature of the industry (cuts typically February/May/August/November). Commentary's expectation of flow-through to retail PC prices in the named quarter materialized as described across Q1-Q3 2003; price declines visible in the PC Deals corpus itself.
+- [OBS-014] will be under five pounds, have at least four hours of meeting life before a battery swap or recharge is needed, and be a one-stop portable office.
+- [OBS-015] Sub-5-lb notebooks with 4+ hour battery life became mainstream 2003-2005 as Centrino/Banias rolled out (Intel launch March 2003); category captured by IBM ThinkPad X-series, HP/Compaq NC4000, Dell Latitude D-family.
+- [OBS-016] next quarter, we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
+- [OBS-017] Intel's quarterly price-cut cadence is a structural feature of the industry (cuts typically February/May/August/November). Commentary's expectation of flow-through to retail PC prices in the named quarter materialized as described across Q1-Q3 2003; price declines visible in the PC Deals corpus itself.
+- [OBS-018] Over the next quarter, we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
+- [OBS-019] Over the next quarter, we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
+- [OBS-020] Over the next quarter, we expect prices to decline due to the flow-through of lower Intel microprocessor prices.
+- [OBS-021] We consider an AMD Athlon 2000+ as functionally equivalent for business applications.
+- [OBS-022] We consider an AMD Athlon 2000+ as functionally equivalent for business applications.
+- [OBS-023] We have been advising clients to adopt the following specifications for their general business desktops: Form Factor - We like the small desktop form-factor (SFF) machines that have proliferated over the past year.
+- [OBS-024] I'd marry Dothan with a convertible form factor and Microsoft's Tablet PC software.
+- [OBS-025] However, Dell's jewel-like SFF Optiplex 260 uses notebook components, and is thus slower than its slightly bigger rivals.

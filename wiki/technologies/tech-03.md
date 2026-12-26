@@ -11,10 +11,10 @@ vendor: "multiple"
 era: "1990-present"
 lifecycle_at_study: "active-growth"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 2
+occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.2
-prescience_obs_count: 10
+prescience_mean: 4.0
+prescience_obs_count: 9
 ---
 
 # Multidimensional Database (MDB)
@@ -29,7 +29,6 @@ prescience_obs_count: 10
 - cannot drill to detailed data without RDBMS adjunct `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - Aberdeen predicts multidimensional databases (MDBs) will face stiffening ROLAP competition after ~3 years and be limited to datamart role `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - ~50 GB ceiling for MDB technology `[ps=3]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- DB2/2 PE on SP credible but lags Informix `[ps=2]` — [[study-cab199-1-2-0cb163]]
 - 20-50 GB `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - 1000+ customer sites with VLDBs `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - major but non-mainstream path for 3-year horizon `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]

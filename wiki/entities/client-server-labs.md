@@ -9,9 +9,9 @@ entity_id: "client-server-labs"
 entity_type: "firm"
 sector: "benchmarking"
 status: "unknown"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1990s"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,7 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Client/Server Labs LLC named four more companies to its Testing Services Network: Aberdeen Group, Atre Associates, Client/Server Technologies and TEAM International. — [[study-aberdeen-group-and-atre-associates-among-b36481]]
+- Client/Server Labs owns and manages industry standard benchmarks: RPMark95, RPM/dbs and intraMARK 1.0. — [[study-aberdeen-group-and-atre-associates-among-b36481]]
+- Members of CSL's Testing Services Network will become part of an international network focused on life cycle testing which provides test design, development, execution and consulting to vendors and end-users around the world. — [[study-aberdeen-group-and-atre-associates-among-b36481]]
+- Bill Wallet, vice president of sales and marketing at Client/Server Labs, states that members of the Network are expanding their own range of service offerings, enhancing their ability to fully meet the needs of a diverse range of clients. — [[study-aberdeen-group-and-atre-associates-among-b36481]]

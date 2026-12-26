@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 2.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
@@ -32,7 +32,16 @@ prescience_obs_count: 2
 _Published 2006, author **Jane Biddle / Aberdeen Group**, type **benchmark**._
 
 
+## Summary
+
+The 2006 benchmark study, led by analysts Mark O'Hearne and Jane Biddle, examined manufacturing asset management and predictive maintenance practices [OBS-002]. The research focused on how organizations reduce unplanned downtime through improved asset management strategies and technology [OBS-002].
+
+A key finding indicated that best-in-class enterprises were leveraging real-time process and equipment condition information and diagnostics to detect and predict failures [OBS-001]. This approach allowed these organizations to move toward zero downtime by utilizing advanced monitoring capabilities [OBS-001].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Best-in-class enterprises are leveraging real-time process and equipment condition information and diagnostics to detect and predict failures. `[ps=5]`
-- This study analyzes Asset Management: Moving Toward Zero Downtime using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`
+- [OBS-001] Best-in-class enterprises are leveraging real-time process and equipment condition information and diagnostics to detect and predict failures. `[ps=5]`
+- [OBS-002] This study analyzes Asset Management: Moving Toward Zero Downtime using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]`

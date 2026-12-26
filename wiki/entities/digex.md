@@ -8,9 +8,9 @@ source_csv: "_master_entities.csv"
 entity_id: "digex"
 entity_type: "company"
 sector: "hosting services"
-status: "[DEFERRED]"
-successor: "[DEFERRED]"
-years_active: "[DEFERRED]"
+status: "Deferred Review"
+successor: "Deferred Review"
+years_active: "Deferred Review"
 occurrence_count: 0
 prescience_max: null
 prescience_mean: null

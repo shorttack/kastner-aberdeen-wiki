@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.83
+prescience_mean: 3.78
 prescience_obs_count: 12
 ---
 
@@ -38,17 +38,30 @@ prescience_obs_count: 12
 _Published 2002, author **Cade Metz, PC Magazine**, type **news-article**._
 
 
+## Summary
+
+The study examines the transition from cathode-ray tube (CRT) to liquid-crystal display (LCD) monitors in the PC market, citing data from Aberdeen Group vice president Peter Kastner and iSuppli analyst Rhonda Alexander [OBS-001]. Kastner reported that LCDs held a 40 percent share of the desktop-display market, with monthly sales of roughly 2 million units generating $800 million in revenue at an average price of $400 per unit [OBS-001] [OBS-002]. Alexander provided a more conservative estimate of 29 percent market share, noting a growth trajectory from 3 percent in the first quarter of 2000 [OBS-003] [OBS-004] to 5 percent in early 2001 [OBS-005] and 21 percent in January 2002 [OBS-006].
+
+Regarding product performance, the material notes that LCDs faced criticism for latency issues with full-motion video, leading gaming enthusiasts and DVD viewers to prefer CRTs [OBS-008]. However, vendors were improving response times, which mitigated some concerns about watching video clips on the Internet [OBS-009]. Planar Systems' Rob Baumgartner addressed these video-latency concerns as part of the broader industry discussion [OBS-008].
+
+Analysts forecasted that LCDs would outnumber CRTs as the standard PC monitor in 2003 [OBS-007]. This prediction was confirmed by DisplaySearch/iSuppli tracking, which identified 2003 as the first year LCD monitor shipments exceeded CRT shipments globally [OBS-011]. Additionally, professors Murtha and Lenway from the University of Minnesota Carlson School predicted that LCDs would outnumber CRTs by a ratio of 5 to 1 by 2006 [OBS-010].
+
+The material states that major CRT monitor manufacturers exited the market by 2008, and Sony ended its last CRT TV production in the same year [OBS-012]. By 2010, CRT PC monitors were essentially unavailable in retail channels, marking the complete phase-out of the technology from mainstream PC use [OBS-012].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- LCD sales at $800 million a month, with roughly 2 million displays selling for an average price of $400 each `[ps=5]`
-- Because there's often a latency when it comes to displaying full-motion video on an LCD, games freaks and DVD aficionados are going to quibble with the picture and probably will stick with CRTs for the time being `[ps=5]`
-- Major CRT monitor manufacturers exited by 2008; last Sony CRT TV production ended 2008; CRT PC monitors essentially unavailable in retail by 2010 `[ps=5]`
-- In 2003, they say, we'll finally see LCDs outnumber CRTs as the standard monitor sold with PCs. `[ps=4]`
-- There are still issues with watching movies or video clips on the Internet, but response time is getting better and better `[ps=4]`
-- By 2006, LCDs will outnumber CRTs by 5 to 1. `[ps=4]`
-- LCDs account for only 40 percent of the desktop display market, with roughly 2 million units sold per month `[ps=3]`
-- LCD market share at around 29 percent `[ps=3]`
-- 2003 was the first year LCD monitor shipments exceeded CRT monitor shipments per DisplaySearch/iSuppli tracking `[ps=1]`
-- 3 percent in the first quarter of 2000 `[ps=0]`
-- 5 percent in early 2001 `[ps=0]`
-- 21 percent in January of this year `[ps=0]`
+- [OBS-002] LCD sales at $800 million a month, with roughly 2 million displays selling for an average price of $400 each `[ps=5]`
+- [OBS-008] Because there's often a latency when it comes to displaying full-motion video on an LCD, games freaks and DVD aficionados are going to quibble with the picture and probably will stick with CRTs for the time being `[ps=5]`
+- [OBS-012] Major CRT monitor manufacturers exited by 2008; last Sony CRT TV production ended 2008; CRT PC monitors essentially unavailable in retail by 2010 `[ps=5]`
+- [OBS-007] In 2003, they say, we'll finally see LCDs outnumber CRTs as the standard monitor sold with PCs. `[ps=4]`
+- [OBS-009] There are still issues with watching movies or video clips on the Internet, but response time is getting better and better `[ps=4]`
+- [OBS-010] By 2006, LCDs will outnumber CRTs by 5 to 1. `[ps=4]`
+- [OBS-001] LCDs account for only 40 percent of the desktop display market, with roughly 2 million units sold per month `[ps=3]`
+- [OBS-003] LCD market share at around 29 percent `[ps=3]`
+- [OBS-011] 2003 was the first year LCD monitor shipments exceeded CRT monitor shipments per DisplaySearch/iSuppli tracking `[ps=1]`
+- [OBS-004] 3 percent in the first quarter of 2000 `[ps=0]`
+- [OBS-005] 5 percent in early 2001 `[ps=0]`
+- [OBS-006] 21 percent in January of this year `[ps=0]`

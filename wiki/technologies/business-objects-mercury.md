@@ -11,7 +11,7 @@ vendor: "Business Objects"
 era: ""
 lifecycle_at_study: "discontinued"
 lifecycle_current: "Mercury was released but later discontinued; concept of microcubes evolved into local OLAP/in-memory analytics."
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

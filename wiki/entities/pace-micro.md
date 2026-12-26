@@ -13,13 +13,13 @@ successor: ""
 years_active: ""
 occurrence_count: 1
 prescience_max: 3.0
-prescience_mean: 2.5
+prescience_mean: null
 prescience_obs_count: 2
 ---
 
 # Pace Micro Technology
 
-> Home Media Center (with Philips); DSL 4000 and IP500 gateways [REVIEW]
+> Home Media Center (with Philips); DSL 4000 and IP500 gateways (Deferred Review)
 
 
 ## Top observations

@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "2005-2014"
 lifecycle_at_study: "new"
 lifecycle_current: "legacy-supplanted"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: 3.86
 prescience_obs_count: 7

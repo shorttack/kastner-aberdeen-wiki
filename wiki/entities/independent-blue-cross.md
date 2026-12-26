@@ -9,7 +9,7 @@ entity_id: "independent-blue-cross"
 entity_type: "institution"
 sector: "Healthcare / Insurance"
 status: "active"
-successor: "[DEFERRED]"
+successor: "Deferred Review"
 years_active: "1938-present"
 occurrence_count: 0
 prescience_max: null

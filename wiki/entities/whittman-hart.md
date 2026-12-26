@@ -11,9 +11,9 @@ sector: "IT-professional-services"
 status: "unknown"
 successor: "marchFIRST (merged 2000, bankrupt 2001)"
 years_active: "1984-2001"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 2.0
-prescience_mean: 1.0
+prescience_mean: null
 prescience_obs_count: 2
 ---
 

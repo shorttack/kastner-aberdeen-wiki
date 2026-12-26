@@ -16,11 +16,11 @@ source_file: "Stratus-XA2000-ad-9.tiff"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 2.0
-prescience_mean: 0.67
+prescience_mean: null
 prescience_obs_count: 3
 ---
 
@@ -40,6 +40,6 @@ _Published 1987, author **Stratus Computer (corporate marketing — Kastner-era)
 
 ## Top observations
 
-- Recent independent survey of customers revealed 100% of those surveyed would not even consider changing computer companies `[ps=2]`
-- 50+ transactions per second; 3x XA600 power `[ps=0]`
-- Peter Kastner at (617) 460-2192 — named contact for XA2000 inquiries; address Stratus Computer, 55 Fairbanks Boulevard, Marlboro MA 01752 `[ps=0]`
+- [OBS-002] Recent independent survey of customers revealed 100% of those surveyed would not even consider changing computer companies `[ps=2]`
+- [OBS-001] 50+ transactions per second; 3x XA600 power `[ps=0]`
+- [OBS-003] Peter Kastner at (617) 460-2192 — named contact for XA2000 inquiries; address Stratus Computer, 55 Fairbanks Boulevard, Marlboro MA 01752 `[ps=0]`

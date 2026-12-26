@@ -11,7 +11,7 @@ sector: "pharmacy-retail"
 status: "active (Ch 11 2023)"
 successor: "Ch 11 2023, 2025 restructuring"
 years_active: "1962-present"
-occurrence_count: 0
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

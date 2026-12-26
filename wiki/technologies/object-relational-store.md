@@ -11,7 +11,7 @@ vendor: "CA Jasmine / industry"
 era: "1990s-2000s"
 lifecycle_at_study: "active-product"
 lifecycle_current: "evolved-into-document-stores-and-graph-DBs"
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

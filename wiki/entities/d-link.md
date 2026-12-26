@@ -11,9 +11,9 @@ sector: "networking"
 status: "operating"
 successor: ""
 years_active: "1986-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
-prescience_mean: 0.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

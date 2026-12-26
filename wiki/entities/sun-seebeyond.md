@@ -3,15 +3,15 @@ title: "Sun Microsystems (SeeBeyond)"
 slug: "sun-seebeyond"
 page_type: "entity"
 tags: ["type/entity", "entity-type/company"]
-tier: 2
+tier: 1
 source_csv: "_master_entities.csv"
 entity_id: "sun-seebeyond"
 entity_type: "company"
 sector: "enterprise-software"
 status: "acquired"
-successor: "oracle"
+successor: "oracle-corporation"
 years_active: "1996-2005"
-occurrence_count: 0
+occurrence_count: 8
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

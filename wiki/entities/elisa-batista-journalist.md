@@ -11,7 +11,7 @@ sector: "journalist"
 status: "unknown"
 successor: ""
 years_active: ""
-occurrence_count: 0
+occurrence_count: 1
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -19,7 +19,7 @@ prescience_obs_count: 0
 
 # Elisa Batista
 
-> Wired News staff writer early-2000s; later Salon, CNET [REVIEW]
+> Wired News staff writer early-2000s; later Salon, CNET (Deferred Review)
 
 
 ## Top observations

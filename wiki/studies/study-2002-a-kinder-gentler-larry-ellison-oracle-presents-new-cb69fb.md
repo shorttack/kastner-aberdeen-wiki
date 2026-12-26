@@ -16,11 +16,11 @@ source_file: "2002 A Kinder, Gentler Larry Ellison_ Oracle Presents New Face to 
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 1.73
+prescience_mean: 3.8
 prescience_obs_count: 11
 ---
 
@@ -38,16 +38,27 @@ prescience_obs_count: 11
 _Published 2002, author **Katherine Jones**, type **market-study**._
 
 
+## Summary
+
+The Aberdeen Group study examined the Oracle Apps World conference held in San Diego [OBS-007], analyzing a significant shift in Oracle’s approach to its user community during the post-dot-com enterprise software downturn [OBS-005]. The research highlighted a move toward a more conservative strategy characterized by a heightened emphasis on customer satisfaction [OBS-011] and a notably softer public persona from Larry Ellison, who appeared less combative than in previous years [OBS-006].
+
+Key findings indicated that Oracle prioritized installed base satisfaction and upgrade pathways over new product announcements, with new product activity being largely absent from the conference [OBS-001] [OBS-002]. The study identified upgrading the installed base as the core opportunity for new license revenue [OBS-003]. Central to this strategy was the positioning of the web-based e-Business Suite (Oracle 11i) as the strategic upgrade destination for existing customers [OBS-004].
+
+At the time of the study, Oracle 11i was predicted to serve as the central upgrade vehicle for the existing customer base [OBS-008]. The material notes that Premier Support for Oracle 11i ended in December 2013, with sustaining support extended through December 2014 [OBS-009]. Additionally, the study observes that Oracle continued to retain its installed base through EBS 12.2, with support extending through 2030 and beyond [OBS-010].
+
+_Summary written by qwen3.6:27b-mlx from the cited observations._
+
+
 ## Top observations
 
-- Upgrading installed base is core of new license revenue opportunity `[ps=5]`
-- Installed base satisfaction and upgrade pathways over new product announcements `[ps=4]`
-- e-Business Suite positioned as strategic upgrade destination for installed base `[ps=4]`
-- Continued installed-base retention through EBS 12.2 with support through 2030+ `[ps=4]`
-- Presenting softer face to user community; less combative `[ps=2]`
-- Largely absent `[ps=0]`
-- Stark realities of current enterprise software market driving conservative strategy `[ps=0]`
-- San Diego `[ps=0]`
-- Predicted to be the central upgrade vehicle for existing Oracle customers `[ps=0]`
-- Premier Support ended December 2013; sustaining support extended through December 2014 `[ps=0]`
-- More evident than prior years `[ps=0]`
+- [OBS-003] Upgrading installed base is core of new license revenue opportunity `[ps=5]`
+- [OBS-001] Installed base satisfaction and upgrade pathways over new product announcements `[ps=4]`
+- [OBS-004] e-Business Suite positioned as strategic upgrade destination for installed base `[ps=4]`
+- [OBS-010] Continued installed-base retention through EBS 12.2 with support through 2030+ `[ps=4]`
+- [OBS-006] Presenting softer face to user community; less combative `[ps=2]`
+- [OBS-002] Largely absent `[ps=0]`
+- [OBS-005] Stark realities of current enterprise software market driving conservative strategy `[ps=0]`
+- [OBS-007] San Diego `[ps=0]`
+- [OBS-008] Predicted to be the central upgrade vehicle for existing Oracle customers `[ps=0]`
+- [OBS-009] Premier Support ended December 2013; sustaining support extended through December 2014 `[ps=0]`
+- [OBS-011] More evident than prior years `[ps=0]`

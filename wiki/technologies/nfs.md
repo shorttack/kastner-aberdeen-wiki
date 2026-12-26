@@ -11,9 +11,9 @@ vendor: "Sun Microsystems (open standard)"
 era: "1984-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "current"
-occurrence_count: 1
+occurrence_count: 4
 prescience_max: 3.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 1
 ---
 

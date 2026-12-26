@@ -13,7 +13,7 @@ lifecycle_at_study: "mature"
 lifecycle_current: "active-legacy"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 3.8
+prescience_mean: null
 prescience_obs_count: 5
 ---
 

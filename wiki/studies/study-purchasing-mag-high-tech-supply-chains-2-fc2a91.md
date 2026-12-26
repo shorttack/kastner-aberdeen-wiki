@@ -16,7 +16,7 @@ source_file: "What-s-Happening-in-High-Tech-Supply-Chains-11-20-2003-Purchasing.
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0

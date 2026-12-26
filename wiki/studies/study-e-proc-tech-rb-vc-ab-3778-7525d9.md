@@ -16,7 +16,7 @@ source_file: "e-proc_tech_rb_vc_ab_3778.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0

@@ -16,7 +16,7 @@ source_file: "NCR-3000-cabinet-engineering-1992-2.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 2.0

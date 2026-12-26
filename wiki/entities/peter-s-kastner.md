@@ -11,7 +11,7 @@ sector: "technology consulting / industry analysis"
 status: "historical"
 successor: "[none]"
 years_active: "1981-1987 (at Stratus)"
-occurrence_count: 591
+occurrence_count: 592
 prescience_max: 5.0
 prescience_mean: 3.6
 prescience_obs_count: 828

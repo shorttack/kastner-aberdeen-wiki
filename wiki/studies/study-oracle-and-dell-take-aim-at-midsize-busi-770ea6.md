@@ -16,7 +16,7 @@ source_file: "Oracle-And-Dell-Take-Aim-At-Midsize-Businesses-Server-Center-Netwo
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

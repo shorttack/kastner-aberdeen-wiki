@@ -11,7 +11,7 @@ vendor: "Various (Maxtor; WD)"
 era: "1990s-2000s"
 lifecycle_at_study: "emerging-enterprise"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'ATA/IDE disk interface (IDE/ATA-100) is legacy but parallel ATA drives still exist in some legacy systems. SATA largely superseded parallel ATA. The ATA-100 interface specifically is discontinued in new hardware.', 'source': 'General storage technology evolution'}"
-occurrence_count: 7
+occurrence_count: 8
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 20

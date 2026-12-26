@@ -12,7 +12,7 @@ pub_year: 2026
 type: "topic-analysis"
 subject_domain: "enterprise-PCs"
 methodology: "industry-analysis, longitudinal-synthesis, expert-opinion"
-source_file: "COMPAQ_DELL_NARRATIVE_KASTNER_v4-final.md"
+source_file: "COMPAQ_DELL_NARRATIVE_KASTNER_v7-final.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"

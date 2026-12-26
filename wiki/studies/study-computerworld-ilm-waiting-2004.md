@@ -1,5 +1,5 @@
 ---
-title: "Waiting for ILM?"
+title: "A six-step recipe for adopting ILM over time (file copy headed Waiting for ILM?)"
 slug: "study-computerworld-ilm-waiting-2004"
 page_type: "study"
 tags: ["type/study", "collection/expert-report"]
@@ -7,7 +7,7 @@ tier: 1
 source_csv: "_master_studies.csv"
 study_id: "computerworld-ilm-waiting-2004"
 author: "Peter S. Kastner"
-date: "2004-07-29"
+date: "2004-08-18"
 pub_year: 2004
 type: "expert-report"
 subject_domain: "enterprise-storage"
@@ -24,7 +24,7 @@ prescience_mean: 3.53
 prescience_obs_count: 32
 ---
 
-# Waiting for ILM?
+# A six-step recipe for adopting ILM over time (file copy headed Waiting for ILM?)
 
 
 ## Short-horizon prescience (3-year / 5-year)
@@ -32,7 +32,7 @@ prescience_obs_count: 32
 - **3-year verdict:** high — 3y Rule A: mean=3.75 over 32 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].
 - **5-year verdict:** high — 5y Rule A: mean=4.16 over 32 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].
 
-> Published in Computerworld in July 2004, this advisory column by Aberdeen's Peter Kastner defines Information Life Cycle Management (ILM) as policy-driven data migration across a storage hierarchy and argues that cross-application ILM software is 4-5 years from maturity. Kastner provides a practical six-step recipe for enterprises to begin ILM adoption immediately using a four-pool storage model (Online/Midline/Nearline/Offline). The article predicts that mature ILM software arriving circa 2008-2010 will reduce storage-related production hours by 80%.
+> Published by Computerworld on August 18, 2004 as A six-step recipe for adopting ILM over time (record a-six-step-recipe-for-adopting-ilm-over-8cb71a). This is the author's file copy, headed Waiting for ILM? and dated July 29, 2004. The column by Aberdeen's Peter Kastner defines Information Life Cycle Management (ILM) as policy-driven data migration across a storage hierarchy and argues that cross-application ILM software is 4-5 years from maturity. Kastner provides a practical six-step recipe for enterprises to begin ILM adoption immediately using a four-pool storage model (Online/Midline/Nearline/Offline). The article predicts that mature ILM software arriving circa 2008-2010 will reduce storage-related production hours by 80%.
 
 
 _Published 2004, author **Peter S. Kastner**, type **expert-report**._

@@ -16,7 +16,7 @@ source_file: "ra_warehouseautomation_3867.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0

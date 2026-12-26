@@ -16,7 +16,7 @@ source_file: "Snap-Appliance-Launches-New-Release-of-its-Unified-Software-Platfo
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

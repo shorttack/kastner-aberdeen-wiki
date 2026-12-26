@@ -16,7 +16,7 @@ source_file: "1998 Microsoft Windows NT 5.0_ A Planning Guide rpt.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

@@ -16,7 +16,7 @@ source_file: "Macsimum-News-Comparing-the-Mac-OS-and-Linux-markets-just-doesnt-w
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0

@@ -16,7 +16,7 @@ source_file: "1996 Live Object Caching_ High-Performance for Object_Relational A
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0

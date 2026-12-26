@@ -16,7 +16,7 @@ source_file: "www.google.com-profiles-me-editprofile-edit-r.webarchive"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 0.0

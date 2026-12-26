@@ -16,7 +16,7 @@ source_file: "1996 Digital_ Leading the NT-Across-the-Enterprise Charge pr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0

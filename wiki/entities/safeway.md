@@ -11,7 +11,7 @@ sector: "retail / grocery"
 status: "acquired"
 successor: "Albertsons Companies"
 years_active: "1915-2015"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: 3.93
 prescience_obs_count: 41

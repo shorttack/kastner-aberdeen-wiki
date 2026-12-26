@@ -16,7 +16,7 @@ source_file: "USATODAY.com-Microsoft-spends-a-bunch-on-patents-but-is-it-worth-i
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

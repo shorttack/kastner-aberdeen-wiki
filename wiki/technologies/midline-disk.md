@@ -11,7 +11,7 @@ vendor: "Multiple"
 era: "2003-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'mature', 'notes': 'Midline (NL-SAS/SATA) disk drives for capacity storage tiers remain in active production and use. Still widely deployed in high-capacity storage arrays and cloud storage infrastructure. Competing with higher-capacity HDDs and object storage.', 'source': 'General knowledge'}"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 5.0
 prescience_mean: 3.69
 prescience_obs_count: 15
@@ -39,3 +39,4 @@ prescience_obs_count: 15
 - 'Mid-line' is the term that best fits the technology `[ps=2]` — [[study-maxtor-survey-report-5-20c-0f458e]]
 - Dell|EMC arrays with ATA drives require several FC drives for FLARE OS; rest of drives can be ATA/FC mix `[ps=0]` — [[study-dell-storage-profile-2004]]
 - SATA/midline became 85% of enterprise data at 40% of spend (Wikibon 2011). Dell's midline strategy — and Aberdeen's prediction — fully validated. `[ps=-1]` — [[study-dell-storage-profile-2004]]
+- HPE still sells a class of high-capacity server drives named Midline for backup, archive and reference data. A link to the Aberdeen and Maxtor work is plausible but not proven. — [[study-2026-kastner-maxtor-midline-storage]]

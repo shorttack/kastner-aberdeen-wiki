@@ -16,7 +16,7 @@ source_file: "1997 Dialogic® CT Media™ Sets The Pace For O...andards Computer
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0

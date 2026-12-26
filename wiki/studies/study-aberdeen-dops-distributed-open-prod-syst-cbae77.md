@@ -16,7 +16,7 @@ source_file: "DOPS-1993-distributed-systems-10.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "high"
+study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0

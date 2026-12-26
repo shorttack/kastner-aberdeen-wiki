@@ -16,7 +16,7 @@ source_file: "The-Laptop-Performance-Bottleneck-Smallbiztechnology.com-3.webarch
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

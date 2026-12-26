@@ -12,7 +12,7 @@ pub_year: 2026
 type: "topic-analysis"
 subject_domain: "enterprise-servers"
 methodology: "industry-analysis, longitudinal-synthesis, expert-opinion"
-source_file: "HP_NARRATIVE_KASTNER_v4-final.md"
+source_file: "HP_NARRATIVE_KASTNER_v5-final.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
@@ -51,5 +51,5 @@ _Published 2026, author **Peter S. Kastner**, type **topic-analysis**._
 - [OBS-015] Kastner's right calls: Hercules and Unix (1993), the missing message (1996-2003), merger volume (2002), Dell as a winner if HP looked inward (2001), and 'nobody's coming' to the Itanium party (2002).
 - [OBS-016] Misses by Kastner or Aberdeen: the HP 3000's future, the HP-Intel architecture dominating after 2000, HP passing Compaq in NT by late 1998, 'Ignore Convex', and the merger coming up roses.
 - [OBS-017] Kastner and John Logan moved a fast-growing e-commerce company from a 12-processor Sun server running Sybase, which could use only four of them effectively, to an HP 9000 running Oracle. The company failed the next year.
-- [OBS-018] In 2005 Mark Hurd and Ann Livermore declined to work with Aberdeen and used large consulting firms instead.
+- [OBS-018] Under Carly Fiorina, HP relied on large consulting firms. In 2005 Mark Hurd and Ann Livermore declined to work with Aberdeen. Hurd also cut HP's spending on outside consultants to almost nothing.
 - [OBS-019] By 2026 PCs, the business Kastner said would shrink, were most of HP Inc.'s revenue, and HP-UX, the system that saved the company, was in limited support ending December 31, 2028.

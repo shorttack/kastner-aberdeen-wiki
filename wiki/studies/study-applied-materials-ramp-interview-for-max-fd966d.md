@@ -16,7 +16,7 @@ source_file: "Applied Materials RAMP Interview for Maxtor Project.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: null

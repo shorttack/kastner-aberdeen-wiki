@@ -16,7 +16,7 @@ source_file: "1997 DataFocus' NuTCRACKER- Enterprise-Class Unix Applications for
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

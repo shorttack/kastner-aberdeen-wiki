@@ -11,7 +11,7 @@ sector: "Market Research / IT Consulting"
 status: "Deferred Review"
 successor: "Deferred Review"
 years_active: "1990s-present"
-occurrence_count: 18
+occurrence_count: 19
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
@@ -39,3 +39,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - Research Director; primary contributor to ILM/Pools strategy workshop and messaging interviews `[ps=0]` — [[study-08-phase2-project-kickoff-2ea711]]
 - 35+ years IT experience; ran Data General's IT corporate data center; ran EMC market research organization `[ps=0]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
+- David Hill's fall 2002 storage pyramid already had a tier of cost-effective ATA disk, months before Maxtor signed its contract. Maxtor paid to name, test and sell the tier, not to have it thought up. — [[study-2026-kastner-maxtor-midline-storage]]

@@ -11,7 +11,7 @@ sector: "Storage Hardware / Disk Drives"
 status: "acquired"
 successor: "Seagate (2006)"
 years_active: "1982-2006"
-occurrence_count: 27
+occurrence_count: 28
 prescience_max: 5.0
 prescience_mean: 3.13
 prescience_obs_count: 95

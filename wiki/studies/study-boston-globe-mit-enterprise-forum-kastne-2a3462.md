@@ -16,7 +16,7 @@ source_file: "MIT-Enterprise-Forum-1995-10-psk-speech-FT-9.pdf"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "low"
 prescience_5y_enum: "low"
 prescience_max: 0.0

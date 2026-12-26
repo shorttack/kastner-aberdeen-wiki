@@ -16,7 +16,7 @@ source_file: "1997 Electronic Commerce to Internet Commerc...ution of The InterN
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0

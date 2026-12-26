@@ -16,7 +16,7 @@ source_file: "2001 CA_s eTrust Directory_ A Cornerstone of e-Business Infrastruc
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0

@@ -11,7 +11,7 @@ sector: "Enterprise Storage Hardware / Software"
 status: "acquired"
 successor: "Dell Technologies (Dell acquired EMC 2016; merged as Dell EMC)"
 years_active: "1979-2016"
-occurrence_count: 26
+occurrence_count: 27
 prescience_max: 5.0
 prescience_mean: 3.8
 prescience_obs_count: 13
@@ -60,6 +60,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Winners: None yet. Opening gun just went off. EMC making waves. `[ps=0]` — [[study-aberdeen-preso-for-emc-final-storage-5-d855b8]]
 - Dell showed EMC how SMB segment benefits from Dell|EMC products `[ps=0]` — [[study-dell-storage-profile-2004]]
 - leading enterprise storage hardware vendor `[ps=0]` — [[study-storag~1-262bc7]]
+- Aberdeen's October 2001 case for a server company buying EMC had the right logic and the wrong buyer. IBM did not buy EMC; Dell did, in September 2016. — [[study-2026-kastner-maxtor-midline-storage]]
 - EMC has been the acknowledged leader in enterprise-class disk storage systems for quite a few years. — [[study-ibm-emcinsight-b4bde1]]
 - EMC has been innovative, offering advanced software functions and features that help customers extract added value from their storage infrastructure investment. — [[study-ibm-emcinsight-b4bde1]]
 - EMC has a recognized world-class level of service and support that customers seek in an increasingly uncertain world. — [[study-ibm-emcinsight-b4bde1]]

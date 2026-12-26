@@ -11,7 +11,7 @@ vendor: "multiple (Teradata, Red Brick, others)"
 era: "1990s-present"
 lifecycle_at_study: "active-strategy-trend"
 lifecycle_current: "evolved-to-data-lakehouse"
-occurrence_count: 19
+occurrence_count: 20
 prescience_max: 5.0
 prescience_mean: 3.9
 prescience_obs_count: 40

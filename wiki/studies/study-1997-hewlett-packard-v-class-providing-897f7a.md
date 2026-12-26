@@ -16,7 +16,7 @@ source_file: "1997 Hewlett-Packard V-Class_ Providing Ente...ustomers With the P
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
@@ -40,20 +40,20 @@ _Published 1997, author **Aberdeen Group**, type **product-profile**._
 
 ## Summary
 
-The Aberdeen Group study evaluated Hewlett-Packard’s newly announced V-Class HP 9000 enterprise SMP servers, specifically the V2200 Enterprise Server, which was announced in May 1997 [OBS-001]. The analysis focused on the system's technical specifications, competitive positioning against rivals such as Sun, IBM, and Digital, and its potential for mainframe replacement [OBS-001]. The study recommended that enterprise IS executives consider the V-Class for high-end production workloads [OBS-001].
+The Aberdeen Group study evaluated Hewlett-Packard’s newly announced V-Class HP 9000 enterprise SMP servers, specifically the V2200 Enterprise Server, which was based on supercomputing crossbar technology acquired from Convex [OBS-001]. The analysis focused on the system's competitive positioning against rivals such as Sun, IBM, and Digital, while also examining HP's product roadmap through 1999 [OBS-001]. The report recommended that enterprise IS executives consider the V-Class for mainframe replacement and high-end production workloads [OBS-001].
 
-Key technical findings highlighted a promised 50% improvement in OLTP performance over existing top SMP systems, attributed to supercomputing crossbar technology acquired from Convex [OBS-001]. The V2200 featured an aggregate bandwidth of 15.36 GB/sec via HyperPlane and initially supported up to 16 PA-8200 processors [OBS-002]. In terms of benchmark comparisons, the HP EPS22 achieved 3416 QppD in TPC-D tests, outperforming the Sun Ultra Enterprise 10000 (2009 QppD) and the IBM RS/6000 SP (1361 QppD) [OBS-004]. The study also noted that the DEC AlphaServer 8-way achieved over 14,000 tpm in OLTP tests, while the IBM RS/6000 4-way 604e achieved less than 7,500 tpm [OBS-007].
+Key technical findings highlighted a promised 50% improvement in OLTP performance over existing top SMP systems, supported by a HyperPlane aggregate bandwidth of 15.36 GB/sec and initial support for 16 PA-8200 processors [OBS-001]. The study noted that the V2200 was scheduled for general availability in November 1997, with a subsequent performance upgrade featuring 32-way PA-8500 processors expected in 1998 to deliver a 60-90% OLTP improvement [OBS-008]. Additionally, the roadmap included NUMA extensions in 1999 and the possible integration of Intel Merced/IA-64 technology in the same year [OBS-010].
 
-The study outlined HP’s roadmap through 1999, forecasting a November 1997 general availability for the V2200 [OBS-008]. It projected a performance upgrade in 1998 involving 32-way PA-8500 processors that would deliver a 60-90% OLTP improvement [OBS-009]. Additionally, the material stated that NUMA extensions were planned for 1999 and that integration with Intel Merced/IA-64 was possible in 1999 [OBS-010]. The V2200 was indeed shipped in November 1997 as scheduled [OBS-013]. However, the Intel Merced/Itanium integration was delayed by two years, with an actual ship date in 2001 [OBS-015].
+The material states that the V2200 shipped in November 1997 as scheduled, confirming the initial timeline [OBS-013]. However, the forecast regarding the integration of Intel Merced/IA-64 technology in 1999 did not materialize as planned, with the actual ship date for Merced/Itanium occurring in 2001, representing a two-year delay [OBS-011]. The study also recorded that significant enterprise adoption of Windows NT/2000 occurred by 2001, despite earlier assessments suggesting NT was not viable for enterprise production in that millennium [OBS-012].
 
-Regarding broader market outcomes, the study noted that the HP 9000 series was discontinued in 2003 [OBS-014]. It also recorded that Digital Equipment Corporation was acquired by Compaq for $9.6 billion in June 1998 [OBS-017]. The material further observed that Windows NT/2000 achieved significant enterprise adoption by 2001, despite earlier assessments suggesting NT was not viable for enterprise production in that millennium [OBS-012].
+In terms of broader industry outcomes, the material notes that HP took its last orders for the PA-RISC HP 9000 series on December 31, 2008 [OBS-014]. Furthermore, Digital Equipment Corporation, a competitor mentioned in the study, was acquired by Compaq for $9.6 billion in June 1998 [OBS-017]. The report also detailed specific performance metrics, such as the HP EPS22 achieving 3416 QppD in TPC-D tests, compared to 2009 QppD for the Sun Ultra Enterprise 10000 and 1361 QppD for the IBM RS/6000 SP [OBS-004].
 
 _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations
 
-- [OBS-014] discontinued 2003 `[ps=5]`
+- [OBS-014] HP took its last orders for the PA-RISC HP 9000 on December 31, 2008 `[ps=5]`
 - [OBS-016] significant enterprise adoption by 2001 `[ps=2]`
 - [OBS-012] not viable this millennium `[ps=1]`
 - [OBS-001] ~50% `[ps=0]`

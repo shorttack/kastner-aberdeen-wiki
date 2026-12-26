@@ -12,7 +12,7 @@ pub_year: 2026
 type: "topic-analysis"
 subject_domain: "ERP-implementation"
 methodology: "industry-analysis, longitudinal-synthesis, expert-opinion"
-source_file: "sap-r3-hana-longitudinal-study-v3.md"
+source_file: "sap-r3-hana-longitudinal-study-v5.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"

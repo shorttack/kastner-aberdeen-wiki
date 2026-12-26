@@ -11,7 +11,7 @@ vendor: "Industry Standard"
 era: "2002-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'Information Lifecycle Management (ILM) as a distinct term has evolved into data lifecycle management, tiered storage, and cloud data management frameworks.', 'source': 'pre-verified'}"
-occurrence_count: 16
+occurrence_count: 17
 prescience_max: 5.0
 prescience_mean: 3.88
 prescience_obs_count: 41

@@ -24,7 +24,7 @@ prescience_obs_count: 6
 
 ## Top observations
 
-- end_of_support_dec_2025 `[ps=5]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
+- HP-UX standard support ended December 31, 2025; limited support, without further engineering, runs to at least December 31, 2028 `[ps=5]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - datacenter_enterprise_first_choice `[ps=2]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - 52 `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - 34 `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]

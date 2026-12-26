@@ -16,7 +16,7 @@ source_file: "Tech-s-Best-Hope-Pockets-of-Prosperity-2002.webarchive"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

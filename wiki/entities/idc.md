@@ -11,7 +11,7 @@ sector: "technology research and advisory"
 status: "unknown"
 successor: "International Data Corporation remains division of IDG; IDG taken private by Blackstone 2021"
 years_active: "1964-present"
-occurrence_count: 43
+occurrence_count: 44
 prescience_max: 5.0
 prescience_mean: 3.69
 prescience_obs_count: 67

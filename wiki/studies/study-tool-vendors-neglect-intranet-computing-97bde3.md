@@ -16,7 +16,7 @@ source_file: "Tool-vendors-neglect-intranet-needs-30-Oct-1996-Computing-6.webarc
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0

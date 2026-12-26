@@ -16,7 +16,7 @@ source_file: "2002 Open Source and Linux_ 2002 Poster Children for Security Prob
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0

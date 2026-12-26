@@ -16,7 +16,7 @@ source_file: "MASTER-EBOOK-ASSEMBLED-v4.md (Chapter 9: Expert Witness — Techno
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

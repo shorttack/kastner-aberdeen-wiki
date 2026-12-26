@@ -12,7 +12,7 @@ pub_year: 2026
 type: "topic-analysis"
 subject_domain: "ERP"
 methodology: "industry-analysis, longitudinal-synthesis, expert-opinion"
-source_file: "ERP_NARRATIVE_KASTNER_v2-final.md"
+source_file: "ERP_NARRATIVE_KASTNER_v3-final.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
@@ -44,7 +44,7 @@ _Published 2026, author **Peter S. Kastner**, type **topic-analysis**._
 - [OBS-008] AcceleratedSAP was fast only if the customer agreed in advance to SAP's standard processes.
 - [OBS-009] Executives named education the critical enabler of major transitions, yet education budgets were cut first.
 - [OBS-010] The year 2000 deadline shortened the time available for ERP decisions while increasing the number of companies that had to make them.
-- [OBS-011] The failed implementation was one of several causes of Intelligent Electronics' 1996 bankruptcy, alongside management turnover, low IT spending and industry consolidation.
+- [OBS-011] The failed implementation was one of several causes of Intelligent Electronics' 1997 exit from PC distribution, alongside management turnover, low IT spending and industry consolidation.
 - [OBS-012] Best-of-breed software did not remove the decisions. It moved them into the integration layer, at three to ten times the license fee.
 - [OBS-013] Kastner was the on-camera spokesperson at the June 1997 Crossroads launch, a promotional role and not a research study. His own framing was a great idea, after market validation.
 - [OBS-014] Consolidation did not reduce the decisions customers faced. It reduced the number of vendors they could make them with.

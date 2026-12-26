@@ -16,7 +16,7 @@ source_file: "Technology-News-Chips-AMD-s-Semprons-Spare-Athlon-from-Low-End-Mar
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0

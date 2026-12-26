@@ -16,7 +16,7 @@ source_file: "Salesforce.com-s-Apex-Code-Good-Idea-or-Superfluous-Code.webarchiv
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0

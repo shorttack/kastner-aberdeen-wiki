@@ -40,22 +40,20 @@ _Published 1997, author **AberdeenGroup**, type **Market Viewpoint**._
 
 ## Summary
 
-The Aberdeen Group’s 1997 study examined the commercial multiuser RISC/Unix marketplace, documenting 28% revenue growth to $18.2 billion in 1996 [OBS-001] [OBS-002]. This expansion occurred while global PC sales grew by 17% and mainframe revenue declined by 5% [OBS-004] [OBS-005]. The report noted that this 28% growth rate was lower than the 43% growth seen in the prior year [OBS-003].
+The Aberdeen Group’s 1997 study examined the commercial multiuser RISC/Unix marketplace, documenting 28% revenue growth to $18.2 billion in 1996 [OBS-002] [OBS-001]. This expansion occurred while global PC sales grew by 17% [OBS-004] and mainframe revenue declined by 5% [OBS-005]. The report noted that this 28% growth rate was lower than the 43% growth seen in the prior year [OBS-003].
 
-Hewlett-Packard achieved a 52% market share, driven by strong PA-8000 processor performance and customer loyalty, with its revenue growing by 34% [OBS-006] [OBS-007]. IBM held an 18% share, supported by 20% revenue growth in its RS/6000 line due to LAN-consolidation wins [OBS-008] [OBS-009]. Sun Microsystems experienced a 73% revenue increase, attributed to demand for Internet and web servers and its role as a Java pioneer [OBS-010] [OBS-014].
+Hewlett-Packard achieved a 52% market share, driven by strong PA-8000 processor performance and customer loyalty [OBS-006]. HP’s revenue grew by 34% during this period [OBS-007]. IBM held 18% of the market, with its RS/6000 line seeing 20% revenue growth due to LAN-consolidation wins [OBS-008] [OBS-009]. Sun Microsystems experienced 73% revenue growth, attributed to demand for Internet and web servers and its role as a Java pioneer [OBS-010] [OBS-014].
 
-The report forecasted continued RISC/Unix dominance for enterprise-level production applications through 1998-1999 [OBS-026]. It also projected that Intel’s IA-64 would become a shared future processor platform for both Unix and NT, with a majority of servers adopting IA-64 [OBS-025] [OBS-027]. The study anticipated that NT would not replace Unix but rather coexist in parallel, with Unix preferred for large enterprises and NT for workgroups [OBS-022] [OBS-033].
+The report forecasted continued RISC/Unix dominance for enterprise-level production applications through 1998-1999 [OBS-033]. It also projected that Intel IA-64 would become a shared future processor platform for both Unix and NT systems [OBS-025]. The study asserted that no enterprises were abandoning RISC/Unix for NT, positioning Unix for large enterprises and NT for workgroups [OBS-034] [OBS-015].
 
-Later outcomes indicated that the RISC/Unix market contracted rather than grew in 1997, contrary to the trajectory implied by previous growth [OBS-031]. The market subsequently declined after 2001 as Linux and x86 systems displaced RISC/Unix [OBS-026]. Intel’s IA-64, known as Itanium, shipped in 2001 rather than the anticipated 1998 timeframe and remained a niche market [OBS-027].
-
-Additional observations noted that no enterprises were abandoning RISC/Unix for NT at the time of the study [OBS-034]. DEC was acquired by Compaq in June 1998 for $9.6 billion [OBS-029]. HP maintained its positioning as the first choice for datacenter enterprises, while Sun was expected to overcome the threat posed by NT [OBS-012] [OBS-024]. IBM’s strategy relied on professional services pull-through [OBS-013], and Data General was expected to return with IA-64 [OBS-021]. HP-UX support ended in December 2025 [OBS-030].
+Later outcomes differed from these projections. The RISC/Unix market contracted in 1997 rather than growing as implied by the trajectory, and the sector declined post-2001 as Linux and x86 systems displaced it [OBS-031] [OBS-026]. The Intel IA-64 platform, known as Itanium, shipped in 2001 instead of the anticipated timeframe and remained a niche market [OBS-027]. Additionally, HP-UX standard support ended on December 31, 2025, with limited support extending to at least December 31, 2028 [OBS-030].
 
 _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 
 ## Top observations
 
-- [OBS-030] end_of_support_dec_2025 `[ps=5]`
+- [OBS-030] HP-UX standard support ended December 31, 2025; limited support, without further engineering, runs to at least December 31, 2028 `[ps=5]`
 - [OBS-022] parallel_not_replacement `[ps=4]`
 - [OBS-026] declined_post_2001_linux_x86_displaced `[ps=4]`
 - [OBS-027] 2001_not_1998_itanium_niche_market `[ps=4]`

@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Inacom filed for bankruptcy in 2001 — third mid-tier PC distributor eliminated `[ps=1]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
+- Inacom filed for bankruptcy on June 16, 2000 — third mid-tier PC distributor eliminated `[ps=1]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]

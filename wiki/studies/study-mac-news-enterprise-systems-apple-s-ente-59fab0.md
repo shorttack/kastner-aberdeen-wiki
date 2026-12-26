@@ -16,7 +16,7 @@ source_file: "Mac-News-Enterprise-Systems-Apple-s-Enterprise-IT-Battle-Plan-Part
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

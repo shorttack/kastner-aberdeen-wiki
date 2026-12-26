@@ -11,7 +11,7 @@ sector: "Hard Disk Drive / Enterprise Storage"
 status: "Deferred Review"
 successor: "unknown"
 years_active: "2000s-present"
-occurrence_count: 6
+occurrence_count: 7
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -34,3 +34,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Penetrate up chain of command; leverage Milpitas (HQ) over Shrewsbury `[ps=0]` — [[study-17-maxtor-tool-decision-components-d9c2fb]]
+- Kastner recalls that midline and Pools of Storage emerged from Aberdeen's work with Maxtor, with Stephen DiFranco a major contributor. The files do not say who spoke the word first. — [[study-2026-kastner-maxtor-midline-storage]]

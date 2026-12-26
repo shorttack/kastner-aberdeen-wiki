@@ -11,7 +11,7 @@ vendor: "Maxtor"
 era: "2002-2006"
 lifecycle_at_study: "emerging"
 lifecycle_current: "discontinued"
-occurrence_count: 8
+occurrence_count: 9
 prescience_max: 4.0
 prescience_mean: 2.94
 prescience_obs_count: 32

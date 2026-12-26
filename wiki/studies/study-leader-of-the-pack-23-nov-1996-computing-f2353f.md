@@ -16,7 +16,7 @@ source_file: "Leader-of-the-pack-23-Nov-1996-Computing-2.webarchive"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "high"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0

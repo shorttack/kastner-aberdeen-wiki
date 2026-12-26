@@ -16,7 +16,7 @@ source_file: "PC-Replacement-Survey-One-Size-Fits-None-Peter-Kastner-PC-Replacem
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0

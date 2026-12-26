@@ -11,7 +11,7 @@ sector: "Enterprise IT Hardware/Services"
 status: "active"
 successor: "active"
 years_active: "2015-present"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -34,3 +34,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - HP announced plans in 2014 to separate into HP Inc. and Hewlett Packard Enterprise. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
+- HPE still sells a class of high-capacity server drives named Midline for backup, archive and reference data. A link to the Aberdeen and Maxtor work is plausible but not proven. — [[study-2026-kastner-maxtor-midline-storage]]

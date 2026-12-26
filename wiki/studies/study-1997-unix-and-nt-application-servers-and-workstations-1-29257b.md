@@ -16,7 +16,7 @@ source_file: "1997 Unix and NT Application Servers and Workstations_ 1997-2000 P
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0

@@ -46,7 +46,7 @@ source_csv: master_studies.csv
 - [[kfc|KFC (Kentucky Fried Chicken)]]
 - [[marriott|Marriott]]
 - [[mit|Massachusetts Institute of Technology (MIT)]]
-- [[ncr|NCR]]
+- [[ncr-corporation|NCR]]
 - [[peter-s-kastner|Peter S. Kastner]]
 - [[phi-computer-services|Philip Hankins Inc. (PHI)]]
 - [[project-mac|Project MAC (MIT)]]

@@ -11,7 +11,7 @@ vendor: "Digital Equipment Corporation"
 era: "Windows NT 3.51"
 lifecycle_at_study: "mature-EOL-approaching"
 lifecycle_current: "Windows NT 3.5 end of life 2001; NT kernel architecture evolved through Windows 2000, XP, and into all modern Windows versions."
-occurrence_count: 69
+occurrence_count: 70
 prescience_max: 5.0
 prescience_mean: 3.73
 prescience_obs_count: 129

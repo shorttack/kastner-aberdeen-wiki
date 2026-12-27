@@ -38,8 +38,8 @@ source_csv: master_studies.csv
 - [[chase-manhattan-bank|Chase Manhattan Bank]]
 - [[cornell-university|Cornell University]]
 - [[cumberland-farms|Cumberland Farms]]
-- [[dec|Digital Equipment Corporation (DEC)]]
-- [[ernst-young|Ernst & Young]]
+- [[digital-equipment-corporation|Digital Equipment Corporation (DEC)]]
+- [[ernst-and-young|Ernst & Young]]
 - [[first-chicago|First National Bank of Chicago]]
 - [[groupe-bull|Groupe Bull]]
 - [[harte-hanks|Harte-Hanks]]
@@ -79,8 +79,8 @@ source_csv: master_studies.csv
 - [[oltp|Online Transaction Processing (OLTP)]]
 - [[saas|Software as a Service (SaaS)]]
 - [[snr-framework|SNR (Signal-to-Noise Ratio) Research Framework]]
-- [[tech-rdbms|Relational Database Management System (RDBMS)]]
-- [[tech-tpc|TPC Benchmark Standards]]
+- [[rdbms|Relational Database Management System (RDBMS)]]
+- [[tpc-benchmark|TPC Benchmark Standards]]
 
 ## Key observations (top 50)
 

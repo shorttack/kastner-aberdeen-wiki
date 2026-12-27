@@ -11,7 +11,7 @@ vendor: "Sun Microsystems"
 era: "mid-1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
-occurrence_count: 32
+occurrence_count: 33
 prescience_max: 5.0
 prescience_mean: 3.67
 prescience_obs_count: 61

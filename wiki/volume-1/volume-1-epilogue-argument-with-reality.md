@@ -34,7 +34,7 @@ source_csv: master_studies.csv
 
 - [[aberdeen-group|Aberdeen Group]]
 - [[chase-manhattan-bank|Chase Manhattan Bank]]
-- [[dec|DEC (Digital Equipment Corporation)]]
+- [[digital-equipment-corporation|DEC (Digital Equipment Corporation)]]
 - [[harte-hanks|Harte-Hanks]]
 - [[ibm|IBM]]
 - [[peter-s-kastner|Peter S. Kastner]]

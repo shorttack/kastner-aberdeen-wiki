@@ -39,11 +39,11 @@ The sources do not explicitly state that DEC missed the "PC transition" specific
 ## Sources
 
 - [[intel]] (score: 0.600, page_type: entity)
-- [[digital-equipment-corp]] (score: 0.596, page_type: entity)
-- [[ent-s4-001]] (score: 0.591, page_type: entity)
+- [[digital-equipment-corporation|digital-equipment-corp]] (score: 0.596, page_type: entity)
+- [[digital-equipment-corporation|ent-s4-001]] (score: 0.591, page_type: entity)
 - [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]] (score: 0.589, page_type: study)
-- [[ent-s2-001]] (score: 0.585, page_type: entity)
-- [[dec]] (score: 0.581, page_type: entity)
+- [[digital-equipment-corporation|ent-s2-001]] (score: 0.585, page_type: entity)
+- [[digital-equipment-corporation|dec]] (score: 0.581, page_type: entity)
 
 ## Unresolved citations
 

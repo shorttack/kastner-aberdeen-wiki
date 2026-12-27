@@ -11,7 +11,7 @@ vendor: "Multiple (Novell Tuxedo, IBM/Transarc Encina, IBM CICS)"
 era: "1970s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 5
@@ -29,3 +29,4 @@ prescience_obs_count: 5
 - Aberdeen urges: architecture must include TP-monitor-like middleware for scalable commercial web-database applications `[ps=4]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - TP-monitor-as-web-middleware became the dominant enterprise architecture; J2EE application servers (WebLogic, WebSphere) codified this pattern; all major early app server companies acquired by 1998 `[ps=4]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Centura supports Novell Tuxedo TP monitor with Tuxedo Deployment Suite; middleware access to IBM CICS and Encina; 3-Tier Wizard for simplified TP programming `[ps=0]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
+- The queue between requesters and servers in Stratus's 1983 transaction software is the pattern later middleware repeated at larger scale. — [[study-2026-kastner-integration-wars]]

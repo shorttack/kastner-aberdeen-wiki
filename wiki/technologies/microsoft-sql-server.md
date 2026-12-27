@@ -11,7 +11,7 @@ vendor: "Microsoft Corporation"
 era: "1988-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Microsoft SQL Server is actively developed and supported. SQL Server 2022 is the current major release. Mainstream support continues through 2028.', 'source': 'https://learn.microsoft.com/en-us/sql/sql-server/end-of-support/sql-server-end-of-life-overview'}"
-occurrence_count: 19
+occurrence_count: 20
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 13
@@ -50,3 +50,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Overall growth 25% `[ps=0]` — [[study-jungle-1-5-675c58]]
 - 2,800 tpm_C on DEC Alpha with only 3 CPUs; leading price/performance `[ps=0]` — [[study-jungle-1-5-675c58]]
 - Modest scalability; no MPP; good on Alpha `[ps=0]` — [[study-jungle-6-7af8b7]]
+- Microsoft entered the database market by inheriting Sybase's product through a 1988 partnership, not by building its own. — [[study-2026-kastner-microsoft-accidental-empire]]
+- By 1994-1995 Microsoft led database suppliers in unit sales, not revenue. Units predicted the later outcome better than revenue did. — [[study-2026-kastner-microsoft-accidental-empire]]

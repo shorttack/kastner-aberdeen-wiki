@@ -26,7 +26,7 @@ prescience_obs_count: 42
 
 # DEC 'Blue Monday' Internal Sales Training: DECtp Strategy vs IBM and Tandem
 
-> Verbatim transcript of DEC's 'Blue Monday' internal sales training event (Burlington, VT, 1 Aug 1988) on Digital's transaction-processing strategy versus IBM and Tandem. Aberdeen Group's John Logan and Peter Kastner predict DEC will become the TP vendor of choice in the 1990s; Steve Smith of Payne-Webber argues DEC TP will drive demand for bigger systems. Heavy benchmark content: VAX 8830 ≈ IBM 3090-200E at one-fifth the cost; DEC TP revenue estimated at $1B/year, equal to Tandem; TP market $21B/year growing 2x the broader computer market.
+> Verbatim transcript of DEC's 'Blue Monday' internal sales training event (Burlington, VT, 1 Aug 1988) on Digital's transaction-processing strategy versus IBM and Tandem. Peter Kastner, then a Digital marketing executive, says Digital will more than triple its size in TP and quotes Aberdeen Group's John Logan that DEC may well become the TP vendor of choice in the 1990s; Steve Smith of Payne-Webber argues DEC TP will drive demand for bigger systems. Heavy benchmark content: VAX 8830 ≈ IBM 3090-200E at one-fifth the cost; DEC TP revenue estimated at $1B/year, equal to Tandem; TP market $21B/year growing 2x the broader computer market.
 
 
 _Published 1988, author **Peter S. Kastner**, type **transcript**._
@@ -49,7 +49,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - [OBS-011] Tandem TP revenue ~$1B/year (Rick Case, DEC, comparing to DEC) `[ps=5]`
 - [OBS-029] AS/400 becomes IBM's primary midrange TP platform through the 1990s `[ps=5]`
-- [OBS-003] Kastner: TP market $21 billion/year, growing 2x rate of overall computer market `[ps=4]`
+- [OBS-003] Kastner: TP market $21 billion/year, growing at more than twice the rate of the overall computer market `[ps=4]`
 - [OBS-013] Smith (Payne-Webber): 'the dinosaur mainframe approach is being challenged' by VAX-class distributed TP `[ps=4]`
 - [OBS-019] Rick Case (DEC): IBM SAA conversion requires ~50,000 pages of documentation; 3-7 year customer conversion timeline `[ps=4]`
 - [OBS-025] Kastner: IBM DB2 for TP still maturing; many customers still on IMS/CICS-VSAM `[ps=4]`
@@ -70,5 +70,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-017] VAX 8830 SMP RAMP-C TP throughput approaches IBM 3090 Model 200E `[ps=2]`
 - [OBS-037] Expert-systems integration becomes mainstream TP component in the 1990s `[ps=2]`
 - [OBS-040] Logan: DEC has a 2-3 year window to convert IBM TP customers before SAA matures `[ps=2]`
-- [OBS-004] Kastner: DEC has <5% of TP market today, projected to triple by 1990s `[ps=1]`
-- [OBS-005] Kastner predicts DEC TP share will triple from <5% to ~15% by early 1990s on the strength of VAX/ACMS `[ps=1]`
+- [OBS-004] Kastner: DEC has less than 5% of the TP market; 'everyone projects' it will more than triple its size in TP in the next several years `[ps=1]`
+- [OBS-005] Kastner, as a Digital marketing executive: 'everyone projects' Digital will more than triple its size in transaction processing in the next several years `[ps=1]`

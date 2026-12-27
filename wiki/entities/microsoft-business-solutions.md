@@ -11,7 +11,7 @@ sector: "ERP-software"
 status: "renamed"
 successor: "Microsoft Dynamics (2006)"
 years_active: "2001-2006"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 10
@@ -34,3 +34,4 @@ prescience_obs_count: 10
 - professional services automation application `[ps=0]` — [[study-2002-microsoft-business-solutions-the-new-wave-at-stamp-532ae4]]
 - manufacturing application `[ps=0]` — [[study-2002-microsoft-business-solutions-the-new-wave-at-stamp-532ae4]]
 - .NET infrastructure `[ps=0]` — [[study-2002-microsoft-business-solutions-the-new-wave-at-stamp-532ae4]]
+- Microsoft bought its way into small-business applications only after Steve Ballmer replaced Gates as chief executive, about a decade after the opening was visible. — [[study-2026-kastner-microsoft-accidental-empire]]

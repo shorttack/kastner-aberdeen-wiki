@@ -11,7 +11,7 @@ vendor: "Open Software Foundation"
 era: "1990-2000"
 lifecycle_at_study: "declining"
 lifecycle_current: "legacy-supported"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 7
@@ -33,3 +33,4 @@ prescience_obs_count: 7
 - [DEFERRED] `[ps=0]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
 - [DEFERRED] `[ps=0]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
 - hundred-million range `[ps=0]` — [[study-aberdeen-1995-commercial-messaging]]
+- Aberdeen wrote in 1993 that midrange servers would move from TCP/IP to DCE within several years. TCP/IP and the web won. — [[study-2026-kastner-integration-wars]]

@@ -1,5 +1,5 @@
 {
-  "build_completed_at": "2026-12-26T14:01:31.817758+00:00",
+  "build_completed_at": "2026-12-27T00:58:34.069185+00:00",
   "phase_1": {
     "archive_masters": "/Users/scott/Archive/aberdeen-group-archive",
     "derived": {
@@ -7,7 +7,7 @@
       "entities_with_occurrences": 2761,
       "obs_with_prescience_score": 20569,
       "studies_with_prescience_obs": 1215,
-      "studies_with_pub_year": 1559,
+      "studies_with_pub_year": 1561,
       "techs_with_occurrences": 3986
     },
     "masters_loaded": {
@@ -39,12 +39,12 @@
       "_master_entity_studies.csv": {
         "cols": 2,
         "file": "_master_entity_studies.csv",
-        "rows": 10098
+        "rows": 10111
       },
       "_master_observations.csv": {
         "cols": 17,
         "file": "_master_observations.csv",
-        "rows": 25588
+        "rows": 25617
       },
       "_master_prescience_scores.csv": {
         "cols": 12,
@@ -59,12 +59,12 @@
       "_master_studies.csv": {
         "cols": 20,
         "file": "_master_studies.csv",
-        "rows": 1559
+        "rows": 1561
       },
       "_master_tech_studies.csv": {
         "cols": 2,
         "file": "_master_tech_studies.csv",
-        "rows": 8454
+        "rows": 8469
       },
       "_master_technologies.csv": {
         "cols": 8,
@@ -76,7 +76,7 @@
       {
         "cols": 24,
         "name": "studies",
-        "rows": 1559
+        "rows": 1561
       },
       {
         "cols": 9,
@@ -91,7 +91,7 @@
       {
         "cols": 22,
         "name": "observations",
-        "rows": 25588
+        "rows": 25617
       },
       {
         "cols": 12,
@@ -126,12 +126,12 @@
       {
         "cols": 2,
         "name": "entity_studies",
-        "rows": 10098
+        "rows": 10111
       },
       {
         "cols": 2,
         "name": "tech_studies",
-        "rows": 8454
+        "rows": 8469
       },
       {
         "cols": 16,
@@ -141,7 +141,7 @@
     ],
     "phase": 1,
     "phase_name": "load_csvs",
-    "ran_at": "2026-12-26T14:00:03.865018+00:00",
+    "ran_at": "2026-12-27T00:58:21.144978+00:00",
     "version": "v3",
     "wiki": "/Users/scott/Repos/kastner-aberdeen-wiki"
   },
@@ -149,7 +149,7 @@
     "duckdb_path": "db/kastner.duckdb",
     "phase": 2,
     "phase_name": "build_data_layer",
-    "ran_at": "2026-12-26T14:00:03.987352+00:00",
+    "ran_at": "2026-12-27T00:58:21.270634+00:00",
     "version": "v5",
     "view_rowcounts": {
       "v_codes": 1297,
@@ -158,28 +158,28 @@
       "v_collection_stats": 924,
       "v_entities": 2797,
       "v_entities_with_observation_count": 2797,
-      "v_entity_studies": 10098,
+      "v_entity_studies": 10111,
       "v_high_holistic_prescience": 65,
       "v_holistic_prescience_distribution": 4,
       "v_known_entities": 2805,
       "v_known_technologies": 4037,
       "v_low_confidence_prescience": 1893,
       "v_methodology_codes": 408,
-      "v_observations": 25588,
+      "v_observations": 25617,
       "v_observations_by_year": 115,
       "v_observations_with_prescience": 20569,
-      "v_observations_with_sh": 25588,
+      "v_observations_with_sh": 25617,
       "v_prescience_by_decade": 6,
       "v_prescience_raw": 20822,
       "v_prescience_sh": 16566,
       "v_sh_3y_distribution": 6,
       "v_sh_5y_distribution": 6,
-      "v_studies": 1559,
+      "v_studies": 1561,
       "v_studies_by_decade": 6,
       "v_studies_with_high_prescience": 864,
       "v_studies_with_prescience": 1215,
       "v_studies_with_sh_verdicts": 770,
-      "v_tech_studies": 8454,
+      "v_tech_studies": 8469,
       "v_technologies": 4041,
       "v_technologies_by_lifecycle": 4041,
       "v_technology_category_codes": 8,
@@ -224,20 +224,20 @@
     },
     "phase": 4,
     "phase_name": "generate_indices",
-    "ran_at": "2026-12-26T14:01:30.063283+00:00",
+    "ran_at": "2026-12-27T00:58:32.478701+00:00",
     "version": "v2"
   },
   "phase_5": {
-    "elapsed_sec": 1.0,
+    "elapsed_sec": 0.9,
     "model": "bge-m3",
-    "pages_embedded": 11141,
-    "pages_reused": 11137,
-    "pages_with_page_type": 11141,
-    "pages_with_title": 11141,
-    "pages_with_vector": 11141,
+    "pages_embedded": 10091,
+    "pages_reused": 10088,
+    "pages_with_page_type": 10091,
+    "pages_with_title": 10091,
+    "pages_with_vector": 10091,
     "phase": 5,
     "phase_name": "embeddings",
-    "ran_at": "2026-12-26T14:01:31.675756+00:00",
+    "ran_at": "2026-12-27T00:58:33.935733+00:00",
     "schema_columns": [
       "page_path",
       "page_type",
@@ -260,6 +260,6 @@
     ],
     "phase": 6,
     "phase_name": "emit_scaffolding",
-    "ran_at": "2026-12-26T14:01:31.817634+00:00"
+    "ran_at": "2026-12-27T00:58:34.069040+00:00"
   }
 }

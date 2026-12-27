@@ -11,7 +11,7 @@ vendor: "BEA Systems (originally Novell)"
 era: "1983-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "Tuxedo still active; transferred through BEA Systems to Oracle"
-occurrence_count: 9
+occurrence_count: 10
 prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 3
@@ -40,3 +40,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Market dominant position in TUXEDO TP monitor; aggressive acquisition strategy `[ps=3]` — [[study-middle~1-a64fa0]]
 - USL (now Novell division) introducing new generation of transaction monitors to tie islands of disparate databases `[ps=3]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
 - USL Release 4.2 `[ps=0]` — [[study-aberdeen-open-online-transaction-process-ea272f]]
+- The TPC never required a TP monitor, but most vendors used one because it won on price/performance. Of 81 TPC-C results in Jim Gray's 1996 list, 69 used a monitor and 63 used Tuxedo. — [[study-2026-kastner-integration-wars]]

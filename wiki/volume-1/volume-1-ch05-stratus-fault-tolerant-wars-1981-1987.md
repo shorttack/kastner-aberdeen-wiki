@@ -33,8 +33,8 @@ source_csv: master_studies.csv
 ## Entities (21)
 
 - [[ascend-communications|Ascend Communications]]
-- [[cisco|Cisco Systems]]
-- [[dec|Digital Equipment Corporation]]
+- [[cisco-systems|Cisco Systems]]
+- [[digital-equipment-corporation|Digital Equipment Corporation]]
 - [[gardner-c-hendrie|Gardner Hendrie]]
 - [[gte-sylvania|GTE Sylvania]]
 - [[honeywell|Honeywell]]
@@ -65,7 +65,7 @@ source_csv: master_studies.csv
 - [[ibm-4300|IBM 4300 Series]]
 - [[ibm-stratus-oem|IBM-Stratus OEM Agreement]]
 - [[ibm-system-88|IBM System/88]]
-- [[moore-law|Moore's Law]]
+- [[moores-law|Moore's Law]]
 - [[motorola-68020|Motorola 68020]]
 - [[nonstop-architecture|NonStop Architecture (Tandem)]]
 - [[oltp|OLTP (Online Transaction Processing)]]

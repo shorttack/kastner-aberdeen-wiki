@@ -11,7 +11,7 @@ vendor: "Digital Equipment Corporation"
 era: "1980s-1990s"
 lifecycle_at_study: "strategic OLTP initiative"
 lifecycle_current: "legacy-discontinued"
-occurrence_count: 8
+occurrence_count: 9
 prescience_max: 5.0
 prescience_mean: 2.82
 prescience_obs_count: 49

@@ -47,7 +47,7 @@ pass_a_v2_added: true
 - New tier-1 study pages added:
   - [[2026-kastner-ibm-longitudinal]]
   - [[2026-kastner-oracle-longitudinal]]
-  - [[2026-kastner-enterprise-ai-arc]]
+  - 2026-kastner-enterprise-ai-arc
 - 32 new entity stubs and 133 new technology stubs auto-generated from the
   updated `_known_entities.csv` / `_known_technologies.csv`.
 

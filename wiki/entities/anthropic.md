@@ -11,7 +11,7 @@ sector: "artificial intelligence"
 status: "active"
 successor: ""
 years_active: "2021-"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Kastner expects the Model Context Protocol to win for AI agents, and expects the catalog, policies and governance to be the hard and expensive part within five years. — [[study-2026-kastner-integration-wars]]

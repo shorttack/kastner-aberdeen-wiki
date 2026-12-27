@@ -56,10 +56,10 @@ source_csv: master_studies.csv
 - [[data-warehouse|Data Warehouse]]
 - [[data-warehouse-appliance|Data Warehouse Appliance]]
 - [[database-management|Relational Database Management]]
-- [[enterprise-resource-planning|Enterprise Resource Planning (ERP)]]
+- [[erp|Enterprise Resource Planning (ERP)]]
 - [[erp-retail|Retail Enterprise Systems]]
 - [[mainframe|IBM Mainframe]]
-- [[tech-tpc|TPC (Transaction Processing Performance Council) Benchmarks]]
+- [[tpc-benchmark|TPC (Transaction Processing Performance Council) Benchmarks]]
 
 ## Key observations (top 50)
 

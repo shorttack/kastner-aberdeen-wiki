@@ -39,7 +39,7 @@ source_csv: master_studies.csv
 - [[christopher-date|Christopher Date]]
 - [[compaq|Compaq]]
 - [[cullinet|Cullinet]]
-- [[dec|DEC]]
+- [[digital-equipment-corporation|DEC]]
 - [[dec-corporate-systems-group|DEC Corporate Systems Group]]
 - [[digital-equipment-corporation|Digital Equipment Corporation]]
 - [[edgar-codd|Edgar Codd]]
@@ -61,7 +61,7 @@ source_csv: master_studies.csv
 ## Technologies (24)
 
 - [[bull-dps7000|Bull DPS 7000]]
-- [[cics|CICS (Customer Information Control System)]]
+- [[ibm-cics|CICS (Customer Information Control System)]]
 - [[debit-credit-benchmark|Debit-Credit Benchmark]]
 - [[dec-vax|DEC VAX Architecture]]
 - [[dectp|DECtp (DEC Transaction Processing)]]
@@ -71,10 +71,10 @@ source_csv: master_studies.csv
 - [[ibm-db2|IBM DB2]]
 - [[ibm-sna|IBM SNA (Systems Network Architecture)]]
 - [[intel-80x86|Intel 386 (x86)]]
-- [[moore-law|Moore's Law]]
+- [[moores-law|Moore's Law]]
 - [[oltp|Online Transaction Processing (OLTP)]]
 - [[ramp-c-benchmark|RAMP-C Benchmark]]
-- [[sna|SNA (Systems Network Architecture)]]
+- [[ibm-sna|SNA (Systems Network Architecture)]]
 - [[tpc-a|TPC-A Benchmark]]
 - [[tpc-b|TPC-B Benchmark]]
 - [[tpc-c|TPC-C Benchmark]]
@@ -82,7 +82,7 @@ source_csv: master_studies.csv
 - [[vax-11-780|VAX-11/780]]
 - [[vax-8200|VAX 8200]]
 - [[vax-architecture|VAX Architecture]]
-- [[vms|VMS]]
+- [[openvms|VMS]]
 - [[vtam|VTAM (Virtual Telecommunications Access Method)]]
 
 ## Key observations (top 50)

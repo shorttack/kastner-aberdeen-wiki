@@ -35,7 +35,7 @@ source_csv: master_studies.csv
 - [[aberdeen-group|Aberdeen Group]]
 - [[apollo-computer|Apollo]]
 - [[chase-manhattan-bank|Chase Manhattan Bank]]
-- [[dec|DEC (Digital Equipment Corporation)]]
+- [[digital-equipment-corporation|DEC (Digital Equipment Corporation)]]
 - [[federal-reserve-bank|Federal Reserve]]
 - [[intelligent-electronics|Intelligent Electronics]]
 - [[mit|MIT]]

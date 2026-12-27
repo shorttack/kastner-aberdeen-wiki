@@ -49,7 +49,7 @@ source_csv: master_studies.csv
 - [[stratus-computer|Stratus Computer]]
 - [[tandem-computer|Tandem Computer]]
 - [[tom-willmott|Tom Willmott]]
-- [[transaction-processing-performance-council|Transaction Processing Performance Council (TPC)]]
+- [[tpc|Transaction Processing Performance Council (TPC)]]
 - [[wang-laboratories|Wang Laboratories]]
 
 ## Technologies (10)
@@ -63,7 +63,7 @@ source_csv: master_studies.csv
 - [[ibm-mainframe|IBM Mainframe]]
 - [[ibm-system-88|IBM System 88]]
 - [[power-line-carrier|Power-Line Carrier (Remote Meter Reading)]]
-- [[tco-modeling|TCO Modeling Frameworks]]
+- [[tco-model|TCO Modeling Frameworks]]
 
 ## Key observations (top 50)
 

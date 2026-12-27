@@ -10,7 +10,7 @@ category: "platform"
 vendor: "Crossroads Software"
 era: "1995-2001"
 lifecycle_at_study: "current"
-lifecycle_current: "discontinued-folded-into-webmethods"
+lifecycle_current: "discontinued-folded-into-ibm"
 occurrence_count: 4
 prescience_max: null
 prescience_mean: null

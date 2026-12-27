@@ -11,7 +11,7 @@ sector: "Software / Operating Systems"
 status: "active"
 successor: ""
 years_active: "1975-present"
-occurrence_count: 320
+occurrence_count: 321
 prescience_max: 5.0
 prescience_mean: 3.66
 prescience_obs_count: 400

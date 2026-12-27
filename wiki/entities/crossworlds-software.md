@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "IBM (acquired 2001)"
 years_active: "1995-2001"
-occurrence_count: 7
+occurrence_count: 8
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -38,6 +38,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Led EAI market awareness; largest war chest; SAP-to-PeopleSoft integration opportunity `[ps=0]` — [[study-middle~1-a64fa0]]
+- Packaged application integration succeeded as a category. Crossroads, later CrossWorlds, helped launch it in 1997 and agreed to be bought by IBM in 2001. — [[study-2026-kastner-integration-wars]]
 - CrossWorlds Software raised $25 million in a funding round led by Compaq. — [[study-compaq-leads-25-million-funding-of-cross-bb52d7]]
 - CrossWorlds delivered its first product suite, CrossWorlds Customer Interaction, which automates core business processes that span Enterprise Resource Planning and Customer Interaction systems. — [[study-compaq-leads-25-million-funding-of-cross-bb52d7]]
 - CrossWorlds Software formed partnerships with industry heavyweights Compaq, J.D. Edwards and Manugistics to expand its reach into new markets. — [[study-compaq-leads-25-million-funding-of-cross-bb52d7]]

@@ -32,7 +32,7 @@ prescience_obs_count: 90
 - **3-year verdict:** medium — 3y Rule A: mean=3.43 over 87 usable obs (0 prefiltered, 3 pending) -> medium; 3 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].
 - **5-year verdict:** high — 5y Rule A: mean=3.53 over 87 usable obs (0 prefiltered, 3 pending) -> high; 3 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].
 
-> A structured career timeline spanning Kastner's six-decade arc in computing, from 1960 bookkeeping frustrations through mainframe operation, consulting, vendor marketing, and co-founding Aberdeen Group. The appendix also documents key technology platform transitions witnessed first-hand, Aberdeen Group's complete financial history (1990–2006), and a detailed founding chronology of the Transaction Processing Performance Council (TPC).
+> A structured career timeline spanning Kastner's six-decade arc in computing, from 1960 bookkeeping frustrations through mainframe operation, consulting, vendor marketing, and co-founding Aberdeen Group. The appendix also documents key technology platform transitions witnessed first-hand, Aberdeen Group's complete financial history (1988–2006), and a detailed founding chronology of the Transaction Processing Performance Council (TPC).
 
 
 _Published 2026, author **Peter S. Kastner**, type **memoir**._

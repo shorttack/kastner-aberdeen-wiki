@@ -13,8 +13,8 @@ successor: "HP (May 2002 merger); brand retired 2013"
 years_active: "1982-2002"
 occurrence_count: 150
 prescience_max: 5.0
-prescience_mean: 3.71
-prescience_obs_count: 94
+prescience_mean: 4.12
+prescience_obs_count: 104
 ---
 
 # Compaq Computer Corporation
@@ -53,9 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Compaq acquired DEC for $9.6B (June 1998) `[ps=5]` — [[study-1997-hewlett-packard’s-strategy-to-surpa-905013]]
+- Compaq's industry-leading Intel servers should be the platform of choice for delivering Linux. `[ps=5]` — [[study-09010004-25b35c]]
+- Aberdeen Group states that Compaq has articulated a strong storage vision with Enterprise Network Storage Architecture 2 (ENSA 2). `[ps=5]` — [[study-09010006-f43488]]
+- Aberdeen Group states that Compaq's StorageWorks line is stronger than HP's midrange products in breadth, depth, and market acceptance. `[ps=5]` — [[study-09010006-f43488]]
+- Aberdeen Group states that Compaq has good storage management software with SANworks. `[ps=5]` — [[study-09010006-f43488]]
+- margins below 25% current level `[ps=5]` — [[study-1997-hewlett-packard’s-strategy-to-surpa-905013]]
 - HP acquired Compaq for approximately $19-25 billion in May 2002 `[ps=5]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
-- HP completed acquisition of Compaq in May 2002 for ~$25B `[ps=5]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
+- Provides scalability and high availability advantages for parallel database workloads `[ps=5]` — [[study-2001-compaq-tru64-unix-and-oracle9i-clusters-reduce-cos-17b4b2]]
+- Leading Pocket PC hardware vendor `[ps=5]` — [[study-2001-pdas-in-the-enterprise-analyzing-supplier-viabilit-b2c1d0]]
+- Compaq iPAQ identified as leading Pocket PC hardware driving enterprise Pocket PC adoption `[ps=5]` — [[study-2001-winning-the-enterprise-pocket-pc-will-he-pervasive-7686b2]]
 - Compaq's worldwide #1 PC title through 2000 was a lagging indicator propped up by geography and DEC/Tandem revenue bulk; US share, growth, and inventory velocity had already flipped to Dell. `[ps=5]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
 - Compaq's 1998-99 revenue growth was DEC/Tandem arithmetic, not organic vigor; the quality of earnings deteriorated underneath the headline. `[ps=5]` — [[study-2026-kastner-compaq-long-fall-demise]]
 - Pfeiffer answered the wrong question ('how do we become IBM?') when the right one was 'how do we build to order before Dell buries us?' `[ps=5]` — [[study-2026-kastner-compaq-long-fall-demise]]
@@ -63,13 +69,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Compaq's story is acquisition used as a substitute for business-model transformation; it bought what it lacked but could not integrate it into a coherent operating entity able to defend the PC franchise. `[ps=5]` — [[study-2026-kastner-compaq-long-fall-demise]]
 - The chain from DEC to Compaq to HP/HPE is the archive's central corporate continuity axis after 1998. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - Compaq agreed to buy Digital Equipment Corporation for about $9.6 billion in 1998. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
-- Compaq would need at least 5 years to match IBM global support infrastructure `[ps=4]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]
-- HP acquired Compaq for $25B in 2002 after declining market position vs Dell `[ps=4]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]
-- Compaq, HP, IBM and many smaller companies contributing to Linux development efforts `[ps=4]` — [[study-2001-linux-is-on-the-move-up-6bf089]]
-- Compaq iPAQ identified as leading Pocket PC hardware driving enterprise Pocket PC adoption `[ps=4]` — [[study-2001-winning-the-enterprise-pocket-pc-will-he-pervasive-7686b2]]
-- Compaq was major PC vendor contributing volume to the merged entity `[ps=4]` — [[study-2002-hp-s-consumer-pc-business-will-shrink-psk-ef3cd5]]
-- Compaq lost the PC business to Dell on business-model grounds — build-to-order direct beat the dealer channel — before and independent of the Tandem/DEC acquisitions. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
-- The Tandem/DEC acquisitions were Pfeiffer's flight FROM a PC race already being lost, not ambition for its own sake; an escape, not a strategy. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
-- Pfeiffer's 1991 low-cost pivot doubled down on the dealer channel (more resellers, consumer outlets) instead of breaking the dealer dependency — the hinge error. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
-- The dealer channel that WAS Compaq's business model was itself collapsing under margin compression, so Compaq was chained to a dying distribution layer Dell bypassed entirely. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
-- Compaq's half-in/half-out 'direct and indirect model transition' was the worst place to stand while a competitor was all-in on direct. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
+- Meets product breadth/depth requirements but lacks enterprise-level systems integration and deployment experience necessary for mission-critical NT `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
+- HP's printer and Compaq's storage products are possible exceptions to significant product integration decisions required `[ps=5]` — [[study-hp-compaq-kastner-insight1-a5a4e0]]
+- Pre-Digital Compaq rated limited in high-end NT; only 9000 services staff; weak vs. IBM and HP for midrange enterprise `[ps=5]` — [[study-ntpspr~1-728dc3]]
+- If Digital acquisition goes through Compaq becomes major player in NT upscale universe; neutralizes HP in 11 of 15 categories `[ps=5]` — [[study-ntpspr~1-728dc3]]

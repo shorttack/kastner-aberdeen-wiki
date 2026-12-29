@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 4.29
+prescience_mean: 4.14
 prescience_obs_count: 9
 ---
 
@@ -24,12 +24,12 @@ prescience_obs_count: 9
 
 ## Top observations
 
-- CERT advisory count methodology widely criticized; active disclosure seen as sign of health not weakness `[ps=5]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
+- open source will remain major security concern for IT buyers `[ps=5]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
 - Predicted early 2000s that open source would move from internet infrastructure (Linux, Apache, MySQL) into enterprise applications and middleware. `[ps=5]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
 - No license fees, transparent code for security audit, community-driven innovation were compelling economic advantages for enterprise open source adoption. `[ps=5]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
-- open source will remain major security concern for IT buyers `[ps=4]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
 - Resistance to open source was less from technical concerns than from procurement processes; enterprise IT accustomed to paying vendors for software and bundled support contracts. `[ps=4]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
 - JBoss, MySQL, PostgreSQL, and eventually full LAMP stacks penetrated enterprise infrastructure across 2000-2006 `[ps=4]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
 - major source of elevated security vulnerabilities `[ps=3]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
+- from Microsoft to open source/Linux `[ps=3]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
 - more than half (>50%) `[ps=0]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
-- from Microsoft to open source/Linux `[ps=0]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
+- CERT advisory count methodology widely criticized; active disclosure seen as sign of health not weakness `[ps=-1]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]

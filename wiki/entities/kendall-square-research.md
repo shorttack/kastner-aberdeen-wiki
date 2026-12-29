@@ -12,7 +12,7 @@ status: "defunct"
 successor: "Deferred Review"
 years_active: "Deferred Review"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Kendall Square Research is effectively dead. `[ps=5]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
+- Kendall Square Research is effectively dead. `[ps=-1]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]

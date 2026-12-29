@@ -12,7 +12,7 @@ era: "1990s-2000s"
 lifecycle_at_study: "active"
 lifecycle_current: "discontinued"
 occurrence_count: 8
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 15
 ---
@@ -37,10 +37,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Kickoff > Primary field research (interviews) > Analysis > Deliverable writing > Client presentation `[ps=4]` — [[study-aberdeen-training-book-day-3-03cfc1]]
-- Users/prospects/customers of client's technology; typically 10-20 interviews `[ps=4]` — [[study-aberdeen-training-book-day-3-03cfc1]]
 - Third-party strategy validation lowers risk; helps understand target market, value proposition, and competitive differentiation; ensures messages resonate with market `[ps=3]` — [[study-aberdeen-corporate-collateral-2001-v2-b4b001]]
-- Research report; presentation deck; executive briefing; recommended action plan `[ps=3]` — [[study-aberdeen-training-book-day-3-03cfc1]]
 - In-depth analysis via face-to-face interviews with key clients, prospects, and industry influencers; Aberdeen develops questionnaire and executes fieldwork to identify customer response to new program initiatives `[ps=0]` — [[study-aberdeen-corporate-collateral-2001-v2-b4b001]]
 - RAMP (Rapid Accurate Market Positioning) identified as Aberdeen's signature strategy validation methodology; distinguished from subscription-model competitors by field-research execution `[ps=0]` — [[study-aberdeen-corporate-collateral-2001-v2-b4b001]]
 - Rapid Accurate Market Positioning; in-depth primary customer and prospect market research and analysis within short time frame; strategy validation `[ps=0]` — [[study-aberdeen-corporate-collateral-combined-1-9674e4]]
@@ -52,3 +49,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Typically 4-8 weeks from kickoff to deliverable `[ps=0]` — [[study-aberdeen-training-book-day-3-03cfc1]]
 - Sample representativeness; question neutrality; analysis rigor; actionable recommendations `[ps=0]` — [[study-aberdeen-training-book-day-3-03cfc1]]
 - Issue definition > Opportunity assessment > Research > Analysis > Action recommendations `[ps=0]` — [[study-aberdeen-training-day-1-522863]]
+- Kickoff > Primary field research (interviews) > Analysis > Deliverable writing > Client presentation `[ps=-1]` — [[study-aberdeen-training-book-day-3-03cfc1]]
+- Users/prospects/customers of client's technology; typically 10-20 interviews `[ps=-1]` — [[study-aberdeen-training-book-day-3-03cfc1]]
+- Research report; presentation deck; executive briefing; recommended action plan `[ps=-1]` — [[study-aberdeen-training-book-day-3-03cfc1]]

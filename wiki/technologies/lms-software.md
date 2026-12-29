@@ -12,7 +12,7 @@ era: "1995-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Emerging infrastructure layer for enterprise e-learning administration and tracking `[ps=5]` — [[study-1999-e-learning-in-the-enterprise-psk-d0fc8a]]
-- IBM Lotus providing enterprise LMS integrated with Lotus Notes groupware platform `[ps=3]` — [[study-1999-e-learning-in-the-enterprise-psk-d0fc8a]]
+- Emerging infrastructure layer for enterprise e-learning administration and tracking `[ps=-1]` — [[study-1999-e-learning-in-the-enterprise-psk-d0fc8a]]
+- IBM Lotus providing enterprise LMS integrated with Lotus Notes groupware platform `[ps=-1]` — [[study-1999-e-learning-in-the-enterprise-psk-d0fc8a]]

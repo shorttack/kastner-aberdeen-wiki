@@ -12,7 +12,7 @@ era: "1996-2002"
 lifecycle_at_study: "emerging"
 lifecycle_current: "discontinued"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Dragon Medical (Nuance) became market leader; IBM MedSpeak discontinued `[ps=5]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
-- Positive: reduces radiology report turnaround from days to minutes `[ps=4]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
+- Positive: reduces radiology report turnaround from days to minutes `[ps=-1]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
+- Dragon Medical (Nuance) became market leader; IBM MedSpeak discontinued `[ps=-1]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]

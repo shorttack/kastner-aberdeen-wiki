@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Distributed OO transaction processing for e-commerce proved directionally correct; modern e-commerce platforms (Shopify, Salesforce Commerce, Magento) use microservices/distributed architectures; however CORBA/DCOM specifically gave way to REST APIs and web services `[ps=4]` — [[study-1997-commerce-exchange-pvp-250db8]]
-- Production-class distributed transaction processing; remote object marshaling limits network communication; avoids messaging queue bottlenecks; CORBA/DCOM neutral via abstraction layer `[ps=2]` — [[study-1997-commerce-exchange-pvp-250db8]]
+- Production-class distributed transaction processing; remote object marshaling limits network communication; avoids messaging queue bottlenecks; CORBA/DCOM neutral via abstraction layer `[ps=4]` — [[study-1997-commerce-exchange-pvp-250db8]]
+- Distributed OO transaction processing for e-commerce proved directionally correct; modern e-commerce platforms (Shopify, Salesforce Commerce, Magento) use microservices/distributed architectures; however CORBA/DCOM specifically gave way to REST APIs and web services `[ps=-1]` — [[study-1997-commerce-exchange-pvp-250db8]]

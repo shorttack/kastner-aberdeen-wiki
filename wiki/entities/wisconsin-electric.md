@@ -37,10 +37,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Wisconsin Electric used ASEP to control water heaters in 154,000 homes plus remotely meter customers `[ps=4]` — [[study-adl-ase-asep-two-way-power-communications-1979-b8c001]]
 - Proposed using power distribution lines as communication medium; low-frequency signals superimposed on 60-Hz current; 5 baud—no new wiring required. `[ps=4]` — [[study-volume-1-ch03-physics-of-consulting-1972-1979]]
 - Rural meter reading at 5 baud on power lines: matching solution to infrastructure at hand is not settling for second best—it is respecting reality. `[ps=4]` — [[study-volume-1-ch03-physics-of-consulting-1972-1979]]
 - 154,000 homes under ASEP water-heater load control `[ps=0]` — [[study-minicomputer-news-ase-asep-1979-2b5327]]
 - Rural service territory connected by party telephone lines and tight capital budgets; dedicated data lines financially impossible. `[ps=0]` — [[study-volume-1-ch03-physics-of-consulting-1972-1979]]
+- Wisconsin Electric used ASEP to control water heaters in 154,000 homes plus remotely meter customers `[ps=-1]` — [[study-adl-ase-asep-two-way-power-communications-1979-b8c001]]
 - Wisconsin Electric remote meter reading proposal used AC voltage fluctuation at 5 baud to avoid telephone line connect costs — [[study-adl-commercial-engagements-kastner-1972-1979-b8b001]]
 - Designed 5-baud remote meter reading system respecting physical reality of rural party lines and utility regulation — [[study-management-skills-learned-1969-3e75d0]]

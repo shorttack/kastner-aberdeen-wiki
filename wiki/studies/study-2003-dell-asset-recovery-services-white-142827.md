@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 3.4
 prescience_obs_count: 18
 ---
 
@@ -55,21 +55,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Storing aging IT equipment creates financial liability (depreciation + storage) plus legal liability (data breach risk) `[ps=5]`
-- [OBS-013] Environmental regulations and data privacy requirements governing IT asset disposal will tighten significantly in coming years `[ps=5]`
-- [OBS-014] Dell Asset Recovery Services remains active in 2024 with updated lifecycle assessment reports and expanded environmental compliance services `[ps=5]`
-- [OBS-001] Comprehensive IT asset recovery: refurbishment + data destruction + parts recovery + recycling + Plug Into Recycling for small volumes `[ps=4]`
-- [OBS-007] Over $1 million per year savings with asset recovery program `[ps=4]`
-- [OBS-009] Enterprises must ensure secure data destruction (DoD standard) before disposal to protect sensitive data `[ps=4]`
-- [OBS-010] Environmental regulations governing e-waste are proliferating; enterprises face penalties for improper disposal of hazardous materials (lead, cadmium, mercury) in PCs `[ps=4]`
-- [OBS-011] Integrate disposal costs into total cost of ownership models from point of acquisition; act swiftly to maximize residual value `[ps=4]`
-- [OBS-012] Dell ARS will become a model for secure compliant cost-effective IT asset disposition; enterprises adopting proactive asset recovery strategies will save millions `[ps=4]`
-- [OBS-015] EU WEEE Directive, US state e-waste laws (30+ states), GDPR/CCPA data destruction requirements all enacted post-2003; regulations tightened as predicted `[ps=4]`
-- [OBS-016] 36-month lifecycle cited as reference for cost calculations; enterprises typically replace PCs on 3-4 year cycles `[ps=4]`
-- [OBS-004] At least $387 per PC for proper do-it-yourself disposal `[ps=3]`
-- [OBS-017] Dell Exchange online marketplace allows enterprises to recover residual value from used Dell equipment before it becomes worthless `[ps=3]`
-- [OBS-018] Each PC contains lead (CRTs), cadmium, mercury and other hazardous materials requiring special disposal handling `[ps=3]`
+- [OBS-010] Environmental regulations governing e-waste are proliferating; enterprises face penalties for improper disposal of hazardous materials (lead, cadmium, mercury) in PCs `[ps=5]`
+- [OBS-008] Storing aging IT equipment creates financial liability (depreciation + storage) plus legal liability (data breach risk) `[ps=3]`
+- [OBS-009] Enterprises must ensure secure data destruction (DoD standard) before disposal to protect sensitive data `[ps=3]`
+- [OBS-011] Integrate disposal costs into total cost of ownership models from point of acquisition; act swiftly to maximize residual value `[ps=3]`
+- [OBS-012] Dell ARS will become a model for secure compliant cost-effective IT asset disposition; enterprises adopting proactive asset recovery strategies will save millions `[ps=3]`
 - [OBS-002] 9.6% per month based on resale/recycling value `[ps=0]`
 - [OBS-003] $368 per PC per year `[ps=0]`
 - [OBS-005] $49 per unit plus $30 for packing and moving `[ps=0]`
+- [OBS-001] Comprehensive IT asset recovery: refurbishment + data destruction + parts recovery + recycling + Plug Into Recycling for small volumes `[ps=-1]`
+- [OBS-004] At least $387 per PC for proper do-it-yourself disposal `[ps=-1]`
 - [OBS-006] Can exceed 25% of initial PC acquisition cost; up to 32% for $1,200 PC and monitor `[ps=-1]`
+- [OBS-007] Over $1 million per year savings with asset recovery program `[ps=-1]`
+- [OBS-013] Environmental regulations and data privacy requirements governing IT asset disposal will tighten significantly in coming years `[ps=-1]`
+- [OBS-014] Dell Asset Recovery Services remains active in 2024 with updated lifecycle assessment reports and expanded environmental compliance services `[ps=-1]`
+- [OBS-015] EU WEEE Directive, US state e-waste laws (30+ states), GDPR/CCPA data destruction requirements all enacted post-2003; regulations tightened as predicted `[ps=-1]`
+- [OBS-016] 36-month lifecycle cited as reference for cost calculations; enterprises typically replace PCs on 3-4 year cycles `[ps=-1]`
+- [OBS-017] Dell Exchange online marketplace allows enterprises to recover residual value from used Dell equipment before it becomes worthless `[ps=-1]`
+- [OBS-018] Each PC contains lead (CRTs), cadmium, mercury and other hazardous materials requiring special disposal handling `[ps=-1]`

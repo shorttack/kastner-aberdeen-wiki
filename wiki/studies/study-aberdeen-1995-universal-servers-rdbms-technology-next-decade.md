@@ -16,11 +16,11 @@ source_file: "1995 Universal Servers_ RDBMS Technology for the Next Decade tvp.p
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.38
+prescience_mean: 4.32
 prescience_obs_count: 28
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] market voted OODBMSs are niche; not appropriate for large-scale or mission-critical applications `[ps=5]`
-- [OBS-005] video, text (ConText), spatial options added but still distinct servers not fully integrated; extensibility requires future Oracle Universal Database release `[ps=5]`
-- [OBS-007] CA has dual strategy (Jasmine OODBMS + CA-Ingres); no plans to combine or offer Universal Server functionality `[ps=5]`
-- [OBS-009] Universal Server technology will become widespread within 2-3 years as RDBMS suppliers bring products to market `[ps=5]`
-- [OBS-003] RDBMS offering efficient access to complex data types and open extensible user-defined data types `[ps=4]`
-- [OBS-006] DB2 Relational Extenders for text/imaging/audio/video; not yet deep in architecture or sophisticated client-server toolset `[ps=4]`
+- [OBS-004] Illustra+Informix-OnLine combination leads in Universal Server; 25 DataBlade modules expected by end of 1995 `[ps=5]`
+- [OBS-017] Internet/Intranet demands text and graphic data types that challenge RDBMS integration `[ps=5]`
+- [OBS-018] Extensibility/flexibility + Core RDBMS integration + Performance + Administration + Transparency `[ps=5]`
+- [OBS-020] text-search on comments fields can extract repeated information defying today RDBMS query capabilities `[ps=5]`
+- [OBS-027] Universal Server technology will be one of the most significant advances in RDBMS technology over the next decade `[ps=5]`
+- [OBS-005] video, text (ConText), spatial options added but still distinct servers not fully integrated; extensibility requires future Oracle Universal Database release `[ps=4]`
+- [OBS-009] Universal Server technology will become widespread within 2-3 years as RDBMS suppliers bring products to market `[ps=4]`
 - [OBS-010] Universal Server will provide RDBMS investment protection beyond 2005 `[ps=4]`
-- [OBS-012] IBM acquired Informix database assets for $1B in April 2001; Informix leadership ended `[ps=4]`
-- [OBS-015] Spatial extensions became standard: PostGIS (2001), Oracle Spatial, SQL Server Spatial; foundational to GIS `[ps=4]`
-- [OBS-017] Internet/Intranet demands text and graphic data types that challenge RDBMS integration `[ps=4]`
-- [OBS-021] ROLAP multidimensional data, Internet/Intranet text+graphics, OOP development toolsets all pressure simple-data RDBMS `[ps=4]`
-- [OBS-026] OODBMSs remained niche; market adopted object-relational RDBMS; Aberdeen prediction exactly correct `[ps=4]`
-- [OBS-028] relational model has survived 20 years; 5 of top-10 ISVs sell RDBMS `[ps=4]`
-- [OBS-013] Oracle8/8i/9i delivered full object-relational features; Oracle became dominant RDBMS vendor `[ps=3]`
-- [OBS-016] UDTs standardized in SQL:1999; implemented in PostgreSQL, DB2, Oracle; foundational to extension ecosystems `[ps=3]`
-- [OBS-020] text-search on comments fields can extract repeated information defying today RDBMS query capabilities `[ps=3]`
-- [OBS-024] Informix-OnLine architecture regarded as leader in parallel scalability; hardware suppliers favor for TPC benchmarking `[ps=3]`
-- [OBS-004] Illustra+Informix-OnLine combination leads in Universal Server; 25 DataBlade modules expected by end of 1995 `[ps=2]`
-- [OBS-014] ROLAP became standard BI architecture; implemented in every major RDBMS by 2000 `[ps=2]`
-- [OBS-019] SAP, PeopleSoft, Baan announced as able to migrate to Informix Universal Server without app-code changes `[ps=2]`
-- [OBS-022] Universal Server will significantly improve programmer productivity for large-scale data-intensive applications `[ps=2]`
-- [OBS-023] today ROLAP/RDBMS bitmap indexing+star schemas deliver order-of-magnitude complex-query speedups; further improvement requires UDT in core optimizer `[ps=2]`
-- [OBS-027] Universal Server technology will be one of the most significant advances in RDBMS technology over the next decade `[ps=2]`
-- [OBS-011] Informix still the leader that others must follow in Universal Server technology `[ps=1]`
+- [OBS-011] Informix still the leader that others must follow in Universal Server technology `[ps=4]`
+- [OBS-006] DB2 Relational Extenders for text/imaging/audio/video; not yet deep in architecture or sophisticated client-server toolset `[ps=3.5]`
+- [OBS-002] market voted OODBMSs are niche; not appropriate for large-scale or mission-critical applications `[ps=3]`
 - [OBS-001] 5 of top-10 ISVs sell RDBMS: Microsoft, CA, Oracle, Sybase, Informix (plus IBM DB2) `[ps=0]`
+- [OBS-008] not yet implemented comparable complex-data-type support; Adaptive Server + Object-Connect middleware planned `[ps=0]`
+- [OBS-022] Universal Server will significantly improve programmer productivity for large-scale data-intensive applications `[ps=0]`
+- [OBS-023] today ROLAP/RDBMS bitmap indexing+star schemas deliver order-of-magnitude complex-query speedups; further improvement requires UDT in core optimizer `[ps=0]`
+- [OBS-025] Volume 9/Number 13, June 3, 1995 `[ps=0]`
+- [OBS-003] RDBMS offering efficient access to complex data types and open extensible user-defined data types `[ps=-1]`
+- [OBS-007] CA has dual strategy (Jasmine OODBMS + CA-Ingres); no plans to combine or offer Universal Server functionality `[ps=-1]`
+- [OBS-012] IBM acquired Informix database assets for $1B in April 2001; Informix leadership ended `[ps=-1]`
+- [OBS-013] Oracle8/8i/9i delivered full object-relational features; Oracle became dominant RDBMS vendor `[ps=-1]`
+- [OBS-014] ROLAP became standard BI architecture; implemented in every major RDBMS by 2000 `[ps=-1]`
+- [OBS-015] Spatial extensions became standard: PostGIS (2001), Oracle Spatial, SQL Server Spatial; foundational to GIS `[ps=-1]`
+- [OBS-016] UDTs standardized in SQL:1999; implemented in PostgreSQL, DB2, Oracle; foundational to extension ecosystems `[ps=-1]`
+- [OBS-019] SAP, PeopleSoft, Baan announced as able to migrate to Informix Universal Server without app-code changes `[ps=-1]`
+- [OBS-021] ROLAP multidimensional data, Internet/Intranet text+graphics, OOP development toolsets all pressure simple-data RDBMS `[ps=-1]`

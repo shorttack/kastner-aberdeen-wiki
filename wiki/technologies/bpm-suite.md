@@ -13,7 +13,7 @@ lifecycle_at_study: "growth"
 lifecycle_current: "mature"
 occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 3.2
+prescience_mean: 3.0
 prescience_obs_count: 117
 ---
 
@@ -29,6 +29,7 @@ prescience_obs_count: 117
 - 38% of companies have current SOA projects; 29% planning to start within 12 months `[ps=3]` — [[study-bpm-align-business-f76616]]
 - Close to 75% of large companies (>$1B revenue) investing in BPM tools; 71% in ESB/SOA middleware `[ps=3]` — [[study-bpm-align-business-f76616]]
 - BPM can deliver dramatically lower software maintenance costs due to ease of process changes without massive IT reprogramming `[ps=3]` — [[study-bpm-align-business-f76616]]
+- qualitative `[ps=2]` — [[study-ra-bpm-2006-f5a558]]
 - 57% of companies investing in BPM tools for creating business workflows (top middleware investment) `[ps=0]` — [[study-bpm-align-business-f76616]]
 - 63% of supply-chain organizations say SOA upfront costs higher due to design/architecture needs vs 56% overall `[ps=0]` — [[study-bpm-align-business-f76616]]
 - 63% of supply-chain companies lack IT governance/process systems to ensure SOA success vs 43% overall `[ps=0]` — [[study-bpm-align-business-f76616]]
@@ -43,4 +44,3 @@ prescience_obs_count: 117
 - 18% `[ps=0]` — [[study-ra-bpm-2006-f5a558]]
 - 10% `[ps=0]` — [[study-ra-bpm-2006-f5a558]]
 - 9% `[ps=0]` — [[study-ra-bpm-2006-f5a558]]
-- 12% `[ps=0]` — [[study-ra-bpm-2006-f5a558]]

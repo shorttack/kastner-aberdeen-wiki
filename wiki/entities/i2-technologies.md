@@ -12,7 +12,7 @@ status: "acquired"
 successor: "i2 Technologies -> JDA Software (acquired 2010)"
 years_active: "1988-2010"
 occurrence_count: 8
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 7
 ---
@@ -35,10 +35,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- i2 merged with JDA Software 2010; JDA rebranded Blue Yonder 2020; Panasonic acquired 2021 `[ps=5]` — [[study-1997-industry-matematik-international-co-c398bc]]
 - 27m_estimated_300_sites `[ps=0]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]
 - ipo_april_1996_700m_valuation `[ps=0]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]
 - acquired_jda_604m `[ps=0]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]
 - sap_baan_oracle_andersen_price_waterhouse `[ps=0]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]
 - ~$200 million `[ps=0]` — [[study-erpv2p~1-b15573]]
 - Leading fully integrated supply chain management solution; synchronous and asynchronous ERP integration `[ps=0]` — [[study-erpv2p~1-b15573]]
+- i2 merged with JDA Software 2010; JDA rebranded Blue Yonder 2020; Panasonic acquired 2021 `[ps=-1]` — [[study-1997-industry-matematik-international-co-c398bc]]

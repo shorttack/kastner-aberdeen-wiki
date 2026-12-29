@@ -12,7 +12,7 @@ era: "2000"
 lifecycle_at_study: "launched"
 lifecycle_current: "retired"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 12
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 12
 
 ## Top observations
 
-- most suppliers have not driven current technologies deeply enough into a business context — and toward solving a specific business problem `[ps=3]` — [[study-aberdeen-practice-definitions-compendium-2000-b7a001]]
+- most suppliers have not driven current technologies deeply enough into a business context — and toward solving a specific business problem `[ps=4]` — [[study-aberdeen-practice-definitions-compendium-2000-b7a001]]
 - $1.63B `[ps=0]` — [[study-aberdeen-practice-definitions-compendium-2000-b7a001]]
 - $1.2B `[ps=0]` — [[study-aberdeen-practice-definitions-compendium-2000-b7a001]]
 - $728M `[ps=0]` — [[study-aberdeen-practice-definitions-compendium-2000-b7a001]]

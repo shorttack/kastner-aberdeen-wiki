@@ -16,11 +16,11 @@ source_file: "1997 Pilot Internet Publisher_ A Foundation for Web-Enabled OLAP p
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 4.4
 prescience_obs_count: 23
 ---
 
@@ -56,17 +56,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-009] Three areas: reduced maintenance/installation; cost avoidance (no fat-client); desktop platform independence `[ps=5]`
 - [OBS-016] Web-driven functionality will extend OLAP to more users than enterprises have been able to cost-justify in the past `[ps=5]`
 - [OBS-023] Adding new user requires only browser and network access — not fat-client software installation — enabling large-population deployment cost-justification `[ps=5]`
-- [OBS-001] Multi-tiered server-centric architecture: browser -> Web Server -> Pilot Internet Publisher -> Pilot Analysis Server -> MDB `[ps=4]`
-- [OBS-010] Comprehensive suite: Internet Publisher + Analysis Server + Discovery Server (data mining) + Desktop + Designer + Sales & Marketing Library + Excel Add-In `[ps=4]`
-- [OBS-018] Microsoft OLAP Services (1999) and later SQL Server Analysis Services became dominant web-OLAP platform; Pilot's web-OLAP approach was commercially validated but market consolidated to Microsoft/Oracle/IBM `[ps=4]`
-- [OBS-022] Multidimensional Database (MDB) organizes data in typical business terms: revenues/costs/gross margins vs. customers/products/regions/time `[ps=4]`
-- [OBS-002] Pilot rejected standard CGI in favor of Microsoft ISAPI for faster and more secure query responses `[ps=3]`
-- [OBS-011] Specifically tuned for retail and financial services — promotional effectiveness and risk management `[ps=3]`
-- [OBS-014] Exceptions analysis (color-coded); Ranking analysis (ascending/descending); 80/20 analysis (Pareto segmentation) — all as source code modules `[ps=3]`
+- [OBS-021] For enterprises needing to support large populations with multidimensional data access, combination of Pilot Internet Publisher and Pilot Analysis Server delivers complete Web-enabled OLAP solution `[ps=4]`
 - [OBS-015] Aberdeen predicts Pilot will continue to offer a solid cost-effective choice for distributed OLAP through upcoming months and years `[ps=3]`
-- [OBS-012] Stateless model enabling advanced browser features: move/resize/tile windows and bookmarking `[ps=2]`
-- [OBS-013] Distribution of personal cubes (exported MDB subsets) via email as compressed self-extracting files for offline analysis `[ps=2]`
-- [OBS-021] For enterprises needing to support large populations with multidimensional data access, combination of Pilot Internet Publisher and Pilot Analysis Server delivers complete Web-enabled OLAP solution `[ps=2]`
 - [OBS-003] AT&T UNIX SVR4, Digital UNIX, HP UX, IBM AIX, Sequent DYNIX, Sun Solaris `[ps=0]`
 - [OBS-004] Native connections to Oracle and Sybase; ODBC to SQL Server / Informix / IBM DB2 `[ps=0]`
 - [OBS-005] $10000 per Windows NT Server plus $695/user `[ps=0]`
@@ -76,3 +67,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-017] Pilot Software acquired by SAP AG in February 2007; product rebranded SAP Strategy Management `[ps=0]`
 - [OBS-019] Pilot planned mid-1997 delivery of advanced Selector Object using Java and ActiveX for hierarchical dimension navigation `[ps=0]`
 - [OBS-020] Integrates information and technology to create business insight; focuses on healthcare / media / high-tech growth markets `[ps=0]`
+- [OBS-001] Multi-tiered server-centric architecture: browser -> Web Server -> Pilot Internet Publisher -> Pilot Analysis Server -> MDB `[ps=-1]`
+- [OBS-002] Pilot rejected standard CGI in favor of Microsoft ISAPI for faster and more secure query responses `[ps=-1]`
+- [OBS-010] Comprehensive suite: Internet Publisher + Analysis Server + Discovery Server (data mining) + Desktop + Designer + Sales & Marketing Library + Excel Add-In `[ps=-1]`
+- [OBS-011] Specifically tuned for retail and financial services — promotional effectiveness and risk management `[ps=-1]`
+- [OBS-012] Stateless model enabling advanced browser features: move/resize/tile windows and bookmarking `[ps=-1]`
+- [OBS-013] Distribution of personal cubes (exported MDB subsets) via email as compressed self-extracting files for offline analysis `[ps=-1]`
+- [OBS-014] Exceptions analysis (color-coded); Ranking analysis (ascending/descending); 80/20 analysis (Pareto segmentation) — all as source code modules `[ps=-1]`
+- [OBS-018] Microsoft OLAP Services (1999) and later SQL Server Analysis Services became dominant web-OLAP platform; Pilot's web-OLAP approach was commercially validated but market consolidated to Microsoft/Oracle/IBM `[ps=-1]`
+- [OBS-022] Multidimensional Database (MDB) organizes data in typical business terms: revenues/costs/gross margins vs. customers/products/regions/time `[ps=-1]`

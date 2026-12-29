@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.13
+prescience_mean: 3.44
 prescience_obs_count: 19
 ---
 
@@ -53,22 +53,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] 235000000 `[ps=5]`
-- [OBS-004] went private 3 years before 2004 acquisition `[ps=5]`
+- [OBS-006] results have not justified management's confidence in retail strategy `[ps=5]`
 - [OBS-012] Gateway will over time deemphasize and likely exit 170-store chain `[ps=5]`
-- [OBS-006] results have not justified management's confidence in retail strategy `[ps=4]`
-- [OBS-007] ongoing decline in core PC sales has made life difficult `[ps=4]`
-- [OBS-008] Dell is 'gorilla' in North American PC marketplace `[ps=4]`
-- [OBS-009] stays in PC value segment (low price) `[ps=4]`
-- [OBS-013] Gateway will barge in with second brand next to eMachines over time `[ps=3]`
-- [OBS-018] eMachines built quiet brand loyalty through big-box electronics and computer stores `[ps=3]`
-- [OBS-010] eMachines success reason HP became price-aggressive last year `[ps=2]`
-- [OBS-014] Gateway high-end all-in-one media center + eMachines low-end = full-line HP competitor `[ps=2]`
-- [OBS-016] eMachines relationship with retailers enables more Gateway DCE sales with less apparent captive-brand conflict `[ps=2]`
-- [OBS-017] astute and timely move to expand distribution channel `[ps=2]`
-- [OBS-015] Gateway leader in plasma TVs could gain electronics-altar placement in big-box stores `[ps=1]`
-- [OBS-019] Gateway one of the innovative leaders in delivering digital consumer technology `[ps=1]`
+- [OBS-013] Gateway will barge in with second brand next to eMachines over time `[ps=5]`
+- [OBS-014] Gateway high-end all-in-one media center + eMachines low-end = full-line HP competitor `[ps=4]`
+- [OBS-008] Dell is 'gorilla' in North American PC marketplace `[ps=3]`
+- [OBS-017] astute and timely move to expand distribution channel `[ps=3]`
+- [OBS-019] Gateway one of the innovative leaders in delivering digital consumer technology `[ps=3]`
+- [OBS-015] Gateway leader in plasma TVs could gain electronics-altar placement in big-box stores `[ps=2]`
+- [OBS-016] eMachines relationship with retailers enables more Gateway DCE sales with less apparent captive-brand conflict `[ps=1]`
 - [OBS-002] privately-held `[ps=0]`
 - [OBS-003] #2 brand in retail stores in United States `[ps=0]`
 - [OBS-005] 170 retail showrooms `[ps=0]`
 - [OBS-011] major shelf space at Best Buy, Circuit City, CompUSA `[ps=0]`
+- [OBS-001] 235000000 `[ps=-1]`
+- [OBS-004] went private 3 years before 2004 acquisition `[ps=-1]`
+- [OBS-007] ongoing decline in core PC sales has made life difficult `[ps=-1]`
+- [OBS-009] stays in PC value segment (low price) `[ps=-1]`
+- [OBS-010] eMachines success reason HP became price-aggressive last year `[ps=-1]`
+- [OBS-018] eMachines built quiet brand loyalty through big-box electronics and computer stores `[ps=-1]`

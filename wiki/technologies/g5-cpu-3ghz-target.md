@@ -12,7 +12,7 @@ era: "2003-2004"
 lifecycle_at_study: "new"
 lifecycle_current: "end-of-life"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Apple missed its own 11 June 2004 deadline to ship a 3GHz G5; top speed as of article was 2.5GHz. `[ps=4]` — [[study-power-macs-won-t-hit-3ghz-this-year-anal-73ad0f]]
-- Kastner doesn't expect the industry to reach the 3GHz target for another year. `[ps=3]` — [[study-power-macs-won-t-hit-3ghz-this-year-anal-73ad0f]]
+- Kastner doesn't expect the industry to reach the 3GHz target for another year. `[ps=5]` — [[study-power-macs-won-t-hit-3ghz-this-year-anal-73ad0f]]
+- Apple missed its own 11 June 2004 deadline to ship a 3GHz G5; top speed as of article was 2.5GHz. `[ps=-1]` — [[study-power-macs-won-t-hit-3ghz-this-year-anal-73ad0f]]

@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1990s-present"
 occurrence_count: 1
-prescience_max: 0.0
+prescience_max: 4.5
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- definitely interested `[ps=0]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]
+- definitely interested `[ps=4.5]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]

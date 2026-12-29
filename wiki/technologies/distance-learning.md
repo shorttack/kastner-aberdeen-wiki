@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Research in 1999 focused on transition from classroom training to distance learning and technology-based training solutions `[ps=5]` — [[study-1999pr~1-c5516b]]
 - Distance learning provides greater flexibility at lower costs (financial and opportunity); internet/intranet delivery options `[ps=5]` — [[study-1999pr~1-c5516b]]
+- Research in 1999 focused on transition from classroom training to distance learning and technology-based training solutions `[ps=4.5]` — [[study-1999pr~1-c5516b]]

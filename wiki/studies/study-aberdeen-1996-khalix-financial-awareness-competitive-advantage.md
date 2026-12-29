@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 3.36
+prescience_mean: 3.2
 prescience_obs_count: 30
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] ROLAP leverages mainstream scalable-parallel RDBMSs; eliminates need for enterprise to maintain non-mainstream technologies; benefits from hardware parallelism innovations `[ps=4]`
-- [OBS-006] Arbor Software Essbase has significant mindshare and marketing might; adopted as popular proprietary multidimensional engine by many financial software developers via APIs `[ps=4]`
-- [OBS-010] Object-oriented hierarchical engine with drag-and-drop hierarchy editor; inheritance for selective recalculation; reduces IS coding burden; enables what-if analysis `[ps=4]`
-- [OBS-012] Compression technique knocks out unused cells creating tighter multidimensional matrix; reduces disk and memory requirements `[ps=4]`
-- [OBS-014] Must handle multi-entity multi-currency rollups within 12-hour window; eliminate manual intervention for accounts synchronization `[ps=4]`
-- [OBS-015] Must support relational-budgeting and activities-based management; drill into costs to find activities influencing bottom line `[ps=4]`
-- [OBS-016] Must deliver both appropriate level of detail and executive digest; fully integrated world-class reporting tools `[ps=4]`
-- [OBS-017] Must scale from desktop to SMP/MPP; non-intrusive; adjustable from root calculation logic across all modules `[ps=4]`
-- [OBS-020] Longview survived through multiple acquisitions: Exact Software (2007, $51.5M), Marlin Equity (2014), insightsoftware (2020); product still active as Longview by insightsoftware in 2026 `[ps=4]`
-- [OBS-023] One of largest Khalix installations uses it as cross-enterprise modeling tool in highly decentralized business; eliminated multi-business-unit download-plan-upload cycle `[ps=4]`
-- [OBS-025] Most financial management suppliers allied with decision-support/OLAP tools developers; delivered loosely integrated systems requiring manual synchronization and multiple maintenance routines `[ps=4]`
-- [OBS-026] Cognos listed as Longview strategic partner; leader in query and reporting market `[ps=4]`
-- [OBS-007] Oracle Express uses proprietary multidimensional database (not RDBMS) for financial applications; requires enterprise to factor in non-standard database type `[ps=3]`
-- [OBS-008] Oracle counters Khalix with parallelism, 64-bit enablement, and RDBMS across full platform spectrum; but Oracle Financial management uses non-RDBMS multidimensional backend `[ps=3]`
+- [OBS-007] Oracle Express uses proprietary multidimensional database (not RDBMS) for financial applications; requires enterprise to factor in non-standard database type `[ps=4]`
+- [OBS-019] With Khalix 2.1 Longview Solutions has guaranteed itself a worthy position on technology buyers' must-RFP shortlist of financial management/analysis software `[ps=4]`
 - [OBS-009] Strong loyal user base; numerous years of experience; layered architecture using proprietary multidimensional DB for reporting plus RDBMS for accounting/transactional `[ps=3]`
-- [OBS-011] Khalix prepared to exploit emerging 64-bit technology; benefits from scalable-parallel databases; can scale up and speed up with demand via affordable processor increments `[ps=3]`
-- [OBS-028] Parent/child relationships create hierarchical structure for consolidations; drag-and-drop hierarchy editor; graphical expression of chart of accounts `[ps=3]`
-- [OBS-030] ROLAP became the dominant architecture for modern EPM tools; Oracle, SAP, IBM all moved to RDBMS-based approaches; proprietary MOLAP engines declined; Aberdeen's assessment proved correct `[ps=3]`
-- [OBS-018] Most financial management software suppliers have delivered loosely integrated point solutions requiring multiple software versions, technologies, and maintenance routines `[ps=2]`
-- [OBS-019] With Khalix 2.1 Longview Solutions has guaranteed itself a worthy position on technology buyers' must-RFP shortlist of financial management/analysis software `[ps=2]`
-- [OBS-027] Recent arrival in financial arena; Longview's years of embedded accounting practices gives it edge over SAS `[ps=2]`
-- [OBS-029] ROLAP approach eliminates need for non-mainstream technologies; positions enterprises to benefit from continual innovations in hardware parallelism and VLDB technology `[ps=2]`
+- [OBS-018] Most financial management software suppliers have delivered loosely integrated point solutions requiring multiple software versions, technologies, and maintenance routines `[ps=3]`
+- [OBS-005] ROLAP leverages mainstream scalable-parallel RDBMSs; eliminates need for enterprise to maintain non-mainstream technologies; benefits from hardware parallelism innovations `[ps=2]`
 - [OBS-001] Basic LAN site license (up to 50 users): $145,000; additional $95,000 for data warehouse components on RDBMSs `[ps=0]`
 - [OBS-002] Plans to double sales during coming year to more than $10 million U.S. `[ps=0]`
 - [OBS-003] Received funding in October 1995 from Edison Venture Capital Fund; established first U.S. office `[ps=0]`
+- [OBS-004] Direct sales force throughout Canada and US; independent agents worldwide; partnership programs including Cognos, Oracle, Pyramid `[ps=0]`
+- [OBS-010] Object-oriented hierarchical engine with drag-and-drop hierarchy editor; inheritance for selective recalculation; reduces IS coding burden; enables what-if analysis `[ps=0]`
+- [OBS-011] Khalix prepared to exploit emerging 64-bit technology; benefits from scalable-parallel databases; can scale up and speed up with demand via affordable processor increments `[ps=0]`
+- [OBS-013] Khalix Financial Warehouse runs on Informix, Microsoft SQL Server, Oracle, or Sybase RDBMSs `[ps=0]`
+- [OBS-021] Longview plans to introduce fully Web-enabled version of Khalix by third quarter 1997 `[ps=0]`
+- [OBS-022] Khalix did evolve with web capabilities; company grew through reference accounts and reached enterprise customers globally; web roadmap delivery consistent with stated plans `[ps=0]`
+- [OBS-024] After two-year search for integrated consolidated financial management, household-name company chose Khalix; found competitive products missing crucial components or couldn't scale `[ps=0]`
+- [OBS-027] Recent arrival in financial arena; Longview's years of embedded accounting practices gives it edge over SAS `[ps=0]`
+- [OBS-006] Arbor Software Essbase has significant mindshare and marketing might; adopted as popular proprietary multidimensional engine by many financial software developers via APIs `[ps=-1]`
+- [OBS-008] Oracle counters Khalix with parallelism, 64-bit enablement, and RDBMS across full platform spectrum; but Oracle Financial management uses non-RDBMS multidimensional backend `[ps=-1]`
+- [OBS-012] Compression technique knocks out unused cells creating tighter multidimensional matrix; reduces disk and memory requirements `[ps=-1]`
+- [OBS-014] Must handle multi-entity multi-currency rollups within 12-hour window; eliminate manual intervention for accounts synchronization `[ps=-1]`
+- [OBS-015] Must support relational-budgeting and activities-based management; drill into costs to find activities influencing bottom line `[ps=-1]`
+- [OBS-016] Must deliver both appropriate level of detail and executive digest; fully integrated world-class reporting tools `[ps=-1]`
+- [OBS-017] Must scale from desktop to SMP/MPP; non-intrusive; adjustable from root calculation logic across all modules `[ps=-1]`
+- [OBS-020] Longview survived through multiple acquisitions: Exact Software (2007, $51.5M), Marlin Equity (2014), insightsoftware (2020); product still active as Longview by insightsoftware in 2026 `[ps=-1]`
+- [OBS-023] One of largest Khalix installations uses it as cross-enterprise modeling tool in highly decentralized business; eliminated multi-business-unit download-plan-upload cycle `[ps=-1]`

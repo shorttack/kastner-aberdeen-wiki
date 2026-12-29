@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.4
+prescience_max: 4.0
+prescience_mean: 3.3
 prescience_obs_count: 10
 ---
 
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Longhorn (next desktop OS) is not expected to ship before 2006. `[ps=5]`
-- [OBS-009] Microsoft has never open-sourced Windows (though parts like WSL, PowerShell, .NET, VS Code are open source). Kastner prediction validated. `[ps=5]`
-- [OBS-010] Linux desktop share has remained below 5% for 20 years; Robinson's threat assessment did not materialize — Kastner's skepticism was correct. `[ps=5]`
-- [OBS-003] Windows OSes now reside on more than 90% of SMB desktops. `[ps=4]`
-- [OBS-005] Microsoft SQL Server codename Yukon planned with enhanced scalability, manageability, availability, business intelligence, deeper dev-tool integration. `[ps=4]`
-- [OBS-006] Microsoft plans to launch Virtual Server by midyear 2004 allowing multiple OSes on one server. `[ps=4]`
+- [OBS-001] A product like QuickBooks is more attractive to Microsoft than the spaces that SAP, PeopleSoft, or Oracle compete in because you can sell tens of millions of units around the world. Competing against, say, SAP over a few thousand implementations would break Microsoft's business model. `[ps=4]`
+- [OBS-004] Longhorn (next desktop OS) is not expected to ship before 2006. `[ps=4]`
+- [OBS-007] When measured in terms of usability, affordability, and support, Microsoft solutions score lower in surveys than competitive offerings from Intuit and salesforce.com. `[ps=3.5]`
+- [OBS-008] A lot of companies are starting to experiment not only with Linux on the server, but also Linux on the desktop. Microsoft's decision is going to hurt them in the eyes of customers. `[ps=3]`
 - [OBS-002] You'd be asking Microsoft to lose a lot of money in helping a competitor operating system. No sane business person would make this decision. There is no proven mass market for Linux. `[ps=2]`
-- [OBS-007] When measured in terms of usability, affordability, and support, Microsoft solutions score lower in surveys than competitive offerings from Intuit and salesforce.com. `[ps=2]`
-- [OBS-008] A lot of companies are starting to experiment not only with Linux on the server, but also Linux on the desktop. Microsoft's decision is going to hurt them in the eyes of customers. `[ps=2]`
-- [OBS-001] A product like QuickBooks is more attractive to Microsoft than the spaces that SAP, PeopleSoft, or Oracle compete in because you can sell tens of millions of units around the world. Competing against, say, SAP over a few thousand implementations would break Microsoft's business model. `[ps=1]`
+- [OBS-003] Windows OSes now reside on more than 90% of SMB desktops. `[ps=-1]`
+- [OBS-005] Microsoft SQL Server codename Yukon planned with enhanced scalability, manageability, availability, business intelligence, deeper dev-tool integration. `[ps=-1]`
+- [OBS-006] Microsoft plans to launch Virtual Server by midyear 2004 allowing multiple OSes on one server. `[ps=-1]`
+- [OBS-009] Microsoft has never open-sourced Windows (though parts like WSL, PowerShell, .NET, VS Code are open source). Kastner prediction validated. `[ps=-1]`
+- [OBS-010] Linux desktop share has remained below 5% for 20 years; Robinson's threat assessment did not materialize — Kastner's skepticism was correct. `[ps=-1]`

@@ -12,7 +12,7 @@ era: "2000-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Specialized designs (low-power portable, fast-cycle graphics/router) `[ps=5]` — [[study-topic-semiconductor-practice-definition-2002]]
+- Specialized designs (low-power portable, fast-cycle graphics/router) `[ps=-1]` — [[study-topic-semiconductor-practice-definition-2002]]

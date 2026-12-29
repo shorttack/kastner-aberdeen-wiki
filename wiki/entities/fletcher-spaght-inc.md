@@ -12,7 +12,7 @@ status: "unknown"
 successor: "unknown"
 years_active: "1983-present"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 13
 ---
@@ -24,8 +24,6 @@ prescience_obs_count: 13
 
 ## Top observations
 
-- Phase 1: Project Planning/Analysis Internal Data; Phase 2: Market Research; Phase 3: Competitive Analysis; Phase 4: Develop/Assess Strategic Alternatives; Final Review and Action Plan `[ps=4]` — [[study-2001-fletcher-spaght-3bb872]]
-- Bill only time spent productively; commit to not-to-exceed total; frequently put portion at risk; progress payment schedule; reimbursement for incurred expenses `[ps=3]` — [[study-2001-fletcher-spaght-3bb872]]
 - 1983 `[ps=0]` — [[study-2001-fletcher-spaght-3bb872]]
 - Successful commercialization; differentiating competitive strategy; increased growth (rate and new sources); enhanced profitability `[ps=0]` — [[study-2001-fletcher-spaght-3bb872]]
 - New ventures 50%; Established corps launching ventures 40%; Operating divisions 10% `[ps=0]` — [[study-2001-fletcher-spaght-3bb872]]
@@ -37,3 +35,5 @@ prescience_obs_count: 13
 - Strategy consultants from premier firms; extensive high technology experience; more senior people on average than other firms `[ps=0]` — [[study-2001-fletcher-spaght-3bb872]]
 - Commits to maintaining confidentiality; willing to sign NDA; will return/destroy information; staff does not work for direct competitors within relevant time frame `[ps=0]` — [[study-2001-fletcher-spaght-3bb872]]
 - Opportunity assessment; marketing strategy (customer focus, channels, pricing, sales process); market research; competitive analysis; cost modeling; business planning; corporate partnership; resource allocation `[ps=0]` — [[study-2001-fletcher-spaght-3bb872]]
+- Phase 1: Project Planning/Analysis Internal Data; Phase 2: Market Research; Phase 3: Competitive Analysis; Phase 4: Develop/Assess Strategic Alternatives; Final Review and Action Plan `[ps=-1]` — [[study-2001-fletcher-spaght-3bb872]]
+- Bill only time spent productively; commit to not-to-exceed total; frequently put portion at risk; progress payment schedule; reimbursement for incurred expenses `[ps=-1]` — [[study-2001-fletcher-spaght-3bb872]]

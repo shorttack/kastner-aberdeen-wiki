@@ -12,7 +12,7 @@ era: "1998-2003"
 lifecycle_at_study: "emerging"
 lifecycle_current: "discontinued"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -22,4 +22,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Jornada is major player alongside iPaq `[ps=2]` — [[study-dct-hp-compaq-pcs-insight-2001-09]]
+- Jornada is major player alongside iPaq `[ps=-1]` — [[study-dct-hp-compaq-pcs-insight-2001-09]]

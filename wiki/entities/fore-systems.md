@@ -12,9 +12,9 @@ status: "acquired"
 successor: "GEC Marconi -> BAE Systems -> Marconi plc"
 years_active: "1990-1999"
 occurrence_count: 2
-prescience_max: null
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # FORE Systems
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Building strategic business alliances for next-stage ATM deployment — [[study-aberdeen-1997-aberdeen-group-impacts]]
+- Building strategic business alliances for next-stage ATM deployment `[ps=0]` — [[study-aberdeen-1997-aberdeen-group-impacts]]

@@ -13,8 +13,8 @@ successor: "AOL (acquired 1999); Netscape browser discontinued 2008"
 years_active: "1837-present"
 occurrence_count: 20
 prescience_max: 5.0
-prescience_mean: 3.62
-prescience_obs_count: 16
+prescience_mean: 4.11
+prescience_obs_count: 24
 ---
 
 # Netscape Communications Corporation
@@ -43,23 +43,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Netscape acquired by AOL for $4.2B in 1998; Navigator lost browser war to Internet Explorer `[ps=5]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
-- Acquired by AOL for $4.2B in November 1998; IE won browser wars by 2000; Netscape brand discontinued by 2008 `[ps=5]` — [[study-1998-internet-sales-report-4cde3f]]
-- Netscape acquired by AOL for $4.2B in 1998; Netscape brand discontinued 2008 `[ps=5]` — [[study-aberdeen-1997-actra-commercexpert-internet-commerce]]
+- Aberdeen states Netscape ONE is a good platform to integrate multiple datasources and applications to the Web. `[ps=5]` — [[study-internet-infrastructure-frameworks-ibm-m-a38e77]]
+- Aberdeen states Netscape is a leader in leveraging standards for open integrated environments. `[ps=5]` — [[study-internet-infrastructure-frameworks-ibm-m-a38e77]]
+- 6_to_12_months `[ps=4]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Commodity HTTP server focus; not a comprehensive e-commerce infrastructure `[ps=4]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
-- Led on open standards; SuiteSpot initially defined Internet computing; too slow on server-side Java; lost momentum to Microsoft and IBM; new NetCenter + IOC Business Services strategy announced `[ps=4]` — [[study-intern~1-45df51]]
+- Aberdeen Group states that Netscape ONE is THE platform for integrating multiple datasources and application servers to the Web. `[ps=4]` — [[study-internet-development-frameworks-ibm-micr-b89f05]]
+- Aberdeen Group states that Netscape is the leader in leveraging standards for open integrated IOC environments. `[ps=4]` — [[study-internet-development-frameworks-ibm-micr-b89f05]]
+- Aberdeen Group judges that Netscape's resources are spread too thin. `[ps=4]` — [[study-internet-development-frameworks-ibm-micr-b89f05]]
+- Aberdeen states Netscape is slow in recognizing the EJB threat to Kiva. `[ps=4]` — [[study-internet-infrastructure-frameworks-ibm-m-a38e77]]
 - Leading browser and e-commerce enabler competing with Microsoft IE; strategic asset in internet commerce ecosystem `[ps=3]` — [[study-1998-internet-sales-report-4cde3f]]
-- discontinued_2008_firefox_is_successor `[ps=2]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
-- Netscape+GEIS channel combination creates distribution advantage competitors cannot easily replicate `[ps=1]` — [[study-aberdeen-1997-actra-commercexpert-internet-commerce]]
-- 6_to_12_months `[ps=0]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Netscape Navigator 3.0 expected natively implemented in Network Station Q2 1997 `[ps=0]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
 - Netscape Media Server adopted elemedia codec and echo cancellation technologies `[ps=0]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
 - Publicly declared intent to port all server-based applications to AS/400e `[ps=0]` — [[study-1997-the-new-as-400e-series-aa9cac]]
 - Netscape Navigator embedded pre-configured for World Wide Web access `[ps=0]` — [[study-aberdeen-1995-digital-multia]]
 - Netscape referenced as the default example browser in a June-1996 CA sales deck — accurate market position at time of writing. `[ps=0]` — [[study-ca-internet-app-dev-sales-training-1996-48db9c]]
+- Aberdeen Group states that Netscape is slow in integrating Java into its environment. `[ps=0]` — [[study-internet-development-frameworks-ibm-micr-b89f05]]
+- Aberdeen Group states that Netscape is distracted by the desktop battle. `[ps=0]` — [[study-internet-development-frameworks-ibm-micr-b89f05]]
+- Led on open standards; SuiteSpot initially defined Internet computing; too slow on server-side Java; lost momentum to Microsoft and IBM; new NetCenter + IOC Business Services strategy announced `[ps=0]` — [[study-intern~1-45df51]]
 - One-half or more of web servers are intranets `[ps=-1]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
-- One of three largest EC software suppliers in world alongside IBM and Microsoft; annual revenues >$530M `[ps=-1]` — [[study-ecprac~1-a7d0e4]]
-- Aberdeen Group states that Netscape ONE is THE platform for integrating multiple datasources and application servers to the Web. — [[study-internet-development-frameworks-ibm-micr-b89f05]]
-- Aberdeen Group states that Netscape is the leader in leveraging standards for open integrated IOC environments. — [[study-internet-development-frameworks-ibm-micr-b89f05]]
-- Aberdeen Group states that Netscape is slow in integrating Java into its environment. — [[study-internet-development-frameworks-ibm-micr-b89f05]]
-- Aberdeen Group states that Netscape is distracted by the desktop battle. — [[study-internet-development-frameworks-ibm-micr-b89f05]]
+- discontinued_2008_firefox_is_successor `[ps=-1]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
+- Netscape acquired by AOL for $4.2B in 1998; Navigator lost browser war to Internet Explorer `[ps=-1]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]

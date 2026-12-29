@@ -19,9 +19,9 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # Best Practices in Hardware and Software Industry Product Launch Process — A Management Report for Sun Microsystems, Inc.
@@ -34,6 +34,9 @@ _Published 2002, author **Aberdeen Group (Peter S. Kastner, lead)**, type **benc
 
 ## Top observations
 
+- [OBS-016] While a rigorous published framework is defined for the organization, it is rarely executed precisely in an identical fashion — difficult to differentiate between process as defined and as implemented. `[ps=4]`
+- [OBS-017] As timeframes tighten and pressures for new products increase, there is increasing variation from standard process and increasing autonomy of individual product groups/business units. `[ps=0]`
+- [OBS-018] In companies without a separate launch org, process-change authority is vague — senior executives of product groups approve changes but no clear owner. `[ps=0]`
 - [OBS-001] Aberdeen approached 28 companies; 5 agreed to participate (Dell, IBM, Unisys, Computer Associates, Xerox). Most companies treat launch process as strategic and confidential.
 - [OBS-002] All 5 companies described a global, standardized launch process across hardware/software/services product groups.
 - [OBS-003] 2 companies said variations are insignificant; 3 acknowledged individual product groups had some autonomy with meaningful product-to-product variation.
@@ -49,8 +52,5 @@ _Published 2002, author **Aberdeen Group (Peter S. Kastner, lead)**, type **benc
 - [OBS-013] Web site: 30 days before launch (multiple respondents agreed).
 - [OBS-014] Sales training: 30 days prior. BOM: 60-90 days prior.
 - [OBS-015] Seven delivery methods used across respondents: (1) hardcopy, (2) Web e-learning, (3) Web site, (4) classroom, (5) electronic documents (.pdf), (6) intranet database, (7) collaboration software. Trend toward webinars.
-- [OBS-016] While a rigorous published framework is defined for the organization, it is rarely executed precisely in an identical fashion — difficult to differentiate between process as defined and as implemented.
-- [OBS-017] As timeframes tighten and pressures for new products increase, there is increasing variation from standard process and increasing autonomy of individual product groups/business units.
-- [OBS-018] In companies without a separate launch org, process-change authority is vague — senior executives of product groups approve changes but no clear owner.
 - [OBS-019] At least one respondent (implied IBM) uses Lotus Notes collaboration software throughout much of the launch process.
 - [OBS-020] Work is done differently across regions; globalization/internationalization typically first North America then rolled out and translated locally; 30 days for sales-literature translation.

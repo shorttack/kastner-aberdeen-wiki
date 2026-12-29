@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: "active"
 lifecycle_current: "Capabilities absorbed into mainstream IBM Db2"
 occurrence_count: 2
-prescience_max: 2.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- DB2/2 PE on SP credible but lags Informix `[ps=2]` — [[study-cab199-1-2-0cb163]]
+- DB2/2 PE on SP credible but lags Informix `[ps=3]` — [[study-cab199-1-2-0cb163]]
 - loosely-coupled RS/6000s with HACMP or LAN, and IBM RS/6000 SP MPP systems; parallelizes joins, inserts, updates, deletes, index, backup `[ps=0]` — [[study-aberdeen-1995-ibm-db2-common-server]]

@@ -19,7 +19,7 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 10
 ---
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] TPF is adept at handling reservations, but adding new applications is problematic. `[ps=4]`
-- [OBS-003] Next-generation Sabre involves surrounding the core transaction-processing engine with high-performance, special-purpose systems. `[ps=4]`
-- [OBS-005] For a long time, we have wanted to migrate out of the TPF environment in order to reduce the time to market and cost of building products. We have not figured out a way to do that yet. `[ps=4]`
-- [OBS-009] Sabre sold Travelocity to Expedia in January 2015 for $280M; Travelocity rebranded as a meta-search frontend for Expedia inventory. `[ps=3]`
+- [OBS-001] TPF is adept at handling reservations, but adding new applications is problematic. `[ps=5]`
+- [OBS-005] For a long time, we have wanted to migrate out of the TPF environment in order to reduce the time to market and cost of building products. We have not figured out a way to do that yet. `[ps=5]`
 - [OBS-002] 4 terabytes of information; 400 airlines, 50 car rental companies, 35,000 hotels; peak 5,200 messages/second; 350 million reservations processed in 1996 at average <2 second transaction time. `[ps=0]`
 - [OBS-004] Non-airline revenue growth of 15% to 25% a year. `[ps=0]`
 - [OBS-006] Travelocity runs on a Unix-based Silicon Graphics server and an Oracle database; 1 million users signed up. `[ps=0]`
 - [OBS-007] June 1997: Sabre and IBM announced a 10-year agreement to develop systems for Hong Kong airlines. `[ps=0]`
 - [OBS-010] Sabre Corporation IPO April 2014 (NASDAQ: SABR) after private-equity ownership 2007-2014. `[ps=0]`
+- [OBS-003] Next-generation Sabre involves surrounding the core transaction-processing engine with high-performance, special-purpose systems. `[ps=-1]`
 - [OBS-008] Sabre continues to run core reservations on TPF (now z/TPF) into the 2020s, surrounded by distributed Java/cloud services — exactly the surround strategy described in 1997. Core TPF never fully retired. `[ps=-1]`
+- [OBS-009] Sabre sold Travelocity to Expedia in January 2015 for $280M; Travelocity rebranded as a meta-search frontend for Expedia inventory. `[ps=-1]`

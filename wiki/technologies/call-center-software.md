@@ -12,7 +12,7 @@ era: "1990-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Call centers for energy companies resemble other industries but require unique functions and integration `[ps=4]` — [[study-utilities-transformed-it-696ffb]]
+- Call centers for energy companies resemble other industries but require unique functions and integration `[ps=5]` — [[study-utilities-transformed-it-696ffb]]

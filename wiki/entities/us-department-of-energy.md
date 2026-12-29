@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1977-present"
 occurrence_count: 2
-prescience_max: 2.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Most U.S. states forecast to adopt TOU by 1984-1985 `[ps=2]` — [[study-minicomputer-news-ase-asep-1979-2b5327]]
+- Most U.S. states forecast to adopt TOU by 1984-1985 `[ps=4]` — [[study-minicomputer-news-ase-asep-1979-2b5327]]

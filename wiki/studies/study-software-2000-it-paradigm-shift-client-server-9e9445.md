@@ -16,12 +16,12 @@ source_file: "transcript Software 2000.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 3.67
+prescience_obs_count: 7
 ---
 
 # Software 2000: IT Paradigm Shift to Client-Server
@@ -40,14 +40,14 @@ _Published 1994, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- [OBS-001] Multi-year IT projects are like a boxing match — by round 12, both sides are exhausted; paradigm shifts make this worse
-- [OBS-002] Companies must start over with some applications — incremental adaptation isn't enough across paradigm shifts
-- [OBS-003] Mainframes aren't going away — role shifts to managing large-scale data networks
+- [OBS-003] Mainframes aren't going away — role shifts to managing large-scale data networks `[ps=5]`
+- [OBS-010] Future MIS roles include security, corporate comms infrastructure, network management, and training `[ps=5]`
+- [OBS-008] MIS roles will increasingly bifurcate into infrastructure-overlord and business-partner tracks `[ps=4]`
+- [OBS-006] If users don't figure out where they want to be in 3 years, they're in deep trouble `[ps=3]`
+- [OBS-007] MIS organizations face a forking choice: technological-overlord roles (security, corporate comms, network, training) versus business-close roles delivering competitive advantage `[ps=3]`
+- [OBS-002] Companies must start over with some applications — incremental adaptation isn't enough across paradigm shifts `[ps=2]`
+- [OBS-001] Multi-year IT projects are like a boxing match — by round 12, both sides are exhausted; paradigm shifts make this worse `[ps=0]`
 - [OBS-004] Mainframes will remain in production indefinitely managing large-scale data networks
 - [OBS-005] [DEFERRED]
-- [OBS-006] If users don't figure out where they want to be in 3 years, they're in deep trouble
-- [OBS-007] MIS organizations face a forking choice: technological-overlord roles (security, corporate comms, network, training) versus business-close roles delivering competitive advantage
-- [OBS-008] MIS roles will increasingly bifurcate into infrastructure-overlord and business-partner tracks
 - [OBS-009] [DEFERRED]
-- [OBS-010] Future MIS roles include security, corporate comms infrastructure, network management, and training
 - [OBS-011] The MIS career choice between technological overlord and business-close role determines whether IT delivers competitive advantage

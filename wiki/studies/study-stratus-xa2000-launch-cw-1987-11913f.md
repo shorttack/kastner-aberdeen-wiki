@@ -54,10 +54,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-001] Most new applications for computers tend to be on-line applications. That is really what is driving the market. While people are looking at an on-line application, they have to ask themselves what happens if this thing goes down `[ps=5]`
-- [OBS-006] 68881 designed to help users in existing on-line transaction processing markets perform tasks such as financial modeling; no plans to enter scientific/engineering markets `[ps=4]`
-- [OBS-007] Yankee Group Henkel questioned how long IBM will maintain its relationship with Stratus if Stratus' products continue to compete with 3090 mainframes `[ps=4]`
-- [OBS-008] Henkel doubted Stratus had enough application and data base software to support high-performance transaction processing, particularly in growth areas such as manufacturing `[ps=4]`
+- [OBS-007] Yankee Group Henkel questioned how long IBM will maintain its relationship with Stratus if Stratus' products continue to compete with 3090 mainframes `[ps=3]`
 - [OBS-002] Both Stratus and Tandem claim 50+ TPS; Stratus designed XA2000 for 45% annual growth in OLTP market over 5 years to >50 TPS averages `[ps=0]`
 - [OBS-003] Model 110 = 15 TPS; Model 120 = 27-29 TPS; Model 130 = 37-40 TPS; Model 140 = 47-53 TPS (ET-1 benchmark) `[ps=0]`
 - [OBS-004] Single 40-slot chassis Models 110-140; Motorola 68020 16-MHz + 68881 coprocessor; VOS 6.0 with 32-bit data path; 64MB memory, 64KB cache, 128MB virtual address, 46GB disk; Model 140 has four tightly-coupled duplicated CPUs `[ps=0]`
 - [OBS-005] $260,000-$500,000 Model 110; $770,000-$1.1M Model 140; transaction-per-second cost half of earlier Stratus products `[ps=0]`
+- [OBS-006] 68881 designed to help users in existing on-line transaction processing markets perform tasks such as financial modeling; no plans to enter scientific/engineering markets `[ps=-1]`
+- [OBS-008] Henkel doubted Stratus had enough application and data base software to support high-performance transaction processing, particularly in growth areas such as manufacturing `[ps=-1]`

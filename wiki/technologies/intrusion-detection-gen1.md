@@ -12,7 +12,7 @@ era: "1993-1997"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Initially Unix-only; NT Server releases now commonplace by 1997 `[ps=3]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
 - 1993 `[ps=0]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
+- Initially Unix-only; NT Server releases now commonplace by 1997 `[ps=-1]` — [[study-vulnerability-assessment-empowering-is-754d9a]]

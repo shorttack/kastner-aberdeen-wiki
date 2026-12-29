@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: ""
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Mott led major HP IT transformation but was ousted in 2011 after Leo Apotheker CEO era; later became GM CIO in 2012. `[ps=5]` — [[study-on-computers-tips-good-news-for-ncr-dell-1943c5]]
-- Randy Mott was Walmart CIO who used NCR Teradata systems to create the supply-chain gorilla with industry's best real-time decision-making; then lured to Dell for similar work; now moves to HP. `[ps=4]` — [[study-on-computers-tips-good-news-for-ncr-dell-1943c5]]
+- Randy Mott was Walmart CIO who used NCR Teradata systems to create the supply-chain gorilla with industry's best real-time decision-making; then lured to Dell for similar work; now moves to HP. `[ps=-1]` — [[study-on-computers-tips-good-news-for-ncr-dell-1943c5]]
+- Mott led major HP IT transformation but was ousted in 2011 after Leo Apotheker CEO era; later became GM CIO in 2012. `[ps=-1]` — [[study-on-computers-tips-good-news-for-ncr-dell-1943c5]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.21
+prescience_mean: 3.85
 prescience_obs_count: 22
 ---
 
@@ -52,24 +52,24 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-006] NT 5.0 introduction will drive strong near-term demand for design and deployment professional services `[ps=5]`
-- [OBS-001] $3 billion in NT Professional Services on $750 million NT platform revenue ($4 services per $1 platform) `[ps=4]`
-- [OBS-002] Reached almost $20 billion; $12 services per $1 NT platform; driven by move to application servers `[ps=4]`
-- [OBS-003] ~$110 billion by 2001 based on 8x platform cost multiplier; platform revenues growing at astounding rate `[ps=4]`
-- [OBS-009] HP has only 20% PSO revenue from NT; expects 50% by year-end 1999; lacks MCSE workforce; perplexingly slow to respond `[ps=4]`
-- [OBS-014] SAP sees clear 1997 migration trend toward Windows/NT environments on front-end; SQL Server back-ends increasing alongside Oracle `[ps=4]`
-- [OBS-015] Microsoft Consulting Services not entering market to be leader but to encourage enterprise NT usage; knowledge shared back to channel `[ps=4]`
-- [OBS-016] C&L merging with Price Waterhouse to form largest accounting/consulting firm; ERP engagements driving NT services demand `[ps=4]`
-- [OBS-005] NT has 5 critical weaknesses: scalability `[ps=3]`
-- [OBS-008] IBM offers NT plus IBM alternative apps (AS/400 RS/6000 mainframe); resonates with enterprise IS managers wary of Microsoft dependence `[ps=3]`
-- [OBS-011] Pre-Digital Compaq rated limited in high-end NT; only 9000 services staff; weak vs. IBM and HP for midrange enterprise `[ps=3]`
-- [OBS-012] If Digital acquisition goes through Compaq becomes major player in NT upscale universe; neutralizes HP in 11 of 15 categories `[ps=3]`
-- [OBS-019] DG engineers committed to high-end NT deployment; CLARiiON storage; 27% of $1.53B revenue from services `[ps=3]`
-- [OBS-021] EDS second-largest independent services provider; $15.2B revenue; outsourcing and data management specialty; global `[ps=3]`
-- [OBS-022] Four categories: 1) OEMs 2) ISVs 3) Independent Professional Services Providers (IPSPs/SIs) 4) Resellers `[ps=3]`
-- [OBS-010] Amdahl is NT/mainframe integration specialist not just mainframe maker; EnVista line with ESCON channel for mainframe connectivity `[ps=2]`
-- [OBS-013] NCR smartly positioned for High Availability Transaction Processing NT market; largest installed NT site running Exchange `[ps=2]`
-- [OBS-018] Unisys learned from missed PC/Unix opportunities; strong NT-legacy mainframe integration especially in banking/finance verticals `[ps=2]`
-- [OBS-004] Verify actual 2001 IT services market size; likely substantially below $110B projection. `[ps=1]`
+- [OBS-011] Pre-Digital Compaq rated limited in high-end NT; only 9000 services staff; weak vs. IBM and HP for midrange enterprise `[ps=5]`
+- [OBS-012] If Digital acquisition goes through Compaq becomes major player in NT upscale universe; neutralizes HP in 11 of 15 categories `[ps=5]`
+- [OBS-005] NT has 5 critical weaknesses: scalability `[ps=4]`
+- [OBS-013] NCR smartly positioned for High Availability Transaction Processing NT market; largest installed NT site running Exchange `[ps=4]`
+- [OBS-010] Amdahl is NT/mainframe integration specialist not just mainframe maker; EnVista line with ESCON channel for mainframe connectivity `[ps=3.5]`
+- [OBS-015] Microsoft Consulting Services not entering market to be leader but to encourage enterprise NT usage; knowledge shared back to channel `[ps=3.5]`
+- [OBS-018] Unisys learned from missed PC/Unix opportunities; strong NT-legacy mainframe integration especially in banking/finance verticals `[ps=3.5]`
+- [OBS-009] HP has only 20% PSO revenue from NT; expects 50% by year-end 1999; lacks MCSE workforce; perplexingly slow to respond `[ps=3]`
+- [OBS-019] DG engineers committed to high-end NT deployment; CLARiiON storage; 27% of $1.53B revenue from services `[ps=2]`
+- [OBS-003] ~$110 billion by 2001 based on 8x platform cost multiplier; platform revenues growing at astounding rate `[ps=0]`
 - [OBS-007] Digital built largest Microsoft-certified NT professional services org (~2000 MCSEs); first Microsoft Prime Integrator `[ps=0]`
+- [OBS-008] IBM offers NT plus IBM alternative apps (AS/400 RS/6000 mainframe); resonates with enterprise IS managers wary of Microsoft dependence `[ps=0]`
 - [OBS-017] CTP solid client/server NT provider; fixed-time/fixed-price model; $407M revenue; key client Sun Microsystems `[ps=0]`
 - [OBS-020] Tandem CCP/NT provides 3-year lifecycle program for highly available NT; planning/implementation/training/operations/migration `[ps=0]`
+- [OBS-001] $3 billion in NT Professional Services on $750 million NT platform revenue ($4 services per $1 platform) `[ps=-1]`
+- [OBS-002] Reached almost $20 billion; $12 services per $1 NT platform; driven by move to application servers `[ps=-1]`
+- [OBS-004] Verify actual 2001 IT services market size; likely substantially below $110B projection. `[ps=-1]`
+- [OBS-014] SAP sees clear 1997 migration trend toward Windows/NT environments on front-end; SQL Server back-ends increasing alongside Oracle `[ps=-1]`
+- [OBS-016] C&L merging with Price Waterhouse to form largest accounting/consulting firm; ERP engagements driving NT services demand `[ps=-1]`
+- [OBS-021] EDS second-largest independent services provider; $15.2B revenue; outsourcing and data management specialty; global `[ps=-1]`
+- [OBS-022] Four categories: 1) OEMs 2) ISVs 3) Independent Professional Services Providers (IPSPs/SIs) 4) Resellers `[ps=-1]`

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.29
+prescience_mean: 4.0
 prescience_obs_count: 16
 ---
 
@@ -53,19 +53,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-014] Capellas became CEO of WorldCom/MCI Nov 2002 (same week); led MCI through bankruptcy and Verizon merger (2006) `[ps=5]`
-- [OBS-002] Capellas departure not worth 11% hit on HP long-term prospects — selloff is overreaction `[ps=4]`
-- [OBS-004] StorageWorks identified as key strategic pillar supporting long-term HP competitiveness `[ps=4]`
-- [OBS-008] OpenView identified as HP enterprise management platform strength `[ps=4]`
-- [OBS-011] Sun identified as enterprise server competitor; HP/Compaq merger creates scale to challenge Sun `[ps=4]`
-- [OBS-012] HP trajectory will prove more positive than market perceives at Capellas departure; execution is key `[ps=4]`
-- [OBS-016] Itanium commercial failure; Intel ended production 2019; last HP systems shipped 2021; x86-64 dominated market `[ps=4]`
+- [OBS-006] Itanium identified as key strategic pillar for HP enterprise server differentiation `[ps=5]`
+- [OBS-008] OpenView identified as HP enterprise management platform strength `[ps=5]`
 - [OBS-003] More bullish than at merger announcement 14 months prior despite disappointing near-term quarters `[ps=3]`
-- [OBS-010] Dell identified as primary PC market competitor; HP scale from Compaq merger creates competitive advantage `[ps=3]`
-- [OBS-013] Itanium positioned as strategic enterprise server platform differentiator for HP `[ps=3]`
-- [OBS-005] ZLE framework positions HP as real-time enterprise infrastructure provider `[ps=2]`
-- [OBS-006] Itanium identified as key strategic pillar for HP enterprise server differentiation `[ps=2]`
-- [OBS-007] HP folded its hand on middleware infrastructure software, writing off its Bluestone investment and making a deal with BEA Systems; Aberdeen calls it the right choice `[ps=2]`
-- [OBS-009] iPaq (from Compaq) identified as HP mobile device strength in enterprise mobility `[ps=2]`
+- [OBS-012] HP trajectory will prove more positive than market perceives at Capellas departure; execution is key `[ps=3]`
 - [OBS-001] HPQ fell 11% on day of Capellas resignation announcement `[ps=0]`
+- [OBS-002] Capellas departure not worth 11% hit on HP long-term prospects — selloff is overreaction `[ps=0]`
 - [OBS-015] HP survived; Carly Fiorina fired Feb 2005; Mark Hurd led recovery; HP split into HPE + HP Inc. Nov 2015 `[ps=0]`
+- [OBS-004] StorageWorks identified as key strategic pillar supporting long-term HP competitiveness `[ps=-1]`
+- [OBS-005] ZLE framework positions HP as real-time enterprise infrastructure provider `[ps=-1]`
+- [OBS-007] HP folded its hand on middleware infrastructure software, writing off its Bluestone investment and making a deal with BEA Systems; Aberdeen calls it the right choice `[ps=-1]`
+- [OBS-009] iPaq (from Compaq) identified as HP mobile device strength in enterprise mobility `[ps=-1]`
+- [OBS-010] Dell identified as primary PC market competitor; HP scale from Compaq merger creates competitive advantage `[ps=-1]`
+- [OBS-011] Sun identified as enterprise server competitor; HP/Compaq merger creates scale to challenge Sun `[ps=-1]`
+- [OBS-013] Itanium positioned as strategic enterprise server platform differentiator for HP `[ps=-1]`
+- [OBS-014] Capellas became CEO of WorldCom/MCI Nov 2002 (same week); led MCI through bankruptcy and Verizon merger (2006) `[ps=-1]`
+- [OBS-016] Itanium commercial failure; Intel ended production 2019; last HP systems shipped 2021; x86-64 dominated market `[ps=-1]`

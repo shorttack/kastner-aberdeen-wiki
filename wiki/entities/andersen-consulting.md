@@ -12,8 +12,8 @@ status: "dissolved"
 successor: "Accenture (renamed January 1, 2001)"
 years_active: "1989-present"
 occurrence_count: 29
-prescience_max: 5.0
-prescience_mean: 4.33
+prescience_max: 0.0
+prescience_mean: null
 prescience_obs_count: 20
 ---
 
@@ -43,19 +43,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Renamed Accenture on January 1 2001; separated from Arthur Andersen parent; now NYSE: ACN `[ps=5]` — [[study-1999-crm-professional-services-rpt-96bf13]]
-- Aberdeen separately published 'Decision-Makers Guide to Professional Services Support for SAP America Implementations' indicating large consultant-led market `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
-- Business growth will remain strong despite Arthur Andersen separation `[ps=5]` — [[study-erppsp~1-31f088]]
-- Andersen Consulting LLP positioned as leading management and IT consulting firm for utilities `[ps=5]` — [[study-utilities-transformed-it-696ffb]]
-- Largest SAP implementation partners; 300 Andersen technicians specialized in Siebel/SAP installation by 1997; take project lead `[ps=4]` — [[study-1997-teamsap-a3591b]]
-- Andersen Consulting rebranded as Accenture in January 2001; remains world's largest management consulting firm `[ps=4]` — [[study-1997-teamsap-a3591b]]
-- Global multidisciplinary CRM services with business transformation focus `[ps=4]` — [[study-1999-crm-professional-services-rpt-96bf13]]
-- Option 2 (build new client-server system while maintaining legacy) was the best strategic choice among the three options presented `[ps=4]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
-- Siebel uses a virtual professional services organization through partners (Andersen Consulting, KPMG, Cambridge Technology Partners, Price Waterhouse) rather than building its own services capacity `[ps=3]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - application customization and deployment `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - $6.6 billion `[ps=0]` — [[study-erppsp~1-31f088]]
+- Business growth will remain strong despite Arthur Andersen separation `[ps=0]` — [[study-erppsp~1-31f088]]
 - Andersen Consulting performed competently on the IE/2000 engagement given the constraints imposed by IE `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
 - Andersen's IT Strategy Report was an excellent piece of work — thorough, well-researched, and appropriate for IE's situation `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
+- Option 2 (build new client-server system while maintaining legacy) was the best strategic choice among the three options presented `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
 - Andersen's resignation from the IE/2000 project was justified given IE's failure to meet commitments and changing project conditions `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
 - Andersen's work product quality was comparable to industry standards for major SI firms based on Aberdeen's research across 7 major SI firms `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
 - Andersen's staffing levels and expertise were appropriate for the IE/2000 engagement scope `[ps=0]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
@@ -63,3 +56,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - systems integrator for large retail implementations `[ps=0]` — [[study-retail~1-d5de79]]
 - Well-positioned to sell/integrate software; strategic consultant for restructuring decisions `[ps=0]` — [[study-utilit~1-0596b5]]
 - Andersen Consulting was the opposing party in the Intelligent Electronics v. Andersen case, one of Kastner’s early expert witness engagements. `[ps=0]` — [[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015]]
+- Siebel uses a virtual professional services organization through partners (Andersen Consulting, KPMG, Cambridge Technology Partners, Price Waterhouse) rather than building its own services capacity `[ps=-1]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Largest SAP implementation partners; 300 Andersen technicians specialized in Siebel/SAP installation by 1997; take project lead `[ps=-1]` — [[study-1997-teamsap-a3591b]]
+- Andersen Consulting rebranded as Accenture in January 2001; remains world's largest management consulting firm `[ps=-1]` — [[study-1997-teamsap-a3591b]]
+- Global multidisciplinary CRM services with business transformation focus `[ps=-1]` — [[study-1999-crm-professional-services-rpt-96bf13]]
+- Renamed Accenture on January 1 2001; separated from Arthur Andersen parent; now NYSE: ACN `[ps=-1]` — [[study-1999-crm-professional-services-rpt-96bf13]]
+- Aberdeen separately published 'Decision-Makers Guide to Professional Services Support for SAP America Implementations' indicating large consultant-led market `[ps=-1]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
+- Andersen Consulting LLP positioned as leading management and IT consulting firm for utilities `[ps=-1]` — [[study-utilities-transformed-it-696ffb]]

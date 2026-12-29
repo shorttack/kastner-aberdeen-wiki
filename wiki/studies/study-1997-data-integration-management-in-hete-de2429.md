@@ -16,11 +16,11 @@ source_file: "1997 Data Integration Management in Heterogeneous Computing Enviro
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.4
 prescience_obs_count: 28
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-011] scripting_engine_power_drives_automation `[ps=5]`
 - [OBS-017] integral_part_of_it_infrastructure `[ps=5]`
-- [OBS-022] etl_evolved_to_elt_in_cloud_era `[ps=5]`
-- [OBS-023] y2k_largely_averted_significant_migration_occurred `[ps=5]`
-- [OBS-006] virtually_any_dbms_or_file_system `[ps=4]`
-- [OBS-011] scripting_engine_power_drives_automation `[ps=4]`
+- [OBS-018] must_support_distributed_programming_environments `[ps=5]`
+- [OBS-027] evaluate_for_project_and_persistent_enterprise_value `[ps=5]`
+- [OBS-008] bidirectional_legacy_access_scripting_metadata `[ps=4]`
 - [OBS-012] graphical_point_and_click_interface `[ps=4]`
 - [OBS-013] enterprise_scalability_effective_integration `[ps=4]`
-- [OBS-018] must_support_distributed_programming_environments `[ps=4]`
-- [OBS-020] acquired_market_consolidated `[ps=4]`
-- [OBS-021] became_mainstream_cloud_dw_dominant `[ps=4]`
-- [OBS-010] data_warehousing_y2k_erp_implementation_acquisitions `[ps=3]`
-- [OBS-026] large_scale_migration_legacy_access_mergers `[ps=3]`
-- [OBS-027] evaluate_for_project_and_persistent_enterprise_value `[ps=3]`
+- [OBS-019] major_driver_for_eti_extract `[ps=4]`
+- [OBS-026] large_scale_migration_legacy_access_mergers `[ps=4]`
+- [OBS-028] users_should_take_close_look_at_eti_today `[ps=4]`
 - [OBS-001] 25.5 `[ps=0]`
 - [OBS-002] 50_to_100 `[ps=0]`
 - [OBS-003] 13 `[ps=0]`
 - [OBS-004] 12 `[ps=0]`
 - [OBS-005] c_cobol_rpg_abap4_and_proprietary `[ps=0]`
 - [OBS-007] metastore_mdx_browsing_reporting `[ps=0]`
-- [OBS-008] bidirectional_legacy_access_scripting_metadata `[ps=0]`
 - [OBS-009] reseller_joint_development_advanced_CDC `[ps=0]`
 - [OBS-014] data_integration_management_specialist `[ps=0]`
 - [OBS-015] success_first_methodology `[ps=0]`
 - [OBS-016] strategic_alliance_partners_program `[ps=0]`
-- [OBS-019] major_driver_for_eti_extract `[ps=0]`
+- [OBS-024] acquired_ardent_software_1998 `[ps=0]`
+- [OBS-025] acquired_ibm_1998 `[ps=0]`
+- [OBS-006] virtually_any_dbms_or_file_system `[ps=-1]`
+- [OBS-010] data_warehousing_y2k_erp_implementation_acquisitions `[ps=-1]`
+- [OBS-020] acquired_market_consolidated `[ps=-1]`

@@ -16,11 +16,11 @@ source_file: "ba_mobilemessaging_apw_bs_3703.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: 4.2
 prescience_obs_count: 63
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-039] Best-in-Class organizations have come to understand that mobile messaging solutions are an effective tool to deploy when the way in which a customer is contacted can become a competitive advantage and business growth driver. `[ps=5]`
-- [OBS-001] Enterprises are moving beyond e-mail for enterprise mobile messaging – 68% of organizations surveyed have two or more mobile messaging applications in place and 30% have three or more; `[ps=4]`
-- [OBS-004] 80% of Best-in-Class organizations are using enterprise mobile messaging solutions to interact with and develop closer ties with their customers; `[ps=4]`
-- [OBS-005] Best-in-Class organizations are using mobile messaging more in Customer Service and Sales departments than in the IT Department, while laggards still use messaging mostly in the IT department; `[ps=4]`
-- [OBS-006] 55% of organizations see security as the top challenge for deploying mobile messaging solutions, but only 30% are taking action to address that challenge. `[ps=4]`
-- [OBS-010] 74% of organization’s strategies for adopting mobile messaging solutions are driven by the need to react more quickly. `[ps=4]`
-- [OBS-012] Organizations that are deploying mobile messaging solutions find it an invaluable tool to address these issues. (Figure 1). `[ps=4]`
+- [OBS-012] Organizations that are deploying mobile messaging solutions find it an invaluable tool to address these issues. (Figure 1). `[ps=5]`
+- [OBS-014] It’s not surprising to see in Figure 2 that mobile email solutions were the most prevalent in organizations due to the popularity of those solutions. `[ps=4]`
 - [OBS-019] Best-in-Class organizations are unifying these applications into one integrated mobile messaging solution and see that as an effective way to address not only the above issues, but also the increasing cost of managing disparate mobile messaging platforms and applications within their organizations. `[ps=4]`
-- [OBS-020] Best-in-Class organizations are moving toward unifying their mobile messaging applications in order to operate them on single platform, Industry Average and Laggard organizations are far behind in that process. `[ps=4]`
-- [OBS-027] 55% of Best-in-Class organizations are implementing a centralized system for managing mobile devices; `[ps=4]`
-- [OBS-028] 75% of organizations are implementing mobile messaging solutions to enable mobile workers to be more responsive to customer’s needs. `[ps=4]`
-- [OBS-038] Best-in-Class organizations are providing mobile messaging solutions most frequently to their customer/field service organizations in order to maintain and build current client relationships, while industry average organizations are predominantly deploying mobile `[ps=4]`
-- [OBS-045] 80% of Best-in-Class organizations use mobile messaging applications to exchange messages with their customers. `[ps=4]`
-- [OBS-053] There is a significant lack of standardization among these organizations as 51% of overall poll of respondents indicated that their organization uses multiple mobile device platforms across the enterprise as we can see from Figure 8. `[ps=4]`
-- [OBS-002] 67% of Best-in-Class organizations have an infrastructure in place that can support a platform that unifies all mobile messaging applications; `[ps=3]`
-- [OBS-008] • 64% of organizations do not have appropriate usage policies in place for mobile messaging; `[ps=3]`
-- [OBS-018] Sixty-seven percent of Best-in-Class organizations are addressing this issue by implementing an infrastructure that can support unifying all mobile messaging applications. `[ps=3]`
-- [OBS-025] Figure 5 shows the major obstacles preventing the adoption is an unproven business case and a lack of knowledge about the benefits of mobile messaging. `[ps=3]`
-- [OBS-031] However, even though 56% of respondents indicated security as the major challenge, only 33% of organizations are implementing a software solution to ensure the secure transfer of data to/from mobile devices. `[ps=3]`
-- [OBS-035] The end-result is that while 22% of Best-in-Class organizations find the business justification of mobile messaging a challenge, all other survey respondents struggled to understand the business value more than twice as frequently (48%). `[ps=3]`
-- [OBS-041] • 61% of Best-in-Class organizations have a infrastructure in place that can support platform that unifies all mobile messaging applications, only 8% of laggards `[ps=3]`
-- [OBS-042] • 71% of Best-in-Class companies are using customer satisfaction as the key performance metric for mobile messaging solutions. `[ps=3]`
-- [OBS-043] 46% of organizations use number of mobile messages sent/received a key performance metric for mobile messaging solutions `[ps=3]`
-- [OBS-054] In addition to that, 72% of organizations are deploying mobile messaging solutions on multiple types of mobile devices. `[ps=3]`
-- [OBS-060] Best-in-Class and Industry Average organizations are leveraging the power of mobile messaging to interact more closely with customers and partners `[ps=3]`
+- [OBS-039] Best-in-Class organizations have come to understand that mobile messaging solutions are an effective tool to deploy when the way in which a customer is contacted can become a competitive advantage and business growth driver. `[ps=4]`
+- [OBS-047] Therefore, Best-in-Class organizations are more capable to take a full advantage of these solutions that is mirrored in their ROI and customer satisfaction performance. `[ps=4]`
+- [OBS-003] Best-in-Class organizations are four times more likely than the industry average to understand the benefits of unified mobile messaging solutions. `[ps=0]`
+- [OBS-007] 85% of organizations surveyed use at least one enterprise mobile messaging solutions while 68% use two or more solutions and 30% use three or more. `[ps=0]`
+- [OBS-009] 71% of organizations described their awareness of the types of mobile messaging solutions available as medium or low; `[ps=0]`
+- [OBS-013] To that end, Aberdeen’s research shows that 51% of the organizations had implemented at least one mobile messaging solution within the last 12 months. `[ps=0]`
+- [OBS-021] Figure 4 shows significant discrepancies between these three market segments in regards to the level of awareness of benefits from unifying mobile messaging. `[ps=0]`
+- [OBS-024] Aberdeen’s research showed that 15% of organizations surveyed do not currently have any mobile messaging solution in place and that 61% of those organizations do not have any plan to move towards adopting mobile messaging solutions. `[ps=0]`
+- [OBS-029] hile less than 15% of survey respondents stated they did not have any current mobile messaging solutions in place, the remaining 85% gave many reasons W regarding what was driving their use of mobile messaging solutions. `[ps=0]`
+- [OBS-030] ## **Figure 6: Top Reasons Organizations Are Adopting Mobile Messaging Solutions** `[ps=0]`
+- [OBS-032] On the other hand, while 64% of Best-in-Class organizations indicated that security is a major challenge, 87% of those organizations are taking actions to address to this issue. `[ps=0]`
+- [OBS-033] Additionally, 43% of respondents indicated that they find business justification of mobile messaging adoption as a serious challenge, but only 32% of organizations are defining and tracking metrics to determine the value of a specific project. `[ps=0]`
+- [OBS-034] The survey responses show that Best-in-Class organizations are effectively: `[ps=0]`
+- [OBS-037] |**Best-in-Class**|**% Selected**|**Industry Average **|**% Selected**|**Laggards**|**% Selected**| |---|---|---|---|---|---| |1. `[ps=0]`
+- [OBS-040] 74% of Best-in-Class organizations have high level of knowledge about mobile messaging solutions available, compared to 25% of the rest. `[ps=0]`
+- [OBS-044] ||**Laggards**|**Industry Average **|**Best in Class**| |---|---|---|---| |**Knowledge**|Low awareness of avail-<br>able solutions. `[ps=0]`
+- [OBS-046] ||**Best-in-Class**|**Average **|**Laggards**| |---|---|---|---| |Colleagues|91%|90%|92%| |Customers|80%|63%|56%| |Suppliers|56%|34%|48%| |Partners|63%|43%|44%| `[ps=0]`
+- [OBS-048] |||**Best-in-Class**|**Average **|**Laggards**|| |---|---|---|---|---|---| ||High|74%|21%|4%|| ||Medium|22%|58%|24%|| ||Low|4%|21%|72%|| `[ps=0]`
+- [OBS-049] Table 6 shows that Best-in-Class organizations have much better knowledge about enterprise mobile messaging solutions that are available than does the rest of the survey poll. `[ps=0]`
+- [OBS-050] Additionally, 48% of these organizations have a high level of knowledge of how to measure ROI from mobile messaging project compared to 8% of Industry Average and 4% of laggard organizations. `[ps=0]`
+- [OBS-051] Forty-seven percent of respondents that do not deploy these solutions indicated “lack of knowledge regarding solutions” and “benefits” as one of the major obstacles (Figure 5). `[ps=0]`
+- [OBS-052] Sixty-one percent of Best-in-Class organizations have the infrastructure in place that can support unifying all mobile messaging applications and integrate them with one back-end solution. `[ps=0]`

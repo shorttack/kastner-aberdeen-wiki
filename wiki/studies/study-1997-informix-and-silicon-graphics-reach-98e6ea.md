@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.36
+prescience_max: 4.0
+prescience_mean: 3.2
 prescience_obs_count: 25
 ---
 
@@ -53,20 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] SGI gained some commercial traction 1997-2001 but subsequently declined; filed Chapter 11 bankruptcy 2006 and 2009; assets sold to Rackable for $42.5M `[ps=5]`
-- [OBS-013] Informix benchmark leadership proven by TPC-C result but accounting fraud scandal (1997) undermined company `[ps=5]`
-- [OBS-014] 64-bit hardware with VLM yields superior and usable OLTP results vs 32-bit architectures `[ps=5]`
-- [OBS-022] Limited follow-through; Informix accounting scandal and SGI commercial difficulties curtailed benchmark activity `[ps=5]`
-- [OBS-015] Confirmed: 64-bit became universal standard by 2003-2005; VLM critical for in-memory databases (SAP HANA, Exadata) `[ps=4]`
-- [OBS-016] SMP technology has plenty of room for improvement; 28-way shows effective non-clustered scaling `[ps=4]`
-- [OBS-018] Confirmed: modern OLTP systems routinely handle 100K+ concurrent users; prediction was conservative `[ps=4]`
-- [OBS-017] Systems handling >10000 simultaneous users can meet data-access needs of most enterprises `[ps=3]`
-- [OBS-020] 64-bit field previously dominated by DEC with Sun as newer entrant `[ps=3]`
-- [OBS-012] New result establishes Informix leadership claim for 1997 high-end performance `[ps=2]`
-- [OBS-021] More performance-increasing benchmarks expected from Informix and SGI `[ps=2]`
-- [OBS-023] SGI entering high-end commercial OLTP via partnership with RDBMS vendors `[ps=2]`
-- [OBS-025] Continues to deliver outstanding benchmark results; 28-way SMP efficiency demonstrated `[ps=2]`
-- [OBS-010] SGI is now a serious player in high-end commercial OLTP markets `[ps=1]`
+- [OBS-021] More performance-increasing benchmarks expected from Informix and SGI `[ps=4]`
+- [OBS-010] SGI is now a serious player in high-end commercial OLTP markets `[ps=3]`
+- [OBS-014] 64-bit hardware with VLM yields superior and usable OLTP results vs 32-bit architectures `[ps=3]`
+- [OBS-016] SMP technology has plenty of room for improvement; 28-way shows effective non-clustered scaling `[ps=3]`
+- [OBS-025] Continues to deliver outstanding benchmark results; 28-way SMP efficiency demonstrated `[ps=3]`
 - [OBS-001] 25309.20 `[ps=0]`
 - [OBS-002] $139.04 per tpmC `[ps=0]`
 - [OBS-003] $3519012 `[ps=0]`
@@ -76,5 +67,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-007] 13 gigabytes main memory `[ps=0]`
 - [OBS-008] 2.4237 terabytes (576 4.2-GB SCSI disk adapters) `[ps=0]`
 - [OBS-009] 21500 Silicon Graphics workstations `[ps=0]`
+- [OBS-017] Systems handling >10000 simultaneous users can meet data-access needs of most enterprises `[ps=0]`
 - [OBS-019] Tuxedo 6.1 CFS validated as performance enhancer for large SMP benchmark `[ps=0]`
 - [OBS-024] Second overall among all TPC-C results; highest non-clustered SMP result `[ps=0]`
+- [OBS-011] SGI gained some commercial traction 1997-2001 but subsequently declined; filed Chapter 11 bankruptcy 2006 and 2009; assets sold to Rackable for $42.5M `[ps=-1]`
+- [OBS-012] New result establishes Informix leadership claim for 1997 high-end performance `[ps=-1]`
+- [OBS-013] Informix benchmark leadership proven by TPC-C result but accounting fraud scandal (1997) undermined company `[ps=-1]`
+- [OBS-015] Confirmed: 64-bit became universal standard by 2003-2005; VLM critical for in-memory databases (SAP HANA, Exadata) `[ps=-1]`
+- [OBS-018] Confirmed: modern OLTP systems routinely handle 100K+ concurrent users; prediction was conservative `[ps=-1]`
+- [OBS-020] 64-bit field previously dominated by DEC with Sun as newer entrant `[ps=-1]`
+- [OBS-022] Limited follow-through; Informix accounting scandal and SGI commercial difficulties curtailed benchmark activity `[ps=-1]`
+- [OBS-023] SGI entering high-end commercial OLTP via partnership with RDBMS vendors `[ps=-1]`

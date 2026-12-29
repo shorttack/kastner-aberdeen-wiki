@@ -16,11 +16,11 @@ source_file: "Microsoft-quote-tablet-2001-12-IW-8.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.62
 prescience_obs_count: 11
 ---
 
@@ -51,14 +51,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] potential is high `[ps=4]`
-- [OBS-004] incredibly invested in success `[ps=3]`
-- [OBS-001] huge positioning mistake if narrow appliance `[ps=2]`
-- [OBS-003] $2,000-$2,500 per unit `[ps=1]`
+- [OBS-004] incredibly invested in success `[ps=5]`
+- [OBS-011] potential is high `[ps=5]`
+- [OBS-007] definitely interested `[ps=4.5]`
+- [OBS-008] wait 6 months after release `[ps=4]`
+- [OBS-001] huge positioning mistake if narrow appliance `[ps=0]`
 - [OBS-002] second half 2002 `[ps=0]`
 - [OBS-005] every 8-9 years for most of careers `[ps=0]`
 - [OBS-006] Crusoe family `[ps=0]`
-- [OBS-007] definitely interested `[ps=0]`
-- [OBS-008] wait 6 months after release `[ps=0]`
 - [OBS-009] Newton/EO/Lectrice/Pen-Windows `[ps=0]`
 - [OBS-010] Acer/Compaq/Fujitsu/NEC + Adobe/Autodesk/Corel/Groove `[ps=0]`
+- [OBS-003] $2,000-$2,500 per unit `[ps=-1]`

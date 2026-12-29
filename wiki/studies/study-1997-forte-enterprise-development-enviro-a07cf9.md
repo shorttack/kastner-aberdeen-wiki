@@ -16,11 +16,11 @@ source_file: "1997 Forte Enterprise Development Environment pr.pdf"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: null
+prescience_max: 4.0
+prescience_mean: 3.25
 prescience_obs_count: 20
 ---
 
@@ -53,19 +53,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-013] rebranded then discontinued `[ps=5]`
+- [OBS-005] best-in-class `[ps=4]`
+- [OBS-007] advanced `[ps=4]`
 - [OBS-009] viable/growing `[ps=3]`
-- [OBS-016] Uniface and Dynasty Technologies cited as closest second-gen HADE peers `[ps=3]`
-- [OBS-017] direct sales primary; Digital as reseller `[ps=2]`
+- [OBS-010] strong `[ps=2]`
 - [OBS-001] leader `[ps=0]`
 - [OBS-002] $43.5M `[ps=0]`
 - [OBS-003] 130% `[ps=0]`
 - [OBS-004] $4.3M `[ps=0]`
-- [OBS-005] best-in-class `[ps=0]`
 - [OBS-006] supported `[ps=0]`
-- [OBS-007] advanced `[ps=0]`
 - [OBS-008] design-time integration `[ps=0]`
-- [OBS-010] strong `[ps=0]`
 - [OBS-011] predicted delivery 1998 `[ps=0]`
 - [OBS-012] acquired by Sun for $540M `[ps=0]`
 - [OBS-014] partitioning+workflow+lifecycle `[ps=0]`
@@ -73,3 +70,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-018] EAI and Java/web integration expertise `[ps=0]`
 - [OBS-019] joint-development partnership `[ps=0]`
 - [OBS-020] well-integrated `[ps=0]`
+- [OBS-013] rebranded then discontinued `[ps=-1]`
+- [OBS-016] Uniface and Dynasty Technologies cited as closest second-gen HADE peers `[ps=-1]`
+- [OBS-017] direct sales primary; Digital as reseller `[ps=-1]`

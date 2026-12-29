@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'CRM is a core enterprise software category. Salesforce, Microsoft Dynamics, HubSpot dominate. Market growing with AI integration.', 'source': 'pre-verified'}"
 occurrence_count: 47
 prescience_max: 5.0
-prescience_mean: 3.77
+prescience_mean: 4.12
 prescience_obs_count: 373
 ---
 
@@ -39,23 +39,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Oracle acquired Siebel Systems January 2006 for $5.85 billion; Siebel achieved peak CRM market share of 45% circa 2002 `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Of the 40% of **Lagging and average** companies reporting that they did not use tech- **companies are not ill-** nology or business processes to plan or create **equipped with technology** marketing initiatives, the use of spreadmarts and **products, rather they lack the** printed reports netted them ROMI and gross an- **integration and sophistication** nual sales increases that significantly trai `[ps=5]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- Do organizations that adopt best-in-class, customer-centric marketing practices derive greater profitability, market share, ROMI, or increased revenues as a result? `[ps=5]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- Best-in-Class organizations have come to understand that mobile messaging solutions are an effective tool to deploy when the way in which a customer is contacted can become a competitive advantage and business growth driver. `[ps=5]` — [[study-ba-mobilemessaging-apw-bs-3703-2a96a0]]
+- Aberdeen expects Siebel to capitalize on ability to help forward-looking organizations increase revenues while driving down costs in growing CIS market `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Technologies that will yield best-in-class results _must_ enable integration of data and enhance sophistication of marketing processes in order to add value. `[ps=5]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
+- Best-in-class marketing is revealed in key business performance and marketing metrics `[ps=5]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
+- urther examination of best in class firms shows that marketing processes that lead in performance possess KEY capabilities that optimize business performance. `[ps=5]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
+- However, if an organization is unable to track or measure the effectiveness of each interaction per customer, it will have a significant impact on its ability to understand which message, offer, touch-point, or number of interactions influences their customers’ purchasing decisions and, ultimately, customer acquisition and profitability rates (Figure 5). `[ps=5]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
+- For best-in-class organizations, the rewards include a higher return on marketing investment. (See Figure 7, next page.) `[ps=5]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
+- Organizations that are deploying mobile messaging solutions find it an invaluable tool to address these issues. (Figure 1). `[ps=5]` — [[study-ba-mobilemessaging-apw-bs-3703-2a96a0]]
+- In today’s environment, even Best in Class organizations have room for improvement. `[ps=5]` — [[study-bm-compliance-clues-3590-ac2adb]]
+- With such a significant gap over their peers, Best in Class organizations should be able to leverage their source-to-settle compliance as a competitive weapon. `[ps=5]` — [[study-bm-compliance-clues-3590-ac2adb]]
+- Looking at the best-in-class companies however, one can find that there are many choices when it comes to finding ways to turn the contact center into a profit center beyond simple cost-economy. `[ps=5]` — [[study-callcenteroptimization-researchreport-rk-3503-0ea8b5]]
+- Thus, firms in these industries should constantly strive to improve their organizations. (Figure 7). `[ps=5]` — [[study-callcenteroptimization-researchreport-rk-3503-0ea8b5]]
 - √ Best-in-class companies utilize both **operational BI and predictive analytics** to better understand and respond to high value customers. `[ps=5]` — [[study-ci-factoids-188ee5]]
 - Best-in-class retailers are increasingly turning to technology to solve this conundrum by extending customer touch points out into the body of the store, and across the internet. `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
-- Best-in-class retailers are increasingly turning to technology to solve this conundrum by extending customer touch points out into the body of the store, `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
-- **Cross-Channel Inventory, Order and Sales Status –** Information on inventory, order and sales status delivered in real-time is critical for all retailers, regardless of industry sub-segment: Figure 4 shows retailer-identified critical capabilities in today’s multi-channel world. `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
-- Truly best in class retailers are getting delivery status back to the home office in real-time, where the customer can either look up the status of their order on line, or call customer service for an updated delivery window. `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
-- Consumer empowerment driving increased IT spending on retail automation CRM and analytics by savvy retailers both online and in stores `[ps=5]` — [[study-technology-themes-2003-04]]
-- Aberdeen expects Siebel to capitalize on ability to help forward-looking organizations increase revenues while driving down costs in growing CIS market `[ps=4]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- In essence, retailers are caught in a tug of war between becoming high touch vs. high efficiency (see Figure 1). `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
+- The net result is that Best-in-class retailers have a sharper understanding of customer/product behaviors. `[ps=5]` — [[study-rr-businessintelligencecustmgmt-gb-3697-5bf0f4]]
+- Comparing their own priorities to those of Best in Class retailers can provide valuable insight into performance improvement opportunities. `[ps=5]` — [[study-rr-businessintelligencecustmgmt-gb-3697-5bf0f4]]
+- But for Best in Class retailers, the focus of BI should not be limited to these specific niches of the enterprise. `[ps=5]` — [[study-rr-businessintelligencecustmgmt-gb-3697-5bf0f4]]
 - |**Applying Customer**|| |---|---| |**Intelligence**|| |**_Success Strategies for_**|In Q4 2005, Aberdeen surveyed hundreds of enterprises to benchmark| |**_Leveraging Customer_**|how Customer Intelligence is extracted, managed, analyzed and applied| |**_Intelligence Q1 2006_**|toward profitable growth and found dramatic room for improvement.| ||Aberdeen research revealed that 74% of the best-in-c `[ps=4]` — [[study-2006-researchpreviewci-f551f1]]
-- This research revealed that best-in-class marketers _consistently_ demonstrate higher performance across KEY business and marketing metrics, they also measure specific metrics that directly link marketing efforts and overall business goals. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- Technologies that will yield best-in-class results _must_ enable integration of data and enhance sophistication of marketing processes in order to add value. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- This Aberdeen research, which reflects a strong cross section of various industries from small enterprises (SME) with less than $50M in revenues as well as the mid-market (MME) with revenues below $2B, clearly demonstrated that customer-centric companies adopt a closed-loop, lifecycle marketing process that successfully brings together the right metrics, differentiating capabilities, and integrate `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- Those companies that track customer behavior, use customer profitability modeling, maintain centralized knowledge and data management systems, and possess real-time decision support, including business intelligence tools integrated with marketing and customer data, ranked as best-in-class with higher frequency than all other participants. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- By utilizing customer lifetime value as a variable in their planning and assessment phase, best-in-class organizations are better able to break down organizational silos to optimize their marketing investments and produce results superior to those of their counterparts. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- Best-in-class organizations often utilize “customer lifetime value” metrics in modeling and predicting which mix of customers, portfolio products, sales, marketing, or media channels will support them in attaining their revenue targets and goals, and do so at rates which are significantly higher than their peers. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- Figure 4 demonstrates that companies that implement prediction capabilities realize higher ROMI. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- However, if an organization is unable to track or measure the effectiveness of each interaction per customer, it will have a significant impact on its ability to understand which message, offer, touch-point, or number of interactions influences their customers’ purchasing decisions and, ultimately, customer acquisition and profitability rates (Figure 5). `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
+- Best-in-class companies enjoy a performance advantage over their peers in understanding not only who their customers are, but what type of relationship their customers want with them (Figure i). `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
+- Best in class companies demonstrate proficiency in multiple marketing capabilities, which directly impact their greater-than-average performance. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]

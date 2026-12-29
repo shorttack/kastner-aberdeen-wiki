@@ -27,5 +27,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Traditional storage architectures will soon become inadequate for Global 2000 enterprises `[ps=4]` — [[study-1997-network-storage--obtaining-the-payo-3bdc3d]]
-- Most Global 2000 enterprises using decades-old storage architectures as of 1997 `[ps=4]` — [[study-1997-network-storage--obtaining-the-payo-3bdc3d]]
-- Traditional DAS architectures were largely displaced by NAS/SAN in Global 2000 enterprises by 2005 `[ps=3]` — [[study-1997-network-storage--obtaining-the-payo-3bdc3d]]
+- Traditional DAS architectures were largely displaced by NAS/SAN in Global 2000 enterprises by 2005 `[ps=-1]` — [[study-1997-network-storage--obtaining-the-payo-3bdc3d]]
+- Most Global 2000 enterprises using decades-old storage architectures as of 1997 `[ps=-1]` — [[study-1997-network-storage--obtaining-the-payo-3bdc3d]]

@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging-mature"
 lifecycle_current: "mature"
 occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -30,9 +30,9 @@ prescience_obs_count: 6
 
 ## Top observations
 
-- Java and component-based frameworks became dominant for enterprise application development by 2000s `[ps=5]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
-- Ready for enterprise deployment via Internet context `[ps=4]` — [[study-1997-infinite-resource-planning-wp-893815]]
-- Objects further segment client and server sides into intelligent components that cooperatively interact on business process basis `[ps=4]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
-- IS buyers must keep business revolution and technology revolution in sync simultaneously `[ps=4]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
-- OOT has had slow take-off but applied to enterprise apps shows significant benefits; basis for componentization of monolithic applications. `[ps=4]` — [[study-oracle-wp-prod-6-a42b4b]]
-- Object technology will deliver impressive gains in conducting business particularly for Demand Chain Management `[ps=3]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
+- IS buyers must keep business revolution and technology revolution in sync simultaneously `[ps=5]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
+- OOT has had slow take-off but applied to enterprise apps shows significant benefits; basis for componentization of monolithic applications. `[ps=0]` — [[study-oracle-wp-prod-6-a42b4b]]
+- Ready for enterprise deployment via Internet context `[ps=-1]` — [[study-1997-infinite-resource-planning-wp-893815]]
+- Object technology will deliver impressive gains in conducting business particularly for Demand Chain Management `[ps=-1]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
+- Java and component-based frameworks became dominant for enterprise application development by 2000s `[ps=-1]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
+- Objects further segment client and server sides into intelligent components that cooperatively interact on business process basis `[ps=-1]` — [[study-1997-object-technology-meets-demand-mana-551c84]]

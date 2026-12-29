@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1988-present"
 occurrence_count: 2
-prescience_max: 3.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Aberdeen recommends AMD examine SPECcpu 2000 before advancing TPI `[ps=3]` — [[study-amd-profile01-64e43b]]
+- Aberdeen recommends AMD examine SPECcpu 2000 before advancing TPI `[ps=5]` — [[study-amd-profile01-64e43b]]

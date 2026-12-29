@@ -13,8 +13,8 @@ successor: "[none]"
 years_active: "1981-1987 (at Stratus)"
 occurrence_count: 594
 prescience_max: 5.0
-prescience_mean: 3.6
-prescience_obs_count: 828
+prescience_mean: 3.91
+prescience_obs_count: 872
 ---
 
 # Peter S. Kastner
@@ -45,23 +45,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Extends face-to-face communication across organizational and geographic boundaries while eliminating the requirement for face-to-face interaction. `[ps=5]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
-- A simple ROI spreadsheet is the wrong tool for collaboration because benefits are broad, diffuse, and often appear negative in narrow models. `[ps=5]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
 - Economics of standardized x86 architecture plus open OS would overcome proprietary minicomputers `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Itanium will not displace x86 in server market; tracked across 17 archive observations of slippage `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
+- costs front-end loaded `[ps=5]` — [[study-aberdeen-managing-is-amidst-it-chaos-lan-05ea75]]
 - Commercial Client-Server Applications: Entering the Mainstream `[ps=5]` — [[study-aberdeen-open-online-transaction-process-ea272f]]
-- 'AMD with ATI can create a one-chip computer that contains the functions that in the past have been in the chipset and the processor. That would allow a much less expensive PC to be made, because you'd have fewer chips to put on the motherboard.' — Peter Kastner, Aberdeen Group `[ps=5]` — [[study-amd-fusion-outlook-newsfactor-garrett-5859d3]]
 - Drivers: declining memory prices, more OS features (security, virtualization), and web-services-driven application growth requiring larger memory footprints `[ps=5]` — [[study-amd-industry-analyst-visionaries-64bit-2-7a191f]]
+- Parents should consider buying a low-end computer with few gadgets and add capabilities later `[ps=5]` — [[study-charlotte-observer-shain-back-to-school--4ec261]]
 - Computer desk $50-$1,000+; wireless network in multi-PC homes shares printer and Web connection (money-saver) `[ps=5]` — [[study-charlotte-observer-shain-back-to-school--4ec261]]
-- The netbook/UMPC market boomed 2007-2011 with Intel Classmate PC, OLPC XO, ASUS Eee PC, and numerous netbooks. By 2012-2013 the market declined as tablets (iPad) and Chromebooks displaced netbooks. Chromebooks achieved dominance in K-12 education by mid-2010s as predicted. `[ps=5]` — [[study-classmate-pc-evaluation-notes-8-103667]]
+- Overall: CMPC is a fine, workable device, especially in small hands of young people. Size, packaging attractive. A complete laptop in a small package — an ultra-mobile PC. `[ps=5]` — [[study-classmate-pc-evaluation-notes-8-103667]]
+- Hardware worked as expected but e-Learning Class v6.0 software is buggy, though shows great promise. Functionally v6.0 enables teacher sharing/collaboration in direct, blackboard, and multimedia ways with individuals and classes. `[ps=5]` — [[study-classmate-pc-evaluation-notes-8-103667]]
+- IBM has solid low-end AS/400 foundation; RISC chip planned for next year to accelerate `[ps=5]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- Mainframes will be around for a long, long time because of installed software `[ps=5]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- HP-Intel alliance to build post-2000 chips says a lot to HP and Intel customers about direction `[ps=5]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- HP-Intel partnership will set the dominant chip architecture after 2000 `[ps=5]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
 - Xeon-based systems likely will bring in more revenue for at least the next five years `[ps=5]` — [[study-cnet-shankland-ibm-itanium-x450-2003-c91608]]
-- LCD sales at $800 million a month, with roughly 2 million displays selling for an average price of $400 each `[ps=5]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
-- Because there's often a latency when it comes to displaying full-motion video on an LCD, games freaks and DVD aficionados are going to quibble with the picture and probably will stick with CRTs for the time being `[ps=5]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
-- Consumers' time and dollars have become invested in technologies like high-speed broadband Internet `[ps=5]` — [[study-ect-news-whatever-happened-interactive-t-7446fd]]
-- Right now, people are not going to alter their TVs to fit them for interactive TV functions `[ps=5]` — [[study-ect-news-whatever-happened-interactive-t-7446fd]]
-- Our assumption is that the disease can and will be halted by aggressive public health actions going forward `[ps=5]` — [[study-electronic-news-videoconferencing-sars-c-044642]]
-- The edge is gaining lots of intelligence — exemplified by growth in retail store and shop floor computing power `[ps=5]` — [[study-enterprise-integration-perspective-2-cb6165]]
-- IT investments must be synergistic — over time worth more than sum of individual projects; integration of IT with business processes is area ripe for improving efficiency `[ps=5]` — [[study-enterprise-integration-perspective-2-cb6165]]
-- Operational tools to remotely monitor, virtually reconfigure, and deploy servers are needed to keep labor costs under control `[ps=5]` — [[study-enterprise-integration-perspective-2-cb6165]]
-- Mixed — did NOT broadly displace TCP/IP in enterprise server-to-server. Substantively validated in HPC (top-500 supercomputers majority-InfiniBand by 2010s) and AI-training clusters (NVIDIA acquired Mellanox 2019 for $6.9B; InfiniBand HDR/NDR the dominant fabric for GPU training 2022-2026). Enterprise storage adopted RoCE/iWARP-over-Ethernet as alternative. `[ps=5]` — [[study-infiniband-and-beyond-computerworld-supp-200261]]
-- As the costs come down, this technology will be fundamental to communications in the 21st century `[ps=5]` — [[study-informationweek-videoconferencing-boost--b62ff4]]
+- 'Sun can use AMD's Opteron to compete directly against IBM in the head-to-head Opteron battle for price-conscious buyers of high-performance computers' — Peter Kastner, The Aberdeen Group `[ps=5]` — [[study-comdex-2003-sun-aggressive-seattletimes--9ca4dd]]
+- Kastner: the Opteron move diversifies product offerings and could help retain customers. 'Without those customers, Sun doesn't stand much of a chance.' `[ps=5]` — [[study-comdex-2003-sun-aggressive-seattletimes--9ca4dd]]
+- If you really want to know how the Itanium 2-based boxes will perform, wait until they are announced by the OEMs `[ps=5]` — [[study-computerworld-itanium-2-vs-sun-kastner-2-1e4505]]
+- Clearly Intel wants to compare the Itanium with the best-in-breed of the RISC processors where Sun has the broadest market share `[ps=5]` — [[study-computerworld-itanium-2-vs-sun-kastner-2-1e4505]]
+- Kastner: 'this is a clear buy versus make decision. You don't want to be making these complex collaborations. They break easily, they cost a fortune to build, and they're really hard to maintain.' `[ps=5]` — [[study-crossroads-ad-buy-vs-make-integration-fc4acd]]
+- prefer distance at 1 Mbps over 11 Mbps at 30 feet `[ps=5]` — [[study-dct-traveling-with-centrino-2003-05]]

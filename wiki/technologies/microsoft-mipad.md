@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- MiPad remained a Microsoft Research prototype; never shipped commercially. Speech technology ambitions were partly realized later via Cortana, Azure Speech. `[ps=5]` — [[study-microsoft-s-future-paths-6-f86f30]]
-- Implications of Microsoft's MiPad and 'Dr. Who' speech research initiatives; current technology limitations discussed. `[ps=0]` — [[study-microsoft-s-future-paths-6-f86f30]]
+- Implications of Microsoft's MiPad and 'Dr. Who' speech research initiatives; current technology limitations discussed. `[ps=5]` — [[study-microsoft-s-future-paths-6-f86f30]]
+- MiPad remained a Microsoft Research prototype; never shipped commercially. Speech technology ambitions were partly realized later via Cortana, Azure Speech. `[ps=-1]` — [[study-microsoft-s-future-paths-6-f86f30]]

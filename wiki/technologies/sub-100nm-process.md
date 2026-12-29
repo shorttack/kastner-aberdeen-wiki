@@ -12,7 +12,7 @@ era: "2002-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Only Intel, Samsung, TSMC `[ps=4]` — [[study-topic-semiconductor-practice-definition-2002]]
+- Only Intel, Samsung, TSMC `[ps=-1]` — [[study-topic-semiconductor-practice-definition-2002]]

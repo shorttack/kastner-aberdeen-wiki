@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "WorldCom / MCI / Verizon Business"
 years_active: "1987-1996"
 occurrence_count: 3
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- MFS acquired UUNET for $2B just before WorldCom deal; UUNET became core of WorldCom/MCI internet infrastructure `[ps=5]` — [[study-aberdeen-1996-vpns-business-mfs-success-strategy]]
-- 50% (per UUNet VP Alan Taffel) `[ps=0]` — [[study-teleco~1-c01702]]
+- 50% (per UUNet VP Alan Taffel) `[ps=4]` — [[study-teleco~1-c01702]]
+- MFS acquired UUNET for $2B just before WorldCom deal; UUNET became core of WorldCom/MCI internet infrastructure `[ps=-1]` — [[study-aberdeen-1996-vpns-business-mfs-success-strategy]]

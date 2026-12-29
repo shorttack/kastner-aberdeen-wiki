@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Users upgrading hub and router LANs to high-speed frame and cell switched networks; SecureFast SmartSwitches provide VLAN capability from desktop through WAN `[ps=3]` — [[study-1997-cabletron-and-ipsilon--linking-secu-adba48]]
-- Aberdeen strongly endorses the alliance; predicts customers upgrading hub/router LANs will find the combined solution extremely attractive; predicts sustained competitive advantage vs. Cisco `[ps=1]` — [[study-1997-cabletron-and-ipsilon--linking-secu-adba48]]
+- Aberdeen strongly endorses the alliance; predicts customers upgrading hub/router LANs will find the combined solution extremely attractive; predicts sustained competitive advantage vs. Cisco `[ps=3]` — [[study-1997-cabletron-and-ipsilon--linking-secu-adba48]]
+- Users upgrading hub and router LANs to high-speed frame and cell switched networks; SecureFast SmartSwitches provide VLAN capability from desktop through WAN `[ps=-1]` — [[study-1997-cabletron-and-ipsilon--linking-secu-adba48]]

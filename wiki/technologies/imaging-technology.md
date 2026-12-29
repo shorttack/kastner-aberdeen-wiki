@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "early-adoption"
 lifecycle_current: "mainstream"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Imaging adoption has been slow because of cost, but cheaper digital cameras and printers are improving the economics `[ps=4]` — [[study-199x-us-insurance-industry-overview-saga-6ce857]]
+- Imaging adoption has been slow because of cost, but cheaper digital cameras and printers are improving the economics `[ps=3]` — [[study-199x-us-insurance-industry-overview-saga-6ce857]]

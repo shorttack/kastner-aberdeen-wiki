@@ -16,11 +16,11 @@ source_file: "1997 Oracle Designer_2000 pr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.14
+prescience_max: 3.5
+prescience_mean: 2.5
 prescience_obs_count: 18
 ---
 
@@ -53,21 +53,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-015] Oracle Designer/2000 and Developer/2000 failed to become dominant Internet development tools; Java/J2EE, open source frameworks (Struts, Spring), and later .NET and JavaScript frameworks displaced Oracle's proprietary toolchain by mid-2000s; Oracle Designer reached end of life 2018 `[ps=5]`
-- [OBS-002] Market shifted from upper-CASE methodology tools to second-generation CADEs over prior 2 years `[ps=4]`
-- [OBS-007] Design-tool scalability, flexibility, methodology support, data/code/GUI-driven design `[ps=4]`
-- [OBS-013] Forte is a competing high-end CADE with application partitioning support `[ps=4]`
-- [OBS-003] Positioned as Oracle's key product for design and modeling of complex enterprise-scale distributed production systems `[ps=3]`
-- [OBS-004] Oracle Network Computing Architecture uses cartridges for client/app server/database tiers to enable Internet deployment `[ps=3]`
-- [OBS-005] Designer/2000 includes WebServer generator for rapid deployment of transactional Internet/Intranet applications without rewriting code `[ps=3]`
-- [OBS-008] VPE/GUI support, business modeling, application partitioning, integrated repository, BPR capabilities `[ps=3]`
-- [OBS-009] Integration with data dictionaries, forward generation, reverse engineering, application-management information flow `[ps=3]`
-- [OBS-010] Visual Basic lacks team-development, high-level design, and application-modeling features that Designer/2000 provides `[ps=3]`
-- [OBS-012] PowerBuilder with S-Designor is a competing high-end development tool with application partitioning support `[ps=3]`
+- [OBS-010] Visual Basic lacks team-development, high-level design, and application-modeling features that Designer/2000 provides `[ps=3.5]`
 - [OBS-018] Aberdeen recommends IS place Designer/2000 on short lists for both traditional CASE and Internet application development `[ps=3]`
-- [OBS-011] Informix and Sybase offer no integrated design tool—Oracle differentiates via Designer/2000 + Developer/2000 integration `[ps=2]`
 - [OBS-014] Designer/2000 + Developer/2000 + Web Cartridge will be the winning long-term Internet development toolset `[ps=1]`
 - [OBS-001] Designer/2000 bundled with 60% of Oracle Developer/2000 sales `[ps=0]`
 - [OBS-006] Designer/2000 comprises: Process Modeller, Systems Modeller, Systems Designer, Systems Generators, Model Management `[ps=0]`
 - [OBS-016] Designer/2000 supports Chinese, Korean, Thai, Japanese from single code base `[ps=0]`
 - [OBS-017] Java thin clients can connect to Oracle NCA application server cartridge without developers learning Java directly `[ps=0]`
+- [OBS-002] Market shifted from upper-CASE methodology tools to second-generation CADEs over prior 2 years `[ps=-1]`
+- [OBS-003] Positioned as Oracle's key product for design and modeling of complex enterprise-scale distributed production systems `[ps=-1]`
+- [OBS-004] Oracle Network Computing Architecture uses cartridges for client/app server/database tiers to enable Internet deployment `[ps=-1]`
+- [OBS-005] Designer/2000 includes WebServer generator for rapid deployment of transactional Internet/Intranet applications without rewriting code `[ps=-1]`
+- [OBS-007] Design-tool scalability, flexibility, methodology support, data/code/GUI-driven design `[ps=-1]`
+- [OBS-008] VPE/GUI support, business modeling, application partitioning, integrated repository, BPR capabilities `[ps=-1]`
+- [OBS-009] Integration with data dictionaries, forward generation, reverse engineering, application-management information flow `[ps=-1]`
+- [OBS-011] Informix and Sybase offer no integrated design tool—Oracle differentiates via Designer/2000 + Developer/2000 integration `[ps=-1]`
+- [OBS-012] PowerBuilder with S-Designor is a competing high-end development tool with application partitioning support `[ps=-1]`
+- [OBS-013] Forte is a competing high-end CADE with application partitioning support `[ps=-1]`
+- [OBS-015] Oracle Designer/2000 and Developer/2000 failed to become dominant Internet development tools; Java/J2EE, open source frameworks (Struts, Spring), and later .NET and JavaScript frameworks displaced Oracle's proprietary toolchain by mid-2000s; Oracle Designer reached end of life 2018 `[ps=-1]`

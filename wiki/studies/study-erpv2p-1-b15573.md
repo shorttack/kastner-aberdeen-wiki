@@ -16,11 +16,11 @@ source_file: "ERPV2P~1.DOC"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.67
+prescience_mean: 4.39
 prescience_obs_count: 32
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-013] Mid-range market attracted to Windows NT on Intel price point `[ps=5]`
 - [OBS-016] EAI to become critical and strategic `[ps=5]`
+- [OBS-018] Three-way split: integrated architecture vs. best-of-breed vs. hybrid `[ps=5]`
+- [OBS-022] Oracle finally ready to reap benefits of Application Division investment `[ps=5]`
+- [OBS-023] Will sell integratability of HR solution plus Finance and Distribution `[ps=5]`
 - [OBS-028] Verticalization by industry increasingly strategic for ERP procurement `[ps=5]`
-- [OBS-031] Innovators should create point products addressing pain points that integrate with major platforms `[ps=5]`
-- [OBS-011] Often 12 months of analysis before purchase `[ps=4]`
-- [OBS-014] Convergence of object orientation, network-centric computing, and Internet `[ps=4]`
-- [OBS-015] Distinct EAI market in early stages of formation `[ps=4]`
-- [OBS-018] Three-way split: integrated architecture vs. best-of-breed vs. hybrid `[ps=4]`
-- [OBS-019] Previously integrated ERP vendors decoupling for easier implementation `[ps=4]`
-- [OBS-020] Within next 3 years major business contested in multi-company value chain competition `[ps=4]`
-- [OBS-022] Oracle finally ready to reap benefits of Application Division investment `[ps=4]`
-- [OBS-023] Will sell integratability of HR solution plus Finance and Distribution `[ps=4]`
-- [OBS-029] 92% of customer base remain on support 5 years after purchase `[ps=4]`
-- [OBS-032] MRP systems failed to deliver expected efficiencies; not architected for demand forecasting `[ps=4]`
-- [OBS-017] Baan DEM and SAP Business Engineer most mature process modeling entries `[ps=3]`
-- [OBS-024] Strong US growth driven by manufacturing support and reasonable implementation times `[ps=3]`
-- [OBS-025] Growing Windows NT offering alongside AS/400 standard expected to grow market share `[ps=3]`
-- [OBS-030] 100% JAVA and CORBA compliant; ability to manage entire extended supply chain `[ps=3]`
-- [OBS-012] Strong growth rate to continue for next half-decade `[ps=2]`
-- [OBS-027] First fully object-based Process ERP solution; competitors underestimate at their risk `[ps=2]`
-- [OBS-021] SAP success in growth markets depends on Microsoft partnership strength `[ps=1]`
+- [OBS-013] Mid-range market attracted to Windows NT on Intel price point `[ps=4]`
+- [OBS-031] Innovators should create point products addressing pain points that integrate with major platforms `[ps=4]`
+- [OBS-020] Within next 3 years major business contested in multi-company value chain competition `[ps=3.5]`
+- [OBS-012] Strong growth rate to continue for next half-decade `[ps=3]`
 - [OBS-001] $17.7 billion `[ps=0]`
 - [OBS-002] $13.8 billion `[ps=0]`
 - [OBS-003] 33% of total ERP market `[ps=0]`
 - [OBS-004] 10% `[ps=0]`
+- [OBS-005] 7% `[ps=0]`
+- [OBS-006] 6% `[ps=0]`
+- [OBS-007] 5% `[ps=0]`
+- [OBS-008] 39% `[ps=0]`
+- [OBS-009] >$600 million `[ps=0]`
+- [OBS-010] ~$200 million `[ps=0]`
+- [OBS-017] Baan DEM and SAP Business Engineer most mature process modeling entries `[ps=0]`
+- [OBS-021] SAP success in growth markets depends on Microsoft partnership strength `[ps=0]`
+- [OBS-024] Strong US growth driven by manufacturing support and reasonable implementation times `[ps=0]`
+- [OBS-025] Growing Windows NT offering alongside AS/400 standard expected to grow market share `[ps=0]`
+- [OBS-026] Leading fully integrated supply chain management solution; synchronous and asynchronous ERP integration `[ps=0]`
+- [OBS-027] First fully object-based Process ERP solution; competitors underestimate at their risk `[ps=0]`

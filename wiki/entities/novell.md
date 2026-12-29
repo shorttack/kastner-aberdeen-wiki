@@ -13,8 +13,8 @@ successor: "Attachmate (2011 for $2.2B) -> Micro Focus (2014) -> OpenText (2023)
 years_active: "1983-present"
 occurrence_count: 44
 prescience_max: 5.0
-prescience_mean: 3.58
-prescience_obs_count: 64
+prescience_mean: 4.0
+prescience_obs_count: 66
 ---
 
 # Novell, Inc.
@@ -49,23 +49,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- NDS to embrace LDAP as standards-based front-end to meta-directory `[ps=5]` — [[study-1997-novell-directory-to-the-network-str-048b05]]
-- Novell acquired by Attachmate in 2011 for $2.2B; NetWare product discontinued `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
-- Active Directory positioned as credible NDS replacement for new deployments `[ps=5]` — [[study-2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb]]
 - Active Directory will displace NDS as dominant enterprise directory over 5 years `[ps=5]` — [[study-2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb]]
-- Novell acquired by Attachmate 2011; Active Directory became dominant directory service as predicted `[ps=5]` — [[study-2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb]]
-- little evidence NDS will achieve widespread acceptance outside Novell installed base `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
-- acquired by Attachmate Group for $2.2B in April 2011; 882 patents sold to Microsoft consortium for $450M `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
-- Portable NetWare, AppWare, Tuxedo acquisition, UnixWare, WordPerfect—all failed `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
-- few ISVs actively porting applications to NetWare; ISVs look elsewhere `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
+- excellent cross-platform interoperability for Novell+NT+Unix; hierarchical management view `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
+- further erosion of Novell enterprise position projected `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
+- Either Novell fully integrates NDS with NT or Microsoft delivers OLE Directory interoperating with NDS `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
+- IT executives advised to carefully evaluate NetWare use for medium and long term `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
+- enviable marketshare, strong worldwide service/support, established indirect channel, fast file/print servers `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
 - Main competitor; NT Server now provides NTDS that manages NetWare 2.x and 3.x servers (not 4.x); NT encroaching on NetWare territory via wizard tools and departmental deployment model `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Most new NT Server sales will be into new environments or at expense of OS/2, NetWare, and SCO competitors; NT staying in the race for long-haul keeping pressure on all competitors `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- NetWare lost dominant NOS position to Windows NT by 1999; Novell acquired by Attachmate 2011 for $2.2B; NetWare effectively obsolete; Novell technologies eventually absorbed into OpenText (2023) `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
 - NT Server with NetWare interconnect services beginning to dominate new LAN server shipments over Novell NetWare `[ps=5]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
-- Yes — Novell market share collapsed 1996-2003 as Windows NT/2000/Active Directory displaced NetWare/NDS in corporate directories. Novell acquired by Attachmate 2011, then Micro Focus 2014, then OpenText 2023. NDS rebranded eDirectory and exists in legacy niche. `[ps=5]` — [[study-tool-vendors-neglect-intranet-computing--97bde3]]
-- Novell NetWare 5 (1998) included I2O support and was the primary OS where I2O achieved any adoption `[ps=4]` — [[study-1997-intelligent-i-o-initiative--scaling-aae222]]
-- Under Eric Schmidt leadership Novell plans products/services leveraging Java and Internet Infrastructure for installed base; must execute `[ps=4]` — [[study-1999pr~2-cd0049]]
+- Aberdeen's 1996 Viewpoint called Novell's impending implosion, stating that lack of applications capture equals disaster. `[ps=5]` — [[study-nt-professional-services-market-services-2a3241]]
+- dominant `[ps=5]` — [[study-nti-2-open-systems-1dd3af]]
+- De facto enterprise meta-directory candidate `[ps=4]` — [[study-1997-novell-directory-to-the-network-str-048b05]]
+- NDS positioned to become de facto enterprise meta-directory standard `[ps=4]` — [[study-1997-novell-directory-to-the-network-str-048b05]]
+- Active Directory positioned as credible NDS replacement for new deployments `[ps=4]` — [[study-2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb]]
 - IT managers standardizing on Windows NT Workstation as desktop; expect NT Server to replace NetWare file/print `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
 - 3 principal failures: annual tactic changes, technical execution failures, ISV attrition `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
-- excellent cross-platform interoperability for Novell+NT+Unix; hierarchical management view `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
-- further erosion of Novell enterprise position projected `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
+- Most new NT Server sales will be into new environments or at expense of OS/2, NetWare, and SCO competitors; NT staying in the race for long-haul keeping pressure on all competitors `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- IntranetWare maintaining NOS dominance; EJB as infrastructure strategy; must prevent NT 5.0 erosion; Eric Schmidt-led Java/Internet plan; execution remains to be seen `[ps=4]` — [[study-intern~1-45df51]]
+- IntranetWare provides extensive improvements to platform/print/file/application/security; good Internet integration `[ps=4]` — [[study-nospra~1-bd7d6a]]
+- Many suppliers, including Novell, lack a clear vision of future collaboration requirements. `[ps=3]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
+- NDS to embrace LDAP as standards-based front-end to meta-directory `[ps=3]` — [[study-1997-novell-directory-to-the-network-str-048b05]]

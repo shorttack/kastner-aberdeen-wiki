@@ -16,11 +16,11 @@ source_file: "1997 LapLink Solutions Offer Telecommuting Value-Add im.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.71
+prescience_mean: 4.2
 prescience_obs_count: 15
 ---
 
@@ -55,18 +55,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Microsoft RDP (Terminal Services) and Citrix MetaFrame became dominant remote access solutions by 2001; LapLink's dial-up remote control approach became niche `[ps=5]`
-- [OBS-014] Broadband adoption post-2000 eliminated dial-up constraints; VPN became standard remote access; LapLink's bandwidth optimization features became less compelling as line speeds increased 100x `[ps=5]`
-- [OBS-001] Over 9.5 million employees work off-site in 1997 `[ps=4]`
+- [OBS-004] Remote control is superior to remote node for large database-oriented applications over low-bandwidth connections `[ps=5]`
+- [OBS-013] IT must enable remote use of bandwidth-hungry applications economically over low-bandwidth dial-in connections while addressing multiple protocols and security `[ps=5]`
 - [OBS-002] Telecommuting projected to exceed 15 million by the year 2000 `[ps=4]`
-- [OBS-004] Remote control is superior to remote node for large database-oriented applications over low-bandwidth connections `[ps=4]`
-- [OBS-007] Telecommuting increases employee retention and productivity between 10 to 30 percent `[ps=4]`
-- [OBS-009] Traveling Software renamed LapLink Software ~2004; pivoted from remote control to PC migration (PCmover); remote control market lost to RDP and VPN; company survived through product pivot `[ps=4]`
-- [OBS-013] IT must enable remote use of bandwidth-hungry applications economically over low-bandwidth dial-in connections while addressing multiple protocols and security `[ps=4]`
-- [OBS-015] Flexibility flexibility for dependent care alternatives to relocation air quality legislation compliance cited as drivers `[ps=4]`
-- [OBS-003] Actual telecommuting was approximately 10% of workforce (roughly 13-14M workers) by early 2000s; projection directionally correct though definition-dependent `[ps=3]`
-- [OBS-005] Remote node does not permit end-users to remotely operate desktop applications or allow MIS diagnostic control `[ps=3]`
-- [OBS-011] LapLink provides effective economical remote access addressing major stumbling blocks of remote information access file transfer and synchronization `[ps=3]`
-- [OBS-012] Separate caller passwords optional password protection three access levels keyboard/mouse disabling screen blanking callback feature and Event Log `[ps=3]`
-- [OBS-008] Traveling Software recognized as well-established market leader in file transfer and remote control functionality `[ps=2]`
+- [OBS-011] LapLink provides effective economical remote access addressing major stumbling blocks of remote information access file transfer and synchronization `[ps=4]`
+- [OBS-008] Traveling Software recognized as well-established market leader in file transfer and remote control functionality `[ps=3]`
 - [OBS-006] SpeedSync transfers only changed file portions reducing transfer times by as much as 80% `[ps=0]`
+- [OBS-001] Over 9.5 million employees work off-site in 1997 `[ps=-1]`
+- [OBS-003] Actual telecommuting was approximately 10% of workforce (roughly 13-14M workers) by early 2000s; projection directionally correct though definition-dependent `[ps=-1]`
+- [OBS-005] Remote node does not permit end-users to remotely operate desktop applications or allow MIS diagnostic control `[ps=-1]`
+- [OBS-007] Telecommuting increases employee retention and productivity between 10 to 30 percent `[ps=-1]`
+- [OBS-009] Traveling Software renamed LapLink Software ~2004; pivoted from remote control to PC migration (PCmover); remote control market lost to RDP and VPN; company survived through product pivot `[ps=-1]`
+- [OBS-010] Microsoft RDP (Terminal Services) and Citrix MetaFrame became dominant remote access solutions by 2001; LapLink's dial-up remote control approach became niche `[ps=-1]`
+- [OBS-012] Separate caller passwords optional password protection three access levels keyboard/mouse disabling screen blanking callback feature and Event Log `[ps=-1]`
+- [OBS-014] Broadband adoption post-2000 eliminated dial-up constraints; VPN became standard remote access; LapLink's bandwidth optimization features became less compelling as line speeds increased 100x `[ps=-1]`
+- [OBS-015] Flexibility flexibility for dependent care alternatives to relocation air quality legislation compliance cited as drivers `[ps=-1]`

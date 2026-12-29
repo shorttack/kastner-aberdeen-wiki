@@ -13,8 +13,8 @@ lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 17
 prescience_max: 5.0
-prescience_mean: 2.75
-prescience_obs_count: 13
+prescience_mean: 3.56
+prescience_obs_count: 15
 ---
 
 # OpenVMS
@@ -47,18 +47,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - The archive preserves DEC as a living successor-chain object after 1998, especially through OpenVMS, Alpha/Itanium migration, HP/HPE inheritance, and VSI support. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - Verified: OpenVMS persisted after DEC through Compaq/HP/HPE and VSI support, including x86-era support claims. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
-- Digital not prepared to concede VAX ready for Computer Museum `[ps=3]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
-- Continuous computing server for back-end database/application services supporting NT clients; VMS migration path via Affinity program `[ps=2]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
-- VMS is more modern than Unix — 12 years old vs Unix 19 years old; VMS designed for the whole job to last almost forever `[ps=2]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
-- Sell VMS and Unix (ULTRIX) with equal enthusiasm; they are not equal but serve different purposes `[ps=2]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
-- Pioneer; standards to which others aspire; but unable to win major new accounts until Alpha/OpenVMS stabilizes `[ps=2]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
+- Continuous computing server for back-end database/application services supporting NT clients; VMS migration path via Affinity program `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
+- Digital not prepared to concede VAX ready for Computer Museum `[ps=4]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- Pioneer; standards to which others aspire; but unable to win major new accounts until Alpha/OpenVMS stabilizes `[ps=4]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
+- DEC installed base will be there a long time, but company doesn't understand how important it is to re-satisfy VAX base `[ps=3]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- Sell VMS and Unix (ULTRIX) with equal enthusiasm; they are not equal but serve different purposes `[ps=3]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
+- Aberdeen recommends that the port of OpenVMS to Itanium should not be completed and HP/Compaq should focus on using existing customer relationships to become the preferred platform vendor for OpenVMS customers wanting to jump to a more contemporary platform. `[ps=2]` — [[study-09010002-18ee8a]]
 - VSI acquired all OpenVMS support business from HPE in 2019, with HPE exiting the OpenVMS market. `[ps=1]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - acquired_platform_afterlife `[ps=0]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - 435 `[ps=0]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - direct sales primary; Digital as reseller `[ps=0]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - VSI lists support for OpenVMS on x86, Itanium, and Alpha systems. `[ps=0]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - active specialized support `[ps=0]` — [[study-2026-kastner-dec-longitudinal-22d177]]
+- VMS is more modern than Unix — 12 years old vs Unix 19 years old; VMS designed for the whole job to last almost forever `[ps=0]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
 - OpenVMS has basically been in maintenance mode for the past several years with a few new features added to help retain the large installed base, some of which is still running on VAX hardware. — [[study-09010002-18ee8a]]
-- Aberdeen recommends that the port of OpenVMS to Itanium should not be completed and HP/Compaq should focus on using existing customer relationships to become the preferred platform vendor for OpenVMS customers wanting to jump to a more contemporary platform. — [[study-09010002-18ee8a]]
 - DEC's VAX/VMS business declining at 20-40% annually — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
-- DEC installed base will be there a long time, but company doesn't understand how important it is to re-satisfy VAX base — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]

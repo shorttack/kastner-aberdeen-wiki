@@ -12,7 +12,7 @@ era: "1994-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- MQSeries renamed WebSphere MQ 2002; renamed IBM MQ 2014; active enterprise messaging platform `[ps=5]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
-- Most commonly implemented TP environment worldwide (CICS); MQ 20+ industry platforms `[ps=4]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
+- Most commonly implemented TP environment worldwide (CICS); MQ 20+ industry platforms `[ps=-1]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
+- MQSeries renamed WebSphere MQ 2002; renamed IBM MQ 2014; active enterprise messaging platform `[ps=-1]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]

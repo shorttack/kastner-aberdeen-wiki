@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - 'HP and Compaq sales forces will be combined and reshuffled — it's quite likely that at least some of the people assigned to an account are likely to be new over the next six months.' `[ps=5]` — [[study-sia-compaq-vows-support-himalaya-post-hp-21421a]]
-- Merged company will be spending next year reorganizing while competitors move ahead with new products and services `[ps=4]` — [[study-sia-compaq-vows-support-himalaya-post-hp-21421a]]
+- Merged company will be spending next year reorganizing while competitors move ahead with new products and services `[ps=3]` — [[study-sia-compaq-vows-support-himalaya-post-hp-21421a]]

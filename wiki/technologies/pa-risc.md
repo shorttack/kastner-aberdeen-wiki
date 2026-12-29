@@ -12,7 +12,7 @@ era: "1986-2008"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 2
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- 7 generations of PA-RISC implementations; Hitachi developing high-end next-gen; Samsung developing low-end `[ps=3]` — [[study-1993-hercules-sap-28344a]]
-- 7 generations of PA-RISC; proven track record; Hitachi and Samsung developing next-gen implementations `[ps=3]` — [[study-1993-hercules-sap-28344a]]
+- 7 generations of PA-RISC implementations; Hitachi developing high-end next-gen; Samsung developing low-end `[ps=-1]` — [[study-1993-hercules-sap-28344a]]
+- 7 generations of PA-RISC; proven track record; Hitachi and Samsung developing next-gen implementations `[ps=-1]` — [[study-1993-hercules-sap-28344a]]

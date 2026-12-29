@@ -36,6 +36,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - "Attention is All You Need" (Vaswani et al., Google, 2017): self-attention mechanisms for parallel sequence processing; enabled training on vastly larger datasets efficiently. `[ps=5]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
-- fortune-500-hacking `[ps=4]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - Google browser access logs support ~3% Mac figure `[ps=3]` — [[study-mac-keeps-lead-on-linux-7-e3bcbf]]
 - Google logs support ~3% Mac figure `[ps=0]` — [[study-mac-os-vs--linux-who-s-2-the-mac-observe-34e63d]]
+- fortune-500-hacking `[ps=-1]` — [[study-2010-intel-vpro-daily-globe-6f615e]]

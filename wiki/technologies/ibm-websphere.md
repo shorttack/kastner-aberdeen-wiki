@@ -25,6 +25,6 @@ prescience_obs_count: 4
 ## Top observations
 
 - IBM VisualAge discontinued April 30 2007; Eclipse IDE lineage preserved `[ps=5]` — [[study-2026-kastner-ibm-longitudinal]]
-- IBM can take Webify technology and amplify it around the globe in products and services as only an $80 billion technology giant can `[ps=4]` — [[study-ma-ibm-webify-5e0d4b]]
-- IBM WebSphere suite of SOA infrastructure software meets the definition of Enterprise SOA `[ps=3]` — [[study-ma-ibm-webify-5e0d4b]]
+- IBM WebSphere suite of SOA infrastructure software meets the definition of Enterprise SOA `[ps=5]` — [[study-ma-ibm-webify-5e0d4b]]
+- IBM can take Webify technology and amplify it around the globe in products and services as only an $80 billion technology giant can `[ps=5]` — [[study-ma-ibm-webify-5e0d4b]]
 - Initial Webify solutions for IBM WebSphere and IBM Rational will cover insurance and healthcare; subsequent solutions for banking, telecom, and public sector under development `[ps=0]` — [[study-ma-ibm-webify-5e0d4b]]

@@ -24,11 +24,11 @@ prescience_obs_count: 8
 
 ## Top observations
 
-- 15.2% of quarterly worldwide server revenues by Q1 2011 `[ps=5]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
-- Plug-in server cards offering better control and utilization of processing power `[ps=3]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
-- Blade servers provide economic relief for IT executives `[ps=3]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
-- 30% to 50% cost savings for edge deployments `[ps=2]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
-- Success depends on effective supplier and IS buyer design of blade-server and back-end storage architectures `[ps=0]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
+- Success depends on effective supplier and IS buyer design of blade-server and back-end storage architectures `[ps=5]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
+- Blade servers provide economic relief for IT executives `[ps=5]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
 - Acquired by HP in October 2005 for undisclosed sum `[ps=0]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
 - 50% of worldwide blade server factory revenue by Q1 2011 `[ps=0]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
 - Two InSights published Nov 2001: Manter (density/cost) and Tanner (SAN virtualization pairing) `[ps=0]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
+- 30% to 50% cost savings for edge deployments `[ps=-1]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
+- Plug-in server cards offering better control and utilization of processing power `[ps=-1]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]
+- 15.2% of quarterly worldwide server revenues by Q1 2011 `[ps=-1]` — [[study-2001-aberdeen-group-blades-an-evolution-in-server-densi-b56557]]

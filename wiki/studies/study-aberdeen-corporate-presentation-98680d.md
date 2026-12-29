@@ -16,11 +16,11 @@ source_file: "Aberdeen Corporate Presentation.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.67
+prescience_max: 3.0
+prescience_mean: null
 prescience_obs_count: 18
 ---
 
@@ -53,12 +53,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-018] Analyst meets privately with clients at relevant trade shows; walks show floor; discusses competition positioning `[ps=5]`
-- [OBS-006] Retainer-based interactive service; one-on-one custom access to Aberdeen analyst when needed; core of service offerings `[ps=4]`
-- [OBS-008] e-Learning-based sales training as part of Strategy Acceleration services `[ps=4]`
-- [OBS-010] Professional Services Automation; IT e-Business; Collaborative Product Commerce; Supply Chain; CRM; Security; Enterprise Systems; Data/Knowledge Applications; Mobile/Handheld; Communications Service Providers; Personal Storage; Next Gen Networks; Application Platforms `[ps=4]`
 - [OBS-004] Rapidly changing technologies; market confusion slows adoption; need differentiation in crowded market `[ps=3]`
-- [OBS-013] Advisory firms distribute to 3,000 clients only; Aberdeen ships up to 100,000 copies; web-based global reach `[ps=2]`
 - [OBS-001] 1988 `[ps=0]`
 - [OBS-002] Provide services to technology suppliers establishing leadership in emerging technology markets; foundation of all engagements is primary market research `[ps=0]`
 - [OBS-003] Boston, Palo Alto, Ft. Collins, Amsterdam `[ps=0]`
@@ -71,3 +66,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-015] Primary market research is foundation of all engagements; qualitative and quantitative `[ps=0]`
 - [OBS-016] Executive-level interactive dialogues; on-site; single or multiple analysts; lifecycle model `[ps=0]`
 - [OBS-017] Credible third-party source for PR and press release efforts; objective quotes and background briefings `[ps=0]`
+- [OBS-006] Retainer-based interactive service; one-on-one custom access to Aberdeen analyst when needed; core of service offerings `[ps=-1]`
+- [OBS-008] e-Learning-based sales training as part of Strategy Acceleration services `[ps=-1]`
+- [OBS-010] Professional Services Automation; IT e-Business; Collaborative Product Commerce; Supply Chain; CRM; Security; Enterprise Systems; Data/Knowledge Applications; Mobile/Handheld; Communications Service Providers; Personal Storage; Next Gen Networks; Application Platforms `[ps=-1]`
+- [OBS-013] Advisory firms distribute to 3,000 clients only; Aberdeen ships up to 100,000 copies; web-based global reach `[ps=-1]`
+- [OBS-018] Analyst meets privately with clients at relevant trade shows; walks show floor; discusses competition positioning `[ps=-1]`

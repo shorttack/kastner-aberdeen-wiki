@@ -12,7 +12,7 @@ era: "1994-2002"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- NUMA extends SMP with clustering and MPP features; allows scaling beyond SMP limits without application changes `[ps=3]` — [[study-aberdeen-1996-computer-telephony-integration]]
+- NUMA extends SMP with clustering and MPP features; allows scaling beyond SMP limits without application changes `[ps=-1]` — [[study-aberdeen-1996-computer-telephony-integration]]

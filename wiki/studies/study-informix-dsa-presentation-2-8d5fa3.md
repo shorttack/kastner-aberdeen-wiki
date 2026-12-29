@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.39
+prescience_mean: 3.71
 prescience_obs_count: 30
 ---
 
@@ -55,24 +55,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] SAP AG is enterprise CSS market leader `[ps=5]`
+- [OBS-026] Largest RDBMS supplier; on track for $3.6B+ revenues in fiscal 1996 `[ps=5]`
+- [OBS-030] RDBMS tool growth is slowing in 1996; question of which tool is right `[ps=5]`
+- [OBS-018] Fair — long selling cycle; bidding regulations; competition among partners `[ps=4.5]`
 - [OBS-004] NT Server clustering will emerge in 1996, thrive in 1997 (Compaq+Tandem; DEC) `[ps=4]`
-- [OBS-013] Client-Server implementations surging vs mainframe; 449 vs 210 planned `[ps=4]`
-- [OBS-018] Fair — long selling cycle; bidding regulations; competition among partners `[ps=4]`
-- [OBS-020] Price; switch incentives; best technology du jour; moral superiority `[ps=4]`
-- [OBS-021] Aligning IT and corporate goals (#1 issue for IT executives in 1995) `[ps=4]`
+- [OBS-022] SAP R/3 to Informix: large leverage factor for ISV partners `[ps=4]`
 - [OBS-023] IT industry in most rapid growth stage ever; rate of change accelerating `[ps=4]`
-- [OBS-027] SMP is sweet spot in market — scalability; higher profit margins; highly competitive `[ps=4]`
-- [OBS-029] ISVs: large leverage factor; huge roll-over market as character-mode apps switch to C-S `[ps=4]`
-- [OBS-003] <2% of server market `[ps=3]`
+- [OBS-014] Highly attractive — time to market beats price; many channel partners `[ps=3]`
+- [OBS-015] Good with 50% chance rain — price always important; low margins `[ps=3]`
+- [OBS-016] Good over time; fair in 1996 — Informix not broadly known `[ps=3]`
 - [OBS-017] Good short and long term — solutions-oriented; VARs and ISVs critical `[ps=3]`
-- [OBS-019] Leads; programs; tiered coop marketing funding; senior account management; tech support access `[ps=3]`
-- [OBS-022] SAP R/3 to Informix: large leverage factor for ISV partners `[ps=3]`
-- [OBS-024] Only in 1990s has Unix emerged as practical and reliable for commercial applications `[ps=3]`
-- [OBS-025] Workgroup; C-S apps; customer-interaction; end-user; custom/enterprise; imaging/workflow; Internet; data warehousing `[ps=3]`
-- [OBS-028] VARs: smaller size; spotty geographic coverage; undercapitalized; slow to change suppliers; but very loyal `[ps=3]`
-- [OBS-002] Steadily picking up steam at workgroup/department level `[ps=2]`
-- [OBS-026] Largest RDBMS supplier; on track for $3.6B+ revenues in fiscal 1996 `[ps=1]`
+- [OBS-027] SMP is sweet spot in market — scalability; higher profit margins; highly competitive `[ps=3]`
+- [OBS-029] ISVs: large leverage factor; huge roll-over market as character-mode apps switch to C-S `[ps=3]`
 - [OBS-001] 20%+ per year `[ps=0]`
 - [OBS-005] unknown `[ps=0]`
 - [OBS-006] $500 to $5,000 per module (companies <$25M revenue) `[ps=0]`
@@ -80,3 +74,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-008] $50,000 to $150,000 per module (companies >$251M revenue) `[ps=0]`
 - [OBS-010] Solution set (integrated vs best-of-breed); architecture (app-centric vs DB-centric); toolsets; channel; midrange OS `[ps=0]`
 - [OBS-011] Manufacturing & Distribution: 12 to 36 months (Fortune 500) `[ps=0]`
+- [OBS-012] Human Resources: 1 to 3 months (Fortune 1000) `[ps=0]`
+- [OBS-028] VARs: smaller size; spotty geographic coverage; undercapitalized; slow to change suppliers; but very loyal `[ps=0]`
+- [OBS-002] Steadily picking up steam at workgroup/department level `[ps=-1]`
+- [OBS-003] <2% of server market `[ps=-1]`
+- [OBS-009] SAP AG is enterprise CSS market leader `[ps=-1]`
+- [OBS-013] Client-Server implementations surging vs mainframe; 449 vs 210 planned `[ps=-1]`

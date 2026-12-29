@@ -13,7 +13,7 @@ lifecycle_at_study: "dominant-lan"
 lifecycle_current: "legacy-unsupported"
 occurrence_count: 19
 prescience_max: 5.0
-prescience_mean: 3.83
+prescience_mean: 4.2
 prescience_obs_count: 14
 ---
 
@@ -39,17 +39,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Novell acquired by Attachmate in 2011 for $2.2B; NetWare product discontinued `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
 - Main competitor; NT Server now provides NTDS that manages NetWare 2.x and 3.x servers (not 4.x); NT encroaching on NetWare territory via wizard tools and departmental deployment model `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Most new NT Server sales will be into new environments or at expense of OS/2, NetWare, and SCO competitors; NT staying in the race for long-haul keeping pressure on all competitors `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- NetWare lost dominant NOS position to Windows NT by 1999; Novell acquired by Attachmate 2011 for $2.2B; NetWare effectively obsolete; Novell technologies eventually absorbed into OpenText (2023) `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Increase workgroup interoperability (NetWare and NT Server) `[ps=4]` — [[study-aberdeen-1996-risc-unix-market]]
-- Workgroup interoperability improved significantly 1996-1998: HP-UX Advanced Server for NT integration; IBM AIX and NT integration tools; Samba protocol (Unix-NT file sharing) matured rapidly; Novell NetWare for Unix expanded. NT integration became standard RISC/Unix feature by 1997. Prediction confirmed. `[ps=4]` — [[study-aberdeen-1996-risc-unix-market]]
-- Is Novell still a viable company and is NetWare still a viable product? `[ps=4]` — [[study-mockup~1-ca8fde]]
-- NetWare security limited to NetWare-only platforms; incompatible with other enterprise systems `[ps=3]` — [[study-1997-tme-10-security-management-8178c6]]
-- IntranetWare maintaining NOS dominance; EJB as infrastructure strategy; must prevent NT 5.0 erosion; Eric Schmidt-led Java/Internet plan; execution remains to be seen `[ps=3]` — [[study-intern~1-45df51]]
-- Dual workgroup-OS strategy built around Windows NT/AS and Novell NetWare is pragmatic `[ps=3]` — [[study-itthar-1-4-32f824]]
-- Dominant LAN OS market share; NetWare 4.0 moving to enterprise-wide directory services `[ps=3]` — [[study-nti-12-client-server-goals-1993-15a519]]
-- Novell is not a dead company; NetWare and IBM OS/2 Warp Server can play key roles in Internet Infrastructure via directory services and intranet workgroup support `[ps=2]` — [[study-1999pr~2-cd0049]]
+- Dual workgroup-OS strategy built around Windows NT/AS and Novell NetWare is pragmatic `[ps=5]` — [[study-itthar-1-4-32f824]]
+- Most new NT Server sales will be into new environments or at expense of OS/2, NetWare, and SCO competitors; NT staying in the race for long-haul keeping pressure on all competitors `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- IntranetWare maintaining NOS dominance; EJB as infrastructure strategy; must prevent NT 5.0 erosion; Eric Schmidt-led Java/Internet plan; execution remains to be seen `[ps=4]` — [[study-intern~1-45df51]]
+- Novell is not a dead company; NetWare and IBM OS/2 Warp Server can play key roles in Internet Infrastructure via directory services and intranet workgroup support `[ps=3]` — [[study-1999pr~2-cd0049]]
+- NetWare security limited to NetWare-only platforms; incompatible with other enterprise systems `[ps=0]` — [[study-1997-tme-10-security-management-8178c6]]
 - One of dominant NOSs that enterprises must integrate with Internet `[ps=0]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
 - Acquired USL (Unix System 5.4) and DR-DOS author Digital Research `[ps=0]` — [[study-nti-3-pc-and-ws-1993-17d49b]]
+- Novell acquired by Attachmate in 2011 for $2.2B; NetWare product discontinued `[ps=-1]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
+- NetWare lost dominant NOS position to Windows NT by 1999; Novell acquired by Attachmate 2011 for $2.2B; NetWare effectively obsolete; Novell technologies eventually absorbed into OpenText (2023) `[ps=-1]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- Increase workgroup interoperability (NetWare and NT Server) `[ps=-1]` — [[study-aberdeen-1996-risc-unix-market]]
+- Workgroup interoperability improved significantly 1996-1998: HP-UX Advanced Server for NT integration; IBM AIX and NT integration tools; Samba protocol (Unix-NT file sharing) matured rapidly; Novell NetWare for Unix expanded. NT integration became standard RISC/Unix feature by 1997. Prediction confirmed. `[ps=-1]` — [[study-aberdeen-1996-risc-unix-market]]
+- Is Novell still a viable company and is NetWare still a viable product? `[ps=-1]` — [[study-mockup~1-ca8fde]]
+- Dominant LAN OS market share; NetWare 4.0 moving to enterprise-wide directory services `[ps=-1]` — [[study-nti-12-client-server-goals-1993-15a519]]

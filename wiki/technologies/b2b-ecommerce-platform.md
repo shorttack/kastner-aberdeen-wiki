@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Wholesale distributors need to manage virtual sales channels and automate sales-to-order processes via Internet-enabled B2B systems `[ps=5]` — [[study-spaceworks-ordermanager-d51dab]]
-- B2B e-commerce wholesale distribution market consolidated around SAP Commerce, Oracle Commerce, and specialized platforms; CSP model evolved into modern SaaS `[ps=3]` — [[study-spaceworks-ordermanager-d51dab]]
+- B2B e-commerce wholesale distribution market consolidated around SAP Commerce, Oracle Commerce, and specialized platforms; CSP model evolved into modern SaaS `[ps=-1]` — [[study-spaceworks-ordermanager-d51dab]]

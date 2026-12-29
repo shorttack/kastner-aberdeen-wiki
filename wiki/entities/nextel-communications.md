@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Nextel merged with Sprint 2005; Boost Mobile became successful prepaid brand `[ps=5]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
-- Nextel Boost subsidiary expected to help company be a key player in mobile youth market `[ps=4]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
+- Nextel Boost subsidiary expected to help company be a key player in mobile youth market `[ps=5]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
+- Nextel merged with Sprint 2005; Boost Mobile became successful prepaid brand `[ps=-1]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]

@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- WEP officially deprecated by IEEE 802.11i in 2004; replaced by WPA and WPA2 due to fundamental cryptographic weaknesses `[ps=5]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
 - WEP insufficient for enterprise WLAN security; dedicated solutions required `[ps=5]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]
 - WEP used as wireless security standard in tested SOHO network configuration `[ps=0]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
+- WEP officially deprecated by IEEE 802.11i in 2004; replaced by WPA and WPA2 due to fundamental cryptographic weaknesses `[ps=-1]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
 - Wi-Fi Alliance deprecated WEP in 2004; replaced by WPA/WPA2 `[ps=-1]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]

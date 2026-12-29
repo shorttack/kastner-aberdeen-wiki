@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1903-present"
 occurrence_count: 6
-prescience_max: 3.0
+prescience_max: 1.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -39,7 +39,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Ford guarantees parts 5 years; Microsoft supports OS 5 years `[ps=3]` — [[study-dct-pc-replacement-insight1-2003-04]]
+- Ford guarantees parts 5 years; Microsoft supports OS 5 years `[ps=1]` — [[study-dct-pc-replacement-insight1-2003-04]]
 - Ford’s CAD/CAM work at Prime classified as technical/scientific, not commercial; removed from Kastner’s territory. `[ps=0]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
 - 5 years `[ps=0]` — [[study-why-you-need-to-replace-those-windows-98-and-nt-ma-9b9622]]
 - Ford Motor Company orders all of its SunBlade workstations with the Sun PCI III co-processor card, thereby eliminating the need for an extra workstation at each desk for office productivity applications. — [[study-faster-and-faster-go-the-workstations-wo-de115d]]

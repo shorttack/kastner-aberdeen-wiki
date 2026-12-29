@@ -13,7 +13,7 @@ successor: "Gartner Inc. (renamed 2001)"
 years_active: "1979-present"
 occurrence_count: 10
 prescience_max: 5.0
-prescience_mean: 3.57
+prescience_mean: 3.5
 prescience_obs_count: 8
 ---
 
@@ -37,11 +37,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Largest continuous advisory service; 'safe' choice for mainstream IT executives `[ps=5]` — [[study-aberdeen-training-day-1-522863]]
 - Enterprise software vendors coveted Leaders quadrant placement; Gartner analysts received enormous pressure around quarterly reviews. `[ps=5]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
+- Largest continuous advisory service; 'safe' choice for mainstream IT executives `[ps=4]` — [[study-aberdeen-training-day-1-522863]]
 - Gartner (founded 1979) built a subscription model targeting CIOs with vendor evaluations; Magic Quadrant was the industry’s most recognizable analytical tool. `[ps=4]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - All four operated on: large analyst headcount, expensive multi-year subscriptions, heavy travel for client visits, and annual conference revenue. `[ps=4]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
-- Aberdeen: custom consulting from user interviews; Gartner: subscription research from supplier sources `[ps=3]` — [[study-1989-vidmar-as400-hp3000-and-metadata-a32d04]]
 - Enterprise technology research in 1990 dominated by four firms: Gartner, IDC, Forrester, Yankee Group — collectively called FIGYs inside the industry. `[ps=3]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Founded 1979. `[ps=1]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - 1:150 `[ps=0]` — [[study-aberdeen-training-day-1-522863]]
+- Aberdeen: custom consulting from user interviews; Gartner: subscription research from supplier sources `[ps=-1]` — [[study-1989-vidmar-as400-hp3000-and-metadata-a32d04]]

@@ -16,11 +16,11 @@ source_file: "Land-O-Lakes-workshop-1993-05-MFA-downsizinf-strategy-AAA-4.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.25
 prescience_obs_count: 10
 ---
 
@@ -51,13 +51,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] consolidate/cheap-MIPS/outsource/freeze-budgets/downsize-replicated/divisional `[ps=4]`
-- [OBS-001] negative `[ps=0]`
+- [OBS-006] costs front-end loaded `[ps=5]`
+- [OBS-008] high-confidence `[ps=5]`
+- [OBS-005] 3-5 years out `[ps=4]`
+- [OBS-001] negative `[ps=3]`
 - [OBS-003] Aberdeen ref slide `[ps=0]`
 - [OBS-004] WSJ 18-Jan-1993 `[ps=0]`
-- [OBS-005] 3-5 years out `[ps=0]`
-- [OBS-006] costs front-end loaded `[ps=0]`
-- [OBS-008] high-confidence `[ps=0]`
 - [OBS-009] Vice President, Aberdeen Group, Inc. `[ps=0]`
 - [OBS-010] May 1993 seminar attendee `[ps=0]`
+- [OBS-002] consolidate/cheap-MIPS/outsource/freeze-budgets/downsize-replicated/divisional `[ps=-1]`
 - [OBS-007] >=50% of capital expenditure now for IT `[ps=-1]`

@@ -16,11 +16,11 @@ source_file: "PeopleSoft-Bid-Mirrors-Lofty-Goals-of-Oracle-Chief-The-New-York-Ti
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.86
+prescience_max: 4.5
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -53,11 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] After 18-month hostile bid battle, Oracle closed $10.3B acquisition of PeopleSoft in January 2005; PeopleSoft applications continued under Oracle Applications Unlimited. `[ps=5]`
+- [OBS-001] [The enterprise software market is] way too complex, with way too many suppliers in the corporate kitchen, so to speak. `[ps=4.5]`
 - [OBS-002] But you can be sure that Microsoft is heading inexorably upstream. And keeping Microsoft from gaining a greater share of the data center market is a crucial strategic objective for Oracle. `[ps=4]`
-- [OBS-004] Microsoft was busily competing with Lotus in spreadsheets and it was unsuccessful. It was competing against WordPerfect in word processing, and Microsoft was unsuccessful. Eventually, Office came out and Microsoft dominated. `[ps=4]`
-- [OBS-005] SAP, a big German company, is the market leader in business software. Its stronghold is in software for accounting and procurement. But it is also gaining strongly as a vendor of human resources programs, where PeopleSoft has done well, and in customer relationship management software, where Siebel Systems is the leader. `[ps=4]`
-- [OBS-008] Microsoft pushed successfully into data center via SQL Server, Dynamics ERP/CRM, Azure SQL, Power BI, and Fabric; became a top-three enterprise database vendor — validating Kastner prediction. `[ps=4]`
-- [OBS-001] [The enterprise software market is] way too complex, with way too many suppliers in the corporate kitchen, so to speak. `[ps=3]`
-- [OBS-007] Oracle acquired Siebel Systems for $5.85B in January 2006, completing CRM consolidation Kastner predicted. `[ps=3]`
 - [OBS-003] Oracle announced a $5.1 billion hostile takeover bid for PeopleSoft the prior week; rare hostile takeover in software industry; Ellison expressed little interest in PeopleSoft products, more in customers. `[ps=0]`
+- [OBS-004] Microsoft was busily competing with Lotus in spreadsheets and it was unsuccessful. It was competing against WordPerfect in word processing, and Microsoft was unsuccessful. Eventually, Office came out and Microsoft dominated. `[ps=-1]`
+- [OBS-005] SAP, a big German company, is the market leader in business software. Its stronghold is in software for accounting and procurement. But it is also gaining strongly as a vendor of human resources programs, where PeopleSoft has done well, and in customer relationship management software, where Siebel Systems is the leader. `[ps=-1]`
+- [OBS-006] After 18-month hostile bid battle, Oracle closed $10.3B acquisition of PeopleSoft in January 2005; PeopleSoft applications continued under Oracle Applications Unlimited. `[ps=-1]`
+- [OBS-007] Oracle acquired Siebel Systems for $5.85B in January 2006, completing CRM consolidation Kastner predicted. `[ps=-1]`
+- [OBS-008] Microsoft pushed successfully into data center via SQL Server, Dynamics ERP/CRM, Azure SQL, Power BI, and Fabric; became a top-three enterprise database vendor — validating Kastner prediction. `[ps=-1]`

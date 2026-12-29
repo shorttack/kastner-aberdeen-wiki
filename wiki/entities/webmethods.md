@@ -36,5 +36,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Software AG acquired webMethods in June 2007 for approximately $546M, folding Fabric 7.0 into its integration portfolio `[ps=5]` — [[study-esb-soa-fabric-webmethods-techtarget-see-83b233]]
-- webMethods: 29% primary SOA vendor overall; EAI functional equivalency protecting incumbent position `[ps=2]` — [[study-esb-0617-5cc5fa]]
+- webMethods: 29% primary SOA vendor overall; EAI functional equivalency protecting incumbent position `[ps=3]` — [[study-esb-0617-5cc5fa]]
 - webMethods announced Fabric 7.0 this week combining EAI, ESB, BPM, BAM, registry/repository, governance `[ps=0]` — [[study-esb-soa-fabric-webmethods-techtarget-see-83b233]]

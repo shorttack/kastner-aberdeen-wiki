@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "Acquired by Lucent Technologies in 1999 for $20B"
 years_active: "1989-1999"
 occurrence_count: 7
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -37,8 +37,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Ascend Communications acquired by Lucent Technologies in 1999 for $20B; Cisco defeated Ascend in ISP/access server market through IOS differentiation `[ps=4]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]
-- Ascend acquired by Lucent Technologies in 1999 for $24B; validated Aberdeen's consolidation prediction `[ps=4]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
 - Telecom DNA built in those years would define Stratus's long-term trajectory, leading to acquisition by Ascend and eventual integration into Nortel. `[ps=3]` — [[study-volume-1-ch05-stratus-fault-tolerant-wars-1981-1987]]
-- Acquired by Lucent Technologies in 1999 for approximately $20 billion `[ps=1]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
 - Primary competitor to Bay Networks in high-density remote access concentrator market `[ps=0]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
+- Acquired by Lucent Technologies in 1999 for approximately $20 billion `[ps=-1]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
+- Ascend Communications acquired by Lucent Technologies in 1999 for $20B; Cisco defeated Ascend in ISP/access server market through IOS differentiation `[ps=-1]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]
+- Ascend acquired by Lucent Technologies in 1999 for $24B; validated Aberdeen's consolidation prediction `[ps=-1]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]

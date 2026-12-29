@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.6
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] 3x-5x by late 1990s `[ps=4]`
-- [OBS-003] IS should take hard look at parallel-scalable solutions now `[ps=4]`
-- [OBS-004] SMP is today's most prevalent hardware architecture `[ps=4]`
-- [OBS-005] SMP now; clusters and MPP soon (post-1995) `[ps=4]`
-- [OBS-008] Hardware adaptation (SMP/cluster/MPP); parallelization breadth; benchmarks; administration `[ps=4]`
-- [OBS-010] Fine-grain multiprocessor; parallel admin; dynamic resource scalability; batch speedup `[ps=4]`
-- [OBS-011] Many microprocessors; lots of memory; fast I/O buses; intelligent controllers; Unix `[ps=4]`
-- [OBS-016] SMP will still be maturing in 5 years (i.e., ~2000) `[ps=4]`
-- [OBS-019] Improved performance; increased robustness/availability; lower-cost configuration; improved scalability `[ps=4]`
+- [OBS-003] IS should take hard look at parallel-scalable solutions now `[ps=5]`
+- [OBS-005] SMP now; clusters and MPP soon (post-1995) `[ps=5]`
+- [OBS-016] SMP will still be maturing in 5 years (i.e., ~2000) `[ps=5]`
 - [OBS-002] Coarse-grain multiprocessor support; administration bottlenecks; poor scaleup `[ps=3]`
 - [OBS-007] Parallel-scalable RDBMS equivalent to free hardware upgrade `[ps=3]`
-- [OBS-013] Excellent cost-performance; scalability; availability; fast response; open infra; dev tools; easy admin `[ps=3]`
-- [OBS-014] Parallel-scalable RDBMS technology now being rolled out by RDBMS leaders `[ps=3]`
 - [OBS-015] Personnel downsizing; improved computer literacy; increased job productivity; users as decision makers `[ps=3]`
-- [OBS-020] Four tiers: PC/workstation; PC LAN server; division/department; massively parallel `[ps=3]`
+- [OBS-001] 3x-5x by late 1990s `[ps=0]`
 - [OBS-006] unknown `[ps=0]`
 - [OBS-009] OLTP; production queries; new C-S apps; desktop automation; ad hoc queries `[ps=0]`
 - [OBS-012] Bulk loading/unloading; backup/recovery; index building; mass updates; alter/reorg `[ps=0]`
 - [OBS-017] unknown `[ps=0]`
 - [OBS-018] Correct decision on 1000 red summer dresses drops directly to bottom line `[ps=0]`
+- [OBS-004] SMP is today's most prevalent hardware architecture `[ps=-1]`
+- [OBS-008] Hardware adaptation (SMP/cluster/MPP); parallelization breadth; benchmarks; administration `[ps=-1]`
+- [OBS-010] Fine-grain multiprocessor; parallel admin; dynamic resource scalability; batch speedup `[ps=-1]`
+- [OBS-011] Many microprocessors; lots of memory; fast I/O buses; intelligent controllers; Unix `[ps=-1]`
+- [OBS-013] Excellent cost-performance; scalability; availability; fast response; open infra; dev tools; easy admin `[ps=-1]`
+- [OBS-014] Parallel-scalable RDBMS technology now being rolled out by RDBMS leaders `[ps=-1]`
+- [OBS-019] Improved performance; increased robustness/availability; lower-cost configuration; improved scalability `[ps=-1]`
+- [OBS-020] Four tiers: PC/workstation; PC LAN server; division/department; massively parallel `[ps=-1]`

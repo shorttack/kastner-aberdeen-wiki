@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Buyer-loyalty patterns and need to predict customer behavior are increasing competitive requirements for retailers `[ps=5]` — [[study-1997-knowledge-discovery-one's-retail-di-f6b834]]
-- Retailers face continuously changing POS data requiring tools for value-added decisions on revenues, margins and cost reduction `[ps=4]` — [[study-1997-knowledge-discovery-one's-retail-di-f6b834]]
+- Retailers face continuously changing POS data requiring tools for value-added decisions on revenues, margins and cost reduction `[ps=-1]` — [[study-1997-knowledge-discovery-one's-retail-di-f6b834]]

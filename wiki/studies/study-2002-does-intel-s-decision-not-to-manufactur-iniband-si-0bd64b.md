@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.82
+prescience_mean: 3.88
 prescience_obs_count: 13
 ---
 
@@ -53,16 +53,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Intel shifting focus to PCI Express development as primary I/O strategy `[ps=5]`
-- [OBS-009] Mellanox Technologies became dominant InfiniBand HCA silicon vendor `[ps=5]`
-- [OBS-010] NVIDIA acquired Mellanox for $7 billion in 2020 making NVIDIA the InfiniBand market owner `[ps=5]`
-- [OBS-012] PCI Express became universal server bus standard replacing PCI and AGP `[ps=5]`
-- [OBS-005] Intel's exit is good for the InfiniBand ecosystem (contrary to other opinions) `[ps=4]`
-- [OBS-006] InfiniBand initiative will not be damaged by Intel's exit `[ps=4]`
-- [OBS-008] Specialist silicon vendors positioned to fill gap left by Intel `[ps=4]`
-- [OBS-003] Many industry observers believe Intel's decision will cause InfiniBand to stall `[ps=3]`
-- [OBS-004] Intel's decision is good for Intel `[ps=3]`
-- [OBS-013] Important next-generation data-center I/O initiative supported by IT industry broadly `[ps=3]`
-- [OBS-002] Scheduled for production launch late 2002 `[ps=1]`
+- [OBS-008] Specialist silicon vendors positioned to fill gap left by Intel `[ps=5]`
+- [OBS-003] Many industry observers believe Intel's decision will cause InfiniBand to stall `[ps=4]`
+- [OBS-004] Intel's decision is good for Intel `[ps=3.5]`
+- [OBS-005] Intel's exit is good for the InfiniBand ecosystem (contrary to other opinions) `[ps=3]`
 - [OBS-001] Intel cancelled plans to supply silicon for InfiniBand interface adapters `[ps=0]`
+- [OBS-002] Scheduled for production launch late 2002 `[ps=-1]`
+- [OBS-006] InfiniBand initiative will not be damaged by Intel's exit `[ps=-1]`
+- [OBS-007] Intel shifting focus to PCI Express development as primary I/O strategy `[ps=-1]`
+- [OBS-009] Mellanox Technologies became dominant InfiniBand HCA silicon vendor `[ps=-1]`
+- [OBS-010] NVIDIA acquired Mellanox for $7 billion in 2020 making NVIDIA the InfiniBand market owner `[ps=-1]`
 - [OBS-011] InfiniBand market estimated at $18.28 billion in 2024 projected to grow at 40% CAGR `[ps=-1]`
+- [OBS-012] PCI Express became universal server bus standard replacing PCI and AGP `[ps=-1]`
+- [OBS-013] Important next-generation data-center I/O initiative supported by IT industry broadly `[ps=-1]`

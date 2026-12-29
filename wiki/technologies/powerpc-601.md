@@ -12,7 +12,7 @@ era: "1993-1996"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- PowerPC 600 will not be leading the industry for many years `[ps=5]` — [[study-ibm-rs6000-midran~1-88f049]]
-- Confirmed — PowerPC 601 was first-gen with known limitations; IBM rapidly improved with Power2/Power3; RS/6000 line thrived `[ps=3]` — [[study-ibm-rs6000-midran~1-88f049]]
+- PowerPC 600 will not be leading the industry for many years `[ps=0]` — [[study-ibm-rs6000-midran~1-88f049]]
+- Confirmed — PowerPC 601 was first-gen with known limitations; IBM rapidly improved with Power2/Power3; RS/6000 line thrived `[ps=-1]` — [[study-ibm-rs6000-midran~1-88f049]]

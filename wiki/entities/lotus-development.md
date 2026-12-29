@@ -12,7 +12,7 @@ status: "acquired"
 successor: "IBM (acquired 1995) then HCL (acquired 2018)"
 years_active: "1982-1995"
 occurrence_count: 24
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 6
 ---
@@ -41,9 +41,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Sold by IBM to HCL for $1.8B; lost collaboration market to Microsoft 365 `[ps=5]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
-- IBM Lotus providing enterprise LMS integrated with Lotus Notes groupware platform `[ps=3]` — [[study-1999-e-learning-in-the-enterprise-psk-d0fc8a]]
-- New departmental computing metaphor; message-passing and LAN-based technologies for multi-user apps `[ps=3]` — [[study-nti-12-client-server-goals-1993-15a519]]
-- Aberdeen notes that Microsoft Exchange, like Lotus Notes, fails the Enterprise Groupware litmus test because it lacks object-oriented architecture and component-based composition. `[ps=1]` — [[study-aberdeen-1995-digital-linkworks]]
+- Aberdeen notes that Microsoft Exchange, like Lotus Notes, fails the Enterprise Groupware litmus test because it lacks object-oriented architecture and component-based composition. `[ps=3]` — [[study-aberdeen-1995-digital-linkworks]]
 - ~$1 billion `[ps=0]` — [[study-aberdeen-1995-commercial-messaging]]
 - acquired by IBM for $3.5 billion in 1995 `[ps=0]` — [[study-aberdeen-1995-commercial-messaging]]
+- Sold by IBM to HCL for $1.8B; lost collaboration market to Microsoft 365 `[ps=-1]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
+- IBM Lotus providing enterprise LMS integrated with Lotus Notes groupware platform `[ps=-1]` — [[study-1999-e-learning-in-the-enterprise-psk-d0fc8a]]
+- New departmental computing metaphor; message-passing and LAN-based technologies for multi-user apps `[ps=-1]` — [[study-nti-12-client-server-goals-1993-15a519]]

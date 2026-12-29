@@ -12,8 +12,8 @@ era: ""
 lifecycle_at_study: "obsolete"
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 4.0
-prescience_mean: 3.17
+prescience_max: 2.5
+prescience_mean: null
 prescience_obs_count: 40
 ---
 
@@ -24,12 +24,7 @@ prescience_obs_count: 40
 
 ## Top observations
 
-- ISVs building distributed multi-application integrations `[ps=4]` — [[study-aberdeen-1995-digital-objectbroker]]
-- Failed: DEC acquired by Compaq 1998; ObjectBroker discontinued; IONA Technologies Orbix, Borland VisiBroker, and then IBM WebSphere MQ became enterprise middleware leaders `[ps=4]` — [[study-aberdeen-1995-digital-objectbroker]]
-- per-machine hardware-tiered with volume discounts `[ps=3]` — [[study-aberdeen-1995-digital-objectbroker]]
-- CORBA wrapper for legacy/procedural code `[ps=3]` — [[study-aberdeen-1995-digital-objectbroker]]
-- GSS API / DCE / Kerberos security `[ps=3]` — [[study-aberdeen-1995-digital-objectbroker]]
-- Remote CORBA object access from OLE clients (e.g. Excel) `[ps=2]` — [[study-aberdeen-1995-digital-objectbroker]]
+- Highly strategic; senior management backed `[ps=2.5]` — [[study-aberdeen-1995-digital-objectbroker]]
 - $149 `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
 - $5000 `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
 - $980 `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
@@ -44,3 +39,8 @@ prescience_obs_count: 40
 - Systems Administrator, Network Tester, Context Object Editor, Repository Manager, Implementation Viewer, OLE Network Portal, DDE Listener `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
 - Wraps callable APIs with IDL interface `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
 - Wraps command line interfaces `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
+- OLE 2.0 interface to ObjectBroker registry `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
+- Legacy DDE message bridge `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
+- GA expected early 1996 `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
+- CORBA 2.0 IDL-to-C++ binding `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
+- Non-Digital sysmanagement API access `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]

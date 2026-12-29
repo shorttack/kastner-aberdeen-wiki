@@ -13,8 +13,8 @@ successor: "[none]"
 years_active: "1984-present"
 occurrence_count: 36
 prescience_max: 5.0
-prescience_mean: 3.97
-prescience_obs_count: 86
+prescience_mean: 4.33
+prescience_obs_count: 87
 ---
 
 # Cisco Systems, Inc.
@@ -45,23 +45,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Establishes flow between source/destination on first packet; subsequent packets switched not routed; exports per-conversation statistics; enables per-flow QoS and security `[ps=5]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
 - End-to-end internetworking solutions provider; assimilating switching into historically router-centric portfolio; acquiring promising technologies ($40B market cap as acquisition currency) `[ps=5]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
-- Tag Switching evolved into MPLS (RFC 3031, January 2001); MPLS became fundamental to carrier backbone networks and VPNs; still essential to carrier infrastructure as of 2026; Tag Switching itself obsolete but its successor dominant `[ps=5]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
-- Cisco sold 1,000 GSR 12000 units within first year (by November 1998); became major commercial success; backbone routers for major ISPs and carriers; still referenced in carrier networks `[ps=5]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
-- NetFlow v5 became widely deployed standard for network flow monitoring; NetFlow v9 (Flexible NetFlow) became basis for IETF IPFIX standard (RFC 7011, 2013); still fundamental to network monitoring and security analytics as of 2026 `[ps=5]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
-- Cisco became the dominant enterprise networking vendor; Nortel collapsed `[ps=5]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
-- Cisco completed tender offer for WebEx May 22 2007 at $57/share `[ps=5]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- 'Firmly believing that the home of today is the office of tomorrow' — Cisco's vision of networking from enterprise core to home `[ps=5]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]
-- Four weapons: IOS software, acquisition capability, large loyal customer base, excellent support `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
-- Cisco became dominant ISP/carrier infrastructure vendor by 1999-2000; backbone routers and access servers `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
-- Cisco profiled as dominant enterprise router and switch vendor; major internetworking supplier `[ps=5]` — [[study-networ~1-96462b]]
+- Tag Switching promises significant features for internet and enterprise scaling; submitted to IETF; uncertainty about whether it will achieve IOS-level industry-standard enthusiasm `[ps=5]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
+- Aberdeen views GSR addition as both appropriate and necessary for ISPs and large enterprise; will complement the 7500 router addressing different needs and markets `[ps=5]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
+- critical-for-end-to-end `[ps=5]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
+- Major WLAN infrastructure vendor; potential to add security capabilities `[ps=5]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]
+- Cisco IOS has become the de facto standard in internetworking; provides cohesion to disparate networks; functions as a unifying thread `[ps=5]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]
+- Security, availability, reliability, QoS, and management cited as five ISP differentiation factors `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
+- IOS software will prove attractive to ISPs differentiating services with value-added capabilities `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
+- Enables construction of single integrated information systems infrastructure; MPPP, VPDN, adaptive routing, security `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
+- Flexible platforms needed for both digital (ISDN) and analog dial-in access; both segments growing `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
+- Cisco's depth and diversity in remote access makes company force to be reckoned with at all market levels `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
+- Cisco clearing path for carrier-class dial access market `[ps=5]` — [[study-aberdeen-1997-aberdeen-group-impacts]]
 - Unspecified amount of Cisco IOS proprietary source code was stolen and posted publicly on the Internet May 2004. `[ps=5]` — [[study-processor-editorial-article-the-momentum-2b093d]]
 - John Morgridge would later become Cisco's first non-founder CEO and build it into a generation-defining enterprise. `[ps=5]` — [[study-volume-1-ch05-stratus-fault-tolerant-wars-1981-1987]]
-- Cisco's Tag Switching proposed to IETF; direct alternative to Ipsilon's IP Switching approach `[ps=4]` — [[study-1997-cabletron-and-ipsilon--linking-secu-adba48]]
-- Implemented in 7000/7500 series routers; per-port enabling; flow cache expires inactive flows; 10% overhead on router processing `[ps=4]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
-- Combines Layer 2 switching performance with Layer 3 routing scalability; eliminates connection set-up congestion; pre-establishes accelerated paths; enables ATM switch participation in Layer 3 routing `[ps=4]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
-- Multigigabit crossbar switching fabric sustaining 80 Gbps; high port density; interfaces OC-3, OC-12, OC-48; Gigabit Ethernet, Packet over SONET, ATM; fully distributed forwarding; topology-driven route-table switching `[ps=4]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
+- Cisco IOS described as de facto standard in internetworking; unifying thread across disparate networks; embedded in hardware, server software, client OS `[ps=4]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
 - Aberdeen predicts Cisco will maintain dominant position by assimilating switching into its portfolio; IOS investment protection retains installed base; management committed to full-service provider status `[ps=4]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
-- Aberdeen views GSR addition as both appropriate and necessary for ISPs and large enterprise; will complement the 7500 router addressing different needs and markets `[ps=4]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
-- Cisco maintained dominant enterprise networking market position through 2000s and beyond; peaked at $555B market cap (March 2000); retained IOS as de facto standard; still dominant in enterprise networking as of 2026 `[ps=4]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
+- Cisco's strategy to add software value-add for ISPs looking to offer more value will prove attractive; IOS software sell will prove compelling long-term `[ps=4]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]
+- ISPs shifting from price-only to demanding intelligent software, managed modems, security, and single-vendor solutions `[ps=4]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]
+- Robustness and depth of IOS software is Cisco's primary value-add; cross-platform consistency `[ps=4]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
+- High-density digital modem concentration for next-gen ISP access servers; enables sub-T3 installations `[ps=4]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]

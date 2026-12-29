@@ -13,8 +13,8 @@ successor: "Harte-Hanks (2008); Spiceworks Ziff Davis (later)"
 years_active: "1911-present"
 occurrence_count: 146
 prescience_max: 5.0
-prescience_mean: 3.59
-prescience_obs_count: 211
+prescience_mean: 3.79
+prescience_obs_count: 213
 ---
 
 # Sun Microsystems Computer Corporation (SMCC)
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Sun Microsystems acquired by Oracle Corporation for $7.4B in 2010 `[ps=5]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
-- 1996 will be an important product year for Sun because of the UltraSPARC 64-bit rollout. `[ps=5]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
-- Oracle acquired Sun Microsystems for $7.4 billion, completed January 2010, as predicted. `[ps=5]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]
+- Sun capably supports Solstice customers but 'more interested in partnering for future technology than building own new products' `[ps=5]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
 - Sun named as primary Unix competitor to RS/6000 in historical context `[ps=5]` — [[study-1997-ibm-ships-first-64-bit-rs-6000-serv-961e2c]]
 - Sun acquired by Oracle for $7.4B in 2010; Solaris/SPARC line eventually wound down `[ps=5]` — [[study-1997-ibm-ships-first-64-bit-rs-6000-serv-961e2c]]
-- NC brand never achieved hoped-for popularity; PC prices fell below $1,000 within 2 years, undercutting the NC value proposition. Oracle NC discontinued circa 2000. `[ps=5]` — [[study-1997-ibm-when-a-pc-is-simply-platform-ov-5e9364]]
-- Oracle acquired Sun Microsystems in 2010 for $7.4B including Java and MySQL `[ps=5]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
-- Linux (not Solaris) became dominant Unix-based 64-bit platform; Solaris market share declined steadily after 2000 `[ps=5]` — [[study-1997-sun-workgroup-servers-balancing-competition-and-co-cc57b7]]
-- Oracle discontinued Solaris x86 development around 2017; strategy ultimately failed to gain meaningful market share vs Linux `[ps=5]` — [[study-1997-sun-workgroup-servers-balancing-competition-and-co-cc57b7]]
-- Sun Microsystems acquired by Oracle Corporation for $7.4B in January 2010; Solaris continues as Oracle Solaris `[ps=5]` — [[study-1997-sun-workgroup-servers-balancing-competition-and-co-cc57b7]]
+- Sun fighting Microsoft on Windows NT in workgroup market while pursuing coexistence with Intel/Windows clients `[ps=5]` — [[study-1997-sun-workgroup-servers-balancing-competition-and-co-cc57b7]]
+- Sun Enterprise 450 includes necessary features to compete effectively against Wintel servers `[ps=5]` — [[study-1997-sun-workgroup-servers-balancing-competition-and-co-cc57b7]]
+- Aberdeen encouraged by Sun marketing messages and Sun's understanding it must coexist with rivals to play in enterprise market `[ps=5]` — [[study-1997-sun-workgroup-servers-balancing-competition-and-co-cc57b7]]
 - Sun acquired by Oracle 2010; SPARC/Solaris reduced to legacy status; no major new releases after Solaris 11.4 (2018) `[ps=5]` — [[study-2003-a-view-of-sun-s-2003-worldwide-analyst-conference-206a10]]
 - Linux/x86 displaced Solaris/SPARC as enterprise standard; Oracle continued strong Linux support `[ps=5]` — [[study-2003-a-view-of-sun-s-2003-worldwide-analyst-conference-206a10]]
-- on short list of preferred Unix suppliers in major corporations `[ps=5]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
-- Sun will extend commercial market presence beyond technical compute base `[ps=5]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
-- lost $2.4 billion in FY2003 after $1.85B net income in FY2000 `[ps=5]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
-- largely migrated to Linux on x86; SPARC/Solaris confined to legacy and specialized workloads `[ps=5]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
 - Solaris SMP extensions position Sun for mission-critical 7x24 Unix deployments `[ps=5]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
-- Sun became a leading Unix data warehouse platform through the late 1990s-early 2000s; UltraSPARC/Solaris widely used for Oracle data warehouses. Sun's position weakened after 2003 as x86/Linux and commodity hardware eroded Unix server market; acquired by Oracle 2010. `[ps=5]` — [[study-aberdeen-1996-sun-microsystems-decision-warehouse]]
-- Aberdeen forecasts another significant increase in Sun's revenues from commercial accounts for 1996 `[ps=5]` — [[study-aberdeen-1996-sun-microsystems-ultracomputing-business]]
-- Sun achieved peak revenues of ~$15B by FY2001; commercial Unix server leadership maintained through late 1990s before internet bust `[ps=5]` — [[study-aberdeen-1996-sun-microsystems-ultracomputing-business]]
+- SMP support will be key to growing mission-critical deployments `[ps=5]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
+- Established credibility in 1995 `[ps=5]` — [[study-aberdeen-1996-risc-unix-market]]
+- Aberdeen believes SMCC has requisite pieces to differentiate in data warehousing; expects Decision Warehouse customers to be 'spared the pain' of inadequate scalability `[ps=5]` — [[study-aberdeen-1996-sun-microsystems-decision-warehouse]]
+- Regatta transition will unleash ISV camp conflicts between AIX and OS/400 partners `[ps=5]` — [[study-sun-as400-main-report-2002-c37e2a]]
+- 1996 will be an important product year for Sun because of the UltraSPARC 64-bit rollout. `[ps=4.5]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
+- Aberdeen forecasts another significant increase in Sun's revenues from commercial accounts for 1996 `[ps=4.5]` — [[study-aberdeen-1996-sun-microsystems-ultracomputing-business]]
+- Sun is cast as the open-systems client/server originator with strong innovation, broad application availability, favorable reseller economics, and unusually strong ISV relationships. `[ps=4]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
+- web_champion_java_pioneer `[ps=4]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
+- HP and Sun endorsements consolidate support, widen distribution, add professional services `[ps=4]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Active development to reduce data center costs and complexity `[ps=4]` — [[study-2003-a-view-of-sun-s-2003-worldwide-analyst-conference-206a10]]
+- Sun most credible open systems vendor; 12+ standards org contributions vs IBM and HP proprietary histories `[ps=4]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]

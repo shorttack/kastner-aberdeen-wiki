@@ -12,7 +12,7 @@ status: "unknown"
 successor: "unknown"
 years_active: "1977-2003"
 occurrence_count: 2
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Growing Windows NT offering alongside AS/400 standard expected to grow market share `[ps=3]` — [[study-erpv2p~1-b15573]]
 - 7% `[ps=0]` — [[study-erppsp~1-31f088]]
 - 7% `[ps=0]` — [[study-erpv2p~1-b15573]]
+- Growing Windows NT offering alongside AS/400 standard expected to grow market share `[ps=0]` — [[study-erpv2p~1-b15573]]

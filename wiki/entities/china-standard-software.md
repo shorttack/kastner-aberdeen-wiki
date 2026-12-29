@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "2003-present"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Sun Java Desktop System rollout to China never approached 200M target; Sun discontinued Java Desktop development ~2006; Chinese government subsequently backed Red Flag Linux and later Kylin/UOS `[ps=5]` — [[study-comdex-2003-sun-aggressive-seattletimes--9ca4dd]]
+- Sun Java Desktop System rollout to China never approached 200M target; Sun discontinued Java Desktop development ~2006; Chinese government subsequently backed Red Flag Linux and later Kylin/UOS `[ps=-1]` — [[study-comdex-2003-sun-aggressive-seattletimes--9ca4dd]]

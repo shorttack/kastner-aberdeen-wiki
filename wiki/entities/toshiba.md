@@ -35,7 +35,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- 0.20um DRAM and 0.40um SRAM phaseout Q4 2001 `[ps=1]` — [[study-dct-personal-it-forecast-research-2001]]
-- Below Toshiba expectations [PSK disagrees] `[ps=0]` — [[study-dct-personal-it-forecast-research-2001]]
+- Below Toshiba expectations [PSK disagrees] `[ps=1]` — [[study-dct-personal-it-forecast-research-2001]]
+- 0.20um DRAM and 0.40um SRAM phaseout Q4 2001 `[ps=-1]` — [[study-dct-personal-it-forecast-research-2001]]
 - 15.6% — [[study-dct-q1-2003-pc-shipments]]
 - Toshiba Q1 2003 YoY growth: +15.6% — [[study-dct-q1-2003-pc-shipments-mx]]

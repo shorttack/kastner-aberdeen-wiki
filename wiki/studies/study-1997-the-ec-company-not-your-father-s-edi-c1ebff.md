@@ -16,11 +16,11 @@ source_file: "1997 The EC Company_ Not Your Father's EDI pr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.56
+prescience_max: 3.0
+prescience_mean: null
 prescience_obs_count: 22
 ---
 
@@ -53,15 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-019] Arthur Andersen dissolved 2002 following Enron accounting scandal `[ps=5]`
-- [OBS-011] Public Key/Private Key session encryption; symmetric session keys discarded after use `[ps=4]`
-- [OBS-014] Web-forms via Internet extended from EDI server; Internet-enabled EDI server software at partner sites `[ps=4]`
-- [OBS-017] RFC 4130 AS2 standard adopted 2005; fulfilled EC Company's internet-native EDI vision `[ps=4]`
-- [OBS-020] EDI requires EDI standards knowledge, database mapping, per-partner translation — too complex for mid-market IT staff `[ps=4]`
-- [OBS-021] $1-$5 per transaction creates ROI barrier for low-volume mid-market companies `[ps=4]`
-- [OBS-022] High initial EDI software/hardware investment deters mid-market adoption `[ps=4]`
-- [OBS-007] Indirect channel via VAR and OEM partners (Arthur Andersen, Huntington Bank, Thompson Financial, Platinum Software, PeopleSoft) `[ps=2]`
-- [OBS-018] Sterling Commerce acquired by AT&T (2000), then Oracle (2011) for $1.4B; became Oracle B2B Commerce `[ps=1]`
+- [OBS-009] Well-engineered for ease of use; 16-bit; lacks automated scheduling; not yet enterprise messaging server-class `[ps=3]`
+- [OBS-013] May break the mold of traditional EDI VAN suppliers if transaction volume achieved `[ps=3]`
 - [OBS-001] 95% `[ps=0]`
 - [OBS-002] 2% of businesses with 5+ employees `[ps=0]`
 - [OBS-003] $1.00 to $5.00 per transaction `[ps=0]`
@@ -69,9 +62,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-005] $30/month including first 25 transactions at $0.45 each additional `[ps=0]`
 - [OBS-006] $11.1 million through three rounds `[ps=0]`
 - [OBS-008] Founded 1994 as Buena Vista Software, Inc.; rebranded to The EC Company `[ps=0]`
-- [OBS-009] Well-engineered for ease of use; 16-bit; lacks automated scheduling; not yet enterprise messaging server-class `[ps=0]`
 - [OBS-010] Private extranet on outsourced UUNET infrastructure; hub-centric translation; 270 US points of presence `[ps=0]`
 - [OBS-012] Company estimates 18-24 months to profitable equilibrium on transaction volume model `[ps=0]`
-- [OBS-013] May break the mold of traditional EDI VAN suppliers if transaction volume achieved `[ps=0]`
 - [OBS-015] First venture investment by Arthur Andersen audit partnership in firm history `[ps=0]`
 - [OBS-016] The EC Company did not achieve market breakthrough; likely dissolved or quietly acquired during EDI market consolidation 1998-2002 `[ps=0]`
+- [OBS-007] Indirect channel via VAR and OEM partners (Arthur Andersen, Huntington Bank, Thompson Financial, Platinum Software, PeopleSoft) `[ps=-1]`
+- [OBS-011] Public Key/Private Key session encryption; symmetric session keys discarded after use `[ps=-1]`
+- [OBS-014] Web-forms via Internet extended from EDI server; Internet-enabled EDI server software at partner sites `[ps=-1]`
+- [OBS-017] RFC 4130 AS2 standard adopted 2005; fulfilled EC Company's internet-native EDI vision `[ps=-1]`
+- [OBS-018] Sterling Commerce acquired by AT&T (2000), then Oracle (2011) for $1.4B; became Oracle B2B Commerce `[ps=-1]`
+- [OBS-019] Arthur Andersen dissolved 2002 following Enron accounting scandal `[ps=-1]`
+- [OBS-020] EDI requires EDI standards knowledge, database mapping, per-partner translation — too complex for mid-market IT staff `[ps=-1]`
+- [OBS-021] $1-$5 per transaction creates ROI barrier for low-volume mid-market companies `[ps=-1]`
+- [OBS-022] High initial EDI software/hardware investment deters mid-market adoption `[ps=-1]`

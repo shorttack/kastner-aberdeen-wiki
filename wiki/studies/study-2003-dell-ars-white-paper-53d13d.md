@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.78
+prescience_max: 5.0
+prescience_mean: 3.82
 prescience_obs_count: 61
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-040] not core competency `[ps=4]`
+- [OBS-017] predicted `[ps=5]`
+- [OBS-023] recommended `[ps=5]`
+- [OBS-031] experience/track-record/geography/financial-strength `[ps=5]`
+- [OBS-032] recommended `[ps=5]`
+- [OBS-033] compelling `[ps=5]`
+- [OBS-040] not core competency `[ps=5]`
+- [OBS-007] $1M+ `[ps=4]`
+- [OBS-015] rising `[ps=4]`
+- [OBS-021] increasing `[ps=4]`
 - [OBS-047] The disposal plans discussed above can save an enterprise more than $1 million to $10 million annually while making your organization a poster child of environmental concern. `[ps=4]`
 - [OBS-049] The critical business process change that can literally be worth $500 to $800 (footnote where/how this comes from) per IT asset is simple: identify and retire underutilized IT assets. `[ps=4]`
-- [OBS-050] _Identity cleansing $2 (where do these numbers come from, what work goes into this?)_ IT assets must have all enterprise identification removed in preparation for asset transfer to the disposal partner. `[ps=4]`
-- [OBS-054] material and sold on the commodities market or di-rectly back to manufacturers (see Figure 1). `[ps=4]`
 - [OBS-059] A service such as Dell’s ARS saves $1.54 million and eliminates an e-waste headache. `[ps=4]`
-- [OBS-061] Without a proper plan, companies will spend $1.9 million annually to dispose of 5,000 IT devices and still expose IT (the business, not IT) to public scrutiny by not recycling. `[ps=4]`
+- [OBS-053] If multiple assets intended for recycling are placed on a pallet and shrink wrapped for pick-up by the disposal partner — the mechanism recommended for Dell ARS customers — the cost could be as low as $12 per device. `[ps=3.5]`
+- [OBS-014] 36 months `[ps=3]`
+- [OBS-019] increasing `[ps=3]`
 - [OBS-042] Illegal in several states; forecast to be illegal in most states `[ps=3]`
-- [OBS-048] Doing disk cleansing is a major expense at an average cost of $126 per disk. `[ps=3]`
+- [OBS-046] Should your enterprise need to dispose of 5,000 units, the cost will be $1.94 million. `[ps=2]`
+- [OBS-056] Compare these $28 to $67 costs to the whole Dell ARS program, which charges a flat rate of $69 including identity and disk data cleansing, and you can see the economic benefits of ARS. (*This is a very confusing comparison) `[ps=2]`
+- [OBS-061] Without a proper plan, companies will spend $1.9 million annually to dispose of 5,000 IT devices and still expose IT (the business, not IT) to public scrutiny by not recycling. `[ps=2]`
 - [OBS-001] $387+ `[ps=0]`
 - [OBS-002] $49/unit `[ps=0]`
 - [OBS-003] $69/unit `[ps=0]`
 - [OBS-004] 9.6%/month `[ps=0]`
 - [OBS-005] 400M+ units `[ps=0]`
 - [OBS-006] >25% `[ps=0]`
-- [OBS-007] $1M+ `[ps=0]`
-- [OBS-008] $1.54M `[ps=0]`
-- [OBS-009] $16-$185/drive `[ps=0]`
-- [OBS-010] 2h 40m `[ps=0]`
-- [OBS-011] 6h+ `[ps=0]`
-- [OBS-012] $12-$198/unit `[ps=0]`
-- [OBS-013] $368/year `[ps=0]`
-- [OBS-014] 36 months `[ps=0]`
-- [OBS-015] rising `[ps=0]`
-- [OBS-016] confirmed `[ps=0]`

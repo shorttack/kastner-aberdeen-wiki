@@ -12,7 +12,7 @@ status: "unknown"
 successor: "marchFIRST (merged 2000, bankrupt 2001)"
 years_active: "1984-2001"
 occurrence_count: 3
-prescience_max: 2.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Merged with USinternetworking to form marchFIRST (2000); bankrupt 2001 `[ps=2]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - $120 million `[ps=0]` — [[study-erppsp~1-31f088]]
+- Merged with USinternetworking to form marchFIRST (2000); bankrupt 2001 `[ps=-1]` — [[study-aberdeen-1997-acceleratedsap-strategy]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.14
+prescience_mean: 4.0
 prescience_obs_count: 15
 ---
 
@@ -51,18 +51,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Programmers 1960s-1970s used 2-digit years to save memory; practice persisted into 1980s-1990s for backward compatibility `[ps=5]`
-- [OBS-005] Secure trusted external assistance; professional service providers already planning fee increases for 1997-1999 `[ps=5]`
-- [OBS-008] Finding all corrupt date fields in integrated hardware, software, and network equipment is immense challenge `[ps=5]`
-- [OBS-010] Crash buying sprees mid-1997 through mid-1999; professional Y2K service fees to increase 1997-1999 due to staff scarcity `[ps=5]`
-- [OBS-013] Contrary to fears, few major errors occurred in 2000; limited outages attributed to pre-emptive remediation spending `[ps=5]`
-- [OBS-014] Major retailers including Wal-Mart did enforce Y2K compliance requirements on suppliers; supply chain compliance became industry standard `[ps=5]`
-- [OBS-015] Start now; establish urgency; get external help; ensure business continuity during remediation `[ps=5]`
-- [OBS-003] Wal-Mart will not allow vendor near stores without proof of Y2K readiness for integrated inventory/provisioning systems `[ps=4]`
-- [OBS-004] Require comprehensive and proactive plan; marshal collective Year 2000 efforts with real urgency `[ps=4]`
-- [OBS-007] Winners: executives who find opportunity in Y2K change; Losers: executives who delay and scramble reactively `[ps=4]`
-- [OBS-012] Global Y2K spending estimated $300-600 billion; U.S. federal spending ~$7.5B; corporate ~$134B in U.S. `[ps=4]`
-- [OBS-002] Y2K is about competitive advantage (shelf space, market position) as much as technology; senior executives must lead `[ps=3]`
-- [OBS-009] Majority of senior enterprise managers will understand Y2K severity by early 1997 `[ps=2]`
-- [OBS-011] Non-Y2K-safe businesses will lose competitive ground to Y2K-ready competitors; some corporate viability at risk `[ps=2]`
-- [OBS-006] Insist day-to-day business operations experience minimal disruption during Y2K remediation `[ps=0]`
+- [OBS-002] Y2K is about competitive advantage (shelf space, market position) as much as technology; senior executives must lead `[ps=5]`
+- [OBS-004] Require comprehensive and proactive plan; marshal collective Year 2000 efforts with real urgency `[ps=5]`
+- [OBS-007] Winners: executives who find opportunity in Y2K change; Losers: executives who delay and scramble reactively `[ps=5]`
+- [OBS-006] Insist day-to-day business operations experience minimal disruption during Y2K remediation `[ps=4]`
+- [OBS-009] Majority of senior enterprise managers will understand Y2K severity by early 1997 `[ps=3]`
+- [OBS-010] Crash buying sprees mid-1997 through mid-1999; professional Y2K service fees to increase 1997-1999 due to staff scarcity `[ps=3]`
+- [OBS-011] Non-Y2K-safe businesses will lose competitive ground to Y2K-ready competitors; some corporate viability at risk `[ps=3]`
+- [OBS-001] Programmers 1960s-1970s used 2-digit years to save memory; practice persisted into 1980s-1990s for backward compatibility `[ps=-1]`
+- [OBS-003] Wal-Mart will not allow vendor near stores without proof of Y2K readiness for integrated inventory/provisioning systems `[ps=-1]`
+- [OBS-005] Secure trusted external assistance; professional service providers already planning fee increases for 1997-1999 `[ps=-1]`
+- [OBS-008] Finding all corrupt date fields in integrated hardware, software, and network equipment is immense challenge `[ps=-1]`
+- [OBS-012] Global Y2K spending estimated $300-600 billion; U.S. federal spending ~$7.5B; corporate ~$134B in U.S. `[ps=-1]`
+- [OBS-013] Contrary to fears, few major errors occurred in 2000; limited outages attributed to pre-emptive remediation spending `[ps=-1]`
+- [OBS-014] Major retailers including Wal-Mart did enforce Y2K compliance requirements on suppliers; supply chain compliance became industry standard `[ps=-1]`
+- [OBS-015] Start now; establish urgency; get external help; ensure business continuity during remediation `[ps=-1]`

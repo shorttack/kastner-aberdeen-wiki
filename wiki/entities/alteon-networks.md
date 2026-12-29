@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Nortel Networks (2000)"
 years_active: "1996-2000"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Alteon profiled as high-speed networking newcomer focused on Gigabit Ethernet switches `[ps=4]` — [[study-networ~1-96462b]]
+- Alteon profiled as high-speed networking newcomer focused on Gigabit Ethernet switches `[ps=0]` — [[study-networ~1-96462b]]

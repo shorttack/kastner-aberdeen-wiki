@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.83
+prescience_mean: 4.0
 prescience_obs_count: 9
 ---
 
@@ -53,12 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] AMD64/x86-64 became the dominant desktop and server ISA: Windows XP x64 Edition shipped Apr 2005, Intel adopted EM64T 2004, AMD64 displaced IA-64 in server market by 2006 — fully validating the 2003 inflection. `[ps=5]`
-- [OBS-009] Microsoft shipped Windows XP Professional x64 Edition Apr 25 2005 — roughly 18 months after this article, matching Kastner's 'tune in a year from now' call. But mainstream 64-bit consumer adoption waited until Windows 7 (Oct 2009). `[ps=5]`
+- [OBS-001] Tune in a year from now, and then we'll have a better idea of how these chips run on real-world, 64-bit applications. `[ps=5]`
+- [OBS-002] Apple developers are sure to develop programs quickly to take advantage of 64-bit computing. But for Athlon64, the market is still unknown because Microsoft's 64-bit version of Windows XP has yet to arrive. `[ps=4]`
 - [OBS-004] That means users really aren't getting any benefit out of 64-bit instructions on Athlon or Apple. Neither Apple nor AMD users are truly taking advantage of 64-bit computing at this point, largely because of the lack of applications optimized for the technology. `[ps=4]`
 - [OBS-006] Gartner's Martin Reynolds: memory bandwidth rather than raw processing speed delivered Opteron's Photoshop win; Apple's value is well beyond pure processor speed. `[ps=4]`
-- [OBS-007] Apple announced Intel transition WWDC Jun 2005, shipped first Intel Macs Jan 2006, completed transition by Aug 2006 — validating Kastner's implicit skepticism that PowerPC G5 would retain a unique performance position. Power Mac Pro with Intel Xeon shipped Aug 2006. `[ps=4]`
-- [OBS-002] Apple developers are sure to develop programs quickly to take advantage of 64-bit computing. But for Athlon64, the market is still unknown because Microsoft's 64-bit version of Windows XP has yet to arrive. `[ps=1]`
-- [OBS-001] Tune in a year from now, and then we'll have a better idea of how these chips run on real-world, 64-bit applications. `[ps=0]`
-- [OBS-003] Apple's G5 might in fact have been the fastest PC on the day it was made available; AMD's Athlon is a very competitive chip priced at a heady level for AMD. `[ps=0]`
+- [OBS-003] Apple's G5 might in fact have been the fastest PC on the day it was made available; AMD's Athlon is a very competitive chip priced at a heady level for AMD. `[ps=3]`
 - [OBS-005] PC World tests: Athlon 64 beat Apple Power Mac G5 and Intel Pentium 4 on Word, Premiere 6, Quake III frames-per-second, and (Opteron dual) Photoshop 7.0.1. `[ps=0]`
+- [OBS-007] Apple announced Intel transition WWDC Jun 2005, shipped first Intel Macs Jan 2006, completed transition by Aug 2006 — validating Kastner's implicit skepticism that PowerPC G5 would retain a unique performance position. Power Mac Pro with Intel Xeon shipped Aug 2006. `[ps=-1]`
+- [OBS-008] AMD64/x86-64 became the dominant desktop and server ISA: Windows XP x64 Edition shipped Apr 2005, Intel adopted EM64T 2004, AMD64 displaced IA-64 in server market by 2006 — fully validating the 2003 inflection. `[ps=-1]`
+- [OBS-009] Microsoft shipped Windows XP Professional x64 Edition Apr 25 2005 — roughly 18 months after this article, matching Kastner's 'tune in a year from now' call. But mainstream 64-bit consumer adoption waited until Windows 7 (Oct 2009). `[ps=-1]`

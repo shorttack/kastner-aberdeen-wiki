@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "dominant"
 occurrence_count: 1
-prescience_max: 1.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Prediction proved accurate; e-commerce became dominant channel within 5 years. `[ps=1]` — [[study-retail~1-d5de79]]
-- critical mandatory channel `[ps=0]` — [[study-retail~1-d5de79]]
+- critical mandatory channel `[ps=4]` — [[study-retail~1-d5de79]]
+- Prediction proved accurate; e-commerce became dominant channel within 5 years. `[ps=-1]` — [[study-retail~1-d5de79]]

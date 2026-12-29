@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.58
+prescience_max: 4.0
+prescience_mean: 3.22
 prescience_obs_count: 15
 ---
 
@@ -53,18 +53,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] CORBA declined to niche status by mid-2000s `[ps=5]`
-- [OBS-014] Confirmed: Internet became dominant platform `[ps=5]`
-- [OBS-001] Immature/Overhyped `[ps=4]`
-- [OBS-006] Low performance products `[ps=4]`
-- [OBS-007] Industry has not clearly made business case `[ps=4]`
-- [OBS-010] Partially correct: replaced by web services `[ps=4]`
-- [OBS-015] Modular code/data objects enable flexibility `[ps=4]`
+- [OBS-003] Limited/Contested `[ps=4]`
+- [OBS-013] Internet will be key deployment target for DOT `[ps=4]`
+- [OBS-001] Immature/Overhyped `[ps=3]`
 - [OBS-002] Strategic future value confirmed `[ps=3]`
-- [OBS-005] Products often immature and unintegrated `[ps=3]`
-- [OBS-013] Internet will be key deployment target for DOT `[ps=3]`
-- [OBS-009] Will deliver long-term benefits `[ps=2]`
-- [OBS-011] CORBA implied as viable standard path `[ps=2]`
-- [OBS-003] Limited/Contested `[ps=0]`
-- [OBS-004] Limited/Contested `[ps=0]`
-- [OBS-008] Adopt DOT pragmatically for Internet apps `[ps=0]`
+- [OBS-004] Limited/Contested `[ps=3]`
+- [OBS-007] Industry has not clearly made business case `[ps=3]`
+- [OBS-008] Adopt DOT pragmatically for Internet apps `[ps=3]`
+- [OBS-011] CORBA implied as viable standard path `[ps=3]`
+- [OBS-015] Modular code/data objects enable flexibility `[ps=3]`
+- [OBS-005] Products often immature and unintegrated `[ps=-1]`
+- [OBS-006] Low performance products `[ps=-1]`
+- [OBS-009] Will deliver long-term benefits `[ps=-1]`
+- [OBS-010] Partially correct: replaced by web services `[ps=-1]`
+- [OBS-012] CORBA declined to niche status by mid-2000s `[ps=-1]`
+- [OBS-014] Confirmed: Internet became dominant platform `[ps=-1]`

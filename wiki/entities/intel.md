@@ -13,8 +13,8 @@ successor: ""
 years_active: "1968-present"
 occurrence_count: 213
 prescience_max: 5.0
-prescience_mean: 3.85
-prescience_obs_count: 399
+prescience_mean: 3.94
+prescience_obs_count: 401
 ---
 
 # Intel Corporation
@@ -49,13 +49,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- IA-64 Itanium never achieved mass market; Intel discontinued Itanium in July 2021; Aberdeen's conditional 64-bit prediction never triggered `[ps=5]` — [[study-1998-microsoft-windows-nt-5-0-a-planning-guide-cd9d08]]
-- Launched Centrino platform integrating 802.11b/g; major market success `[ps=5]` — [[study-2002-802-11a-b-wireless-comes-of-age-6a071d]]
-- Intel shifting focus to PCI Express development as primary I/O strategy `[ps=5]` — [[study-2002-does-intel-s-decision-not-to-manufactur-iniband-si-0bd64b]]
-- PCI Express became universal server bus standard replacing PCI and AGP `[ps=5]` — [[study-2002-does-intel-s-decision-not-to-manufactur-iniband-si-0bd64b]]
 - Intel ended Itanium shipments July 2021; architecture discontinued `[ps=5]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
-- More than 2 billion/year by end of 2010s `[ps=5]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
-- Millions of SSDs; rapid adoption by mid-decade `[ps=5]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
+- business-only `[ps=5]` — [[study-2003-intel-consumer-lt-10-5-8c346e]]
+- Approaching 1 billion units/year by mid-decade `[ps=5]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
+- Big hype trend; Salesforce.com as leading example `[ps=5]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
+- Rackspace and electrical requirements are hard barriers to expansion `[ps=5]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
+- Most difficult technology challenge; programmers slow to parallelize `[ps=5]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
+- business-norm `[ps=5]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
+- cost-effective-third-party `[ps=5]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
+- spend-smart;do-more;be-more-secure `[ps=5]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - Tick-tock abandoned 2016; smartphone exit 2019; Itanium discontinued 2021; foundry pivot 2021; AI compute open `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Standardized x86 + open OS + volume economics will displace proprietary minicomputer/server architectures `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Economics of standardized x86 architecture plus open OS would overcome proprietary minicomputers `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
@@ -67,5 +69,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - P4 with HT became dominant Intel desktop CPU `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Pentium 4 reached 3.6 GHz with Prescott / P4 560 June 2004 `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Shipped EM64T in Xeon/P4 in 2004-2005 `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
-- Core 2 Duo Conroe July 2006, ending P4 era `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
-- Centrino + long battery life mainstream business laptops `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]

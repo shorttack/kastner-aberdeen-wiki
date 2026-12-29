@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 3
 prescience_max: 4.0
-prescience_mean: 3.33
+prescience_mean: null
 prescience_obs_count: 9
 ---
 
@@ -24,12 +24,12 @@ prescience_obs_count: 9
 
 ## Top observations
 
-- 10-fold speed increase over Dynabus predecessor `[ps=4]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
-- Direct processor-to-processor, processor-to-device, device-to-device data flow; eliminates bottlenecks `[ps=4]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
-- Fault tolerance and self-checking inherent to architecture `[ps=4]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
-- Fast I/O turnaround for quicker transaction response times `[ps=4]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
-- Configurable in hypercubes, meshes and trees `[ps=3]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
-- 150 terabytes per second theoretical data-connection bandwidth `[ps=1]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
-- Tandem-provided ServerNet message services considerably faster than Wolfpack's TCP/IP Winsock messaging; enables high-bandwidth low-latency cluster interconnect `[ps=0]` — [[study-1997-tandem-s-nonstop-software-enterprise-clustering-fo-815776]]
+- Tandem-provided ServerNet message services considerably faster than Wolfpack's TCP/IP Winsock messaging; enables high-bandwidth low-latency cluster interconnect `[ps=4]` — [[study-1997-tandem-s-nonstop-software-enterprise-clustering-fo-815776]]
 - $250 million `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]
 - 32% `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]
+- 150 terabytes per second theoretical data-connection bandwidth `[ps=-1]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
+- 10-fold speed increase over Dynabus predecessor `[ps=-1]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
+- Direct processor-to-processor, processor-to-device, device-to-device data flow; eliminates bottlenecks `[ps=-1]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
+- Configurable in hypercubes, meshes and trees `[ps=-1]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
+- Fault tolerance and self-checking inherent to architecture `[ps=-1]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]
+- Fast I/O turnaround for quicker transaction response times `[ps=-1]` — [[study-aberdeen-1996-tandem-vision-21st-century-electronic-business]]

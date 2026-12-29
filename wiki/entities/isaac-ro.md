@@ -12,7 +12,7 @@ status: "unknown"
 successor: "Deferred Review"
 years_active: "2000s-present"
 occurrence_count: 8
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -35,8 +35,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Microsoft Tablet PC initiative discussed as a strategic platform bet by Microsoft to extend Windows into pen-centric form factors. `[ps=4]` — [[study-microsoft-s-future-paths-6-f86f30]]
-- Program compares Microsoft's Pocket PC to Palm Pilot; Microsoft pursuing a two-pronged approach and targeted markets distinct from Palm's. `[ps=3]` — [[study-microsoft-s-future-paths-6-f86f30]]
+- Implications of Microsoft's MiPad and 'Dr. Who' speech research initiatives; current technology limitations discussed. `[ps=5]` — [[study-microsoft-s-future-paths-6-f86f30]]
+- Program compares Microsoft's Pocket PC to Palm Pilot; Microsoft pursuing a two-pronged approach and targeted markets distinct from Palm's. `[ps=3.5]` — [[study-microsoft-s-future-paths-6-f86f30]]
 - Research Associate, Emerging Technologies Intelligence Group `[ps=0]` — [[study-dct-webinar-announcement-2002-11]]
-- Implications of Microsoft's MiPad and 'Dr. Who' speech research initiatives; current technology limitations discussed. `[ps=0]` — [[study-microsoft-s-future-paths-6-f86f30]]
 - Research Analyst, Aberdeen Group `[ps=0]` — [[study-watchit-psk-aberdeen-cro-presenter-2002--5843bc]]
+- Microsoft Tablet PC initiative discussed as a strategic platform bet by Microsoft to extend Windows into pen-centric form factors. `[ps=-1]` — [[study-microsoft-s-future-paths-6-f86f30]]

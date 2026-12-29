@@ -12,8 +12,8 @@ status: "dissolved"
 successor: "Bankruptcy 2006; assets acquired by Rackable Systems (2009 for $25M); renamed SGI; then acquired by HPE (2016)"
 years_active: "1981-2009"
 occurrence_count: 23
-prescience_max: 5.0
-prescience_mean: 3.27
+prescience_max: 4.0
+prescience_mean: 3.14
 prescience_obs_count: 27
 ---
 
@@ -45,23 +45,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Unix workstation market share collapsed through late 1990s-2000s as Windows NT workstations captured low-end and mid-range; SGI revenue declined from $2.5B in 1997 to bankruptcy filings in 2006 and 2009 `[ps=5]` — [[study-aberdeen-1996-digitals-personal-workstation-new-markets-channels]]
-- SGI exited traditional Unix workstation market by early 2000s; company filed bankruptcy in 2006 and 2009; acquired by Rackable Systems 2009, then HPE 2016 `[ps=5]` — [[study-aberdeen-1996-hp-vectra-xw-personal-workstation]]
-- Improvements in IS support and service required for enterprise acceptance `[ps=5]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
-- SGI filed Chapter 11 bankruptcy in May 2006; failed to overcome workstation-culture and enterprise support barriers; commodity Linux/Intel clusters displaced high-end Unix workstations `[ps=5]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
-- 10x_improvement_100k_sgi_vs_10k_nt `[ps=4]` — [[study-1997-datafocus'-nutcracker--enterprise-c-bfc11e]]
-- SGI filed Chapter 11 in May 2006 and again in April 2009 (Chapter 7/liquidation). Assets acquired by Rackable Systems (which renamed itself SGI). Aberdeen's criticism of SGI's NT transition proved accurate. `[ps=4]` — [[study-1997-digital-ramps-up-for-the-leadership-fb5854]]
-- SGI went bankrupt 2006/2009 and never became a backup/restore technology leader. The fast backup market was led by disk-based backup vendors (EMC, NetApp, Symantec), not traditional HPTC vendors. `[ps=4]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
 - Aberdeen: Vectra XW poses a legitimate price/performance threat to low-end Unix workstations; SGI/Sun Unix-only stance is a risk `[ps=4]` — [[study-aberdeen-1996-hp-vectra-xw-personal-workstation]]
-- SGI beginning all-out push to focus on enterprise-scale business customers; improving IS support/service; customizing for vertical markets (financial/telecom) `[ps=4]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
-- SGI must overcome its technical-workstation culture to succeed in enterprise commercial markets `[ps=4]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
-- SGI recognizing increasing shift from technical/workstation revenues to commercial revenues; beginning enterprise push `[ps=4]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
-- Declining market share; financial and management turmoil; undercut by Sun HP and NT-on-Intel `[ps=4]` — [[study-workst~1-d22401]]
-- Highly scalable with high-bandwidth bus; VLM and complex-data support; strong TPC-C benchmark results `[ps=3]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
-- IS buyers should keep a closer eye on SGI servers for performance-critical buying decisions; monitor but wait for enterprise readiness `[ps=3]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
-- Lack of NT transition commitment differentiates from Digital `[ps=2]` — [[study-1997-digital-ramps-up-for-the-leadership-fb5854]]
-- SGI among first competitors in fast backup/restore market `[ps=2]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
-- SGI particularly strong in financial and telecommunications verticals; customization for these markets underway `[ps=2]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
-- SGI servers could become attractive alternative for high-end data warehouses, web servers, and ORDBMS applications if cultural and support barriers are overcome `[ps=2]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
-- Recent barnburner TPC-C benchmark result cited as proof of commercial-scale performance `[ps=2]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
+- IS buyers should keep a closer eye on SGI servers for performance-critical buying decisions; monitor but wait for enterprise readiness `[ps=4]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
+- SGI's lack of NT commitment gives Digital sustained competitive edge `[ps=3]` — [[study-1997-digital-ramps-up-for-the-leadership-fb5854]]
+- SGI among first competitors in fast backup/restore market `[ps=3]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
+- SGI must overcome its technical-workstation culture to succeed in enterprise commercial markets `[ps=3]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
+- Declining market share; financial and management turmoil; undercut by Sun HP and NT-on-Intel `[ps=3]` — [[study-workst~1-d22401]]
 - SGI introducing integrated set of data mining products, clustering software, and third-party relationships — competing directly with IBM's recent data-mining entry `[ps=2]` — [[study-upgrades-boost-database-market-iweek-fol-f19804]]
+- Lack of NT transition commitment differentiates from Digital `[ps=0]` — [[study-1997-digital-ramps-up-for-the-leadership-fb5854]]
+- 25309 `[ps=0]` — [[study-1998as400-1-146289]]
+- $140 `[ps=0]` — [[study-1998as400-1-146289]]
+- 2 gigabytes `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
+- 500-600 tpm `[ps=0]` — [[study-aberdeen-1996-hp-9000-enterprise-server-64bit-pa8000]]
+- Acquired by Silicon Graphics 1992 `[ps=0]` — [[study-nti-2-open-systems-1dd3af]]
+- 10x_improvement_100k_sgi_vs_10k_nt `[ps=-1]` — [[study-1997-datafocus'-nutcracker--enterprise-c-bfc11e]]
+- SGI filed Chapter 11 in May 2006 and again in April 2009 (Chapter 7/liquidation). Assets acquired by Rackable Systems (which renamed itself SGI). Aberdeen's criticism of SGI's NT transition proved accurate. `[ps=-1]` — [[study-1997-digital-ramps-up-for-the-leadership-fb5854]]
+- SGI went bankrupt 2006/2009 and never became a backup/restore technology leader. The fast backup market was led by disk-based backup vendors (EMC, NetApp, Symantec), not traditional HPTC vendors. `[ps=-1]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
+- Unix workstation market share collapsed through late 1990s-2000s as Windows NT workstations captured low-end and mid-range; SGI revenue declined from $2.5B in 1997 to bankruptcy filings in 2006 and 2009 `[ps=-1]` — [[study-aberdeen-1996-digitals-personal-workstation-new-markets-channels]]
+- Silicon Graphics maintains Unix-only position in technical computing; no NT commitment `[ps=-1]` — [[study-aberdeen-1996-hp-vectra-xw-personal-workstation]]
+- SGI exited traditional Unix workstation market by early 2000s; company filed bankruptcy in 2006 and 2009; acquired by Rackable Systems 2009, then HPE 2016 `[ps=-1]` — [[study-aberdeen-1996-hp-vectra-xw-personal-workstation]]
+- Highly scalable with high-bandwidth bus; VLM and complex-data support; strong TPC-C benchmark results `[ps=-1]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]

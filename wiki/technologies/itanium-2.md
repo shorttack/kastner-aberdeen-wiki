@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Intel discontinued Itanium shipments July 29, 2021. HPE ended Itanium/Integrity server support December 31, 2025. Architecture is fully discontinued.', 'source': 'https://www.theregister.com/2019/02/01/intel_kills_itanium_again/'}"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.22
+prescience_mean: null
 prescience_obs_count: 20
 ---
 
@@ -27,14 +27,8 @@ prescience_obs_count: 20
 ## Top observations
 
 - Intel ended Itanium shipments July 2021; architecture discontinued `[ps=5]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
-- surround/extend (not migrate/replace) `[ps=4]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- migration risk (30%) and technology roadmap risk (26%) `[ps=3]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- 1000+ key business apps; 50+ platforms `[ps=2]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- double or more throughput on same workload `[ps=2]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- 66% indifferent; 24% prefer Itanium; 9% prefer Xeon `[ps=1]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- 1/3 of equivalent mainframe; 3-month payback `[ps=1]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- place Itanium on equal footing with mainframe in buying decisions `[ps=1]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- ready and desirable for mainframe-class workloads; 30-40% of users will migrate `[ps=1]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- ready and desirable for mainframe-class workloads; 30-40% of users will migrate `[ps=3]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- place Itanium on equal footing with mainframe in buying decisions `[ps=2]` — [[study-intelitaniummfewp1[1]-773ea2]]
 - high-end server performance breakthrough `[ps=0]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
 - July 2002 `[ps=0]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
 - 30-100% better (Intel estimate) `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]
@@ -46,3 +40,9 @@ prescience_obs_count: 20
 - close to order of magnitude `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]
 - WebSphere 48%; Linux 43%; OLTP 42%; app dev 41%; tech/sci CPU 40% `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]
 - [UNVERIFIED] `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- 1000+ key business apps; 50+ platforms `[ps=-1]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- migration risk (30%) and technology roadmap risk (26%) `[ps=-1]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- surround/extend (not migrate/replace) `[ps=-1]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- 66% indifferent; 24% prefer Itanium; 9% prefer Xeon `[ps=-1]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- double or more throughput on same workload `[ps=-1]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- 1/3 of equivalent mainframe; 3-month payback `[ps=-1]` — [[study-intelitaniummfewp1[1]-773ea2]]

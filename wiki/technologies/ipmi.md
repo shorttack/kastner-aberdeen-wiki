@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- 150+ adopter companies as of 2003; IPMI, in use since 1998, is one of the tools used to build systems-management products lowering data center server-management costs. `[ps=5]` — [[study-planningforemergingindustry-6-40decb]]
-- IPMI v1.5 (released 2001): message-passing architecture and extensions for monitoring and reporting across data center LANs and remote serial ports — enabling comprehensive enterprise systems management. `[ps=3]` — [[study-planningforemergingindustry-6-40decb]]
-- IPMI 1.5 benefits: release-level insulation between hardware and software changes; common user interfaces for LAN/WAN and dial-up; predictive failure alerts; self-healing; improved auto-provisioning; improved asset tracking; storage management/virtualization support. `[ps=3]` — [[study-planningforemergingindustry-6-40decb]]
-- should be mandatory for enterprise server evaluation `[ps=0]` — [[study-planningforemergingindustry-6-40decb]]
+- should be mandatory for enterprise server evaluation `[ps=5]` — [[study-planningforemergingindustry-6-40decb]]
+- IPMI v1.5 (released 2001): message-passing architecture and extensions for monitoring and reporting across data center LANs and remote serial ports — enabling comprehensive enterprise systems management. `[ps=-1]` — [[study-planningforemergingindustry-6-40decb]]
+- 150+ adopter companies as of 2003; IPMI, in use since 1998, is one of the tools used to build systems-management products lowering data center server-management costs. `[ps=-1]` — [[study-planningforemergingindustry-6-40decb]]
+- IPMI 1.5 benefits: release-level insulation between hardware and software changes; common user interfaces for LAN/WAN and dial-up; predictive failure alerts; self-healing; improved auto-provisioning; improved asset tracking; storage management/virtualization support. `[ps=-1]` — [[study-planningforemergingindustry-6-40decb]]

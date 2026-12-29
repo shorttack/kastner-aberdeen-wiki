@@ -16,11 +16,11 @@ source_file: "1997 Industry-Matematik International Corp pr..pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.22
+prescience_mean: 4.0
 prescience_obs_count: 20
 ---
 
@@ -53,15 +53,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Oracle completed hostile acquisition of PeopleSoft for $10.3B in January 2005 `[ps=5]`
-- [OBS-013] Baan acquired by Invensys 2000; later became part of Infor via SSA GT `[ps=5]`
-- [OBS-016] SAP acquired Business Objects for $6.78B in 2007 `[ps=5]`
-- [OBS-018] Must manage: broader product portfolios, multi-national distributors, faster delivery, promotions, lower inventory `[ps=5]`
-- [OBS-020] i2 merged with JDA Software 2010; JDA rebranded Blue Yonder 2020; Panasonic acquired 2021 `[ps=5]`
-- [OBS-008] Current: read-only browser integration; roadmap: order entry/update, Java interactivity, security `[ps=4]`
-- [OBS-011] SAP became dominant ERP suite vendor; market cap ~$250B in 2024 `[ps=4]`
-- [OBS-006] Feature-rich promotions management differentiating System ESS in CPG market `[ps=3]`
-- [OBS-010] Aberdeen considers IMI well-poised to be leading provider of demand-chain order fulfillment solutions `[ps=2]`
+- [OBS-005] Positive: manages information flow from customer back through manufacturing enterprise `[ps=5]`
+- [OBS-006] Feature-rich promotions management differentiating System ESS in CPG market `[ps=4]`
+- [OBS-010] Aberdeen considers IMI well-poised to be leading provider of demand-chain order fulfillment solutions `[ps=3]`
 - [OBS-001] $40 million `[ps=0]`
 - [OBS-002] $18 million `[ps=0]`
 - [OBS-003] $33 million working capital `[ps=0]`
@@ -71,5 +65,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-014] IMI renamed Aptean AB ~2012; rebranded back to Industri-Matematik International AB March 2019 `[ps=0]`
 - [OBS-015] Priveq became majority owner of IMI January 2021; enabled acquisition-driven growth `[ps=0]`
 - [OBS-017] IMI celebrates 60 years in 2026; six acquisitions since 2021; offices in four countries; doubled revenue and headcount `[ps=0]`
+- [OBS-018] Must manage: broader product portfolios, multi-national distributors, faster delivery, promotions, lower inventory `[ps=0]`
 - [OBS-019] Significant Fortune 500 customer wins; consistent high scores in CPG demand-chain evaluations `[ps=0]`
-- [OBS-005] Positive: manages information flow from customer back through manufacturing enterprise `[ps=-1]`
+- [OBS-008] Current: read-only browser integration; roadmap: order entry/update, Java interactivity, security `[ps=-1]`
+- [OBS-011] SAP became dominant ERP suite vendor; market cap ~$250B in 2024 `[ps=-1]`
+- [OBS-012] Oracle completed hostile acquisition of PeopleSoft for $10.3B in January 2005 `[ps=-1]`
+- [OBS-013] Baan acquired by Invensys 2000; later became part of Infor via SSA GT `[ps=-1]`
+- [OBS-016] SAP acquired Business Objects for $6.78B in 2007 `[ps=-1]`
+- [OBS-020] i2 merged with JDA Software 2010; JDA rebranded Blue Yonder 2020; Panasonic acquired 2021 `[ps=-1]`

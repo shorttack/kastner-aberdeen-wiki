@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.83
+prescience_mean: 4.12
 prescience_obs_count: 15
 ---
 
@@ -53,18 +53,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] We cannot control a category; we will fail if we try to 'own' the IP as no one else will want to play; encourage influencers to create modify rename our ideas `[ps=5]`
-- [OBS-001] Step 1: Define; Step 2: Differentiate; Step 3: Debunk alternative market evolution; Step 4: Define argument position and messages; Step 5: Deliver to market influencers; Step 6: Create awareness and reinforcement; Step 7: Evangelize with end-user influencers; Step 8: Measure it and report it; Step 9: Let influencers take over thought leadership; Step 10: Nurture `[ps=4]`
-- [OBS-002] A category is a distinct market segment which is watched and measured independently of other segments by market influencers: Wall Street industry analysts press consultants `[ps=4]`
+- [OBS-005] Why won't existing categories evolve to fill the supposed role of the new category? (SCSI capacity increases and good enough ATA filling middle must be addressed) `[ps=5]`
 - [OBS-004] There must be a supportable argument to justify the 'cost' of creating the category; category must have clear definition and differentiation from other segments `[ps=4]`
-- [OBS-005] Why won't existing categories evolve to fill the supposed role of the new category? (SCSI capacity increases and good enough ATA filling middle must be addressed) `[ps=4]`
-- [OBS-008] If it's measured and reported as a separate category it will likely become a separate category `[ps=4]`
-- [OBS-011] Influential end user customers; ecosystem partners; industry associations (SNIA); industry events/trade shows; Wall Street and industry analysts; press `[ps=4]`
-- [OBS-013] Key component of awareness building is tracking and reporting on growth and emergence of new category: revenue units industry players `[ps=4]`
-- [OBS-014] [long-term marketing outreach program for growing and sustaining the category] `[ps=4]`
-- [OBS-015] We will fail if we try to own the IP; successful categories require open thought leadership that others can adopt `[ps=4]`
-- [OBS-007] Size; Growth; Revenues; Taking share from existing categories; Winners and losers `[ps=3]`
-- [OBS-009] Aberdeen helped create CRM category which took off once Gartner bought in and made it their own; apply same model to midline `[ps=2]`
+- [OBS-010] We cannot control a category; we will fail if we try to 'own' the IP as no one else will want to play; encourage influencers to create modify rename our ideas `[ps=4]`
+- [OBS-015] We will fail if we try to own the IP; successful categories require open thought leadership that others can adopt `[ps=3.5]`
 - [OBS-003] Midrange computers; storage area networks; Customer Relationship Management; relational databases; application servers `[ps=0]`
+- [OBS-008] If it's measured and reported as a separate category it will likely become a separate category `[ps=0]`
 - [OBS-012] Multiple slides contain placeholder text (Midline Definition: [Define here]; [Midline differentiation here]; [David: why won't SCSI fill the middle?]) `[ps=0]`
+- [OBS-001] Step 1: Define; Step 2: Differentiate; Step 3: Debunk alternative market evolution; Step 4: Define argument position and messages; Step 5: Deliver to market influencers; Step 6: Create awareness and reinforcement; Step 7: Evangelize with end-user influencers; Step 8: Measure it and report it; Step 9: Let influencers take over thought leadership; Step 10: Nurture `[ps=-1]`
+- [OBS-002] A category is a distinct market segment which is watched and measured independently of other segments by market influencers: Wall Street industry analysts press consultants `[ps=-1]`
 - [OBS-006] Disguise the source and let analysts buy in; Wall Street: Maxtor starts reporting midline units separately `[ps=-1]`
+- [OBS-007] Size; Growth; Revenues; Taking share from existing categories; Winners and losers `[ps=-1]`
+- [OBS-009] Aberdeen helped create CRM category which took off once Gartner bought in and made it their own; apply same model to midline `[ps=-1]`
+- [OBS-011] Influential end user customers; ecosystem partners; industry associations (SNIA); industry events/trade shows; Wall Street and industry analysts; press `[ps=-1]`
+- [OBS-013] Key component of awareness building is tracking and reporting on growth and emergence of new category: revenue units industry players `[ps=-1]`
+- [OBS-014] [long-term marketing outreach program for growing and sustaining the category] `[ps=-1]`

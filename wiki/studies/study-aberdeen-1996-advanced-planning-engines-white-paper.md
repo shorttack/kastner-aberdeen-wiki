@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.73
+prescience_mean: 3.5
 prescience_obs_count: 32
 ---
 
@@ -55,18 +55,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-014] acquired_peoplesoft_225m `[ps=5]`
-- [OBS-013] strong_acquisition_target `[ps=4]`
+- [OBS-022] synchronized_production_flow `[ps=5]`
 - [OBS-018] apet_will_become_standard_category `[ps=4]`
-- [OBS-019] scm_standard_enterprise_category_by_2000 `[ps=4]`
-- [OBS-023] build_to_order_not_stock `[ps=4]`
-- [OBS-024] reduced_wip_inventory `[ps=4]`
-- [OBS-025] 1970_founded_amswa_nasdaq_atlanta `[ps=4]`
-- [OBS-029] 1970s_rush_to_implement_mrp_ics `[ps=4]`
-- [OBS-031] many_apet_products_use_oo_design `[ps=3]`
-- [OBS-032] apet_generates_capital_for_broader_reengineering `[ps=3]`
-- [OBS-006] 70_percent_order_cost_reduction `[ps=2]`
-- [OBS-001] apet_first_acquisition_on_reengineering_path `[ps=0]`
+- [OBS-001] apet_first_acquisition_on_reengineering_path `[ps=3]`
+- [OBS-023] build_to_order_not_stock `[ps=3]`
+- [OBS-024] reduced_wip_inventory `[ps=3]`
+- [OBS-028] heart_bypass_procedure_model `[ps=3]`
 - [OBS-002] infinite_capacity_no_optimization `[ps=0]`
 - [OBS-003] 2_5_weeks_pilot `[ps=0]`
 - [OBS-004] 900k_savings_year_1 `[ps=0]`
@@ -77,6 +71,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] 50m_reported_60pct_apet `[ps=0]`
 - [OBS-011] 30m_estimated_285_sites `[ps=0]`
 - [OBS-012] 5m_estimated_50_sites `[ps=0]`
+- [OBS-013] strong_acquisition_target `[ps=0]`
 - [OBS-015] ipo_april_1996_700m_valuation `[ps=0]`
 - [OBS-016] acquired_jda_604m `[ps=0]`
 - [OBS-017] acquired_jda_software `[ps=0]`
+- [OBS-020] 486_66_16mb_ram_1gb_disk `[ps=0]`
+- [OBS-021] pentium_32mb_2gb_or_unix_64_128mb_4gb `[ps=0]`
+- [OBS-026] sap_baan_oracle_andersen_price_waterhouse `[ps=0]`
+- [OBS-027] peoplesoft_oracle_ssa_sap_computer_associates_american_software `[ps=0]`
+- [OBS-030] seven_key_suppliers_identified `[ps=0]`

@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.27
+prescience_mean: 4.3
 prescience_obs_count: 15
 ---
 
@@ -53,18 +53,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-005] Procurement of non-production goods and services has been an overlooked opportunity for cost management at most organizations `[ps=5]`
 - [OBS-006] Internet Procurement has potential to dramatically redesign and improve purchasing procedures with rapid and measurable process/cost/profit improvements `[ps=5]`
-- [OBS-008] Commerce One filed for bankruptcy October 2004; acquired by Perfect Commerce 2006; failed to sustain despite IPO success `[ps=5]`
-- [OBS-010] Internet procurement became standard enterprise capability; SAP Ariba alone processes $1.3T annual commerce `[ps=5]`
 - [OBS-014] EDI is established but costly; Internet procurement positioned as more accessible and flexible alternative `[ps=5]`
-- [OBS-004] Internet technologies will prove most valuable as catalysts to improve supply chain management — especially procurement — not consumer retail `[ps=4]`
-- [OBS-005] Procurement of non-production goods and services has been an overlooked opportunity for cost management at most organizations `[ps=4]`
-- [OBS-007] Ariba acquired by SAP for $4.3B in 2012; validated as the dominant Internet procurement platform with 2.5M+ vendor network `[ps=4]`
-- [OBS-012] Pure-play Internet procurement software specialist targeting indirect/non-production goods buying `[ps=4]`
-- [OBS-013] B2B e-marketplace and catalog software provider; launched 5M-product catalog; targeted indirect procurement `[ps=4]`
-- [OBS-015] Emerging; automated approval routing was key product differentiator for Ariba and Commerce One `[ps=4]`
-- [OBS-011] SAP positioned as ERP vendor beginning to integrate internet procurement capabilities; partnered with Commerce One December 1997 `[ps=3]`
+- [OBS-004] Internet technologies will prove most valuable as catalysts to improve supply chain management — especially procurement — not consumer retail `[ps=3.5]`
+- [OBS-015] Emerging; automated approval routing was key product differentiator for Ariba and Commerce One `[ps=3]`
 - [OBS-001] $150 each or $250 for both reports `[ps=0]`
 - [OBS-002] February 1999 (Viewpoint) and April 1999 (White Paper); research from November 1998 `[ps=0]`
 - [OBS-003] 12 pages (Viewpoint) + 14 pages (White Paper) `[ps=0]`
 - [OBS-009] Early adopter survey of Internet Procurement automation users; product selection and actual benefits realized `[ps=0]`
+- [OBS-007] Ariba acquired by SAP for $4.3B in 2012; validated as the dominant Internet procurement platform with 2.5M+ vendor network `[ps=-1]`
+- [OBS-008] Commerce One filed for bankruptcy October 2004; acquired by Perfect Commerce 2006; failed to sustain despite IPO success `[ps=-1]`
+- [OBS-010] Internet procurement became standard enterprise capability; SAP Ariba alone processes $1.3T annual commerce `[ps=-1]`
+- [OBS-011] SAP positioned as ERP vendor beginning to integrate internet procurement capabilities; partnered with Commerce One December 1997 `[ps=-1]`
+- [OBS-012] Pure-play Internet procurement software specialist targeting indirect/non-production goods buying `[ps=-1]`
+- [OBS-013] B2B e-marketplace and catalog software provider; launched 5M-product catalog; targeted indirect procurement `[ps=-1]`

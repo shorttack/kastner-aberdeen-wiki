@@ -12,7 +12,7 @@ era: "1999-2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-declining"
 occurrence_count: 2
-prescience_max: 1.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Key watch area: Microsoft delivery of production-quality COM+ on Unix platforms will greatly extend interoperability story `[ps=1]` — [[study-intern~1-45df51]]
+- Key watch area: Microsoft delivery of production-quality COM+ on Unix platforms will greatly extend interoperability story `[ps=0]` — [[study-intern~1-45df51]]
 - Deferred verification. `[ps=0]` — [[study-intern~1-45df51]]

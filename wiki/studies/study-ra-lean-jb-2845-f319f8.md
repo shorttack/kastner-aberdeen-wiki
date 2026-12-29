@@ -16,11 +16,11 @@ source_file: "ra_lean_jb_2845.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 5.0
-prescience_mean: 3.65
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 76
 ---
 
@@ -49,28 +49,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-062] Custom code is still being used by 52% of respondents; and they largely will continue to maintain this into the foreseeable future according to a follow-up survey; reasons include the ability to comply with specific customer requests, meeting cost reporting requirements, and scheduling manpower. `[ps=5]`
-- [OBS-004] While close to 90% of respondents consider themselves Lean, less than one-third can be considered to have mature Lean deployments. `[ps=4]`
-- [OBS-006] Significant culture change remains the top challenge according to 82% of respondents. `[ps=4]`
-- [OBS-007] Liker’s _The Toyota Way_ and principles of Lean into mainstream thinking, as shown in Figure 1. `[ps=4]`
-- [OBS-010] Today, close to 90% of both the discrete and process segments consider that they are already Lean or will be within the next year. `[ps=4]`
-- [OBS-017] The second most important adoption challenge cited by 42% respondents is _top management commitment_ shown in Figure 2. _Lean Thinking_ proposed simple criteria (show stoppers) to evaluate whether or not senior executives were prepared to support Lean: `[ps=4]`
-- [OBS-019] However, for most companies this equates to reducing costs and increasing revenue (i.e., _improving operational performance_ was cited by 67% of respondents as one of their top three challenges). `[ps=4]`
-- [OBS-021] _Competitive advantage in price and service_ was cited by 45% of respondents among their top three Lean drivers. `[ps=4]`
-- [OBS-022] The third most important driver cited by 44% of respondents, _customers demanding shorter order cycle times,_ is particularly common for those companies whose products ultimately serve the consumer. `[ps=4]`
-- [OBS-024] _Reducing non value-added manufacturing and supply chain costs_ was recognized by 66% of the respondents in Figure 4 as one of the most important strategic actions relative to pursuing Lean. `[ps=4]`
-- [OBS-027] The third most important strategic action cited by best-in-class companies in Figure 4 at 38% is _improving manufacturing and supply chain flexibility._ A widely recognized bestin-class Lean company, Johnson Controls reinvigorated its award-winning Lean program a few years ago to focus exclusively on improving its supply chain responsiveness. `[ps=4]`
-- [OBS-041] Measuring and monitoring key business processes daily or more often are enabling best-in-class companies to outperform their competitors. `[ps=4]`
-- [OBS-043] In addition, between 18%-26% of better performing organizations have exceeded expectations in these key areas. _These strongest performing companies have not only embedded Lean techniques into core business processes, but have also institutionalized these processes with technology solutions, integrated Kaizen programs (for continuous improvement) into their culture, developed leaders with strong m `[ps=4]`
-- [OBS-050] Figure 7 illustrates moderately improved performance for those companies that use ERP systems in four key areas: reductions in manufacturing and supply chain costs, improved customer service, inventory and asset reductions, and improved product quality. `[ps=4]`
-- [OBS-054] Finally, Figure 8 places quality in fourth place relative to importance; however better performing companies believe that their ability to successfully meet “first time” quality goals is an indicator of future product quality and efficiency. `[ps=4]`
-- [OBS-056] In addition to finding a correlation between relative performance and what metrics were used, we also found a correlation with how frequently results are measured (Figure 9). `[ps=4]`
-- [OBS-065] Best-in-class organizations should balance long-term strategy and short-term results, improve supplier collaboration, and prepare for more frequent and stringent product launches. `[ps=4]`
-- [OBS-003] _**Best in class:**_ Raise the performance bar with Lean Six Sigma; balance long-term strategy and short-term profit objectives; improve supplier collaboration; sustain Lean momentum and culture. `[ps=3]`
-- [OBS-012] Only one third of discrete and 14% of process companies have corporate-led initiatives in place that communicate Lean philosophy and techniques. `[ps=3]`
-- [OBS-026] The next highest priority strategic action undertaken by best-in-class Lean organizations as shown in Figure 4, _implement continuous improvement culture and methods_ (or Kaizen), shown at 52% is exemplified by Rockwell Automation. `[ps=3]`
-- [OBS-032] |**Significant Level of Involvement**|**Best in Class**|**Average **|**Laggard**| |---|---|---|---| |**Education: Lean Methodology**|**91%**|**47%**|**16%**| |**Identification of improvement opportunities**|**80%**|**43%**|**21%**| |**Lines/Work Cell Manufacturing**|**75%**|**36%**|**8%**| |**5S (Sort, Set in order, Shine, Standardize, Sustain)**|**75%**|**44%**|**19%**| |**Kanban**|**73%**|**24%* `[ps=3]`
-- [OBS-037] Although 37% of survey respondents still capture this data via pencil and paper and another 19% rely on Excel, the data becomes “time stamped” and cannot be used/reused to modify processes over time. `[ps=3]`
-- [OBS-052] Close to 80% of best-in-class companies cited on-time delivery among the top-three metrics, followed by 52% for inventory turns and 39% for `[ps=3]`
-- [OBS-059] The data also shows that some (11%) best-in-class companies are beginning to incorporate the use of real-time technologies into their measurement programs. `[ps=3]`
-- [OBS-066] Best-in-class comD panies are driving Lean techniques and culture across manufacturing and into their supply chains by building strong leadership teams and demanding organizational commitment. `[ps=3]`
+- [OBS-039] All participants should examine their prioritized PACE selections and determine whether they can glean valuable perspectives by comparing their PACE selections with those of best-in-class companies. `[ps=4]`
+- [OBS-001] However, further analysis found that less than 20% of these companies can be considered best-in-class. `[ps=0]`
+- [OBS-002] Successful Lean implementations have met and exceeded the performance expectations of 80% of best-in-class companies in areas such as customer service and supply chain flexibility. `[ps=0]`
+- [OBS-005] Very few companies (22% of discrete and 8% of process) have fully automated Lean operations. `[ps=0]`
+- [OBS-009] It is interesting to note that 18% of respondents representing the discrete industries (based on a survey pool of 292) reported themselves Lean five years ago versus only 4% of those representing the process sectors (Figure 1). `[ps=0]`
+- [OBS-011] From an _organizational perspective_ , only 31% of discrete and 18% of process companies have implemented Lean either corporate or division-wide. `[ps=0]`
+- [OBS-013] In terms of _process automation_ , today 39% of discrete and 62% of process companies still perform key functions manually (by paper and pencil or simplistic Excel) such as line design, scheduling, and Kanban. `[ps=0]`
+- [OBS-014] Approximately 40% of discrete and 30% of process companies are managing production with semi-automated point solutions. `[ps=0]`
+- [OBS-015] This very simplistic example characterizes a portion of the 82% of respondents who cited _significant culture change_ as the top adoption challenge, shown in Figure 2. `[ps=0]`
+- [OBS-018] Best-in-Class organizations are more dedicated to mastering the basics; (e.g. value stream mapping 68% vs. 23% (industry norm) & 4% (laggards); Kanban 73% vs. 24% (industry norm) & 7% (laggards). `[ps=0]`
+- [OBS-023] ## **The Best-in-Class Tackle Lean: Strategic Actions** `[ps=0]`
+- [OBS-025] ## **Figure 4: Best-in-Class Strategic Actions** `[ps=0]`
+- [OBS-028] ## **The Best-in-Class Tackle Lean: Mastering the Basics** `[ps=0]`
+- [OBS-029] Best-in-class companies are also committed to mastering the basics. `[ps=0]`
+- [OBS-030] During this study, we discovered a large gap between the way that best-in-class companies and their poorer performing competitors tackle Lean as shown in Table 2. `[ps=0]`
+- [OBS-031] **Table 2: Best-in-Class Committed to Mastering the Basics** `[ps=0]`
+- [OBS-033] Tyson Foods is a best-in-class company that fully embraced and has benefited from its VSM activities. `[ps=0]`
+- [OBS-034] This survey confirmed that three times more best-in-class companies are using Kanban systems than the industry average companies. `[ps=0]`
+- [OBS-035] About one third of industry average companies have Kaizen teams in place versus 67% of the best-in-class and 13% of laggards. `[ps=0]`
+- [OBS-040] Table 4 shows the pressures and prioritized actions, capabilities, and enablers companies must embrace to move from industry norm to best in class. `[ps=0]`
+- [OBS-041] Measuring and monitoring key business processes daily or more often are enabling best-in-class companies to outperform their competitors. `[ps=0]`
+- [OBS-042] According to our research, approximately 80% of best-in-class, 60% C of industry average, and 40% of laggard companies are meeting, if not exceeding, expectations in key areas such as the reduction of inventory and assets, manufacturing and design cost reductions, improved manufacturing and supply chain flexibility, improved product quality, and improved customer service (Table 4). `[ps=0]`
+- [OBS-045] We took a closer look at those companies that reported exceeding expectations in Table 4, both within the top-three industry sectors (Figure 6) and by the top-two software categories (Figure 7). `[ps=0]`
+- [OBS-046] When it comes to exceeding expectations by industry sector, automotive companies have been in the forefront for many years (Figure 6). `[ps=0]`
+- [OBS-047] As shown in Figure 6, improvements in manufacturing and supply chain flexibility have exceeded expectations for a quarter of these firms; and they appear to be on the way to exceeding expectations in other core performance areas as well. `[ps=0]`

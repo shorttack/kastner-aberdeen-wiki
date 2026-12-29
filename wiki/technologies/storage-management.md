@@ -13,7 +13,7 @@ lifecycle_at_study: "[DEFERRED]"
 lifecycle_current: "[DEFERRED]"
 occurrence_count: 24
 prescience_max: 4.0
-prescience_mean: 3.58
+prescience_mean: 3.14
 prescience_obs_count: 62
 ---
 
@@ -39,21 +39,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - The disposal plans discussed above can save an enterprise more than $1 million to $10 million annually while making your organization a poster child of environmental concern. `[ps=4]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - The critical business process change that can literally be worth $500 to $800 (footnote where/how this comes from) per IT asset is simple: identify and retire underutilized IT assets. `[ps=4]` — [[study-2003-dell-ars-white-paper-53d13d]]
-- _Identity cleansing $2 (where do these numbers come from, what work goes into this?)_ IT assets must have all enterprise identification removed in preparation for asset transfer to the disposal partner. `[ps=4]` — [[study-2003-dell-ars-white-paper-53d13d]]
-- material and sold on the commodities market or di-rectly back to manufacturers (see Figure 1). `[ps=4]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - A service such as Dell’s ARS saves $1.54 million and eliminates an e-waste headache. `[ps=4]` — [[study-2003-dell-ars-white-paper-53d13d]]
-- Without a proper plan, companies will spend $1.9 million annually to dispose of 5,000 IT devices and still expose IT (the business, not IT) to public scrutiny by not recycling. `[ps=4]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - About 25% of the cost of FC/SCSI for moderate random access on data that seldom or never changes. `[ps=4]` — [[study-poolsofstoragewp-3a0151]]
 - Aberdeen research shows examples of midline storage in the $9.00 per gigabyte range. _The opportunity for significant savings by migrating fixed content data to new midline storage while freeing existing FC/SCSI storage for active content growth is obvious._ `[ps=4]` — [[study-poolsofstoragewp-3a0151]]
-- Doing disk cleansing is a major expense at an average cost of $126 per disk. `[ps=3]` — [[study-2003-dell-ars-white-paper-53d13d]]
-- Each has an enterprise and a midrange line (Figure 1). `[ps=3]` — [[study-ibm-emcinsight-b4bde1]]
+- If multiple assets intended for recycling are placed on a pallet and shrink wrapped for pick-up by the disposal partner — the mechanism recommended for Dell ARS customers — the cost could be as low as $12 per device. `[ps=3.5]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - Aberdeen defines four basic pools of storage (Figure 1): online, midline, nearline, and offline. `[ps=3]` — [[study-poolsofstoragewp-3a0151]]
+- Should your enterprise need to dispose of 5,000 units, the cost will be $1.94 million. `[ps=2]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- Compare these $28 to $67 costs to the whole Dell ARS program, which charges a flat rate of $69 including identity and disk data cleansing, and you can see the economic benefits of ARS. (*This is a very confusing comparison) `[ps=2]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- Without a proper plan, companies will spend $1.9 million annually to dispose of 5,000 IT devices and still expose IT (the business, not IT) to public scrutiny by not recycling. `[ps=2]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - How do enterprises benchmarked as “Best-in-Class” differ in their strategy, execution and results? `[ps=2]` — [[study-q206-custdatamgmt-cir-la-5060b3]]
 - The recent announcements of both the Hitachi 500 GB ATA drive (street Oprice under $500) – for a price of $1/GB; and at the high end the IBM DS6000 storage system which runs from 256 GB to 67 TB at an initial list price of $97,000 - for a price of $380/GB. `[ps=0]` — [[study-1q05-ee-storagegrowth-012805b-b446ce]]
 - ## _Identity cleansing $2_ `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - When a PC unit, including the CRT, is packed and shipped to a regional office for processing and then packed and shipped again to a disposal partner, Aberdeen estimates the cost for labor, transportation, and material to be as high as $198. `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - ## _Verification/documentation $12_ `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
-- Should your enterprise need to dispose of 5,000 units, the cost will be $1.94 million. `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - ## _Data cleansing $126_ `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - ## _Packing/moving $132_ `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
-- If multiple assets intended for recycling are placed on a pallet and shrink wrapped for pick-up by the disposal partner — the mechanism recommended for Dell ARS customers — the cost could be as low as $12 per device. `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- The challenge for smaller recyclers is made clear in Figure 1. `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- Using the numbers above, it costs approximately $387 or more for the enterprise on its own to properly eliminate one electronic asset without engaging a partner’s help. `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- Add $30 for the packing and moving plus the use of the Dell ARS service costs the enterprise a total of $79. `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]

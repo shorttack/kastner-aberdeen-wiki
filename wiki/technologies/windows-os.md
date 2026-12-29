@@ -12,7 +12,7 @@ era: "1985-present"
 lifecycle_at_study: "current"
 lifecycle_current: "active"
 occurrence_count: 11
-prescience_max: 5.0
+prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -37,8 +37,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- From an IT standpoint, many companies still use older computers and older software, which might lead to a liability problem once hardware and software manufacturers stop supporting older versions. `[ps=5]` — [[study-pc-management-best-practices-page-2-5-962daf]]
-- Microsoft has never open-sourced Windows (though parts like WSL, PowerShell, .NET, VS Code are open source). Kastner prediction validated. `[ps=5]` — [[study-processor-editorial-article-much-in-stor-660f27]]
-- Windows OSes now reside on more than 90% of SMB desktops. `[ps=4]` — [[study-processor-editorial-article-much-in-stor-660f27]]
-- When measured in terms of usability, affordability, and support, Microsoft solutions score lower in surveys than competitive offerings from Intuit and salesforce.com. `[ps=2]` — [[study-processor-editorial-article-much-in-stor-660f27]]
-- no longer the primary security poster child `[ps=0]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
+- When measured in terms of usability, affordability, and support, Microsoft solutions score lower in surveys than competitive offerings from Intuit and salesforce.com. `[ps=3.5]` — [[study-processor-editorial-article-much-in-stor-660f27]]
+- From an IT standpoint, many companies still use older computers and older software, which might lead to a liability problem once hardware and software manufacturers stop supporting older versions. `[ps=3]` — [[study-pc-management-best-practices-page-2-5-962daf]]
+- no longer the primary security poster child `[ps=2]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
+- Windows OSes now reside on more than 90% of SMB desktops. `[ps=-1]` — [[study-processor-editorial-article-much-in-stor-660f27]]
+- Microsoft has never open-sourced Windows (though parts like WSL, PowerShell, .NET, VS Code are open source). Kastner prediction validated. `[ps=-1]` — [[study-processor-editorial-article-much-in-stor-660f27]]

@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.8
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 20
 ---
 
@@ -51,16 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] any-language object sharing via common pipe `[ps=4]`
-- [OBS-007] IBM installed base with COBOL/3GL legacy; migrating to network computing `[ps=4]`
-- [OBS-008] leverage IBM network-computing ecosystem; not standalone tech `[ps=4]`
+- [OBS-008] leverage IBM network-computing ecosystem; not standalone tech `[ps=5]`
+- [OBS-009] key to IBM network-computing success `[ps=4]`
 - [OBS-010] needs cross-platform partitioning repository and auto-deployment `[ps=4]`
-- [OBS-014] VisualAge Micro Edition evolved into Eclipse; donated to open source 2001 `[ps=4]`
 - [OBS-018] scalability + flexibility + lifecycle + new-tech support `[ps=4]`
-- [OBS-019] comm multiplexing and load-balancing for web bottlenecks `[ps=4]`
-- [OBS-020] Smalltalk skills transferable to Java `[ps=4]`
-- [OBS-009] key to IBM network-computing success `[ps=3]`
-- [OBS-016] discontinued; CORBA and J2EE won enterprise middleware `[ps=3]`
+- [OBS-020] Smalltalk skills transferable to Java `[ps=3]`
 - [OBS-001] COBOL, BASIC, C++, Smalltalk, Java (upcoming), Generator `[ps=0]`
 - [OBS-002] upcoming 1997 release `[ps=0]`
 - [OBS-003] OS/2, AIX, Windows NT, HP-UX servers; OS/2, Win3.1, AIX, NT clients `[ps=0]`
@@ -71,3 +66,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-013] discontinued April 30 2007 `[ps=0]`
 - [OBS-015] transferred 2005 as VA Smalltalk `[ps=0]`
 - [OBS-017] evolved to IBM WebSphere Business Process Manager `[ps=0]`
+- [OBS-005] any-language object sharing via common pipe `[ps=-1]`
+- [OBS-007] IBM installed base with COBOL/3GL legacy; migrating to network computing `[ps=-1]`
+- [OBS-014] VisualAge Micro Edition evolved into Eclipse; donated to open source 2001 `[ps=-1]`
+- [OBS-016] discontinued; CORBA and J2EE won enterprise middleware `[ps=-1]`
+- [OBS-019] comm multiplexing and load-balancing for web bottlenecks `[ps=-1]`

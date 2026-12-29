@@ -16,12 +16,12 @@ source_file: "DEVELO~1.PPT"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 4.17
+prescience_obs_count: 9
 ---
 
 # The New Face of Application Development: Components, Internet, and Distributed Deployment
@@ -34,19 +34,19 @@ _Published 1998, author **Karen D. Moser**, type **presentation**._
 
 ## Top observations
 
+- [OBS-002] More and more applications will be built using a multi-tier architecture. `[ps=5]`
+- [OBS-004] Components will be a major impetus in bringing new capabilities to old data and applications. `[ps=5]`
+- [OBS-006] Component-based development can more easily reflect the internal business process. `[ps=5]`
+- [OBS-011] Microsoft tends to chart its own course when it comes to supporting and nurturing industry standards. `[ps=5]`
+- [OBS-013] Oracle has a reputation for delivering lots of good functionality in a package difficult to use. `[ps=4]`
+- [OBS-014] Of all the database suppliers, Sybase's tools are the least tied to the database, due to Powersoft's origin as a separate company. `[ps=4]`
+- [OBS-005] Component-based development will require repositories and modeling tools. `[ps=3.5]`
+- [OBS-015] Java will not replace C++ and C as the most popular language. `[ps=3]`
+- [OBS-016] Windows NT is the de facto development environment, displacing Unix and C. `[ps=3]`
 - [OBS-001] Deployment of applications, rather than the development tool, is becoming the primary concern of application developers.
-- [OBS-002] More and more applications will be built using a multi-tier architecture.
 - [OBS-003] Application servers are now a standard tier in most organizations.
-- [OBS-004] Components will be a major impetus in bringing new capabilities to old data and applications.
-- [OBS-005] Component-based development will require repositories and modeling tools.
-- [OBS-006] Component-based development can more easily reflect the internal business process.
 - [OBS-007] Reusable code templates or application modules deliver 70% of the code needed for a working application.
 - [OBS-008] IBM offers VisualAge for almost every programming language.
 - [OBS-009] IBM has an application framework called Network Computing Framework (NCF) providing infrastructure to move developers to Internet/objects.
 - [OBS-010] Microsoft has the largest number of programmers currently using its tools.
-- [OBS-011] Microsoft tends to chart its own course when it comes to supporting and nurturing industry standards.
 - [OBS-012] Corporate developers are moving to Windows NT as a development environment regardless of the target platform.
-- [OBS-013] Oracle has a reputation for delivering lots of good functionality in a package difficult to use.
-- [OBS-014] Of all the database suppliers, Sybase's tools are the least tied to the database, due to Powersoft's origin as a separate company.
-- [OBS-015] Java will not replace C++ and C as the most popular language.
-- [OBS-016] Windows NT is the de facto development environment, displacing Unix and C.

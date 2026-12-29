@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Standards-based customer demand `[ps=4]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
-- CT Media will expand the CT market `[ps=2]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
-- S.100 will prevail as CT media API standard `[ps=1]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
+- CT Media will expand the CT market `[ps=4]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
+- S.100 will prevail as CT media API standard `[ps=4]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
+- Standards-based customer demand `[ps=-1]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]

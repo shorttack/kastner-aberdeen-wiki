@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- increased_revenue_decreased_costs_via_customer_programs `[ps=5]` — [[study-1997-data-mining-buying-guide-71e463]]
+- increased_revenue_decreased_costs_via_customer_programs `[ps=-1]` — [[study-1997-data-mining-buying-guide-71e463]]

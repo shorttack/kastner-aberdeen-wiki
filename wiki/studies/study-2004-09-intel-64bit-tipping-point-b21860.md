@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.63
+prescience_mean: 4.14
 prescience_obs_count: 23
 ---
 
@@ -53,26 +53,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Itanium-based server market less than $1 billion in 2003 `[ps=5]`
-- [OBS-004] Itanium server market did not reach $8 billion. By 2008, Itanium-based system revenue was approximately $4.4B annually (HP alone), declining to $3.5B by end-2009. x86-64 (EM64T/AMD64) dominated general workloads as predicted. Itanium was discontinued in 2021. `[ps=5]`
 - [OBS-006] Intel Xeon with EM64T preferable for general-purpose applications: web, mail, digital content creation, mechanical CAD, EDA; mixed 32/64-bit environments `[ps=5]`
 - [OBS-009] IDC: New system shipments based on 32-bit x86 processors will be swept away over time by x86-64 designs `[ps=5]`
-- [OBS-010] 32-bit x86 server market was substantially displaced by x86-64 (EM64T/AMD64) by 2008-2010. By 2009, most new servers shipped with x86-64 processors. 32-bit-only server workloads became legacy by 2010. `[ps=5]`
-- [OBS-016] 64-bit processor can manipulate data in chunks twice as large (64-bit vs 32-bit); key for complex calculations requiring high precision `[ps=5]`
-- [OBS-020] IDC: EM64T strategy provides excellent investment protection and additional headroom with few or no drawbacks; will initiate broad move toward 64-bit capable platforms `[ps=5]`
-- [OBS-022] EM64T/x86-64 will dominate general-purpose and mainstream enterprise applications; Itanium relegated to high-end business-critical niche `[ps=5]`
-- [OBS-001] Intel Xeon with EM64T triggers broad shift toward 64-bit computing; initially for applications constrained by 32-bit 4GB memory limit `[ps=4]`
-- [OBS-007] Legacy mode (32-bit OS + apps), Compatibility mode (64-bit OS + 32-bit apps), 64-bit mode (full 64-bit OS + apps) `[ps=4]`
-- [OBS-015] 64-bit processor transcends 4GB memory limit of 32-bit; can directly access virtually unlimited physical memory; dramatic performance for large memory-intensive applications `[ps=4]`
-- [OBS-019] Rise of Web Services and Service Oriented Architecture (SOA) simplifying integration across businesses and supply chains; high-volume transactions in real-time; driving 64-bit demand `[ps=4]`
-- [OBS-023] Intel discontinued Itanium on July 29, 2021. Final orders accepted until January 30, 2020. This matched the predicted discontinuation. `[ps=3]`
-- [OBS-003] IDC forecasts Itanium-based server market to grow from less than $1 billion (2003) to more than $8 billion in 2008 `[ps=2]`
-- [OBS-008] Performance boost of up to 50% for existing 32-bit applications on EM64T platforms vs prior Xeon platforms `[ps=2]`
-- [OBS-012] 94% of current Itanium-installed firms plan to buy more over next three years; 50% of non-buyers list it in future spend plans `[ps=2]`
-- [OBS-018] RFID tags and point-of-sale devices causing quantum leap in processing and data requirements that may dwarf end-user workloads `[ps=2]`
-- [OBS-005] Itanium architecture remains platform of choice for most demanding business-critical data tier applications: high-end database and business intelligence `[ps=1]`
-- [OBS-011] Aberdeen Group (Peter Kastner, May 14 2004): Intel Itanium consistently outperforms 64-bit RISC-based servers; Intel-based platforms better performing per processor, more scalable, more cost-effective, and more flexible `[ps=1]`
+- [OBS-021] For some mid-tier enterprise applications, best platform choice not obvious; requires close look at software availability, business drivers, and workloads `[ps=5]`
+- [OBS-003] IDC forecasts Itanium-based server market to grow from less than $1 billion (2003) to more than $8 billion in 2008 `[ps=4]`
+- [OBS-005] Itanium architecture remains platform of choice for most demanding business-critical data tier applications: high-end database and business intelligence `[ps=4]`
+- [OBS-020] IDC: EM64T strategy provides excellent investment protection and additional headroom with few or no drawbacks; will initiate broad move toward 64-bit capable platforms `[ps=3]`
+- [OBS-022] EM64T/x86-64 will dominate general-purpose and mainstream enterprise applications; Itanium relegated to high-end business-critical niche `[ps=3]`
+- [OBS-011] Aberdeen Group (Peter Kastner, May 14 2004): Intel Itanium consistently outperforms 64-bit RISC-based servers; Intel-based platforms better performing per processor, more scalable, more cost-effective, and more flexible `[ps=0]`
 - [OBS-013] SpecjAppServer2002 leading benchmark results for absolute performance and price/performance all achieved using Intel architecture, majority on Itanium 2 `[ps=0]`
 - [OBS-014] Omicronn Trax on BEA WebLogic + Itanium 2: 5 million messages/hour at only 50-60% utilization; outperformed RISC alternatives `[ps=0]`
 - [OBS-017] Itanium 2 processor supports up to 1 petabyte of physical memory; Xeon MP up to 1 terabyte; Xeon up to 64 gigabytes `[ps=0]`
-- [OBS-021] For some mid-tier enterprise applications, best platform choice not obvious; requires close look at software availability, business drivers, and workloads `[ps=0]`
+- [OBS-018] RFID tags and point-of-sale devices causing quantum leap in processing and data requirements that may dwarf end-user workloads `[ps=0]`
+- [OBS-019] Rise of Web Services and Service Oriented Architecture (SOA) simplifying integration across businesses and supply chains; high-volume transactions in real-time; driving 64-bit demand `[ps=0]`
+- [OBS-001] Intel Xeon with EM64T triggers broad shift toward 64-bit computing; initially for applications constrained by 32-bit 4GB memory limit `[ps=-1]`
+- [OBS-002] Itanium-based server market less than $1 billion in 2003 `[ps=-1]`
+- [OBS-004] Itanium server market did not reach $8 billion. By 2008, Itanium-based system revenue was approximately $4.4B annually (HP alone), declining to $3.5B by end-2009. x86-64 (EM64T/AMD64) dominated general workloads as predicted. Itanium was discontinued in 2021. `[ps=-1]`
+- [OBS-007] Legacy mode (32-bit OS + apps), Compatibility mode (64-bit OS + 32-bit apps), 64-bit mode (full 64-bit OS + apps) `[ps=-1]`
+- [OBS-008] Performance boost of up to 50% for existing 32-bit applications on EM64T platforms vs prior Xeon platforms `[ps=-1]`
+- [OBS-010] 32-bit x86 server market was substantially displaced by x86-64 (EM64T/AMD64) by 2008-2010. By 2009, most new servers shipped with x86-64 processors. 32-bit-only server workloads became legacy by 2010. `[ps=-1]`
+- [OBS-012] 94% of current Itanium-installed firms plan to buy more over next three years; 50% of non-buyers list it in future spend plans `[ps=-1]`
+- [OBS-015] 64-bit processor transcends 4GB memory limit of 32-bit; can directly access virtually unlimited physical memory; dramatic performance for large memory-intensive applications `[ps=-1]`
+- [OBS-016] 64-bit processor can manipulate data in chunks twice as large (64-bit vs 32-bit); key for complex calculations requiring high precision `[ps=-1]`
+- [OBS-023] Intel discontinued Itanium on July 29, 2021. Final orders accepted until January 30, 2020. This matched the predicted discontinuation. `[ps=-1]`

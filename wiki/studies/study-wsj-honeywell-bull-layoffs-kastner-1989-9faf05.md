@@ -16,11 +16,11 @@ source_file: "Bull-quote-1989-1-WSJ-2.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: null
+prescience_mean: 5.0
 prescience_obs_count: 11
 ---
 
@@ -53,14 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Renamed Bull HN Information Systems (1991); Honeywell exited computer business `[ps=5]`
-- [OBS-006] 'The computer industry now is much like the railroad business was 30 years ago. You either consolidate and clearly execute your strategies, or there's a good chance that you'll disappear.' `[ps=4]`
-- [OBS-007] 'Right now, it's unclear that Honeywell [Bull] will be a long-term player.' `[ps=4]`
-- [OBS-011] Groupe Bull acquired by Atos (2014) — completing the consolidation Kastner predicted `[ps=4]`
+- [OBS-003] 1988 revenue expected to rise 7%+ from $2.06B base; profit not estimated `[ps=5]`
+- [OBS-006] 'The computer industry now is much like the railroad business was 30 years ago. You either consolidate and clearly execute your strategies, or there's a good chance that you'll disappear.' `[ps=5]`
+- [OBS-007] 'Right now, it's unclear that Honeywell [Bull] will be a long-term player.' `[ps=5]`
 - [OBS-001] 15% U.S. workforce reduction (~1,600 employees); primarily manufacturing and administration; sales force untouched `[ps=0]`
 - [OBS-002] Revenue $2.06B; profit $17.4M `[ps=0]`
-- [OBS-003] 1988 revenue expected to rise 7%+ from $2.06B base; profit not estimated `[ps=0]`
 - [OBS-004] Honeywell Bull R&D spending to be trimmed to ~10.5% of revenue `[ps=0]`
 - [OBS-005] 65% Groupe Bull (France), 15% Honeywell Inc., 15% NEC Corp. `[ps=0]`
 - [OBS-008] Kastner believes Pampel (ex-Apollo Computer president) was brought in 'to clean up' `[ps=0]`
 - [OBS-009] Quote appears in WSJ within weeks of Aberdeen's December 1988 founding press advisory — establishing Kastner as a go-to industry source rapidly `[ps=0]`
+- [OBS-010] Renamed Bull HN Information Systems (1991); Honeywell exited computer business `[ps=-1]`
+- [OBS-011] Groupe Bull acquired by Atos (2014) — completing the consolidation Kastner predicted `[ps=-1]`

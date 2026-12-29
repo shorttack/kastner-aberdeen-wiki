@@ -12,7 +12,7 @@ era: "1996-2006"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Real-time intrusion monitoring; monitors packet flow; recognizes attack patterns; responds from email notification to connection termination `[ps=5]` — [[study-aberdeen-1996-iss-internet-security-systems]]
-- State-of-the-art intrusion detection; capable of stopping vandals and software projectiles before damage occurs `[ps=1]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
+- State-of-the-art intrusion detection; capable of stopping vandals and software projectiles before damage occurs `[ps=4]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
+- Real-time intrusion monitoring; monitors packet flow; recognizes attack patterns; responds from email notification to connection termination `[ps=-1]` — [[study-aberdeen-1996-iss-internet-security-systems]]

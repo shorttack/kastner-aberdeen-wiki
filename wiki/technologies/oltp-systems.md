@@ -13,7 +13,7 @@ lifecycle_at_study: "dominant"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Online Transaction Processing (OLTP) systems are the backbone of transactional business applications. Modern OLTP runs on relational databases (Oracle, SQL Server, PostgreSQL) and cloud-native databases. Actively used and developed.', 'source': 'General knowledge'}"
 occurrence_count: 12
 prescience_max: 5.0
-prescience_mean: 3.17
+prescience_mean: 3.56
 prescience_obs_count: 47
 ---
 
@@ -39,23 +39,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Tandem TP revenue ~$1B/year (Rick Case, DEC, comparing to DEC) `[ps=5]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+- Kastner: Tandem retains fault-tolerant TP niche; DEC plays middle ground between IBM scale and Tandem availability `[ps=5]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+- Kastner presents three-axis TP buyer framework: throughput, availability, cost-per-transaction `[ps=5]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - OLTP applications in distributed/networked environments where high availability is paramount `[ps=5]` — [[study-stratus-corporate-overview-1982-11-a7e367]]
 - broaden-beyond-unix-oltp `[ps=4]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
-- Kastner: TP market $21 billion/year, growing at more than twice the rate of the overall computer market `[ps=4]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- Kastner: Tandem retains fault-tolerant TP niche; DEC plays middle ground between IBM scale and Tandem availability `[ps=4]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- Stratus cited as the other fault-tolerant TP option behind Tandem; smaller market `[ps=4]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- Kastner presents three-axis TP buyer framework: throughput, availability, cost-per-transaction `[ps=4]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - High-availability TP market forecast: $6.4B (1981) → $27B (1986) — 4.2x in 5 years `[ps=4]` — [[study-stratus-corporate-overview-1982-11-a7e367]]
-- Kastner: DEC has less than 5% of the TP market; 'everyone projects' it will more than triple its size in TP in the next several years `[ps=1]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- Kastner, as a Digital marketing executive: 'everyone projects' Digital will more than triple its size in transaction processing in the next several years `[ps=1]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- Logan (Aberdeen), as quoted by Kastner: 'Digital may well become the vendor of choice for TP in the 1990s' `[ps=1]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- DEC becomes the preferred TP vendor in the 1990s (Aberdeen Group / Logan, 1988) `[ps=1]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+- Kastner: DEC has less than 5% of the TP market; 'everyone projects' it will more than triple its size in TP in the next several years `[ps=3]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+-  `[ps=2]` — [[study-bbn1989-1e6838]]
+-  `[ps=2]` — [[study-bbn1989-1e6838]]
+- Logan (Aberdeen), as quoted by Kastner: 'Digital may well become the vendor of choice for TP in the 1990s' `[ps=2]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+-  `[ps=0]` — [[study-bbn1989-1e6838]]
+-  `[ps=0]` — [[study-bbn1989-1e6838]]
+-  `[ps=0]` — [[study-bbn1989-1e6838]]
+- Kastner, as a Digital marketing executive: 'everyone projects' Digital will more than triple its size in transaction processing in the next several years `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - [DEFERRED] `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - [DEFERRED] `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Rick Case (DEC): DEC TP revenue ~$1B/year, equal to Tandem's TP revenue `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Eligible after transaction closure (shipped orders etc.) `[ps=0]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
--  `[ps=-1]` — [[study-bbn1989-1e6838]]
 -  `[ps=-1]` — [[study-bbn1989-1e6838]]
 -  `[ps=-1]` — [[study-bbn1989-1e6838]]
 -  `[ps=-1]` — [[study-bbn1989-1e6838]]

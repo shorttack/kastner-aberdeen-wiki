@@ -16,11 +16,11 @@ source_file: "DOPS-1993-distributed-systems-10.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 2.83
+prescience_mean: null
 prescience_obs_count: 12
 ---
 
@@ -48,14 +48,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-003] use-more-system-services-hide-complexities `[ps=5]`
-- [OBS-006] database-interoperability-standard `[ps=3]`
-- [OBS-008] S-390-CICS-DCE-DB2-DRDA-MVS-ESA-Credit-Admin `[ps=3]`
-- [OBS-005] IBM-endorsement-of-DCE `[ps=2]`
-- [OBS-009] HP-9000-Encina-DCE-Allbase-HP-UX-MRP `[ps=2]`
-- [OBS-012] RS6000-Encina-DCE-Informix-Warehouse-Distribution `[ps=2]`
+- [OBS-011] 1993-Next-Generation-Begins `[ps=4]`
 - [OBS-001] Distributed-Open-Production-Quality-systems `[ps=0]`
 - [OBS-002] Stratus-IBM-S390-RS6000-HP9000-Pyramid `[ps=0]`
 - [OBS-004] 6 `[ps=0]`
 - [OBS-007] Stratus-Encina-DCE-Sybase-VOS-Order-Processing `[ps=0]`
 - [OBS-010] Vice-President-Aberdeen-Group `[ps=0]`
-- [OBS-011] 1993-Next-Generation-Begins `[ps=0]`
+- [OBS-005] IBM-endorsement-of-DCE `[ps=-1]`
+- [OBS-006] database-interoperability-standard `[ps=-1]`
+- [OBS-008] S-390-CICS-DCE-DB2-DRDA-MVS-ESA-Credit-Admin `[ps=-1]`
+- [OBS-009] HP-9000-Encina-DCE-Allbase-HP-UX-MRP `[ps=-1]`
+- [OBS-012] RS6000-Encina-DCE-Informix-Warehouse-Distribution `[ps=-1]`

@@ -25,8 +25,8 @@ prescience_obs_count: 3
 ## Top observations
 
 - Internet Procurement has potential to dramatically redesign and improve purchasing procedures with rapid and measurable process/cost/profit improvements `[ps=5]` — [[study-1998-internet-procurement-cdc4a6]]
-- Internet procurement became standard enterprise capability; SAP Ariba alone processes $1.3T annual commerce `[ps=5]` — [[study-1998-internet-procurement-cdc4a6]]
-- Internet technologies will prove most valuable as catalysts to improve supply chain management — especially procurement — not consumer retail `[ps=4]` — [[study-1998-internet-procurement-cdc4a6]]
+- Internet technologies will prove most valuable as catalysts to improve supply chain management — especially procurement — not consumer retail `[ps=3.5]` — [[study-1998-internet-procurement-cdc4a6]]
+- Internet procurement became standard enterprise capability; SAP Ariba alone processes $1.3T annual commerce `[ps=-1]` — [[study-1998-internet-procurement-cdc4a6]]
 - A full two-thirds of early adopter interfaces to internal systems relied on asynchronous batch file transfers that often required human intervention. — [[study-v12n1-70fd0c]]
 - Most respondents realized a 5% to 10% reduction in prices for MRO goods and services through greater control of maverick purchasing, increased use of preferred suppliers, and improved leverage for contract negotiations. — [[study-v12n1-70fd0c]]
 - Aberdeen identified fewer than 80 organizations that had acquired Internet Procurement software, of which only 31 reported having procurement automation. — [[study-v12n1-70fd0c]]

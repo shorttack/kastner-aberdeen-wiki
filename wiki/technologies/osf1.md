@@ -12,7 +12,7 @@ era: "1992-1995"
 lifecycle_at_study: "emerging"
 lifecycle_current: "discontinued"
 occurrence_count: 3
-prescience_max: 0.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Future in greater jeopardy than ever `[ps=0]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
+- Future in greater jeopardy than ever `[ps=5]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]

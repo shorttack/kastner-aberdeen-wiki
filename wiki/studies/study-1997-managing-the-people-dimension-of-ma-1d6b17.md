@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.06
+prescience_mean: 3.83
 prescience_obs_count: 21
 ---
 
@@ -53,24 +53,24 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Education (communication, change management, process training, skills training) consistently named as critical enabler for technology adoption `[ps=5]`
-- [OBS-011] Educational investments cut because: difficult to communicate effect of smaller education budget on project outcome `[ps=5]`
-- [OBS-012] Most executives found people and process issues far more challenging than technology issues during transitions `[ps=5]`
 - [OBS-018] Implicit prediction: change management (people+process dimension) will become a recognized discipline alongside technical project management `[ps=5]`
+- [OBS-021] 'Humans are built to avoid anxiety so our goal was to get people through the transition with grace and poise' — executive respondent `[ps=4.5]`
 - [OBS-003] Without training: best case = underutilization; worst case = outright rejection of new system `[ps=4]`
-- [OBS-004] Education consistently short-shifted due to cost containment, competitive pressure, and day-to-day operating demands `[ps=4]`
-- [OBS-005] Traditional classroom training demand supplanted by universal appeal for on-demand, on-line, real-time, continuous access learning `[ps=4]`
-- [OBS-006] Classroom training seen as: too long, not specific enough, overwhelming detail unlikely to be retained `[ps=4]`
-- [OBS-007] Respondents demand training tailored to unique project requirements: 'I don't want a least-common-denominator one-size-fits-all approach' `[ps=4]`
-- [OBS-009] Prefer local training provider but want consistent global/national/regional delivery capability `[ps=4]`
-- [OBS-010] Project managers strongly believe in education value but rarely use ROI measures to demonstrate this to senior management `[ps=4]`
-- [OBS-013] Most successful projects implemented disciplined project plans that fully embraced and incorporated education tracks `[ps=4]`
+- [OBS-008] Decision-makers require trainers with both educational credentials AND implementation/operational expertise `[ps=4]`
+- [OBS-011] Educational investments cut because: difficult to communicate effect of smaller education budget on project outcome `[ps=4]`
 - [OBS-014] Leaders who deferred or eliminated education are 'playing catch up' on the actual technology roll-out `[ps=4]`
-- [OBS-016] Aberdeen implicitly predicts on-demand, customized, online training will supplant classroom instruction for enterprise technology transitions `[ps=4]`
-- [OBS-019] Prosci ADKAR model (1999), Kotter 8-step model (1996 book), ACMP founded 2011; change management became recognized profession with dedicated certifications and consulting practices worth $10B+ `[ps=4]`
-- [OBS-008] Decision-makers require trainers with both educational credentials AND implementation/operational expertise `[ps=3]`
-- [OBS-017] E-learning market grew to $35B+ by 2011; corporate LMS market (Cornerstone, SuccessFactors, Saba) became mainstream; LinkedIn Learning, Coursera launched; on-demand fully replaced classroom as primary modality `[ps=3]`
-- [OBS-021] 'Humans are built to avoid anxiety so our goal was to get people through the transition with grace and poise' — executive respondent `[ps=3]`
+- [OBS-005] Traditional classroom training demand supplanted by universal appeal for on-demand, on-line, real-time, continuous access learning `[ps=3]`
+- [OBS-006] Classroom training seen as: too long, not specific enough, overwhelming detail unlikely to be retained `[ps=3]`
+- [OBS-016] Aberdeen implicitly predicts on-demand, customized, online training will supplant classroom instruction for enterprise technology transitions `[ps=3]`
 - [OBS-001] HP commissioned Aberdeen interviews with IT executives undergoing major technology transitions, Sep 1996 `[ps=0]`
+- [OBS-009] Prefer local training provider but want consistent global/national/regional delivery capability `[ps=0]`
 - [OBS-015] HP engaged Aberdeen to produce research validating HP's training and education services offerings for enterprise technology transitions `[ps=0]`
 - [OBS-020] One-on-one interviews with key project leaders and decision-makers, September 1996; qualitative primary research `[ps=0]`
+- [OBS-002] Education (communication, change management, process training, skills training) consistently named as critical enabler for technology adoption `[ps=-1]`
+- [OBS-004] Education consistently short-shifted due to cost containment, competitive pressure, and day-to-day operating demands `[ps=-1]`
+- [OBS-007] Respondents demand training tailored to unique project requirements: 'I don't want a least-common-denominator one-size-fits-all approach' `[ps=-1]`
+- [OBS-010] Project managers strongly believe in education value but rarely use ROI measures to demonstrate this to senior management `[ps=-1]`
+- [OBS-012] Most executives found people and process issues far more challenging than technology issues during transitions `[ps=-1]`
+- [OBS-013] Most successful projects implemented disciplined project plans that fully embraced and incorporated education tracks `[ps=-1]`
+- [OBS-017] E-learning market grew to $35B+ by 2011; corporate LMS market (Cornerstone, SuccessFactors, Saba) became mainstream; LinkedIn Learning, Coursera launched; on-demand fully replaced classroom as primary modality `[ps=-1]`
+- [OBS-019] Prosci ADKAR model (1999), Kotter 8-step model (1996 book), ACMP founded 2011; change management became recognized profession with dedicated certifications and consulting practices worth $10B+ `[ps=-1]`

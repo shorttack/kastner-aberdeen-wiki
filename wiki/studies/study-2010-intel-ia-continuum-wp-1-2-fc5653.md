@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.43
+prescience_mean: 4.12
 prescience_obs_count: 28
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] More than 2 billion/year by end of 2010s `[ps=5]`
-- [OBS-015] Millions of SSDs; rapid adoption by mid-decade `[ps=5]`
-- [OBS-007] Approaching 60% of PC market in 2010 `[ps=4]`
-- [OBS-010] Expect billion-dollar SOC market share towards end of decade `[ps=4]`
-- [OBS-021] ~10% smartphones today; growing to ~90% by end of decade `[ps=4]`
-- [OBS-023] Rackspace and electrical requirements are hard barriers to expansion `[ps=4]`
-- [OBS-024] No longer about personal computers; about making computing personal `[ps=4]`
-- [OBS-025] Most difficult technology challenge; programmers slow to parallelize `[ps=4]`
-- [OBS-014] Big hype trend; Salesforce.com as leading example `[ps=3]`
-- [OBS-018] Far from a write-off; can be significant HPC business `[ps=3]`
-- [OBS-027] 20 GHz over 6 cores (12 threads); most powerful consumer chip ever `[ps=3]`
-- [OBS-001] Approaching 1 billion processors/year `[ps=2]`
-- [OBS-028] #2 architecture for mission-critical; behind IBM mainframe/Power `[ps=2]`
-- [OBS-008] Approaching 1 billion units/year by mid-decade `[ps=1]`
+- [OBS-008] Approaching 1 billion units/year by mid-decade `[ps=5]`
+- [OBS-014] Big hype trend; Salesforce.com as leading example `[ps=5]`
+- [OBS-023] Rackspace and electrical requirements are hard barriers to expansion `[ps=5]`
+- [OBS-025] Most difficult technology challenge; programmers slow to parallelize `[ps=5]`
+- [OBS-005] ~10 million processors/year `[ps=4]`
+- [OBS-015] Millions of SSDs; rapid adoption by mid-decade `[ps=4]`
+- [OBS-002] More than 2 billion/year by end of 2010s `[ps=3]`
+- [OBS-018] Far from a write-off; can be significant HPC business `[ps=2]`
 - [OBS-003] [UNVERIFIED] `[ps=0]`
 - [OBS-004] ~150 million chips/year `[ps=0]`
-- [OBS-005] ~10 million processors/year `[ps=0]`
 - [OBS-006] Hundreds of millions invested 2003-2005 `[ps=0]`
 - [OBS-009] 35 million units growing to 60 million by late decade `[ps=0]`
+- [OBS-010] Expect billion-dollar SOC market share towards end of decade `[ps=0]`
 - [OBS-011] [UNVERIFIED] `[ps=0]`
 - [OBS-012] Moblin merged with Nokia MeeGo; CE-oriented open-source Linux `[ps=0]`
 - [OBS-013] CE system integration and embedded/real-time specialist acquired 2009 `[ps=0]`
 - [OBS-016] [UNVERIFIED] `[ps=0]`
 - [OBS-017] 48-core IA chip demonstrated December 2009; each core runs own virtual OS with TCP/IP `[ps=0]`
 - [OBS-019] [UNVERIFIED] `[ps=0]`
+- [OBS-020] DAHL companies = ~1/3 of Intel business by units; channel = majority and growing faster `[ps=0]`
+- [OBS-021] ~10% smartphones today; growing to ~90% by end of decade `[ps=0]`
+- [OBS-022] [UNVERIFIED] `[ps=0]`
+- [OBS-024] No longer about personal computers; about making computing personal `[ps=0]`
+- [OBS-026] FTC antitrust suit filed after AMD settlement `[ps=0]`
+- [OBS-001] Approaching 1 billion processors/year `[ps=-1]`

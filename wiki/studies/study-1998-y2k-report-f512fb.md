@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.77
+prescience_max: 4.0
+prescience_mean: 3.33
 prescience_obs_count: 28
 ---
 
@@ -53,19 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Minor disruptions only; no major failures at Y2K rollover `[ps=5]`
-- [OBS-008] 2-digit year fields create rollover errors `[ps=5]`
-- [OBS-026] Y2K tools vendors will face business wind-down after January 2000 `[ps=5]`
-- [OBS-027] Majority dissolved or absorbed; category became obsolete `[ps=5]`
-- [OBS-004] Many waited until 1998 to begin in earnest `[ps=4]`
 - [OBS-005] Will begin affecting non-US enterprises as soon as late 1998 `[ps=4]`
-- [OBS-007] Primary platform requiring remediation due to COBOL date handling `[ps=4]`
-- [OBS-012] No robust Y2K project management tooling existed `[ps=4]`
-- [OBS-015] Lack of end-to-end tool comprehensiveness `[ps=4]`
-- [OBS-002] Mature — several years on market with refined methodologies `[ps=3]`
-- [OBS-010] Applying longer-term code fixes (windowing vs expansion) `[ps=3]`
-- [OBS-003] Majority started 1-3 years prior (1995-1997) `[ps=2]`
-- [OBS-001] Certain disaster if remediation deferred to 1999 `[ps=1]`
+- [OBS-026] Y2K tools vendors will face business wind-down after January 2000 `[ps=4]`
+- [OBS-001] Certain disaster if remediation deferred to 1999 `[ps=2]`
+- [OBS-002] Mature — several years on market with refined methodologies `[ps=0]`
 - [OBS-009] Finding all date-sensitive code instances `[ps=0]`
 - [OBS-011] Last-chance validation of fixed code `[ps=0]`
 - [OBS-013] Lack of support for non-IBM Y2K remediation `[ps=0]`
@@ -78,3 +69,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-021] Profiled as strong Y2K tools provider `[ps=0]`
 - [OBS-022] Profiled as strong Y2K tools provider `[ps=0]`
 - [OBS-023] Profiled as strong Y2K tools provider `[ps=0]`
+- [OBS-024] Profiled as strong Y2K automated tools provider `[ps=0]`
+- [OBS-025] Based on hundreds of supplier interviews and BA&A services `[ps=0]`
+- [OBS-028] $495 for 57-page report `[ps=0]`
+- [OBS-003] Majority started 1-3 years prior (1995-1997) `[ps=-1]`
+- [OBS-004] Many waited until 1998 to begin in earnest `[ps=-1]`
+- [OBS-006] Minor disruptions only; no major failures at Y2K rollover `[ps=-1]`
+- [OBS-007] Primary platform requiring remediation due to COBOL date handling `[ps=-1]`
+- [OBS-008] 2-digit year fields create rollover errors `[ps=-1]`
+- [OBS-010] Applying longer-term code fixes (windowing vs expansion) `[ps=-1]`

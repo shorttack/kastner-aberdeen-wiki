@@ -14,7 +14,7 @@ years_active: "1983-present"
 occurrence_count: 10
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 6
+prescience_obs_count: 8
 ---
 
 # Banyan (Vines)
@@ -35,11 +35,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Dissolved in 2004; VINES NOS discontinued `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
-- Fast losing market acceptance; lost competitive edge over past year `[ps=5]` — [[study-aberdeen-1996-ibm-os2-warp-server]]
-- Legacy NOS still in use at Fortune 1000 organizations `[ps=3]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
+- Aberdeen recommends that Banyan users upgrade while migrating and devise a strategy to move over the next two years. `[ps=5]` — [[study-comparing-network-operating-systems-db5087]]
+- Fast losing market acceptance; lost competitive edge over past year `[ps=4]` — [[study-aberdeen-1996-ibm-os2-warp-server]]
+- At risk without partner `[ps=4]` — [[study-nti-2-open-systems-1dd3af]]
+- Aberdeen identifies that Banyan Vines and ENS have limited hardware device support, poor technical support, and not enough money for ongoing R&D and marketing. `[ps=3]` — [[study-comparing-network-operating-systems-db5087]]
 - dissolved; sold assets approximately 2001 `[ps=0]` — [[study-aberdeen-1995-commercial-messaging]]
 - High-end LAN market leader with sophisticated enterprise directory services `[ps=0]` — [[study-nti-12-client-server-goals-1993-15a519]]
-- At risk without partner `[ps=0]` — [[study-nti-2-open-systems-1dd3af]]
-- Aberdeen identifies that Banyan Vines and ENS have limited hardware device support, poor technical support, and not enough money for ongoing R&D and marketing. — [[study-comparing-network-operating-systems-db5087]]
-- Aberdeen recommends that Banyan users upgrade while migrating and devise a strategy to move over the next two years. — [[study-comparing-network-operating-systems-db5087]]
+- Legacy NOS still in use at Fortune 1000 organizations `[ps=-1]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
+- Dissolved in 2004; VINES NOS discontinued `[ps=-1]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]

@@ -13,8 +13,8 @@ lifecycle_at_study: "mainstream"
 lifecycle_current: "{'lifecycle_current': 'end-of-life', 'notes': 'Microsoft Windows XP reached end of extended support on April 8, 2014. No security updates since then. Fully end-of-life.', 'source': 'General knowledge / Microsoft lifecycle policy'}"
 occurrence_count: 44
 prescience_max: 5.0
-prescience_mean: 3.63
-prescience_obs_count: 36
+prescience_mean: 3.77
+prescience_obs_count: 38
 ---
 
 # Microsoft Windows XP Professional
@@ -37,23 +37,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Almost all previous Windows users are going to enjoy living with Windows XP `[ps=5]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
-- Almost all previous Windows users are going to enjoy living with Windows XP `[ps=5]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]
-- XP achieved 12-14% adoption in first year; less than 10% of Microsoft's installed base upgraded by end of 2002 per Gartner `[ps=5]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]
 - Factory-installed XP on new PC is the right choice for most consumers and small businesses `[ps=5]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
-- Targets both SOHO users seeking consumer media features and enterprise seeking W2K stability `[ps=5]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
+- New XP PC costing around $1000 should be a bargain `[ps=5]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
 - Factory-installed XP on new hardware will be the dominant adoption path for most users `[ps=5]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
-- Windows XP reached end of extended support April 8 2014; ran for 13 years — substantially on new hardware as predicted `[ps=5]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
-- Windows XP became the most widely-deployed Windows release in history, remaining a meaningful share of enterprise and consumer installs until Microsoft ended support on April 8 2014 — vindicating Kastner's 'stable operating system' framing. `[ps=5]` — [[study-tech-forecasts-idc-keeps-score-114e08]]
+- Alienware Navigator Media Center PC: compact Shuttle-based form-factor; 7.4x7.88x11.82 inch footprint; stereo-component black; fits with media components rack; filled with top-end components; Kastner asks 'Who says the PC can't fit in the living room?' `[ps=5]` — [[study-dct-weekly-2003-01-19-mx]]
+- It's time to crank up the planning for the recession-disrupted PC replacement cycle and with the 21st century. `[ps=5]` — [[study-pc-refresh-or-refurb-smb-computing-6-37f090]]
 - Microsoft delivers on its launch marketing promises for Windows XP `[ps=4]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]
-- XP became most-used Windows version; maintained 35%+ share a decade after launch; still 1.44%+ of devices in 2022 `[ps=4]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]
-- For all of the launch marketing hype, this time Microsoft delivers `[ps=4]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]
-- Users get enterprise stability and speed of Windows 2000 `[ps=4]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
-- Windows users, especially teachers, find the 'XP Pro in silicon' very familiar; no needed features missing. However, Windows comes with a significant learning curve and high IT maintenance costs. `[ps=4]` — [[study-classmate-pc-evaluation-notes-8-103667]]
-- Microsoft product manager Greg Sullivan articulated why small businesses are migrating toward XP. `[ps=4]` — [[study-pc-refresh-or-refurb-smb-computing-6-37f090]]
-- Windows XP became the dominant corporate desktop OS 2004-2010; remained deployed in enterprises until Microsoft EOL in April 2014. `[ps=4]` — [[study-pc-refresh-or-refurb-smb-computing-6-37f090]]
-- Windows XP became most widely deployed OS in history; Microsoft supported until April 2014 `[ps=3]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
+- Windows vulnerable to task-scheduling conflicts — critical interrupts unserviced for seconds `[ps=4]` — [[study-dct-microsoft-media-center-rollout-2002-08]]
+- Almost all previous Windows users are going to enjoy living with Windows XP `[ps=3.5]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - Upgrade advisable only if performed by a good technician `[ps=3]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
-- Raft of new features supporting audio and visual digital media and networking `[ps=3]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
-- Alienware Navigator Media Center PC: compact Shuttle-based form-factor; 7.4x7.88x11.82 inch footprint; stereo-component black; fits with media components rack; filled with top-end components; Kastner asks 'Who says the PC can't fit in the living room?' `[ps=3]` — [[study-dct-weekly-2003-01-19-mx]]
-- It's time to crank up the planning for the recession-disrupted PC replacement cycle and with the 21st century. `[ps=3]` — [[study-pc-refresh-or-refurb-smb-computing-6-37f090]]
+- Windows users, especially teachers, find the 'XP Pro in silicon' very familiar; no needed features missing. However, Windows comes with a significant learning curve and high IT maintenance costs. `[ps=3]` — [[study-classmate-pc-evaluation-notes-8-103667]]
+- Upgrade-in-place + bundled photo-transfer software = native-XP camera support broken `[ps=3]` — [[study-dct-hp-camera-lab-report-2001-09]]
+- You'll be able to do more foreground work while simultaneously doing Web downloads, printing, file zipping, CD and DVD burning, spell and grammar checking, as well as the increasing mix of background "services" now prevalent in Windows XP. `[ps=3]` — [[study-dct-weekly-2002-11-17]]
+- Mid-year is an auspicious time for starting or accelerating a PC replacement cycle with Windows XP. `[ps=3]` — [[study-pc-refresh-or-refurb-smb-computing-6-37f090]]
+- They did get that one right. Because it is a stable operating system, the Windows XP launch came and went without much brouhaha. `[ps=3]` — [[study-tech-forecasts-idc-keeps-score-114e08]]
+- Sometime in 2007, Microsoft will likely stop availability of Windows XP in small business systems sold at retail, forcing a Vista switch `[ps=2]` — [[study-newsfactor-vista-deployment-cadence-kast-d1f518]]
+- Almost all previous Windows users are going to enjoy living with Windows XP `[ps=0]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]
+- $200 million marketing program backing Windows XP launch `[ps=0]` — [[study-2001-upgrading-to-windows-xp-a-long-and-winding-road-ps-81e090]]
+- Benchmark results updated after Arthur Andersen audit to include bug fix favoring AMD `[ps=0]` — [[study-amd-profile01-64e43b]]
+- Operation Bug #3: Windows default 5-minute standby without warning — CMPC often turns off just before use. Suggest a beep N seconds before standby. `[ps=0]` — [[study-classmate-pc-evaluation-notes-8-103667]]
+- Windows XP sees camera as removable disk; formatting fails with severe error `[ps=0]` — [[study-dct-hp-camera-lab-report-2001-09]]

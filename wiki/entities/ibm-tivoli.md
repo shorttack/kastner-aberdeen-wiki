@@ -12,7 +12,7 @@ status: "Deferred Review"
 successor: "IBM Software (Observability/AIOps)"
 years_active: "1996-present"
 occurrence_count: 5
-prescience_max: 0.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -35,6 +35,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+-  `[ps=4]` — [[study-caunic-ltr98-80140d]]
 - co-leader of Framework camp `[ps=0]` — [[study-system~1-36ba8c]]
--  `[ps=-1]` — [[study-caunic-ltr98-80140d]]
 -  `[ps=-1]` — [[study-caunic-ltr98-80140d]]

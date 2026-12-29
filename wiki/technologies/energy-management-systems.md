@@ -12,7 +12,7 @@ era: "1970-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Multiple application categories identified: EMS/SCADA transaction management facilities management GIS CIS call centers AMR `[ps=4]` — [[study-utilities-transformed-it-696ffb]]
-- Industry participants are generation firms (GENCOs) transmission companies (TRANSCOs) distribution companies (DISCOs) power marketers and energy service companies `[ps=3]` — [[study-utilities-transformed-it-696ffb]]
+- Industry participants are generation firms (GENCOs) transmission companies (TRANSCOs) distribution companies (DISCOs) power marketers and energy service companies `[ps=-1]` — [[study-utilities-transformed-it-696ffb]]
+- Multiple application categories identified: EMS/SCADA transaction management facilities management GIS CIS call centers AMR `[ps=-1]` — [[study-utilities-transformed-it-696ffb]]

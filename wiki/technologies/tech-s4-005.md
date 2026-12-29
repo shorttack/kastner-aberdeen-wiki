@@ -12,7 +12,7 @@ era: "1995-present"
 lifecycle_at_study: "early-growth"
 lifecycle_current: "dominant"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Internet thin-client and web-based architecture became dominant; IBM's prediction accurate `[ps=4]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
-- Web browsers/servers/applets; TP-monitor scaling; Intranet migration; legacy integration `[ps=0]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
+- Web browsers/servers/applets; TP-monitor scaling; Intranet migration; legacy integration `[ps=5]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
+- Internet thin-client and web-based architecture became dominant; IBM's prediction accurate `[ps=-1]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]

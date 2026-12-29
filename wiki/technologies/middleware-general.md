@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Voice/data/video consolidation on data networks is a sound business strategy `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
-- Vital to supporting today's myriad applications and key to scaling enterprise networks `[ps=4]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
-- Voice over IP (VoIP)/unified communications fully materialized; voice/video/data convergence complete `[ps=3]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
+- Vital to supporting today's myriad applications and key to scaling enterprise networks `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
+- Voice/data/video consolidation on data networks is a sound business strategy `[ps=-1]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
+- Voice over IP (VoIP)/unified communications fully materialized; voice/video/data convergence complete `[ps=-1]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]

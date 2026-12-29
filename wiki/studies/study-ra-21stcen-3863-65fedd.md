@@ -16,11 +16,11 @@ source_file: "ra_21stcen_3863.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.78
+prescience_mean: 4.56
 prescience_obs_count: 75
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-008] Best-in-Class (BIC) merchants distinguish themselves from the “others” (Average & Laggard merchants) through channel integration in three key areas: CRM, Merchandising & Inventory, and Data Management. `[ps=5]`
+- [OBS-049] However, retailers should not be misled – acquiring technology alone will not elevate a company to Best-in-Class. `[ps=5]`
+- [OBS-060] Best-in-Class findings in this report clearly show that customers can and will be won or lost based on differentiated value offerings based on service innovation and consumer need. `[ps=5]`
 - [OBS-066] If the Average retailer wants to move to the next level of attaining Best-in-Class status in terms of process, innovation and bottom line results, they must embrace multi-channel customer experience through technology and solutions that are readily available. `[ps=5]`
-- [OBS-001] n overwhelming 84% of retailers surveyed conduct sales in more than one channel (e.g., direct sales, stores & Internet, Internet & call center, or a combination). `[ps=4]`
-- [OBS-002] A dominant 66% of retailers are responding by building processes to obtain a 360º view of their customers and provide value through enabling browse, purchase, exchange, deliver and return options across all available sales channels. `[ps=4]`
-- [OBS-003] Respondents indicated that at least 70% of all planned multi-channel solution deployments will take place in the SMB (Small-Medium Businesses) and MME (MidMarket Enterprises) retail segments. `[ps=4]`
-- [OBS-008] Best-in-Class (BIC) merchants distinguish themselves from the “others” (Average & Laggard merchants) through channel integration in three key areas: CRM, Merchandising & Inventory, and Data Management. `[ps=4]`
-- [OBS-009] • 66% of BIC retailers go beyond establishing a single brand identity across their delivery channels by prioritizing customers’ ability to purchase, take delivery, or return a product `[ps=4]`
-- [OBS-010] 66% of BIC retailers go beyond establishing a single brand identity across their delivery channels by prioritizing customers’ ability to purchase, take delivery, or return a product through the channel of their choice. `[ps=4]`
-- [OBS-013] BIC merchants use near real-time triggers 50% of the time for alerts on low inventory levels, delayed shipments or sales variances from forecasts. `[ps=4]`
-- [OBS-014] An overwhelming I 84% of retailers surveyed conduct sales in more than one channel (e.g., direct sales, stores & Internet, Internet & call center, or a combination). `[ps=4]`
-- [OBS-015] Customer expectations of seamless purchase and delivery options across channels are a driving factor for 67% of retailers. `[ps=4]`
-- [OBS-016] In response, 69% of retailers are working to create a single brand identity across all channels thereby minimizing the distinction between shopping preferences. `[ps=4]`
-- [OBS-021] 94% of BIC retailers utilize an integrated CRM process, which provides common information across all chan- `[ps=4]`
+- [OBS-070] While this is an impressive achievement, the data capture and analysis of Best-in-Class enterprises must move towards near real-time basis for reduced errors in decision making. `[ps=5]`
 - [OBS-022] Fifty-six percent of retailers trailing Best-in-Class stated that they may collect CRM Data, but it is not used in any way, indicating a significant lost opportunity for these merchants. `[ps=4]`
-- [OBS-023] Additionally, 93% of BIC retailers are tracking customer buying patterns on unique individuals at the customer level according to brand and channel preferences to gain a better understanding of individual patterns and market segments. `[ps=4]`
-- [OBS-027] Outsourcing programming and bringing in outside expertise to aid in integration and process change is a common practice adopted by many Best-in-Class retailers. `[ps=4]`
-- [OBS-029] that 89% of consumers research products online prior to making purchases, additionally shopping portals facilitate comparison shopping based on price. `[ps=4]`
-- [OBS-031] 50% of Best-in-Class merchants identified their multi-channel strategy as one brand identity, one user organization, one IT department. `[ps=4]`
-- [OBS-034] While 61% of all retailers merchandise with a channel-specific focus rather than a brand-specific one, 60% of Best-in-Class retailers’ counter this challenge by working to change the corporate culture to be brand oriented rather than channel. `[ps=4]`
-- [OBS-038] The 81% of retailers who exhibit Best-in-Class characteristics are not only collecting this data but feeding it back into their enterprise applications through a single process to facilitate stronger customer service and greater visibility into varied sales channels. `[ps=4]`
-- [OBS-049] However, retailers should not be misled – acquiring technology alone will not elevate a company to Best-in-Class. `[ps=4]`
-- [OBS-056] Additionally, Best-in-Class is leading the charge with real-time Customer Management processes; 56% are enabling customer updates in real-time and 25% are deploying advanced web and instore analytics (Figure 5). `[ps=4]`
-- [OBS-057] Aberdeen identified three pillars of multi-channel success: Customer Management, Merchandizing & Inventory Management, and Data Management. 88% of Retailers that effectively measure and manage these processes achieve better than average year over year comparable sales performance. `[ps=4]`
-- [OBS-059] Sixty-nine percent of Best-in-Class retailers acknowledge that multi-channel customers are more profitable than single channel customers and are building their businesses to accommodate these buyers. `[ps=4]`
-- [OBS-060] Best-in-Class findings in this report clearly show that customers can and will be won or lost based on differentiated value offerings based on service innovation and consumer need. `[ps=4]`
-- [OBS-068] In the last one year, 88% of Best-in-Class companies who have seen comparative sales success are also executing multi-channel processes. `[ps=4]`
+- [OBS-048] In reality, the industry Laggards and Average companies are simply playing catch-up by acquiring the technologies that the Best-in-Class already possess. `[ps=4]`
+- [OBS-004] This study provides recommended steps that could lead retailers falling into the Average & Laggard class to close in on the leaders as well as next steps for Best-in-Class to maintain their competitive advantage. `[ps=3.5]`
+- [OBS-003] Respondents indicated that at least 70% of all planned multi-channel solution deployments will take place in the SMB (Small-Medium Businesses) and MME (MidMarket Enterprises) retail segments. `[ps=0]`
+- [OBS-006] Figure 1: Retail Planned Use of Technology – 12 to 24 Months........................... ii Figure 2: Integration Pressures on Retailers........................................................1 Figure 3: Multi-Channel Data Integration Excellence vs Reality...........................3 Figure 4: Data Management.................................................................................9 Figure 5 `[ps=0]`
+- [OBS-007] Table 1: Best-in-Class Challenges and Responses to Multiple Channel Sales ....4 Table 2: Multi-Channel Retail Cohesion – Competitive Framework......................6 Table 3: Integration Technology Investments in Next 12-24 Months.....................8 Table 4: PACE Framework .................................................................................18 Table 5: Relationship between PACE and  `[ps=0]`
+- [OBS-011] 67% of BIC retailers use a business intelligence platform to aid in their data integration process. `[ps=0]`
+- [OBS-012] This is a significant increase over the 34% of non-BIC companies that utilize a business intelligence tool. `[ps=0]`
+- [OBS-018] Aberdeen identified three key technology solutions deployed by Best-in-Class (BIC) that consistently separate them from the industry laggards when looking to attain a unified customer experience. `[ps=0]`
+- [OBS-019] ## **Best-in-Class Embraces Integrated Solutions** `[ps=0]`
+- [OBS-020] This is significantly higher than the 33% of non-BIC companies who do not utilize a business intelligence tool. `[ps=0]`
+- [OBS-024] 81% of BIC use one process for product and customer data entry, whereas only 14% of the Laggards and Industry Norm merchants have migrated to a single process for data entry. `[ps=0]`
+- [OBS-026] In contrast, only 6% of Others use near real-time triggers. `[ps=0]`
+- [OBS-028] **Table 1: Best-in-Class Challenges and Responses to Multiple Channel Sales** `[ps=0]`
+- [OBS-030] ## Best-in-Class Retailer `[ps=0]`
+- [OBS-032] In contrast, only 19% of Laggards achieved this unified organizational structure. `[ps=0]`
+- [OBS-036] s shown in Table 3, survey respondents fell into one of three categories – Laggard, Industry Average, or Best-in-Class — based on their characteristics in four A key categories: (1) process (data collection, integration and distribution); (2) organization (corporate culture: brand, channel, customer measurement and management); (3) knowledge (visibility into inventory data, customer analytics, sal `[ps=0]`
+- [OBS-040] In contrast, only 19% of Laggards achieved this organizational structure. `[ps=0]`
+- [OBS-042] from the 0% of Laggards. `[ps=0]`
+- [OBS-043] Data shows that 39% of retailers merchandise with a channel-specific focus rather than a brand-specific one. `[ps=0]`

@@ -16,11 +16,11 @@ source_file: "2001 Compaq Tru64 Unix and Oracle9i Clusters...Reduce Costs_ Can S
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.45
+prescience_mean: 3.33
 prescience_obs_count: 12
 ---
 
@@ -53,15 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Oracle9i RAC supersedes Oracle Parallel Server; uses dedicated network for inter-node communication `[ps=5]`
-- [OBS-002] Provides scalability, availability, manageability, and cost-of-ownership advantages over prior parallel DB options `[ps=4]`
-- [OBS-012] SAP should not resist Compaq/Oracle partnership and should support Oracle9i for SAP workloads `[ps=4]`
-- [OBS-001] Provides scalability and high availability advantages for parallel database workloads `[ps=3]`
-- [OBS-005] 'One Database' mySAP.com initiative — database consolidation competing with Oracle9i `[ps=2]`
-- [OBS-006] SAP should enthusiastically support Oracle9i and Compaq/Oracle technology partnership `[ps=2]`
-- [OBS-009] HP discontinued Tru64 advanced features in December 2004; laid off many Tru64 developers; switched to Veritas File System `[ps=2]`
-- [OBS-010] TruCluster + Oracle9i RAC delivers reduced total cost of ownership vs. alternative clustering solutions `[ps=2]`
-- [OBS-004] Tru64 Unix selected as the primary development platform for Oracle9i `[ps=1]`
-- [OBS-007] SAP did NOT embrace Oracle9i as strategic platform; instead developed SAP HANA in-memory database by 2010 `[ps=1]`
-- [OBS-008] Compaq/Oracle partnership predicted as enduring competitive advantage `[ps=1]`
+- [OBS-001] Provides scalability and high availability advantages for parallel database workloads `[ps=5]`
+- [OBS-006] SAP should enthusiastically support Oracle9i and Compaq/Oracle technology partnership `[ps=3]`
+- [OBS-008] Compaq/Oracle partnership predicted as enduring competitive advantage `[ps=2]`
 - [OBS-003] Oracle and Compaq announced joint marketing agreement for Oracle9i on Tru64 `[ps=0]`
+- [OBS-002] Provides scalability, availability, manageability, and cost-of-ownership advantages over prior parallel DB options `[ps=-1]`
+- [OBS-004] Tru64 Unix selected as the primary development platform for Oracle9i `[ps=-1]`
+- [OBS-005] 'One Database' mySAP.com initiative — database consolidation competing with Oracle9i `[ps=-1]`
+- [OBS-007] SAP did NOT embrace Oracle9i as strategic platform; instead developed SAP HANA in-memory database by 2010 `[ps=-1]`
+- [OBS-009] HP discontinued Tru64 advanced features in December 2004; laid off many Tru64 developers; switched to Veritas File System `[ps=-1]`
+- [OBS-010] TruCluster + Oracle9i RAC delivers reduced total cost of ownership vs. alternative clustering solutions `[ps=-1]`
+- [OBS-011] Oracle9i RAC supersedes Oracle Parallel Server; uses dedicated network for inter-node communication `[ps=-1]`
+- [OBS-012] SAP should not resist Compaq/Oracle partnership and should support Oracle9i for SAP workloads `[ps=-1]`

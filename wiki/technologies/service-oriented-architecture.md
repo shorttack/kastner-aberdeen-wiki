@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supplanted"
 occurrence_count: 33
 prescience_max: 5.0
-prescience_mean: 3.78
+prescience_mean: 3.94
 prescience_obs_count: 125
 ---
 
@@ -45,7 +45,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - IT investments must be synergistic — over time worth more than sum of individual projects; integration of IT with business processes is area ripe for improving efficiency `[ps=5]` — [[study-enterprise-integration-perspective-2-cb6165]]
 - SOA services will contain a composite of packaged and homegrown applications for the foreseeable future — not a total rewrite `[ps=5]` — [[study-ma-ibm-webify-5e0d4b]]
-- Enterprise Service Bus and SOA adoption peaked 2010-2012 and began decline as microservices (2014+), API gateways, and iPaaS displaced monolithic SOA middleware; TIBCO taken private 2014, Software AG divested webMethods-style middleware 2022+. `[ps=5]` — [[study-soa-adoption-eats-up-40-per-cent-of-it-r-d0cf12]]
+- SOA takes planning, lest IT fall into what we call an 'accidental architecture.' If IT takes a project-by-project approach to implementing SOA, they must pay particular attention to the SOA infrastructure and tools they pick. `[ps=5]` — [[study-q-a-achieving-more-value-from-enterprise-d1d7dd]]
+- Three key considerations for SOA infrastructure and tools: cross-platform, cross-process, cross-application capabilities. `[ps=5]` — [[study-q-a-achieving-more-value-from-enterprise-d1d7dd]]
+- SOA is broadly seen as a real technology step forward, with the largest companies, who have the biggest integration problems, leading the way. `[ps=5]` — [[study-soa-adoption-at-90-percent-c9c4ec]]
+- qualitative `[ps=5]` — [[study-soa-aon-webinar-022206a-125e6b]]
+- qualitative `[ps=5]` — [[study-soa-aon-webinar-022206a-125e6b]]
+- Changes within IT organization required to mirror service-delivery aspects of SOA `[ps=5]` — [[study-soa-aon-webinar-022206a-125e6b]]
+- Companies Are Bullish on SOA Adoption, But the Market is Immature `[ps=5]` — [[study-soa-aon-webinar-022206a-125e6b]]
 - Debugging problems with complex services and composites: cited by 37% as challenge `[ps=5]` — [[study-soa-lifecycle-perspective-1ff953]]
 - Successful SOA requires strong focus on business needs and IT-business alignment `[ps=5]` — [[study-soa-overview-docx-12612f]]
 - IT-business alignment is crucial for maximizing benefits of both BPM and SOA `[ps=5]` — [[study-soa-with-bpm-docx-1211c7]]
@@ -53,13 +59,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - IBM promoted SOA platforms with full-page trade press campaigns by 2004-2005 `[ps=5]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
 - Microsoft promoted SOA platforms with full-page trade press campaigns by 2004-2005 `[ps=5]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
 - Many enterprise SOA initiatives delivered disappointing results by 2004-2005; organizational discipline to design and govern service interfaces effectively didn't exist yet. `[ps=5]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
-- Programmer productivity stuck at 1970s level at many shops — legacy application spaghetti-code soaks up enormous talent for trivial gains `[ps=4]` — [[study-enterprise-integration-perspective-2-cb6165]]
-- One-third of organizations planning four or more SOA projects in 2006 `[ps=4]` — [[study-ma-ibm-webify-5e0d4b]]
-- distributes and decouples processing from data center to network edge and anywhere in-between `[ps=4]` — [[study-next-steps-soa-2006-0fdea1]]
-- SOA takes planning, lest IT fall into what we call an 'accidental architecture.' If IT takes a project-by-project approach to implementing SOA, they must pay particular attention to the SOA infrastructure and tools they pick. `[ps=4]` — [[study-q-a-achieving-more-value-from-enterprise-d1d7dd]]
-- Three key considerations for SOA infrastructure and tools: cross-platform, cross-process, cross-application capabilities. `[ps=4]` — [[study-q-a-achieving-more-value-from-enterprise-d1d7dd]]
-- Microservices era (2015-present) repeatedly produced accidental architectures at scale (microservices sprawl, distributed monoliths); teams adopted service meshes and platform engineering to contain, validating Kastner's 2006 warning. `[ps=4]` — [[study-q-a-achieving-more-value-from-enterprise-d1d7dd]]
-- Redesigning business processes, high IT integration costs, and customization challenges are eating up 40% of the IT budget in integration expenditures. `[ps=4]` — [[study-soa-adoption-at-90-percent-c9c4ec]]
-- SOA is broadly seen as a real technology step forward, with the largest companies, who have the biggest integration problems, leading the way. `[ps=4]` — [[study-soa-adoption-at-90-percent-c9c4ec]]
-- By 2015-2020, SOA and ESBs were largely displaced by REST microservices, cloud-native API gateways (AWS API Gateway, Kong, Apigee), and iPaaS (MuleSoft, Boomi, Workato) — though integration still consumed a sizeable portion of IT budgets, validating the underlying Kastner thesis that integration is structurally expensive. `[ps=4]` — [[study-soa-adoption-at-90-percent-c9c4ec]]
-- Multiple industry surveys (Salesforce MuleSoft State of Integration, Gartner, IDC) show integration consuming 25-40% of IT spend through 2023 — Kastner's 40% figure remained durable as the approximate integration-tax on enterprise IT. `[ps=4]` — [[study-soa-adoption-at-90-percent-c9c4ec]]
+- Will constitute majority of development by turn of decade (~2010) `[ps=4]` — [[study-enterprise-integration-perspective-2-cb6165]]
+- ~10 years for significant dividends in lower IT lifecycle costs and faster more flexible application changes `[ps=4]` — [[study-enterprise-integration-perspective-2-cb6165]]
+- SOA is broadly seen as a real technology step forward, with the largest companies — who have the biggest integration problems — leading the way. `[ps=4]` — [[study-soa-adoption-eats-up-40-per-cent-of-it-r-d0cf12]]
+- Flexibility — modify or replace individual services without overhauling entire system `[ps=4]` — [[study-soa-bpm-legacy-renewal-bce60f]]

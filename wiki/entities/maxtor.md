@@ -13,8 +13,8 @@ successor: "Seagate (2006)"
 years_active: "1982-2006"
 occurrence_count: 28
 prescience_max: 5.0
-prescience_mean: 3.13
-prescience_obs_count: 95
+prescience_mean: 4.23
+prescience_obs_count: 98
 ---
 
 # Maxtor Corporation
@@ -41,23 +41,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Tape; low-speed storage; direct/SAN attached; sequential data access; removable media; low I/O performance `[ps=5]` — [[study-19-maxline-data-timeline-slide-6e6572]]
-- Off-Line Storage / Tape Library; low-speed; removable; sequential; low I/O `[ps=5]` — [[study-19-maxline-data-timeline-slide-6e6572]]
-- Enterprise customers must feel TCO pain of storing fixed content on highly priced drives designed for speed instead of capacity; best use of capital = place data in right storage pool `[ps=5]` — [[study-maxtor-engagement-letter-nov2003]]
+- DiFranco explicitly states he has no interest in shrinking the SCSI TAM; midline should create new opportunities not replace on-line storage `[ps=5]` — [[study-01-difranco-report-on-aberdeen-group-res-444a19]]
+- MaXLine and Atlas positioned as 'co-operative enterprise brands' — on-line and mid-line enterprise storage complement each other `[ps=5]` — [[study-01-difranco-report-on-aberdeen-group-res-444a19]]
+- Enterprise customers must feel the TCO pain of storing fixed content on highly priced drives designed for speed instead of capacity `[ps=5]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
+- Program goal includes gaining internal Maxtor consensus on Pools of Storage messaging in the bigger picture of ILM — implies internal misalignment `[ps=5]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
+- Pools of Storage must be an integral part of enterprise ILM; not just a standalone storage reorganization concept `[ps=5]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
+- Enterprise customers must not perceive Pools of Storage as hierarchical storage management `[ps=5]` — [[study-08-phase2-project-kickoff-2ea711]]
+- TCO pain of storing fixed content on expensive high-speed drives designed for speed instead of capacity `[ps=5]` — [[study-maxtor-engagement-letter-nov2003]]
+- Midline solutions fill a vacuum for fixed content with an economic and scalable set of products within a year `[ps=5]` — [[study-maxtor-engagement-letter-nov2003]]
+- Must address 'availability' concern head-on; not dismiss it `[ps=5]` — [[study-maxtor-survey-report-5-20c-0f458e]]
+- Position from ATA floor up; not SCSI ceiling down `[ps=5]` — [[study-maxtor-survey-report-5-20c-0f458e]]
 - Copy-to-disk, copy reduction, and mid-tier online storage all identified as actionable opportunities `[ps=5]` — [[study-maxtor-survey-report-5-20c-0f458e]]
-- MaXLine and Atlas positioned as 'co-operative enterprise brands' — on-line and mid-line enterprise storage complement each other `[ps=4]` — [[study-01-difranco-report-on-aberdeen-group-res-444a19]]
-- Maxtor needs support of system vendors to lead midline category creation — vendor ecosystem essential `[ps=4]` — [[study-01-difranco-report-on-aberdeen-group-res-444a19]]
-- On-line (Transactional Processing) / Mid-line (Fixed Content) / Near-Line (Disk Backup & Staging & Spooling) / Off-line (Tape Archive) `[ps=4]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
-- Maxtor and Aberdeen have mutually identified launching new midline storage category within a year (by end 2004) as imperative `[ps=4]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
+- Maxtor wants to avoid cannibalizing its existing higher-margin SCSI disk drive product families when offering lower-priced ATA drives `[ps=4.5]` — [[study-02-sow-final-62f56d]]
+- Likely includes ILM/cost comparison elements consistent with the white paper; ROI/TCO visualization of midline storage savings `[ps=4.5]` — [[study-maxtor-flash-demo-2003]]
+- 'Mid-line' is the term that best fits the technology `[ps=4.5]` — [[study-maxtor-survey-report-5-20c-0f458e]]
+- With Aberdeen research + vocal customer advocates + leading research firm + system vendor support Maxtor can lead the midline category and position MaXLine as the brand of choice `[ps=4]` — [[study-01-difranco-report-on-aberdeen-group-res-444a19]]
+- Fundamental program element is to define a new market segment in the storage hierarchy between disk and tape — 'active archiving' or 'rapid/instant archiving' `[ps=4]` — [[study-02-sow-final-62f56d]]
 - Maxtor must prevent misperception that Pools of Storage means hierarchical storage management (HSM) — it is a set of systems adapting to business objectives `[ps=4]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
-- Enterprise customers must feel the TCO pain of storing fixed content on highly priced drives designed for speed instead of capacity `[ps=4]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
-- Pools of Storage must be an integral part of enterprise ILM; not just a standalone storage reorganization concept `[ps=4]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
-- Maxtor makes disk drives — a commodity; needs to move up the storage value chain; influence end-user buyers instead of purchasing agents at computer companies `[ps=4]` — [[study-06-aberdeen-after-action-showandtell-95c6d9]]
-- Enterprise customers must not perceive Pools of Storage as hierarchical storage management `[ps=4]` — [[study-08-phase2-project-kickoff-2ea711]]
-- Midline storage includes enterprise-class high-capacity ATA disks that bridge the gap between high-use high-performance FC/SCSI disk arrays and magnetic tape storage `[ps=4]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
-- Atlas: high I/Os/high cost/mission-critical; MaXLine: moderate I/Os/high capacity/moderate cost/not mission-critical `[ps=4]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
-- Two axes: Data Value (Y-axis: high to low) and Data Duration (X-axis: minutes to years) `[ps=4]` — [[study-19-maxline-data-timeline-slide-6e6572]]
-- MaXLine; medium-speed bulk storage; network attached; sequential & random data access; low cost per GB; moderate I/O performance `[ps=4]` — [[study-19-maxline-data-timeline-slide-6e6572]]
-- Near-Line Storage / Content Storage; network attached; sequential and random access `[ps=4]` — [[study-19-maxline-data-timeline-slide-6e6572]]
-- ATA positioned in spectrum below MaXLine toward consumer/low-reliability zone `[ps=4]` — [[study-19-maxline-data-timeline-slide-6e6572]]
-- A distinct disk-based nearline tier (MaXLine) will emerge between high-performance SCSI and tape in enterprise data centers `[ps=4]` — [[study-19-maxline-data-timeline-slide-6e6572]]
+- Maxtor will have significant voice in next generation of enterprise storage via Serial Storage in a Box `[ps=4]` — [[study-08-phase2-project-kickoff-2ea711]]
+- Take market share from competitors by being externally focused; establish basis for sustainable competitive advantage beyond price `[ps=4]` — [[study-09-maxtor-workshop-prep-guide-a218dc]]
+- ILM will come to be the big storage-related mindshare and market battle of the decade `[ps=4]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]

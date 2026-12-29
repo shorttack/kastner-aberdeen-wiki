@@ -13,8 +13,8 @@ lifecycle_at_study: "novel-launching"
 lifecycle_current: "discontinued"
 occurrence_count: 22
 prescience_max: 5.0
-prescience_mean: 3.55
-prescience_obs_count: 33
+prescience_mean: 3.8
+prescience_obs_count: 35
 ---
 
 # Itanium (IA-64)
@@ -49,23 +49,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- HP planned to migrate Unix customer base from RISC (Alpha/PA-RISC) to HP-UX on Itanium `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
-- Intel discontinued Itanium in 2021; HP's Itanium-based Unix strategy failed to achieve dominance `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
+- Itanium identified as key strategic pillar for HP enterprise server differentiation `[ps=5]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]
 - Shipped 2001, two years later than 1999 Intel target `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - IA-64 never achieved mass market `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Itanium will not displace x86 in server market; tracked across 17 archive observations of slippage `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
-- x86-64 and cloud not Itanium `[ps=5]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- Intel and H-P holding party, nobody's coming `[ps=5]` — [[study-usatoday-kessler-itanium-mckinley-kastne-77362b]]
 - ISVs reluctant, OEMs reluctant, buyers reluctant `[ps=5]` — [[study-usatoday-kessler-itanium-mckinley-kastne-77362b]]
-- Itanium commercial failure; Intel ended production 2019; last HP systems shipped 2021; x86-64 dominated market `[ps=4]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]
 - HPE ended Integrity server support December 31 2025 `[ps=4]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Intel's 7x performance claim over 3 years; never delivered `[ps=4]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Intel's cost-parity claim; never achieved `[ps=4]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
-- Partially correct via x86-64 `[ps=4]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- Batch and technical/scientific `[ps=4]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- Intel and H-P holding party, nobody's coming `[ps=4]` — [[study-usatoday-kessler-itanium-mckinley-kastne-77362b]]
 - consolidation reduces server lines `[ps=4]` — [[study-usatoday-kessler-itanium-mckinley-kastne-77362b]]
-- Itanium positioned as strategic enterprise server platform differentiator for HP `[ps=3]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]
-- Itanium identified as key strategic pillar for HP enterprise server differentiation `[ps=2]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]
-- #2 architecture for mission-critical; behind IBM mainframe/Power `[ps=2]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
-- Both HP and Compaq working with Intel Itanium as common 64-bit architecture for future Windows and Unix environments `[ps=2]` — [[study-hp-compaq-kastner-insight1-a5a4e0]]
-- new version every year through 2005 `[ps=2]` — [[study-usatoday-kessler-itanium-mckinley-kastne-77362b]]
+- According to Aberdeen research, Itanium will be successful. `[ps=3]` — [[study-09010002-18ee8a]]
+- HP's experience with IPF should provide the new company with some potentially sustainable engineering advantages over Dell and IBM in designing Intel servers. `[ps=3]` — [[study-09010007-2a8be4]]
 - Intel and HP would migrate the 64-bit server market from x86/RISC to IA-64 `[ps=1]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
+- Intel ended shipments July 2021; architecture fully discontinued `[ps=1]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
+- discontinued/legacy-supported `[ps=0]` — [[study-2026-kastner-dec-longitudinal-22d177]]
+- 28 matching observations `[ps=0]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
+- discontinued `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- Main barrier cited `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- 40% `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]

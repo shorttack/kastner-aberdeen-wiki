@@ -16,11 +16,11 @@ source_file: "2001 CA_s IT Resource Management Solutions P...ing IT Operations a
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.29
+prescience_mean: null
 prescience_obs_count: 12
 ---
 
@@ -51,15 +51,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] CA Technologies acquired by Broadcom for $18.9B in 2018; many CA products discontinued or reduced support `[ps=5]`
+- [OBS-005] CA ITRM is positioned as the solution for IT-as-business; implies CA will be dominant ITSM vendor `[ps=5]`
 - [OBS-002] Running IT as unified business is difficult due to diversity of objectives and systems across IT operations, Help Desk, and Accounting `[ps=4]`
-- [OBS-012] Aberdeen research provided free to readers; Aberdeen shares registration details with sponsors `[ps=4]`
-- [OBS-001] Integrated but modular solution set providing basis for managing IT as a cohesive business entity `[ps=3]`
-- [OBS-008] Help Desk judged by how quickly problems were resolved `[ps=3]`
-- [OBS-003] CA ITRM is 'shining light at the end of the IT tunnel' for unified business-entity IT management `[ps=2]`
-- [OBS-005] CA ITRM is positioned as the solution for IT-as-business; implies CA will be dominant ITSM vendor `[ps=2]`
+- [OBS-003] CA ITRM is 'shining light at the end of the IT tunnel' for unified business-entity IT management `[ps=0]`
 - [OBS-004] Covers systems management, desktop management, help desk, IT resources, operations management, asset management, IT inventory control, remote control `[ps=0]`
 - [OBS-007] IT operations judged by how smoothly things ran `[ps=0]`
 - [OBS-009] Accounting judged by how effectively it conducted business `[ps=0]`
 - [OBS-010] Aberdeen Impact format: focused vendor/product analysis typically 4-8 pages `[ps=0]`
 - [OBS-011] CA also had CRO product mentioned in companion Impact (CA Does the Right Thing; Customers Say CRO Rocks) `[ps=0]`
+- [OBS-001] Integrated but modular solution set providing basis for managing IT as a cohesive business entity `[ps=-1]`
+- [OBS-006] CA Technologies acquired by Broadcom for $18.9B in 2018; many CA products discontinued or reduced support `[ps=-1]`
+- [OBS-008] Help Desk judged by how quickly problems were resolved `[ps=-1]`
+- [OBS-012] Aberdeen research provided free to readers; Aberdeen shares registration details with sponsors `[ps=-1]`

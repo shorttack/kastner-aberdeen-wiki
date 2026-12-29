@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.25
+prescience_mean: 4.0
 prescience_obs_count: 11
 ---
 
@@ -55,12 +55,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - [OBS-004] Xeon-based systems likely will bring in more revenue for at least the next five years `[ps=5]`
 - [OBS-006] IBM's Itanium support trails that of rival Hewlett-Packard, which is betting the company on Itanium `[ps=5]`
-- [OBS-009] IBM previously sold a server with first-gen Itanium ('Merced') which arrived late and performed poorly; only positioned for developer rebuilds, not real-world use `[ps=5]`
-- [OBS-010] Itanium's debut hampered by inability to run older Pentium/Xeon software effectively; Intel addressing with new emulation software `[ps=4]`
-- [OBS-005] IBM had to release its Itanium product soon, given the plans it announced last week to sell some servers using AMD's Opteron processor. IBM had to have a strong Intel 32-bit and 64-bit product line in order not to confuse customers into thinking that there's some unannounced transition to AMD in the cards. `[ps=2]`
-- [OBS-007] Itanium acceptance means IBM contends with four server processor families: Xeon/Itanium (xSeries), Power4 (pSeries/iSeries), proprietary z (zSeries) `[ps=2]`
-- [OBS-008] Digital Equipment in the 1980s and Sun (Microsystems) in the 1990s showed that one-size-fits-all model is not sustainable `[ps=2]`
-- [OBS-003] There's no doubt that Itanium machines will begin to take material market share away from other architectures going forward this year `[ps=1]`
+- [OBS-008] Digital Equipment in the 1980s and Sun (Microsystems) in the 1990s showed that one-size-fits-all model is not sustainable `[ps=4]`
+- [OBS-003] There's no doubt that Itanium machines will begin to take material market share away from other architectures going forward this year `[ps=2]`
 - [OBS-001] Prices for x450 begin at $25,999 for single-processor; most customers pay ~$38,000 for setup with two 1GHz Itanium 2 processors with 3MB cache `[ps=0]`
 - [OBS-002] Larger 16-processor x450 sibling using Madison Itanium 2 6M and second-gen EXA due by end of year `[ps=0]`
+- [OBS-005] IBM had to release its Itanium product soon, given the plans it announced last week to sell some servers using AMD's Opteron processor. IBM had to have a strong Intel 32-bit and 64-bit product line in order not to confuse customers into thinking that there's some unannounced transition to AMD in the cards. `[ps=0]`
 - [OBS-011] Aberdeen Group analyst Peter Kastner `[ps=0]`
+- [OBS-007] Itanium acceptance means IBM contends with four server processor families: Xeon/Itanium (xSeries), Power4 (pSeries/iSeries), proprietary z (zSeries) `[ps=-1]`
+- [OBS-009] IBM previously sold a server with first-gen Itanium ('Merced') which arrived late and performed poorly; only positioned for developer rebuilds, not real-world use `[ps=-1]`
+- [OBS-010] Itanium's debut hampered by inability to run older Pentium/Xeon software effectively; Intel addressing with new emulation software `[ps=-1]`

@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Acquired by Cisco for approximately $2 billion in June 1999 `[ps=5]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- Leader in software solutions for distributed voice call centers `[ps=0]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Leader in software solutions for distributed voice call centers `[ps=5]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Acquired by Cisco for approximately $2 billion in June 1999 `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]

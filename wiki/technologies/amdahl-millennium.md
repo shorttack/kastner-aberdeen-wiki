@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Primary IBM-compatible mainframe alternative; competitive pricing against IBM; focused on existing IBM mainframe customer base `[ps=3]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
-- Amdahl Corporation dissolved in 2000; ceased mainframe operations; Fujitsu absorbed remaining assets `[ps=3]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
-- Viable alternative mainframe vendor with Millennium series; competitive with IBM S/390 `[ps=2]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
+- Viable alternative mainframe vendor with Millennium series; competitive with IBM S/390 `[ps=3]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
+- Primary IBM-compatible mainframe alternative; competitive pricing against IBM; focused on existing IBM mainframe customer base `[ps=-1]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
+- Amdahl Corporation dissolved in 2000; ceased mainframe operations; Fujitsu absorbed remaining assets `[ps=-1]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]

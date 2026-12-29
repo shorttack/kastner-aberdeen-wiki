@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Top 20 IT company revenues suggest spending at or near the trough of current IT recession `[ps=4]` — [[study-2002-it-purchasing-the-view-from-the-end-of-the-tunnel--f63cde]]
-- 2002 represents trough year for IT recession that began in 2001 following dot-com bust `[ps=4]` — [[study-2002-it-purchasing-the-view-from-the-end-of-the-tunnel--f63cde]]
+- 2002 represents trough year for IT recession that began in 2001 following dot-com bust `[ps=-1]` — [[study-2002-it-purchasing-the-view-from-the-end-of-the-tunnel--f63cde]]

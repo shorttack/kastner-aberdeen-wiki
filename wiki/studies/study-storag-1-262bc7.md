@@ -16,11 +16,11 @@ source_file: "STORAG~1.DOC"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.92
+prescience_mean: 4.44
 prescience_obs_count: 22
 ---
 
@@ -53,20 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Prediction proved accurate; Fibre Channel SAN began mainstream adoption 1999-2001. `[ps=5]`
-- [OBS-008] software will be key differentiator over hardware `[ps=5]`
-- [OBS-021] software agents and predictive systems will enable preventative maintenance `[ps=5]`
-- [OBS-006] essential despite RAID; required for archiving disaster recovery non-hardware losses `[ps=4]`
-- [OBS-007] 250 Gbits/in2 `[ps=4]`
-- [OBS-010] storage is now equal to servers and architecture — Big 2 is Big 3 `[ps=4]`
+- [OBS-006] essential despite RAID; required for archiving disaster recovery non-hardware losses `[ps=5]`
+- [OBS-009] must integrate with HP OpenView / Tivoli / Unicenter TNG `[ps=5]`
+- [OBS-018] finding sufficient storage management staff too difficult and too expensive `[ps=5]`
+- [OBS-022] must treat storage as part of overall system — not commodity `[ps=5]`
+- [OBS-001] beyond 20 servers / 100 GB / multiple databases `[ps=4]`
+- [OBS-003] 1998 is not the year of Fibre Channel or SANs; adoption common by 1999 `[ps=4]`
+- [OBS-008] software will be key differentiator over hardware `[ps=4]`
 - [OBS-013] both provide greater flexibility than server-dependent storage `[ps=4]`
-- [OBS-018] finding sufficient storage management staff too difficult and too expensive `[ps=4]`
-- [OBS-019] per-megabyte cost decline disguises true total cost; storage that cannot perform is expensive `[ps=4]`
-- [OBS-022] must treat storage as part of overall system — not commodity `[ps=4]`
-- [OBS-003] 1998 is not the year of Fibre Channel or SANs; adoption common by 1999 `[ps=3]`
-- [OBS-020] non-mainframe HSM implementation cited as strategic question `[ps=3]`
-- [OBS-009] must integrate with HP OpenView / Tivoli / Unicenter TNG `[ps=2]`
-- [OBS-001] beyond 20 servers / 100 GB / multiple databases `[ps=0]`
+- [OBS-021] software agents and predictive systems will enable preventative maintenance `[ps=4]`
 - [OBS-002] now commonplace due to lower disk prices `[ps=0]`
 - [OBS-005] 100 MB per second `[ps=0]`
 - [OBS-011] Quantum Super DLTtape; HP/IBM/Seagate Linear Tape-Open (LTO) `[ps=0]`
@@ -75,3 +70,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-015] leading storage management and backup software `[ps=0]`
 - [OBS-016] backup and recovery software via Networker `[ps=0]`
 - [OBS-017] tape libraries and enterprise storage specialist `[ps=0]`
+- [OBS-019] per-megabyte cost decline disguises true total cost; storage that cannot perform is expensive `[ps=0]`
+- [OBS-004] Prediction proved accurate; Fibre Channel SAN began mainstream adoption 1999-2001. `[ps=-1]`
+- [OBS-007] 250 Gbits/in2 `[ps=-1]`
+- [OBS-010] storage is now equal to servers and architecture — Big 2 is Big 3 `[ps=-1]`
+- [OBS-020] non-mainframe HSM implementation cited as strategic question `[ps=-1]`

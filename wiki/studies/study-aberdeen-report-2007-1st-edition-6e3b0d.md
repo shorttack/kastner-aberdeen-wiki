@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: 3.63
+prescience_max: 5.0
+prescience_mean: 3.92
 prescience_obs_count: 114
 ---
 
@@ -45,28 +45,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] With 79% of departments reporting no plans to use business process outsourcing (BPO), 73% deciding not to outsource their data centers, and 66% passing on IT operations outsourcing, IT will continue to play a pivotal role in the corporation’s investments and directions. `[ps=4]`
-- [OBS-012] Emerging technologies like SOA, Web 2.0, global positioning, and others will have to overcome the euphoria of the early adopters and demonstrate how they can support what 52% of the respondents said is their top two advantages, namely customer satisfaction and reputation. `[ps=4]`
-- [OBS-013] Current adoption rates for hugely hyped technologies like SOA and Radio Frequency Identification (RFID) are disappointingly low, with 57% of IT departments having no plans to use SOA and 70% giving RFID the cold shoulder. `[ps=4]`
-- [OBS-015] Despite perceived immaturity, Voice over Internet Protocol (VoIP) is gaining ground with 72% of IT departments using, or planning to use, VoiP. `[ps=4]`
+- [OBS-010] With 79% of departments reporting no plans to use business process outsourcing (BPO), 73% deciding not to outsource their data centers, and 66% passing on IT operations outsourcing, IT will continue to play a pivotal role in the corporation’s investments and directions. `[ps=5]`
+- [OBS-066] While customer satisfaction and retention are intuitive drivers of any service and support strategy, the introduction of revenue creation as a key business driver (Figure 23) heralds a shift in thinking. `[ps=5]`
 - [OBS-016] While only 15% of companies currently use an On Demand offering, the promise of rapid implementations and reduced up front expenditure is so tempting that 47% of companies believe they will utilize On Demand solutions in 2007. `[ps=4]`
-- [OBS-017] Manufacturing is still dominated by Enterprise Resource Planning (ERP), with 73% of the respondents currently indicating its presence. `[ps=4]`
-- [OBS-021] Wireless mobility applications ranked as the most important technology for 20% of respondents, beating out well-established technologies like Business Intelligence and Human Capital Management (HCM). `[ps=4]`
+- [OBS-027] Manufacturing comes under tremendous pressure in 2007 as price compression, shortened lead times, shrinking budgets, and booming costs all conspire to create a myriad of challenges (Figure 9). `[ps=4]`
 - [OBS-032] While manufacturers worldwide remain strong adopters (Figure 11) of Enterprise Planning Products (ERP), its importance has just been usurped by the need for “good data”. `[ps=4]`
-- [OBS-033] That said, 30% of manufacturers believe that ERP maintenance fees—a lucrative source of revenue for ERP vendors— will be a top expense for 2007. `[ps=4]`
-- [OBS-047] Moreover, only 7% of respondents believe that the purpose of supply chain is basic sustenance and 23%, taking their cue from supply chain success stories (e.g., Dell), believe that supply chain is already a competitive advantage for their organization. `[ps=4]`
-- [OBS-063] Interestingly, 100% of companies with revenues over $5 billion are using workflow/Business Process Management (BPM) as part of their product innovation and development initiatives. `[ps=4]`
-- [OBS-066] While customer satisfaction and retention are intuitive drivers of any service and support strategy, the introduction of revenue creation as a key business driver (Figure 23) heralds a shift in thinking. `[ps=4]`
-- [OBS-072] of service and support organizations that are part of companies making more than $1 billion a year plan to invest primarily in technology, with only 29% indicating that staffing is a top two priority. `[ps=4]`
-- [OBS-079] Given that the mandate for marketing is to generate the maximum number of qualified leads for the least cost, it is little wonder that online methods of communication have become the prominent form for reaching customers (Figure 28). `[ps=4]`
-- [OBS-080] Respondents are taking advantage of new communications protocols and technologies (Figure 29) to forge closer relationships with customers. `[ps=4]`
-- [OBS-083] More specifically, organizations cited the need to adjust recognition principles and practices to support higher performance (cited as the #1 area of HCM development by 39% of survey respondents). `[ps=4]`
-- [OBS-091] Conversely the buzz of Service Oriented Architecture (SOA) has been slow to deliver on the hype that accompanied its introduction (Figure 35). `[ps=4]`
-- [OBS-094] **Industry:** Only 1.5% of Computer Equipment and Peripherals companies plan to adopt Vista in 2007. `[ps=4]`
-- [OBS-096] **Job Function:** 89% of Finance/Accounting Managers in decision-making positions rejected a Vista upgrade in 2007, while only 11% planned to push it through. `[ps=4]`
-- [OBS-107] Finding the right person at the right time is nearly impossible according to 65% of companies. `[ps=4]`
-- [OBS-018] For example, IBM dominates the large IT managed services industry but at the small and medium-sized business (SMB) end, independent contractors own nearly 40% of the business. `[ps=3]`
-- [OBS-027] Manufacturing comes under tremendous pressure in 2007 as price compression, shortened lead times, shrinking budgets, and booming costs all conspire to create a myriad of challenges (Figure 9). `[ps=3]`
-- [OBS-048] Figure 15 identifies a grass roots approach to leveraging technology in the supply chain through better visibility, collaboration, planning and reporting. `[ps=3]`
-- [OBS-055] Almost one-third of respondents identified establishing an E-sourcing portal as the most cited initiative planned and while On Demand is not seen as a transformational strategy it is currently used by 25% of the organizations polled and on the planning horizon for an additional 28%. `[ps=3]`
-- [OBS-076] The investment in technology is also underscored by the fact that 96% of survey respondents have no plans to outsource sales. `[ps=3]`
+- [OBS-078] Improving sales execution and bolstering the brand are both processes that directly address the leading competitive threats faced by businesses, namely price compression (cited as the #1 threat by 34% of respondents), which can be offset by brand premium and market share erosion (the #1 identified threat for 21% of respondents), which a strong sales organization can circumvent. `[ps=4]`
+- [OBS-101] With 75% of survey participants indicating that technology investments have met or exceeded expectations, the probability that organizations will recognize a return in this area is great. `[ps=4]`
+- [OBS-102] Even the best solutions are likely to fall short of solving the number one challenge for the year, price compression (identified by 25% of respondents). `[ps=4]`
+- [OBS-004] While it may come as no surprise that business fundamentals of buy low, sell high, collect early, and pay late in principal still apply, there are critical changes underfoot in the relative importance of strategic priorities organizations make to empower their success (Figure 2). `[ps=3.5]`
+- [OBS-012] Emerging technologies like SOA, Web 2.0, global positioning, and others will have to overcome the euphoria of the early adopters and demonstrate how they can support what 52% of the respondents said is their top two advantages, namely customer satisfaction and reputation. `[ps=3.5]`
+- [OBS-033] That said, 30% of manufacturers believe that ERP maintenance fees—a lucrative source of revenue for ERP vendors— will be a top expense for 2007. `[ps=3]`
+- [OBS-091] Conversely the buzz of Service Oriented Architecture (SOA) has been slow to deliver on the hype that accompanied its introduction (Figure 35). `[ps=3]`
+- [OBS-001] Section Two: Key Findings ...................................33 Table of Charts .................................................34 Section Three: Observations and Recommendations .......................................65 Observations ....................................................67 Recommendations ...........................................70 Section Four: Appendices ....................... `[ps=0]`
+- [OBS-002] The Report reveals where business has been, where it stands, and—most importantly—where it is going (Figure 1). `[ps=0]`
+- [OBS-003] ## **Figure 1: Primary Goals for Companies in 2007** `[ps=0]`
+- [OBS-005] Having addressed Y2K fears, survived the dot com demise, and accepted regulatory compliance as a cost of doing business (47% of respondents also says it slows progress), it’s interesting to note how organizations are spending their money in 2007. `[ps=0]`
+- [OBS-006] Figure 3 clearly identifies the top 3 investment areas for the year as sales and marketing, technology, and staffing. `[ps=0]`
+- [OBS-009] ## **Figure 4: Overall Return on IT Investments** `[ps=0]`
+- [OBS-011] The good news is that 78% of respondents stated that IT investments met or exceeded expectations. `[ps=0]`
+- [OBS-014] The pressure to outsource is a leading concern for only 4% of IT departments. `[ps=0]`
+- [OBS-020] Within the enterprise applications domain, 42% of respondents rated CRM #1 (including CRM suites, Sales Force Automation, and Call Center Management) as having had the most pronounced impact on organizational success over the past two years. `[ps=0]`
+- [OBS-023] ## **Figure 7: Technology Investments** `[ps=0]`
+- [OBS-024] For example, when it comes to technology investments (Figure 8) the challenges seem to be diverse across six attributes and yet the consistency of the respective challenge across continents is intriguing. `[ps=0]`
+- [OBS-025] In other cases, one response or view may dominate as in the case of overall return on IT investment (i.e., “Meets Expectations” – Figure 8 below), and yet the geographical cut illustrates a substantial divide between Asia/Pacific and Europe on this issue. `[ps=0]`
+- [OBS-028] Relying on the perception that manufacturing would be in a full-on cost-cutting mode, 48% of survey respondents said that the primary goal for their organization in 2007 was revenue growth. `[ps=0]`

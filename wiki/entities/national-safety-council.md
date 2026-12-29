@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1913-present"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Only 11% of the 315M PCs rendered obsolete by 2004 will be recycled in the US. `[ps=5]` — [[study-dell-ars-wp-2-72fd7f]]
-- 315 million old PCs ready to be junked by 2004 in the US. `[ps=-1]` — [[study-dell-ars-wp-2-72fd7f]]
+- Only 11% of the 315M PCs rendered obsolete by 2004 will be recycled in the US. `[ps=4]` — [[study-dell-ars-wp-2-72fd7f]]
+- 315 million old PCs ready to be junked by 2004 in the US. `[ps=0]` — [[study-dell-ars-wp-2-72fd7f]]

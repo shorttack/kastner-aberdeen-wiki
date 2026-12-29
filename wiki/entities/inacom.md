@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "[none]"
 years_active: "1974-2000"
 occurrence_count: 3
-prescience_max: 1.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Inacom filed for bankruptcy on June 16, 2000 — third mid-tier PC distributor eliminated `[ps=1]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
+- Inacom filed for bankruptcy on June 16, 2000 — third mid-tier PC distributor eliminated `[ps=-1]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]

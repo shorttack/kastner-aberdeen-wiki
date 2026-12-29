@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Personal firewall is one of three essential capabilities for WLAN security `[ps=2]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]
-- Personal firewalls, security, OS, utilities, personal messaging, AOL/MSN services `[ps=0]` — [[study-dct-segment-priorities-matrix-2003]]
+- Personal firewalls, security, OS, utilities, personal messaging, AOL/MSN services `[ps=2]` — [[study-dct-segment-priorities-matrix-2003]]
+- Personal firewall is one of three essential capabilities for WLAN security `[ps=-1]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]

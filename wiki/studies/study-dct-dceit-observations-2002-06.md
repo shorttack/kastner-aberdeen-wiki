@@ -16,11 +16,11 @@ source_file: "DCEIT observations to staff.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 2.8
+prescience_max: 3.0
+prescience_mean: null
 prescience_obs_count: 23
 ---
 
@@ -51,16 +51,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Semiconductor-sector sell-off; semis viewed as leading tech out of two-year recession `[ps=5]`
-- [OBS-004] 300mm wafers at 0.13 micron yield more chips at much lower cost per chip `[ps=5]`
-- [OBS-022] Price cuts + seasonal setup will move PCs through H2 2002 `[ps=4]`
-- [OBS-023] P4 mainstreaming confirmed: Pentium 4 with HT became the dominant Intel desktop SKU through 2003-2005, capturing >70% of Intel desktop shipments until Core 2 Duo replaced the NetBurst architecture in July 2006. `[ps=4]`
-- [OBS-017] HP and Compaq formerly emphasized CPUs alone; now pushing PC + monitor + sometimes printer bundles `[ps=3]`
-- [OBS-006] At higher clock speeds (2.566 GHz) P4 outperforms AMD; tech advantage vs AMD price advantage `[ps=2]`
-- [OBS-009] Faster microprocessors due to Intel price reductions `[ps=2]`
-- [OBS-011] As CPU speeds increase, memory and HDD GB offered decreases at same price point `[ps=1]`
-- [OBS-012] Upgraded optical drives and better monitors compensate for lower memory `[ps=1]`
-- [OBS-013] Offers unchanged in past three weeks; many already rock bottom `[ps=1]`
+- [OBS-006] At higher clock speeds (2.566 GHz) P4 outperforms AMD; tech advantage vs AMD price advantage `[ps=3]`
+- [OBS-013] Offers unchanged in past three weeks; many already rock bottom `[ps=2.5]`
 - [OBS-001] $400M shortfall; Europe new soft spot `[ps=0]`
 - [OBS-003] Aggressive desktop and laptop chip price cuts (two weeks prior to memo) `[ps=0]`
 - [OBS-005] 22% of Intel-compatible microprocessor market `[ps=0]`
@@ -74,3 +66,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-019] 2.0A GHz -> 2.26 GHz for same cost `[ps=0]`
 - [OBS-020] Faster P4; less HDD GB `[ps=0]`
 - [OBS-021] Launch 1.7 GHz Celeron -> P4 1.8/2.0 GHz same price `[ps=0]`
+- [OBS-002] Semiconductor-sector sell-off; semis viewed as leading tech out of two-year recession `[ps=-1]`
+- [OBS-004] 300mm wafers at 0.13 micron yield more chips at much lower cost per chip `[ps=-1]`
+- [OBS-009] Faster microprocessors due to Intel price reductions `[ps=-1]`
+- [OBS-011] As CPU speeds increase, memory and HDD GB offered decreases at same price point `[ps=-1]`
+- [OBS-012] Upgraded optical drives and better monitors compensate for lower memory `[ps=-1]`
+- [OBS-017] HP and Compaq formerly emphasized CPUs alone; now pushing PC + monitor + sometimes printer bundles `[ps=-1]`
+- [OBS-022] Price cuts + seasonal setup will move PCs through H2 2002 `[ps=-1]`
+- [OBS-023] P4 mainstreaming confirmed: Pentium 4 with HT became the dominant Intel desktop SKU through 2003-2005, capturing >70% of Intel desktop shipments until Core 2 Duo replaced the NetBurst architecture in July 2006. `[ps=-1]`

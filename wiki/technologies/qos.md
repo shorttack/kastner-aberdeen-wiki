@@ -12,7 +12,7 @@ era: "1996-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Security, availability, reliability, QoS, and management cited as five ISP differentiation factors `[ps=4]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
+- Security, availability, reliability, QoS, and management cited as five ISP differentiation factors `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]

@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.38
+prescience_max: 4.0
+prescience_mean: 3.4
 prescience_obs_count: 8
 ---
 
@@ -51,11 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] 'I turn my PC on in the morning and there's 40 processes going on, even if I'm only checking my e-mail. That's eventually going to be important for desktop PCs.' `[ps=5]`
-- [OBS-007] Single-thread CPU performance gains slowed meaningfully after ~2005; multi-core and heterogeneous (GPU/NPU) acceleration became primary drivers. Moore's Law as traditionally defined effectively ended c. 2016-2020. `[ps=5]`
-- [OBS-003] 'Windows 98 and NT machines are obsolescent. It's pretty provable that workers with those machines can't make use of the productivity improvements in the latest software.' `[ps=4]`
-- [OBS-008] Modern PCs routinely run dozens of background processes and, by 2024, on-device AI (Copilot+ PCs) — vindicating Kastner's 2003 prediction. `[ps=4]`
-- [OBS-002] 'We recommend that corporate buyers look at Office 2003 because it has better collaboration capabilities that add to productivity.' `[ps=3]`
-- [OBS-006] Kastner's argument implies background-workload demand will make CPU performance relevant again on desktop. `[ps=3]`
-- [OBS-004] 'Over the long haul, that's penny wise and pound foolish' — warning to IT managers trying to save money by lengthening desktop-PC upgrade cycles. `[ps=2]`
-- [OBS-001] 'There isn't software coming out anytime soon that needs more performance on the desktop.' `[ps=1]`
+- [OBS-005] 'I turn my PC on in the morning and there's 40 processes going on, even if I'm only checking my e-mail. That's eventually going to be important for desktop PCs.' `[ps=4]`
+- [OBS-002] 'We recommend that corporate buyers look at Office 2003 because it has better collaboration capabilities that add to productivity.' `[ps=3.5]`
+- [OBS-004] 'Over the long haul, that's penny wise and pound foolish' — warning to IT managers trying to save money by lengthening desktop-PC upgrade cycles. `[ps=3.5]`
+- [OBS-001] 'There isn't software coming out anytime soon that needs more performance on the desktop.' `[ps=3]`
+- [OBS-003] 'Windows 98 and NT machines are obsolescent. It's pretty provable that workers with those machines can't make use of the productivity improvements in the latest software.' `[ps=3]`
+- [OBS-006] Kastner's argument implies background-workload demand will make CPU performance relevant again on desktop. `[ps=-1]`
+- [OBS-007] Single-thread CPU performance gains slowed meaningfully after ~2005; multi-core and heterogeneous (GPU/NPU) acceleration became primary drivers. Moore's Law as traditionally defined effectively ended c. 2016-2020. `[ps=-1]`
+- [OBS-008] Modern PCs routinely run dozens of background processes and, by 2024, on-device AI (Copilot+ PCs) — vindicating Kastner's 2003 prediction. `[ps=-1]`

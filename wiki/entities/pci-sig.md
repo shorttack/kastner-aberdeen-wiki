@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Aberdeen estimates PCI Express architecture will have a decade or more lifespan due to layered architecture allowing copper/optical/future cabling without affecting higher layer software. `[ps=5]` — [[study-planningforemergingindustry-6-40decb]]
-- PCIe remains the dominant PC/server expansion bus standard as of 2025, now at PCIe 5.0 in production and PCIe 6.0 in servers. The prediction of long PCIe longevity was dramatically confirmed — PCIe 1.0 launched in 2003 and the architecture has dominated for 22+ years. `[ps=5]` — [[study-planningforemergingindustry-6-40decb]]
-- standards-based PCMIA replacement for mobile computers `[ps=4]` — [[study-planningforemergingindustry-6-40decb]]
+- PCIe remains the dominant PC/server expansion bus standard as of 2025, now at PCIe 5.0 in production and PCIe 6.0 in servers. The prediction of long PCIe longevity was dramatically confirmed — PCIe 1.0 launched in 2003 and the architecture has dominated for 22+ years. `[ps=-1]` — [[study-planningforemergingindustry-6-40decb]]
+- standards-based PCMIA replacement for mobile computers `[ps=-1]` — [[study-planningforemergingindustry-6-40decb]]

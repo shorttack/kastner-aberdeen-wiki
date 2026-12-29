@@ -13,8 +13,8 @@ successor: "Spun out of AT&T 1996; later split NCR/NCR Voyix 2023"
 years_active: "1884-present"
 occurrence_count: 59
 prescience_max: 5.0
-prescience_mean: 3.1
-prescience_obs_count: 64
+prescience_mean: 3.39
+prescience_obs_count: 70
 ---
 
 # NCR Corporation
@@ -43,23 +43,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- NCR Worldmark servers cover SMP, Clusters, and MPP configurations; Teradata scales from data marts to multi-terabyte detailed warehouses `[ps=5]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
-- NCR largely exited the general-purpose server-systems business by mid-2000s, refocusing on financial-services/retail ATMs and point-of-sale systems plus Teradata (spun off as independent company 2007). `[ps=5]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
-- NCR is losing ground to RISC vendors and Compaq, lacks high-end OLTP performance leadership, may see erosion from financial uncertainty and market pullback, and has mishandled some Teradata accounts. `[ps=4]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
-- ~90% utilization across 4 processors on NT 4.0 `[ps=4]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
-- RAS-augmentation: add enterprise-grade HA/clustering/TP-monitor on top of NT `[ps=4]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
-- Redirects client transactions around failed servers, apps, or network nodes `[ps=4]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
-- NCR/Teradata became leading enterprise data warehouse platform in late 1990s; NT-based data marts proliferated broadly as predicted `[ps=4]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
-- IT decision makers primary motivation: NT enables faster competitive response than legacy mainframe `[ps=4]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
-- IS decision makers sought single standard OS platform across hardware; reduced management complexity `[ps=4]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
+- NCR is an 'experienced, fail-safe choice for NT-based OLTP application deployments' `[ps=5]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
+- NCR (infrastructure + consulting + industry templates) + MicroStrategy (ROLAP toolset) = 'warehouse-supplier synergy' model for enterprise Web DSS `[ps=5]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
+- Intel is depending on NCR to be the premier supplier of P6-based servers for enterprise computing. `[ps=4]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
+- Many NT servers ostensibly look alike (same fundamental hardware running Windows NT Server); IS decision makers finding tremendous differences in robustness `[ps=4]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
+- IS decision makers looking for leading-edge HATP servers would be well-served to evaluate NCR's NT services for transaction-intensive NT applications `[ps=4]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
 - Hot-pluggable disks; RAID; dual-port memory; fault-resilient design `[ps=4]` — [[study-ncr-system-3000-model-3550-brochure-1992-b15aed]]
 - Several times mainframe performance for less cost `[ps=4]` — [[study-ncr-system-3000-model-3550-brochure-1992-b15aed]]
-- We are both trying to advance the Intel architecture, and both of us are out to beat the RISC vendors in the market. `[ps=4]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
+- NCR smartly positioned for High Availability Transaction Processing NT market; largest installed NT site running Exchange `[ps=4]` — [[study-ntpspr~1-728dc3]]
+- IS decision makers sought single standard OS platform across hardware; reduced management complexity `[ps=3.5]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
 - NCR offers broad compatible server coverage, strong TPC price/performance, a stable UNIX implementation, and strong vertical-market presence in retail and banking. `[ps=3]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
-- NCR, Tandem, and Prism Solutions positioned as providers of industry-specific data warehouse templates and short-term consulting engagements `[ps=3]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
-- Windows NT Server 4.0 Enterprise Edition (Sept 1997) supported 8-way SMP clustering; SQL Server 7.0 (1998) supported 8+ CPUs `[ps=3]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
-- NCR became major Microsoft partner for enterprise solutions; Teradata/NT integration was commercially successful through late 1990s `[ps=3]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
-- NCR (infrastructure + consulting + industry templates) + MicroStrategy (ROLAP toolset) = 'warehouse-supplier synergy' model for enterprise Web DSS `[ps=3]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
-- $25,000-$45,000 low-cost fault-tolerant POS systems `[ps=3]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
-- Reigning monarch in decision support; WorldMark 4700 handles up to 600GB; 5150 for larger; 128-node scalability; prices now compare favorably to Unix competitors `[ps=3]` — [[study-dssune~1-cbf6e3]]
+- NCR is losing ground to RISC vendors and Compaq, lacks high-end OLTP performance leadership, may see erosion from financial uncertainty and market pullback, and has mishandled some Teradata accounts. `[ps=3]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
+- Processing power — NCR distinguishable from Compaq HP and IBM `[ps=3]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
+- Applications focus — NCR distinguishable in transaction-intensive application support `[ps=3]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
+- Service/support availability — NCR distinguishable from competitors `[ps=3]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
 - UNIX V.4 multiprocessor; up to 8 i486-50MHz; ~320 MIPS; 1000+ workstations `[ps=3]` — [[study-ncr-norge-open-oltp-rdbms-seminar-1992-0-7f5414]]
+- CICS interoperability for migrating mainframe TP workloads `[ps=3]` — [[study-ncr-topend-tp-monitor-brochure-1992-eeea31]]
+- 525MB QIC tape standard `[ps=2]` — [[study-ncr-3000-cabinet-engineering-diagram-199-fa564f]]
+- NCR-Independence Technologies TopEND port a milestone `[ps=2]` — [[study-ncr-norge-open-oltp-rdbms-seminar-1992-0-7f5414]]
+- AT&T-NCR + Oracle financial stability to partner for years to come; jointly forming SBUs `[ps=2]` — [[study-oracle-att-ncr-pittsburgh-seminar-letter-98b0a4]]
+- ~$2.0 billion `[ps=0]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]

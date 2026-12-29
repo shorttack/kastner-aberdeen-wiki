@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 3.3
+prescience_mean: 3.75
 prescience_obs_count: 11
 ---
 
@@ -47,14 +47,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Windows XP Pro Service Pack 1 is out in the field and working well; no stability problems; rated as great client OS on modern desktops and laptops `[ps=4]`
 - [OBS-004] Intel Pentium 4 with Hyper-Threading now mainstream; better at multi-tasking and thread-aware applications; Springdale chipset inaugurates 18-month platform/image stability period with 800 MHz FSB, better graphics, more efficient Ethernet `[ps=4]`
 - [OBS-005] About one-third of corporate PC purchases in 2003 will be notebooks; Intel Centrino wireless laptops feature long battery life and work-wireless productivity `[ps=4]`
-- [OBS-007] CFOs/CEOs resist PC replacement because old machines still run; but security risk from unpatched OS (Win 98/NT), auditor scrutiny, and potential negligence claims create fiduciary case for replacement `[ps=4]`
+- [OBS-009] Aberdeen believes Big Four auditors will scrutinize clients running mission-critical processes on unsupported Windows 98/NT PCs, similar to Year 2000 scrutiny `[ps=4]`
 - [OBS-010] Intel Springdale chipset inaugurates 18-month period of platform and software image stability (800 MHz FSB); makes mid-2003 an auspicious time to begin a corporate PC replacement cycle `[ps=4]`
-- [OBS-001] More than 50 million aging PCs (pre-2000, Windows 98 and NT era) sitting on corporate desks worldwide as of mid-2003 `[ps=3]`
-- [OBS-008] W95.Tenrobot virus (discovered April 3 2003) only infects Windows 95/98/Me systems; gives hacker remote access via IRC; demonstrates old software remains attractive to attackers; Win 98 and NT have no hack-detection facilities `[ps=3]`
-- [OBS-011] Aberdeen Group itself replaced its old PC ecosystem in 2002-2003 despite down economy; concluded the risk to knowledge-worker productivity of not doing so outweighed the cost `[ps=3]`
-- [OBS-002] Windows NT 4.xx enters non-support stage June 30 2003; Windows 98/SE on January 16 2004; no more security hot fixes or service packs after these dates `[ps=2]`
-- [OBS-009] Aberdeen believes Big Four auditors will scrutinize clients running mission-critical processes on unsupported Windows 98/NT PCs, similar to Year 2000 scrutiny `[ps=2]`
+- [OBS-007] CFOs/CEOs resist PC replacement because old machines still run; but security risk from unpatched OS (Win 98/NT), auditor scrutiny, and potential negligence claims create fiduciary case for replacement `[ps=3.5]`
+- [OBS-003] Windows XP Pro Service Pack 1 is out in the field and working well; no stability problems; rated as great client OS on modern desktops and laptops `[ps=3]`
 - [OBS-006] Business PC prices on Aberdeen reference desktop (includes Windows XP Pro and Office XP Pro licenses) run $1,250-$1,400 from top suppliers in April 2003; equates to roughly $2/day over 3-4 years in capital asset costs `[ps=0]`
+- [OBS-011] Aberdeen Group itself replaced its old PC ecosystem in 2002-2003 despite down economy; concluded the risk to knowledge-worker productivity of not doing so outweighed the cost `[ps=0]`
+- [OBS-001] More than 50 million aging PCs (pre-2000, Windows 98 and NT era) sitting on corporate desks worldwide as of mid-2003 `[ps=-1]`
+- [OBS-002] Windows NT 4.xx enters non-support stage June 30 2003; Windows 98/SE on January 16 2004; no more security hot fixes or service packs after these dates `[ps=-1]`
+- [OBS-008] W95.Tenrobot virus (discovered April 3 2003) only infects Windows 95/98/Me systems; gives hacker remote access via IRC; demonstrates old software remains attractive to attackers; Win 98 and NT have no hack-detection facilities `[ps=-1]`

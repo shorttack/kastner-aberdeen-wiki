@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1970s-present"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -24,8 +24,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Managed nearly 25 years of historical risk management data in RiskAdvisor `[ps=3]` — [[study-platinum-riskadvisor-ec30de]]
-- $100 million annual net premiums written (minimum target) `[ps=2]` — [[study-platinum-riskadvisor-ec30de]]
 - $30 billion annual net premiums written (maximum target) `[ps=0]` — [[study-platinum-riskadvisor-ec30de]]
 - Between $50M and $100M risk if commercial customer not effectively serviced `[ps=0]` — [[study-platinum-riskadvisor-ec30de]]
 - Large insurer ($3.5B+ net premiums) praised rapid installation; learned what information to include/exclude; system instantly received at senior executive level; now bringing subsidiaries into RiskAdvisor `[ps=0]` — [[study-platinum-riskadvisor-ec30de]]
+- $100 million annual net premiums written (minimum target) `[ps=-1]` — [[study-platinum-riskadvisor-ec30de]]
+- Managed nearly 25 years of historical risk management data in RiskAdvisor `[ps=-1]` — [[study-platinum-riskadvisor-ec30de]]

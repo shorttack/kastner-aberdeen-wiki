@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - CMOS delivers smaller footprint, power savings vs ECL; cost-effective upgrades preserve customer investments `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- 0.5-micron CMOS technology (IBM-fabricated) expected to deliver 40-60 MIPS; replaces ECL systems `[ps=4]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- 0.5-micron CMOS technology designed by Unisys and fabricated by IBM; new high-end processors expected to deliver 40-60 MIPS `[ps=0]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- 0.5-micron CMOS technology (IBM-fabricated) expected to deliver 40-60 MIPS; replaces ECL systems `[ps=4.5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- 0.5-micron CMOS technology designed by Unisys and fabricated by IBM; new high-end processors expected to deliver 40-60 MIPS `[ps=3]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]

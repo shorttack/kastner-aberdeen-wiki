@@ -12,7 +12,7 @@ era: "1990-2013"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Aprisma (holding Spectrum) acquired by Concord Communications; Concord acquired by CA Technologies (Computer Associates) for $350M; Spectrum still exists as CA Spectrum / Broadcom Spectrum as of 2024 `[ps=5]` — [[study-1997-cabletron--discovering-the-beacon-u-2d44d5]]
-- Market-leading network management platform; Inductive Modeling Technology (IMT); object-oriented distributed client/server; manages from simple devices to multivendor enterprise systems `[ps=3]` — [[study-1997-cabletron--discovering-the-beacon-u-2d44d5]]
-- Spectrum positioned as market-leading network management platform; will sustain leadership as network complexity grows `[ps=2]` — [[study-1997-cabletron--discovering-the-beacon-u-2d44d5]]
+- Market-leading network management platform; Inductive Modeling Technology (IMT); object-oriented distributed client/server; manages from simple devices to multivendor enterprise systems `[ps=-1]` — [[study-1997-cabletron--discovering-the-beacon-u-2d44d5]]
+- Spectrum positioned as market-leading network management platform; will sustain leadership as network complexity grows `[ps=-1]` — [[study-1997-cabletron--discovering-the-beacon-u-2d44d5]]
+- Aprisma (holding Spectrum) acquired by Concord Communications; Concord acquired by CA Technologies (Computer Associates) for $350M; Spectrum still exists as CA Spectrum / Broadcom Spectrum as of 2024 `[ps=-1]` — [[study-1997-cabletron--discovering-the-beacon-u-2d44d5]]

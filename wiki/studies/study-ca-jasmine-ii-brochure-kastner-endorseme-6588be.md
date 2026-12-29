@@ -16,11 +16,11 @@ source_file: "dev-BI-client-CA-Jasmine-1999-8.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.5
+prescience_max: 3.0
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -51,11 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Internet-as-ultimate-platform-for-customer-focused-e-commerce `[ps=4]`
-- [OBS-008] forthcoming-pattern-recognition-predictive-agents `[ps=4]`
-- [OBS-001] intelligence-everywhere-makes-CA-one-stop-shop `[ps=2]`
-- [OBS-003] compelling-advance-in-application-dev-deployment-integration `[ps=2]`
-- [OBS-004] contract-monitoring-system-using-Neugents `[ps=2]`
-- [OBS-006] Charles-Wang-Sanjay-Kumar-leadership `[ps=1]`
+- [OBS-001] intelligence-everywhere-makes-CA-one-stop-shop `[ps=3]`
+- [OBS-003] compelling-advance-in-application-dev-deployment-integration `[ps=3]`
 - [OBS-002] Vice-President-Aberdeen-Group `[ps=0]`
 - [OBS-005] MP78610799 `[ps=0]`
+- [OBS-004] contract-monitoring-system-using-Neugents `[ps=-1]`
+- [OBS-006] Charles-Wang-Sanjay-Kumar-leadership `[ps=-1]`
+- [OBS-007] Internet-as-ultimate-platform-for-customer-focused-e-commerce `[ps=-1]`
+- [OBS-008] forthcoming-pattern-recognition-predictive-agents `[ps=-1]`

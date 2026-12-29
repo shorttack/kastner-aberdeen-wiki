@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 3.4
 prescience_obs_count: 22
 ---
 
@@ -53,25 +53,25 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] IBM froze AIX 3.2.5 in-time in 1995; no new features, only PTFs `[ps=5]`
-- [OBS-008] Production-grade, flexible Unix OS for enterprise line-of-business applications `[ps=5]`
-- [OBS-010] Coupling OS upgrade with PowerPC hardware upgrade classified as high-risk production practice `[ps=5]`
-- [OBS-016] AIX 4 became the dominant AIX version through the late 1990s; IBM released AIX 5L in 2001 evolving the platform further `[ps=5]`
-- [OBS-005] AIX 4 is future-driven by SMP; RS/6000 user base did not initially have SMP hardware `[ps=4]`
-- [OBS-006] AIX 4's VRMF architecture enables modular upgrades; production-grade OS for future `[ps=4]`
-- [OBS-007] HACMP clustering now thrives with AIX 4; significant improvement over AIX 3 compatibility `[ps=4]`
-- [OBS-009] Small business users blocked by VAR applications not yet migrated to AIX 4; ISVs also suffered version-3 fatigue `[ps=4]`
-- [OBS-018] IBM RS/6000 SMP models became mainstream by 1997-98; AIX 4's SMP support proved essential for enterprise adoption `[ps=4]`
-- [OBS-019] Aberdeen: reward-to-risk ratio so great that RS/6000 customers should move to AIX 4 as fast as they can in 1996 `[ps=4]`
+- [OBS-006] AIX 4's VRMF architecture enables modular upgrades; production-grade OS for future `[ps=5]`
+- [OBS-004] Biweekly PTF stream was primary pain point preventing upgrades; frozen in 1995 `[ps=3]`
+- [OBS-010] Coupling OS upgrade with PowerPC hardware upgrade classified as high-risk production practice `[ps=3]`
 - [OBS-015] Aberdeen believes AIX users still on 3.2.5 by end of 1996 will be doing a disservice to their enterprises `[ps=3]`
-- [OBS-022] 1996 RDBMS vendors expect SMP and AIX 4 compatibility as table-stakes for enterprise deployments `[ps=3]`
-- [OBS-017] Aberdeen predicts SMP will become the primary driver of AIX 4 adoption as RS/6000 SMP hardware ships `[ps=2]`
+- [OBS-019] Aberdeen: reward-to-risk ratio so great that RS/6000 customers should move to AIX 4 as fast as they can in 1996 `[ps=3]`
 - [OBS-001] Less than 10% of RS/6000 AIX 3.2.5 sites migrated to AIX 4 within 18 months of launch `[ps=0]`
 - [OBS-002] Approximately 90% of RS/6000 users remained on AIX 3.2.5 as of April 1996 `[ps=0]`
-- [OBS-004] Biweekly PTF stream was primary pain point preventing upgrades; frozen in 1995 `[ps=0]`
 - [OBS-011] Majority of users feared AIX 4 would repeat AIX 3 patch frustration `[ps=0]`
 - [OBS-012] Large portions planning simultaneous Power2→PowerPC hardware + OS upgrade `[ps=0]`
 - [OBS-014] Some niche suppliers abandoned AIX and left customers locked into version 3 `[ps=0]`
+- [OBS-017] Aberdeen predicts SMP will become the primary driver of AIX 4 adoption as RS/6000 SMP hardware ships `[ps=0]`
 - [OBS-020] IBM cannot force VARs who suffered version-3 frustration to upgrade until they are very confident in AIX 4 stability `[ps=0]`
 - [OBS-021] Aberdeen SMP Efficiency Rating introduced in Figure 1; specific numeric values not visible in text extraction `[ps=0]`
+- [OBS-003] IBM froze AIX 3.2.5 in-time in 1995; no new features, only PTFs `[ps=-1]`
+- [OBS-005] AIX 4 is future-driven by SMP; RS/6000 user base did not initially have SMP hardware `[ps=-1]`
+- [OBS-007] HACMP clustering now thrives with AIX 4; significant improvement over AIX 3 compatibility `[ps=-1]`
+- [OBS-008] Production-grade, flexible Unix OS for enterprise line-of-business applications `[ps=-1]`
+- [OBS-009] Small business users blocked by VAR applications not yet migrated to AIX 4; ISVs also suffered version-3 fatigue `[ps=-1]`
 - [OBS-013] Many AIX 3 managers froze production environment under 'if it ain't broke' philosophy `[ps=-1]`
+- [OBS-016] AIX 4 became the dominant AIX version through the late 1990s; IBM released AIX 5L in 2001 evolving the platform further `[ps=-1]`
+- [OBS-018] IBM RS/6000 SMP models became mainstream by 1997-98; AIX 4's SMP support proved essential for enterprise adoption `[ps=-1]`
+- [OBS-022] 1996 RDBMS vendors expect SMP and AIX 4 compatibility as table-stakes for enterprise deployments `[ps=-1]`

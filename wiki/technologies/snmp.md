@@ -12,7 +12,7 @@ era: "1988-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "SNMP remains widely used for network management"
 occurrence_count: 7
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- facing limitations as networks evolve rapidly `[ps=4]` — [[study-system~1-36ba8c]]
+- facing limitations as networks evolve rapidly `[ps=5]` — [[study-system~1-36ba8c]]
 - ManageWORKS forwards SNMP traps to POLYCENTER, NetView for AIX, HP OpenView, or any SNMP-capable enterprise manager `[ps=0]` — [[study-aberdeen-1996-dec-manageworks-22]]

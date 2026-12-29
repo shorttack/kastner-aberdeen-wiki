@@ -16,11 +16,11 @@ source_file: "State Street RAMP Interview for Maxtor Project.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.33
 prescience_obs_count: 35
 ---
 
@@ -55,10 +55,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-030] TCO savings overall, not just device cost reduction `[ps=4]`
-- [OBS-031] Multiple decision makers in large organizations; silo-based `[ps=4]`
-- [OBS-032] SAN consolidation may complicate multi-OS purchasing decisions if IT not operating as utility `[ps=4]`
-- [OBS-035] Low-cost storage = 'overall good TCO'; active archiving = 'follow business rules to move data'; mezzanine/nearline = unknown `[ps=3]`
+- [OBS-030] TCO savings overall, not just device cost reduction `[ps=5]`
+- [OBS-032] SAN consolidation may complicate multi-OS purchasing decisions if IT not operating as utility `[ps=5]`
+- [OBS-026] Longer than desired `[ps=3]`
 - [OBS-001] Greater than $5 billion `[ps=0]`
 - [OBS-002] $129 million `[ps=0]`
 - [OBS-003] Reports to President/CEO `[ps=0]`
@@ -80,3 +79,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-019] 6 out of 7 `[ps=0]`
 - [OBS-020] 2 out of 7 `[ps=0]`
 - [OBS-021] 7 out of 7 — maximum likelihood `[ps=0]`
+- [OBS-022] Not yet discussed `[ps=0]`

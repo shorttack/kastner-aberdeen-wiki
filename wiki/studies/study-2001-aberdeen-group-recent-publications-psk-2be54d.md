@@ -16,11 +16,11 @@ source_file: "2001 Aberdeen Group _ Recent Publications PSK.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.87
+prescience_mean: 4.21
 prescience_obs_count: 44
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-001] Linux will join IBM z/OS and Microsoft Windows as primary server OSs before end of decade (2010) `[ps=5]`
 - [OBS-003] Linux will be successful alternative to proprietary systems in high-performance computing `[ps=5]`
-- [OBS-004] Significant majority of ASPs will be seeking additional funding rounds; many will fail `[ps=5]`
-- [OBS-005] Most first-generation ASPs did fail; model pivoted to SaaS by mid-2000s `[ps=5]`
-- [OBS-006] Almost all previous Windows users are going to enjoy living with Windows XP `[ps=5]`
-- [OBS-009] Palm OS declined but iPhone (2007) disrupted both platforms; Pocket PC did gain enterprise share but was itself displaced `[ps=5]`
-- [OBS-012] Exodus filed Chapter 11 Sep 2001; C&W acquired assets for $755M-$850M Nov 2001 `[ps=5]`
-- [OBS-013B] HP completed acquisition of Compaq in May 2002 for ~$25B `[ps=5]`
-- [OBS-014B] SAP remains #1 ERP vendor globally with >400,000 customers in 2025 `[ps=5]`
-- [OBS-020] Despite downturn: customers, security, and software infrastructure driving spending `[ps=5]`
-- [OBS-021] Enterprise WLANs need security/management systems to become enterprise-strength `[ps=5]`
-- [OBS-025] IT faces challenge balancing best-practices functionality vs integration and support costs of enterprise application portfolio `[ps=5]`
-- [OBS-027] Internet-based procurement automation can dramatically reduce costs and process cycles for operational goods `[ps=5]`
-- [OBS-028B] Commerce One filed for bankruptcy in 2004; BayanTrade model did not scale `[ps=5]`
-- [OBS-029B] Great Plains became Microsoft Dynamics GP; Microsoft Dynamics became multi-billion dollar ERP/CRM business `[ps=5]`
-- [OBS-001] Linux will join IBM z/OS and Microsoft Windows as primary server OSs before end of decade (2010) `[ps=4]`
-- [OBS-002] Linux dominated TOP500 HPC list by 2004+; became primary server OS by 2010 `[ps=4]`
+- [OBS-008] Pocket PC will eclipse Palm OS as leading handheld platform by 2005 `[ps=5]`
+- [OBS-017] HSP market at crossroads: slow adoption and strategy changes opening door for market reordering `[ps=5]`
+- [OBS-033] Storage virtualization exploits existing storage capacity and leverages IS skills to raise storage ROI `[ps=5]`
+- [OBS-004] Significant majority of ASPs will be seeking additional funding rounds; many will fail `[ps=4]`
 - [OBS-014] SAP is 'Once and Future King' — not ready to cede ERP market hegemony `[ps=4]`
-- [OBS-017] HSP market at crossroads: slow adoption and strategy changes opening door for market reordering `[ps=4]`
-- [OBS-019] DSO, anthrax postal disruption will likely increase appeal for EBPP and e-payment technologies near term `[ps=4]`
-- [OBS-019B] EBPP market grew significantly through 2005-2010; now dominant billing method in US `[ps=4]`
-- [OBS-023] Offshore software development industry highly diverse; globalization and localization key dynamics `[ps=4]`
-- [OBS-023B] India offshore software market grew from ~$9B in 2001 to >$50B by 2010 `[ps=4]`
-- [OBS-026] EMA offers antidote to down economy; significant market opportunity calculated by Aberdeen `[ps=4]`
-- [OBS-029] Microsoft Great Plains: widening product breadth, international growth, up-market enterprise sales, likely new mid-market CRM contender `[ps=4]`
-- [OBS-032] Customer Interaction Management outsourcing is savvy approach in uncertain 2001 business climate `[ps=4]`
+- [OBS-015] Microsoft's entry into CRM is single biggest threat AND single largest opportunity in market `[ps=4]`
+- [OBS-006] Almost all previous Windows users are going to enjoy living with Windows XP `[ps=3.5]`
+- [OBS-027] Internet-based procurement automation can dramatically reduce costs and process cycles for operational goods `[ps=3.5]`
+- [OBS-035] CA eTrust is 'well ahead of what most other suppliers can offer' as one-stop enterprise security `[ps=3.5]`
+- [OBS-019] DSO, anthrax postal disruption will likely increase appeal for EBPP and e-payment technologies near term `[ps=3]`
+- [OBS-010] Two InSights published Nov 2001: Manter (density/cost) and Tanner (SAN virtualization pairing) `[ps=0]`
+- [OBS-011] C&W paid $850M for majority of Exodus assets; 30 data centers; ~3,500 customers `[ps=0]`
+- [OBS-013] HP announced acquisition of Compaq; Aberdeen published multiple InSights examining implications `[ps=0]`
+- [OBS-018] Aberdeen analysis: events of Sep 11 impact on world's 800-pound gorilla economy `[ps=0]`
+- [OBS-021] Enterprise WLANs need security/management systems to become enterprise-strength `[ps=0]`
+- [OBS-022] CA ITRM provides basis for running IT as a cohesive business entity; integrated but modular `[ps=0]`
+- [OBS-024] Aberdeen uses Market Positioning Pyramid (MPP) framework to evaluate PDA vendors `[ps=0]`
+- [OBS-029] Microsoft Great Plains: widening product breadth, international growth, up-market enterprise sales, likely new mid-market CRM contender `[ps=0]`
+- [OBS-030] Peter Kastner authored or co-authored at least 3 publications in catalog: 2 Windows XP InSights + 1 BizWorks/CA Profile `[ps=0]`
+- [OBS-031] CA interBiz offers innovative strategy for open end-to-end cross-enterprise application integration `[ps=0]`
+- [OBS-032] Customer Interaction Management outsourcing is savvy approach in uncertain 2001 business climate `[ps=0]`
+- [OBS-002] Linux dominated TOP500 HPC list by 2004+; became primary server OS by 2010 `[ps=-1]`
+- [OBS-005] Most first-generation ASPs did fail; model pivoted to SaaS by mid-2000s `[ps=-1]`

@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1888-present"
 occurrence_count: 3
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -26,8 +26,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Kodak filed for Chapter 11 bankruptcy in January 2012; digital photography disrupted core film business; emerged in 2013 as much smaller commercial printing company `[ps=5]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
-- Kodak has nine customer-focused business units; customer-centric rather than product-oriented view of market `[ps=1]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
 - $16 billion multi-national corporation `[ps=0]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
 - Kodak paid $260 million in cash for Wang's software business `[ps=0]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
 - 20000 customers in Kodak BIS installed base `[ps=0]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
+- Kodak has nine customer-focused business units; customer-centric rather than product-oriented view of market `[ps=-1]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
+- Kodak filed for Chapter 11 bankruptcy in January 2012; digital photography disrupted core film business; emerged in 2013 as much smaller commercial printing company `[ps=-1]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]

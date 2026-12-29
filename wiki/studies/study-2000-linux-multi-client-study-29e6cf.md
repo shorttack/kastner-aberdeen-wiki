@@ -16,11 +16,11 @@ source_file: "2000 Linux Multi-Client Study.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "high"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 4.33
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 17
 ---
 
@@ -53,20 +53,20 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-014] Linux positioned to achieve significant enterprise server presence within 5 years based on Global 2000 survey data `[ps=5]`
-- [OBS-016] Red Hat acquired by IBM for $34 billion in 2019 — largest software acquisition in history at time `[ps=5]`
-- [OBS-017] Caldera became SCO Group (2002), filed controversial Linux IP lawsuits, declared bankruptcy 2007 `[ps=5]`
-- [OBS-004] Gaining acceptance; present in significant minority of Global 2000 IT environments `[ps=4]`
-- [OBS-006] Linux replacing Windows NT in specific market segments and application areas `[ps=4]`
-- [OBS-007] Linux replacing Unix in specific market segments and application areas `[ps=4]`
-- [OBS-008] Support gaps identified as key adoption barrier for enterprise Linux `[ps=4]`
-- [OBS-012] Preferred distributors identified; Red Hat and SUSE expected to lead `[ps=4]`
-- [OBS-015] Linux holds 44.8% server OS market share (2024); powers 100% of TOP500 supercomputers; runs 49.2% of cloud workloads `[ps=4]`
+- [OBS-014] Linux positioned to achieve significant enterprise server presence within 5 years based on Global 2000 survey data `[ps=4]`
 - [OBS-001] ~400 Global 2000 firms interviewed `[ps=0]`
 - [OBS-002] ~45% US / ~55% International `[ps=0]`
 - [OBS-003] 5,000+ employees AND $100M+ in sales/assets `[ps=0]`
+- [OBS-004] Gaining acceptance; present in significant minority of Global 2000 IT environments `[ps=0]`
 - [OBS-005] Deployment patterns: how Linux is being deployed now and planned for future examined `[ps=0]`
 - [OBS-009] Identified specific factors most important for enterprise Linux deployment decisions `[ps=0]`
 - [OBS-010] Most important difficulties in deploying Linux documented via survey `[ps=0]`
 - [OBS-011] Question posed: Is Linux going to be a contender in the desktop market? `[ps=0]`
 - [OBS-013] $16,000 electronic corporate license `[ps=0]`
+- [OBS-006] Linux replacing Windows NT in specific market segments and application areas `[ps=-1]`
+- [OBS-007] Linux replacing Unix in specific market segments and application areas `[ps=-1]`
+- [OBS-008] Support gaps identified as key adoption barrier for enterprise Linux `[ps=-1]`
+- [OBS-012] Preferred distributors identified; Red Hat and SUSE expected to lead `[ps=-1]`
+- [OBS-015] Linux holds 44.8% server OS market share (2024); powers 100% of TOP500 supercomputers; runs 49.2% of cloud workloads `[ps=-1]`
+- [OBS-016] Red Hat acquired by IBM for $34 billion in 2019 — largest software acquisition in history at time `[ps=-1]`
+- [OBS-017] Caldera became SCO Group (2002), filed controversial Linux IP lawsuits, declared bankruptcy 2007 `[ps=-1]`

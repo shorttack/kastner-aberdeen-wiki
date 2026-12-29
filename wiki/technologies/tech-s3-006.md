@@ -12,7 +12,7 @@ era: "1997-2000s"
 lifecycle_at_study: "launch"
 lifecycle_current: "legacy"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- IBM: more mature, bridges existing CICS environments, 25+ years CICS + 10+ years Encina `[ps=4]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]
+- IBM: more mature, bridges existing CICS environments, 25+ years CICS + 10+ years Encina `[ps=5]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]

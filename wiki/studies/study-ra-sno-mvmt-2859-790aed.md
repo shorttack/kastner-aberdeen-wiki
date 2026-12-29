@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: 3.81
+prescience_max: 5.0
+prescience_mean: 4.08
 prescience_obs_count: 48
 ---
 
@@ -45,22 +45,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Fully 78% of best-in-class companies reported that **technology** would be a critical enabler of better service network management. `[ps=4]`
+- [OBS-045] Best-in-class OEMs will constantly be changing their product mixes and service requirements, so be proactive in maintaining current skill sets among your field force. `[ps=5]`
+- [OBS-001] s best-in-class OEMs continue to lean harder on their service organizations for profits, revenues, and competitive advantage, they are opportunistically seeking A service chain performance spikes by outsourcing parts of their service operations. `[ps=4]`
 - [OBS-006] Best-in-class companies cite the need for **greater geographic service coverage** , **profitability mandates** from executives, and rising **field service costs** as the chief drivers of their service chain outsourcing activities. `[ps=4]`
-- [OBS-007] In fact, 61% of companies polled in a recent Aberdeen study said field service is currently a strategic operation with revenue and profit goals in place, while another 17% said field service, while not currently a strategic operation, would be so in the future. `[ps=4]`
-- [OBS-008] Firms committed to outsourcing are proceeding with caution given that respondents indicate that only approximately 30% of their overall services functions would be outsourced over the course of the next 18 months. `[ps=4]`
-- [OBS-020] To chart and manage service network relationships and performance, 78% of best-in-class OEMs said they are assigning service oversight responsibilities to senior-level executives. `[ps=4]`
-- [OBS-021] Fully 78% of best-in-class companies also reported that technology would be a critical enabler of better service network management. `[ps=4]`
-- [OBS-024] But almost one-third of surveyed companies said they planned to leverage third-party logistics providers (3PLs) in the near future for such activities as service parts management, reverse logistics, and depot management (Figure 5). `[ps=4]`
-- [OBS-034] urveyed companies’ service network management capabilities fell into one of three maturity categories – Laggard, Industry Average, or Best in Class – based on a S weighted assessment of their performance in three metrics: SLA compliance; serviceable asset uptime; and profitability of service operation, as a percentage of service revenues. `[ps=4]`
-- [OBS-036] ||**Laggards**|**Industry Average **|**Best in Class**| |---|---|---|---| |**Performance**<br>**Measurement**|Limited or no measure-<br>ment the impact of third-<br>party resources on ser-<br>vice chain productivity,<br>profitability, and cus-<br>tomer value|Ad hoc and episodic<br>measurement the impact<br>of third-party resources<br>on service chain produc-<br>tivity, profitability, and<br>custom `[ps=4]`
-- [OBS-039] To capture all the potential benefits of outsourcing service, best-in-class OEMs are leveraging a broad spectrum of enabling technologies. `[ps=4]`
-- [OBS-040] Fully 89% of leading companies reported that they currently use or plan to use ERP or service management systems, while 77% indicated that they use or plan to use warranty and contract management systems to manage their service networks (Figure 9). `[ps=4]`
-- [OBS-044] Fully 89% of best-in-class companies said they are looking for specialized field service expertise from their network partners. `[ps=4]`
-- [OBS-045] Best-in-class OEMs will constantly be changing their product mixes and service requirements, so be proactive in maintaining current skill sets among your field force. `[ps=4]`
-- [OBS-001] s best-in-class OEMs continue to lean harder on their service organizations for profits, revenues, and competitive advantage, they are opportunistically seeking A service chain performance spikes by outsourcing parts of their service operations. `[ps=3]`
-- [OBS-023] As 67% of best-in-class companies would agree, surveying existing customers on service quality and product performance can provide invaluable insight into opportunities to leverage service network partners for higher levels of service performance. `[ps=3]`
-- [OBS-033] ERP, service management, contract/warranty management, and call/order management systems are the technology solutions most commonly used by best-in-class companies for service network management. `[ps=3]`
+- [OBS-023] As 67% of best-in-class companies would agree, surveying existing customers on service quality and product performance can provide invaluable insight into opportunities to leverage service network partners for higher levels of service performance. `[ps=4]`
+- [OBS-043] Even though just 44% of best-in-class companies Aberdeen surveyed model the profitability impact of outsourcing portions of their service operations before making outsourcing decisions, it is important to estimate as closely as possible the economic impacts of farming out service functions. `[ps=4]`
+- [OBS-039] To capture all the potential benefits of outsourcing service, best-in-class OEMs are leveraging a broad spectrum of enabling technologies. `[ps=3.5]`
 - [OBS-003] 38% of outsourcing OEMs support **asset uptimes** of greater than 95%. `[ps=0]`
 - [OBS-004] 57% of companies Aberdeen surveyed indicated that they currently outsource or plan to outsource field-service labor, ranking first among all service functions. `[ps=0]`
 - [OBS-005] 29% of firms indicate that they plan to make use of third-party logistics providers (3PLs) to outsource some aspect of the service chain, while 32% already do. `[ps=0]`
@@ -70,3 +60,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-013] Forty-four percent of best-in-class respondents cited rising field service costs as a motivating factor to outsource portions of service. `[ps=0]`
 - [OBS-014] It follows then, that field service currently is the most commonly outsourced service function (Figure 2). `[ps=0]`
 - [OBS-016] In fact, 40% of OEMs that outsource some aspect of their service operations reported cost savings of more than 10%, and the rest reported savings of up to 10% (Figure 3). `[ps=0]`
+- [OBS-017] ## **Figure 3: Total Cost Savings from Service Outsourcing** `[ps=0]`
+- [OBS-018] While many OEMs have realized these and other tangible benefits by outsourcing service, significant uncertainties and hurdles remain (Figure 4). `[ps=0]`
+- [OBS-022] That being said, only 37% of all polled companies reported that their service order, inventory, and schedule management systems serve as a single point of truth for all full-time and outsourced stakeholders. `[ps=0]`
+- [OBS-025] ## **Figure 5: Third-Party Providers Tapped for Service** `[ps=0]`
+- [OBS-026] The nearly $5 billion company used to manage its 2,500 daily outbound service parts shipments from its 45,000 square-foot internal distribution center (DC). `[ps=0]`
+- [OBS-027] Heidelberg is among the 53% of industrial manufacturers that are currently outsourcing some aspect of their service operations (Figure 6). `[ps=0]`
+- [OBS-029] Almost half of small OEMs and just more than half of mid-size OEMs Aberdeen surveyed are outsourcing some aspect of service, both of which are just slightly higher than the 44% of large companies that are outsourcing (Figure 7). `[ps=0]`
+- [OBS-032] 38% of those OEMs that are outsourcing some aspect of their service operations report asset uptimes of greater than 95%. `[ps=0]`
+- [OBS-035] In five key categories – process, organizational structure, knowledge management, technology usage, and performance management – Aberdeen identified attributes and strategies that lead companies to achieve best-in-class performance (Table 1). `[ps=0]`
+- [OBS-037] About 38% of those OEMs that are outsourcing some aspect of their service operations reported asset uptimes of greater than 95%, while just 27% of those that are not outsourcing service reported this level of uptime (Figure 8). `[ps=0]`

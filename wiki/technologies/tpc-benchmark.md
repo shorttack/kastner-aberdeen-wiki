@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging standard"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'TPC (Transaction Processing Performance Council) benchmarks (TPC-C, TPC-H, TPC-DS, TPC-E) are actively maintained and used by database vendors for performance comparison.', 'source': 'https://www.tpc.org/information/benchmarks5.asp'}"
 occurrence_count: 22
 prescience_max: 5.0
-prescience_mean: 4.04
+prescience_mean: 4.24
 prescience_obs_count: 63
 ---
 
@@ -44,22 +44,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Under public review; expected approval summer 1992 `[ps=5]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
+- Mandate TPC-A results in RFPs; use independent auditor for large acquisitions `[ps=5]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 - Oracle/DEC VAX achieved TPC-C world record 1992 — first of multiple Oracle TPC-C records `[ps=5]` — [[study-2026-kastner-oracle-longitudinal]]
-- King for a day: weekly jockeying for best position; beware of out-of-date information `[ps=5]` — [[study-tpcbench92-139998]]
+- Primary vehicle for commercial system price and performance competition `[ps=5]` — [[study-tpcbench92-139998]]
 - Buyers will benefit from supplier competition; competition breeds better price and performance `[ps=5]` — [[study-tpcbench92-139998]]
 - 1990: TPC-B benchmark standard published. `[ps=5]` — [[study-volume-1-appendix-career-timeline]]
 - 1992: TPC-C (order-entry) published; described as 'the definitive OLTP benchmark'. `[ps=5]` — [[study-volume-1-appendix-career-timeline]]
 - TPC continues publishing benchmarks including TPC-H, TPC-DS, and TPC-E across the industry. `[ps=5]` — [[study-volume-1-appendix-career-timeline]]
-- De facto industry standard for measuring commercial performance and price-performance `[ps=4]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
+- ~2.5K terminals-only at $250/terminal minimum cost `[ps=4]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
+- Approaching $7.5K/TPS-A; expected slow near 6.5K by 1994 `[ps=4]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 - The audited benchmark was a forcing function that improved the product itself: vendors who had to publish TPC numbers an auditor would sign had to build databases that were actually fast, not just ones that demoed well. `[ps=4]` — [[study-2026-kastner-database-decade-rdbms]]
 - IBM positioned in top 3-5 absolute commercial performance on TPC-C across all platform tiers `[ps=4]` — [[study-2026-kastner-ibm-longitudinal]]
 - TPC benchmarks declined as primary competitive currency after 2003 as cloud and TCO metrics replaced raw throughput `[ps=4]` — [[study-2026-kastner-oracle-longitudinal]]
 - TPC-B lacks terminal connectivity to applications that users want measured; many market-leading computers missing from TPC-B list `[ps=4]` — [[study-tpc2-92-c2a45c]]
-- Founded 1988 with Aberdeen principal help; independent supplier-sponsored benchmarking standards body `[ps=4]` — [[study-tpcbench92-139998]]
-- TPC-A (TP), TPC-B (database), TPC-C (coming - WIC) `[ps=4]` — [[study-tpcbench92-139998]]
-- Primary vehicle for commercial system price and performance competition `[ps=4]` — [[study-tpcbench92-139998]]
-- Suppliers are aggressively optimizing price and performance `[ps=4]` — [[study-tpcbench92-139998]]
+- King for a day: weekly jockeying for best position; beware of out-of-date information `[ps=4]` — [[study-tpcbench92-139998]]
 - Kastner leaked Digital's TPC leadership position to MIS Week on August 8, 1988; once DEC's commitment was public, other vendors faced a binary choice: join or explain refusal to compete on a level field. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - Once DEC's TPC commitment was public (August 8, 1988 MIS Week), every other serious OLTP vendor faced binary choice — join the standard or explain to customers why they refused. 'The fence cleared quickly.' `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - Leak to MIS Week served a 'precise purpose': once DEC's commitment was public, every other serious OLTP vendor faced a binary choice — join the standard or explain refusal to customers. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
-- Mandate TPC-A results in RFPs; use independent auditor for large acquisitions `[ps=3]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
+- TPC results were the single most persuasive data point in enterprise RDBMS competitive sales 1992–2002 `[ps=3]` — [[study-2026-kastner-oracle-longitudinal]]
+- TPC-A is valid p and p/p compare; enough results for valid sample; ask for results; write into RFPs; hire auditor; use latest results `[ps=3]` — [[study-tpcbench92-139998]]

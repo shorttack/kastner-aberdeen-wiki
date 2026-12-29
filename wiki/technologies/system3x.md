@@ -12,7 +12,7 @@ era: "IBM"
 lifecycle_at_study: "superseded"
 lifecycle_current: "legacy"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- replacing_working_systems_rare `[ps=5]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]
+- replacing_working_systems_rare `[ps=-1]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]

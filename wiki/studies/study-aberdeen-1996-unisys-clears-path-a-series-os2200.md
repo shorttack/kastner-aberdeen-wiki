@@ -16,11 +16,11 @@ source_file: "1996 nt Unisys Clears the Path Ahead for A & OS 2200 Series Custom
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.17
+prescience_mean: 4.64
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-001] Clear path for A Series and OS 2200 customers to migrate to multi-tier open architectures while preserving existing investments `[ps=5]`
+- [OBS-007] Customers capitalize on combined benefits of robust mainframe OS environment and open Windows NT or Unix environment in single cabinet `[ps=5]`
 - [OBS-008] CMOS delivers smaller footprint, power savings vs ECL; cost-effective upgrades preserve customer investments `[ps=5]`
-- [OBS-013] Unisys successfully transitioned to services-dominant company; ClearPath OS 2200 and MCP still actively supported; OS 2200 now available on AWS (June 2025) `[ps=5]`
-- [OBS-015] ClearPath OS 2200 and MCP remain in active production; ClearPath Forward product line updated through 2024; OS 2200 deployed on AWS June 2025 `[ps=5]`
-- [OBS-001] Clear path for A Series and OS 2200 customers to migrate to multi-tier open architectures while preserving existing investments `[ps=4]`
-- [OBS-005] 0.5-micron CMOS technology (IBM-fabricated) expected to deliver 40-60 MIPS; replaces ECL systems `[ps=4]`
-- [OBS-007] Customers capitalize on combined benefits of robust mainframe OS environment and open Windows NT or Unix environment in single cabinet `[ps=4]`
-- [OBS-009] New enterprise server models preserve customers' investments in mission-critical applications; natural evolution rather than forced migration `[ps=4]`
-- [OBS-012] Unisys committed to transforming into services-based information management company while sustaining hardware revenue `[ps=4]`
-- [OBS-016] Transitioning from large-scale computer hardware company to services-based information management company; hardware still 40% of revenue `[ps=4]`
-- [OBS-019] ClearPath HMP announcement is important for Unisys and its customers; provides effective architecture for modernization and re-engineering `[ps=4]`
-- [OBS-020] ClearPath A Series (MCP) customers can implement client/server at sensible pace; path to new cost-effective CMOS upgrades `[ps=4]`
-- [OBS-017] Pre-integration by Unisys substantially enhances using HMP for sophisticated client/server applications; single-cabinet management `[ps=3]`
+- [OBS-009] New enterprise server models preserve customers' investments in mission-critical applications; natural evolution rather than forced migration `[ps=5]`
+- [OBS-014] ClearPath HMP provides effective architecture for modernization; gives 8,500+ customers clear path to multi-tier applications of the future `[ps=5]`
+- [OBS-017] Pre-integration by Unisys substantially enhances using HMP for sophisticated client/server applications; single-cabinet management `[ps=5]`
+- [OBS-019] ClearPath HMP announcement is important for Unisys and its customers; provides effective architecture for modernization and re-engineering `[ps=5]`
+- [OBS-020] ClearPath A Series (MCP) customers can implement client/server at sensible pace; path to new cost-effective CMOS upgrades `[ps=5]`
+- [OBS-005] 0.5-micron CMOS technology (IBM-fabricated) expected to deliver 40-60 MIPS; replaces ECL systems `[ps=4.5]`
+- [OBS-006] Unisys becomes first supplier of large-scale enterprise servers to replace entire line -- including high-end -- with CMOS alternatives `[ps=3.5]`
+- [OBS-018] 0.5-micron CMOS technology designed by Unisys and fabricated by IBM; new high-end processors expected to deliver 40-60 MIPS `[ps=3]`
 - [OBS-002] $6.2 billion `[ps=0]`
 - [OBS-003] 40% of $6.2 billion (approximately $2.48 billion) from large-scale computer systems `[ps=0]`
 - [OBS-004] More than 8,500 mid- to large-range A Series and 1100/2200 customers worldwide `[ps=0]`
 - [OBS-010] Unisys promises to integrate OPUS MPP system into ClearPath HMP in future releases `[ps=0]`
-- [OBS-018] 0.5-micron CMOS technology designed by Unisys and fabricated by IBM; new high-end processors expected to deliver 40-60 MIPS `[ps=0]`
-- [OBS-006] Unisys becomes first supplier of large-scale enterprise servers to replace entire line -- including high-end -- with CMOS alternatives `[ps=-1]`
 - [OBS-011] Unisys discontinued OPUS MPP line by early 2000s; OPUS MPP not integrated into ClearPath as promised; prediction did not materialize `[ps=-1]`
-- [OBS-014] ClearPath HMP provides effective architecture for modernization; gives 8,500+ customers clear path to multi-tier applications of the future `[ps=-1]`
+- [OBS-012] Unisys committed to transforming into services-based information management company while sustaining hardware revenue `[ps=-1]`
+- [OBS-013] Unisys successfully transitioned to services-dominant company; ClearPath OS 2200 and MCP still actively supported; OS 2200 now available on AWS (June 2025) `[ps=-1]`
+- [OBS-015] ClearPath OS 2200 and MCP remain in active production; ClearPath Forward product line updated through 2024; OS 2200 deployed on AWS June 2025 `[ps=-1]`
+- [OBS-016] Transitioning from large-scale computer hardware company to services-based information management company; hardware still 40% of revenue `[ps=-1]`

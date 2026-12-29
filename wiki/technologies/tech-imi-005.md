@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- OOT will enable electronically-enabled virtual enterprises and true supply chain management `[ps=4]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
-- Aberdeen Fortune-class clients extending across supply chains and realizing need for next paradigm shift — objects `[ps=2]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
+- Aberdeen Fortune-class clients extending across supply chains and realizing need for next paradigm shift — objects `[ps=4]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
+- OOT will enable electronically-enabled virtual enterprises and true supply chain management `[ps=-1]` — [[study-1997-object-technology-meets-demand-mana-551c84]]

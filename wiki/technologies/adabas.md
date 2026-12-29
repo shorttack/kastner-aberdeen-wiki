@@ -12,7 +12,7 @@ era: "1969-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
 occurrence_count: 3
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- store-and-forward architecture present; full developer APIs not yet provided `[ps=3]` — [[study-aberdeen-1995-commercial-messaging]]
-- 25% of revenues invested in R&D `[ps=2]` — [[study-nti-6-rdbms-technology-48f4aa]]
+- store-and-forward architecture present; full developer APIs not yet provided `[ps=-1]` — [[study-aberdeen-1995-commercial-messaging]]
+- 25% of revenues invested in R&D `[ps=-1]` — [[study-nti-6-rdbms-technology-48f4aa]]

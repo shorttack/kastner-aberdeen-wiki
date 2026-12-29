@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.73
+prescience_mean: 3.17
 prescience_obs_count: 11
 ---
 
@@ -54,13 +54,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-001] with consumer and corporate notebook computers 'flying off the shelves,' the mobile segment of the PC industry has become the fastest growing -- prompting PC producers, chipmakers and software vendors to focus on the market. `[ps=5]`
-- [OBS-003] 40 percent of users will count a notebook or tablet PC as their primary device `[ps=5]`
-- [OBS-006] This multiplicity of devices will force software vendors to focus on information synchronization as well as 'thinning' or 'roaming' applications that enable users to access their information independent of the device they are using. `[ps=5]`
-- [OBS-010] Global notebook shipments exceeded desktop shipments for the first time in 2008 per IDC data (Q3 2008 was inflection quarter) `[ps=5]`
-- [OBS-005] By 2007, the average user will interact regularly with at least four distinct computing devices -- a personal home PC, smart digital entertainment system, corporate computer and mobile information device `[ps=4]`
-- [OBS-007] In the U.S., we're forecasting portables to compose 47 percent of all PC shipments in 2007 `[ps=4]`
-- [OBS-008] worldwide PC shipments hit record numbers last quarter, driven by notebooks `[ps=4]`
-- [OBS-002] by 2006, just 45 percent of corporate users will be primarily dependent on a desktop machine `[ps=3]`
-- [OBS-011] By 2010, notebooks reached 70%+ of all PC shipments globally per IDC/Gartner tracking `[ps=3]`
-- [OBS-004] 15 percent will be using thin clients or other information appliances, such as handhelds `[ps=2]`
+- [OBS-003] 40 percent of users will count a notebook or tablet PC as their primary device `[ps=3.5]`
 - [OBS-009] trends will help move the tablet form factor into the mainstream by 2006, when one-third of all corporate notebooks will include tablet capabilities. `[ps=1]`
+- [OBS-002] by 2006, just 45 percent of corporate users will be primarily dependent on a desktop machine `[ps=0]`
+- [OBS-005] By 2007, the average user will interact regularly with at least four distinct computing devices -- a personal home PC, smart digital entertainment system, corporate computer and mobile information device `[ps=0]`
+- [OBS-006] This multiplicity of devices will force software vendors to focus on information synchronization as well as 'thinning' or 'roaming' applications that enable users to access their information independent of the device they are using. `[ps=0]`
+- [OBS-007] In the U.S., we're forecasting portables to compose 47 percent of all PC shipments in 2007 `[ps=0]`
+- [OBS-004] 15 percent will be using thin clients or other information appliances, such as handhelds `[ps=-1]`
+- [OBS-008] worldwide PC shipments hit record numbers last quarter, driven by notebooks `[ps=-1]`
+- [OBS-010] Global notebook shipments exceeded desktop shipments for the first time in 2008 per IDC data (Q3 2008 was inflection quarter) `[ps=-1]`
+- [OBS-011] By 2010, notebooks reached 70%+ of all PC shipments globally per IDC/Gartner tracking `[ps=-1]`

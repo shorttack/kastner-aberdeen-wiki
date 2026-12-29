@@ -16,12 +16,12 @@ source_file: "transcript Tandem airport commercial.md"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 4.0
+prescience_mean: 3.0
+prescience_obs_count: 4
 ---
 
 # Tandem Himalayan 'Airport Commercial': Open Client-Server Platform with TPC-C Benchmarks
@@ -40,13 +40,13 @@ _Published 1995, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- [OBS-001] Best open client-server platform for mission-critical workloads
+- [OBS-009] Tandem will remain competitive in mission-critical OLTP via Himalaya scaling `[ps=4]`
+- [OBS-006] Scalability, high availability, absolute levels of performance without paying a price premium `[ps=3]`
+- [OBS-007] On a dollars per transaction per second basis, Tandem is right up there with the leaders `[ps=2]`
+- [OBS-001] Best open client-server platform for mission-critical workloads `[ps=0]`
 - [OBS-002] K-10000 tripling mission-critical transaction volume at UPS
 - [OBS-003] Diagnostic uses K10000 Himalaya parallelism — Linda Fuhrer VP MIS testimonial
 - [OBS-004] TPC-C results published at 1.3TB database scale
 - [OBS-005] Doubling processors doubles TPM throughput — linear MPP scalability
-- [OBS-006] Scalability, high availability, absolute levels of performance without paying a price premium
-- [OBS-007] On a dollars per transaction per second basis, Tandem is right up there with the leaders
 - [OBS-008] Chris Christiansen (IDC) on-camera endorsement alongside Kastner
-- [OBS-009] Tandem will remain competitive in mission-critical OLTP via Himalaya scaling
 - [OBS-010] [DEFERRED]

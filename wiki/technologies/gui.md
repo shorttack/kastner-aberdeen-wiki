@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Up to 50% of enterprise capital expenditures over next several years `[ps=4]` — [[study-nti-3-pc-and-ws-1993-17d49b]]
-- Costs increase not decrease with distributed desktop `[ps=3]` — [[study-nti-3-pc-and-ws-1993-17d49b]]
+- Costs increase not decrease with distributed desktop `[ps=4]` — [[study-nti-3-pc-and-ws-1993-17d49b]]
+- Up to 50% of enterprise capital expenditures over next several years `[ps=0]` — [[study-nti-3-pc-and-ws-1993-17d49b]]

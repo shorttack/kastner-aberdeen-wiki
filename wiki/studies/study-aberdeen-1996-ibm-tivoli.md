@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.58
+prescience_mean: 3.57
 prescience_obs_count: 28
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] IBM chose to replace Karat project with Tivoli rather than augment Karat; positioned SystemView and NetView as Tivoli management applications `[ps=5]`
-- [OBS-016] IT executives have found managing client-server environments to be more costly than anticipated; standardizing on fewest application platforms possible `[ps=5]`
-- [OBS-026] Tivoli will add capability for IS administrators to manage OS/400 and OS/390 (MVS) production environments using TMF `[ps=5]`
-- [OBS-002] Karat would have been delivered years after Tivoli; would manage only IBM platforms; production-critical app suppliers were already on Tivoli, not Karat `[ps=4]`
+- [OBS-018] TMF employs managers and agents as smart objects carrying out enterprise policies/procedures; well designed to scale as IT environment grows `[ps=5]`
 - [OBS-007] IBM has done an about-face and charged ahead with Tivoli; business-line executives, IT executives and IS managers will find their needs realized `[ps=4]`
-- [OBS-008] IBM Tivoli became a multi-billion dollar franchise; Tivoli brand active 20+ years after acquisition; IBM Tivoli Monitoring still referenced in IBM bulletins as of 2024-2026 `[ps=4]`
-- [OBS-009] IBM's acquisition provides global consulting and support team for Tivoli-based solutions; validates ISV and user investments `[ps=4]`
-- [OBS-013] Extends reach of centralized resources throughout enterprise; reduces cost of administration `[ps=4]`
-- [OBS-015] Manages evolving IT environment using policies and procedures instead of administrative skill or whim `[ps=4]`
-- [OBS-019] Controls distribution of software patches, updates, upgrades from central location to any managed Tivoli system (from OS/390 to desktops) `[ps=4]`
-- [OBS-020] Monitors conditions on managed resources; provides alerts; enables thresholds for wide variety of conditions; takes automatic corrective actions `[ps=4]`
-- [OBS-022] IBM's NetView positioned to become well-behaved Tivoli management application; validates existing NetView user investments `[ps=4]`
+- [OBS-023] Tivoli has minds and hearts of ISVs, system platform suppliers, packaged application suppliers; where ISVs go, so goes the enterprise `[ps=4]`
 - [OBS-027] IS management deploys management tools embedded with applications/platforms; many different tools per environment; managing IT infrastructure is fragmented; significant portion of IT budget spent managing infrastructure `[ps=4]`
-- [OBS-028] Remote branch sites provided same consistent policies and procedures as corporate sites without bloated staff expense `[ps=4]`
-- [OBS-003] TMF manages 18+ platform operating environments including Unix variants, Windows NT, NetWare, MVS, OS/400, OS/2, DOS `[ps=3]`
 - [OBS-005] HP OpenView provides bottoms-up view of enterprise; Tivoli provides top-down view based on IT management policies/procedures `[ps=3]`
-- [OBS-006] CA Unicenter TNG is comprehensive but must be purchased in entirety; less flexible for integrating other management applications `[ps=3]`
-- [OBS-010] IBM built extensive Tivoli professional services organization; Tivoli products became core to IBM Global Services; ISV ecosystem grew substantially `[ps=3]`
-- [OBS-011] TME 10 EC removes administrators from details of underlying technology; manages according to enterprise policy; provides integrated unified view of IT resources `[ps=3]`
-- [OBS-012] Enables rapid deployment of client-server applications instead of holding back due to management cost concerns `[ps=3]`
-- [OBS-014] Unifies management of applications, operating environments, platforms and networks from mainframe to desktop `[ps=3]`
-- [OBS-017] IBM's largest users told IBM they were already deploying the real Karat — and it was Tivoli; validates IBM's acquisition rationale `[ps=3]`
-- [OBS-018] TMF employs managers and agents as smart objects carrying out enterprise policies/procedures; well designed to scale as IT environment grows `[ps=3]`
-- [OBS-023] Tivoli has minds and hearts of ISVs, system platform suppliers, packaged application suppliers; where ISVs go, so goes the enterprise `[ps=3]`
-- [OBS-021] IBM's SystemView positioned to become well-behaved Tivoli management application; validates existing SystemView user investments `[ps=2]`
+- [OBS-025] CA users possess ability to visually integrate networked resources using pre-packaged solution vs Tivoli's ability to functionally integrate with best-in-class solutions `[ps=3]`
+- [OBS-006] CA Unicenter TNG is comprehensive but must be purchased in entirety; less flexible for integrating other management applications `[ps=2]`
+- [OBS-002] Karat would have been delivered years after Tivoli; would manage only IBM platforms; production-critical app suppliers were already on Tivoli, not Karat `[ps=0]`
+- [OBS-004] TMF framework allows plug-in of best-in-class ISV management applications; 45+ ISV partners in 10/Plus association `[ps=0]`
+- [OBS-001] IBM chose to replace Karat project with Tivoli rather than augment Karat; positioned SystemView and NetView as Tivoli management applications `[ps=-1]`
+- [OBS-003] TMF manages 18+ platform operating environments including Unix variants, Windows NT, NetWare, MVS, OS/400, OS/2, DOS `[ps=-1]`
+- [OBS-008] IBM Tivoli became a multi-billion dollar franchise; Tivoli brand active 20+ years after acquisition; IBM Tivoli Monitoring still referenced in IBM bulletins as of 2024-2026 `[ps=-1]`
+- [OBS-009] IBM's acquisition provides global consulting and support team for Tivoli-based solutions; validates ISV and user investments `[ps=-1]`
+- [OBS-010] IBM built extensive Tivoli professional services organization; Tivoli products became core to IBM Global Services; ISV ecosystem grew substantially `[ps=-1]`
+- [OBS-011] TME 10 EC removes administrators from details of underlying technology; manages according to enterprise policy; provides integrated unified view of IT resources `[ps=-1]`
+- [OBS-012] Enables rapid deployment of client-server applications instead of holding back due to management cost concerns `[ps=-1]`
+- [OBS-013] Extends reach of centralized resources throughout enterprise; reduces cost of administration `[ps=-1]`
+- [OBS-014] Unifies management of applications, operating environments, platforms and networks from mainframe to desktop `[ps=-1]`
+- [OBS-015] Manages evolving IT environment using policies and procedures instead of administrative skill or whim `[ps=-1]`
+- [OBS-016] IT executives have found managing client-server environments to be more costly than anticipated; standardizing on fewest application platforms possible `[ps=-1]`
+- [OBS-017] IBM's largest users told IBM they were already deploying the real Karat — and it was Tivoli; validates IBM's acquisition rationale `[ps=-1]`
+- [OBS-019] Controls distribution of software patches, updates, upgrades from central location to any managed Tivoli system (from OS/390 to desktops) `[ps=-1]`
+- [OBS-020] Monitors conditions on managed resources; provides alerts; enables thresholds for wide variety of conditions; takes automatic corrective actions `[ps=-1]`
+- [OBS-021] IBM's SystemView positioned to become well-behaved Tivoli management application; validates existing SystemView user investments `[ps=-1]`
+- [OBS-022] IBM's NetView positioned to become well-behaved Tivoli management application; validates existing NetView user investments `[ps=-1]`

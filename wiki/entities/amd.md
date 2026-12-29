@@ -13,8 +13,8 @@ successor: ""
 years_active: "1969-present"
 occurrence_count: 81
 prescience_max: 5.0
-prescience_mean: 3.43
-prescience_obs_count: 59
+prescience_mean: 3.73
+prescience_obs_count: 61
 ---
 
 # Advanced Micro Devices (AMD)
@@ -49,23 +49,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Uses system-level I/O benchmarks not used by industry for processor-only measurement `[ps=5]` — [[study-2002-amd-s-gigahertz-equiva-nexperienced-buyers-accept--6f6050]]
 - Methodology is fundamentally flawed and unlikely to be sustained `[ps=5]` — [[study-2002-amd-s-gigahertz-equiva-nexperienced-buyers-accept--6f6050]]
 - The 64-bit market is dominated by high-end proprietary systems. This will change dramatically over the remainder of the decade. Industry-standard 64-bit architectures will move down to the low-end and up into the mid-range and high-end. `[ps=5]` — [[study-amd-industry-analyst-visionaries-64bit-2-7a191f]]
 - Transition for pervasive 64-bit computing is going to take some time. The server side is well familiar with this technology; the trick is on a desktop, where this is going to take longer. `[ps=5]` — [[study-amd-industry-analyst-visionaries-64bit-2-7a191f]]
+- AMD's 1/3-1/3-1/3 office/content/gaming workload mix not representative of many users `[ps=5]` — [[study-amd-profile01-64e43b]]
+- AMD processors are efficient for many applications and do not need GHz-E to deserve market respect `[ps=5]` — [[study-amd-profile01-64e43b]]
 - AMD dropped out of BAPco non-profit in June 2011 'with much sturm und drang' `[ps=5]` — [[study-bapco-sysmark-2012-benchmark-post-a40084]]
 - AMD Athlon 64 desktop processor (ClawHammer) launched September 23, 2003 `[ps=5]` — [[study-dct-memoir-athlon-64-prescience-2003]]
 - AMD Opteron server processor launched April 22, 2003 — five months before Athlon 64 `[ps=5]` — [[study-dct-memoir-athlon-64-prescience-2003]]
 - Insight 64 believes AMD may have a technology advantage over the next six quarters if it continues smooth execution; Intel and AMD remain in a 'bitter dogfight.' `[ps=5]` — [[study-intel-longlivedualcore-revised-5-fa8298]]
-- AMD64/x86-64 became standard `[ps=5]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- AMD started with dual-core chip designs (Hammer/POWER4 style); initial 130nm Opteron had room for only one core but slots for second already present. Replication of CPU0+L2 cache boxes was trivially simple compared to Sun/Intel retrofits. `[ps=5]` — [[study-intel-longlivedualcore-revised-5-fa8298]]
 - AMD launched the Sempron CPU brand July 2004 (one month after this article's publication), placing Sempron in the low-end segment previously held by Athlon XP and freeing the Athlon brand to compete in mainstream/premium alongside Athlon 64. `[ps=5]` — [[study-technology-news-chips-amd-s-semprons-spa-21b184]]
-- AMD x86 server share peaked near 25% in late 2006 with Opteron Rev F / Barcelona positioning, driven by HP/IBM/Sun/Dell (Dell adopted Opteron May 2006) — validating Kastner's 'sweet spot' call. AMD lost ground to Intel Core / Nehalem 2008-2017, then recovered with EPYC 2017+. `[ps=5]` — [[study-technology-news-hardware-amd-s-opteron-a-ecf5a9]]
+- Assumes specific usage model not applicable to many users `[ps=4]` — [[study-2002-amd-s-gigahertz-equiva-nexperienced-buyers-accept--6f6050]]
 - Ignores critical platform differences including memory type `[ps=4]` — [[study-2002-amd-s-gigahertz-equiva-nexperienced-buyers-accept--6f6050]]
-- In the next two to three years, one will witness a large set of enterprises going in for 64-bit systems as it offers superior performance in terms of scalability, power and reliability `[ps=4]` — [[study-amd-industry-analyst-visionaries-64bit-2-7a191f]]
 - I believe that 64-bit technology will bring new and exciting opportunities to the mainstream market. Once you give millions [of users 64-bit, the ecosystem follows]. `[ps=4]` — [[study-amd-industry-analyst-visionaries-64bit-2-7a191f]]
-- AMD's 1/3-1/3-1/3 office/content/gaming workload mix not representative of many users `[ps=4]` — [[study-amd-profile01-64e43b]]
-- AMD processors are efficient for many applications and do not need GHz-E to deserve market respect `[ps=4]` — [[study-amd-profile01-64e43b]]
 - AMD endorses only benchmarks 'based on real-world computing models and software applications' `[ps=4]` — [[study-bapco-sysmark-2012-benchmark-post-a40084]]
 - AMD gradually retired the Sempron brand through 2013, replaced by Athlon low-end and later Ryzen 3; the Sempron-vs-Celeron low-end duopoly Kastner described ended as the overall low-end-desktop segment shrank. `[ps=4]` — [[study-technology-news-chips-amd-s-semprons-spa-21b184]]
-- Assumes specific usage model not applicable to many users `[ps=3]` — [[study-2002-amd-s-gigahertz-equiva-nexperienced-buyers-accept--6f6050]]
-- AMD Llano (A-series) shipped June 2011 as the first AMD Fusion APU product, integrating Phenom II K10 CPU cores with Radeon HD 6000-series GPU on the same die — approximately 3 years after AMD's original late-2007/early-2008 target `[ps=3]` — [[study-amd-fusion-outlook-newsfactor-garrett-5859d3]]
-- European ads reported GHz-E model numbers as actual GHz; could constitute deceptive trade practices `[ps=3]` — [[study-amd-profile01-64e43b]]
+- Bad science / slippery slope `[ps=3]` — [[study-2002-amd-s-gigahertz-equiva-nexperienced-buyers-accept--6f6050]]
+- less innovation and higher prices in enterprise volume servers and workstations `[ps=3]` — [[study-2006-amd-ati-acquisition-cf19ff]]
+- tightly integrated designs visible late 2007 and completely in 2008 `[ps=3]` — [[study-2006-amd-ati-acquisition-cf19ff]]

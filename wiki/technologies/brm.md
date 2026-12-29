@@ -12,9 +12,9 @@ era: "2000s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Billing and Revenue Management (BRM)
@@ -24,5 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Real-time service-usage billing will become standard infrastructure for Internet services — [[study-portal-software-infranet-real-time-billing-742af3]]
+- Real-time service-usage billing will become standard infrastructure for Internet services `[ps=3]` — [[study-portal-software-infranet-real-time-billing-742af3]]
 - [DEFERRED] — [[study-portal-software-infranet-real-time-billing-742af3]]

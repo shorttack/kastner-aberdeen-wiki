@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -24,8 +24,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Continuous monitoring became industry standard `[ps=4]` — [[study-it-budget-realities-benchmark-1b1313]]
 - hallmark approach `[ps=0]` — [[study-it-budget-realities-benchmark-1b1313]]
 - 74.3% `[ps=0]` — [[study-it-budget-realities-benchmark-1b1313]]
 - 0% `[ps=0]` — [[study-it-budget-realities-benchmark-1b1313]]
 - 27.2% `[ps=0]` — [[study-it-budget-realities-benchmark-1b1313]]
+- Continuous monitoring became industry standard `[ps=-1]` — [[study-it-budget-realities-benchmark-1b1313]]

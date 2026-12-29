@@ -16,11 +16,11 @@ source_file: "Software Market SAFEGU~1.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.28
+prescience_mean: 4.14
 prescience_obs_count: 30
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Confirmed — Windows 95 achieved massive adoption; became dominant consumer/business OS `[ps=5]`
-- [OBS-004] NT Advanced Server sweeps up from workgroup toward enterprise; ISVs eyeing NT as next step `[ps=5]`
-- [OBS-005] Confirmed — Windows NT (evolved to 2000/XP/Server) swept enterprise market by early 2000s `[ps=5]`
+- [OBS-002] Windows 95 will gain rapid acceptance by 1996 after a rocky start `[ps=5]`
 - [OBS-006] IBM OS/2 Warp missed the window. Can never recover. `[ps=5]`
+- [OBS-008] Mature market; variants capable of single enterprise-size applications `[ps=5]`
 - [OBS-011] Relational DBMS is hot-hot-hot; existing players get richer `[ps=5]`
 - [OBS-012] Pure ODBMS window has closed — relegated to a niche `[ps=5]`
-- [OBS-013] Confirmed — OODBMS remained niche; object-relational features absorbed into mainstream RDBMS (PostgreSQL, Oracle, DB2) `[ps=5]`
-- [OBS-016] Client-server will evolve to a distributed computing model by year 2000 `[ps=5]`
-- [OBS-017] Confirmed — client-server evolved to n-tier, web, SOA, then cloud/microservices `[ps=5]`
-- [OBS-021] 1995 sees mainstream availability of wide variety of C-S vertical apps `[ps=5]`
-- [OBS-022] Windows NT is now a common option for C-S application solutions `[ps=5]`
-- [OBS-027] OLTP on NT, NT clustering, Novell migration to NT `[ps=5]`
-- [OBS-029] Management-by-exception: artificial intelligence hooked to data warehouse as query tool `[ps=5]`
-- [OBS-001] Software is changing slower than hardware advances but faster than the typical company can assimilate change `[ps=4]`
-- [OBS-002] Windows 95 will gain rapid acceptance by 1996 after a rocky start `[ps=4]`
-- [OBS-007] Not confirmed — OS/2 Warp never recovered; IBM discontinued OS/2 in 2001 `[ps=4]`
-- [OBS-014] Data warehousing is reaching mainstream `[ps=4]`
-- [OBS-018] Next big market move is object-oriented development; products in place but ORB infrastructure missing `[ps=4]`
+- [OBS-020] Barriers to entry for Financials, HR, and high-end manufacturing (SAP) are huge `[ps=5]`
+- [OBS-025] Software integration services compensate for IS inability to choose/implement `[ps=5]`
+- [OBS-028] Distribute SAP R/3 to $100M manufacturers; high barrier but large opportunity `[ps=5]`
+- [OBS-004] NT Advanced Server sweeps up from workgroup toward enterprise; ISVs eyeing NT as next step `[ps=4]`
+- [OBS-016] Client-server will evolve to a distributed computing model by year 2000 `[ps=4]`
 - [OBS-019] OO development will be very hard for IS to learn `[ps=4]`
-- [OBS-020] Barriers to entry for Financials, HR, and high-end manufacturing (SAP) are huge `[ps=4]`
-- [OBS-023] EISM consolidates: network management, systems management, operations management, database management `[ps=4]`
-- [OBS-024] Distributed systems are rapidly causing administrative chaos; huge interest in alleviating IS pain `[ps=4]`
-- [OBS-025] Software integration services compensate for IS inability to choose/implement `[ps=4]`
-- [OBS-028] Distribute SAP R/3 to $100M manufacturers; high barrier but large opportunity `[ps=4]`
-- [OBS-030] Client-server application capacity planning, performance monitoring, and testing tools `[ps=4]`
+- [OBS-018] Next big market move is object-oriented development; products in place but ORB infrastructure missing `[ps=3]`
+- [OBS-014] Data warehousing is reaching mainstream `[ps=2]`
+- [OBS-009] Old proprietary OS (MVS, VMS) do not matter for new platform decisions `[ps=1]`
+- [OBS-001] Software is changing slower than hardware advances but faster than the typical company can assimilate change `[ps=0]`
+- [OBS-010] 9 RDBMS licenses for every 10 multiuser Unix servers sold `[ps=0]`
+- [OBS-003] Confirmed — Windows 95 achieved massive adoption; became dominant consumer/business OS `[ps=-1]`
+- [OBS-005] Confirmed — Windows NT (evolved to 2000/XP/Server) swept enterprise market by early 2000s `[ps=-1]`
+- [OBS-007] Not confirmed — OS/2 Warp never recovered; IBM discontinued OS/2 in 2001 `[ps=-1]`
+- [OBS-013] Confirmed — OODBMS remained niche; object-relational features absorbed into mainstream RDBMS (PostgreSQL, Oracle, DB2) `[ps=-1]`
+- [OBS-015] Gateways to data sources vs. ODBC as competing approaches `[ps=-1]`
+- [OBS-017] Confirmed — client-server evolved to n-tier, web, SOA, then cloud/microservices `[ps=-1]`
+- [OBS-021] 1995 sees mainstream availability of wide variety of C-S vertical apps `[ps=-1]`
+- [OBS-022] Windows NT is now a common option for C-S application solutions `[ps=-1]`
+- [OBS-023] EISM consolidates: network management, systems management, operations management, database management `[ps=-1]`

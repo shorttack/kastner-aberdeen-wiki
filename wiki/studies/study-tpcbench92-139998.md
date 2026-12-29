@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.75
+prescience_mean: 3.79
 prescience_obs_count: 21
 ---
 
@@ -53,17 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] King for a day: weekly jockeying for best position; beware of out-of-date information `[ps=5]`
+- [OBS-004] Primary vehicle for commercial system price and performance competition `[ps=5]`
 - [OBS-018] Buyers will benefit from supplier competition; competition breeds better price and performance `[ps=5]`
-- [OBS-001] Founded 1988 with Aberdeen principal help; independent supplier-sponsored benchmarking standards body `[ps=4]`
-- [OBS-002] TPC-A (TP), TPC-B (database), TPC-C (coming - WIC) `[ps=4]`
-- [OBS-004] Primary vehicle for commercial system price and performance competition `[ps=4]`
-- [OBS-014] IBM mainframes missing in action; IBM said 'not appropriate' but Unisys ran one; TPC forbids estimation; IBM has enough problems selling S/390s `[ps=4]`
-- [OBS-019] Suppliers are aggressively optimizing price and performance `[ps=4]`
-- [OBS-003] 5-year LCS; 10 user terminals per TPS; costs grow as users grow (terminals + history storage); FDC required `[ps=3]`
-- [OBS-010] Aggressive pricing to TPC p/p; cost per TPS stable as performance rises; rationalizes VAX pricing; VAX 6640 actually lower cost than 6410 `[ps=3]`
+- [OBS-005] King for a day: weekly jockeying for best position; beware of out-of-date information `[ps=4]`
+- [OBS-010] Aggressive pricing to TPC p/p; cost per TPS stable as performance rises; rationalizes VAX pricing; VAX 6640 actually lower cost than 6410 `[ps=3.5]`
 - [OBS-011] Growing from timesharing to OLTP contender; maturing Unix and ALLBASE/SQL; rationalizing HP/UX vs. MPE pricing `[ps=3]`
-- [OBS-013] 83% p/p improvement from B to D to E70 series (April 1991 to February 1992) at $17.59/TPS; not flat - more performance costs more per unit `[ps=3]`
+- [OBS-014] IBM mainframes missing in action; IBM said 'not appropriate' but Unisys ran one; TPC forbids estimation; IBM has enough problems selling S/390s `[ps=3]`
 - [OBS-017] TPC-A is valid p and p/p compare; enough results for valid sample; ask for results; write into RFPs; hire auditor; use latest results `[ps=3]`
 - [OBS-006] 38.2 TPS at $36.50/TPS-A; $1.39M system `[ps=0]`
 - [OBS-007] 27.9 TPS at $7.69/TPS-A; $214K system (27 months after HP Jan-1990 result) `[ps=0]`
@@ -74,3 +69,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-016] Sun SPARC with Sybase SQL Server participating in TPC competition `[ps=0]`
 - [OBS-020] unknown `[ps=0]`
 - [OBS-021] Coming benchmark (TPC-C WIC) announced but not yet published `[ps=0]`
+- [OBS-001] Founded 1988 with Aberdeen principal help; independent supplier-sponsored benchmarking standards body `[ps=-1]`
+- [OBS-002] TPC-A (TP), TPC-B (database), TPC-C (coming - WIC) `[ps=-1]`
+- [OBS-003] 5-year LCS; 10 user terminals per TPS; costs grow as users grow (terminals + history storage); FDC required `[ps=-1]`
+- [OBS-013] 83% p/p improvement from B to D to E70 series (April 1991 to February 1992) at $17.59/TPS; not flat - more performance costs more per unit `[ps=-1]`
+- [OBS-019] Suppliers are aggressively optimizing price and performance `[ps=-1]`

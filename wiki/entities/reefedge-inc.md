@@ -12,7 +12,7 @@ status: "dissolved"
 successor: ""
 years_active: "2000-2005"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -26,6 +26,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Enterprise WLANs need security/management systems to become enterprise-strength `[ps=5]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
-- Small WLAN security startup competing in adolescent market `[ps=4]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]
+- Enterprise WLANs need security/management systems to become enterprise-strength `[ps=0]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - ReefEdge dissolved circa 2005; Blue Socket offered rebates to stranded customers `[ps=0]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]
+- Small WLAN security startup competing in adolescent market `[ps=-1]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]

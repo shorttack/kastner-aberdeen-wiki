@@ -16,11 +16,11 @@ source_file: "1988 Encore OLTP market tps needs.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.8
+prescience_mean: 3.9
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] Encore failed commercially; Series 90 did not displace IBM mainframes; company liquidated January 1999 `[ps=5]`
-- [OBS-018] UNIX is highly desirable for military COTS OLTP; intelligence analysis, logistics, and decision systems `[ps=5]`
-- [OBS-020] Six factors: demonstrable high-end processing requirements; market barriers to entry; entrenched competition; financial attractiveness; time to market for new applications; market innovation or risk aversion tendencies `[ps=4]`
-- [OBS-014] Thinking Machines installed at Dow Jones for full-text retrieval; early commercial deployment `[ps=3]`
-- [OBS-016] Aberdeen believes insurance industry will increasingly embrace digital imaging and object-oriented databases `[ps=3]`
-- [OBS-019] DebitCredit evolving as de facto standard for measuring OLTP performance; TPS at 95th percentile <1 second response `[ps=3]`
-- [OBS-005] 200 TPS `[ps=2]`
-- [OBS-008] Aberdeen believes commercial Series 90 can address wider database/data-communications commercial markets with outstanding price/performance in multiples of IBM mainframes `[ps=1]`
-- [OBS-013] 100 TPS aggregate over 10,000 terminals `[ps=1]`
-- [OBS-017] RDBMS performance has been poor until recently; cannot be price/performance justified for decision support with real-time query requirements `[ps=1]`
+- [OBS-019] DebitCredit evolving as de facto standard for measuring OLTP performance; TPS at 95th percentile <1 second response `[ps=5]`
+- [OBS-016] Aberdeen believes insurance industry will increasingly embrace digital imaging and object-oriented databases `[ps=4]`
+- [OBS-017] RDBMS performance has been poor until recently; cannot be price/performance justified for decision support with real-time query requirements `[ps=4]`
+- [OBS-001] Price/performance advantage over IBM 3090 mainframes; targets high-end commercial OLTP `[ps=3.5]`
+- [OBS-018] UNIX is highly desirable for military COTS OLTP; intelligence analysis, logistics, and decision systems `[ps=3]`
 - [OBS-002] $1.4 billion `[ps=0]`
 - [OBS-003] $630 million `[ps=0]`
 - [OBS-006] #3 of 10 priority markets; estimated $200M high-end OLTP market `[ps=0]`
 - [OBS-007] ~40 TPS; $8M five-year lifecycle cost `[ps=0]`
+- [OBS-008] Aberdeen believes commercial Series 90 can address wider database/data-communications commercial markets with outstanding price/performance in multiples of IBM mainframes `[ps=0]`
 - [OBS-010] $40M estimated; call switching 400 TPS growing to 600 TPS in 5 years `[ps=0]`
 - [OBS-011] $50M estimated `[ps=0]`
 - [OBS-012] $65M estimated; 125 TPS mainframe norm in Europe `[ps=0]`
 - [OBS-015] Sears/IBM Prodigy expects 100 TPS within three years `[ps=0]`
-- [OBS-001] Price/performance advantage over IBM 3090 mainframes; targets high-end commercial OLTP `[ps=-1]`
 - [OBS-004] 2,000 TPS peak; 200 TPS per IBM 3090-200; growing at 15% per annum `[ps=-1]`
+- [OBS-005] 200 TPS `[ps=-1]`
+- [OBS-009] Encore failed commercially; Series 90 did not displace IBM mainframes; company liquidated January 1999 `[ps=-1]`
+- [OBS-013] 100 TPS aggregate over 10,000 terminals `[ps=-1]`
+- [OBS-014] Thinking Machines installed at Dow Jones for full-text retrieval; early commercial deployment `[ps=-1]`
+- [OBS-020] Six factors: demonstrable high-end processing requirements; market barriers to entry; entrenched competition; financial attractiveness; time to market for new applications; market innovation or risk aversion tendencies `[ps=-1]`

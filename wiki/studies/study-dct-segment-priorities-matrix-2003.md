@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.46
+prescience_mean: 3.89
 prescience_obs_count: 21
 ---
 
@@ -53,24 +53,24 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Desktop MHz goes from 2.2 to 3.6 in 18 months `[ps=5]`
-- [OBS-021] Pentium 4 reached 3.6 GHz with the Prescott F-series / Pentium 4 560 launched June 21 2004 (3.6 GHz) — within the anticipated timeline; NetBurst hit its 3.8 GHz ceiling with P4 570J by November 2004 before thermal limits forced the architectural pivot to Core. `[ps=5]`
-- [OBS-003] Multiple PCs drives need for home networking `[ps=4]`
-- [OBS-009] 2002 will be a banner year for home networks `[ps=4]`
-- [OBS-010] Usability a huge issue — wireless not the only choice `[ps=4]`
-- [OBS-016] PVR, TV/stereo convergence, games, digital appliances `[ps=4]`
-- [OBS-001] 4 technology categories x 3 contexts (Home/Work/Mobile) `[ps=3]`
-- [OBS-005] Usability in system bundles an issue `[ps=3]`
-- [OBS-008] WiFi, PNA, Powerline, Ethernet, home automation `[ps=3]`
-- [OBS-011] WiFi 802.11a `[ps=3]`
-- [OBS-017] In 2002, making a TV and stereo work with a PC is difficult `[ps=3]`
-- [OBS-004] In 2003, PCs integrate well with TV/stereo `[ps=2]`
+- [OBS-003] Multiple PCs drives need for home networking `[ps=5]`
+- [OBS-005] Usability in system bundles an issue `[ps=5]`
+- [OBS-009] 2002 will be a banner year for home networks `[ps=5]`
+- [OBS-010] Usability a huge issue — wireless not the only choice `[ps=5]`
+- [OBS-006] Desktop MHz goes from 2.2 to 3.6 in 18 months `[ps=4]`
+- [OBS-017] In 2002, making a TV and stereo work with a PC is difficult `[ps=4]`
+- [OBS-004] In 2003, PCs integrate well with TV/stereo `[ps=3]`
 - [OBS-007] Pentium 4 laptops are major performance improvement `[ps=2]`
+- [OBS-013] Personal firewalls, security, OS, utilities, personal messaging, AOL/MSN services `[ps=2]`
 - [OBS-002] Desktop, laptop, tablet `[ps=0]`
 - [OBS-012] WiFi, cellular `[ps=0]`
-- [OBS-013] Personal firewalls, security, OS, utilities, personal messaging, AOL/MSN services `[ps=0]`
 - [OBS-014] Office `[ps=0]`
 - [OBS-015] PIM `[ps=0]`
 - [OBS-018] Relief on the way in 2003 — what are the tradeoffs by buying now? `[ps=0]`
 - [OBS-019] Location `[ps=0]`
 - [OBS-020] Laptop, PDA `[ps=0]`
+- [OBS-001] 4 technology categories x 3 contexts (Home/Work/Mobile) `[ps=-1]`
+- [OBS-008] WiFi, PNA, Powerline, Ethernet, home automation `[ps=-1]`
+- [OBS-011] WiFi 802.11a `[ps=-1]`
+- [OBS-016] PVR, TV/stereo convergence, games, digital appliances `[ps=-1]`
+- [OBS-021] Pentium 4 reached 3.6 GHz with the Prescott F-series / Pentium 4 560 launched June 21 2004 (3.6 GHz) — within the anticipated timeline; NetBurst hit its 3.8 GHz ceiling with P4 570J by November 2004 before thermal limits forced the architectural pivot to Core. `[ps=-1]`

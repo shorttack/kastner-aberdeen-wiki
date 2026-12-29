@@ -16,12 +16,12 @@ source_file: "March 16 Update.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 4.0
+prescience_mean: 3.67
+prescience_obs_count: 3
 ---
 
 # PC Deals Weekly Update: March 16, 2003
@@ -34,12 +34,12 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
+- [OBS-002] Kastner assessment: Centrino supply will be hard to come by for a few weeks; consumers should wait for supply to build and more models before expecting PC deals `[ps=4]`
+- [OBS-003] Kastner positive on Centrino: good power, battery life, and built-in wireless; consumer versions expected for back-to-school season `[ps=4]`
+- [OBS-006] Dell at $900 price point interpreted as counter-offensive after ceding lower market to HP; Intel price cuts allow Dell to quickly pass savings to consumers `[ps=3]`
 - [OBS-001] Intel Centrino wireless notebook platform launched week of 2003-03-16; supply constrained at retail
-- [OBS-002] Kastner assessment: Centrino supply will be hard to come by for a few weeks; consumers should wait for supply to build and more models before expecting PC deals
-- [OBS-003] Kastner positive on Centrino: good power, battery life, and built-in wireless; consumer versions expected for back-to-school season
 - [OBS-004] Dell SMB Dimension 4550 with P4 2.66 GHz, 512 MB DDR, nVidia GeForce 4, 17-inch CRT: $888 including shipping
 - [OBS-005] Dell SMB Dimension 4550 with P4 2.53 GHz, 256 MB DDR: $818
-- [OBS-006] Dell at $900 price point interpreted as counter-offensive after ceding lower market to HP; Intel price cuts allow Dell to quickly pass savings to consumers
 - [OBS-007] HP picked up market share after Dell conceded lower half of market; HP held lower price points for months prior to this week
 - [OBS-008] BestBuy stores: $150 off all P4 computer packages; free shipping on HP configuration station PCs; BestBuy.com free shipping and 18 months no financing
 - [OBS-009] Circuit City: $100 gift card on all desktop and notebook systems; 12 months no interest; CircuitCity.com reintroduced free shipping

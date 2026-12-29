@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.12
+prescience_mean: 3.28
 prescience_obs_count: 42
 ---
 
@@ -53,23 +53,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Largest RDBMS supplier; on track for $3.6+ billion FY1996 `[ps=5]`
-- [OBS-004] Unix-server DBMS revenue now greater than mainframe revenues `[ps=4]`
-- [OBS-019] Poor beyond 4 processors; Navigation Server poor high-end MPP on AT&T 3600 `[ps=4]`
-- [OBS-031] IBM gained Unix ISV market share in 1994, usually at expense of HP `[ps=4]`
-- [OBS-033] DB2 for AIX 2 functionally much improved; Data Propagator for mainframe-RS6000; CICS/Ensina/Tuxedo OLTP; HACMP and SP2 scalability `[ps=4]`
-- [OBS-036] No Ingres people remain; CA force doesn't understand Unix; architecture at OnLine 6.0 (no parallel); OPENROAD incompatible with character 4GL users `[ps=4]`
-- [OBS-041] RDBMS on midrange server is the hot market; technology incredibly fast-moving; deemphasize speeds-and-feeds; emphasize long-term cost-of-ownership `[ps=4]`
-- [OBS-021] Good async replication in Data Propagator; no peer-peer replication `[ps=3]`
-- [OBS-026] Powersoft & Watcom among market leaders in development tools `[ps=3]`
-- [OBS-027] Clunky tools only work on Oracle; Oracle Objects low-end and incompatible with Developer/2000 `[ps=3]`
+- [OBS-023] Good replication including peer-peer `[ps=5]`
+- [OBS-010] Largest RDBMS supplier; on track for $3.6+ billion FY1996 `[ps=4]`
+- [OBS-016] Good scalability to 8 processors SMP; many TPC-Cs; soon on SP2 with version 8 `[ps=4]`
+- [OBS-020] Best functionality in distributed/replication category `[ps=4]`
+- [OBS-030] CA-Ingres partnership with Fujitsu for first ORDBMS in 1996 `[ps=4]`
+- [OBS-014] Competitive but not leading on SMP; only compatible SMP and MPP story except AT&T `[ps=3]`
+- [OBS-017] Modest scalability; no MPP; good on Alpha `[ps=3]`
+- [OBS-022] Behind; better next year `[ps=3]`
 - [OBS-028] Most aggressive in multimedia marketing; objects by 1997; serious about video on demand `[ps=3]`
-- [OBS-034] Modest data warehouses on SMP or SP2; products now in place; field experience over next year `[ps=3]`
-- [OBS-035] Worldwide support and service ... the SAP R/3 story; enterprises committing to DB2 across IBM platforms `[ps=3]`
-- [OBS-024] Open Client & Open Server best gateway breadth; most flexible `[ps=2]`
-- [OBS-025] OpenROAD is most mature OO CADE (computer-aided development environment) `[ps=2]`
-- [OBS-001] ~$20 billion worldwide `[ps=1]`
-- [OBS-030] CA-Ingres partnership with Fujitsu for first ORDBMS in 1996 `[ps=1]`
+- [OBS-033] DB2 for AIX 2 functionally much improved; Data Propagator for mainframe-RS6000; CICS/Ensina/Tuxedo OLTP; HACMP and SP2 scalability `[ps=3]`
+- [OBS-037] New player in SMP RS/6000; limited cross-platform/cross-OS; still caution by open zealots `[ps=3]`
+- [OBS-039] Dated RDBMS engine; deal-driven not partnership-driven; unfocused (multimedia/Hollywood/set-tops); ISV partnering tough due to services push `[ps=3]`
+- [OBS-040] 1980s architecture; poor SMP scalability; few ISV partners; North American phenomenon; over-reaching sales tactics `[ps=3]`
+- [OBS-042] So-so performance with most TPC-C tests; Good price/performance `[ps=3]`
+- [OBS-024] Open Client & Open Server best gateway breadth; most flexible `[ps=2.5]`
+- [OBS-019] Poor beyond 4 processors; Navigation Server poor high-end MPP on AT&T 3600 `[ps=2]`
 - [OBS-002] $5.5 billion (largest segment) `[ps=0]`
 - [OBS-003] 50%+ per year `[ps=0]`
 - [OBS-005] $826 million total 1994 revenue; up 71% from 1993 `[ps=0]`
@@ -78,3 +77,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-008] $2.4 billion; up 40% from 1993 `[ps=0]`
 - [OBS-009] $18.7 billion; up 100% from 1994 `[ps=0]`
 - [OBS-011] $469 million; up 33% from 1993; trailing 12mo $568M `[ps=0]`
+- [OBS-012] $4.3 billion (up from $1.5B in 1994) `[ps=0]`

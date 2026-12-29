@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "dominant"
 occurrence_count: 107
 prescience_max: 5.0
-prescience_mean: 3.7
+prescience_mean: 3.88
 prescience_obs_count: 1587
 ---
 
@@ -43,23 +43,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- ## **Nearly 80% of a product’s costs are embedded by the time that product is tossed over-the-wall to manufacturing.** `[ps=5]` — [[study-10991290-4e6131]]
-- Aberdeen research indicates that nearly 80% of a product’s costs are built-in by the time that product is tossed over-the-wall to manufacturing. `[ps=5]` — [[study-10991290-4e6131]]
-- Manufacturing, distribution (historically JDE strength) `[ps=5]` — [[study-2003-the-new-peoplesoft-long-term-strategy-near-term-be-5cb14f]]
-- It will profile all the leading IAD solution| |(M2M)|providers and map them to the key solution evaluation criteria| |_3Q06_|identified in the solution selection report.| |Best Practices in Intelligent Asset|This report will assess the approaches and technologies best-in-class| |Diagnostics (M2M)|companies are using to monitor, diagnose, and repair deployed assets| |_4Q06_|remotely for optimal ser `[ps=5]` — [[study-2006-aberdeen-research-calendar-123ac2]]
+- Departmental initiatives and point solutions no longer provide the support that best-in-class enterprises need to deliver high-quality products and services. `[ps=5]` — [[study-2006-aberdeen-research-calendar-123ac2]]
 - Best-in-class enterprises are leveraging real-time process and equipment condition information and diagnostics to detect and predict failures. `[ps=5]` — [[study-2006-manufacturingagenda-9a368f]]
-- Aberdeen_Group_will examine how organizations| ||are protecting their presence in cyberspace and what best in class| ||companies are doing to protect themselves from web security threats.| |Secure Messaging Benchmark:|<br>Electronic communications are the lifeblood of most companies and| |How Secure Are Your|individuals today and increasingly used as a method of attack by outsiders,| |Communicatio `[ps=5]` — [[study-2007-aberdeen-research-calendar-629972]]
-- Best-in-class enterprises are leveraging real-time| ||process and equipment condition information and diagnostics to detect| ||and predict failures and determine the impact on the production| ||schedule. `[ps=5]` — [[study-2007-aberdeen-research-calendar-629972]]
-- Best in Class retailers use BI to understand consumer behavior, habits and trends. `[ps=5]` — [[study-2007-aberdeen-research-calendar-629972]]
-- |**Retail Research**|| |---|---| |Business Intelligence Solution<br>Selection Guide:<br>Monetizing Bi Technology To<br>Drive Customer Sell Thru<br>_April, 2007_<br>_Challenge:_The 2006 Aberdeen Group Business Intelligence Research<br>Series focused on the increasing reliance Best in Class retailers place<br>on analytics and business process management to better understand the<br>dynamics of their  `[ps=5]` — [[study-2007-aberdeen-research-calendar-629972]]
 - In 2007, Aberdeen Group will execute a series of surveybased benchmark studies to assess the challenges, opportunities, processes, capabilities, technologies, and performance metrics used by Best in Class organization across multiple industries. `[ps=5]` — [[study-2007-information-management-agenda-40e141]]
-- Through the correlation of process information and product measurement and testing, Best in Class performers are able to improve visibility and enhance predictive control while improving the quality of products. `[ps=5]` — [[study-bm-manufacturing-intelligence-3594-578435]]
-- SAP is a primary ERP vendor requiring professional services for implementation `[ps=5]` — [[study-decision-maker-erp-services-805ce8]]
-- Oracle is a primary ERP vendor requiring professional services for implementation `[ps=5]` — [[study-decision-maker-erp-services-805ce8]]
-- Baan collapsed after 1998 revenue manipulation scandal; sold to Invensys for $700M in 2000 `[ps=5]` — [[study-decision-maker-erp-services-805ce8]]
+- With 79% of departments reporting no plans to use business process outsourcing (BPO), 73% deciding not to outsource their data centers, and 66% passing on IT operations outsourcing, IT will continue to play a pivotal role in the corporation’s investments and directions. `[ps=5]` — [[study-aberdeen-report-2007-1st-edition-6e3b0d]]
+- While customer satisfaction and retention are intuitive drivers of any service and support strategy, the introduction of revenue creation as a key business driver (Figure 23) heralds a shift in thinking. `[ps=5]` — [[study-aberdeen-report-2007-1st-edition-6e3b0d]]
+- To become Best in Class manufacturers should utilize automated solutions to “build in” compliance and traceability to production processes. `[ps=5]` — [[study-bm-compliance-traceability-3702-c02e4b]]
+- To become Best in Class manufacturers should measure operational metrics in real time and utilize this information to gauge success. `[ps=5]` — [[study-bm-compliance-traceability-3702-c02e4b]]
+- In addition to following the Best in Class actions, companies should also evaluate their processes to ensure they effectively accomplish the following: `[ps=5]` — [[study-bm-manufacturing-intelligence-3594-578435]]
+- Best in Class companies reap significant benefits by inserting a layer of Manufacturing Intelligence between the two in order to both aggregate data from disparate sources and turn it into actionable intelligence. `[ps=5]` — [[study-bm-manufacturing-intelligence-3594-578435]]
+- To enable truly proactive decision-making through manufacturing intelligence, Best in Class manufacturers can monitor events in real-time and take corrective action when plant production falls out of specification. `[ps=5]` — [[study-bm-manufacturing-intelligence-3594-578435]]
+- Analysis and reporting on various contract data and the way it is used is also a key area for improvement (Figure 9). `[ps=5]` — [[study-cm-q2c-vp-3715-aa1364]]
+- Together with the data gathered about contract management process length and frequency, the data in Figure 11 sheds a somewhat positive light on sourcing. `[ps=5]` — [[study-cposummit-techservices-cd-vc-3816-690612]]
 - The Best in Class derive the greatest value from their e-procurement programs by driving user adoption, placing more spend under management, and investing in complementary technology. `[ps=5]` — [[study-e-proc-tech-rb-vc-ab-3778-7525d9]]
 - |||**Before**|**After**|| |---|---|---|---|---| ||**Spend under management**|40%|55%|| ||**Requisition-to-PO costs**|$63.20|$32.28|| ||**Requisition-to-PO time**|12.4 days|3.2 days|| `[ps=5]` — [[study-e-proc-tech-rb-vc-ab-3778-7525d9]]
-- Y2K accelerating client/server ERP migration `[ps=5]` — [[study-erppsp~1-31f088]]
-- Innovators should create point products addressing pain points that integrate with major platforms `[ps=5]` — [[study-erpv2p~1-b15573]]
+- Shortage of qualified ERP consultants `[ps=5]` — [[study-erppsp~1-31f088]]
+- Three-way split: integrated architecture vs. best-of-breed vs. hybrid `[ps=5]` — [[study-erpv2p~1-b15573]]
 - Not surprisingly, mainframe users were in general reluctant to migrate existing applications to Itanium or “rip and replace” to Itanium-based systems (see Figure 2). `[ps=5]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- If the Average retailer wants to move to the next level of attaining Best-in-Class status in terms of process, innovation and bottom line results, they must embrace multi-channel customer experience through technology and solutions that are readily available. `[ps=5]` — [[study-ra-21stcen-3863-65fedd]]
+- Best-in-Class (BIC) merchants distinguish themselves from the “others” (Average & Laggard merchants) through channel integration in three key areas: CRM, Merchandising & Inventory, and Data Management. `[ps=5]` — [[study-ra-21stcen-3863-65fedd]]
+- However, retailers should not be misled – acquiring technology alone will not elevate a company to Best-in-Class. `[ps=5]` — [[study-ra-21stcen-3863-65fedd]]
+- Best-in-Class findings in this report clearly show that customers can and will be won or lost based on differentiated value offerings based on service innovation and consumer need. `[ps=5]` — [[study-ra-21stcen-3863-65fedd]]

@@ -25,6 +25,6 @@ prescience_obs_count: 4
 ## Top observations
 
 - fixing mistake after release costs 10-100x the cost of identifying during planning `[ps=4]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
-- Enterprise IS prioritizes cost, compatibility, functionality, quality; ISVs prioritize time-to-launch, functionality, personnel, quality (cost not primary) `[ps=4]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
-- Mainframe app suppliers failed transition to Unix/GUI; DOS app suppliers failed Windows 3 transition—inability to change fast enough `[ps=4]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
-- Waterfall largely displaced by Agile/SCRUM for software development; remains in regulated industries only `[ps=3]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
+- Enterprise IS prioritizes cost, compatibility, functionality, quality; ISVs prioritize time-to-launch, functionality, personnel, quality (cost not primary) `[ps=-1]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
+- Waterfall largely displaced by Agile/SCRUM for software development; remains in regulated industries only `[ps=-1]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
+- Mainframe app suppliers failed transition to Unix/GUI; DOS app suppliers failed Windows 3 transition—inability to change fast enough `[ps=-1]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]

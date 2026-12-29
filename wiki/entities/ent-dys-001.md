@@ -12,7 +12,7 @@ status: "Acquired"
 successor: "Security Dynamics Inc. (July 1997, $115M)"
 years_active: "1984-1997"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 10
 ---
@@ -24,13 +24,13 @@ prescience_obs_count: 10
 
 ## Top observations
 
-- Validated: acquired by Security Dynamics for $115M within months `[ps=5]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
-- Moderate-skilled admins managing hundreds to thousands of nodes and tens of thousands of users `[ps=3]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
-- Aberdeen recommends standardizing on DynaSoft and BoKS `[ps=3]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
-- No impact on existing applications and networks `[ps=2]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - Works directly with customers to fold lessons into product `[ps=0]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - Full project deployments from start to finish in less than 60 days `[ps=0]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - BankBoston, BP Oil, Citibank, Chase Manhattan, Indian Telecom, Mannesmann Mobilfunk, Merrill Lynch, SmithKline Beecham, Telecom Italia, Telmex, Telstra `[ps=0]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Aberdeen recommends standardizing on DynaSoft and BoKS `[ps=0]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - NT Server version in field test; planned for future release `[ps=0]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - Users consistently give DynaSoft high marks for helping deploy projects ahead of schedule `[ps=0]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - Delivering SSO since 1984; focus on Unix then client-server then Internet `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Moderate-skilled admins managing hundreds to thousands of nodes and tens of thousands of users `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- No impact on existing applications and networks `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Validated: acquired by Security Dynamics for $115M within months `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]

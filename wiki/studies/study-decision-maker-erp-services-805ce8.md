@@ -16,11 +16,11 @@ source_file: "1998 The Decision-Maker's Guide to Professio...rvices Support for 
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.18
+prescience_mean: 4.33
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] SAP is a primary ERP vendor requiring professional services for implementation `[ps=5]`
-- [OBS-003] Oracle is a primary ERP vendor requiring professional services for implementation `[ps=5]`
-- [OBS-009] Industry-specific expertise differentiates one services firm from another `[ps=5]`
-- [OBS-010] Deployment services as core ERP professional services category `[ps=5]`
-- [OBS-015] SAP integrated SCM modules; Oracle acquired Siebel and supply chain vendors; SCM became standard ERP pillar by 2005 `[ps=5]`
-- [OBS-017] Microsoft Windows NT will have significant impact on ERP solutions `[ps=5]`
-- [OBS-018] Windows NT/2000/Server enabled mid-market ERP growth but Microsoft never dominated enterprise ERP; Dynamics acquired from Great Plains/Navision served SMB not SAP tier `[ps=5]`
-- [OBS-020] Baan collapsed after 1998 revenue manipulation scandal; sold to Invensys for $700M in 2000 `[ps=5]`
-- [OBS-001] Enterprises from middle market up are implementing ERP solutions `[ps=4]`
-- [OBS-008] Hardware vs. software vs. management consulting background differentiates firms `[ps=4]`
-- [OBS-011] Supporting services as secondary ERP professional services category `[ps=4]`
-- [OBS-013] Cost of ERP professional services is a primary decision variable for IT buyers `[ps=4]`
-- [OBS-016] ERP will fit into Electronic Commerce as a convergence point `[ps=4]`
-- [OBS-004] J.D. Edwards is a primary ERP vendor requiring professional services for implementation `[ps=3]`
-- [OBS-005] PeopleSoft is a primary ERP vendor requiring professional services for implementation `[ps=3]`
-- [OBS-014] ERP is heading toward and evolving into Supply Chain Management `[ps=3]`
-- [OBS-006] Baan is a primary ERP vendor requiring professional services for implementation `[ps=2]`
+- [OBS-014] ERP is heading toward and evolving into Supply Chain Management `[ps=5]`
+- [OBS-016] ERP will fit into Electronic Commerce as a convergence point `[ps=5]`
+- [OBS-017] Microsoft Windows NT will have significant impact on ERP solutions `[ps=3]`
 - [OBS-007] 20 ERP professional services firms profiled `[ps=0]`
 - [OBS-012] Are professional services needed at all? `[ps=0]`
 - [OBS-019] Services firms use tools and methodologies to speed up deployment process `[ps=0]`
+- [OBS-001] Enterprises from middle market up are implementing ERP solutions `[ps=-1]`
+- [OBS-002] SAP is a primary ERP vendor requiring professional services for implementation `[ps=-1]`
+- [OBS-003] Oracle is a primary ERP vendor requiring professional services for implementation `[ps=-1]`
+- [OBS-004] J.D. Edwards is a primary ERP vendor requiring professional services for implementation `[ps=-1]`
+- [OBS-005] PeopleSoft is a primary ERP vendor requiring professional services for implementation `[ps=-1]`
+- [OBS-006] Baan is a primary ERP vendor requiring professional services for implementation `[ps=-1]`
+- [OBS-008] Hardware vs. software vs. management consulting background differentiates firms `[ps=-1]`
+- [OBS-009] Industry-specific expertise differentiates one services firm from another `[ps=-1]`
+- [OBS-010] Deployment services as core ERP professional services category `[ps=-1]`
+- [OBS-011] Supporting services as secondary ERP professional services category `[ps=-1]`
+- [OBS-013] Cost of ERP professional services is a primary decision variable for IT buyers `[ps=-1]`
+- [OBS-015] SAP integrated SCM modules; Oracle acquired Siebel and supply chain vendors; SCM became standard ERP pillar by 2005 `[ps=-1]`
+- [OBS-018] Windows NT/2000/Server enabled mid-market ERP growth but Microsoft never dominated enterprise ERP; Dynamics acquired from Great Plains/Navision served SMB not SAP tier `[ps=-1]`
+- [OBS-020] Baan collapsed after 1998 revenue manipulation scandal; sold to Invensys for $700M in 2000 `[ps=-1]`

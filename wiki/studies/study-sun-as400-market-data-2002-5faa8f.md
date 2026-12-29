@@ -16,11 +16,11 @@ source_file: "iSeries-IBM-server-revenue-6.xls + iSeries-pricing-benchmarks-7.xl
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 2.44
+prescience_max: 4.0
+prescience_mean: 3.0
 prescience_obs_count: 45
 ---
 
@@ -53,15 +53,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-043] iSeries merged into Power Systems as IBM i `[ps=5]`
-- [OBS-045] Oracle acquired Sun for $7.4B `[ps=5]`
-- [OBS-021] iSeries 840 (1-24 way, $860-1,555K, $2.0B revenue) ↔ Sun Fire 6800 `[ps=3]`
-- [OBS-044] Sold to Lenovo for $2.1B `[ps=3]`
-- [OBS-017] iSeries 250 (1-way, $9-14K base, $250M revenue) ↔ Sun Ultra 10 `[ps=2]`
-- [OBS-026] $34B → $75B by 2005 (22% CAGR) `[ps=1]`
-- [OBS-027] $23B → $37B by 2005 (12% CAGR) `[ps=1]`
-- [OBS-028] $15B → $35B by 2005 (23% CAGR) `[ps=1]`
-- [OBS-029] $4B → $11B by 2005 (26% CAGR) `[ps=1]`
+- [OBS-042] $241.0B → $312.3B by 2005 `[ps=4]`
+- [OBS-028] $15B → $35B by 2005 (23% CAGR) `[ps=3.5]`
+- [OBS-026] $34B → $75B by 2005 (22% CAGR) `[ps=1.5]`
 - [OBS-001] $33.392B `[ps=0]`
 - [OBS-002] $24.137B `[ps=0]`
 - [OBS-003] $9.255B `[ps=0]`
@@ -78,3 +72,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-014] -26% `[ps=0]`
 - [OBS-015] -27% `[ps=0]`
 - [OBS-016] +13% `[ps=0]`
+- [OBS-018] iSeries 270 (1-2 way, $12-33K base, $3.5B revenue) ↔ Sun 220R `[ps=0]`
+- [OBS-019] iSeries 820 (1-4 way, $64-267K, $2.5B revenue) ↔ Sun V880 `[ps=0]`
+- [OBS-020] iSeries 830 (1-8 way, $145-580K, $2.018B revenue) ↔ Sun Fire 4800 `[ps=0]`
+- [OBS-022] $10.268B `[ps=0]`
+- [OBS-023] $3.962B (38%) `[ps=0]`
+- [OBS-024] $4.007B (39%) `[ps=0]`

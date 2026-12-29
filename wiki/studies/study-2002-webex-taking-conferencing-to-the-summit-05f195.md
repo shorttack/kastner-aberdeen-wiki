@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.67
+prescience_mean: 4.0
 prescience_obs_count: 46
 ---
 
@@ -53,24 +53,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-029] zoom-disrupts-webex `[ps=5]`
-- [OBS-032] flash-discontinued `[ps=5]`
-- [OBS-033] pdas-replaced-by-smartphones `[ps=5]`
+- [OBS-013] telephone-utility `[ps=5]`
+- [OBS-015] pc-ubiquity-plus-conference-call `[ps=5]`
 - [OBS-043] Media-rich: software demos, training, project management, staff meetings, remote support, sales/marketing presentations, seminars, partner briefings, customer service `[ps=5]`
 - [OBS-046] Very easy business case; presenters spend more time at jobs, less on airplanes; training has longer shelf life via recording/rebroadcast `[ps=5]`
 - [OBS-011] clear-leader `[ps=4]`
-- [OBS-015] pc-ubiquity-plus-conference-call `[ps=4]`
-- [OBS-027] as-easy-as-phone-call `[ps=4]`
-- [OBS-035] isdn-decommissioned `[ps=4]`
-- [OBS-039] Clear trend away from face-to-face meetings, especially large internal meetings and training `[ps=4]`
-- [OBS-040] Full training schedule/registration; breakout sessions; testing/scoring; SCORM support; re-broadcast `[ps=4]`
-- [OBS-013] telephone-utility `[ps=3]`
-- [OBS-037] 5 new capabilities: UCF, multi-document sharing, Access Anywhere, multipoint video, PDA support `[ps=3]`
+- [OBS-025] noun-becoming-verb `[ps=4]`
+- [OBS-026] tectonic `[ps=4]`
+- [OBS-038] Dramatically enhances WebEx competitive position; most critical/demanded capability by end-users `[ps=3]`
+- [OBS-042] WebEx provides utility-grade QoS; Internet provides none; competitors' erratic response times can be catastrophic `[ps=3]`
 - [OBS-044] Database-centric store-and-forward approach led to many failures; cannot match Mediatone capabilities `[ps=3]`
 - [OBS-045] Internet VoIP suffers all security and privacy flaws of Internet; biggest Web conferencing drawback `[ps=3]`
-- [OBS-041] Face-to-face > Telephone > Audio Conference > Video Conference > Web Conference (hierarchy) `[ps=2]`
-- [OBS-042] WebEx provides utility-grade QoS; Internet provides none; competitors' erratic response times can be catastrophic `[ps=2]`
-- [OBS-036] acquired-by-harte-hanks `[ps=1]`
 - [OBS-001] 5000+ `[ps=0]`
 - [OBS-002] 800+ `[ps=0]`
 - [OBS-003] 40 `[ps=0]`
@@ -78,3 +71,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-005] third-generation `[ps=0]`
 - [OBS-006] 1-face-to-face `[ps=0]`
 - [OBS-007] 2-telephone-call `[ps=0]`
+- [OBS-008] 3-audio-conference `[ps=0]`
+- [OBS-009] 4-video-conference `[ps=0]`
+- [OBS-010] 5-web-conference `[ps=0]`
+- [OBS-012] ~40 `[ps=0]`
+- [OBS-014] post-911-recession `[ps=0]`
+- [OBS-016] store-and-forward-approach `[ps=0]`
+- [OBS-017] full-powerpoint-animation `[ps=0]`

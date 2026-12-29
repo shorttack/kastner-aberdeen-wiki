@@ -12,7 +12,7 @@ era: "1987-1995"
 lifecycle_at_study: "vendor-strategy"
 lifecycle_current: "abandoned"
 occurrence_count: 5
-prescience_max: 3.0
+prescience_max: 1.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -26,8 +26,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- IBM SAA described as 'still undelivered' in February 1992; Sapiens modularity fulfills what SAA promised `[ps=3]` — [[study-1992-sapiens-and-metadata-0608b6]]
-- New CEO interested in stock price performance; Aberdeen believes this portends disinvestment from mainframes `[ps=3]` — [[study-nti-9-mainframe-role-1993-77fc40]]
-- No clear client-server path despite 1987 promises; did not fulfill vision `[ps=2]` — [[study-nti-9-mainframe-role-1993-77fc40]]
+- New CEO interested in stock price performance; Aberdeen believes this portends disinvestment from mainframes `[ps=1]` — [[study-nti-9-mainframe-role-1993-77fc40]]
+-  `[ps=0]` — [[study-10ibmiss-f66945]]
 -  `[ps=-1]` — [[study-10ibmiss-f66945]]
--  `[ps=-1]` — [[study-10ibmiss-f66945]]
+- IBM SAA described as 'still undelivered' in February 1992; Sapiens modularity fulfills what SAA promised `[ps=-1]` — [[study-1992-sapiens-and-metadata-0608b6]]
+- No clear client-server path despite 1987 promises; did not fulfill vision `[ps=-1]` — [[study-nti-9-mainframe-role-1993-77fc40]]

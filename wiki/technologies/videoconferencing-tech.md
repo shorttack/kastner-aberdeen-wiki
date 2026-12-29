@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- It costs about $30 an hour for full-motion video. That's dirt cheap compared with a coast-to-coast flight. `[ps=4]` — [[study-telephony-post911-conferencing-psk-2001--0bf283]]
+- Vendors selling videoconferencing equipment could see their sales expand by as much as 35 percent in the fourth quarter of 2001 `[ps=4]` — [[study-telephony-post911-conferencing-psk-2001--0bf283]]
 - Implementation of virtual meetings and conferences at Aberdeen increased by 25 percent in the week after the events of Sept. 11 `[ps=0]` — [[study-meetings-conventions-virtual-meetings-ps-c1b097]]
-- Vendors selling videoconferencing equipment could see their sales expand by as much as 35 percent in the fourth quarter of 2001 `[ps=0]` — [[study-telephony-post911-conferencing-psk-2001--0bf283]]
 - Department of Justice decides not to block Polycom/PictureTel merger `[ps=0]` — [[study-telephony-post911-conferencing-psk-2001--0bf283]]
+- It costs about $30 an hour for full-motion video. That's dirt cheap compared with a coast-to-coast flight. `[ps=-1]` — [[study-telephony-post911-conferencing-psk-2001--0bf283]]

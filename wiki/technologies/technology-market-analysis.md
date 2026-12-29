@@ -13,7 +13,7 @@ lifecycle_at_study: "[DEFERRED]"
 lifecycle_current: "[DEFERRED]"
 occurrence_count: 123
 prescience_max: 5.0
-prescience_mean: 3.52
+prescience_mean: 3.57
 prescience_obs_count: 181
 ---
 

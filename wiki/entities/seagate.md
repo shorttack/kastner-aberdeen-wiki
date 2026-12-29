@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1978-present"
 occurrence_count: 7
-prescience_max: 1.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -37,6 +37,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Seagate wants to protect its dominance in FC disk market; will be reluctant to compete aggressively in midline market `[ps=1]` — [[study-09-maxtor-workshop-prep-guide-a218dc]]
-- Seagate will deny existence of midline because midline would threaten its hegemony in FC disk `[ps=1]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
+- Seagate wants to protect its dominance in FC disk market; will be reluctant to compete aggressively in midline market `[ps=3]` — [[study-09-maxtor-workshop-prep-guide-a218dc]]
+- Seagate will deny existence of midline because midline would threaten its hegemony in FC disk `[ps=0]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
 - Seagate bought Maxtor in May 2006 and wound down Maxtor-designed drives. Weeks after closing it announced its own drive for capacity-intensive enterprise storage. — [[study-2026-kastner-maxtor-midline-storage]]

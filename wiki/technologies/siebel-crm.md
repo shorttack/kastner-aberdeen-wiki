@@ -12,8 +12,8 @@ era: "1993-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
 occurrence_count: 4
-prescience_max: 5.0
-prescience_mean: 2.6
+prescience_max: 1.0
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -26,9 +26,9 @@ prescience_obs_count: 6
 
 ## Top observations
 
-- Siebel peaked at ~45% CRM market share in 2002; acquired by Oracle for $5.8B in 2005; Oracle Siebel persists as legacy on-premises CRM `[ps=5]` — [[study-1997-cis-report-ba825e]]
-- Siebel positioned as top-tier CIS vendor; expected to remain dominant SFA supplier `[ps=3]` — [[study-1997-cis-report-ba825e]]
-- Oracle acquired Siebel Systems for $5.85B in January 2006, completing CRM consolidation Kastner predicted. `[ps=3]` — [[study-peoplesoft-bid-mirrors-lofty-goals-of-or-6be2ec]]
 - #1 CRM vendor globally `[ps=1]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
 - Acquired by Oracle September 2005 for $5.85B `[ps=1]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
 - Leading SFA vendor; profiled as dominant supplier of sales force automation software `[ps=0]` — [[study-1997-cis-report-ba825e]]
+- Siebel positioned as top-tier CIS vendor; expected to remain dominant SFA supplier `[ps=-1]` — [[study-1997-cis-report-ba825e]]
+- Siebel peaked at ~45% CRM market share in 2002; acquired by Oracle for $5.8B in 2005; Oracle Siebel persists as legacy on-premises CRM `[ps=-1]` — [[study-1997-cis-report-ba825e]]
+- Oracle acquired Siebel Systems for $5.85B in January 2006, completing CRM consolidation Kastner predicted. `[ps=-1]` — [[study-peoplesoft-bid-mirrors-lofty-goals-of-or-6be2ec]]

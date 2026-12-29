@@ -13,7 +13,7 @@ successor: "SAP SE (2014 rebranding)"
 years_active: "1972-present"
 occurrence_count: 105
 prescience_max: 5.0
-prescience_mean: 3.75
+prescience_mean: 4.2
 prescience_obs_count: 167
 ---
 
@@ -49,23 +49,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- HP 9000 Series 800 was original targeted hardware platform for SAP R3 redevelopment `[ps=5]` — [[study-1993-hercules-sap-28344a]]
-- SAP R3 became dominant ERP platform worldwide; SAP became largest enterprise software company globally `[ps=5]` — [[study-1993-hercules-sap-28344a]]
-- Need for R/3 plus complementary products for supply chain and other requirements `[ps=5]` — [[study-1997-teamsap-a3591b]]
-- Global Logo Partners may view SAP standards/controls as challenge to their own successful business models `[ps=5]` — [[study-1997-teamsap-a3591b]]
-- Inert model of re-engineer-then-implement being replaced by smaller continuous technology-enabled changes `[ps=5]` — [[study-1997-teamsap-a3591b]]
-- AcceleratedSAP evolved into SAP Activate methodology (2015); continues as standard SAP implementation framework for S/4HANA `[ps=5]` — [[study-1997-teamsap-a3591b]]
-- SAP S/4HANA generally available 2015; built exclusively on HANA in-memory database; successor to R/3 and ECC `[ps=5]` — [[study-1997-teamsap-a3591b]]
-- Online competency center for SAP, partner, and customer knowledge transfer `[ps=5]` — [[study-1997-teamsap-a3591b]]
-- Chemicals and Pharmaceuticals — cited as SAP power verticals `[ps=5]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
-- SAP became dominant global ERP vendor post-2000; maintained and extended leadership a decade after study. SAP's R/3 evolved to mySAP then SAP ECC and S/4HANA. `[ps=5]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
-- SAP leveraging ERP installed base to cross-sell CRM functionality `[ps=5]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
-- SAP remains #1 ERP vendor globally with >400,000 customers in 2025 `[ps=5]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
-- SAP remains largest enterprise application vendor as of 2026; hegemony prediction proved correct `[ps=5]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
+- TeamSAP will provide real benefit to customers seeking rapid and ongoing R/3 results `[ps=5]` — [[study-1997-teamsap-a3591b]]
+- More than competitive as integrated suite; now the leader `[ps=5]` — [[study-2001-sap-the-once-and-future-king-fe2827]]
+- Will compete effectively against more narrowly defined CRM leaders (e.g. Siebel) `[ps=5]` — [[study-2001-sap-the-once-and-future-king-fe2827]]
+- Will compete effectively in enterprise portal segment `[ps=5]` — [[study-2001-sap-the-once-and-future-king-fe2827]]
+- Will compete effectively in B2B exchange segment against Commerce One and Ariba `[ps=5]` — [[study-2001-sap-the-once-and-future-king-fe2827]]
+- SAP will not cede ERP market leadership; lion metaphor used `[ps=5]` — [[study-2001-sap-the-once-and-future-king-fe2827]]
+- SAP story compelling at SAPPHIRE; Aberdeen believes this lion is not ready to cede its hegemony `[ps=5]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
 - Across the whole arc, R/3's failure mode was never the box or the database — it was organizations that never honestly assessed their desire for change before throwing the 10,000 switches. `[ps=5]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]
 - The systems-integrator layer (Andersen's 300 SAP/Siebel technicians as the tell) became a structural power center in the R/3 economy that the vendor-and-platform framing under-modeled at the time. `[ps=5]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]
 - SAP's own self-description as a 'server Switzerland, neutral to all comers' could hold for hardware but never for the database, because its database vendor was simultaneously its applications rival — neutrality had a structural limit. `[ps=5]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]
 - Kastner read SAP's database dependency on Oracle as a convenience to optimize; SAP read the same dependency as a strategic vulnerability to eliminate — he underweighted how badly SAP wanted independence. `[ps=5]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]
-- SAP America near-100% YoY growth; R/3 at 85% of North American revenues; first vendor to $1B; high R&D spend signals continued innovation `[ps=5]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
-- SAP became the global ERP leader, dominating the market through 2000s. R/3 evolved to SAP ECC, then S/4HANA (2015). IBM became SAP's largest customer in 1994 and partnership deepened. SAP SE had revenues of ~$35B by 2023. `[ps=5]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
-- Not suitable for large-scale reengineering; optimal for standard process adoption `[ps=5]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
+- Common ASAP methodology enables parallel implementations across geographic/LOB boundaries `[ps=5]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
+- Companies completing ASAP Phase 1 will need far fewer external resources for subsequent ASAP phases `[ps=5]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
+- NetWeaver eliminates much of the EAI cost that accompanied the predecessor architecture. `[ps=5]` — [[study-dell-sap-v6-d08820]]
+- Wintel confirmed as viable enterprise platform for mid-range SAP; organizations should evaluate for deployments under 500 users `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
+- SAP AG acquired Sybase in 2010 for approximately $5.8 billion, integrating Sybase ASE / IQ / Replication Server / mobile platform into SAP's product line — ironic outcome to the 1996 database-certification feud. `[ps=5]` — [[study-sap-sybase-face-off-f2612e]]
+- Barriers to entry for Financials, HR, and high-end manufacturing (SAP) are huge `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
+- Distribute SAP R/3 to $100M manufacturers; high barrier but large opportunity `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
+- Inert model of re-engineer-then-implement being replaced by smaller continuous technology-enabled changes `[ps=4]` — [[study-1997-teamsap-a3591b]]
+- SAP is 'Once and Future King' — not ready to cede ERP market hegemony `[ps=4]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]

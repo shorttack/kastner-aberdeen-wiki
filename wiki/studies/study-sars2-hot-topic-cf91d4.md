@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.62
+prescience_max: 4.0
+prescience_mean: 3.0
 prescience_obs_count: 25
 ---
 
@@ -51,13 +51,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-019] denied outbreak initially; not forthcoming `[ps=5]`
-- [OBS-020] unlikely to close until stabilized; measured in months `[ps=5]`
 - [OBS-017] schedule slippages certain at minimum `[ps=4]`
 - [OBS-023] should contemplate economic consequences of supply chain failure `[ps=4]`
-- [OBS-025] air freight more vulnerable; sea shipments can cross Pacific symptom-free `[ps=4]`
-- [OBS-006] All production moved to PRC `[ps=3]`
-- [OBS-013] critical `[ps=2]`
+- [OBS-013] critical `[ps=3]`
+- [OBS-020] unlikely to close until stabilized; measured in months `[ps=2]`
 - [OBS-022] will slow rush to China; benefit from still having own factories `[ps=2]`
 - [OBS-001] 52 `[ps=0]`
 - [OBS-002] 37% `[ps=0]`
@@ -74,5 +71,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-015] months of 24x7 work `[ps=0]`
 - [OBS-016] [UNVERIFIED] `[ps=0]`
 - [OBS-018] significant ongoing `[ps=0]`
+- [OBS-019] denied outbreak initially; not forthcoming `[ps=0]`
 - [OBS-021] [UNVERIFIED] `[ps=0]`
 - [OBS-024] ~$1 trillion `[ps=0]`
+- [OBS-006] All production moved to PRC `[ps=-1]`
+- [OBS-025] air freight more vulnerable; sea shipments can cross Pacific symptom-free `[ps=-1]`

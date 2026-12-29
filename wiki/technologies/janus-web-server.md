@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- Acquired by Rocket Software in November 2012 for undisclosed sum; products continued under Rocket M204 brand `[ps=5]` — [[study-sirius-web-enablement-b81ea8]]
+- Product expected to improve and gain adoption for mainframe web-enablement `[ps=5]` — [[study-sirius-web-enablement-b81ea8]]
 - In-place web-enablement offers cost-effective Internet connectivity with minimal impact on production environment `[ps=4]` — [[study-sirius-web-enablement-b81ea8]]
-- Tools arriving and improving; Janus Web Server cited as key example `[ps=3]` — [[study-sirius-web-enablement-b81ea8]]
-- Product expected to improve and gain adoption for mainframe web-enablement `[ps=3]` — [[study-sirius-web-enablement-b81ea8]]
+- Tools arriving and improving; Janus Web Server cited as key example `[ps=-1]` — [[study-sirius-web-enablement-b81ea8]]
+- Acquired by Rocket Software in November 2012 for undisclosed sum; products continued under Rocket M204 brand `[ps=-1]` — [[study-sirius-web-enablement-b81ea8]]

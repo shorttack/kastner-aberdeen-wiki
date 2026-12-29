@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.54
+prescience_mean: 3.39
 prescience_obs_count: 30
 ---
 
@@ -53,19 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Y2K accelerating client/server ERP migration `[ps=5]`
-- [OBS-021] Business growth will remain strong despite Arthur Andersen separation `[ps=5]`
-- [OBS-027] Internet enabling supply chain integration for smaller enterprises `[ps=5]`
-- [OBS-013] Middle market now adopting ERP `[ps=4]`
+- [OBS-026] Shortage of qualified ERP consultants `[ps=5]`
+- [OBS-012] Y2K accelerating client/server ERP migration `[ps=4]`
+- [OBS-014] Buyer's market with numerous providers `[ps=4]`
 - [OBS-019] Phenomenal growth to slow as Fortune 1000 saturated `[ps=4]`
-- [OBS-022] EDS not focused on ERP; GM revenue dependency forcing diversification `[ps=4]`
-- [OBS-026] Shortage of qualified ERP consultants `[ps=4]`
-- [OBS-016] Active M&A in ERP professional services `[ps=3]`
-- [OBS-020] Compaq will use Digital expertise for ERP deployment not strategic planning `[ps=3]`
-- [OBS-024] Partnering with HP for middle market ERP; needs stronger Oracle/PeopleSoft/Baan practices `[ps=3]`
-- [OBS-014] Buyer's market with numerous providers `[ps=2]`
-- [OBS-023] Middle market squeeze from ex-CTP employee spinoffs `[ps=2]`
-- [OBS-029] Fastest-growing ERP vendor; Coda Group acquisition to strengthen financials `[ps=2]`
+- [OBS-023] Middle market squeeze from ex-CTP employee spinoffs `[ps=3.5]`
+- [OBS-015] Coming down due to new methodologies and tools `[ps=3]`
+- [OBS-022] EDS not focused on ERP; GM revenue dependency forcing diversification `[ps=3]`
+- [OBS-025] Must grow US service professionals to become major SAP implementor in US `[ps=3]`
+- [OBS-018] More than double over next 2-5 years `[ps=1]`
 - [OBS-001] >35% of total ERP market `[ps=0]`
 - [OBS-002] $6.6 billion `[ps=0]`
 - [OBS-003] ~$43 billion `[ps=0]`
@@ -77,4 +73,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-009] ~$370 million `[ps=0]`
 - [OBS-010] $120 million `[ps=0]`
 - [OBS-011] over 2,000 `[ps=0]`
-- [OBS-015] Coming down due to new methodologies and tools `[ps=0]`
+- [OBS-017] Will create largest/premier IPSP globally `[ps=0]`
+- [OBS-020] Compaq will use Digital expertise for ERP deployment not strategic planning `[ps=0]`
+- [OBS-021] Business growth will remain strong despite Arthur Andersen separation `[ps=0]`
+- [OBS-024] Partnering with HP for middle market ERP; needs stronger Oracle/PeopleSoft/Baan practices `[ps=0]`
+- [OBS-028] Surpassed industry expectations in manufacturing; acquired Red Pepper `[ps=0]`

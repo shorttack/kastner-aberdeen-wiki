@@ -16,11 +16,11 @@ source_file: "rb_procindus_4020.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: null
+prescience_mean: 3.33
 prescience_obs_count: 13
 ---
 
@@ -48,9 +48,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-003] Best in Class companies are re-examining ways of restructuring manufacturing and distribution networks for methods to lower transportation costs, to improve inventory turns, and to fill orders that are delivered on-time and complete with the right quantity and quality. `[ps=4]`
-- [OBS-007] **S&OP:** Companies with best-in-class order fill rates plan to spend more on sales and operations planning (S&OP) technology than their peers (an average of $250,000). `[ps=4]`
-- [OBS-008] This indicates that Best in Class companies see S&OP technology as critical to improving their already strong corporate performance. `[ps=4]`
 - [OBS-002] Our hypothesis for the process industry research study is that the predominant pressure compelling best-in-class companies to re-engineer their supply chains revolves around the need to control logistics and manufacturing expenditures, which have gone up steadily in the last three years due to rising energy costs. `[ps=3]`
+- [OBS-008] This indicates that Best in Class companies see S&OP technology as critical to improving their already strong corporate performance. `[ps=3]`
 - [OBS-001] ## **Best in Class Hypothesis** `[ps=0]`
 - [OBS-004] **Table 1: Best in Class PACE Hypothesis** `[ps=0]`
 - [OBS-005] The performance metrics that will be used to determine best-in-class companies in this study are: `[ps=0]`
@@ -60,3 +59,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-011] By comparison, 82% of all respondents saw their freight costs stagnate or increase. `[ps=0]`
 - [OBS-012] With sales revenue of more than $4 billion, the leading North American manufacturer of quality chocolate and non-chocolate confectionery and chocolate-related grocery products has announced a comprehensive three-year supply chain transformation. `[ps=0]`
 - [OBS-013] That project will incur pre-tax charges and non-recurring project implementation costs of $525 to $575 million over the next three years. `[ps=0]`
+- [OBS-007] **S&OP:** Companies with best-in-class order fill rates plan to spend more on sales and operations planning (S&OP) technology than their peers (an average of $250,000). `[ps=-1]`

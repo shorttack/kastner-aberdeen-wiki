@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.74
+prescience_mean: 3.94
 prescience_obs_count: 51
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-036] So I bet it's {SD Memory Card] more than $25 for 128 megs, but then again, prices should have come down." (Boston male) `[ps=5]`
-- [OBS-041] "Well, whatever it sells for, if it's $100, I'm sure I could get it for $60 or $70 on the Internet somewhere." (San Diego female) `[ps=5]`
-- [OBS-042] Maybe I'd pay $30 for it." (Boston female) `[ps=5]`
-- [OBS-044] "If I got the one gigabyte, which is more like what I need, I'd pay $19.95. [LAUGHTER] I'm serious. `[ps=5]`
-- [OBS-046] "Not a great deal more because that's really not so unique. $25, tops." (Boston male) `[ps=5]`
-- [OBS-001] More mature than pre-study conjecture; receptivity and future buying patterns maturing `[ps=4]`
-- [OBS-006] Most users never remove memory card from camera; transfer via USB cable not card `[ps=4]`
-- [OBS-007] Small size/portability; capacity choice; reusability; improving prices `[ps=4]`
-- [OBS-009] Largely positive; high 'cool factor'; versatility as key differentiator `[ps=4]`
+- [OBS-008] Small size (loss risk); incompatible formats; price at high capacities `[ps=5]`
+- [OBS-020] SD is one contender but not the assured winner; card type not well understood by consumers `[ps=5]`
+- [OBS-030] Small non-representative samples; results are hypotheses not facts; quantitative verification recommended `[ps=4.5]`
+- [OBS-011] A decade (approximately) `[ps=4]`
 - [OBS-015] Minor consideration initially; 'tie-breaker' between otherwise identical products `[ps=4]`
 - [OBS-016] Consumer electronics stores (Best Buy), computer stores, office superstores, warehouse clubs, mass merchants (Target, Wal-Mart), online; eventually pharmacies, grocery stores, toy stores `[ps=4]`
-- [OBS-018] Identified as ultimate goal by multiple respondents; frustration with cable proliferation `[ps=4]`
-- [OBS-024] Photos primarily for family/social sharing; minority also use for commercial purposes (eBay listings, rental property docs, freelance news) `[ps=4]`
-- [OBS-025] Photos on PC hard drive (some on CDs); music on CDs; video on VHS tapes; no one uses memory cards for permanent storage `[ps=4]`
-- [OBS-026] What-is-a-memory-card education not required; SD taxonomy and advantages vs. other formats IS required `[ps=4]`
-- [OBS-027] Majority comfortable using digital electronics; minority significantly increased time creating digital content as hobby in past year `[ps=4]`
+- [OBS-017] Product demonstrations (in-store, continuous loop video, infomercials); mass media (TV, radio, print); online advertising; direct mail `[ps=4]`
 - [OBS-028] Once one SD product owned would prioritize SD in subsequent purchases `[ps=4]`
-- [OBS-029] Word-of-mouth most cited; Internet second; retail stores third; mass media fourth `[ps=4]`
-- [OBS-032] The first memory card I bought, which was roughly four or five years ago, was I think four megabytes, and I think it was $80. `[ps=4]`
-- [OBS-035] "I bought a 32 meg memory card, and it was, I think it was like $49, about two or three years ago. `[ps=4]`
+- [OBS-036] So I bet it's {SD Memory Card] more than $25 for 128 megs, but then again, prices should have come down." (Boston male) `[ps=4]`
 - [OBS-039] If I was to pay for a DVD movie it would be $19 to $20, maybe $25 or $30, so I would want to pay the same price for the memory card, because I'm not going to switch over to a $59 movie." (San Diego female) `[ps=4]`
 - [OBS-040] "I'm only going to be storing one movie on one of these, and if each movie is going to cost me something like $200, then it's not going to work." (San Diego male) `[ps=4]`
-- [OBS-045] Still others are more comfortable choosing a dollar-figure, which can go as high as $50.00 - $100.00, but can be as low as $5.00. `[ps=4]`
-- [OBS-008] Small size (loss risk); incompatible formats; price at high capacities `[ps=3]`
-- [OBS-010] Lack of compatible equipment; need to acquire SD-enabled devices `[ps=3]`
+- [OBS-043] Well over $100 would be my guess, maybe $150?" (Boston male) `[ps=4]`
+- [OBS-046] "Not a great deal more because that's really not so unique. $25, tops." (Boston male) `[ps=3.5]`
+- [OBS-013] Majority will wait to see if SD becomes industry standard `[ps=3]`
+- [OBS-019] E-mail is a key behavioral driver; photos emailed to friends/family and printed locally `[ps=3]`
+- [OBS-026] What-is-a-memory-card education not required; SD taxonomy and advantages vs. other formats IS required `[ps=3]`
+- [OBS-001] More mature than pre-study conjecture; receptivity and future buying patterns maturing `[ps=0]`
+- [OBS-002] Virtually all participants (after desktop computers and printers) `[ps=0]`
+- [OBS-003] Only a few respondents have MP3 players `[ps=0]`
+- [OBS-004] Only a few respondents have LANs; wireless transfer limited to PDAs only `[ps=0]`
+- [OBS-005] Majority unable to identify type/brand of memory card they own `[ps=0]`
+- [OBS-031] ## SUMMARY OF KEY FINDINGS `[ps=0]`
+- [OBS-033] And now I think its 28 megs for about $30.00." (San Diego male) `[ps=0]`
+- [OBS-034] "I think I bought 256 meg cards for about $50, eight months ago. `[ps=0]`
+- [OBS-037] Like $100 for the 128 meg. `[ps=0]`

@@ -12,7 +12,7 @@ era: "2001-2008"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Sun and HP began deliveries of dual-core RISC systems in February 2004. `[ps=3]` — [[study-intel-longlivedualcore-revised-5-fa8298]]
+- Sun and HP began deliveries of dual-core RISC systems in February 2004. `[ps=-1]` — [[study-intel-longlivedualcore-revised-5-fa8298]]

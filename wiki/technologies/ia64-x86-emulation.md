@@ -12,7 +12,7 @@ era: "2003-2017"
 lifecycle_at_study: "early"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Itanium's debut hampered by inability to run older Pentium/Xeon software effectively; Intel addressing with new emulation software `[ps=4]` — [[study-cnet-shankland-ibm-itanium-x450-2003-c91608]]
+- Itanium's debut hampered by inability to run older Pentium/Xeon software effectively; Intel addressing with new emulation software `[ps=-1]` — [[study-cnet-shankland-ibm-itanium-x450-2003-c91608]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.47
+prescience_mean: 3.85
 prescience_obs_count: 33
 ---
 
@@ -53,23 +53,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-012] Applications are the tail that wags the storage dog `[ps=5]`
+- [OBS-018] Billing, patient records, clinical records — all must interface `[ps=5]`
+- [OBS-026] Kaiser is an extreme case but represents numerous problems healthcare companies face going forward `[ps=5]`
 - [OBS-028] Refurbishing interfaces between healthcare systems is enormous time and effort `[ps=5]`
-- [OBS-033] Storage demands increasing significantly for healthcare organizations `[ps=5]`
-- [OBS-009] Automated Medical Record Initiative with Epoch `[ps=4]`
-- [OBS-016] collection of separate healthcare companies under Kaiser name `[ps=4]`
-- [OBS-017] Migration at more than one site is not just replacement of one system; requires replicating function across regions `[ps=4]`
-- [OBS-018] Billing, patient records, clinical records — all must interface `[ps=4]`
-- [OBS-023] HIPAA will drive increasing storage requirements and retention complexity `[ps=4]`
-- [OBS-026] Kaiser is an extreme case but represents numerous problems healthcare companies face going forward `[ps=4]`
-- [OBS-027] Kaiser faces same economic pressures across all business units — no cycle diversification `[ps=4]`
-- [OBS-030] storage demand increasing for healthcare organizations; complex environment `[ps=4]`
-- [OBS-008] hand-entered; higher error rate `[ps=3]`
-- [OBS-010] massive training for all contractors `[ps=3]`
-- [OBS-012] Applications are the tail that wags the storage dog `[ps=3]`
-- [OBS-015] regional; each region has own IT organization `[ps=3]`
-- [OBS-019] Kaiser wants improved business rules in Regions Outside California `[ps=3]`
-- [OBS-013] Kaiser will not be able to move to an information utility because IT environment will be chaotic `[ps=1]`
-- [OBS-022] not viable; IT too chaotic for strategic storage planning `[ps=1]`
+- [OBS-011] much stricter; more comprehensive; business has more control `[ps=4]`
+- [OBS-030] storage demand increasing for healthcare organizations; complex environment `[ps=3.5]`
+- [OBS-017] Migration at more than one site is not just replacement of one system; requires replicating function across regions `[ps=3]`
+- [OBS-022] not viable; IT too chaotic for strategic storage planning `[ps=3]`
+- [OBS-027] Kaiser faces same economic pressures across all business units — no cycle diversification `[ps=3]`
+- [OBS-013] Kaiser will not be able to move to an information utility because IT environment will be chaotic `[ps=2]`
 - [OBS-001] $22B `[ps=0]`
 - [OBS-002] 100000 `[ps=0]`
 - [OBS-003] IBM mainframe `[ps=0]`
@@ -77,4 +70,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-005] 2200-3000 California users `[ps=0]`
 - [OBS-006] Northern California only `[ps=0]`
 - [OBS-007] scanned into system `[ps=0]`
-- [OBS-011] much stricter; more comprehensive; business has more control `[ps=0]`
+- [OBS-008] hand-entered; higher error rate `[ps=0]`
+- [OBS-014] opportunistic based upon application `[ps=0]`
+- [OBS-020] CIO reports to CIO who is also Chief Administrative Officer `[ps=0]`
+- [OBS-021] huge costing database on mainframe hierarchical DB; some non-mainframe feeds `[ps=0]`
+- [OBS-024] Clinical Data Repository migration in 2-3 years `[ps=0]`
+- [OBS-025] [UNVERIFIED] `[ps=0]`
+- [OBS-029] IT user of storage; not storage manager `[ps=0]`
+- [OBS-031] long-standing SLAs `[ps=0]`

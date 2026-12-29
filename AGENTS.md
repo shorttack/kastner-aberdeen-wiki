@@ -14,13 +14,24 @@ by Pete Kastner. Three persistent layers:
 
 ## Prescience scoring (v1.5)
 
-Every observation in `_master_observations.csv` may have a prescience score
-0-5 assigned by `sonar-reasoning-pro` (Pass C, May to December 2026); 85 of
-them came from `claude-sonnet-4.6`. The `model` column in
-`_master_prescience_scores.csv` names the scorer of each row. Confidence is
-1 (low) to 3 (high).
+Observations that state a forecast, judgment or advice may have a prescience
+score. Two methods are in use, and `scorer_version` in
+`_master_prescience_scores.csv` tells them apart.
 
-| Score | Meaning |
+**`evidence_v1` (December 2026, most rated studies).** Scored only from quoted
+passages found by searching. The score is the median of GPT-6 Luna, MiniMax
+M3.1 Flash and Muse Ember, or GPT-6.2 Sol's score for studies near the "high"
+line, so half points occur. 5 = held up as stated, 4 = right in direction,
+3 = mixed, 2 = mostly wrong, 1 = contradicted, 0 = not enough evidence,
+-1 = not scored. A study needs 3 scored claims for a rating, and its
+`study_prescience_rationale` starts "Evidence rule over".
+
+**Older scores (May to December 2026)** came from `sonar-reasoning-pro` and use
+the scale below. A study needs 5 usable scores.
+
+Confidence is 1 (low) to 3 (high).
+
+| Score | Meaning (older scores) |
 |---:|---|
 | 0 | Stated trivia / non-claim |
 | 1 | Routine observation; uninteresting in hindsight |

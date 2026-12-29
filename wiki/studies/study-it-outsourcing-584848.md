@@ -16,11 +16,11 @@ source_file: "source/_raw_text.txt"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.5
 prescience_obs_count: 15
 ---
 
@@ -55,10 +55,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Mid-size financial services respondent cited internal 'knowledge gap' contributing to failed outsourcing — buyers must have knowledge to 'exactly state the business requirements' in RFPs `[ps=4]`
-- [OBS-014] IT outsourcing is growing and mid-size enterprises that want to remain competitive should at least entertain the idea `[ps=4]`
-- [OBS-015] Best practice: hold one person responsible for overseeing outsourcing relationship with right knowledge of agreement and relationship management skills `[ps=4]`
-- [OBS-013] Most Best in Class companies rely on independent consulting firms including specialized legal assistance before executing a contract `[ps=3]`
+- [OBS-012] Mid-size financial services respondent cited internal 'knowledge gap' contributing to failed outsourcing — buyers must have knowledge to 'exactly state the business requirements' in RFPs `[ps=5]`
+- [OBS-014] IT outsourcing is growing and mid-size enterprises that want to remain competitive should at least entertain the idea `[ps=5]`
+- [OBS-015] Best practice: hold one person responsible for overseeing outsourcing relationship with right knowledge of agreement and relationship management skills `[ps=3.5]`
 - [OBS-001] 25% of mid-market respondents admitted their companies have not been successful with IT outsourcing `[ps=0]`
 - [OBS-002] Best in Class: 26% error rate; Mid-Market: 33% error rate; Gap: 7 pp `[ps=0]`
 - [OBS-003] Best in Class: 11% error rate; Mid-Market: 27% error rate; Gap: 16 pp `[ps=0]`
@@ -70,3 +69,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-009] Best in Class: 31%; Mid-Market: 31% `[ps=0]`
 - [OBS-010] Best in Class: 14%; Mid-Market: 17% `[ps=0]`
 - [OBS-011] Best in Class: 24%; Mid-Market: 31% `[ps=0]`
+- [OBS-013] Most Best in Class companies rely on independent consulting firms including specialized legal assistance before executing a contract `[ps=-1]`

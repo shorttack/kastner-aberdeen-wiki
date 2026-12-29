@@ -14,7 +14,7 @@ lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Storage virtualiza
 occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 3
+prescience_obs_count: 4
 ---
 
 # Storage Virtualization
@@ -27,6 +27,6 @@ prescience_obs_count: 3
 ## Top observations
 
 - Virtualization becoming embedded; automation reduces problem intervention demands on storage personnel `[ps=5]` — [[study-computerworld-ilm-waiting-2004]]
-- Storage virtualization and automated tiering became standard features in enterprise storage arrays by 2010. `[ps=3]` — [[study-computerworld-ilm-waiting-2004]]
+- IBM can connect the storage virtualization layer with network management to enable systems administrators to manage storage without requiring storage-specialist knowledge. `[ps=4]` — [[study-ibm-emcinsight-b4bde1]]
 - Will become key enabling technology for data center re-architecture `[ps=0]` — [[study-2003-storage-trends-what-will-be-hot-in-2003-and-beyond-cd0aeb]]
-- IBM can connect the storage virtualization layer with network management to enable systems administrators to manage storage without requiring storage-specialist knowledge. — [[study-ibm-emcinsight-b4bde1]]
+- Storage virtualization and automated tiering became standard features in enterprise storage arrays by 2010. `[ps=-1]` — [[study-computerworld-ilm-waiting-2004]]

@@ -12,7 +12,7 @@ era: "2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Aberdeen recommended IT governance as requirement for successful enterprise SOA strategy `[ps=4]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
+- Aberdeen recommended IT governance as requirement for successful enterprise SOA strategy `[ps=5]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]

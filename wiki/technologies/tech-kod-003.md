@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - COLD dramatically improves distribution options for service bureaus and supplements customers' existing COM capabilities `[ps=4]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
-- COLD technology became obsolete by mid-2000s as internet-based document delivery and digital archiving replaced optical disk output; market largely gone by 2005 `[ps=4]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
+- COLD technology became obsolete by mid-2000s as internet-based document delivery and digital archiving replaced optical disk output; market largely gone by 2005 `[ps=-1]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]

@@ -12,7 +12,7 @@ status: "Deferred Review"
 successor: "Acquired Bay Networks 1998; filed bankruptcy 2009; assets sold to various acquirers"
 years_active: "Deferred Review"
 occurrence_count: 6
-prescience_max: 5.0
+prescience_max: 2.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -33,5 +33,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Nortel Networks filed for bankruptcy Jan 14 2009 — the culmination of the telecom 'nuclear winter' Kastner diagnosed in 2002; assets sold piecemeal to Ericsson (wireless), Ciena (Metro Ethernet), Avaya (enterprise), Genband. `[ps=5]` — [[study-tech-s-best-hope-pockets-of-prosperity-2-17d6cf]]
 - Telecom DNA built at Stratus in those years led to acquisition by Ascend and eventual integration into Nortel. `[ps=2]` — [[study-volume-1-ch05-stratus-fault-tolerant-wars-1981-1987]]
+- Nortel Networks filed for bankruptcy Jan 14 2009 — the culmination of the telecom 'nuclear winter' Kastner diagnosed in 2002; assets sold piecemeal to Ericsson (wireless), Ciena (Metro Ethernet), Avaya (enterprise), Genband. `[ps=-1]` — [[study-tech-s-best-hope-pockets-of-prosperity-2-17d6cf]]

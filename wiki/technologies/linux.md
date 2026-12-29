@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging-enterprise"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Linux kernel and operating system actively developed. Linux 6.x kernel series current. Dominant OS for servers, cloud, embedded, and supercomputing.', 'source': 'https://www.kernel.org/'}"
 occurrence_count: 44
 prescience_max: 5.0
-prescience_mean: 3.91
+prescience_mean: 3.95
 prescience_obs_count: 85
 ---
 
@@ -37,23 +37,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Emerging low-cost OS alternative to Windows NT and Unix with high reliability and scalability `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
 - Linux may be about to extend its reach within the enterprise `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
-- Linux became dominant in server/cloud infrastructure; Red Hat acquired by IBM for $34B in 2019 `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
-- Linux positioned to achieve significant enterprise server presence within 5 years based on Global 2000 survey data `[ps=5]` — [[study-2000-linux-multi-client-study-29e6cf]]
-- Red Hat acquired by IBM for $34 billion in 2019 — largest software acquisition in history at time `[ps=5]` — [[study-2000-linux-multi-client-study-29e6cf]]
-- Caldera became SCO Group (2002), filed controversial Linux IP lawsuits, declared bankruptcy 2007 `[ps=5]` — [[study-2000-linux-multi-client-study-29e6cf]]
+- Linux will join IBM z/OS and Microsoft Windows as primary server OSs before end of decade (2010) `[ps=5]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - Linux will be successful alternative to proprietary systems in high-performance computing `[ps=5]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - Linux/x86 displaced Solaris/SPARC as enterprise standard; Oracle continued strong Linux support `[ps=5]` — [[study-2003-a-view-of-sun-s-2003-worldwide-analyst-conference-206a10]]
 - Linux will join IBM z/OS and Windows as primary server OSs before end of decade `[ps=5]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
-- Oracle identified Linux as fastest growing OS for any deployment; aligned with Dell on commodity server vision `[ps=5]` — [[study-2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba]]
-- Linux did achieve mission-critical status in enterprise environments by 2004-2005. Linux server revenues grew 14 consecutive quarters of double-digit growth through Q4 2005, reaching $5.7B for full-year 2005. Linux databases, SAP on Linux, and Oracle on Linux deployments became mainstream. `[ps=5]` — [[study-dell-sap-v6-d08820]]
 - Rise of Linux as services market driver. `[ps=5]` — [[study-dell-services-kastner-051904-4-87b363]]
 - Growing use of Linux by European government bodies as a 2004 trend `[ps=5]` — [[study-linux-news-software-microsoft-asked-to-c-1a8dc3]]
-- IT departments using Linux for email file/print Web servers; increasingly for decision support caching storage DNS Web commerce `[ps=5]` — [[study-linuxcare-profile-1999]]
-- To examine the need for and the progress in implementing midline storage, Aberdeen conducted primary market research that included 75 face-to-face and telephone interviews with storage managers at Applications that are not companies with $1 billion or larger in revenue, write-performance bound, including several Fortune 50-size businesses in such as read-only, fixed the U.S. with financial service `[ps=4]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
+- Likely front-runner for e-commerce solutions for small businesses `[ps=5]` — [[study-linuxsme99-574d39]]
 - Storage growth puts pressure on IT organizations to move content down the storage hierarchy stack as quickly as possible to reduce costs and simplify storage management (Figure 3). `[ps=4]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
-- Where content resides depends on performance requirements (Figure 3). `[ps=4]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
-- Gaining acceptance; present in significant minority of Global 2000 IT environments `[ps=4]` — [[study-2000-linux-multi-client-study-29e6cf]]
-- Linux replacing Windows NT in specific market segments and application areas `[ps=4]` — [[study-2000-linux-multi-client-study-29e6cf]]
-- Linux replacing Unix in specific market segments and application areas `[ps=4]` — [[study-2000-linux-multi-client-study-29e6cf]]
+- Emerging low-cost OS alternative to Windows NT and Unix with high reliability and scalability `[ps=4]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
+- Linux positioned to achieve significant enterprise server presence within 5 years based on Global 2000 survey data `[ps=4]` — [[study-2000-linux-multi-client-study-29e6cf]]
+- Oracle identified Linux as fastest growing OS for any deployment; aligned with Dell on commodity server vision `[ps=4]` — [[study-2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba]]
+- IT management has contracts for Unix and Windows NT support; same 24x7 global support question must be answered for Linux `[ps=4]` — [[study-linuxcare-profile-1999]]
+- Viable alternative in cost-effective reliable solutions `[ps=4]` — [[study-linuxsme99-574d39]]
+- Buyers will not care about underlying OS if solution is cost-effective and reliable `[ps=4]` — [[study-linuxsme99-574d39]]
+- About 80% of these ISVs have migrated their WebSphere Application Server (e.g., Java) applications to System z9. `[ps=4]` — [[study-rb-re-thinking-ibm-mainframe-psk-3052-cec46c]]
+- Linux is the lever for iSeries upgrades `[ps=4]` — [[study-sun-as400-presentation-2002-9d925e]]
+- Aberdeen hired a Linux analyst as soon as Red Hat took off, reflecting the firm’s open-architecture conviction. `[ps=4]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
+- Unix was not technically inferior to Linux; Linux won on licensing economics and community development. `[ps=4]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
+- Linux path to Unix dominance: right destination, wrong mechanism. `[ps=4]` — [[study-volume-1-ch10-the-long-view-1966-2026]]

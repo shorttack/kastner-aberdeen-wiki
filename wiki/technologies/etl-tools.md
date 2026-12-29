@@ -12,7 +12,7 @@ era: "1990s-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "mainstream"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Wide array of ETL tools from Compuware, Data Junction, ETI, Sybase, TIBCO, and webMethods; applicable as base technology for wide variety of information aggregation needs `[ps=4]` — [[study-aberdeen-eii-2003-ea3f1a]]
+- Wide array of ETL tools from Compuware, Data Junction, ETI, Sybase, TIBCO, and webMethods; applicable as base technology for wide variety of information aggregation needs `[ps=-1]` — [[study-aberdeen-eii-2003-ea3f1a]]

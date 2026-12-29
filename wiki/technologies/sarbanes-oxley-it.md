@@ -12,7 +12,7 @@ era: "2002-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- SOX compliance drove massive IT investment in financial controls GRC systems and audit management software; spawned entire software category `[ps=5]` — [[study-technology-themes-2003-04]]
-- Compliance costs so corrosive to earnings that some firms reverting to privately held status `[ps=4]` — [[study-technology-themes-2003-04]]
 - Minimum several hundred thousand to several million dollars annually per affected business `[ps=0]` — [[study-technology-themes-2003-04]]
 - Beyond internal changes how will Sarbanes-Oxley affect B2B transactions and business processes? `[ps=0]` — [[study-technology-themes-2003-04]]
+- SOX compliance drove massive IT investment in financial controls GRC systems and audit management software; spawned entire software category `[ps=-1]` — [[study-technology-themes-2003-04]]
+- Compliance costs so corrosive to earnings that some firms reverting to privately held status `[ps=-1]` — [[study-technology-themes-2003-04]]

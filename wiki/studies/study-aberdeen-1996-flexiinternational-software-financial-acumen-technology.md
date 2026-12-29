@@ -16,11 +16,11 @@ source_file: "1996 FlexiInternational Software_ Where Fina...cumen and Advanced 
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.2
+prescience_max: 3.0
+prescience_mean: null
 prescience_obs_count: 24
 ---
 
@@ -53,21 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Survived as profitable niche insurance/financial-sector accounting vendor; not a broad CSS market leader. Still active in 2025 as Flexi Software after strategic investment from Quality Standard. `[ps=5]`
-- [OBS-014] Company went public (OTC) and focused on insurance/financial vertical; alternate channel strategy remained limited in scope relative to main competitors `[ps=4]`
-- [OBS-016] Windows NT was succeeded by Windows 2000 in 2000; BackOffice suite was retired by 2001. Flexi adapted to Windows 2000/XP server environments successfully. `[ps=4]`
-- [OBS-017] High-end: D&B Software, PeopleSoft, Oracle, SAP AG; mid-market: Coda, SQL Financials, J.D. Edwards, Lawson, SSA `[ps=4]`
-- [OBS-020] Screen field add/move/delete, cursor navigation mapping, image inclusion, process flow modification `[ps=4]`
-- [OBS-021] Database Definition Repository: table/column/datatype definitions, column-level security, audit trail control `[ps=4]`
-- [OBS-023] Proactive on-site baseline installation for comparative/diagnostic support; dial-in remote access; Aberdeen calls it a support precedent competitors must follow `[ps=4]`
-- [OBS-024] Enterprises with complex accounting or advanced tech requirements migrating from proprietary to open client-server environments; financial services and banking sector growth `[ps=4]`
-- [OBS-001] Best-of-breed object-oriented financial CSS targeting complex accounting environments and open-systems migrations `[ps=3]`
-- [OBS-022] OO Foundation Class Toolkit: CASE-driven design, FlexiFinancials class libraries, source-level mods, new application development `[ps=3]`
-- [OBS-007] Phase I: HTML/ISAPI query; Phase II (planned): ActiveX/DCOM distributed component apps `[ps=2]`
-- [OBS-009] Unique deep IBM integration via DRDA, CAE, DDCS, DARIs; optimized DB2 access on all hardware platforms `[ps=2]`
-- [OBS-015] Aberdeen believes Flexi's success in Windows NT market will continue as Microsoft moves Internet-enabling technologies into Windows NT Server mainstream `[ps=2]`
-- [OBS-018] OOT-based CSS suppliers best positioned for Internet/Intranet distributed component deployment; Flexi among best-prepared for web commerce transition `[ps=2]`
-- [OBS-011] Aberdeen predicts FlexiInternational will become one of the Financial CSS market leaders in the Enterprise and across the Internet `[ps=1]`
+- [OBS-009] Unique deep IBM integration via DRDA, CAE, DDCS, DARIs; optimized DB2 access on all hardware platforms `[ps=3]`
+- [OBS-018] OOT-based CSS suppliers best positioned for Internet/Intranet distributed component deployment; Flexi among best-prepared for web commerce transition `[ps=3]`
 - [OBS-002] Direct sales through 8 US offices plus 1 UK office; ~30% of personnel in sales/marketing; pursuing international distributors `[ps=0]`
 - [OBS-003] ~100% year-over-year in 1995; projected to continue at 100% through FY 1996 `[ps=0]`
 - [OBS-004] 50% MS SQL Server, 30% Sybase, 10% IBM DB2, 5% Oracle (+ 5% other) `[ps=0]`
@@ -75,5 +62,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-006] Fully object-oriented; 50+ FlexiObjects accessible via API; target of 300+ objects in Release 4 (mid-1997) `[ps=0]`
 - [OBS-008] Flexi designated as reference client-server financial product for Windows NT BackOffice; one of 150 Worldwide Development Partners out of 25,000 `[ps=0]`
 - [OBS-010] 3 initial Flexi Industry Partners: Enterprise Systems (hospital materials mgmt), Innovative Computing Corp (transportation/warehousing), Quantra (real estate) `[ps=0]`
+- [OBS-011] Aberdeen predicts FlexiInternational will become one of the Financial CSS market leaders in the Enterprise and across the Internet `[ps=0]`
 - [OBS-013] Aberdeen expects FIP program and international distributors to positively impact bottom-line as measurable percentage of revenues in H2 1996 `[ps=0]`
+- [OBS-015] Aberdeen believes Flexi's success in Windows NT market will continue as Microsoft moves Internet-enabling technologies into Windows NT Server mainstream `[ps=0]`
 - [OBS-019] Windows desktop look-and-feel controls available at base level `[ps=0]`
+- [OBS-001] Best-of-breed object-oriented financial CSS targeting complex accounting environments and open-systems migrations `[ps=-1]`
+- [OBS-007] Phase I: HTML/ISAPI query; Phase II (planned): ActiveX/DCOM distributed component apps `[ps=-1]`
+- [OBS-012] Survived as profitable niche insurance/financial-sector accounting vendor; not a broad CSS market leader. Still active in 2025 as Flexi Software after strategic investment from Quality Standard. `[ps=-1]`
+- [OBS-014] Company went public (OTC) and focused on insurance/financial vertical; alternate channel strategy remained limited in scope relative to main competitors `[ps=-1]`
+- [OBS-016] Windows NT was succeeded by Windows 2000 in 2000; BackOffice suite was retired by 2001. Flexi adapted to Windows 2000/XP server environments successfully. `[ps=-1]`
+- [OBS-017] High-end: D&B Software, PeopleSoft, Oracle, SAP AG; mid-market: Coda, SQL Financials, J.D. Edwards, Lawson, SSA `[ps=-1]`
+- [OBS-020] Screen field add/move/delete, cursor navigation mapping, image inclusion, process flow modification `[ps=-1]`
+- [OBS-021] Database Definition Repository: table/column/datatype definitions, column-level security, audit trail control `[ps=-1]`
+- [OBS-022] OO Foundation Class Toolkit: CASE-driven design, FlexiFinancials class libraries, source-level mods, new application development `[ps=-1]`
+- [OBS-023] Proactive on-site baseline installation for comparative/diagnostic support; dial-in remote access; Aberdeen calls it a support precedent competitors must follow `[ps=-1]`
+- [OBS-024] Enterprises with complex accounting or advanced tech requirements migrating from proprietary to open client-server environments; financial services and banking sector growth `[ps=-1]`

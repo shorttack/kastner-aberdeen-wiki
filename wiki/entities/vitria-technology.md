@@ -38,5 +38,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - SOA stack is the right integration strategy for the future `[ps=3]` — [[study-vitria-testimonials-kastner-bpa-soa-rese-93ccae]]
-- Vitria's vertical applications may gain more consideration now that IBM is blessing the concept of flexible customization `[ps=2]` — [[study-ma-ibm-webify-5e0d4b]]
+- Vitria's vertical applications may gain more consideration now that IBM is blessing the concept of flexible customization `[ps=0]` — [[study-ma-ibm-webify-5e0d4b]]
 - Goodyear, BP, ALLTEL, KPMG/BearingPoint, MasterBrand, SureWest cited as customers/partners `[ps=0]` — [[study-vitria-testimonials-kastner-bpa-soa-rese-93ccae]]

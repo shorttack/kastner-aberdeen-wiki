@@ -16,11 +16,11 @@ source_file: "PC-quote-2002-8-8.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.8
+prescience_mean: 4.4
 prescience_obs_count: 8
 ---
 
@@ -51,11 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-002] Parents should consider buying a low-end computer with few gadgets and add capabilities later `[ps=5]`
 - [OBS-004] Computer desk $50-$1,000+; wireless network in multi-PC homes shares printer and Web connection (money-saver) `[ps=5]`
-- [OBS-003] Elementary school: 4-year-old PC will do; high-schoolers may need new PC for entertainment demands `[ps=4]`
-- [OBS-007] Apple makes great easy-to-use desktops ($750+) and laptops ($1,300+); small share of consumer PC market `[ps=4]`
-- [OBS-002] Parents should consider buying a low-end computer with few gadgets and add capabilities later `[ps=3]`
-- [OBS-005] $900 desktop with 128 MB RAM and Celeron — good enough for word processing and Web surfing `[ps=3]`
+- [OBS-005] $900 desktop with 128 MB RAM and Celeron — good enough for word processing and Web surfing `[ps=5]`
+- [OBS-006] $1,300 laptop ~ $900 desktop in performance; less space; need a lock `[ps=4]`
+- [OBS-007] Apple makes great easy-to-use desktops ($750+) and laptops ($1,300+); small share of consumer PC market `[ps=3]`
 - [OBS-001] 'Paul Kastner, chief research officer with Aberdeen Group, a Boston technology marketing analysis firm' — likely misprint of Peter Kastner `[ps=0]`
-- [OBS-006] $1,300 laptop ~ $900 desktop in performance; less space; need a lock `[ps=0]`
+- [OBS-003] Elementary school: 4-year-old PC will do; high-schoolers may need new PC for entertainment demands `[ps=0]`
 - [OBS-008] Reader pointer: www.aberdeen.com for more buying tips `[ps=0]`

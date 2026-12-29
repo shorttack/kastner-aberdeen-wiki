@@ -16,11 +16,11 @@ source_file: "1997 app HP_s Andover Working Group apr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.23
+prescience_mean: 4.29
 prescience_obs_count: 23
 ---
 
@@ -55,26 +55,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-022] HP Medical Products Group sold to Philips Electronics for ~$1.7B in 2001; ended HP's healthcare device leadership `[ps=5]`
-- [OBS-023] Acquired by McKesson Corporation for $14B in 1999 (McKesson HBOC); subsequent accounting scandal `[ps=5]`
-- [OBS-005] Encapsulates HL7 standard in Enterprise Communicator software objects; eliminates need for app developers to parse raw HL7 `[ps=4]`
-- [OBS-006] 1997 target: incorporate DICOM imaging standard into ECF; simultaneous HL7+DICOM adds highly desirable EPR dimension `[ps=4]`
+- [OBS-006] 1997 target: incorporate DICOM imaging standard into ECF; simultaneous HL7+DICOM adds highly desirable EPR dimension `[ps=5]`
+- [OBS-007] 1997 target: incorporate IEEE MIB for medical device connectivity into ECF `[ps=5]`
+- [OBS-011] Transcends common interoperability interests; two highly influential groups consolidated vision and technical specs for standardization `[ps=4]`
+- [OBS-012] HP in enviable position; care providers increasingly want total solution partner with individual products plus lead supplier for implementation and support `[ps=4]`
 - [OBS-013] Industry support and actual standardization development efforts rarely aligned so succinctly in traditionally fragmented healthcare market `[ps=4]`
-- [OBS-015] Standardization at implementation level via Enterprise Communicator components, not just specification level `[ps=4]`
-- [OBS-010] Computing Technologies & Professional Services — reliable scalable computing, open systems, Internet/intranet, HP OpenView, enterprise architecture consulting `[ps=3]`
-- [OBS-020] AWG Enterprise Communicators will bring application interoperability closer to reality than ever before `[ps=3]`
-- [OBS-021] ECF adopted by HL7 for Version 3.0 standard; published in IEEE Transactions on IT in Biomedicine (1998); used in PACS/RIS interoperability `[ps=3]`
-- [OBS-011] Transcends common interoperability interests; two highly influential groups consolidated vision and technical specs for standardization `[ps=2]`
-- [OBS-012] HP in enviable position; care providers increasingly want total solution partner with individual products plus lead supplier for implementation and support `[ps=2]`
-- [OBS-019] HP will continue as systems-supplier-of-choice in healthcare; AWG will continue gaining momentum `[ps=2]`
-- [OBS-018] ECF commercially available by end-1997; fully embedded in leading healthcare IS supplier applications by 1998 `[ps=1]`
+- [OBS-019] HP will continue as systems-supplier-of-choice in healthcare; AWG will continue gaining momentum `[ps=4]`
+- [OBS-020] AWG Enterprise Communicators will bring application interoperability closer to reality than ever before `[ps=4]`
 - [OBS-001] 18 core members `[ps=0]`
 - [OBS-002] ~200 supporting members `[ps=0]`
 - [OBS-003] 12 core members, 18 supporting `[ps=0]`
 - [OBS-004] Alpha software distributed to core members August 1996; proof-of-concept demo October 1996 `[ps=0]`
-- [OBS-007] 1997 target: incorporate IEEE MIB for medical device connectivity into ECF `[ps=0]`
 - [OBS-008] Clinical Information Management Solutions — point-of-care for critical care, cardiology, surgery, perinatal, lab `[ps=0]`
 - [OBS-009] Medical Diagnostic Equipment — ultrasound imaging, patient monitoring, cardiology, obstetrical systems `[ps=0]`
 - [OBS-016] Each core member commits a full-time senior architect for one year and agrees to use ECF in products `[ps=0]`
 - [OBS-017] All 1996 release dates met; alpha software August 1996, proof-of-concept October 1996, as promised `[ps=0]`
+- [OBS-005] Encapsulates HL7 standard in Enterprise Communicator software objects; eliminates need for app developers to parse raw HL7 `[ps=-1]`
+- [OBS-010] Computing Technologies & Professional Services — reliable scalable computing, open systems, Internet/intranet, HP OpenView, enterprise architecture consulting `[ps=-1]`
 - [OBS-014] Total solutions provider: spearheads standards initiative + provides medical devices + offers enterprise computing + professional services `[ps=-1]`
+- [OBS-015] Standardization at implementation level via Enterprise Communicator components, not just specification level `[ps=-1]`
+- [OBS-018] ECF commercially available by end-1997; fully embedded in leading healthcare IS supplier applications by 1998 `[ps=-1]`
+- [OBS-021] ECF adopted by HL7 for Version 3.0 standard; published in IEEE Transactions on IT in Biomedicine (1998); used in PACS/RIS interoperability `[ps=-1]`
+- [OBS-022] HP Medical Products Group sold to Philips Electronics for ~$1.7B in 2001; ended HP's healthcare device leadership `[ps=-1]`
+- [OBS-023] Acquired by McKesson Corporation for $14B in 1999 (McKesson HBOC); subsequent accounting scandal `[ps=-1]`

@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Peregrine Systems (1999)"
 years_active: "1988-2004"
 occurrence_count: 4
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -26,6 +26,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Harbinger positioned as acquisitive EDI VAN transitioning to internet EC `[ps=4]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
+- Harbinger positioned as acquisitive EDI VAN transitioning to internet EC `[ps=5]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
 - Fewer than 1000 employees; baby among big three EDI/VAN integrators; lead in PC-based EDI `[ps=3]` — [[study-ecpspr~1-4968bf]]
 - $120M+ annualized `[ps=0]` — [[study-ecprac~1-a7d0e4]]

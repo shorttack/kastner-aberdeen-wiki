@@ -12,8 +12,8 @@ era: "1995-2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 5.0
-prescience_mean: 3.6
+prescience_max: 0.0
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -24,11 +24,11 @@ prescience_obs_count: 8
 
 ## Top observations
 
-- open APIs enabling wide range of applications and phone systems `[ps=5]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- application- and communication-device-independent `[ps=4]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- call routing, ANI/screen pop, click-to-dial, event history, call center statistics `[ps=3]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- video clips, images, customer records, mainframe 3270 screens simultaneously `[ps=3]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- facsimile, internet, dedicated kiosks `[ps=3]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - $300-$800 per user `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - can run standalone without ISV application `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - runs behind-the-scenes when ISV application present `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- call routing, ANI/screen pop, click-to-dial, event history, call center statistics `[ps=-1]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- video clips, images, customer records, mainframe 3270 screens simultaneously `[ps=-1]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- application- and communication-device-independent `[ps=-1]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- facsimile, internet, dedicated kiosks `[ps=-1]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- open APIs enabling wide range of applications and phone systems `[ps=-1]` — [[study-aberdeen-1995-hp-customer-interaction-software]]

@@ -16,11 +16,11 @@ source_file: "1996 Frame Relay Access Devices pr.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: 4.38
 prescience_obs_count: 18
 ---
 
@@ -53,21 +53,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Netlink acquired by Cabletron Systems for ~$158-160M in stock in September 1996 — same month as this profile; Cabletron subsequently dissolved into 4 entities by 2001; frame relay products eventually discontinued `[ps=5]`
-- [OBS-015] Frame relay evolved from X.25 digital packet switching; eliminated X.25 error correction/flow overhead in network layer; error correction delegated to end-user device (FRAD/router) `[ps=5]`
-- [OBS-003] Payback in 12-18 months; some customers in less than 12 months; driven by 20-25% reduction in leased-line costs plus MIS labor and network licensing savings `[ps=4]`
-- [OBS-008] Rapidly growing service since 1991 offerings; IXCs dominate segment; RBOCs gaining foothold; frame relay eroding portion of leased-lines market `[ps=4]`
-- [OBS-009] Aberdeen predicts ATM will appear first as backbone transmission fed by frame relay 'edge network'; frame relay will NOT be displaced by ATM `[ps=4]`
-- [OBS-010] ATM was deployed as backbone in telco networks while frame relay persisted as edge access through early 2000s; both eventually superseded by MPLS/IP, not one replacing the other as Aberdeen predicted `[ps=4]`
-- [OBS-011] Aberdeen believes Netlink FRADs represent a sound investment decision with robust data services market continuing into next century; Matrix VC provides smooth transition to future capabilities `[ps=3]`
-- [OBS-018] Cell-relay ATM for high-throughput T3+ real-time apps being developed to integrate with frame relay base; ATM targets integrated voice/video/data `[ps=3]`
-- [OBS-006] Standard 4 ports; max 64 ports; routes IP/IPX; RFC 1490; hard drive storage; 2 Ethernet or Token Ring LAN; hub for star network `[ps=2]`
-- [OBS-014] Enterprises with SNA traffic >40% or performance-sensitive SNA will benefit greatly from FRADs over routers; routers far less efficient at SNA traffic handling `[ps=2]`
+- [OBS-008] Rapidly growing service since 1991 offerings; IXCs dominate segment; RBOCs gaining foothold; frame relay eroding portion of leased-lines market `[ps=5]`
+- [OBS-009] Aberdeen predicts ATM will appear first as backbone transmission fed by frame relay 'edge network'; frame relay will NOT be displaced by ATM `[ps=5]`
+- [OBS-014] Enterprises with SNA traffic >40% or performance-sensitive SNA will benefit greatly from FRADs over routers; routers far less efficient at SNA traffic handling `[ps=4]`
+- [OBS-003] Payback in 12-18 months; some customers in less than 12 months; driven by 20-25% reduction in leased-line costs plus MIS labor and network licensing savings `[ps=3.5]`
 - [OBS-001] Single consistent FRAD product line for enterprise data interconnect; TurboFRAD (branch), OmniFRAD (hub), NetFRAD (carrier); Matrix VC switching architecture `[ps=0]`
 - [OBS-002] RFC 1490 FRAD: 9 bytes/frame; TCP/IP SDLC encapsulation (router): 70 bytes; DLS (router): 50 bytes. Routers consume 50%+ of SNA frame at peak loading. `[ps=0]`
 - [OBS-004] One customer moved from 'maybe 5 users' with prior FRAD to 10x increase using OmniFRAD RISC architecture `[ps=0]`
 - [OBS-005] Standard 4 ports; max 8 ports; routes IP/IPX; RFC 1490; flash storage; 1 Ethernet or Token Ring LAN `[ps=0]`
 - [OBS-007] Standard 2 T-1 or 4 serial; max 22 T-1 or 96 serial; carrier solution; 2 hard drives; 2 Ethernet and/or Token Ring `[ps=0]`
+- [OBS-011] Aberdeen believes Netlink FRADs represent a sound investment decision with robust data services market continuing into next century; Matrix VC provides smooth transition to future capabilities `[ps=0]`
 - [OBS-013] Only FRADs using all available bandwidth of frame relay line; local SNA acknowledgment reduces WAN load; transparent backup reroutes around network failures `[ps=0]`
 - [OBS-016] Private/hybrid frame relay edge switch with backbone switch capabilities plus multiprotocol FRAD and routing functions; SNMP-managed via OmniView on HP OpenView `[ps=0]`
 - [OBS-017] IBM and Netlink have nationwide service agreement enabling quick response for SNA network customers; Anixter as global SI partner `[ps=0]`
+- [OBS-006] Standard 4 ports; max 64 ports; routes IP/IPX; RFC 1490; hard drive storage; 2 Ethernet or Token Ring LAN; hub for star network `[ps=-1]`
+- [OBS-010] ATM was deployed as backbone in telco networks while frame relay persisted as edge access through early 2000s; both eventually superseded by MPLS/IP, not one replacing the other as Aberdeen predicted `[ps=-1]`
+- [OBS-012] Netlink acquired by Cabletron Systems for ~$158-160M in stock in September 1996 — same month as this profile; Cabletron subsequently dissolved into 4 entities by 2001; frame relay products eventually discontinued `[ps=-1]`
+- [OBS-015] Frame relay evolved from X.25 digital packet switching; eliminated X.25 error correction/flow overhead in network layer; error correction delegated to end-user device (FRAD/router) `[ps=-1]`
+- [OBS-018] Cell-relay ATM for high-throughput T3+ real-time apps being developed to integrate with frame relay base; ATM targets integrated voice/video/data `[ps=-1]`

@@ -26,7 +26,7 @@ prescience_obs_count: 10
 
 - Live object caching is critical breakthrough making object/relational applications viable for commercial systems; will be increasingly important factor in next-gen strategic business applications `[ps=4]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
 - Aberdeen expects additional partnerships for Persistence; Java support planned by end 1996 seen as important `[ps=4]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
-- Persistence is 'the preeminent provider of tools that enable live object caching'; has distinct advantages over alternatives `[ps=2]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
+- Persistence is 'the preeminent provider of tools that enable live object caching'; has distinct advantages over alternatives `[ps=3]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
 - Introduced 1991; reduces total build time for new C++ applications by average 30% `[ps=0]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
 - Informix, Oracle, Sybase, SQL Server, ODBC; C++ compilers: CenterLine ObjectCenter, HP SoftBench, IBM C++, Sun SparcWorks, Microsoft Visual C++ `[ps=0]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
 - AT&T ASOS initiative uses Persistence; resold by Sybase and SunSoft `[ps=0]` — [[study-aberdeen-1996-live-object-caching-high-performance]]

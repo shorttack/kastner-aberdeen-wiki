@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Aberdeen firmly believed distributed computing would become increasingly critical to daily business operations `[ps=5]` — [[study-aberdeen-1995-hp-softbench]]
-- Distributed computing became foundational: client-server, web services, SOA, cloud computing all represent successive waves validating this prediction. Ubiquitous by 2000. `[ps=4]` — [[study-aberdeen-1995-hp-softbench]]
+- Distributed computing became foundational: client-server, web services, SOA, cloud computing all represent successive waves validating this prediction. Ubiquitous by 2000. `[ps=-1]` — [[study-aberdeen-1995-hp-softbench]]

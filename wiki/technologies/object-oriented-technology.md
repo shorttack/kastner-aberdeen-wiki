@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Object technology becomes a requirement 3-5 years out `[ps=4]` — [[study-aberdeen-megatrends-mfa-cs-mis-1993-05-98fc87]]
 - Interoperability of heterogeneous applications / End-user ease & expertise / Multi-user LAN applications `[ps=4]` — [[study-aberdeen-trends-90s-logan-1991-648c68]]
+- Object technology becomes a requirement 3-5 years out `[ps=3]` — [[study-aberdeen-megatrends-mfa-cs-mis-1993-05-98fc87]]

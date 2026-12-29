@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.17
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 25
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] high availability is now affordable `[ps=4]`
-- [OBS-012] target Big Six and regional SIs `[ps=4]`
+- [OBS-004] weak / niche ('Stratus Radio') `[ps=5]`
+- [OBS-011] buy Microsofties a latte and demo `[ps=5]`
+- [OBS-013] engage OEM partners `[ps=5]`
+- [OBS-015] health care `[ps=5]`
+- [OBS-018] financial services `[ps=5]`
+- [OBS-024] emerging workload requiring HA `[ps=5]`
+- [OBS-002] gaining market share in mission-critical `[ps=4]`
+- [OBS-009] FUD — build availability paranoia `[ps=4]`
 - [OBS-023] ERP evolving into Supply Chain Management `[ps=4]`
-- [OBS-009] FUD — build availability paranoia `[ps=3]`
-- [OBS-022] local general-business speeches and country-club schmoozing `[ps=2]`
-- [OBS-025] time is right for Marathon Endurance `[ps=2]`
+- [OBS-003] high availability is now affordable `[ps=3]`
+- [OBS-006] weak relative to Endurance `[ps=3]`
+- [OBS-008] customer inertia / skepticism `[ps=3]`
+- [OBS-012] target Big Six and regional SIs `[ps=3]`
+- [OBS-014] retail in-store servers and logistics `[ps=3]`
+- [OBS-025] time is right for Marathon Endurance `[ps=3]`
 - [OBS-001] 25% `[ps=0]`
-- [OBS-002] gaining market share in mission-critical `[ps=0]`
-- [OBS-004] weak / niche ('Stratus Radio') `[ps=0]`
 - [OBS-005] weak / distracted post-acquisition `[ps=0]`
-- [OBS-006] weak relative to Endurance `[ps=0]`
 - [OBS-007] not known for high availability `[ps=0]`
-- [OBS-008] customer inertia / skepticism `[ps=0]`
 - [OBS-010] 99.9% availability arithmetic `[ps=0]`
-- [OBS-011] buy Microsofties a latte and demo `[ps=0]`
-- [OBS-013] engage OEM partners `[ps=0]`
-- [OBS-014] retail in-store servers and logistics `[ps=0]`
-- [OBS-015] health care `[ps=0]`
 - [OBS-016] public safety and command and control `[ps=0]`
 - [OBS-017] utilities deregulation `[ps=0]`
-- [OBS-018] financial services `[ps=0]`
 - [OBS-019] transportation `[ps=0]`
 - [OBS-020] local ISPs (example: Yahoo) `[ps=0]`
 - [OBS-021] Microsoft BackOffice VARs `[ps=0]`
-- [OBS-024] emerging workload requiring HA `[ps=0]`
+- [OBS-022] local general-business speeches and country-club schmoozing `[ps=0]`

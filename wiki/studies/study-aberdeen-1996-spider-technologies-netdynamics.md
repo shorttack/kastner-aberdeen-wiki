@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.79
+prescience_mean: 4.19
 prescience_obs_count: 22
 ---
 
@@ -53,25 +53,25 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Eliminates CGI process start/stop overhead; multithreaded; load balances across multiple DB servers; query optimization on SQL construction `[ps=5]`
-- [OBS-011] Acquired by Sun Microsystems July 1998 for approximately $160-170M in stock; NetDynamics became Sun Application Server `[ps=5]`
+- [OBS-010] Aberdeen: NetDynamics warrants thorough evaluation by any IS buyer deploying commercial-strength web-database applications `[ps=5]`
+- [OBS-016] Spider will need to be very agile to maintain leading edge as middleware, RDBMS, and C/S toolset providers converge on same space `[ps=5]`
 - [OBS-019] Aberdeen urges enterprises to simultaneously deploy transactive Internet apps while building long-term architectural foundation for Web OLTP `[ps=5]`
-- [OBS-021] CGI single-threaded model will become increasingly inadequate as web traffic grows; bypass architectures required `[ps=5]`
+- [OBS-012] Aberdeen urges: architecture must include TP-monitor-like middleware for scalable commercial web-database applications `[ps=4.5]`
 - [OBS-002] CGI's single-threaded limitations prevent session optimization; browser/server paradigm becomes bottleneck as traffic increases `[ps=4]`
-- [OBS-005] Cross-category positioning: more web-focused than C/S toolset providers; more toolset-complete than middleware providers; multi-RDBMS vs. RDBMS suppliers `[ps=4]`
-- [OBS-012] Aberdeen urges: architecture must include TP-monitor-like middleware for scalable commercial web-database applications `[ps=4]`
-- [OBS-013] TP-monitor-as-web-middleware became the dominant enterprise architecture; J2EE application servers (WebLogic, WebSphere) codified this pattern; all major early app server companies acquired by 1998 `[ps=4]`
-- [OBS-015] Java became the dominant enterprise server-side platform; J2EE (1999) standardized servlet/EJB architecture; prediction fully confirmed `[ps=4]`
-- [OBS-016] Spider will need to be very agile to maintain leading edge as middleware, RDBMS, and C/S toolset providers converge on same space `[ps=4]`
-- [OBS-022] CGI rendered obsolete for high-traffic applications by 2000; FastCGI, mod_perl, servlet containers all bypassed CGI model `[ps=4]`
+- [OBS-014] As Java increasingly becomes the focus of Web development, NetDynamics Java integration represents significant opportunity `[ps=4]`
 - [OBS-001] Reinvented TP monitor as RAD-toolset-plus-monitor designed specifically for web; earlier and more elegantly than most competitors `[ps=3]`
-- [OBS-003] Automatically creates server-side Java code for application runtime; vendor-independent; leverages Java's multithreaded execution `[ps=3]`
-- [OBS-006] Integrates via CGI and Netscape NSAPI; SQL-based native RDBMS interfaces; application-level security bridge `[ps=3]`
-- [OBS-008] Visual drag-and-drop Windows 95 environment; code generation from templates; Java class library integration; write-once multi-platform `[ps=3]`
-- [OBS-009] Committing a sizable portion of next-generation client/server applications to NetDynamics and Java `[ps=3]`
-- [OBS-010] Aberdeen: NetDynamics warrants thorough evaluation by any IS buyer deploying commercial-strength web-database applications `[ps=3]`
-- [OBS-014] As Java increasingly becomes the focus of Web development, NetDynamics Java integration represents significant opportunity `[ps=3]`
-- [OBS-020] Load balancing across multiple database servers from multiple vendors; SQL-based native interfaces to all major RDBMSs `[ps=3]`
+- [OBS-005] Cross-category positioning: more web-focused than C/S toolset providers; more toolset-complete than middleware providers; multi-RDBMS vs. RDBMS suppliers `[ps=3]`
 - [OBS-004] 45 employees; $10.9 million first-round funding from Hummer Winblad Venture Partners `[ps=0]`
 - [OBS-017] Large corporate customers include Merrill Lynch, ABB, and Harvard Medical School `[ps=0]`
 - [OBS-018] Alliances with Informix, Sybase, Oracle, Silicon Graphics, Sun, and Hewlett-Packard `[ps=0]`
+- [OBS-003] Automatically creates server-side Java code for application runtime; vendor-independent; leverages Java's multithreaded execution `[ps=-1]`
+- [OBS-006] Integrates via CGI and Netscape NSAPI; SQL-based native RDBMS interfaces; application-level security bridge `[ps=-1]`
+- [OBS-007] Eliminates CGI process start/stop overhead; multithreaded; load balances across multiple DB servers; query optimization on SQL construction `[ps=-1]`
+- [OBS-008] Visual drag-and-drop Windows 95 environment; code generation from templates; Java class library integration; write-once multi-platform `[ps=-1]`
+- [OBS-009] Committing a sizable portion of next-generation client/server applications to NetDynamics and Java `[ps=-1]`
+- [OBS-011] Acquired by Sun Microsystems July 1998 for approximately $160-170M in stock; NetDynamics became Sun Application Server `[ps=-1]`
+- [OBS-013] TP-monitor-as-web-middleware became the dominant enterprise architecture; J2EE application servers (WebLogic, WebSphere) codified this pattern; all major early app server companies acquired by 1998 `[ps=-1]`
+- [OBS-015] Java became the dominant enterprise server-side platform; J2EE (1999) standardized servlet/EJB architecture; prediction fully confirmed `[ps=-1]`
+- [OBS-020] Load balancing across multiple database servers from multiple vendors; SQL-based native interfaces to all major RDBMSs `[ps=-1]`
+- [OBS-021] CGI single-threaded model will become increasingly inadequate as web traffic grows; bypass architectures required `[ps=-1]`
+- [OBS-022] CGI rendered obsolete for high-traffic applications by 2000; FastCGI, mod_perl, servlet containers all bypassed CGI model `[ps=-1]`

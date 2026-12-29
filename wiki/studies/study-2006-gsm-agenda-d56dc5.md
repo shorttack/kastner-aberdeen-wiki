@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 3.83
+prescience_mean: 3.33
 prescience_obs_count: 17
 ---
 
@@ -47,12 +47,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] This study will also identify emerging best practices for<br>direct materials sourcing.|| |Spending Analysis Benchmark<br>Report<br>_Q2 2006_<br>In 2003, Aberdeen’s inaugural benchmark into spend data classification<br>and analysis procedures uncovered a dirty secret:_inadequate spending_<br>_analysis capabilities are costing businesses $260 billion in missed_<br>_savings opportunities annually_. `[ps=4]`
-- [OBS-003] In fact, the<br>typical e-procurement deployment currently has only 17% of its total<br>planned suppliers enabled and manages less than 40% of indirect<br>purchases online.<br>To overcome these challenges, leading enterprises are adopting new<br>supplier enablement solutions, catalog hubs, and supplier networks or<br>catalog hubs. `[ps=4]`
-- [OBS-005] Departmental initiatives and point solutions no longer provide| ||the support that best-in-class enterprises need to deliver high-quality products| ||and services. `[ps=4]`
 - [OBS-010] Best-in-class companies envision| ||converting this customer intelligence into higher levels of profitability.| ||This report will benchmark the processes, competencies, and enabling| ||technologies companies have or plan to develop in order to fully| ||leverage customer data by turning it into actionable intelligence.| `[ps=4]`
-- [OBS-016] ||logistics companies, and international logistics consultants for<br>assistance in creating winning strategies.<br>Aberdeen’s_Best Practices in International Logistics Report_will look<br>in depth at the success strategies, technologies, and partner strategies of<br>best-in-class companies, using a case study format.| |---|---| |Mobile Technology in|Customer expectations for the transportation an `[ps=4]`
 - [OBS-002] Store and home-office managers can spend<br>more time focusing on revenue-enhancing opportunities while finance<br>executives are assured that policies, procedures, and contracts are<br>followed.<br>This study quantifies how best-in-class retailers drive improved bottom-<br>line results through practical sourcing and cost-containment approaches.|| `[ps=3]`
+- [OBS-005] Departmental initiatives and point solutions no longer provide| ||the support that best-in-class enterprises need to deliver high-quality products| ||and services. `[ps=3]`
 - [OBS-004] And, in most cases, large corporations have<br>invested an enormous amount of time and energies in their current<br>travel & expense, category-specific, and purchasing card solutions.<br>This Solution Selection guide will help buying companies across<br>industries effectively prioritize requirements, benchmark selection<br>criteria against best-in-class and business case goals, and plan for<br>dep `[ps=0]`
 - [OBS-006] This report will explore the strategies, business| ||enablers, and technology solutions that best-in-class manufacturers are using| ||to quickly ramp up a new facility. `[ps=0]`
 - [OBS-007] |**2Q06**|| |---|---| |Best Practices in Outsourced|This study will build upon previous Aberdeen research that benchmarked the| |Manufacturing Strategies|strategies and processes being deployed by best-in-class manufacturers to| ||manage relationships with suppliers, contractors, and service providers. `[ps=0]`
@@ -64,3 +61,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-014] Using a case study format, this report will take an in-depth look at the proven success strategies of best-in-class companies as well as the adoption of technology to support high-value, high-return processes and strategies for managing customer relationships. `[ps=0]`
 - [OBS-015] Many firms are looking to global logistics| ||technology vendors, ERP vendors, freight forwarders, third-party| ||logistics companies, and international logistics consultants for| ||assistance in creating winning strategies.| ||Aberdeen’s_Best Practices in International Logistics Report_will look| ||in depth at the success strategies, technologies, and partner strategies of| ||best-in-class compan `[ps=0]`
 - [OBS-017] This Best Practices report will look in depth at the success strategies and supporting technologies of best-in-class retailers, using a case study format. `[ps=0]`
+- [OBS-001] This study will also identify emerging best practices for<br>direct materials sourcing.|| |Spending Analysis Benchmark<br>Report<br>_Q2 2006_<br>In 2003, Aberdeen’s inaugural benchmark into spend data classification<br>and analysis procedures uncovered a dirty secret:_inadequate spending_<br>_analysis capabilities are costing businesses $260 billion in missed_<br>_savings opportunities annually_. `[ps=-1]`
+- [OBS-003] In fact, the<br>typical e-procurement deployment currently has only 17% of its total<br>planned suppliers enabled and manages less than 40% of indirect<br>purchases online.<br>To overcome these challenges, leading enterprises are adopting new<br>supplier enablement solutions, catalog hubs, and supplier networks or<br>catalog hubs. `[ps=-1]`
+- [OBS-016] ||logistics companies, and international logistics consultants for<br>assistance in creating winning strategies.<br>Aberdeen’s_Best Practices in International Logistics Report_will look<br>in depth at the success strategies, technologies, and partner strategies of<br>best-in-class companies, using a case study format.| |---|---| |Mobile Technology in|Customer expectations for the transportation an `[ps=-1]`

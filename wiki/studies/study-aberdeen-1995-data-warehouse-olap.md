@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.87
+prescience_mean: 4.0
 prescience_obs_count: 54
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-030] fact tables + dimension (satellite) tables `[ps=5]`
-- [OBS-044] IS-driven to knowledge-worker-driven shift `[ps=5]`
-- [OBS-052] Confirmed: Arbor Software (Essbase MDB) merged with Hyperion 1998; MOLAP persisted but ROLAP/hybrid models dominated enterprise DW. Oracle acquired Hyperion 2007. `[ps=5]`
-- [OBS-054] Confirmed: All major RDBMS vendors (Oracle, SQL Server, DB2) added OLAP/CUBE extensions by 2000; Microsoft SQL Server Analysis Services (1998); Oracle OLAP option; SAP BW (1997) `[ps=5]`
-- [OBS-001] 3 categories: report writer/predefined; multidimensional OLAP; Relational OLAP `[ps=4]`
-- [OBS-002] terabyte-size warehouses emerging `[ps=4]`
-- [OBS-025] ROLAP partnership with MicroStrategy `[ps=4]`
-- [OBS-026] multi-pass SQL generation `[ps=4]`
-- [OBS-028] VLDB support and parallel loading/indexing `[ps=4]`
-- [OBS-035] usage-based privileges and security missing `[ps=4]`
-- [OBS-037] cannot drill to detailed data without RDBMS adjunct `[ps=4]`
+- [OBS-022] leading ROLAP pioneer `[ps=5]`
+- [OBS-041] metadata dictionaries translate SQL to business terms `[ps=5]`
+- [OBS-043] forecasting and what-if analysis strength `[ps=5]`
+- [OBS-048] maintains IS mandate for open-systems computing `[ps=5]`
+- [OBS-053] Aberdeen predicts RDBMS vendors will incorporate OLAP capabilities, leading to convergence of relational and multidimensional analysis `[ps=5]`
+- [OBS-003] 20-50 GB `[ps=4]`
+- [OBS-020] major but non-mainstream path for 3-year horizon `[ps=4]`
+- [OBS-021] datamarts in 3 years `[ps=4]`
 - [OBS-038] new breed of data-mining applications within 2 years `[ps=4]`
-- [OBS-041] metadata dictionaries translate SQL to business terms `[ps=4]`
+- [OBS-044] IS-driven to knowledge-worker-driven shift `[ps=4]`
 - [OBS-045] adopt ROLAP as next logical step `[ps=4]`
-- [OBS-046] multi-tier scalable architecture `[ps=4]`
-- [OBS-050] Confirmed: ROLAP-enabled data mining wave materialized; MicroStrategy went public 1998 at multi-billion valuation; data warehouse market grew dramatically 1996-2000 `[ps=4]`
-- [OBS-051] Aberdeen predicts multidimensional databases (MDBs) will face stiffening ROLAP competition after ~3 years and be limited to datamart role `[ps=4]`
-- [OBS-053] Aberdeen predicts RDBMS vendors will incorporate OLAP capabilities, leading to convergence of relational and multidimensional analysis `[ps=4]`
-- [OBS-005] ~50 GB ceiling for MDB technology `[ps=3]`
-- [OBS-029] 7 layers in ROLAP architecture `[ps=3]`
+- [OBS-011] relegated to light-query status `[ps=3]`
+- [OBS-035] usage-based privileges and security missing `[ps=3]`
 - [OBS-049] Aberdeen predicts ROLAP will generate a new wave of data-mining applications within 2 years (by 1997) `[ps=3]`
 - [OBS-039] rapid expansion as ROLAP absorbed by data-mining enterprises `[ps=2]`
-- [OBS-042] MicroStrategy+Informix cited as model partnership `[ps=2]`
-- [OBS-003] 20-50 GB `[ps=0]`
 - [OBS-004] hundreds of sites exceeding 100GB `[ps=0]`
+- [OBS-006] 1000+ customer sites with VLDBs `[ps=0]`
+- [OBS-007] high-end report writer `[ps=0]`
+- [OBS-008] high-end report writer `[ps=0]`
+- [OBS-009] fails on thousands-of-rows margin analysis `[ps=0]`
+- [OBS-010] 7 identified weaknesses `[ps=0]`
+- [OBS-012] consumer packaged goods market `[ps=0]`
+- [OBS-013] client-side MDB handling few megabytes `[ps=0]`
+- [OBS-014] server-based MDB `[ps=0]`
+- [OBS-015] server-based MDB `[ps=0]`

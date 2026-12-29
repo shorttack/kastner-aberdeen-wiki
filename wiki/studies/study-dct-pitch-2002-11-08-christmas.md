@@ -16,12 +16,12 @@ source_file: "DCT Christmas Pitch.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 4.0
+prescience_mean: 3.33
+prescience_obs_count: 3
 ---
 
 # DCT Christmas Pitch: Digital Holiday Consumer Tech
@@ -34,7 +34,9 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- [OBS-001] Dreaming of a Digital Christmas? If so, great deals abound.
+- [OBS-010] will be one of the hottest-selling items this year, thanks largely to falling prices for small cameras and the availability of high-quality, low-cost color digital printers. `[ps=4]`
+- [OBS-001] Dreaming of a Digital Christmas? If so, great deals abound. `[ps=3]`
+- [OBS-012] will be flat-panel PC monitors, which are also falling drastically in price. `[ps=3]`
 - [OBS-002] r technology. Here's what's in store: DVD: Four years ago, DVD players cost $500, $600, even $700 - well above the mainstream price point of about $300. Now DVD
 - [OBS-003] nology. Here's what's in store: DVD: Four years ago, DVD players cost $500, $600, even $700 - well above the mainstream price point of about $300. Now DVD playe
 - [OBS-004] re's what's in store: DVD: Four years ago, DVD players cost $500, $600, even $700 - well above the mainstream price point of about $300. Now DVD players sell fo
@@ -43,9 +45,7 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 - [OBS-007] ility of high-quality, low-cost color digital printers. Prices range from $99; $300 buys a 2 MB or 3 MB model with a 2x or 3x optical zoom. Personal Digital Ass
 - [OBS-008] MB of program space. The last generation of high-performance PDA priced in the $500-$550 range. Today, economies of scale and competitive pressures have reduced p
 - [OBS-009] program space. The last generation of high-performance PDA priced in the $500-$550 range. Today, economies of scale and competitive pressures have reduced prices
-- [OBS-010] will be one of the hottest-selling items this year, thanks largely to falling prices for small cameras and the availability of high-quality, low-cost color digital printers.
 - [OBS-011] Digital cameras and color printers were among the top-selling consumer tech categories holiday 2002; CEA and NPD reports confirm strong Q4 2002 camera + printer unit growth consistent with the prediction.
-- [OBS-012] will be flat-panel PC monitors, which are also falling drastically in price.
 - [OBS-013] Flat-panel PC monitor prices declined ~30-40% through 2003 from Nov 2002 baselines; 17-inch LCDs dropped from ~$500 to ~$300 by end of 2003 per DisplaySearch and PC Deals corpus tracking.
 - [OBS-014] will be fresh, and far-away friends can see much more of the family than writing can convey.
 - [OBS-015] Sentimental framing of digital-photo use case, not a testable market prediction.

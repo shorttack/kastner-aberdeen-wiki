@@ -16,11 +16,11 @@ source_file: "1997 Soft Mountain -- Event Driven Java_ The Super-Glue Telecoms R
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.62
+prescience_mean: 4.38
 prescience_obs_count: 9
 ---
 
@@ -51,12 +51,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Networks increasingly decentralized and non-homogeneous; provisioning and delivering new services is challenged `[ps=5]`
-- [OBS-003] Java provides flexibility to combine legacy infrastructure with new application deployment; suitable for telecom integration `[ps=4]`
-- [OBS-004] Real-time event-driven software empowering network managers to incorporate variety of network elements and switching platforms `[ps=4]`
-- [OBS-007] Java became dominant enterprise middleware platform; used widely in telecom OSS/BSS systems `[ps=4]`
-- [OBS-008] New services must integrate with existing billing and management infrastructure `[ps=4]`
+- [OBS-003] Java provides flexibility to combine legacy infrastructure with new application deployment; suitable for telecom integration `[ps=5]`
+- [OBS-008] New services must integrate with existing billing and management infrastructure `[ps=5]`
 - [OBS-009] Electronic commerce and intranet services hinge on sophisticated transaction processing and fool-proof security and reliability `[ps=4]`
-- [OBS-001] New groupware/hosting/intelligent network applications are primary revenue opportunity for carriers and ISPs `[ps=2]`
-- [OBS-005] Implied viable vendor for telecom integration use case; Aberdeen publication implies endorsement `[ps=2]`
+- [OBS-001] New groupware/hosting/intelligent network applications are primary revenue opportunity for carriers and ISPs `[ps=3.5]`
 - [OBS-006] No evidence of successful company growth or acquisition; likely dissolved during dot-com era without major footprint `[ps=0]`
+- [OBS-002] Networks increasingly decentralized and non-homogeneous; provisioning and delivering new services is challenged `[ps=-1]`
+- [OBS-004] Real-time event-driven software empowering network managers to incorporate variety of network elements and switching platforms `[ps=-1]`
+- [OBS-005] Implied viable vendor for telecom integration use case; Aberdeen publication implies endorsement `[ps=-1]`
+- [OBS-007] Java became dominant enterprise middleware platform; used widely in telecom OSS/BSS systems `[ps=-1]`

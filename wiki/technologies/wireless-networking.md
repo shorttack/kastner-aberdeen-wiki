@@ -12,7 +12,7 @@ era: "2000-present"
 lifecycle_at_study: "growth"
 lifecycle_current: "mature"
 occurrence_count: 10
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 10
 ---
@@ -35,7 +35,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Wireless networking among IDC top 10 enterprise tech trends `[ps=5]` — [[study-wired-idc-tech-bucks-hack-threats-2002-e6375d]]
 - This study analyzes Total Telecom Cost Management: Optimizing Wireless Costs and Performance using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-1q06-gsm-ttcmwireless1q06-collateral-beabeb]]
 - This study analyzes edocs, Inc. using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-edocssnapshot-8a34df]]
 - This study analyzes Latis Networks — Company Snapshot using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-latisnetworkssnapshot-90caa6]]
@@ -44,4 +43,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - This study analyzes Digital Reliance, Inc. using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-spotlightdigitalreliance-8246bd]]
 - This study analyzes traq-wireless using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-spotlighttraq-99dc04]]
 - This study analyzes Sygate Technologies, Inc. using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-sygatesnapshot-cdaab7]]
+- Wireless networking among IDC top 10 enterprise tech trends `[ps=-1]` — [[study-wired-idc-tech-bucks-hack-threats-2002-e6375d]]
 - This study analyzes Zone Labs Incorporated using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-zonelabssnapshot-111c0a]]

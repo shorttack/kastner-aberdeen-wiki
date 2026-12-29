@@ -16,11 +16,11 @@ source_file: "1997 Sun Workgroup Servers_ Balancing Competition and Coexistence 
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.4
+prescience_mean: 4.2
 prescience_obs_count: 11
 ---
 
@@ -51,14 +51,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Linux (not Solaris) became dominant Unix-based 64-bit platform; Solaris market share declined steadily after 2000 `[ps=5]`
-- [OBS-008] Oracle discontinued Solaris x86 development around 2017; strategy ultimately failed to gain meaningful market share vs Linux `[ps=5]`
-- [OBS-011] Sun Microsystems acquired by Oracle Corporation for $7.4B in January 2010; Solaris continues as Oracle Solaris `[ps=5]`
-- [OBS-002] Sun fighting Microsoft on Windows NT in workgroup market while pursuing coexistence with Intel/Windows clients `[ps=4]`
-- [OBS-001] Sun entering commercial workgroup server market with Enterprise 450 in direct competition with Compaq/Dell/HP/IBM Intel servers `[ps=3]`
-- [OBS-004] Sun Enterprise 450 includes necessary features to compete effectively against Wintel servers `[ps=3]`
-- [OBS-010] Aberdeen encouraged by Sun marketing messages and Sun's understanding it must coexist with rivals to play in enterprise market `[ps=3]`
-- [OBS-005] Sun can take inside track as Unix standard for 64-bit computing if it coexists with Windows clients/servers `[ps=2]`
-- [OBS-007] NCR partnership strengthens Solaris-on-Intel story; coexistence with Wintel will enhance Sun's competitive position `[ps=2]`
-- [OBS-009] NCR adopted Solaris on Intel as reference platform for 64-bit Unix per 1997 partnership announcement `[ps=2]`
+- [OBS-002] Sun fighting Microsoft on Windows NT in workgroup market while pursuing coexistence with Intel/Windows clients `[ps=5]`
+- [OBS-004] Sun Enterprise 450 includes necessary features to compete effectively against Wintel servers `[ps=5]`
+- [OBS-010] Aberdeen encouraged by Sun marketing messages and Sun's understanding it must coexist with rivals to play in enterprise market `[ps=5]`
+- [OBS-005] Sun can take inside track as Unix standard for 64-bit computing if it coexists with Windows clients/servers `[ps=3]`
+- [OBS-007] NCR partnership strengthens Solaris-on-Intel story; coexistence with Wintel will enhance Sun's competitive position `[ps=3]`
 - [OBS-003] Performance/scalability; reliability; ease-of-use; PC interoperability; applications availability; service/support; price — seven factors assessed `[ps=0]`
+- [OBS-001] Sun entering commercial workgroup server market with Enterprise 450 in direct competition with Compaq/Dell/HP/IBM Intel servers `[ps=-1]`
+- [OBS-006] Linux (not Solaris) became dominant Unix-based 64-bit platform; Solaris market share declined steadily after 2000 `[ps=-1]`
+- [OBS-008] Oracle discontinued Solaris x86 development around 2017; strategy ultimately failed to gain meaningful market share vs Linux `[ps=-1]`
+- [OBS-009] NCR adopted Solaris on Intel as reference platform for 64-bit Unix per 1997 partnership announcement `[ps=-1]`
+- [OBS-011] Sun Microsystems acquired by Oracle Corporation for $7.4B in January 2010; Solaris continues as Oracle Solaris `[ps=-1]`

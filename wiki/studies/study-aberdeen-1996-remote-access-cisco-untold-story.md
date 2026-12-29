@@ -16,11 +16,11 @@ source_file: "1996 Remote Access_ Cisco's Untold Story apr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.95
+prescience_mean: 4.4
 prescience_obs_count: 30
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Four weapons: IOS software, acquisition capability, large loyal customer base, excellent support `[ps=5]`
-- [OBS-020] Cisco became dominant ISP/carrier infrastructure vendor by 1999-2000; backbone routers and access servers `[ps=5]`
-- [OBS-021] Internet access did commoditize rapidly 1997-2000; ISP consolidation followed (AOL, MindSpring mergers) `[ps=5]`
+- [OBS-014] Security, availability, reliability, QoS, and management cited as five ISP differentiation factors `[ps=5]`
+- [OBS-017] IOS software will prove attractive to ISPs differentiating services with value-added capabilities `[ps=5]`
+- [OBS-027] Enables construction of single integrated information systems infrastructure; MPPP, VPDN, adaptive routing, security `[ps=5]`
+- [OBS-028] Flexible platforms needed for both digital (ISDN) and analog dial-in access; both segments growing `[ps=5]`
+- [OBS-029] Cisco's depth and diversity in remote access makes company force to be reckoned with at all market levels `[ps=5]`
 - [OBS-007] Robustness and depth of IOS software is Cisco's primary value-add; cross-platform consistency `[ps=4]`
-- [OBS-009] Timely acquisition of technologies for rapidly changing market; Combinet, Newport, Telebit MICA `[ps=4]`
-- [OBS-013] Web browser-based configuration and monitoring; installs in minutes with any browser `[ps=4]`
-- [OBS-014] Security, availability, reliability, QoS, and management cited as five ISP differentiation factors `[ps=4]`
-- [OBS-016] Aberdeen believes Cisco better positioned long-term than major competitors for ISP/carrier market `[ps=4]`
-- [OBS-017] IOS software will prove attractive to ISPs differentiating services with value-added capabilities `[ps=4]`
+- [OBS-010] High-density digital modem concentration for next-gen ISP access servers; enables sub-T3 installations `[ps=4]`
 - [OBS-018] 1997 will be year of consolidation at upper levels; internet access becomes commodity `[ps=4]`
 - [OBS-019] 1997 will be year of 'price per port' as Service Providers drive infrastructure expansion `[ps=4]`
-- [OBS-022] Ascend acquired by Lucent Technologies in 1999 for $24B; validated Aberdeen's consolidation prediction `[ps=4]`
-- [OBS-023] US Robotics acquired by 3Com in 1997 for $7.3B; removed from independent competition `[ps=4]`
-- [OBS-025] Majority of ISP connectivity upgrades will be sub-T3 installations over next 12 months `[ps=4]`
-- [OBS-027] Enables construction of single integrated information systems infrastructure; MPPP, VPDN, adaptive routing, security `[ps=4]`
-- [OBS-029] Cisco's depth and diversity in remote access makes company force to be reckoned with at all market levels `[ps=4]`
-- [OBS-010] High-density digital modem concentration for next-gen ISP access servers; enables sub-T3 installations `[ps=3]`
-- [OBS-015] Virtual Private Dial-up network capabilities cited as key IOS feature for service differentiation `[ps=3]`
-- [OBS-028] Flexible platforms needed for both digital (ISDN) and analog dial-in access; both segments growing `[ps=3]`
-- [OBS-030] Support for TACACS, TACACS+, RADIUS, token cards, certificate authentication `[ps=3]`
+- [OBS-016] Aberdeen believes Cisco better positioned long-term than major competitors for ISP/carrier market `[ps=3]`
 - [OBS-001] $4 billion `[ps=0]`
 - [OBS-002] $20 billion `[ps=0]`
 - [OBS-003] Over $5.5 billion `[ps=0]`
 - [OBS-004] More than 60%; over 1 million installed units `[ps=0]`
 - [OBS-005] Over 700 customers including 10 major telcos, 5 ISPs, several IXC services `[ps=0]`
+- [OBS-006] Units per customer on new orders tripled since August 1996 `[ps=0]`
+- [OBS-011] Integrates CSU, communications server, channel bank, modems, switch, router in single chassis; fully digital `[ps=0]`
+- [OBS-012] 15,000 to 40,000 packets per second; supports ISDN BRI, T1/PRI, async/sync serial in one chassis `[ps=0]`
+- [OBS-024] 70% of SNA traffic over wide-area claimed by Cisco `[ps=0]`
+- [OBS-025] Majority of ISP connectivity upgrades will be sub-T3 installations over next 12 months `[ps=0]`
+- [OBS-026] 48 integrated modems (PRI/T1) or 60 modems (PRI/E1) per chassis `[ps=0]`
+- [OBS-008] Four weapons: IOS software, acquisition capability, large loyal customer base, excellent support `[ps=-1]`
+- [OBS-009] Timely acquisition of technologies for rapidly changing market; Combinet, Newport, Telebit MICA `[ps=-1]`
+- [OBS-013] Web browser-based configuration and monitoring; installs in minutes with any browser `[ps=-1]`
+- [OBS-015] Virtual Private Dial-up network capabilities cited as key IOS feature for service differentiation `[ps=-1]`

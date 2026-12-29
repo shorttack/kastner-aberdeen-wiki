@@ -16,11 +16,11 @@ source_file: "Microsoft-consulting-quote-2002-5-7.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 3.0
 prescience_obs_count: 11
 ---
 
@@ -51,14 +51,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] want a throat to choke if something goes wrong `[ps=4]`
-- [OBS-011] Accenture 70%, Microsoft <20% `[ps=3]`
-- [OBS-001] investors would run for the exits `[ps=1]`
+- [OBS-010] want a throat to choke if something goes wrong `[ps=5]`
+- [OBS-009] current partners would feel very threatened `[ps=4]`
+- [OBS-005] up to $15 billion over 3 years `[ps=2]`
 - [OBS-003] Microsoft acquires major firm by end-2005 `[ps=1]`
+- [OBS-001] investors would run for the exits `[ps=0]`
 - [OBS-002] huge change in direction `[ps=0]`
 - [OBS-004] $38 billion in the bank `[ps=0]`
-- [OBS-005] up to $15 billion over 3 years `[ps=0]`
 - [OBS-006] $1.3B cash and stock `[ps=0]`
 - [OBS-007] $1.1B Dec 2000 `[ps=0]`
 - [OBS-008] $1.3B Sept 1999 `[ps=0]`
-- [OBS-009] current partners would feel very threatened `[ps=0]`
+- [OBS-011] Accenture 70%, Microsoft <20% `[ps=-1]`

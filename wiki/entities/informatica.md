@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1993-present"
 occurrence_count: 3
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Informatica's analytical applications help enterprises understand cross-enterprise implications of departmental strategy shifts `[ps=3]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
+- Informatica's analytical applications help enterprises understand cross-enterprise implications of departmental strategy shifts `[ps=-1]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]

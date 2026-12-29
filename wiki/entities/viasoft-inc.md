@@ -13,7 +13,7 @@ successor: "acquired"
 years_active: "Allen Systems Group (2000)"
 occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 11
 ---
 
@@ -26,14 +26,14 @@ prescience_obs_count: 11
 
 ## Top observations
 
-- After Y2K deadline passed revenues collapsed; Viasoft acquired by Allen Systems Group for $152M in April 2000 ($8.40/share) — stock had traded at much higher levels in 1997-1998 `[ps=5]` — [[study-1997-viasoft-y2k-c2e540]]
-- Core technology tying process steps and technologies together; IT asset warehouse for programs/applications/enterprise information `[ps=4]` — [[study-1997-viasoft-y2k-c2e540]]
-- Raises Y2K awareness and improves risk management for enterprise `[ps=4]` — [[study-1997-viasoft-y2k-c2e540]]
+- Raises Y2K awareness and improves risk management for enterprise `[ps=5]` — [[study-1997-viasoft-y2k-c2e540]]
+- Captures valuable information assets from existing systems; by-product creates reusable components for post-Y2K use `[ps=5]` — [[study-1997-viasoft-y2k-c2e540]]
+- Organizations use c.era as single point of contact for all Y2K vendor selection and management `[ps=3.5]` — [[study-1997-viasoft-y2k-c2e540]]
 - Organizations that leverage Y2K efforts for future strategic initiatives will gain competitive advantage; Viasoft positioned to deliver this `[ps=3]` — [[study-1997-viasoft-y2k-c2e540]]
-- Designed for large-scale complex Y2K efforts; particularly for unique or industry-specific problems; banking/finance/securities/telecom/aerospace/government/insurance named `[ps=3]` — [[study-1997-viasoft-y2k-c2e540]]
-- Gathers best tools and practices through pre-qualification; fosters cooperation among multiple vendor projects `[ps=2]` — [[study-1997-viasoft-y2k-c2e540]]
-- Captures valuable information assets from existing systems; by-product creates reusable components for post-Y2K use `[ps=2]` — [[study-1997-viasoft-y2k-c2e540]]
-- Organizations use c.era as single point of contact for all Y2K vendor selection and management `[ps=1]` — [[study-1997-viasoft-y2k-c2e540]]
 - Includes process model plus Rochade repository plus enabling technology infrastructure across all major platforms `[ps=0]` — [[study-1997-viasoft-y2k-c2e540]]
+- Gathers best tools and practices through pre-qualification; fosters cooperation among multiple vendor projects `[ps=0]` — [[study-1997-viasoft-y2k-c2e540]]
 - Founded 1983 as Software Renovation Technology; 14 years helping Global 5000 organizations manage software assets before Y2K `[ps=0]` — [[study-1997-viasoft-y2k-c2e540]]
 - Profiled as strong Y2K tools provider `[ps=0]` — [[study-1998-y2k-report-f512fb]]
+- Core technology tying process steps and technologies together; IT asset warehouse for programs/applications/enterprise information `[ps=-1]` — [[study-1997-viasoft-y2k-c2e540]]
+- After Y2K deadline passed revenues collapsed; Viasoft acquired by Allen Systems Group for $152M in April 2000 ($8.40/share) — stock had traded at much higher levels in 1997-1998 `[ps=-1]` — [[study-1997-viasoft-y2k-c2e540]]
+- Designed for large-scale complex Y2K efforts; particularly for unique or industry-specific problems; banking/finance/securities/telecom/aerospace/government/insurance named `[ps=-1]` — [[study-1997-viasoft-y2k-c2e540]]

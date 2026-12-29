@@ -12,7 +12,7 @@ era: "1998-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Must provide an open platform for communication, transactions, and collaboration across the entire supply chain `[ps=4]` — [[study-2000-oracle-the-e-business-supply-chain-meeting-cu-r-re-1a72ef]]
+- Must provide an open platform for communication, transactions, and collaboration across the entire supply chain `[ps=-1]` — [[study-2000-oracle-the-e-business-supply-chain-meeting-cu-r-re-1a72ef]]

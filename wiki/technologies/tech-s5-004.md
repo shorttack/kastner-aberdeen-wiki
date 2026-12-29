@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "Mature"
 lifecycle_current: "Succeeded"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Parallelized online backup reduced but did not eliminate bottleneck `[ps=4]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
+- Parallelized online backup reduced but did not eliminate bottleneck `[ps=5]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]

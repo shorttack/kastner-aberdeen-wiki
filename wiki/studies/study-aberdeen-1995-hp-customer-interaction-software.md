@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: 4.14
 prescience_obs_count: 58
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-017] increasing customer expectation for service and support `[ps=5]`
-- [OBS-034] open APIs enabling wide range of applications and phone systems `[ps=5]`
-- [OBS-1997] Partially correct near-term; HP did execute Smart ContAct partnerships but CRM market consolidated around Siebel Systems (dominant 1997-2004) and Salesforce.com (founded 1999). HP exited CIS as distinct business. `[ps=5]`
-- [OBS-021] application- and communication-device-independent `[ps=4]`
-- [OBS-030] partnership-based not monolithic `[ps=4]`
-- [OBS-033] packaged middleware reduces implementation time and costs `[ps=4]`
-- [OBS-037] surround existing systems with new technology `[ps=4]`
-- [OBS-1998] Aberdeen predicts CIS market will sustain 40%+ annual growth through mid-to-late 1990s, reaching multi-billion dollar scale `[ps=4]`
-- [OBS-2003] Mixed: ISV ecosystem prediction correct as concept but wrong winner. Siebel dominated CRM (acquired by Oracle 2006 for $5.85B); Clarify acquired by Nortel 1998; Remedy acquired by BMC 2002; Vantive acquired by PeopleSoft 1999. HP not ecosystem winner. `[ps=4]`
-- [OBS-011] too complex for most user organizations to implement alone `[ps=3]`
-- [OBS-019] call routing, ANI/screen pop, click-to-dial, event history, call center statistics `[ps=3]`
-- [OBS-020] video clips, images, customer records, mainframe 3270 screens simultaneously `[ps=3]`
-- [OBS-022] facsimile, internet, dedicated kiosks `[ps=3]`
-- [OBS-029] ISCs forming for telecom and financial services in Europe `[ps=3]`
+- [OBS-010] leading supplier `[ps=5]`
+- [OBS-011] too complex for most user organizations to implement alone `[ps=5]`
+- [OBS-012] not forte of most software suppliers `[ps=5]`
+- [OBS-030] partnership-based not monolithic `[ps=5]`
+- [OBS-032] fills CTI hole in ISV delivery strategy `[ps=5]`
+- [OBS-044] full-service systems supplier with right products services and partnerships `[ps=5]`
+- [OBS-2000] Aberdeen predicts CTI (Computer Telephony Integration) middleware will be a critical competitive differentiator in enterprise CIS architectures `[ps=5]`
+- [OBS-001] 40% annually or better `[ps=4]`
+- [OBS-003] 40% per year `[ps=4]`
+- [OBS-042] user organizations, ISV/SI partners, HP direct sales force `[ps=4]`
+- [OBS-015] industry implementation capacity `[ps=3]`
+- [OBS-045] firmly endorses Smart ContAct as premier CIS program `[ps=3]`
 - [OBS-050] CIS market needs major systems supplier to take the lead `[ps=3]`
-- [OBS-2000] Aberdeen predicts CTI (Computer Telephony Integration) middleware will be a critical competitive differentiator in enterprise CIS architectures `[ps=3]`
-- [OBS-2001] Confirmed: CTI integration remained central to call-center CRM through 2010s; evolved into cloud contact centers (Genesys, Avaya, Amazon Connect); Cisco UCCX became dominant CTI middleware by 2005 `[ps=3]`
-- [OBS-031] eliminates need for users to track down point-product suppliers `[ps=2]`
-- [OBS-044] full-service systems supplier with right products services and partnerships `[ps=2]`
-- [OBS-025] first full-service systems supplier for CIS market `[ps=1]`
-- [OBS-026] CIS systems-supplier-of-choice in 1996 `[ps=1]`
-- [OBS-045] firmly endorses Smart ContAct as premier CIS program `[ps=1]`
-- [OBS-1996] Aberdeen predicts HP will be the CIS systems-supplier-of-choice in 1996, cementing leadership through Smart ContAct initiative `[ps=1]`
-- [OBS-2002] Aberdeen predicts HP's partnerships with leading CIS ISVs (Clarify, Remedy, Scopus, Siebel, Vantive) will create a dominant ecosystem for enterprise CIS delivery `[ps=1]`
-- [OBS-001] 40% annually or better `[ps=0]`
+- [OBS-2002] Aberdeen predicts HP's partnerships with leading CIS ISVs (Clarify, Remedy, Scopus, Siebel, Vantive) will create a dominant ecosystem for enterprise CIS delivery `[ps=2]`
+- [OBS-002] >$1.5 billion `[ps=0]`
+- [OBS-004] >200 call center sites `[ps=0]`
+- [OBS-005] December 1995 `[ps=0]`
+- [OBS-006] 3800 individuals `[ps=0]`
+- [OBS-007] $30 billion `[ps=0]`
+- [OBS-008] $300-$800 per user `[ps=0]`
+- [OBS-009] HP K100 (low-end) to T-520 (high-end) `[ps=0]`
+- [OBS-013] Q1 1996 (planned) `[ps=0]`
+- [OBS-014] 7 key parts `[ps=0]`
+- [OBS-016] Fortune 1000 companies `[ps=0]`
+- [OBS-018] new ISV applications and information technologies `[ps=0]`

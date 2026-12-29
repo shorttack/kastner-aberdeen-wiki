@@ -12,7 +12,7 @@ era: "2002-present"
 lifecycle_at_study: "growth"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Sarbanes-Oxley compliance deadlines are driving significant IT investment in financial controls, audit software, and process documentation for 2004. `[ps=5]` — [[study-seven-ways-to-prepare-for-the-economic-u-0a7d35]]
+- Sarbanes-Oxley compliance deadlines are driving significant IT investment in financial controls, audit software, and process documentation for 2004. `[ps=-1]` — [[study-seven-ways-to-prepare-for-the-economic-u-0a7d35]]

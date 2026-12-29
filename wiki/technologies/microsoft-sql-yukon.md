@@ -12,7 +12,7 @@ era: "2005-2016"
 lifecycle_at_study: "new"
 lifecycle_current: "legacy-supported"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Microsoft SQL Server codename Yukon planned with enhanced scalability, manageability, availability, business intelligence, deeper dev-tool integration. `[ps=4]` — [[study-processor-editorial-article-much-in-stor-660f27]]
+- Microsoft SQL Server codename Yukon planned with enhanced scalability, manageability, availability, business intelligence, deeper dev-tool integration. `[ps=-1]` — [[study-processor-editorial-article-much-in-stor-660f27]]

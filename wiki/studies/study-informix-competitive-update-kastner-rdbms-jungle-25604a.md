@@ -16,12 +16,12 @@ source_file: "transcript Informix competitive update 2_17_1994.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 4.0
+prescience_obs_count: 8
 ---
 
 # Informix Competitive Update — Kastner Address to Informix Sales (RDBMS Jungle)
@@ -40,7 +40,14 @@ _Published 1994, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- [OBS-001] RDBMS market is a 'jungle' with four vendors on a common playing field
+- [OBS-014] Informix = Aerostar van — practical, profitable, room to grow `[ps=5]`
+- [OBS-013] Ingres = slow / late vehicle — losing the race `[ps=4]`
+- [OBS-015] Informix stock to reach $44/share `[ps=4]`
+- [OBS-019] Informix will catch up to Sybase Replication Server by late 1994 `[ps=4]`
+- [OBS-021] Massively parallel RDBMS systems will eclipse mainframes for large workloads `[ps=4]`
+- [OBS-012] Oracle = car keys / next-year (1996) models — established, broad `[ps=3]`
+- [OBS-001] RDBMS market is a 'jungle' with four vendors on a common playing field `[ps=0]`
+- [OBS-011] Sybase = race car (fast, but not yet a daily driver) `[ps=0]`
 - [OBS-002] Informix #4 in revenue among the big four RDBMS vendors
 - [OBS-003] Informix 15.3% — best of the four
 - [OBS-004] Oracle 11%
@@ -50,17 +57,10 @@ _Published 1994, author **Peter S. Kastner**, type **transcript**._
 - [OBS-008] Oracle +28%
 - [OBS-009] Informix +25%
 - [OBS-010] Ingres -6% (contraction)
-- [OBS-011] Sybase = race car (fast, but not yet a daily driver)
-- [OBS-012] Oracle = car keys / next-year (1996) models — established, broad
-- [OBS-013] Ingres = slow / late vehicle — losing the race
-- [OBS-014] Informix = Aerostar van — practical, profitable, room to grow
-- [OBS-015] Informix stock to reach $44/share
 - [OBS-016] [DEFERRED]
 - [OBS-017] Informix will deliver parallel DB via Dynamic Scalable Architecture (DSA)
 - [OBS-018] [DEFERRED]
-- [OBS-019] Informix will catch up to Sybase Replication Server by late 1994
 - [OBS-020] [DEFERRED]
-- [OBS-021] Massively parallel RDBMS systems will eclipse mainframes for large workloads
 - [OBS-022] [DEFERRED]
 - [OBS-023] Informix 4GL++ will deliver object-oriented development tools
 - [OBS-024] [DEFERRED]

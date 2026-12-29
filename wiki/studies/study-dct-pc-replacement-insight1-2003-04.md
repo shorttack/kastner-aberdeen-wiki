@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.77
+prescience_max: 4.0
+prescience_mean: 3.33
 prescience_obs_count: 21
 ---
 
@@ -53,24 +53,24 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-020] Windows XP became the corporate mainstream desktop OS by mid-2004; Microsoft extended XP support multiple times due to Vista's slow corporate uptake (2007-2009); XP remained dominant enterprise desktop until Windows 7 displacement 2010-2013. Corporate mainstreaming timeline accurately anticipated. `[ps=5]`
-- [OBS-001] 50,000,000+ Windows 98 / NT 4 PCs worldwide `[ps=4]`
-- [OBS-004] Five-year support window after OS introduction `[ps=4]`
-- [OBS-007] Unpatched corporate desktops = unacceptable IT practice `[ps=4]`
-- [OBS-008] Negligence claim risk; reputational risk of 'laughing stock' outcomes `[ps=4]`
 - [OBS-010] Server 2003 + Exchange 2003 + SQL Server more efficient users of resources `[ps=4]`
-- [OBS-013] P4 HT now mainstream — better multi-tasking and thread-aware apps `[ps=4]`
+- [OBS-011] Out in a few months; worth evaluating `[ps=4]`
 - [OBS-014] ~1/3 corporate PC purchases in 2003 will be notebooks; Centrino = long battery life + wireless productivity `[ps=4]`
-- [OBS-019] Centrino achieved rapid mainstream adoption: launched March 12 2003; by end of 2003 Centrino-branded notebooks dominated business + premium consumer notebook segments; Intel reported Centrino as core of mobile PC growth through 2005 when Core Duo replaced Pentium M. `[ps=4]`
-- [OBS-006] Win 98/NT lack facilities to indicate machine has been hacked `[ps=3]`
-- [OBS-009] Windows XP Pro SP1 out and working well — no stability problems `[ps=3]`
-- [OBS-018] SMBs lacking 24x7 IT should crank up planning for the recession-disrupted PC replacement cycle `[ps=3]`
-- [OBS-021] Ford guarantees parts 5 years; Microsoft supports OS 5 years `[ps=3]`
+- [OBS-018] SMBs lacking 24x7 IT should crank up planning for the recession-disrupted PC replacement cycle `[ps=4]`
+- [OBS-013] P4 HT now mainstream — better multi-tasking and thread-aware apps `[ps=3]`
+- [OBS-021] Ford guarantees parts 5 years; Microsoft supports OS 5 years `[ps=1]`
 - [OBS-002] June 30, 2003 `[ps=0]`
 - [OBS-003] January 16, 2004 `[ps=0]`
 - [OBS-005] W95.Tenrobot — memory-resident file appender on Win 95/98/Me `[ps=0]`
-- [OBS-011] Out in a few months; worth evaluating `[ps=0]`
+- [OBS-006] Win 98/NT lack facilities to indicate machine has been hacked `[ps=0]`
+- [OBS-007] Unpatched corporate desktops = unacceptable IT practice `[ps=0]`
+- [OBS-008] Negligence claim risk; reputational risk of 'laughing stock' outcomes `[ps=0]`
 - [OBS-012] Springdale inaugurates 18-month platform/image stability period `[ps=0]`
 - [OBS-015] $1,250-$1,400 including Windows XP Pro and Office XP Pro `[ps=0]`
 - [OBS-016] ~$2/day over 3-4 years `[ps=0]`
 - [OBS-017] Aberdeen itself upgraded its aging PC ecosystem the prior year `[ps=0]`
+- [OBS-001] 50,000,000+ Windows 98 / NT 4 PCs worldwide `[ps=-1]`
+- [OBS-004] Five-year support window after OS introduction `[ps=-1]`
+- [OBS-009] Windows XP Pro SP1 out and working well — no stability problems `[ps=-1]`
+- [OBS-019] Centrino achieved rapid mainstream adoption: launched March 12 2003; by end of 2003 Centrino-branded notebooks dominated business + premium consumer notebook segments; Intel reported Centrino as core of mobile PC growth through 2005 when Core Duo replaced Pentium M. `[ps=-1]`
+- [OBS-020] Windows XP became the corporate mainstream desktop OS by mid-2004; Microsoft extended XP support multiple times due to Vista's slow corporate uptake (2007-2009); XP remained dominant enterprise desktop until Windows 7 displacement 2010-2013. Corporate mainstreaming timeline accurately anticipated. `[ps=-1]`

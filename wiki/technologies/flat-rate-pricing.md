@@ -12,9 +12,9 @@ era: "1996-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Flat-Rate Unlimited Internet Pricing
@@ -24,7 +24,7 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- AOL 'ignored the rules of economics' — flat-rate triggered demand that outstripped capacity `[ps=4]` — [[study-msnbc-aol-modem-shortage-customer-refunds-189b41]]
 - AOL moved to $19.95/month unlimited from prior metered pricing — [[study-msnbc-aol-modem-shortage-customer-refunds-189b41]]
 - Average daily usage doubled from ~15 to ~30 minutes per subscriber after flat-rate launch — [[study-msnbc-aol-modem-shortage-customer-refunds-189b41]]
-- AOL 'ignored the rules of economics' — flat-rate triggered demand that outstripped capacity — [[study-msnbc-aol-modem-shortage-customer-refunds-189b41]]
 - Source filename dated 2001 but content describes 1996-1997 AOL flat-rate fiasco — date metadata corrected to 1997-01-01 — [[study-msnbc-aol-modem-shortage-customer-refunds-189b41]]

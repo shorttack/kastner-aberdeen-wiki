@@ -16,11 +16,11 @@ source_file: "PC-Refresh-or-Refurb-SMB-Computing-6.webarchive"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.6
+prescience_max: 5.0
+prescience_mean: 4.33
 prescience_obs_count: 7
 ---
 
@@ -51,10 +51,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Windows XP Pro Service Pack 1 is out in the field and working well indeed. No stability problems here. It's a great client operating system on today's more powerful desktops and laptops. `[ps=4]`
-- [OBS-005] Microsoft product manager Greg Sullivan articulated why small businesses are migrating toward XP. `[ps=4]`
-- [OBS-007] Windows XP became the dominant corporate desktop OS 2004-2010; remained deployed in enterprises until Microsoft EOL in April 2014. `[ps=4]`
-- [OBS-003] It's time to crank up the planning for the recession-disrupted PC replacement cycle and with the 21st century. `[ps=3]`
+- [OBS-001] Windows XP Pro Service Pack 1 is out in the field and working well indeed. No stability problems here. It's a great client operating system on today's more powerful desktops and laptops. `[ps=5]`
+- [OBS-003] It's time to crank up the planning for the recession-disrupted PC replacement cycle and with the 21st century. `[ps=5]`
 - [OBS-004] Mid-year is an auspicious time for starting or accelerating a PC replacement cycle with Windows XP. `[ps=3]`
 - [OBS-002] We could not afford the aggravation and potential disruption to our knowledge-worker-driven business of not doing so. Tough medicine, we concluded, but common sense. `[ps=0]`
 - [OBS-006] Aberdeen Group refreshed its own PC fleet to Windows XP to avoid disruption and establish case-study credibility for its client recommendations. `[ps=0]`
+- [OBS-005] Microsoft product manager Greg Sullivan articulated why small businesses are migrating toward XP. `[ps=-1]`
+- [OBS-007] Windows XP became the dominant corporate desktop OS 2004-2010; remained deployed in enterprises until Microsoft EOL in April 2014. `[ps=-1]`

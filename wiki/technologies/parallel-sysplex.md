@@ -12,7 +12,7 @@ era: "1994-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -26,6 +26,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
+- Mainframes handle workload peaks more efficiently through dynamic resource allocation within single system image `[ps=5]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
 - Parallel Sysplex (1990) still the highest-availability commercial computing standard; deployed at major banks worldwide 2024 `[ps=4]` — [[study-2026-kastner-ibm-longitudinal]]
-- Mainframes handle workload peaks more efficiently through dynamic resource allocation within single system image `[ps=4]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
-- New clustering technology offers cost-effective alternative to large UNIX server farms `[ps=3]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
+- New clustering technology offers cost-effective alternative to large UNIX server farms `[ps=4]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]

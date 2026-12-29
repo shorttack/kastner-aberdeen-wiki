@@ -12,9 +12,9 @@ status: "active"
 successor: ""
 years_active: "n/a"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Bruce Francis
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- IBM, DEC, HP are 'dinosaurs' that must metamorphose or face extinction — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- IBM, DEC, HP are 'dinosaurs' that must metamorphose or face extinction `[ps=5]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]

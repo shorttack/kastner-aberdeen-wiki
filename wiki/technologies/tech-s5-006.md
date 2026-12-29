@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Must manage: broader product portfolios, multi-national distributors, faster delivery, promotions, lower inventory `[ps=5]` — [[study-1997-industry-matematik-international-co-c398bc]]
+- Positive: manages information flow from customer back through manufacturing enterprise `[ps=5]` — [[study-1997-industry-matematik-international-co-c398bc]]
 - IMI celebrates 60 years in 2026; six acquisitions since 2021; offices in four countries; doubled revenue and headcount `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
-- Positive: manages information flow from customer back through manufacturing enterprise `[ps=-1]` — [[study-1997-industry-matematik-international-co-c398bc]]
+- Must manage: broader product portfolios, multi-national distributors, faster delivery, promotions, lower inventory `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]

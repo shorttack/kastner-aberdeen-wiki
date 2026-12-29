@@ -16,11 +16,11 @@ source_file: "1997 IBM's Network Computing Solution_ _Energize Your Enterprise p
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.12
+prescience_mean: 4.6
 prescience_obs_count: 18
 ---
 
@@ -53,21 +53,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-002] Web browsers/servers/applets; TP-monitor scaling; Intranet migration; legacy integration `[ps=5]`
 - [OBS-004] Automated e-commerce and supply-chain integration predicted as major benefit of network computing `[ps=5]`
-- [OBS-006] CORBA failed to dominate; displaced by XML Web Services (SOAP), then REST APIs `[ps=5]`
-- [OBS-007] E-commerce became multi-trillion dollar global sector; Aberdeen prediction highly accurate `[ps=5]`
-- [OBS-011] Legacy data access and integration identified as critical for network computing ROI `[ps=5]`
-- [OBS-013] Oracle acquired Sun Microsystems in 2010 for $7.4B including Java and MySQL `[ps=5]`
-- [OBS-018] MQSeries renamed WebSphere MQ 2002; renamed IBM MQ 2014; active enterprise messaging platform `[ps=5]`
-- [OBS-001] Personal Comms, Business Intelligence, Information Integration, App Dev, Systems Mgmt, Extended Transaction Services `[ps=4]`
-- [OBS-008] Most commonly implemented TP environment worldwide (CICS); MQ 20+ industry platforms `[ps=4]`
+- [OBS-017] Strategic intelligence, organizational connectivity, global solution delivery, legacy leverage `[ps=5]`
+- [OBS-003] IBM comprehensive suite provides superior migration path vs fragmented competitors `[ps=4]`
 - [OBS-009] N-tier client-server cited as key new architecture alongside distributed-object and Internet thin-client `[ps=4]`
-- [OBS-010] BI identified as core network computing value proposition; data warehousing and analytics `[ps=4]`
-- [OBS-012] Internet thin-client and web-based architecture became dominant; IBM's prediction accurate `[ps=4]`
-- [OBS-015] Comprehensive integrated suite vs point-solutions; migration path from legacy; service-led `[ps=4]`
-- [OBS-016] IBM endorsing Java server-to-client development with VisualAge; opposing ActiveX/Microsoft `[ps=4]`
-- [OBS-003] IBM comprehensive suite provides superior migration path vs fragmented competitors `[ps=3]`
-- [OBS-017] Strategic intelligence, organizational connectivity, global solution delivery, legacy leverage `[ps=3]`
-- [OBS-005] IBM endorsing CORBA + Java Beans for distributed object architecture `[ps=2]`
-- [OBS-002] Web browsers/servers/applets; TP-monitor scaling; Intranet migration; legacy integration `[ps=0]`
 - [OBS-014] Manages mixed heterogeneous environments; integrates SMS, NetView, OpenView, NetManager `[ps=0]`
+- [OBS-001] Personal Comms, Business Intelligence, Information Integration, App Dev, Systems Mgmt, Extended Transaction Services `[ps=-1]`
+- [OBS-005] IBM endorsing CORBA + Java Beans for distributed object architecture `[ps=-1]`
+- [OBS-006] CORBA failed to dominate; displaced by XML Web Services (SOAP), then REST APIs `[ps=-1]`
+- [OBS-007] E-commerce became multi-trillion dollar global sector; Aberdeen prediction highly accurate `[ps=-1]`
+- [OBS-008] Most commonly implemented TP environment worldwide (CICS); MQ 20+ industry platforms `[ps=-1]`
+- [OBS-010] BI identified as core network computing value proposition; data warehousing and analytics `[ps=-1]`
+- [OBS-011] Legacy data access and integration identified as critical for network computing ROI `[ps=-1]`
+- [OBS-012] Internet thin-client and web-based architecture became dominant; IBM's prediction accurate `[ps=-1]`
+- [OBS-013] Oracle acquired Sun Microsystems in 2010 for $7.4B including Java and MySQL `[ps=-1]`
+- [OBS-015] Comprehensive integrated suite vs point-solutions; migration path from legacy; service-led `[ps=-1]`
+- [OBS-016] IBM endorsing Java server-to-client development with VisualAge; opposing ActiveX/Microsoft `[ps=-1]`
+- [OBS-018] MQSeries renamed WebSphere MQ 2002; renamed IBM MQ 2014; active enterprise messaging platform `[ps=-1]`

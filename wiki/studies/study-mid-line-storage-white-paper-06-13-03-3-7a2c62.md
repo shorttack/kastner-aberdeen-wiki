@@ -16,11 +16,11 @@ source_file: "Mid-Line-Storage-White-Paper-06-13-03-3.doc"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.94
+prescience_mean: 4.47
 prescience_obs_count: 55
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-026] Old emails, log files, CAD/CAM, MRI/X-rays, MP3/video files, web archives, old DB records `[ps=5]`
-- [OBS-033] Solid-state disks for ultra-performance-intensive database applications `[ps=5]`
-- [OBS-035] Mid-line compatible with existing SAN and NAS infrastructure `[ps=5]`
-- [OBS-037] High-capacity online ATA disks; middle tier between high-use FC/SCSI arrays and tape; moderate access/rate-of-change `[ps=5]`
+- [OBS-028] Required for automated tiering; greatest savings with auto-migration online->midline->tape `[ps=5]`
+- [OBS-031] Lower capacity and much higher cost vs ATA; misused for inactive fixed content `[ps=5]`
+- [OBS-034] Partial — if read/write data can be clearly segregated; best for new implementations `[ps=5]`
+- [OBS-036] "Quiet storage revolution" — trend recognized but enterprises still learning best use `[ps=5]`
 - [OBS-039] IT must adopt QoS perspective and formal/informal SLAs to differentiate storage tiers `[ps=5]`
-- [OBS-010] 2x to 8x; up to 300 GB per ATA vs 142/72/36 GB per FC/SCSI `[ps=4]`
-- [OBS-011] ~half the cost per GB `[ps=4]`
-- [OBS-027] Enterprise-class acceptable; negligible availability gap vs high-perf when RAID applied `[ps=4]`
-- [OBS-028] Required for automated tiering; greatest savings with auto-migration online->midline->tape `[ps=4]`
-- [OBS-029] 1. Embedded in array/appliance (incremental), 2. Proactive pyramid planning (strategic) `[ps=4]`
-- [OBS-030] Major disk drive manufacturers, storage systems suppliers, early adopters all supporting `[ps=4]`
-- [OBS-031] Lower capacity and much higher cost vs ATA; misused for inactive fixed content `[ps=4]`
-- [OBS-038] Emerging concept for point-in-time restore; complements mid-line disk `[ps=4]`
-- [OBS-040] Eliminates tape drive/media errors; higher backup completion rate via RAID; simplifies admin `[ps=4]`
-- [OBS-042] Midline solutions can be as much as half the price of high-performance disk-based systems `[ps=4]`
-- [OBS-044] In 30TB+ FC environments: savings greater than $100K off deals formerly $300K+ `[ps=4]`
-- [OBS-046] Level 1 (top): Solid-state disks (ultra-performance); Level 2: High-performance FC/SCSI (mission-critical OLTP); Level 3: Mid-line ATA (fixed content aged data); Level 4 (bottom): Tape (backup/restore off-site) `[ps=4]`
-- [OBS-047] Wikibon 2011 estimated SATA high-capacity disks would hold 85% of enterprise data and 40% of storage spend by 2015 `[ps=4]`
-- [OBS-048] Traditional OLTP (order entry): update-intensive; keep on high-performance disk; closed transactions (shipped orders) may move to midline `[ps=4]`
-- [OBS-049] X-rays MRIs: fixed after creation; low access frequency; midline sufficient. Large distribution files (MP3 video): read-only copies; midline or high-perf depending on performance requirements `[ps=4]`
-- [OBS-050] Enterprises that manage ILM effectively will: cut disk storage costs; balance performance to need; focus IT administrator resources; achieve greater scalability and flexibility `[ps=4]`
+- [OBS-040] Eliminates tape drive/media errors; higher backup completion rate via RAID; simplifies admin `[ps=5]`
+- [OBS-048] Traditional OLTP (order entry): update-intensive; keep on high-performance disk; closed transactions (shipped orders) may move to midline `[ps=5]`
+- [OBS-049] X-rays MRIs: fixed after creation; low access frequency; midline sufficient. Large distribution files (MP3 video): read-only copies; midline or high-perf depending on performance requirements `[ps=5]`
+- [OBS-050] Enterprises that manage ILM effectively will: cut disk storage costs; balance performance to need; focus IT administrator resources; achieve greater scalability and flexibility `[ps=5]`
+- [OBS-002] >20% immediately; >50% eventually `[ps=4]`
+- [OBS-003] 75% `[ps=4]`
 - [OBS-051] Time and technology have arrived for mid-line storage to become a critical and cost-effective component of every enterprise storage strategy `[ps=4]`
-- [OBS-052] By 2006 Warner Bros running multi-tiered FC/SATA/tape environment; tiered storage became standard feature of every enterprise storage product (EMC NetApp Dell etc.) `[ps=4]`
 - [OBS-053] Most data is in middle age where value is less and where mid-line disk is most appropriate `[ps=4]`
-- [OBS-054] Nearline (Disk Backup and Staging) and Offline (Tape Archive) tiers named as part of four-level storage hierarchy `[ps=4]`
+- [OBS-025] High — query intensive, primarily sequential reads; cost-per-GB compelling `[ps=3]`
+- [OBS-027] Enterprise-class acceptable; negligible availability gap vs high-perf when RAID applied `[ps=3]`
+- [OBS-001] >50% `[ps=0]`
+- [OBS-004] >60% `[ps=0]`
+- [OBS-005] 20% `[ps=0]`
+- [OBS-006] ~67% `[ps=0]`
+- [OBS-007] ~50% `[ps=0]`
+- [OBS-008] ~50% `[ps=0]`
+- [OBS-009] >80% `[ps=0]`
+- [OBS-012] up to 5x higher `[ps=0]`
+- [OBS-013] $7,000-$10,000 `[ps=0]`
+- [OBS-014] $15,000-$20,000 `[ps=0]`

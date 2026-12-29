@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.17
+prescience_mean: 4.0
 prescience_obs_count: 30
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] CRM and e-business will converge into unified multi-channel customer management `[ps=5]`
-- [OBS-006] ASP delivery will gain significant traction especially in mid-market `[ps=5]`
+- [OBS-007] Mid-enterprise ($50M-$1B revenue; 50-500 users) represents largest untapped opportunity `[ps=5]`
 - [OBS-008] Siebel will face serious challenge from web-native startups but retains near-term dominance `[ps=5]`
-- [OBS-009] Acquired by Oracle Corporation for $5.8 billion (Sept 2005) `[ps=5]`
-- [OBS-010] Acquired by PeopleSoft for $433M (October 1999) `[ps=5]`
-- [OBS-012] Salesforce.com pioneered SaaS CRM; became dominant by 2010s `[ps=5]`
-- [OBS-022] SAP leveraging ERP installed base to cross-sell CRM functionality `[ps=5]`
+- [OBS-014] Emerging segment for campaign management and lead generation `[ps=5]`
+- [OBS-019] Mature but under threat from web-native architectures `[ps=5]`
 - [OBS-024] Growing role for PDAs and mobile in CRM field operations and data access `[ps=5]`
-- [OBS-025] CRM moving beyond early-adopter industries (high-tech; financial) to mainstream enterprises `[ps=5]`
-- [OBS-030] CRM remained dominant enterprise priority; Salesforce CRM grew to $10B+ annual revenues by 2020s `[ps=5]`
-- [OBS-007] Mid-enterprise ($50M-$1B revenue; 50-500 users) represents largest untapped opportunity `[ps=4]`
-- [OBS-013] Core CRM segment enabling field sales activity management `[ps=4]`
-- [OBS-014] Emerging segment for campaign management and lead generation `[ps=4]`
-- [OBS-016] Scheduling and dispatch for field technicians `[ps=4]`
-- [OBS-019] Mature but under threat from web-native architectures `[ps=4]`
-- [OBS-020] Emerging; web startups have architecture advantage but lack enterprise process knowledge `[ps=4]`
-- [OBS-021] Major database/ERP vendor using resources to attack CRM market `[ps=4]`
-- [OBS-023] ERP market in doldrums due to Y2K completion and post-ERP investment fatigue `[ps=4]`
-- [OBS-029] Customer management issues will dominate senior executive attention for next 3-5 years `[ps=4]`
-- [OBS-018] Managing indirect sales channels and partners `[ps=3]`
-- [OBS-026] E-mail-first eCRM startup leveraging web for outbound/inbound customer communications `[ps=3]`
-- [OBS-027] Established help desk/ITSM leader expanding into broader CRM `[ps=2]`
-- [OBS-028] CRM provides greater immediate revenue impact than any other technology investment `[ps=2]`
-- [OBS-001] Dominant single supplier at enterprise tier `[ps=0]`
+- [OBS-001] Dominant single supplier at enterprise tier `[ps=3]`
+- [OBS-029] Customer management issues will dominate senior executive attention for next 3-5 years `[ps=3]`
+- [OBS-004] Projected to exceed $10 billion `[ps=1]`
 - [OBS-002] ~$3.7 billion (ISV revenues) `[ps=0]`
+- [OBS-003] Approximately $2.6 billion `[ps=0]`
+- [OBS-011] Acquired by Nortel Networks for $2.1 billion (October 1999) `[ps=0]`
+- [OBS-015] Contact center and case management CRM `[ps=0]`
+- [OBS-017] Internal IT and customer-facing technical support `[ps=0]`
+- [OBS-020] Emerging; web startups have architecture advantage but lack enterprise process knowledge `[ps=0]`
+- [OBS-028] CRM provides greater immediate revenue impact than any other technology investment `[ps=0]`
+- [OBS-005] CRM and e-business will converge into unified multi-channel customer management `[ps=-1]`
+- [OBS-006] ASP delivery will gain significant traction especially in mid-market `[ps=-1]`
+- [OBS-009] Acquired by Oracle Corporation for $5.8 billion (Sept 2005) `[ps=-1]`
+- [OBS-010] Acquired by PeopleSoft for $433M (October 1999) `[ps=-1]`
+- [OBS-012] Salesforce.com pioneered SaaS CRM; became dominant by 2010s `[ps=-1]`
+- [OBS-013] Core CRM segment enabling field sales activity management `[ps=-1]`
+- [OBS-016] Scheduling and dispatch for field technicians `[ps=-1]`
+- [OBS-018] Managing indirect sales channels and partners `[ps=-1]`
+- [OBS-021] Major database/ERP vendor using resources to attack CRM market `[ps=-1]`
+- [OBS-022] SAP leveraging ERP installed base to cross-sell CRM functionality `[ps=-1]`

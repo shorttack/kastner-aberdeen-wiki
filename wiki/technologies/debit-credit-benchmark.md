@@ -13,7 +13,7 @@ lifecycle_at_study: "industry-defacto-standard"
 lifecycle_current: "superseded-by-TPC-A-and-TPC-C"
 occurrence_count: 18
 prescience_max: 5.0
-prescience_mean: 4.19
+prescience_mean: 4.31
 prescience_obs_count: 35
 ---
 
@@ -53,6 +53,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- DebitCredit evolving as de facto standard for measuring OLTP performance; TPS at 95th percentile <1 second response `[ps=5]` — [[study-1988-encore-oltp-market-tps-needs-deee45]]
 - Over-believed in Digital's transaction-processing future at the 1988 Blue Monday event; the archive scored that call low (mean 1.95 across 42 observations), and the author agrees it deserved to. `[ps=5]` — [[study-2026-kastner-database-decade-rdbms]]
 - "95% of these transactions must be completed in one second or less. Cost per transaction is calculated by a formula which divides the five-year cost of hardware, software, and maintenance exclusive of staff by the number of transactions per second." `[ps=5]` — [[study-dectp-press-conference-transcript-and-benchmark-charts-plaza-5e5836]]
 - MIPS and Whetstone are inadequate for OLTP; with multiprocessor, MIPS changes as I/O processors are added; transaction benchmarks needed `[ps=5]` — [[study-stratus-et1-functional-spec-and-benchmar-0c3172]]
@@ -67,7 +68,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Serlin recommends users run their own benchmarks with transactions of the type they expect to use `[ps=4]` — [[study-informationweek-tolerant-debitcredit-198-4f3b26]]
 - Called the 'four-minute mile' of enterprise computing; every serious OLTP vendor obsessed with it; single test score could define competitive position for years. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - A vendor could claim 500 TPS by selecting workloads that favored their architecture, excluding real-deployment overhead; every vendor won its own benchmark; customers had no trustworthy comparison basis. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
-- DebitCredit evolving as de facto standard for measuring OLTP performance; TPS at 95th percentile <1 second response `[ps=3]` — [[study-1988-encore-oltp-market-tps-needs-deee45]]
 - TP1/ET1 measurements are 'at best ambiguous and always the subject of intense controversy' `[ps=3]` — [[study-informationweek-tolerant-debitcredit-198-4f3b26]]
 - Aberdeen normalized DebitCredit results across HP's and IBM's vendor-specific benchmark runs to enable cross-vendor comparison `[ps=0]` — [[study-1989-vidmar-as400-hp3000-and-metadata-a32d04]]
 - 11 `[ps=0]` — [[study-dec-debit-credit-guidelines-kohler-hsu-1-e228b4]]

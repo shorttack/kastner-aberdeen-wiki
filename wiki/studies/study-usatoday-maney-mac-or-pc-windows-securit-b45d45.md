@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.4
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 6
 ---
 
@@ -51,9 +51,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Apple says Macintosh sales lifted by Windows security concerns `[ps=4]`
-- [OBS-005] Businesses are too heavily invested in Microsoft-based software to switch `[ps=4]`
+- [OBS-005] Businesses are too heavily invested in Microsoft-based software to switch `[ps=5]`
 - [OBS-006] Individuals might be tempted to switch to Mac for reasons that didn't exist a couple years ago `[ps=4]`
-- [OBS-002] No one has lost their job for keeping Windows `[ps=3]`
-- [OBS-001] Switching from Windows to Mac costs are huge and potentially career-threatening for most CIOs `[ps=2]`
+- [OBS-001] Switching from Windows to Mac costs are huge and potentially career-threatening for most CIOs `[ps=3]`
+- [OBS-002] No one has lost their job for keeping Windows `[ps=0]`
 - [OBS-003] 5,000 new viruses aimed at Windows in first half of 2004 `[ps=0]`
+- [OBS-004] Apple says Macintosh sales lifted by Windows security concerns `[ps=-1]`

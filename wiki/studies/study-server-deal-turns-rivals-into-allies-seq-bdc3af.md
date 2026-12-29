@@ -16,11 +16,11 @@ source_file: "Server-Deal-Turns-Rivals-Into-Allies-Sequent-NCR.webarchive"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.71
+prescience_mean: 4.5
 prescience_obs_count: 10
 ---
 
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] NCR largely exited the general-purpose server-systems business by mid-2000s, refocusing on financial-services/retail ATMs and point-of-sale systems plus Teradata (spun off as independent company 2007). `[ps=5]`
-- [OBS-010] By approximately 2010 Intel x86/x64 decisively displaced RISC (Sun SPARC, HP PA-RISC, DEC Alpha) in most commercial server markets; IBM POWER retained niche high-performance-computing/AIX installed base; ARM later re-entered the server market. `[ps=5]`
-- [OBS-003] We are both trying to advance the Intel architecture, and both of us are out to beat the RISC vendors in the market. `[ps=4]`
-- [OBS-004] As people move to Baan, Oracle, and SAP applications, there is a clear separation of tasks between the database and the application, causing increasing demand for NT servers around our own high-end servers. `[ps=4]`
-- [OBS-007] IBM acquired Sequent Computer Systems in July 1999 for approximately $810 million — validating Kastner"s 1997 flag that Sequent needed to broaden its product line or risk being consumed by the commodity market. `[ps=4]`
-- [OBS-001] The deal makes sense for both vendors and customers. It lets Sequent leverage R&D, while NCR gains channel opportunities for its products. `[ps=2]`
-- [OBS-002] There is no downside for Sequent customers because the NCR boxes do tough work in tough places. It is also an indication that Sequent is serious about a broad line of products and is not cutting corners for an increasingly commodity marketplace. `[ps=2]`
+- [OBS-001] The deal makes sense for both vendors and customers. It lets Sequent leverage R&D, while NCR gains channel opportunities for its products. `[ps=5]`
+- [OBS-004] As people move to Baan, Oracle, and SAP applications, there is a clear separation of tasks between the database and the application, causing increasing demand for NT servers around our own high-end servers. `[ps=5]`
+- [OBS-002] There is no downside for Sequent customers because the NCR boxes do tough work in tough places. It is also an indication that Sequent is serious about a broad line of products and is not cutting corners for an increasingly commodity marketplace. `[ps=3.5]`
 - [OBS-005] WorldMark 4300 scales up to 4 Pentium Pro processors at launch; NCR expected 8-processor support by second quarter 1997. `[ps=0]`
 - [OBS-006] Analysts estimate the Sequent-NCR reseller deal to be worth $50 million over 12 to 18 months. `[ps=0]`
 - [OBS-009] Mark Hurd rose from NCR VP Marketing (1997) to NCR CEO (2003), to HP CEO (2005-2010), to Oracle co-CEO (2014-2019). Deceased October 2019. This InformationWeek article is an early primary source on Hurd. `[ps=0]`
+- [OBS-003] We are both trying to advance the Intel architecture, and both of us are out to beat the RISC vendors in the market. `[ps=-1]`
+- [OBS-007] IBM acquired Sequent Computer Systems in July 1999 for approximately $810 million — validating Kastner"s 1997 flag that Sequent needed to broaden its product line or risk being consumed by the commodity market. `[ps=-1]`
+- [OBS-008] NCR largely exited the general-purpose server-systems business by mid-2000s, refocusing on financial-services/retail ATMs and point-of-sale systems plus Teradata (spun off as independent company 2007). `[ps=-1]`
+- [OBS-010] By approximately 2010 Intel x86/x64 decisively displaced RISC (Sun SPARC, HP PA-RISC, DEC Alpha) in most commercial server markets; IBM POWER retained niche high-performance-computing/AIX installed base; ARM later re-entered the server market. `[ps=-1]`

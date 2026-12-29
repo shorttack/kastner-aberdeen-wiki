@@ -13,7 +13,7 @@ successor: "SAP Ariba (SAP SE acquired 2012 for $4.3B)"
 years_active: "1996-present"
 occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 4.29
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -37,11 +37,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Ariba acquired by SAP for $4.3 billion in 2012; became SAP Ariba — major supply chain platform `[ps=5]` — [[study-2000-oracle-the-e-business-supply-chain-meeting-cu-r-re-1a72ef]]
 - Ariba identified as leading e-procurement platform with strong market position `[ps=5]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
-- Ariba acquired by SAP AG for $4.3 billion in 2012 as cloud procurement leader `[ps=5]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
-- Ariba acquired by SAP for $4.3B in 2012; validated as the dominant Internet procurement platform with 2.5M+ vendor network `[ps=4]` — [[study-1998-internet-procurement-cdc4a6]]
-- Pure-play Internet procurement software specialist targeting indirect/non-production goods buying `[ps=4]` — [[study-1998-internet-procurement-cdc4a6]]
-- SAP acquired Ariba in 2012 for $4.3B — validating SAP's B2B exchange strategy `[ps=4]` — [[study-2001-sap-the-once-and-future-king-fe2827]]
-- Ariba/i2/IBM partnership launched with $1M ad campaign; dissolved less than 6 months later. `[ps=3]` — [[study-oracleroiwhitepaperprod-7-bcf73f]]
 - Ariba/i2/IBM partnership launched with $1M ad campaign; dissolved in less than 6 months. `[ps=0]` — [[study-oracle-wp-prod-6-a42b4b]]
+- Ariba acquired by SAP for $4.3B in 2012; validated as the dominant Internet procurement platform with 2.5M+ vendor network `[ps=-1]` — [[study-1998-internet-procurement-cdc4a6]]
+- Pure-play Internet procurement software specialist targeting indirect/non-production goods buying `[ps=-1]` — [[study-1998-internet-procurement-cdc4a6]]
+- Ariba acquired by SAP for $4.3 billion in 2012; became SAP Ariba — major supply chain platform `[ps=-1]` — [[study-2000-oracle-the-e-business-supply-chain-meeting-cu-r-re-1a72ef]]
+- SAP acquired Ariba in 2012 for $4.3B — validating SAP's B2B exchange strategy `[ps=-1]` — [[study-2001-sap-the-once-and-future-king-fe2827]]
+- Ariba acquired by SAP AG for $4.3 billion in 2012 as cloud procurement leader `[ps=-1]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
+- Ariba/i2/IBM partnership launched with $1M ad campaign; dissolved less than 6 months later. `[ps=-1]` — [[study-oracleroiwhitepaperprod-7-bcf73f]]

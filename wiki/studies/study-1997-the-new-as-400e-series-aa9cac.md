@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.21
+prescience_mean: 3.83
 prescience_obs_count: 26
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-014] Lotus Domino and Java scheduled for general availability Q1 1998 in native mode `[ps=5]`
-- [OBS-018] OS/400 renamed i5/OS (2004) then IBM i (2008); still in active development IBM i 7.5 (2022) `[ps=5]`
-- [OBS-019] System i and System p merged into IBM Power Systems in April 2008; IBM i continues as OS option `[ps=5]`
-- [OBS-017] IBM rebranded AS/400 to eServer iSeries in 2000; continued to gain e-business workloads `[ps=4]`
-- [OBS-020] Sun acquired by Oracle for $7.4B in 2010; Solaris/SPARC platform declining `[ps=4]`
-- [OBS-011] Targeting: e-business, Y2K replacement, fast-growing enterprises, data warehousing, central OLTP `[ps=3]`
+- [OBS-005] 70% further improvement over current 12-way `[ps=5]`
+- [OBS-025] IBM porting each new Java release to AS/400e as soon as possible; object-based OS/400 highly complementary `[ps=5]`
+- [OBS-021] Never having to say 'sorry, out of capacity' — 12-way SMP eliminates NT prototype failure mode `[ps=4]`
+- [OBS-022] Never having to say 'ready in 6-12 months' — integrated stack enables fast Unix-competing deployment `[ps=4]`
 - [OBS-012] AS/400e = integrated OS+DB+hardware; Unix/NT = component building blocks `[ps=3]`
-- [OBS-022] Never having to say 'ready in 6-12 months' — integrated stack enables fast Unix-competing deployment `[ps=3]`
-- [OBS-024] Native Domino allows dynamic DB2/400 data pull into web-based e-business applications `[ps=3]`
-- [OBS-025] IBM porting each new Java release to AS/400e as soon as possible; object-based OS/400 highly complementary `[ps=3]`
-- [OBS-016] Positioned in top 3-5 absolute commercial performance leaders for real-world production `[ps=2]`
-- [OBS-021] Never having to say 'sorry, out of capacity' — 12-way SMP eliminates NT prototype failure mode `[ps=2]`
-- [OBS-023] Ethical Hackers Association unable to penetrate AS/400e web security `[ps=2]`
-- [OBS-015] IBM has every possibility of re-igniting AS/400 revenue growth to over 20% per year for at least several years `[ps=1]`
+- [OBS-015] IBM has every possibility of re-igniting AS/400 revenue growth to over 20% per year for at least several years `[ps=2]`
 - [OBS-001] 25,000+ transactions per minute `[ps=0]`
 - [OBS-002] Slightly over 23,000 tpm `[ps=0]`
 - [OBS-003] 2,400 concurrent users `[ps=0]`
 - [OBS-004] 4.6x (overall); 2x per-processor uniprocessor throughput `[ps=0]`
-- [OBS-005] 70% further improvement over current 12-way `[ps=0]`
 - [OBS-006] 40% faster system rebuild; 60% faster IPL `[ps=0]`
 - [OBS-007] 20 GB main memory `[ps=0]`
 - [OBS-008] 450,000 systems shipped to date `[ps=0]`
 - [OBS-009] 85,000-100,000 System/36s still in production `[ps=0]`
 - [OBS-010] ~250,000 proprietary midrange computers needing Y2K replacement `[ps=0]`
 - [OBS-013] Publicly declared intent to port all server-based applications to AS/400e `[ps=0]`
+- [OBS-016] Positioned in top 3-5 absolute commercial performance leaders for real-world production `[ps=0]`
+- [OBS-026] 40%-45% price/performance improvement per year as AS/400 division goal `[ps=0]`
+- [OBS-011] Targeting: e-business, Y2K replacement, fast-growing enterprises, data warehousing, central OLTP `[ps=-1]`
+- [OBS-014] Lotus Domino and Java scheduled for general availability Q1 1998 in native mode `[ps=-1]`
+- [OBS-017] IBM rebranded AS/400 to eServer iSeries in 2000; continued to gain e-business workloads `[ps=-1]`
+- [OBS-018] OS/400 renamed i5/OS (2004) then IBM i (2008); still in active development IBM i 7.5 (2022) `[ps=-1]`
+- [OBS-019] System i and System p merged into IBM Power Systems in April 2008; IBM i continues as OS option `[ps=-1]`
+- [OBS-020] Sun acquired by Oracle for $7.4B in 2010; Solaris/SPARC platform declining `[ps=-1]`
+- [OBS-023] Ethical Hackers Association unable to penetrate AS/400e web security `[ps=-1]`

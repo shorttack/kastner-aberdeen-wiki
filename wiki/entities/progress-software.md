@@ -13,7 +13,7 @@ successor: "Deferred Review"
 years_active: "1981-present"
 occurrence_count: 15
 prescience_max: 5.0
-prescience_mean: 3.41
+prescience_mean: 4.29
 prescience_obs_count: 56
 ---
 
@@ -39,23 +39,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- experience-driven engineering driving scalability and flexibility `[ps=5]` — [[study-aberdeen-1995-progress-software-profile]]
 - component-based development will improve productivity for complex applications `[ps=5]` — [[study-aberdeen-1995-progress-software-profile]]
-- survived as OpenEdge; pivoted to infrastructure software `[ps=5]` — [[study-aberdeen-1995-progress-software-profile]]
-- category collapsed; displaced by Java, .NET, and later web frameworks `[ps=5]` — [[study-aberdeen-1995-progress-software-profile]]
-- Progress Software survived; WebSpeed became legacy; company pivoted to OpenEdge, Telerik, Corticon `[ps=5]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Developers can rewrap existing stored procedures as web objects; reuse field-proven legacy apps `[ps=5]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
+- full software lifecycle support is required for long-term CADE viability `[ps=5]` — [[study-aberdeen-1995-progress-software-profile]]
+- 4GL superior to immature Java for complex data-intensive programming in 1996 `[ps=5]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
+- Products using proven technology will succeed; WebSpeed adds proven scalability to internet `[ps=5]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
+- Aberdeen recommends enterprises focus on suppliers tackling broad Internet challenges like Progress `[ps=4.5]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
 - scalable toolsets will displace first-generation CADEs `[ps=4]` — [[study-aberdeen-1995-progress-software-profile]]
-- wrapping legacy code as persistent procedures for OOP reuse `[ps=4]` — [[study-aberdeen-1995-progress-software-profile]]
-- Internet development tool merging proven Progress CADE with TP-monitor-like web middleware `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Transaction Agents maintain state across browser disconnects; enables full client-server transaction robustness `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Spreads transaction load across multiple servers; proven effective for data-intensive apps `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Four-tier: browser client / web server (Messenger) / Transaction Server / database server `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Aberdeen recommends enterprises focus on suppliers tackling broad Internet challenges like Progress `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Java/J2EE became dominant enterprise internet platform by 2000; Progress 4GL relegated to legacy `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Positive user authentication + SecurID randomly generated access codes during secure transactions `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Generates information for runtime merge processing; allows web pages to change based on data `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Avoids head-to-head battles; sells via VAR/ISV; best fit RS/6000 uniprocessor or small SMP; modest scalability `[ps=4]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
-- multiple RDBMS via DataServer native drivers `[ps=3]` — [[study-aberdeen-1995-progress-software-profile]]
-- database-independent, multi-platform CADE targeting complex applications `[ps=3]` — [[study-aberdeen-1995-progress-software-profile]]
+- Proven technology; adds data-intensive application scalability via state/TP-monitor support plus CADE productivity `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
+- Progress 8.2 positioned to exploit Java and Web for new application building `[ps=4]` — [[study-progress-version-8-2-development-environment-3cadac]]
+- Recommended — brings new performance and scalability improvements to enterprise users `[ps=4]` — [[study-progress-version-8-2-development-environment-3cadac]]
+- Progress 8.0 edge for complex client-server via DataServer performance `[ps=3]` — [[study-aberdeen-1995-progress-software-profile]]
 - foreign-language translation support as competitive differentiator `[ps=3]` — [[study-aberdeen-1995-progress-software-profile]]
-- extends CADE to power users via Report Builder VPE `[ps=3]` — [[study-aberdeen-1995-progress-software-profile]]
+- first-generation limitations becoming visible `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
+- object classes, encapsulation, inheritance via SMARTOBJECT `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
+- OLE2, VBX, Browser, Combo-box, Print dialog, 3-D support `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
+- scalability, database-independence, lifecycle support, legacy migration `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
+- Bedford, MA; phone 617-280-4000 `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
+- SmartFolder, SmartBrowse, SmartViewer, SmartPanel, SmartQuery, SmartWindow, SmartDialog `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
+- team-programming features added in v8.0 `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
+- $753 million USD `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]

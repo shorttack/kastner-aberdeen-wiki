@@ -12,7 +12,7 @@ era: "1996-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Future release of SQL Server on future release of NT will support Very Large Memories `[ps=4]` — [[study-1997-microsoft-nt-scalability-day--the-e-6460e2]]
-- Oracle and Informix supported VLM on Digital Equipment's Unix on Alpha for over a year before Microsoft's announcement `[ps=2]` — [[study-1997-microsoft-nt-scalability-day--the-e-6460e2]]
+- Future release of SQL Server on future release of NT will support Very Large Memories `[ps=-1]` — [[study-1997-microsoft-nt-scalability-day--the-e-6460e2]]
+- Oracle and Informix supported VLM on Digital Equipment's Unix on Alpha for over a year before Microsoft's announcement `[ps=-1]` — [[study-1997-microsoft-nt-scalability-day--the-e-6460e2]]

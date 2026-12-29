@@ -12,7 +12,7 @@ era: "1978-present"
 lifecycle_at_study: "current"
 lifecycle_current: "active"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- 10x-15x more client and server CPU horsepower by 2001 `[ps=4]` — [[study-1996-sequent-38f0b1]]
-- x86 servers displaced most proprietary Unix and mainframe systems for enterprise workloads, confirming Intel-standard thesis `[ps=4]` — [[study-1996-sequent-38f0b1]]
-- Builds on Intel's highly competitive, highly economical microprocessors and SMP building-blocks `[ps=4]` — [[study-1996-sequent-38f0b1]]
+- Builds on Intel's highly competitive, highly economical microprocessors and SMP building-blocks `[ps=5]` — [[study-1996-sequent-38f0b1]]
 - By the time Kastner left Stratus in 1987, the x86 architecture was preparing to displace everything that had come before it. `[ps=4]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
+- 10x-15x more client and server CPU horsepower by 2001 `[ps=0]` — [[study-1996-sequent-38f0b1]]
+- x86 servers displaced most proprietary Unix and mainframe systems for enterprise workloads, confirming Intel-standard thesis `[ps=-1]` — [[study-1996-sequent-38f0b1]]

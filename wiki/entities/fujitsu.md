@@ -12,7 +12,7 @@ status: "active"
 successor: "Fujitsu Limited; PC business sold to Lenovo JV 2018"
 years_active: "1935-present"
 occurrence_count: 10
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -39,10 +39,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Partially confirmed — Fujitsu shipped some ORDBMS features but Informix Universal Server (1997) and Oracle 8 (1997) delivered first; ORDBMS absorbed into mainstream RDBMS `[ps=5]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
-- CA Ingres partnership with Fujitsu to deliver first ORDBMS in 1996 `[ps=2]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
 - 34117 `[ps=0]` — [[study-1998as400-1-146289]]
 - Y57883/tpmC `[ps=0]` — [[study-1998as400-1-146289]]
+- CA Ingres partnership with Fujitsu to deliver first ORDBMS in 1996 `[ps=0]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
+- Partially confirmed — Fujitsu shipped some ORDBMS features but Informix Universal Server (1997) and Oracle 8 (1997) delivered first; ORDBMS absorbed into mainstream RDBMS `[ps=-1]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
 - $3999 — [[study-dct-fujitsu-notebook-lineup-2002]]
 - $3999 — [[study-dct-fujitsu-notebook-lineup-2002]]
 - $1899 — [[study-dct-fujitsu-notebook-lineup-2002]]

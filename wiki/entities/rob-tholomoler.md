@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1990s"
 occurrence_count: 1
-prescience_max: 0.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- high `[ps=0]` — [[study-datamation-informix-dsa-ad-aberdeen-cite-a9f18d]]
+- high `[ps=4]` — [[study-datamation-informix-dsa-ad-aberdeen-cite-a9f18d]]

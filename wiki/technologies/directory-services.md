@@ -12,7 +12,7 @@ era: "1990s-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "mainstream"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- LDAP and meta-directory fall far short of what is needed `[ps=4]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
+- LDAP and meta-directory fall far short of what is needed `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
 - Directory will become repository for desktop/system configs and instrumental in delivering QoS `[ps=4]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]

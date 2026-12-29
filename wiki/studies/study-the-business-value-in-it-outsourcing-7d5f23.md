@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.6
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 28
 ---
 
@@ -53,21 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] 1. Core competency focus; 2. Cost savings; 3. IT resource constraints; 4. Time-to-market; 5. Culture wars `[ps=4]`
-- [OBS-004] 50-67% of IT outsourcing contracts running at sub-optimal levels `[ps=4]`
-- [OBS-005] 5-10% of multi-million dollar IT outsourcing agreements driving all anticipated business value `[ps=4]`
-- [OBS-010] Poor scope understanding; inaccurate internal metrics; business changes over time away from contract terms `[ps=4]`
+- [OBS-013] Misjudging ability to manage outsourcer; poor SLA metrics; confusing low cost with value; inflexible contract language `[ps=5]`
+- [OBS-019] Saving money: most expected benefit; palming off dysfunctional IT on naïve outsourcer is a pipe dream `[ps=5]`
 - [OBS-011] Cannot name a single company that outsourced IT without learning painful lessons `[ps=4]`
-- [OBS-013] Misjudging ability to manage outsourcer; poor SLA metrics; confusing low cost with value; inflexible contract language `[ps=4]`
-- [OBS-015] 50-67% of contracts sub-optimal; only 5-10% fully optimal `[ps=4]`
-- [OBS-017] Ranges from simple app outsourcing (e-mail) to full BPO of major processes (general ledger, accounts payable) `[ps=4]`
-- [OBS-018] High; prior research indicates widespread dissatisfaction with outsourcing `[ps=4]`
-- [OBS-019] Saving money: most expected benefit; palming off dysfunctional IT on naïve outsourcer is a pipe dream `[ps=4]`
-- [OBS-020] IT resource constraints: lack of talent, costly talent, staff turnover, wrong skill-sets `[ps=4]`
-- [OBS-022] Culture wars: LOB management fed up with IT intransigence; outsourcing as 'blow it up' nuclear option `[ps=4]`
-- [OBS-023] 50% of Best-in-Class measure ROI after every application change vs. 25% for Laggards `[ps=3]`
-- [OBS-027] Over half of the companies rated best-in-class using Aberdeen’s IT maturity model measure ROI after every change, contrasted with over a third of the average and over half the laggard IT organizations. `[ps=2]`
-- [OBS-006] 56% measure ROI after every application change `[ps=1]`
+- [OBS-015] 50-67% of contracts sub-optimal; only 5-10% fully optimal `[ps=3]`
+- [OBS-018] High; prior research indicates widespread dissatisfaction with outsourcing `[ps=3]`
 - [OBS-002] Many enterprises have never done a serious make-or-buy outsourcing decision on any IT segment `[ps=0]`
 - [OBS-003] Up to 30% of IT outsourcing engagements `[ps=0]`
 - [OBS-007] 25% measure after each upgrade; 25% sometimes; 50% never `[ps=0]`
@@ -77,4 +67,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-014] Global 5000 companies across all industries, all sizes `[ps=0]`
 - [OBS-016] [UNVERIFIED] `[ps=0]`
 - [OBS-021] Time-to-market concern in highly competitive industries where IT agility is critical `[ps=0]`
+- [OBS-022] Culture wars: LOB management fed up with IT intransigence; outsourcing as 'blow it up' nuclear option `[ps=0]`
 - [OBS-024] Best-in-Class: 20% of respondents; Average: 50%; Laggard: 30% `[ps=0]`
+- [OBS-025] Aberdeen tracking IT planning and outsourcing issues quantitatively since 2004 `[ps=0]`
+- [OBS-026] Figure 1 depicts IT maturity as measured by the frequency of measuring ROI after a software application upgrade or change. `[ps=0]`
+- [OBS-001] 1. Core competency focus; 2. Cost savings; 3. IT resource constraints; 4. Time-to-market; 5. Culture wars `[ps=-1]`
+- [OBS-004] 50-67% of IT outsourcing contracts running at sub-optimal levels `[ps=-1]`
+- [OBS-005] 5-10% of multi-million dollar IT outsourcing agreements driving all anticipated business value `[ps=-1]`
+- [OBS-006] 56% measure ROI after every application change `[ps=-1]`
+- [OBS-010] Poor scope understanding; inaccurate internal metrics; business changes over time away from contract terms `[ps=-1]`
+- [OBS-017] Ranges from simple app outsourcing (e-mail) to full BPO of major processes (general ledger, accounts payable) `[ps=-1]`
+- [OBS-020] IT resource constraints: lack of talent, costly talent, staff turnover, wrong skill-sets `[ps=-1]`

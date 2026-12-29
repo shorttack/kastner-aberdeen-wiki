@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.53
+prescience_mean: 3.75
 prescience_obs_count: 22
 ---
 
@@ -53,25 +53,25 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-016] Networking spending in SMB market will grow as workgroup applications drive bandwidth needs `[ps=5]`
-- [OBS-017] 100VG lost to 100Base-T as dominant fast Ethernet standard; 100Base-T became universal by late 1990s `[ps=5]`
-- [OBS-018] HP Workgroup Networks Division reorganized; ProCurve brand emerged for HP networking; HPE later acquired Aruba (2015) and Juniper (2025) `[ps=5]`
-- [OBS-019] SMB networking market grew strongly through late 1990s-2000s; switched Ethernet dominated; HP ProCurve was successful `[ps=5]`
-- [OBS-006] Mixed Environments: technology hodgepodge requiring interoperability; varying speed and performance needs `[ps=4]`
-- [OBS-007] Group Decision-Making: augmented by consensus rather than single IT expert directive `[ps=4]`
-- [OBS-009] Workgroup-first: workgroups as building blocks for enterprise networks; standards-based interoperability `[ps=4]`
+- [OBS-009] Workgroup-first: workgroups as building blocks for enterprise networks; standards-based interoperability `[ps=5]`
+- [OBS-010] Full solution set: connectivity products, PCs, printers, servers, scanners, network management as complete workgroup solution `[ps=4]`
+- [OBS-012] Market success in both Windows and Unix versions; backed by exemplary service and support `[ps=4]`
 - [OBS-014] Timing is right for HP's approach; workgroup-ready networking solutions will define next purchase wave `[ps=4]`
-- [OBS-001] Leader in 10Base-T stackable hubs, high-speed hubs, NICs, and network printers `[ps=3]`
+- [OBS-022] Corporations gravitating to one-stop solutions; HP full solution set positions well for this trend `[ps=4]`
 - [OBS-003] 10Base-T (10 Mbps) too slow for multimedia/videoconferencing; driving demand for 100VG and 100Base-T `[ps=3]`
-- [OBS-005] Lack of Pre-Planning: networks built department by department with no coordination or uniformity `[ps=3]`
-- [OBS-008] Guerrilla Networking: constrained budgets; resourceful network managers wearing many hats `[ps=3]`
-- [OBS-010] Full solution set: connectivity products, PCs, printers, servers, scanners, network management as complete workgroup solution `[ps=3]`
-- [OBS-011] Scalable 10/100 Mbps; shared and switched configurations; supported by HP `[ps=3]`
-- [OBS-012] Market success in both Windows and Unix versions; backed by exemplary service and support `[ps=3]`
+- [OBS-015] 100VG will remain relevant for SMB workgroup upgrades alongside 100Base-T `[ps=3]`
 - [OBS-020] HP's networking vision firmly taps into market realities; workgroup premise confirmed by customer interviews `[ps=3]`
-- [OBS-021] Low maintenance, standardized equipment, easy installation, reliability, good security; 5-year technology life expectancy `[ps=3]`
-- [OBS-022] Corporations gravitating to one-stop solutions; HP full solution set positions well for this trend `[ps=3]`
-- [OBS-015] 100VG will remain relevant for SMB workgroup upgrades alongside 100Base-T `[ps=1]`
 - [OBS-002] Small to mid-sized organizations; networks 50 to 1,000+ nodes `[ps=0]`
 - [OBS-004] Home-Grown: networks designed in-house due to limited resources; wiring done by maintenance staff `[ps=0]`
 - [OBS-013] HP leader in 10Base-T hub market; contributed to 10Base-T wiring standards `[ps=0]`
+- [OBS-016] Networking spending in SMB market will grow as workgroup applications drive bandwidth needs `[ps=0]`
+- [OBS-001] Leader in 10Base-T stackable hubs, high-speed hubs, NICs, and network printers `[ps=-1]`
+- [OBS-005] Lack of Pre-Planning: networks built department by department with no coordination or uniformity `[ps=-1]`
+- [OBS-006] Mixed Environments: technology hodgepodge requiring interoperability; varying speed and performance needs `[ps=-1]`
+- [OBS-007] Group Decision-Making: augmented by consensus rather than single IT expert directive `[ps=-1]`
+- [OBS-008] Guerrilla Networking: constrained budgets; resourceful network managers wearing many hats `[ps=-1]`
+- [OBS-011] Scalable 10/100 Mbps; shared and switched configurations; supported by HP `[ps=-1]`
+- [OBS-017] 100VG lost to 100Base-T as dominant fast Ethernet standard; 100Base-T became universal by late 1990s `[ps=-1]`
+- [OBS-018] HP Workgroup Networks Division reorganized; ProCurve brand emerged for HP networking; HPE later acquired Aruba (2015) and Juniper (2025) `[ps=-1]`
+- [OBS-019] SMB networking market grew strongly through late 1990s-2000s; switched Ethernet dominated; HP ProCurve was successful `[ps=-1]`
+- [OBS-021] Low maintenance, standardized equipment, easy installation, reliability, good security; 5-year technology life expectancy `[ps=-1]`

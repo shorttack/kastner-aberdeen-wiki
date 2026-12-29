@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Q1 2003 spring quarter will force price cuts to move inventory `[ps=5]` — [[study-dct-intel-processor-prices-2003-01]]
-- Back-to-school period had best PC deals; Christmas saw price increases `[ps=3]` — [[study-dct-intel-processor-prices-2003-01]]
+- Back-to-school period had best PC deals; Christmas saw price increases `[ps=-1]` — [[study-dct-intel-processor-prices-2003-01]]

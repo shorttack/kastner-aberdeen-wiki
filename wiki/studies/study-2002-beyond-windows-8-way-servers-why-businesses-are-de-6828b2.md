@@ -16,11 +16,11 @@ source_file: "2002 Beyond Windows 8-Way Servers_ Why Businesses Are Deploying th
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.18
+prescience_mean: null
 prescience_obs_count: 14
 ---
 
@@ -53,17 +53,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Virtualization (VMware) and cloud (AWS) realized re-centralization at massive scale `[ps=5]`
-- [OBS-001] Organizations have hundreds to thousands of small underutilized servers `[ps=4]`
-- [OBS-005] Bring applications onto fewer larger servers `[ps=4]`
-- [OBS-006] Bring databases onto fewer larger servers `[ps=4]`
-- [OBS-007] Consolidate services for operational control `[ps=4]`
-- [OBS-010] ES7000 line continued through decade; Unisys remained active enterprise IT vendor `[ps=3]`
-- [OBS-012] Key OS platform for high-end x86 multi-processor consolidation `[ps=3]`
-- [OBS-004] Primary Windows-based re-centralization platform for enterprises above 8-way `[ps=2]`
-- [OBS-008] Highly reliable servers reduce downtime vs. distributed small servers `[ps=2]`
-- [OBS-009] IT buyers choosing ES7000 for Windows re-centralization `[ps=2]`
-- [OBS-013] Industry standard server architecture enabling 32-way SMP via ES7000 CMP design `[ps=2]`
-- [OBS-002] One of today's top IT initiatives `[ps=0]`
+- [OBS-002] One of today's top IT initiatives `[ps=5]`
+- [OBS-009] IT buyers choosing ES7000 for Windows re-centralization `[ps=3]`
 - [OBS-003] 32-way CMP (cellular multiprocessor) server; Windows 2000 Datacenter-certified `[ps=0]`
 - [OBS-014] Set mySAP.com performance record running Windows 2000 Datacenter + SQL Server 2000 `[ps=0]`
+- [OBS-001] Organizations have hundreds to thousands of small underutilized servers `[ps=-1]`
+- [OBS-004] Primary Windows-based re-centralization platform for enterprises above 8-way `[ps=-1]`
+- [OBS-005] Bring applications onto fewer larger servers `[ps=-1]`
+- [OBS-006] Bring databases onto fewer larger servers `[ps=-1]`
+- [OBS-007] Consolidate services for operational control `[ps=-1]`
+- [OBS-008] Highly reliable servers reduce downtime vs. distributed small servers `[ps=-1]`
+- [OBS-010] ES7000 line continued through decade; Unisys remained active enterprise IT vendor `[ps=-1]`
+- [OBS-011] Virtualization (VMware) and cloud (AWS) realized re-centralization at massive scale `[ps=-1]`
+- [OBS-012] Key OS platform for high-end x86 multi-processor consolidation `[ps=-1]`
+- [OBS-013] Industry standard server architecture enabling 32-way SMP via ES7000 CMP design `[ps=-1]`

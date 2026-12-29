@@ -16,11 +16,11 @@ source_file: "1997 Digital & Oracle_s NCI_ Partners in Practical Network Computi
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.93
+prescience_mean: 4.0
 prescience_obs_count: 27
 ---
 
@@ -56,27 +56,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-018] NetPC will have little change on PC direction over 18 months `[ps=5]`
-- [OBS-022] Compaq acquired DEC for $9.6 billion in June 1998, the largest tech acquisition at the time, as predicted. `[ps=5]`
-- [OBS-025] Oracle acquired Sun Microsystems for $7.4 billion, completed January 2010, as predicted. `[ps=5]`
-- [OBS-009] Public-private key auth, digital signatures, bank balances `[ps=4]`
-- [OBS-024] The NC architectural thesis was vindicated by cloud computing (Google Chromebook 2011, AWS/Azure cloud desktops, VDI/DaaS). The vision of centralized computing with thin clients was realized approximately 12-15 years after the NC concept failed. `[ps=4]`
-- [OBS-021] Oracle shut down NCI (Network Computer Inc.) in 1999 after spending approximately $175 million. The NC concept failed in the 1997-1999 timeframe as predicted. `[ps=3]`
-- [OBS-026] Intel replaced StrongARM with XScale architecture in 2000. XScale dominated Pocket PCs and PDAs until ARM Cortex architecture superseded it circa 2007. `[ps=3]`
-- [OBS-006] Most comprehensive NC software suite in industry `[ps=2]`
-- [OBS-013] Software integrator for OEM hardware partners `[ps=2]`
-- [OBS-015] Strong synergy; better than either alone `[ps=2]`
-- [OBS-017] NCs are practical choice; no-brainer for terminal replacements `[ps=2]`
-- [OBS-019] Sufficient headroom for 5-year depreciation including video/Internet telephony `[ps=2]`
-- [OBS-016] Likely to be viewed as one of the premier NC solutions by end of 1997 `[ps=1]`
-- [OBS-020] Digital has opportunity to become one of NC industry's overall hardware leaders in 1997 `[ps=1]`
+- [OBS-007] Wolf in sheep's clothing `[ps=4]`
+- [OBS-019] Sufficient headroom for 5-year depreciation including video/Internet telephony `[ps=4]`
+- [OBS-017] NCs are practical choice; no-brainer for terminal replacements `[ps=3]`
 - [OBS-001] $5,000–$15,000 `[ps=0]`
 - [OBS-002] 4th highest volume worldwide `[ps=0]`
 - [OBS-003] Under $50 `[ps=0]`
 - [OBS-004] ~6 watts `[ps=0]`
 - [OBS-005] >2x throughput `[ps=0]`
-- [OBS-007] Wolf in sheep's clothing `[ps=0]`
+- [OBS-006] Most comprehensive NC software suite in industry `[ps=0]`
 - [OBS-008] Less than 500K `[ps=0]`
 - [OBS-010] 10 (Ten Commandments) `[ps=0]`
 - [OBS-011] $125 `[ps=0]`
 - [OBS-012] NC manufactured by Funai and Aranex; distributed via terminal channels `[ps=0]`
 - [OBS-014] Financial services, broad service industry, manufacturing floor, field service `[ps=0]`
+- [OBS-015] Strong synergy; better than either alone `[ps=0]`
+- [OBS-016] Likely to be viewed as one of the premier NC solutions by end of 1997 `[ps=0]`
+- [OBS-020] Digital has opportunity to become one of NC industry's overall hardware leaders in 1997 `[ps=0]`
+- [OBS-023] Intel acquired DEC's semiconductor division (Hudson fab) and StrongARM technology for $700 million as part of patent lawsuit settlement in October 1997. Intel shipped StrongARM SA-1100 in 1998. `[ps=0]`
+- [OBS-027] Dumb terminals and Intel 286/386/486 PCs unable to run Windows 95 `[ps=0]`
+- [OBS-009] Public-private key auth, digital signatures, bank balances `[ps=-1]`
+- [OBS-013] Software integrator for OEM hardware partners `[ps=-1]`
+- [OBS-021] Oracle shut down NCI (Network Computer Inc.) in 1999 after spending approximately $175 million. The NC concept failed in the 1997-1999 timeframe as predicted. `[ps=-1]`
+- [OBS-022] Compaq acquired DEC for $9.6 billion in June 1998, the largest tech acquisition at the time, as predicted. `[ps=-1]`
+- [OBS-024] The NC architectural thesis was vindicated by cloud computing (Google Chromebook 2011, AWS/Azure cloud desktops, VDI/DaaS). The vision of centralized computing with thin clients was realized approximately 12-15 years after the NC concept failed. `[ps=-1]`

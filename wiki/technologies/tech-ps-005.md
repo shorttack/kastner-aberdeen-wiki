@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "Emerging"
 lifecycle_current: "Defunct"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Business users build their own web-based views of desired data independently of IS `[ps=4]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
+- Business users build their own web-based views of desired data independently of IS `[ps=-1]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]

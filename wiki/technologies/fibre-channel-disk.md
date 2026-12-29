@@ -12,7 +12,7 @@ era: "2003"
 lifecycle_at_study: "dominant"
 lifecycle_current: "unknown"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Lower capacity and much higher cost vs ATA; misused for inactive fixed content `[ps=4]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
+- Lower capacity and much higher cost vs ATA; misused for inactive fixed content `[ps=5]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
 - >$100,000 off deals formerly $500,000+ `[ps=0]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]

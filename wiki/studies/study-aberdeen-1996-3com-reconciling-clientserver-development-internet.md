@@ -16,11 +16,11 @@ source_file: "1996 3Com_ Reconciling Client_Server Development and the Internet 
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.67
+prescience_mean: 4.43
 prescience_obs_count: 25
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-002] simple_data_viewing_printing_email `[ps=5]`
+- [OBS-004] not_suited_for_complex_transactions `[ps=5]`
+- [OBS-010] moving_to_app_server_partitioning `[ps=5]`
+- [OBS-012] predefined_db_queries_hr `[ps=5]`
+- [OBS-014] 1990s_client_for_the_masses `[ps=5]`
 - [OBS-016] net_development_seeming_important `[ps=5]`
-- [OBS-018] acquired_by_hp_2_7b `[ps=5]`
 - [OBS-019] internet_info_services_becoming_imperative `[ps=5]`
-- [OBS-005] j2ee_dominates_enterprise `[ps=4]`
+- [OBS-021] ideal_for_catalogs_product_literature `[ps=5]`
+- [OBS-022] look_anew_at_best_cs_tool_suppliers `[ps=5]`
 - [OBS-008] web_enabled_cs_tools_will_win `[ps=4]`
-- [OBS-010] moving_to_app_server_partitioning `[ps=4]`
-- [OBS-011] j2ee_iis_apache_confirmed `[ps=4]`
-- [OBS-015] web_enable_cs_tools_single_strategy `[ps=4]`
-- [OBS-021] ideal_for_catalogs_product_literature `[ps=4]`
-- [OBS-024] tcp_ip_opens_doors_to_suppliers `[ps=4]`
 - [OBS-025] blend_cs_ergonomics_with_free_net_data `[ps=4]`
-- [OBS-009] mixed_cs_tools_evolved_web_enabled `[ps=3]`
-- [OBS-020] sessions_intrinsic_to_cs_not_browser `[ps=3]`
-- [OBS-004] not_suited_for_complex_transactions `[ps=1]`
-- [OBS-007] as2_ietf_standard_2002 `[ps=1]`
+- [OBS-003] complex_olap_oltp_data_management `[ps=3]`
+- [OBS-006] 5_years `[ps=3]`
+- [OBS-024] tcp_ip_opens_doors_to_suppliers `[ps=3]`
 - [OBS-001] massive_enterprise_investments `[ps=0]`
-- [OBS-002] simple_data_viewing_printing_email `[ps=0]`
-- [OBS-003] complex_olap_oltp_data_management `[ps=0]`
-- [OBS-006] 5_years `[ps=0]`
-- [OBS-012] predefined_db_queries_hr `[ps=0]`
 - [OBS-013] emerging_labor_saving_hybrid_apps `[ps=0]`
-- [OBS-014] 1990s_client_for_the_masses `[ps=0]`
+- [OBS-015] web_enable_cs_tools_single_strategy `[ps=0]`
 - [OBS-017] 3com_sponsored_report `[ps=0]`
-- [OBS-022] look_anew_at_best_cs_tool_suppliers `[ps=0]`
 - [OBS-023] web_server_to_app_server_partitioning `[ps=0]`
+- [OBS-005] j2ee_dominates_enterprise `[ps=-1]`
+- [OBS-007] as2_ietf_standard_2002 `[ps=-1]`
+- [OBS-009] mixed_cs_tools_evolved_web_enabled `[ps=-1]`
+- [OBS-011] j2ee_iis_apache_confirmed `[ps=-1]`
+- [OBS-018] acquired_by_hp_2_7b `[ps=-1]`
+- [OBS-020] sessions_intrinsic_to_cs_not_browser `[ps=-1]`

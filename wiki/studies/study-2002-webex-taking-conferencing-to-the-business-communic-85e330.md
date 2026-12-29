@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.8
+prescience_mean: 4.12
 prescience_obs_count: 17
 ---
 
@@ -55,20 +55,20 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-013] Considerable market for internal training addressable by WebEx Training Center `[ps=5]`
+- [OBS-010] Utility-grade conferencing infrastructure as competitive moat `[ps=5]`
 - [OBS-014] Web-based business communications as complement/successor to videoconferencing `[ps=5]`
-- [OBS-015] Cisco completed tender offer for WebEx May 22 2007 at $57/share `[ps=5]`
-- [OBS-016] PlaceWare acquired by Microsoft in 2003 and became Office Live Meeting `[ps=5]`
-- [OBS-001] Market leader in data-rich online business meetings `[ps=4]`
-- [OBS-003] Core platform for live data-rich online business meetings `[ps=4]`
-- [OBS-004] Live remote hands-on customer technical support service `[ps=4]`
-- [OBS-005] Large online events and web seminars service `[ps=4]`
-- [OBS-006] Rolling out April 2002 to address considerable internal training market `[ps=4]`
-- [OBS-011] Covers data-rich online meetings, remote support, large events, and training `[ps=4]`
-- [OBS-017] WebEx positioned as business communications summit — top-tier utility infrastructure `[ps=4]`
-- [OBS-012] Market for online business meetings growing; WebEx best positioned `[ps=3]`
-- [OBS-002] Uniquely used by WebEx; ideally suited for live data-rich business communications `[ps=2]`
-- [OBS-008] Private-network infrastructure approach uniquely positions WebEx as long-term leader `[ps=2]`
-- [OBS-010] Utility-grade conferencing infrastructure as competitive moat `[ps=2]`
+- [OBS-013] Considerable market for internal training addressable by WebEx Training Center `[ps=3.5]`
+- [OBS-002] Uniquely used by WebEx; ideally suited for live data-rich business communications `[ps=3]`
 - [OBS-007] WebEx Training Center launched April 2002 as predicted `[ps=0]`
 - [OBS-009] $3.2 billion acquisition at $57/share in May 2007 `[ps=0]`
+- [OBS-001] Market leader in data-rich online business meetings `[ps=-1]`
+- [OBS-003] Core platform for live data-rich online business meetings `[ps=-1]`
+- [OBS-004] Live remote hands-on customer technical support service `[ps=-1]`
+- [OBS-005] Large online events and web seminars service `[ps=-1]`
+- [OBS-006] Rolling out April 2002 to address considerable internal training market `[ps=-1]`
+- [OBS-008] Private-network infrastructure approach uniquely positions WebEx as long-term leader `[ps=-1]`
+- [OBS-011] Covers data-rich online meetings, remote support, large events, and training `[ps=-1]`
+- [OBS-012] Market for online business meetings growing; WebEx best positioned `[ps=-1]`
+- [OBS-015] Cisco completed tender offer for WebEx May 22 2007 at $57/share `[ps=-1]`
+- [OBS-016] PlaceWare acquired by Microsoft in 2003 and became Office Live Meeting `[ps=-1]`
+- [OBS-017] WebEx positioned as business communications summit — top-tier utility infrastructure `[ps=-1]`

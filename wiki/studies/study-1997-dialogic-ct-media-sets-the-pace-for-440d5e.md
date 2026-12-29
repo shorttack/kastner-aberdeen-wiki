@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.23
+prescience_mean: 4.0
 prescience_obs_count: 25
 ---
 
@@ -55,19 +55,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-021] ECTF S.100 framework was ultimately superseded by H.323 and SIP VoIP standards. CT Media was not the long-term standard; SIP became the dominant telephony protocol by 2005-2010. `[ps=5]`
-- [OBS-022] The CT/telecom software market expanded dramatically through open standards, primarily VoIP rather than ECTF S.100. Market expansion was confirmed but via different standards than originally anticipated. `[ps=5]`
-- [OBS-023] Brooktrout was acquired by EAS Group in 2005, merged into Cantata Technology, then acquired by Dialogic Group in 2007, matching the predicted acquisition path exactly. `[ps=5]`
-- [OBS-024] ECTF S.300 and S.400 standards never achieved significant market adoption. VoIP/SIP architecture replaced the ECTF framework before these standards gained traction. `[ps=5]`
-- [OBS-011] Standards-based customer demand `[ps=4]`
-- [OBS-018] CT will transition to broader market via open standards `[ps=4]`
-- [OBS-012] Business decision not just technology choice `[ps=3]`
-- [OBS-014] Open platform / ecosystem enabler `[ps=3]`
-- [OBS-013] CT Media will expand the CT market `[ps=2]`
-- [OBS-020] Intel acquired Dialogic for approximately $780 million in 1999, validating Aberdeen's assessment of CT infrastructure value. `[ps=2]`
-- [OBS-025] De facto call control standard `[ps=2]`
-- [OBS-016] Will become the standard open CT middleware `[ps=1]`
-- [OBS-017] S.100 will prevail as CT media API standard `[ps=1]`
+- [OBS-012] Business decision not just technology choice `[ps=5]`
+- [OBS-018] CT will transition to broader market via open standards `[ps=5]`
+- [OBS-013] CT Media will expand the CT market `[ps=4]`
+- [OBS-014] Open platform / ecosystem enabler `[ps=4]`
+- [OBS-017] S.100 will prevail as CT media API standard `[ps=4]`
+- [OBS-016] Will become the standard open CT middleware `[ps=3]`
+- [OBS-025] De facto call control standard `[ps=3]`
 - [OBS-001] 2000000 `[ps=0]`
 - [OBS-002] 2000 `[ps=0]`
 - [OBS-003] 74 `[ps=0]`
@@ -80,3 +74,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] Complete `[ps=0]`
 - [OBS-015] Founding member `[ps=0]`
 - [OBS-019] S.100 support by 1998 `[ps=0]`
+- [OBS-011] Standards-based customer demand `[ps=-1]`
+- [OBS-020] Intel acquired Dialogic for approximately $780 million in 1999, validating Aberdeen's assessment of CT infrastructure value. `[ps=-1]`
+- [OBS-021] ECTF S.100 framework was ultimately superseded by H.323 and SIP VoIP standards. CT Media was not the long-term standard; SIP became the dominant telephony protocol by 2005-2010. `[ps=-1]`
+- [OBS-022] The CT/telecom software market expanded dramatically through open standards, primarily VoIP rather than ECTF S.100. Market expansion was confirmed but via different standards than originally anticipated. `[ps=-1]`
+- [OBS-023] Brooktrout was acquired by EAS Group in 2005, merged into Cantata Technology, then acquired by Dialogic Group in 2007, matching the predicted acquisition path exactly. `[ps=-1]`
+- [OBS-024] ECTF S.300 and S.400 standards never achieved significant market adoption. VoIP/SIP architecture replaced the ECTF framework before these standards gained traction. `[ps=-1]`

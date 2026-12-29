@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Sybase (merged 1995 for $940M); Sybase then acquired by SAP (2010)"
 years_active: "1974-1994"
 occurrence_count: 12
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -39,8 +39,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- acquired by Sybase 1995; then SAP 2010; PowerBuilder continues as Appeon PowerBuilder `[ps=5]` — [[study-aberdeen-1995-commercial-messaging]]
-- PowerBuilder cited as high-end CADE competitor; strong in corporate IS but lacks Oracle's database integration depth `[ps=4]` — [[study-1997-oracle-developer-2000-client-server-development-en-5f98ce]]
-- Leading Windows RAD tool; strong but at risk from internet transition `[ps=4]` — [[study-1997-unify-vision-8fcfc3]]
-- PowerBuilder with S-Designor is a competing high-end development tool with application partitioning support `[ps=3]` — [[study-1997-oracle-designer-2000-3201a7]]
+- PowerBuilder cited as high-end CADE competitor; strong in corporate IS but lacks Oracle's database integration depth `[ps=3]` — [[study-1997-oracle-developer-2000-client-server-development-en-5f98ce]]
 - Leading Windows GUI builder for PC development `[ps=0]` — [[study-nti-5-development-toolsets-0e71c5]]
+- PowerBuilder with S-Designor is a competing high-end development tool with application partitioning support `[ps=-1]` — [[study-1997-oracle-designer-2000-3201a7]]
+- Leading Windows RAD tool; strong but at risk from internet transition `[ps=-1]` — [[study-1997-unify-vision-8fcfc3]]
+- acquired by Sybase 1995; then SAP 2010; PowerBuilder continues as Appeon PowerBuilder `[ps=-1]` — [[study-aberdeen-1995-commercial-messaging]]

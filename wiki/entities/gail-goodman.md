@@ -12,9 +12,9 @@ status: "Deferred Review"
 successor: "Deferred Review"
 years_active: "1990s"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Gail Goodman
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Goodman (Open Market VP): Internet Commerce DataBlade brings e-commerce into Universal Server natively — [[study-informix-universal-server-launch-object-relational-fb2cd4]]
+- Goodman (Open Market VP): Internet Commerce DataBlade brings e-commerce into Universal Server natively `[ps=0]` — [[study-informix-universal-server-launch-object-relational-fb2cd4]]

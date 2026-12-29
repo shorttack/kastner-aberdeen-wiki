@@ -12,7 +12,7 @@ status: "unknown"
 successor: ""
 years_active: ""
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- 3-6 month design cycles leveraging feature-rich semiconductor reference designs; Chinese contract manufacturing; low overhead; fluid organization — versus historic CE: 2-year cycles, backward integration, heavy overhead, ponderous structures `[ps=5]` — [[study-dct-dceit-practice-v6-2002]]
+- 3-6 month design cycles leveraging feature-rich semiconductor reference designs; Chinese contract manufacturing; low overhead; fluid organization — versus historic CE: 2-year cycles, backward integration, heavy overhead, ponderous structures `[ps=3]` — [[study-dct-dceit-practice-v6-2002]]

@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 9
 prescience_max: 5.0
-prescience_mean: 3.38
+prescience_mean: 4.08
 prescience_obs_count: 26
 ---
 
@@ -49,23 +49,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Decision support requires RDBMS foundation with greater speed and scalability `[ps=5]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
 - RDBMS-leveraging ROLAP approach will be preferred over standalone MOLAP for large-scale deployments `[ps=5]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
-- Confirmed: All major RDBMS vendors (Oracle, SQL Server, DB2) added OLAP/CUBE extensions by 2000; Microsoft SQL Server Analysis Services (1998); Oracle OLAP option; SAP BW (1997) `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- Decision support requires RDBMS foundation with greater speed and scalability `[ps=4]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
+- maintains IS mandate for open-systems computing `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- Aberdeen predicts RDBMS vendors will incorporate OLAP capabilities, leading to convergence of relational and multidimensional analysis `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- Relational OLAP identified as critical next-generation DORS capability `[ps=5]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
+- NCR (infrastructure + consulting + industry templates) + MicroStrategy (ROLAP toolset) = 'warehouse-supplier synergy' model for enterprise Web DSS `[ps=5]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
 - ROLAP tools must adapt quickly to user population growth and data volume increases `[ps=4]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
-- ROLAP largely won for large-scale enterprise deployments; Microsoft SSAS (MOLAP) won SME; Essbase/Oracle maintained niche `[ps=4]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
+- datamarts in 3 years `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - new breed of data-mining applications within 2 years `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - adopt ROLAP as next logical step `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- multi-tier scalable architecture `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- Confirmed: ROLAP-enabled data mining wave materialized; MicroStrategy went public 1998 at multi-billion valuation; data warehouse market grew dramatically 1996-2000 `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- Aberdeen predicts RDBMS vendors will incorporate OLAP capabilities, leading to convergence of relational and multidimensional analysis `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- Relational OLAP identified as critical next-generation DORS capability `[ps=4]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
-- ROLAP leverages mainstream scalable-parallel RDBMSs; eliminates need for enterprise to maintain non-mainstream technologies; benefits from hardware parallelism innovations `[ps=4]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
-- Confirmed: scalability and automatic metadata management became top BI tool criteria; Tableau/Looker/SSAS validated `[ps=3]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
-- 7 layers in ROLAP architecture `[ps=3]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - Aberdeen predicts ROLAP will generate a new wave of data-mining applications within 2 years (by 1997) `[ps=3]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- Internet/Intranets, relational OLAP, universal servers, workgroup servers `[ps=3]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
-- ROLAP became the dominant architecture for modern EPM tools; Oracle, SAP, IBM all moved to RDBMS-based approaches; proprietary MOLAP engines declined; Aberdeen's assessment proved correct `[ps=3]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
-- Relational OLAP + HTML + Web server + cache-enhanced SQL = multidimensional analysis on the Web; MicroStrategy and Information Advantage leading implementations `[ps=3]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
-- NCR (infrastructure + consulting + industry templates) + MicroStrategy (ROLAP toolset) = 'warehouse-supplier synergy' model for enterprise Web DSS `[ps=3]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
 - rapid expansion as ROLAP absorbed by data-mining enterprises `[ps=2]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- ROLAP leverages mainstream scalable-parallel RDBMSs; eliminates need for enterprise to maintain non-mainstream technologies; benefits from hardware parallelism innovations `[ps=2]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
+- today ROLAP/RDBMS bitmap indexing+star schemas deliver order-of-magnitude complex-query speedups; further improvement requires UDT in core optimizer `[ps=0]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
+- Confirmed: scalability and automatic metadata management became top BI tool criteria; Tableau/Looker/SSAS validated `[ps=-1]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
+- ROLAP largely won for large-scale enterprise deployments; Microsoft SSAS (MOLAP) won SME; Essbase/Oracle maintained niche `[ps=-1]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
+- 7 layers in ROLAP architecture `[ps=-1]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- MicroStrategy+Informix cited as model partnership `[ps=-1]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- multi-tier scalable architecture `[ps=-1]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- Confirmed: ROLAP-enabled data mining wave materialized; MicroStrategy went public 1998 at multi-billion valuation; data warehouse market grew dramatically 1996-2000 `[ps=-1]` — [[study-aberdeen-1995-data-warehouse-olap]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 3.0
+prescience_mean: 3.42
 prescience_obs_count: 18
 ---
 
@@ -52,12 +52,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-004] Europe is as important as North America `[ps=4]`
-- [OBS-007] 85% of revenues through partners; solutions focus `[ps=4]`
-- [OBS-009] well tuned to SMB `[ps=4]`
+- [OBS-017] Linux is the lever for iSeries upgrades `[ps=4]`
+- [OBS-010] Europe is the key SMB battleground `[ps=3.5]`
 - [OBS-008] poor price-performance; pricey upgrades `[ps=3]`
-- [OBS-010] Europe is the key SMB battleground `[ps=2]`
-- [OBS-011] Server consolidation + Notes/WebSphere upgrade + mid-market ERP Navision + target <100-employee `[ps=2]`
-- [OBS-017] Linux is the lever for iSeries upgrades `[ps=2]`
+- [OBS-009] well tuned to SMB `[ps=3]`
+- [OBS-018] 'Freeze your AS/400. Go with Sun for new business apps and Edge (H1).' `[ps=3]`
 - [OBS-001] 450,000 machines `[ps=0]`
 - [OBS-002] $7.7B HW + $2.6B SW = 23% of IBM HW revenues `[ps=0]`
 - [OBS-003] $13.5B `[ps=0]`
@@ -68,4 +67,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-014] $400M `[ps=0]`
 - [OBS-015] $452M `[ps=0]`
 - [OBS-016] $92M `[ps=0]`
-- [OBS-018] 'Freeze your AS/400. Go with Sun for new business apps and Edge (H1).' `[ps=-1]`
+- [OBS-007] 85% of revenues through partners; solutions focus `[ps=-1]`
+- [OBS-011] Server consolidation + Notes/WebSphere upgrade + mid-market ERP Navision + target <100-employee `[ps=-1]`

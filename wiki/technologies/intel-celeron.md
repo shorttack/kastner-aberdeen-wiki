@@ -14,7 +14,7 @@ lifecycle_current: "legacy-supported"
 occurrence_count: 35
 prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 10
+prescience_obs_count: 12
 ---
 
 # Intel Celeron processor
@@ -39,16 +39,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Avoid Celeron-class or 233 MHz Pentium II inventory close-outs `[ps=4]` — [[study-1998-pc-impact-and-metadata-e2a169]]
-- Celeron CPUs consistently hold lowest price point under $600 `[ps=4]` — [[study-dct-intel-processor-prices-2003-01]]
-- not-recommended `[ps=2]` — [[study-1998-pc-impact-and-metadata-e2a169]]
-- Kastner identifies Intel Celeron attack as AMD's worst nightmare: $600 class previously an AMD toehold is now back in the hands of Celerons; $900 price category loaded with P4s after post-Thanksgiving AMD wins `[ps=2]` — [[study-dct-weekly-2003-01-05-mx]]
+- A few dollars can be saved with Celeron but not recommended over 2.0 GHz P4 for business `[ps=4]` — [[study-dct-business-2002-11-pc-deals-mx]]
+- not-recommended `[ps=3]` — [[study-1998-pc-impact-and-metadata-e2a169]]
 - active-budget-line `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]
 - 1.3 GHz Celeron -> 1.7 GHz Celeron at same price `[ps=0]` — [[study-dct-dceit-observations-2002-06]]
 - Intel Celeron PCs consistently priced under $600; Celeron 1.7 GHz under $450 after P4 1.8 GHz dropped to under $900 in August 2002 `[ps=0]` — [[study-dct-intel-processor-prices-2003-01-mx]]
 - Intel Celeron 1.8 GHz launched June 12 2002; Celeron 2.0 GHz launched August 26 2002; Celeron 2.0 GHz entered PC Deals $600 category in November 2002 `[ps=0]` — [[study-dct-intel-processor-prices-2003-01-mx]]
 - Gateway 300S offered with $100 off; competitive at $600 price point; 17-inch monitor add-on for $120; upgrades available to P4 1.8 GHz `[ps=0]` — [[study-dct-weekly-2002-11-03-mx]]
 - Gateway 300S upgraded to 2.0 GHz Celeron processor; Gateway continues specials on individual machines `[ps=0]` — [[study-dct-weekly-2002-11-17-mx]]
+- is occurring: the attack of the Intel Celerons. Our lowest price category, at $600, has been a toehold for AMD recently in the low-end of the value segment. Now i `[ps=0]` — [[study-dct-weekly-2003-01-05]]
+- Kastner identifies Intel Celeron attack as AMD's worst nightmare: $600 class previously an AMD toehold is now back in the hands of Celerons; $900 price category loaded with P4s after post-Thanksgiving AMD wins `[ps=0]` — [[study-dct-weekly-2003-01-05-mx]]
+- Avoid Celeron-class or 233 MHz Pentium II inventory close-outs `[ps=-1]` — [[study-1998-pc-impact-and-metadata-e2a169]]
+- Celeron CPUs consistently hold lowest price point under $600 `[ps=-1]` — [[study-dct-intel-processor-prices-2003-01]]
 - Compaq 6300US: $600 (2002-11-10) -> $450 (2003-01-25); delta $-150 (-25%); min $450 / max $650 over 9 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
 - Compaq Presario 4403US: $600 (2002-07-29) -> $650 (2002-10-06); delta $+50 (+8%); min $500 / max $700 over 7 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
 - Compaq Presario 4409CL: $750 (2002-09-15) -> $750 (2002-09-15); delta $+0 (+0%); min $750 / max $750 over 1 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
@@ -57,5 +59,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Compaq S4000NX: $420 (2003-07-06) -> $430 (2003-08-24); delta $+10 (+2%); min $400 / max $730 over 7 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
 - Compaq S4100NX: $500 (2003-06-22) -> $500 (2003-08-24); delta $+0 (+0%); min $500 / max $530 over 9 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
 - Dell Dimension 2200: $858 (2002-07-29) -> $848 (2002-08-11); delta $-10 (-1%); min $848 / max $858 over 2 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
-- Dell Dimension 2300: $809 (2002-08-18) -> $957 (2002-11-24); delta $+148 (+18%); min $639 / max $1099 over 29 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
-- Dell Dimension 2300LE: $589 (2002-08-18) -> $688 (2002-08-24); delta $+99 (+17%); min $589 / max $688 over 2 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]

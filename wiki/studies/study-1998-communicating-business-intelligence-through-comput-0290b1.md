@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.36
+prescience_mean: 4.33
 prescience_obs_count: 18
 ---
 
@@ -53,21 +53,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Use data network information to control routing and handling of telephone network messaging events `[ps=5]`
-- [OBS-008] Identified as new option beginning to challenge circuit-switched telephony `[ps=5]`
-- [OBS-011] Acquired by Cisco for approximately $2 billion in June 1999 `[ps=5]`
-- [OBS-012] Intel acquired Dialogic for $780 million in 1999 `[ps=5]`
-- [OBS-013] Nortel filed for bankruptcy January 2009; patents sold `[ps=5]`
-- [OBS-018] VoIP became dominant enterprise telephony protocol; traditional PBX market in sustained decline from 2008 `[ps=5]`
-- [OBS-001] Traditionally call-center only; now beginning enterprise-wide deployment `[ps=4]`
+- [OBS-010] Leader in software solutions for distributed voice call centers `[ps=5]`
 - [OBS-002] CTI will have large impact on traditional PBX telephony device market `[ps=4]`
-- [OBS-003] VoIP/packet-switched telephony replaced traditional PBX as dominant enterprise telephony by 2010 `[ps=4]`
-- [OBS-005] Use information embedded in telephony event to trigger activities in data network `[ps=4]`
-- [OBS-006] Deliver data in multiple formats (text/voice/video/images) combined with multiple messaging event types `[ps=4]`
-- [OBS-007] Emerging class of CTI platform redefining on-premise telephony architecture `[ps=4]`
-- [OBS-016] Strategic management of customers identified as primary driver of CTI adoption `[ps=4]`
-- [OBS-017] CTI will redefine how user organizations architect and build on-premise telephony networks `[ps=3]`
+- [OBS-017] CTI will redefine how user organizations architect and build on-premise telephony networks `[ps=4]`
 - [OBS-009] Emerging convergence trend for CTI `[ps=0]`
-- [OBS-010] Leader in software solutions for distributed voice call centers `[ps=0]`
 - [OBS-014] 16 CTI suppliers profiled `[ps=0]`
 - [OBS-015] $895 for 79-page report with 5 illustrations `[ps=0]`
+- [OBS-001] Traditionally call-center only; now beginning enterprise-wide deployment `[ps=-1]`
+- [OBS-003] VoIP/packet-switched telephony replaced traditional PBX as dominant enterprise telephony by 2010 `[ps=-1]`
+- [OBS-004] Use data network information to control routing and handling of telephone network messaging events `[ps=-1]`
+- [OBS-005] Use information embedded in telephony event to trigger activities in data network `[ps=-1]`
+- [OBS-006] Deliver data in multiple formats (text/voice/video/images) combined with multiple messaging event types `[ps=-1]`
+- [OBS-007] Emerging class of CTI platform redefining on-premise telephony architecture `[ps=-1]`
+- [OBS-008] Identified as new option beginning to challenge circuit-switched telephony `[ps=-1]`
+- [OBS-011] Acquired by Cisco for approximately $2 billion in June 1999 `[ps=-1]`
+- [OBS-012] Intel acquired Dialogic for $780 million in 1999 `[ps=-1]`
+- [OBS-013] Nortel filed for bankruptcy January 2009; patents sold `[ps=-1]`
+- [OBS-016] Strategic management of customers identified as primary driver of CTI adoption `[ps=-1]`
+- [OBS-018] VoIP became dominant enterprise telephony protocol; traditional PBX market in sustained decline from 2008 `[ps=-1]`

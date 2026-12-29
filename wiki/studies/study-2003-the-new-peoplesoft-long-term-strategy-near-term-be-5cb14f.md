@@ -16,11 +16,11 @@ source_file: "2003 The New PeopleSoft_ Long-Term Strategy_ Near-Term Benefits.pd
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.36
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 12
 ---
 
@@ -53,15 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Manufacturing, distribution (historically JDE strength) `[ps=5]`
-- [OBS-010] Acquired by Oracle December 2004 for $10.3B; long-term strategy terminated `[ps=5]`
-- [OBS-011] JDE EnterpriseOne remains actively sold and supported by Oracle as of 2026 `[ps=5]`
-- [OBS-012] PeopleSoft HCM and Financials modules still sold by Oracle under Oracle PeopleSoft brand `[ps=5]`
-- [OBS-001] Cross-industry capability expansion: each firm brings unique capabilities to previously underserved verticals `[ps=3]`
+- [OBS-001] Cross-industry capability expansion: each firm brings unique capabilities to previously underserved verticals `[ps=4]`
 - [OBS-004] Should note interesting cross-industry capabilities from merger — incremental value from existing suites `[ps=3]`
-- [OBS-005] Merger brings real value; consider combined portfolio for enterprise software selection `[ps=3]`
-- [OBS-008] Merger promises incremental value delivery from existing suites `[ps=3]`
-- [OBS-002] JDE brings real estate management to PeopleSoft's professional services customer base `[ps=2]`
-- [OBS-003] PeopleSoft brings strategic sourcing to JDE's manufacturing customer base `[ps=2]`
-- [OBS-009] Securing leadership position among global enterprise software vendors `[ps=1]`
 - [OBS-006] Professional services (historically PeopleSoft strength) `[ps=0]`
+- [OBS-002] JDE brings real estate management to PeopleSoft's professional services customer base `[ps=-1]`
+- [OBS-003] PeopleSoft brings strategic sourcing to JDE's manufacturing customer base `[ps=-1]`
+- [OBS-005] Merger brings real value; consider combined portfolio for enterprise software selection `[ps=-1]`
+- [OBS-007] Manufacturing, distribution (historically JDE strength) `[ps=-1]`
+- [OBS-008] Merger promises incremental value delivery from existing suites `[ps=-1]`
+- [OBS-009] Securing leadership position among global enterprise software vendors `[ps=-1]`
+- [OBS-010] Acquired by Oracle December 2004 for $10.3B; long-term strategy terminated `[ps=-1]`
+- [OBS-011] JDE EnterpriseOne remains actively sold and supported by Oracle as of 2026 `[ps=-1]`
+- [OBS-012] PeopleSoft HCM and Financials modules still sold by Oracle under Oracle PeopleSoft brand `[ps=-1]`

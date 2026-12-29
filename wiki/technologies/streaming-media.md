@@ -12,7 +12,7 @@ era: "1999-present"
 lifecycle_at_study: "growth"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- On-demand and live Web casting options enabling customer communication via Internet-based audio and video `[ps=4]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- On-demand and live Web casting options enabling customer communication via Internet-based audio and video `[ps=-1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]

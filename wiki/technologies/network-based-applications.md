@@ -12,7 +12,7 @@ era: "2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "evolved"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- requires new balance between architectural readiness and business value realization `[ps=4]` — [[study-next-steps-soa-2006-0fdea1]]
-- SOA on network requires new clarity of roles between application architect and network architect `[ps=3]` — [[study-next-steps-soa-2006-0fdea1]]
+- requires new balance between architectural readiness and business value realization `[ps=5]` — [[study-next-steps-soa-2006-0fdea1]]
+- SOA on network requires new clarity of roles between application architect and network architect `[ps=-1]` — [[study-next-steps-soa-2006-0fdea1]]

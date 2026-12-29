@@ -16,11 +16,11 @@ source_file: "1997 Bay Networks_ Concentrating on Remote Access pr.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: null
 prescience_obs_count: 15
 ---
 
@@ -51,18 +51,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Competing x2 (3Com) and K56flex (Rockwell) standards created compatibility challenges `[ps=5]`
 - [OBS-007] Aberdeen implies 56K standard fragmentation would need resolution for market to mature `[ps=5]`
-- [OBS-008] ITU ratified V.90 standard February 1998 (draft) and September 1998 (final); unified x2 and K56flex into single standard `[ps=5]`
-- [OBS-010] Acquired by Nortel Networks for $9.1 billion in June 1998; enterprise business eventually sold to Avaya in 2009 following Nortel bankruptcy `[ps=5]`
-- [OBS-001] High-density access for service providers, telcos, carriers, enterprise networks; modular form in Bay 5000 MSX `[ps=3]`
-- [OBS-002] Stand-alone box for smaller ISPs and enterprise users `[ps=3]`
-- [OBS-011] Bay Networks acquired Penril Datability Networks (November 1996) to gain DSP modem technology for remote access portfolio expansion `[ps=3]`
-- [OBS-014] High-density access scalability, support for 56K modem technologies, carrier-class reliability `[ps=3]`
-- [OBS-005] Bay Networks positioned to address high-density remote access market with 5399 against Ascend and others `[ps=2]`
-- [OBS-013] Acquired by Lucent Technologies in 1999 for approximately $20 billion `[ps=1]`
 - [OBS-003] Acquired via Penril Datability Networks acquisition (November 1996) `[ps=0]`
 - [OBS-006] 5399 won first large order from Prodigy (online service) over Ascend in October 1997; Bay Networks acquired by Nortel for $9.1B in June 1998 `[ps=0]`
 - [OBS-012] Primary competitor to Bay Networks in high-density remote access concentrator market `[ps=0]`
 - [OBS-015] Up to 48 modems per card with T1/PRI integration `[ps=0]`
+- [OBS-001] High-density access for service providers, telcos, carriers, enterprise networks; modular form in Bay 5000 MSX `[ps=-1]`
+- [OBS-002] Stand-alone box for smaller ISPs and enterprise users `[ps=-1]`
+- [OBS-004] Competing x2 (3Com) and K56flex (Rockwell) standards created compatibility challenges `[ps=-1]`
+- [OBS-005] Bay Networks positioned to address high-density remote access market with 5399 against Ascend and others `[ps=-1]`
+- [OBS-008] ITU ratified V.90 standard February 1998 (draft) and September 1998 (final); unified x2 and K56flex into single standard `[ps=-1]`
 - [OBS-009] Two-tier product strategy: high-density modular (5399) for carriers/large enterprise + stand-alone (8000) for SMB/smaller ISPs `[ps=-1]`
+- [OBS-010] Acquired by Nortel Networks for $9.1 billion in June 1998; enterprise business eventually sold to Avaya in 2009 following Nortel bankruptcy `[ps=-1]`
+- [OBS-011] Bay Networks acquired Penril Datability Networks (November 1996) to gain DSP modem technology for remote access portfolio expansion `[ps=-1]`
+- [OBS-013] Acquired by Lucent Technologies in 1999 for approximately $20 billion `[ps=-1]`
+- [OBS-014] High-density access scalability, support for 56K modem technologies, carrier-class reliability `[ps=-1]`

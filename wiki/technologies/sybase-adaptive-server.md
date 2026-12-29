@@ -12,7 +12,7 @@ era: "1996-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "legacy"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Suffering from marketplace dynamics despite good product; mobile and tools products driving fortunes `[ps=3]` — [[study-dbmspr~1-7c854e]]
+- Suffering from marketplace dynamics despite good product; mobile and tools products driving fortunes `[ps=4]` — [[study-dbmspr~1-7c854e]]

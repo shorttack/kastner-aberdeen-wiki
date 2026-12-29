@@ -12,7 +12,7 @@ era: "2004-2006"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'XML-based content rules engines have evolved into modern policy engines, decision management platforms, and business rules management systems (BRMS). The XML-centric form is largely superseded.', 'source': 'General technology evolution'}"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Customer programs content rules based on geotargeting time of day place in rotation and wild card image replacements `[ps=4]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- Customer programs content rules based on geotargeting time of day place in rotation and wild card image replacements `[ps=-1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]

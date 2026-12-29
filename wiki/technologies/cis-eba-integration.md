@@ -12,7 +12,7 @@ era: "1997-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Siebel acquired by Oracle for $5.85B in 2006 `[ps=5]` — [[study-1998-cis-report-customer-interaction-software-631068]]
 - CIS integration with enterprise business applications is a rapidly emerging trend `[ps=4]` — [[study-1998-cis-report-customer-interaction-software-631068]]
 - Vantive acquired by PeopleSoft for $433M October 1999 `[ps=0]` — [[study-1998-cis-report-customer-interaction-software-631068]]
+- Siebel acquired by Oracle for $5.85B in 2006 `[ps=-1]` — [[study-1998-cis-report-customer-interaction-software-631068]]

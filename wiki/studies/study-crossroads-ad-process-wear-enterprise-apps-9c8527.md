@@ -16,12 +16,12 @@ source_file: "transcript Crossroads ad 2.md"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 4.0
+prescience_mean: 3.17
+prescience_obs_count: 3
 ---
 
 # Crossroads Ad 2 (1997): Process Wear for Enterprise Applications
@@ -40,8 +40,8 @@ _Published 1997, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- [OBS-001] Kastner: 'getting ahead has been almost impossible there is no other company doing exactly what Crossroads is doing.'
-- [OBS-002] Kastner: 'It's basically plug and play.'
+- [OBS-002] Kastner: 'It's basically plug and play.' `[ps=4]`
+- [OBS-004] Crossroads positioned to CIOs as 'complete end-to-end solution that wasn't possible before' `[ps=3]`
+- [OBS-001] Kastner: 'getting ahead has been almost impossible there is no other company doing exactly what Crossroads is doing.' `[ps=2.5]`
 - [OBS-003] Crossroads tagline: 'process wear for enterprise applications'
-- [OBS-004] Crossroads positioned to CIOs as 'complete end-to-end solution that wasn't possible before'
 - [OBS-005] Premise: modern businesses are 'so complex' and customers demand more integrated functionality

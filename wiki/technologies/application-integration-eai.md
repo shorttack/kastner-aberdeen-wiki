@@ -12,7 +12,7 @@ era: "1990s-2010s"
 lifecycle_at_study: "growth"
 lifecycle_current: "evolved-to-ipaas"
 occurrence_count: 2
-prescience_max: 3.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Right topic, wrong answer. The data warehouse approach is only good for looking at past business — real-time warehousing is cutting edge. Key EAI points are buy vs. build. Crossworlds offers handful of application-to-application solutions; Oberon et al offer toolkits. Real alternative is rolling your own with object-broker-based toolkit, because of intricate proprietary details of every enterprise `[ps=3]` — [[study-kastner-jrl-trends-1999-pk-responses-f4c5a4]]
+- Right topic, wrong answer. The data warehouse approach is only good for looking at past business — real-time warehousing is cutting edge. Key EAI points are buy vs. build. Crossworlds offers handful of application-to-application solutions; Oberon et al offer toolkits. Real alternative is rolling your own with object-broker-based toolkit, because of intricate proprietary details of every enterprise `[ps=4]` — [[study-kastner-jrl-trends-1999-pk-responses-f4c5a4]]
 - Every generation of integration middleware fixed its predecessor's plumbing and then became a maintenance layer of its own. — [[study-2026-kastner-integration-wars]]
 - Kastner calls this permanent overhead the integration tax. He has used the phrase for a long time but cannot date it, and no period document in the archive uses it. — [[study-2026-kastner-integration-wars]]
 - Packaged application integration succeeded as a category. Crossroads, later CrossWorlds, helped launch it in 1997 and agreed to be bought by IBM in 2001. — [[study-2026-kastner-integration-wars]]

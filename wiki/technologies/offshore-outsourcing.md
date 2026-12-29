@@ -12,7 +12,7 @@ era: "2000s"
 lifecycle_at_study: "growth"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- cost-savings `[ps=3]` — [[study-2006-unisyswipro-rs-3747-a7e31e]]
 - cheaper-labor-and-high-quality `[ps=0]` — [[study-2006-unisyswipro-rs-3747-a7e31e]]
 - top-three-indian-providers `[ps=0]` — [[study-2006-unisyswipro-rs-3747-a7e31e]]
+- cost-savings `[ps=-1]` — [[study-2006-unisyswipro-rs-3747-a7e31e]]

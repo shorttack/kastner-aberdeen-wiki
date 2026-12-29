@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1973-present"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- y2k_costs_must_be_expensed_not_capitalized `[ps=4]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]
+- y2k_costs_must_be_expensed_not_capitalized `[ps=-1]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]

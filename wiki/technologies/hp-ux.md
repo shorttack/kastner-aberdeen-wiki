@@ -12,7 +12,7 @@ era: "1984-present"
 lifecycle_at_study: "established"
 lifecycle_current: "HP-UX still supported as of 2026 for Integrity servers; Hewlett Packard Enterprise announced end of hardware support for Itanium in 2025."
 occurrence_count: 12
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 6
 ---
@@ -37,9 +37,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- 10.2 (PA-8000 support) → 11.0 (VLM, mid-1997) → 11.X (Merced) `[ps=5]` — [[study-aberdeen-1996-hp-9000-enterprise-server-64bit-pa8000]]
-- HP-UX in top tier for Unix stability; OpenView extensions shared with industry accelerated stable Unix acceptance `[ps=3]` — [[study-1993-hercules-sap-28344a]]
 - Growing from timesharing to OLTP contender; maturing Unix and ALLBASE/SQL; rationalizing HP/UX vs. MPE pricing `[ps=3]` — [[study-tpcbench92-139998]]
-- HP/UX 9.0 robust multi-threaded; IBM AIX uniprocessor only; Sun Solaris transitioning `[ps=2]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
+- HP-UX in top tier for Unix stability; OpenView extensions shared with industry accelerated stable Unix acceptance `[ps=0]` — [[study-1993-hercules-sap-28344a]]
 - living `[ps=0]` — [[study-199x-y2k-live-dead-wounded-platforms-835ea1]]
 - Currently unaligned; will shape base technology over next two years `[ps=0]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
+- 10.2 (PA-8000 support) → 11.0 (VLM, mid-1997) → 11.X (Merced) `[ps=-1]` — [[study-aberdeen-1996-hp-9000-enterprise-server-64bit-pa8000]]
+- HP/UX 9.0 robust multi-threaded; IBM AIX uniprocessor only; Sun Solaris transitioning `[ps=-1]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]

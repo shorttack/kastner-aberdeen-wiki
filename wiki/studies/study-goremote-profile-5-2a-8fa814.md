@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.22
+prescience_mean: 4.0
 prescience_obs_count: 30
 ---
 
@@ -53,24 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-024] Growing need for interwoven supply chains requiring remote access not just by employees but partners and contractors `[ps=5]`
-- [OBS-001] More than 30% on any given day not in home office or behind firewall `[ps=4]`
-- [OBS-012] Hundreds of dollars per site per month when replaced with DSL or cable `[ps=4]`
+- [OBS-012] Hundreds of dollars per site per month when replaced with DSL or cable `[ps=5]`
+- [OBS-009] First unified solution for cost-effective management of fixed and mobile outworkers `[ps=4]`
 - [OBS-013] DSL or cable broadband preferred for SOHO and branch offices `[ps=4]`
-- [OBS-023] Policy mgmt/enforcement; adaptive location-based protection; automatic remediation; firewall + IDS; VPN endpoint check at each login `[ps=4]`
-- [OBS-004] Up to 10x more support calls; cost per call ~2x typical IT help desk call `[ps=3]`
-- [OBS-009] First unified solution for cost-effective management of fixed and mobile outworkers `[ps=3]`
-- [OBS-010] Enterprise-oriented; enterprise customer list includes Avnet, Lockheed Martin, Matsushita, P&G, Saint-Gobain, Stanley Works, VeriSign `[ps=3]`
-- [OBS-011] Acquired late 2003; added fixed broadband capability for teleworkers and branch offices `[ps=3]`
-- [OBS-014] Rapid displacement of dial-up by broadband Ethernet; paying $10/coffee-shop stop `[ps=3]`
-- [OBS-022] Single Windows client; VPN + personal firewall + auth + online meetings + contact mgmt + T&E reporting; portal with SSO `[ps=3]`
+- [OBS-014] Rapid displacement of dial-up by broadband Ethernet; paying $10/coffee-shop stop `[ps=4]`
+- [OBS-028] As every stop can involve a different broadband service provider, and all-you-candrink service is $50 a month _per provider_ , it is hard to fault mobile knowledge workers who currently pay for service a la carte — that is, until the CFO spots the millions in hidden a la carte costs rolling up to the enterprise level. `[ps=4]`
 - [OBS-025] Little risk and potential multimillion-dollar reward in engaging GoRemote; outsourcing remote access is a practical alternative to managed services jumble `[ps=3]`
-- [OBS-026] Heavy data users are likely to spend more than $5,000 a year and can have a laptop TCO that is four to five times that of a home office desktop — at up to $8,000 a year per worker. `[ps=3]`
-- [OBS-027] They are displacing dial-up service with broadband Ethernet, but are paying for it through their expense reports at a rate of $10 per coffee or airport stop times several stops a day. `[ps=3]`
-- [OBS-028] As every stop can involve a different broadband service provider, and all-you-candrink service is $50 a month _per provider_ , it is hard to fault mobile knowledge workers who currently pay for service a la carte — that is, until the CFO spots the millions in hidden a la carte costs rolling up to the enterprise level. `[ps=3]`
-- [OBS-030] GoRemote’s communications cost-displacement formula for medium-sized and large enterprises is simple: home/remote broadband, dial-up, fixed broadband, and wireless for $1 per hour (typical users) or fixed-cost flat-rate plans starting at $60 per month (heavy users). `[ps=3]`
-- [OBS-003] 4-5x desktop TCO; up to $8,000/year per worker `[ps=2]`
-- [OBS-029] Yet all the overlapping services are still incomplete, as any laptop traveler with wireless has found — users have to pay by the $10 drink or else buy multiple $50 per month contracts to patch together something approaching national coverage. `[ps=2]`
 - [OBS-002] More than $5,000 per year `[ps=0]`
 - [OBS-005] More than 150 countries `[ps=0]`
 - [OBS-006] More than 35,000 `[ps=0]`
@@ -78,3 +66,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-008] More than 300 `[ps=0]`
 - [OBS-015] $170 per month `[ps=0]`
 - [OBS-016] $375-$900 per month `[ps=0]`
+- [OBS-017] Starting at $1 per connect hour `[ps=0]`
+- [OBS-018] Starting at $60 per month `[ps=0]`
+- [OBS-019] On the order of 60% savings `[ps=0]`
+- [OBS-020] Will guarantee service levels and full deployment in less than 90 days `[ps=0]`
+- [OBS-021] [UNVERIFIED] `[ps=0]`
+- [OBS-024] Growing need for interwoven supply chains requiring remote access not just by employees but partners and contractors `[ps=0]`
+- [OBS-026] Heavy data users are likely to spend more than $5,000 a year and can have a laptop TCO that is four to five times that of a home office desktop — at up to $8,000 a year per worker. `[ps=0]`
+- [OBS-001] More than 30% on any given day not in home office or behind firewall `[ps=-1]`
+- [OBS-003] 4-5x desktop TCO; up to $8,000/year per worker `[ps=-1]`
+- [OBS-004] Up to 10x more support calls; cost per call ~2x typical IT help desk call `[ps=-1]`
+- [OBS-010] Enterprise-oriented; enterprise customer list includes Avnet, Lockheed Martin, Matsushita, P&G, Saint-Gobain, Stanley Works, VeriSign `[ps=-1]`
+- [OBS-011] Acquired late 2003; added fixed broadband capability for teleworkers and branch offices `[ps=-1]`

@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.25
+prescience_mean: 4.33
 prescience_obs_count: 12
 ---
 
@@ -54,14 +54,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-004] Server-dependent storage leads to extreme labor-intensive management difficulties `[ps=5]`
-- [OBS-005] NAS and SAN became dominant enterprise storage; cloud storage extended the model to internet scale `[ps=5]`
-- [OBS-009] Manageability as key requirement for network storage architecture `[ps=5]`
-- [OBS-012] AWS S3 launched 2006 extending network storage to cloud scale; validates server-independent storage model `[ps=5]`
 - [OBS-001] Traditional storage architectures will soon become inadequate for Global 2000 enterprises `[ps=4]`
 - [OBS-003] Enterprises that fail to adopt network storage will overpay for storage `[ps=4]`
-- [OBS-006] New network storage facilities should have greater server independence than previous generations `[ps=4]`
-- [OBS-007] Throughput as key requirement for network storage architecture `[ps=4]`
-- [OBS-008] Flexibility as key requirement for network storage architecture `[ps=4]`
-- [OBS-010] Most Global 2000 enterprises using decades-old storage architectures as of 1997 `[ps=4]`
-- [OBS-011] New high-data-volume applications will trigger storage architecture failures `[ps=4]`
-- [OBS-002] Traditional DAS architectures were largely displaced by NAS/SAN in Global 2000 enterprises by 2005 `[ps=3]`
+- [OBS-002] Traditional DAS architectures were largely displaced by NAS/SAN in Global 2000 enterprises by 2005 `[ps=-1]`
+- [OBS-005] NAS and SAN became dominant enterprise storage; cloud storage extended the model to internet scale `[ps=-1]`
+- [OBS-006] New network storage facilities should have greater server independence than previous generations `[ps=-1]`
+- [OBS-007] Throughput as key requirement for network storage architecture `[ps=-1]`
+- [OBS-008] Flexibility as key requirement for network storage architecture `[ps=-1]`
+- [OBS-009] Manageability as key requirement for network storage architecture `[ps=-1]`
+- [OBS-010] Most Global 2000 enterprises using decades-old storage architectures as of 1997 `[ps=-1]`
+- [OBS-011] New high-data-volume applications will trigger storage architecture failures `[ps=-1]`
+- [OBS-012] AWS S3 launched 2006 extending network storage to cloud scale; validates server-independent storage model `[ps=-1]`

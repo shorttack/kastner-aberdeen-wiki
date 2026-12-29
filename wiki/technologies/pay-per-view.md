@@ -12,7 +12,7 @@ era: "1985-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Rapid growth expected as analog channels converted to digital `[ps=4]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]
+- Rapid growth expected as analog channels converted to digital `[ps=3]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]

@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 12
 prescience_max: 5.0
-prescience_mean: 4.17
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -47,10 +47,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Siebel's SFA competitors named as Vantive Corp., Aurum Corp. (Baan subsidiary), and Clarify Corp. `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Core established module; market leaders competing on integration depth `[ps=4]` — [[study-1998-cis-report-customer-interaction-software-631068]]
-- Shifted from cost-reduction focus to revenue growth and customer loyalty focus over past five years `[ps=4]` — [[study-1999-crm-professional-services-rpt-96bf13]]
-- Contact management, opportunity tracking, forecasting, sales territory management `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
-- Profiled CIS supplier; founded 1993 by Tom Siebel; focused on enterprise sales force automation; early-stage high-growth vendor `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
-- 10% sales increase = 3x entire IS budget impact for most corporations `[ps=4]` — [[study-cispra~1-23a333]]
+- Core established module; market leaders competing on integration depth `[ps=5]` — [[study-1998-cis-report-customer-interaction-software-631068]]
+- 10% sales increase = 3x entire IS budget impact for most corporations `[ps=0]` — [[study-cispra~1-23a333]]
+- Siebel's SFA competitors named as Vantive Corp., Aurum Corp. (Baan subsidiary), and Clarify Corp. `[ps=-1]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Shifted from cost-reduction focus to revenue growth and customer loyalty focus over past five years `[ps=-1]` — [[study-1999-crm-professional-services-rpt-96bf13]]
+- Contact management, opportunity tracking, forecasting, sales territory management `[ps=-1]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
+- Profiled CIS supplier; founded 1993 by Tom Siebel; focused on enterprise sales force automation; early-stage high-growth vendor `[ps=-1]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
 - Sales Force Automation requirements are shifting from lead tracking and opportunity management to mobile capabilities, competitive comparisons, needs analysis, pricing, team selling, and links to production applications. — [[study-using-cis-to-acquire-and-retain-long-ter-2df12b]]

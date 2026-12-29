@@ -12,9 +12,9 @@ status: "unknown"
 successor: "unknown"
 years_active: "1911-present"
 occurrence_count: 8
-prescience_max: 3.0
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 2
+prescience_obs_count: 3
 ---
 
 # KPMG International
@@ -37,6 +37,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Partnering with HP for middle market ERP; needs stronger Oracle/PeopleSoft/Baan practices `[ps=3]` — [[study-erppsp~1-31f088]]
+- KPMG sees an average three-year benefit of US$561 per user associated with migrating to Windows XP Pro. `[ps=4]` — [[study-working-towards-productivity-paradise-ee78d5]]
 - over 2,000 `[ps=0]` — [[study-erppsp~1-31f088]]
-- KPMG sees an average three-year benefit of US$561 per user associated with migrating to Windows XP Pro. — [[study-working-towards-productivity-paradise-ee78d5]]
+- Partnering with HP for middle market ERP; needs stronger Oracle/PeopleSoft/Baan practices `[ps=0]` — [[study-erppsp~1-31f088]]

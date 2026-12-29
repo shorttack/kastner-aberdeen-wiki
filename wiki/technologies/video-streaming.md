@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Streaming services (Netflix Hulu Amazon Prime) converged video onto broadband infrastructure `[ps=5]` — [[study-2002-cable-and-telco-companies-battle-for-home-internet-2baa0b]]
-- Battle over broadband + home networking + personal computing + consumer electronics + video `[ps=4]` — [[study-2002-cable-and-telco-companies-battle-for-home-internet-2baa0b]]
-- Cable will dominate residential broadband delivery `[ps=4]` — [[study-2002-cable-and-telco-companies-battle-for-home-internet-2baa0b]]
+- Battle over broadband + home networking + personal computing + consumer electronics + video `[ps=5]` — [[study-2002-cable-and-telco-companies-battle-for-home-internet-2baa0b]]
+- Cable will dominate residential broadband delivery `[ps=5]` — [[study-2002-cable-and-telco-companies-battle-for-home-internet-2baa0b]]
+- Streaming services (Netflix Hulu Amazon Prime) converged video onto broadband infrastructure `[ps=-1]` — [[study-2002-cable-and-telco-companies-battle-for-home-internet-2baa0b]]

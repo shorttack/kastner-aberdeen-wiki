@@ -16,11 +16,11 @@ source_file: "1997 Commercial Risc_Unix 1996 mvp.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 2.33
+prescience_max: 4.5
+prescience_mean: 3.15
 prescience_obs_count: 35
 ---
 
@@ -53,21 +53,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-030] HP-UX standard support ended December 31, 2025; limited support, without further engineering, runs to at least December 31, 2028 `[ps=5]`
-- [OBS-022] parallel_not_replacement `[ps=4]`
-- [OBS-026] declined_post_2001_linux_x86_displaced `[ps=4]`
-- [OBS-027] 2001_not_1998_itanium_niche_market `[ps=4]`
-- [OBS-013] professional_services_pull_through `[ps=3]`
-- [OBS-033] unix_for_large_enterprise_nt_for_workgroup `[ps=3]`
-- [OBS-012] datacenter_enterprise_first_choice `[ps=2]`
-- [OBS-014] web_champion_java_pioneer `[ps=2]`
-- [OBS-015] workgroup_departmental_small_business `[ps=2]`
-- [OBS-021] return_with_ia64 `[ps=1]`
-- [OBS-024] sun_will_overcome_nt_threat `[ps=1]`
-- [OBS-025] majority_servers_ia64 `[ps=1]`
-- [OBS-029] acquired_compaq_june_1998_9.6B `[ps=1]`
-- [OBS-031] market_contracted_not_grew `[ps=1]`
-- [OBS-034] zero_enterprise_abandoning_risc_unix_for_nt `[ps=1]`
+- [OBS-012] datacenter_enterprise_first_choice `[ps=4.5]`
+- [OBS-014] web_champion_java_pioneer `[ps=4]`
+- [OBS-023] majority_choose_new_app_path `[ps=4]`
+- [OBS-033] unix_for_large_enterprise_nt_for_workgroup `[ps=4]`
+- [OBS-035] double_edged_sword_may_drive_new_risc_unix_apps `[ps=4]`
+- [OBS-019] >20_pct `[ps=3]`
+- [OBS-022] parallel_not_replacement `[ps=3]`
+- [OBS-017] mid_1997_expected `[ps=2]`
+- [OBS-021] return_with_ia64 `[ps=2]`
+- [OBS-020] mid_1998_oem_systems `[ps=1]`
 - [OBS-001] 18.2 `[ps=0]`
 - [OBS-002] 28 `[ps=0]`
 - [OBS-003] 43 `[ps=0]`
@@ -78,3 +73,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-008] 18 `[ps=0]`
 - [OBS-009] 20 `[ps=0]`
 - [OBS-010] 73 `[ps=0]`
+- [OBS-011] top_single_processor_oltp `[ps=0]`
+- [OBS-016] version_1_watch_and_monitor `[ps=0]`
+- [OBS-018] key_production_workload `[ps=0]`
+- [OBS-024] sun_will_overcome_nt_threat `[ps=0]`
+- [OBS-025] majority_servers_ia64 `[ps=0]`

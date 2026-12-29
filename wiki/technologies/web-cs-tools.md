@@ -25,6 +25,6 @@ prescience_obs_count: 4
 ## Top observations
 
 - net_development_seeming_important `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- look_anew_at_best_cs_tool_suppliers `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - web_enabled_cs_tools_will_win `[ps=4]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
-- mixed_cs_tools_evolved_web_enabled `[ps=3]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
-- look_anew_at_best_cs_tool_suppliers `[ps=0]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- mixed_cs_tools_evolved_web_enabled `[ps=-1]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]

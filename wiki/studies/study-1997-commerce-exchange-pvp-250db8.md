@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 4.0
+prescience_max: 4.0
+prescience_mean: 3.43
 prescience_obs_count: 23
 ---
 
@@ -55,26 +55,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] At least one computer hardware vendor at $1 million per day internet run rate `[ps=5]`
-- [OBS-007] Major commercial site deployable in weeks to months vs. in-house projects spanning a year or more `[ps=5]`
-- [OBS-008] Fortune 1000 corporations use EDI for access to legacy data and common format for purchase orders, invoices, other business transactions `[ps=5]`
-- [OBS-016] InterWorld Technology Ventures went public then pivoted to B2B; merged with DynamicWeb Enterprises (April 2000) creating eB2B Commerce, Inc.; eB2B filed Chapter 11 bankruptcy (October 2004); Commerce eXchange platform dissolved `[ps=5]`
-- [OBS-017] Internet commerce grew explosively through 1999-2000 as Aberdeen predicted; Amazon, eBay, and others achieved massive scale; however the dot-com crash (2000-2001) destroyed many first-generation internet retailers `[ps=5]`
-- [OBS-020] Digital software delivery (InterWorld's Digital Delivery product concept) proved highly prescient; Apple App Store (2008), Steam (2003), and digital distribution became the dominant software distribution model; InterWorld's technology did not survive but the market category exploded `[ps=5]`
-- [OBS-021] Aberdeen expects internet consumers' patience for slow sites to peter out quickly; 10-15 seconds accepted in 1997 but declining rapidly `[ps=5]`
+- [OBS-006] Production-class distributed transaction processing; remote object marshaling limits network communication; avoids messaging queue bottlenecks; CORBA/DCOM neutral via abstraction layer `[ps=4]`
 - [OBS-010] Lack of solution breadth; large-scale interactive sites must be open, scalable, and integrate multiple point products and legacy systems `[ps=4]`
 - [OBS-012] Web-enabled extensions of client-server or legacy applications will not adequately serve as Fortune 1000 Internet retail solutions; won't scale to millions of users; not designed for consumer interaction `[ps=4]`
 - [OBS-014] 1997 will see explosive internet sales for financial services, discount brokerages, industrial and consumer catalogs, travel services, food services, retail products from books to automobiles `[ps=4]`
-- [OBS-015] Aberdeen believes InterWorld's technology vision reflects major trend toward OO programming and distributed transaction processing for networked businesses `[ps=4]`
-- [OBS-018] Distributed OO transaction processing for e-commerce proved directionally correct; modern e-commerce platforms (Shopify, Salesforce Commerce, Magento) use microservices/distributed architectures; however CORBA/DCOM specifically gave way to REST APIs and web services `[ps=4]`
-- [OBS-019] CORBA and DCOM both largely obsolete by 2005; replaced by XML/SOAP web services and later REST/JSON APIs; the abstraction layer approach InterWorld championed proved correct but manifested differently than 1997 technology battle suggested `[ps=4]`
 - [OBS-005] Comprehensive enterprise internet retail solution with no technology strings attached; abstraction layer protects against single technology lock-in; supports CORBA, DCOM, multiple databases, EDI `[ps=3]`
-- [OBS-009] Oracle, BroadVision promoting CORBA; Microsoft pushing DCOM; typical middleware translation gateways create performance hit; Oasis avoids this with neutral abstraction layer `[ps=3]`
-- [OBS-011] Transaction engine; application portfolio; scalable open architecture; management/customization tools; single vendor relationship to limit supplier finger-pointing `[ps=3]`
-- [OBS-006] Production-class distributed transaction processing; remote object marshaling limits network communication; avoids messaging queue bottlenecks; CORBA/DCOM neutral via abstraction layer `[ps=2]`
-- [OBS-013] Aberdeen strongly endorses Commerce eXchange; recommends it for corporations and entrepreneurs opening internet sales channels; positions it as having production-quality credentials with multiple successful deployments `[ps=2]`
+- [OBS-013] Aberdeen strongly endorses Commerce eXchange; recommends it for corporations and entrepreneurs opening internet sales channels; positions it as having production-quality credentials with multiple successful deployments `[ps=3]`
+- [OBS-021] Aberdeen expects internet consumers' patience for slow sites to peter out quickly; 10-15 seconds accepted in 1997 but declining rapidly `[ps=2]`
 - [OBS-001] $520 million emerging Internet goods market; computer hardware and software comprised ~37% `[ps=0]`
 - [OBS-003] Greater than $1 million when requiring complex integration `[ps=0]`
 - [OBS-004] Internet consumers willing to wait 10-15 seconds for page download in 1997 `[ps=0]`
+- [OBS-015] Aberdeen believes InterWorld's technology vision reflects major trend toward OO programming and distributed transaction processing for networked businesses `[ps=0]`
 - [OBS-022] Technology-savvy Broderbund uses InterWorld Digital Delivery for electronic software distribution `[ps=0]`
 - [OBS-023] Sells 20,000+ computer products and distributes Microsoft software titles using Commerce eXchange `[ps=0]`
+- [OBS-002] At least one computer hardware vendor at $1 million per day internet run rate `[ps=-1]`
+- [OBS-007] Major commercial site deployable in weeks to months vs. in-house projects spanning a year or more `[ps=-1]`
+- [OBS-008] Fortune 1000 corporations use EDI for access to legacy data and common format for purchase orders, invoices, other business transactions `[ps=-1]`
+- [OBS-009] Oracle, BroadVision promoting CORBA; Microsoft pushing DCOM; typical middleware translation gateways create performance hit; Oasis avoids this with neutral abstraction layer `[ps=-1]`
+- [OBS-011] Transaction engine; application portfolio; scalable open architecture; management/customization tools; single vendor relationship to limit supplier finger-pointing `[ps=-1]`
+- [OBS-016] InterWorld Technology Ventures went public then pivoted to B2B; merged with DynamicWeb Enterprises (April 2000) creating eB2B Commerce, Inc.; eB2B filed Chapter 11 bankruptcy (October 2004); Commerce eXchange platform dissolved `[ps=-1]`
+- [OBS-017] Internet commerce grew explosively through 1999-2000 as Aberdeen predicted; Amazon, eBay, and others achieved massive scale; however the dot-com crash (2000-2001) destroyed many first-generation internet retailers `[ps=-1]`
+- [OBS-018] Distributed OO transaction processing for e-commerce proved directionally correct; modern e-commerce platforms (Shopify, Salesforce Commerce, Magento) use microservices/distributed architectures; however CORBA/DCOM specifically gave way to REST APIs and web services `[ps=-1]`
+- [OBS-019] CORBA and DCOM both largely obsolete by 2005; replaced by XML/SOAP web services and later REST/JSON APIs; the abstraction layer approach InterWorld championed proved correct but manifested differently than 1997 technology battle suggested `[ps=-1]`
+- [OBS-020] Digital software delivery (InterWorld's Digital Delivery product concept) proved highly prescient; Apple App Store (2008), Steam (2003), and digital distribution became the dominant software distribution model; InterWorld's technology did not survive but the market category exploded `[ps=-1]`

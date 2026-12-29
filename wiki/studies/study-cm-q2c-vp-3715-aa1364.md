@@ -16,11 +16,11 @@ source_file: "cm_q2c_vp_3715.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: 3.58
+prescience_max: 5.0
+prescience_mean: null
 prescience_obs_count: 48
 ---
 
@@ -49,20 +49,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] One of the major challenges reported by 68% of survey respondents is **the disconnect between the various processes on the sell-side,** i.e., the quote-to-cash cycle. `[ps=4]`
-- [OBS-004] We also found that Best in Class enterprises have a higher percentage (82% vs. 33%) of contracts stored in an electronic/searchable repository with approximately 17% of contracts having nonstandard language compared to the 35% at all other enterprises. `[ps=4]`
-- [OBS-009] When asked how critical contract management is in the entire quote-to-cash cycle, over 50% said that _is_ essential, making it clear that this is a critical component of managing customers and revenue (Figure 2). `[ps=4]`
-- [OBS-028] • Best in Class enterprises outperform their peers in the following: � Percentage of contracts actively tracked through a system (post-execution) � Percentage of contracts stored in a searchable repository � Reduction in Days Sales Outstanding (DSO) `[ps=4]`
-- [OBS-034] With regards to the actual technology being used for contract management on the sellside, for the most part companies are currently using homegrown systems (Figure 10). `[ps=4]`
-- [OBS-042] For example, (Figure 11a) there is a clear distinction between the percentage of contracts that Best in Class companies store in a searchable repository versus other companies (82% vs. 31%). `[ps=4]`
-- [OBS-044] Getting to the real value of contract management, we can see that Best in Class enterprises have seen a 21% reduction in DSO due to improved contract management, which correlates to the higher compliance they have with service level agreements (Figures 11c and 11e). `[ps=4]`
-- [OBS-012] Our research has shown that, on average, 18% of the sales cycle is attributed to creating, negotiating and approving contracts. `[ps=3]`
-- [OBS-013] An average of 9% of revenues are being leaked away, this is definitely an issue that deserves significant attention. `[ps=3]`
-- [OBS-015] One of the major challenges reported by 67% of survey respondents is **the disconnect between the various processes on the sell-side** (i.e., the quote-to-cash cycle). `[ps=3]`
-- [OBS-025] Analysis and reporting on various contract data and the way it is used is also a key area for improvement (Figure 9). `[ps=3]`
-- [OBS-029] With regards to revenue leakage, survey respondents reported that, on average, their enterprises lose 9% of their revenue due to regulatory penalties, missed deadlines, lost sales, maverick pricing and transactional errors, clearly a substantial amount. `[ps=3]`
+- [OBS-025] Analysis and reporting on various contract data and the way it is used is also a key area for improvement (Figure 9). `[ps=5]`
+- [OBS-003] **Best in Class** enterprises have shown improved performance in terms of process efficiency and well as substantial financial results. `[ps=4]`
 - [OBS-002] Aberdeen research shows that, on average, revenue leakage amounts to 9% of an enterprise’s revenues. `[ps=0]`
-- [OBS-003] **Best in Class** enterprises have shown improved performance in terms of process efficiency and well as substantial financial results. `[ps=0]`
 - [OBS-005] Table 1: KPI’s Measured (Best in Class vs. `[ps=0]`
 - [OBS-006] The percentage of revenues managed by a contract is expected to increase by on average 21% over the next two years. `[ps=0]`
 - [OBS-016] ## **Figure 5: Current or Planned Strategic Actions** `[ps=0]`
@@ -74,3 +63,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-027] Revenue leakage, on average, amounts to 9% of total revenue. `[ps=0]`
 - [OBS-030] Additionally, in any enterprise the reduction of sales cycles is critical and through our research we have found that, on average, 18% of an enterprise’s sales cycle is attributed to contract creation, negotiation and approval, which if reduced can have a significant impact. `[ps=0]`
 - [OBS-031] Exploring this further, we concluded that on average a one day reduction in the sales cycle is worth approximately **$80,000** . `[ps=0]`
+- [OBS-032] For the larger enterprises this is worth over $215,000; in several cases, this number was much larger and the fact is that Best in Class companies have cycle times that are 10 to 15 days shorter than other companies, showing that there is a fairly significant opportunity. `[ps=0]`
+- [OBS-033] “Our sales cycle is approximately 45 days; a one day reduction is worth well over $250,000” - VP of Finance, Large Brand Name Electronics Manufacturer `[ps=0]`
+- [OBS-036] ## **Figure 10: Contract Management Technology Usage on the Sell-Side** `[ps=0]`
+- [OBS-037] It is interesting to see the one difference in what Best in Class enterprises measure in terms of KPI’s versus other enterprises. `[ps=0]`
+- [OBS-038] Fifty-six percent of the Best in Class measure the percentage of contracts actively being tracked through a system after execution, whereas only 27% of all other enterprises do the same. `[ps=0]`
+- [OBS-039] **Table 1: KPI’s Measured (Best in Class vs. `[ps=0]`
+- [OBS-040] |||Best in Class|Others|| |---|---|---|---|---| ||Contract creationand approvalcycle time (days)|58%|56%|| ||% of contracts actively tracked through a system<br>(post execution)|**56%**|**27%**|| ||Compliance to service agreements (%)|55%|54%|| ||% reduction in days sales outstanding (due to<br>bettercontractmanagement)|35%|40%|| ||% ofcontracts storedina searchablerepository|30%|27%|| `[ps=0]`
+- [OBS-041] Overall, Best in Class enterprises were able to perform significantly better than the remainder. `[ps=0]`
+- [OBS-043] As for post execution, Best in Class enterprises actively track 63% of their contracts versus the 31% that all others track and monitor. `[ps=0]`
+- [OBS-045] **Figure 11: Key Performance Indicators (Best in Class vs. `[ps=0]`
+- [OBS-046] ## **Best in Class Next Steps** `[ps=0]`

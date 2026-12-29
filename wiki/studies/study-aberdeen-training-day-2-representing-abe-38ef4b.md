@@ -16,11 +16,11 @@ source_file: "Representing-Aberdeen-new-hire-2000-3.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.0
+prescience_max: 5.0
+prescience_mean: null
 prescience_obs_count: 34
 ---
 
@@ -53,22 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] Founders wanted a name implying IT as tool for business advantage, not domain of high priests of mainframe computing `[ps=4]`
-- [OBS-020] Experienced Aberdeen analysts have been burned: positive and negative analysis, only negative printed; quotes taken out of context; confidential info printed `[ps=4]`
-- [OBS-027] There is a thin line between when suppliers are getting to know Aberdeen/analyst before acquiring services and when they are looking for free advice continuously `[ps=4]`
-- [OBS-029] Try to relax them at the start by getting off the subject; talk family, hobbies, travel; say something nice; ease tension `[ps=4]`
-- [OBS-030] PR representative: gets paid to schedule meetings; gets to keep client if analyst says nice things; may act as court reporter or take active role `[ps=4]`
-- [OBS-008] Has never used brochures; business comes from word-of-mouth; web site is living brochure `[ps=3]`
-- [OBS-014] Trade weeklies have a noon Thursday deadline; expect calls on Wednesday; product announcements are typically on Tuesdays `[ps=3]`
-- [OBS-016] The reporters are frequently looking for Aberdeen bias — especially if your analysis differs from theirs `[ps=3]`
-- [OBS-019] Report the announcement; quote analyst opinion; quote customer impact; summarize editor opinion `[ps=3]`
-- [OBS-021] The analyst is in charge of the meeting; the supplier gave them 1-2 hours of valuable analyst time `[ps=3]`
-- [OBS-023] Ask at any time: What are the three major points you want me to take away from this meeting? `[ps=3]`
-- [OBS-026] Price at $2,000-$3,000 per person-day; never actually know how many person-days as client will change tasks and scope `[ps=3]`
-- [OBS-007] Unique by strength of 1-on-1 consulting and analytical capabilities; rarely compete directly against them for a client contract `[ps=2]`
-- [OBS-028] Aberdeen described to investment community as fast growing and profitable; privately held; moving towards IPO as soon as possible `[ps=2]`
-- [OBS-034] Aberdeen analysts dress formally because they are also business people and consultants; overdressed better than underdressed `[ps=2]`
-- [OBS-013] This is the start of a nuclear war between IBM and DEC `[ps=1]`
+- [OBS-017] Never say or imply that Aberdeen will write positive comments if a supplier becomes a client — that's extortion `[ps=5]`
+- [OBS-007] Unique by strength of 1-on-1 consulting and analytical capabilities; rarely compete directly against them for a client contract `[ps=4]`
 - [OBS-001] Covers introducing Aberdeen, conducting supplier briefings, following up prospects, and giving press interviews `[ps=0]`
 - [OBS-002] Describe Aberdeen in less than 5 minutes, without slides, to a relatively unknowledgeable audience `[ps=0]`
 - [OBS-003] Primarily held by three partners (Logan, Willmott, Kastner) and other members; private capital obtained in 1998 `[ps=0]`
@@ -78,3 +64,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] Analysts share findings from practice areas at Friday staff meetings to build Aberdeen research consensus `[ps=0]`
 - [OBS-011] Profile: objective review of supplier go-to-market strategy; Viewpoint: analyst opinion; Impact: market-effect synopsis `[ps=0]`
 - [OBS-012] Target audience: supplier executives who do not yet know Aberdeen or whose knowledge comes from intermediaries (PR firms, press quotes) `[ps=0]`
+- [OBS-015] Aberdeen honors all NDAs — written or verbal; do not break the trust of others even in your enthusiasm `[ps=0]`
+- [OBS-018] Investors Business Daily does not like to quote individual analysts; Business Week quotes analysts on a relatively rare basis `[ps=0]`
+- [OBS-020] Experienced Aberdeen analysts have been burned: positive and negative analysis, only negative printed; quotes taken out of context; confidential info printed `[ps=0]`
+- [OBS-021] The analyst is in charge of the meeting; the supplier gave them 1-2 hours of valuable analyst time `[ps=0]`
+- [OBS-022] Keep the session interactive; base comments on 'Aberdeen research shows...' where possible `[ps=0]`
+- [OBS-023] Ask at any time: What are the three major points you want me to take away from this meeting? `[ps=0]`
+- [OBS-024] Do not assume the presenter prepared the presentation; politely but pointedly state the Aberdeen view; use company not 'you' for negative comments `[ps=0]`
+- [OBS-025] Go to Aberdeen intranet; modify proposal; review with manager; send with copy to Aberdeen sales; follow up by phone for verbal acceptance/rejection `[ps=0]`
+- [OBS-027] There is a thin line between when suppliers are getting to know Aberdeen/analyst before acquiring services and when they are looking for free advice continuously `[ps=0]`
+- [OBS-029] Try to relax them at the start by getting off the subject; talk family, hobbies, travel; say something nice; ease tension `[ps=0]`
+- [OBS-031] Aberdeen web site gets approximately 40,000 hits per month, mostly from users `[ps=0]`
+- [OBS-032] Call prospect and say: 'The press has been asking me about your announcement and this is what I have been telling them' `[ps=0]`
+- [OBS-033] Call prospect at 3:00 PM on Friday: 'I am planning my schedule for next month and have limited time. Do you think I should schedule start of this project?' `[ps=0]`
+- [OBS-005] Founders wanted a name implying IT as tool for business advantage, not domain of high priests of mainframe computing `[ps=-1]`

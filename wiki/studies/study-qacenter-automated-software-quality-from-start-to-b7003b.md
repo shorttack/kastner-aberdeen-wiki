@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.25
+prescience_max: 5.0
+prescience_mean: 3.29
 prescience_obs_count: 25
 ---
 
@@ -53,18 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Often 1/3 of overall development budget `[ps=4]`
-- [OBS-005] Fully capable enterprise-level testing environment with integrated test asset management `[ps=4]`
-- [OBS-013] QADirector repository stores/manages test scripts as reusable enterprise assets `[ps=4]`
+- [OBS-005] Fully capable enterprise-level testing environment with integrated test asset management `[ps=5]`
+- [OBS-014] Full lifecycle support (create-execute-identify-correct) vs competitors' point-tool approach `[ps=4]`
 - [OBS-018] Aberdeen expects serious organizations will purchase automated testing tool in next 2 years (by 1999) `[ps=4]`
-- [OBS-022] QACenter and QAHiperstation positioned as critical tools for Y2K conversion testing `[ps=4]`
-- [OBS-003] 50-75% reduction in testing cycle cost and time `[ps=3]`
-- [OBS-006] QADirector provides repository-based test orchestration `[ps=3]`
-- [OBS-014] Full lifecycle support (create-execute-identify-correct) vs competitors' point-tool approach `[ps=3]`
-- [OBS-020] Common scripting language encompassing all QACenter tools needed for product coherence `[ps=3]`
+- [OBS-019] Tight integration with Oracle Developer/2000 expected to be maintained and extended `[ps=3]`
+- [OBS-022] QACenter and QAHiperstation positioned as critical tools for Y2K conversion testing `[ps=3]`
 - [OBS-024] Consistent financially stable supplier; long-term commitment to development tools market matched by few suppliers `[ps=3]`
-- [OBS-016] Windows-specific testing — indirect competitor `[ps=2]`
-- [OBS-017] Windows-specific testing — indirect competitor `[ps=2]`
+- [OBS-020] Common scripting language encompassing all QACenter tools needed for product coherence `[ps=1]`
 - [OBS-001] >$600 million for fiscal year 1996 `[ps=0]`
 - [OBS-002] $184.3 million; +31.7% vs Q2 FY1996 `[ps=0]`
 - [OBS-007] Windows 95/NT/DOS/Unix; TCP/IP/NETBIOS/IPX/SPX; CICS/VTAM/IMS/TSO `[ps=0]`
@@ -74,7 +69,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-011] QAHiperstation (VTAM/CICS); QAPlayback (CICS); SAP R/2 VTAM-level testing `[ps=0]`
 - [OBS-012] QATrack for bug identification/assignment/resolution tracking `[ps=0]`
 - [OBS-015] Primary competitor for cross-platform automated testing `[ps=0]`
-- [OBS-019] Tight integration with Oracle Developer/2000 expected to be maintained and extended `[ps=0]`
 - [OBS-023] PRODUCTION 2000 consulting approach combining tools/processes/staff `[ps=0]`
 - [OBS-025] Founded 1973 `[ps=0]`
+- [OBS-003] 50-75% reduction in testing cycle cost and time `[ps=-1]`
+- [OBS-004] Often 1/3 of overall development budget `[ps=-1]`
+- [OBS-006] QADirector provides repository-based test orchestration `[ps=-1]`
+- [OBS-013] QADirector repository stores/manages test scripts as reusable enterprise assets `[ps=-1]`
+- [OBS-016] Windows-specific testing — indirect competitor `[ps=-1]`
+- [OBS-017] Windows-specific testing — indirect competitor `[ps=-1]`
 - [OBS-021] Compuware taken private by Thoma Bravo 2014 for $2.4B; QACenter did not achieve unified scripting; Mercury Interactive (HP) dominated market `[ps=-1]`

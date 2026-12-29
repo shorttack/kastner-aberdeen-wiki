@@ -16,11 +16,11 @@ source_file: "1997 IBM_s Solution-Centric Global Healthcar...ractice - Just What
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.94
+prescience_mean: 4.5
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] IBM sold Watson Health data/analytics products for ~$1B after $5B investment; 7000 staff at peak `[ps=5]`
-- [OBS-013] IBM spun out managed infrastructure services as Kyndryl in 2021 `[ps=5]`
-- [OBS-014] Dragon Medical (Nuance) became market leader; IBM MedSpeak discontinued `[ps=5]`
-- [OBS-015] HITECH Act 2009 mandated EHR meaningful use; Epic and Cerner dominated market `[ps=5]`
-- [OBS-004] 3 factors: understaffed IS, ISV credibility gap, care-provider organizational transition `[ps=4]`
-- [OBS-007] Positive: reduces radiology report turnaround from days to minutes `[ps=4]`
-- [OBS-008] Addresses critical pharma need; streamlines data collection, decreases time-to-market `[ps=4]`
-- [OBS-011] Provider directory, member services, health info, nurse line e-mail for plan members `[ps=4]`
+- [OBS-006] IBM predicted to sustain healthcare leadership role via services + partner ecosystem `[ps=5]`
+- [OBS-005] ISVs will derive 20-40% of revenue from services to succeed `[ps=4.5]`
 - [OBS-016] Platform + services integrator positioning; compete via ISV partnerships not solo product `[ps=4]`
-- [OBS-017] Country-management structure replaced with 11 vertical industry groups including Global Healthcare `[ps=4]`
-- [OBS-018] Majority of healthcare IS on proprietary mainframe/minicomputer; client-server not yet on all cylinders `[ps=4]`
-- [OBS-020] Combination of EIS, benchmark analytics, clinical performance tracking with APM consulting `[ps=4]`
-- [OBS-005] ISVs will derive 20-40% of revenue from services to succeed `[ps=3]`
-- [OBS-006] IBM predicted to sustain healthcare leadership role via services + partner ecosystem `[ps=3]`
-- [OBS-010] Notes-based system providing immediate secure access to high-risk patient data `[ps=3]`
-- [OBS-019] CIOs reluctant to work with ISVs; do not want to double a startup's revenues `[ps=2]`
 - [OBS-001] $15.9 billion `[ps=0]`
 - [OBS-002] 24.8% YoY increase `[ps=0]`
 - [OBS-003] 200+ employees `[ps=0]`
 - [OBS-009] ~450 physicians linked in health network covering ~half of state covered lives `[ps=0]`
+- [OBS-004] 3 factors: understaffed IS, ISV credibility gap, care-provider organizational transition `[ps=-1]`
+- [OBS-007] Positive: reduces radiology report turnaround from days to minutes `[ps=-1]`
+- [OBS-008] Addresses critical pharma need; streamlines data collection, decreases time-to-market `[ps=-1]`
+- [OBS-010] Notes-based system providing immediate secure access to high-risk patient data `[ps=-1]`
+- [OBS-011] Provider directory, member services, health info, nurse line e-mail for plan members `[ps=-1]`
+- [OBS-012] IBM sold Watson Health data/analytics products for ~$1B after $5B investment; 7000 staff at peak `[ps=-1]`
+- [OBS-013] IBM spun out managed infrastructure services as Kyndryl in 2021 `[ps=-1]`
+- [OBS-014] Dragon Medical (Nuance) became market leader; IBM MedSpeak discontinued `[ps=-1]`
+- [OBS-015] HITECH Act 2009 mandated EHR meaningful use; Epic and Cerner dominated market `[ps=-1]`
+- [OBS-017] Country-management structure replaced with 11 vertical industry groups including Global Healthcare `[ps=-1]`
+- [OBS-018] Majority of healthcare IS on proprietary mainframe/minicomputer; client-server not yet on all cylinders `[ps=-1]`
+- [OBS-019] CIOs reluctant to work with ISVs; do not want to double a startup's revenues `[ps=-1]`
+- [OBS-020] Combination of EIS, benchmark analytics, clinical performance tracking with APM consulting `[ps=-1]`

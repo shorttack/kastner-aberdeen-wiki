@@ -26,6 +26,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- StorageWorks identified as key strategic pillar supporting long-term HP competitiveness `[ps=4]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]
-- HP/Compaq combination presents prescription for storage success — combined storage portfolio is complementary `[ps=3]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
+- HP/Compaq combination presents prescription for storage success — combined storage portfolio is complementary `[ps=4]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
 - 17% sequential increase in on-line storage revenues; strong StorageWorks wins including $200M with Ericsson `[ps=0]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
+- StorageWorks identified as key strategic pillar supporting long-term HP competitiveness `[ps=-1]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]

@@ -12,7 +12,7 @@ status: "unknown"
 successor: ""
 years_active: ""
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Brooktrout was acquired by EAS Group in 2005, merged into Cantata Technology, then acquired by Dialogic Group in 2007, matching the predicted acquisition path exactly. `[ps=5]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
 - No (1998 planned) `[ps=0]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
 - S.100 support by 1998 `[ps=0]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
+- Brooktrout was acquired by EAS Group in 2005, merged into Cantata Technology, then acquired by Dialogic Group in 2007, matching the predicted acquisition path exactly. `[ps=-1]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]

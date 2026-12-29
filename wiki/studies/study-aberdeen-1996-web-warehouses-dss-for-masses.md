@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.83
+prescience_mean: 4.16
 prescience_obs_count: 25
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Web browser: approximately $50/seat (quantity 1) vs. average $1,000/seat for traditional decision-support software `[ps=5]`
-- [OBS-007] Web DSS demands: scalability (incremental CPUs/RAID), high availability (online backup/redundancy), RDBMS parallelization, systems/network management; same as traditional warehouse but at higher scale `[ps=5]`
-- [OBS-011] Browsers must mature to accommodate dynamic portfolio analysis, not just static financial data `[ps=5]`
-- [OBS-013] Better integration with desktop applications (spreadsheets) required for power user adoption `[ps=5]`
-- [OBS-019] Web browser became universal BI client by 2000-2005; Tableau (2003), Power BI, Looker all browser-based; Salesforce CRM entirely browser-based; per-seat BI costs dropped dramatically `[ps=5]`
-- [OBS-022] NCR Worldmark servers cover SMP, Clusters, and MPP configurations; Teradata scales from data marts to multi-terabyte detailed warehouses `[ps=5]`
-- [OBS-004] Browsers lack OLE, cut-and-paste ease, formatting inheritance compared to Windows front ends; power users will initially need coexistence of client-server and web ROLAP `[ps=4]`
-- [OBS-005] CGI is a single-threaded bottleneck for communicating from web server to applications; must be replaced by multi-threaded alternatives for enterprise BI `[ps=4]`
-- [OBS-009] Security beyond data encryption/browser authentication required before enterprise Web DSS deployment `[ps=4]`
-- [OBS-010] CGI single-threaded bottleneck must be replaced by multi-threaded alternative for enterprise-scale web BI `[ps=4]`
+- [OBS-004] Browsers lack OLE, cut-and-paste ease, formatting inheritance compared to Windows front ends; power users will initially need coexistence of client-server and web ROLAP `[ps=5]`
+- [OBS-008] RDBMS is foundation for Relational OLAP and Web warehousing; parallel-scalable RDBMS required; proprietary multidimensional DBs incompatible with Web architecture `[ps=5]`
+- [OBS-009] Security beyond data encryption/browser authentication required before enterprise Web DSS deployment `[ps=5]`
+- [OBS-018] Aberdeen predicts Web browser will become the primary delivery mechanism for enterprise decision support, removing traditional DSS per-seat cost barrier `[ps=5]`
+- [OBS-023] NCR (infrastructure + consulting + industry templates) + MicroStrategy (ROLAP toolset) = 'warehouse-supplier synergy' model for enterprise Web DSS `[ps=5]`
+- [OBS-024] Enterprise Web warehouse strategy: start small SMP, scale within SMP range if appropriate, or grow to MPP — same architecture at different scale without recompilation `[ps=5]`
+- [OBS-011] Browsers must mature to accommodate dynamic portfolio analysis, not just static financial data `[ps=4]`
+- [OBS-012] HTML-based development tools need to add pop-up windows and radio bars to match GUI desktop capabilities `[ps=4]`
+- [OBS-014] Natural information-gathering, no-update affinity between decision support and Web makes DSS the first high-impact Web candidate `[ps=4]`
 - [OBS-015] Aberdeen: as browsers mature, CEOs and high-level decision makers will mandate IS to build Web-enabled decision support `[ps=4]`
-- [OBS-016] Web reapportions warehouse costs: savings on desktop software/deployment redirected to server hardware, RDBMS, and data preparation — exactly where investment belongs `[ps=4]`
-- [OBS-017] Decision support is becoming so enterprise critical it is being placed in a reciprocal relationship with OLTP; IS must pay attention to OLTP-data download speed `[ps=4]`
-- [OBS-018] Aberdeen predicts Web browser will become the primary delivery mechanism for enterprise decision support, removing traditional DSS per-seat cost barrier `[ps=4]`
 - [OBS-020] Aberdeen: most obstacles (security, CGI, browser maturity) will be swept away over next 1-2 years, driving new DSS/warehouse applications `[ps=4]`
-- [OBS-024] Enterprise Web warehouse strategy: start small SMP, scale within SMP range if appropriate, or grow to MPP — same architecture at different scale without recompilation `[ps=4]`
-- [OBS-003] Traditional warehouse cost barriers: warehouse design + desktop software + hardware + connectivity + dedicated lines to suppliers/offices + replication costs as system grows `[ps=3]`
-- [OBS-006] Relational OLAP + HTML + Web server + cache-enhanced SQL = multidimensional analysis on the Web; MicroStrategy and Information Advantage leading implementations `[ps=3]`
-- [OBS-008] RDBMS is foundation for Relational OLAP and Web warehousing; parallel-scalable RDBMS required; proprietary multidimensional DBs incompatible with Web architecture `[ps=3]`
-- [OBS-014] Natural information-gathering, no-update affinity between decision support and Web makes DSS the first high-impact Web candidate `[ps=3]`
-- [OBS-023] NCR (infrastructure + consulting + industry templates) + MicroStrategy (ROLAP toolset) = 'warehouse-supplier synergy' model for enterprise Web DSS `[ps=3]`
-- [OBS-025] Aberdeen: Internet will evolve into secure electronic backbone serving both intranet and business-to-business applications; decision support is the first high-impact candidate `[ps=3]`
-- [OBS-012] HTML-based development tools need to add pop-up windows and radio bars to match GUI desktop capabilities `[ps=2]`
-- [OBS-021] SSL security became standard by 1997; CGI replaced by ISAPI/NSAPI and FastCGI by 1997-1998; DHTML/JavaScript addressed browser limitations; all major obstacles resolved within Aberdeen's 1-2 year timeline `[ps=2]`
+- [OBS-025] Aberdeen: Internet will evolve into secure electronic backbone serving both intranet and business-to-business applications; decision support is the first high-impact candidate `[ps=4]`
+- [OBS-005] CGI is a single-threaded bottleneck for communicating from web server to applications; must be replaced by multi-threaded alternatives for enterprise BI `[ps=3.5]`
+- [OBS-010] CGI single-threaded bottleneck must be replaced by multi-threaded alternative for enterprise-scale web BI `[ps=3]`
+- [OBS-013] Better integration with desktop applications (spreadsheets) required for power user adoption `[ps=3]`
+- [OBS-017] Decision support is becoming so enterprise critical it is being placed in a reciprocal relationship with OLTP; IS must pay attention to OLTP-data download speed `[ps=3]`
 - [OBS-002] NCR has approximately 12 years experience designing, managing and implementing data warehouses in virtually every industry `[ps=0]`
+- [OBS-016] Web reapportions warehouse costs: savings on desktop software/deployment redirected to server hardware, RDBMS, and data preparation — exactly where investment belongs `[ps=0]`
+- [OBS-001] Web browser: approximately $50/seat (quantity 1) vs. average $1,000/seat for traditional decision-support software `[ps=-1]`
+- [OBS-003] Traditional warehouse cost barriers: warehouse design + desktop software + hardware + connectivity + dedicated lines to suppliers/offices + replication costs as system grows `[ps=-1]`
+- [OBS-006] Relational OLAP + HTML + Web server + cache-enhanced SQL = multidimensional analysis on the Web; MicroStrategy and Information Advantage leading implementations `[ps=-1]`
+- [OBS-007] Web DSS demands: scalability (incremental CPUs/RAID), high availability (online backup/redundancy), RDBMS parallelization, systems/network management; same as traditional warehouse but at higher scale `[ps=-1]`
+- [OBS-019] Web browser became universal BI client by 2000-2005; Tableau (2003), Power BI, Looker all browser-based; Salesforce CRM entirely browser-based; per-seat BI costs dropped dramatically `[ps=-1]`
+- [OBS-021] SSL security became standard by 1997; CGI replaced by ISAPI/NSAPI and FastCGI by 1997-1998; DHTML/JavaScript addressed browser limitations; all major obstacles resolved within Aberdeen's 1-2 year timeline `[ps=-1]`
+- [OBS-022] NCR Worldmark servers cover SMP, Clusters, and MPP configurations; Teradata scales from data marts to multi-terabyte detailed warehouses `[ps=-1]`

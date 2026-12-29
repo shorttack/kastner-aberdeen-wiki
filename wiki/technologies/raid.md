@@ -12,7 +12,7 @@ era: "1980s-present"
 lifecycle_at_study: "emerging-on-mainframe"
 lifecycle_current: "legacy-supported"
 occurrence_count: 10
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -37,7 +37,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- RAID disk storage is a recommended hardware approach to minimize downtime `[ps=5]` — [[study-ft-mitfor~1-a56a9d]]
-- Enterprise-class acceptable; negligible availability gap vs high-perf when RAID applied `[ps=4]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
+- Enterprise-class acceptable; negligible availability gap vs high-perf when RAID applied `[ps=3]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
 - 1x; 2x; 3x; 5x (four multipliers across 7 configuration rows) `[ps=0]` — [[study-20-maxline-mtbf-analysis-4d9111]]
 - now commonplace due to lower disk prices `[ps=0]` — [[study-storag~1-262bc7]]
+- RAID disk storage is a recommended hardware approach to minimize downtime `[ps=-1]` — [[study-ft-mitfor~1-a56a9d]]

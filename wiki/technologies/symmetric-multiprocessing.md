@@ -12,8 +12,8 @@ era: "1990-present"
 lifecycle_at_study: "mainstream-rising"
 lifecycle_current: "ubiquitous"
 occurrence_count: 8
-prescience_max: 4.0
-prescience_mean: 3.57
+prescience_max: 5.0
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -41,11 +41,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- SMP technology has plenty of room for improvement; 28-way shows effective non-clustered scaling `[ps=4]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
-- Confirmed: modern OLTP systems routinely handle 100K+ concurrent users; prediction was conservative `[ps=4]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
-- SMP support will be key to growing mission-critical deployments `[ps=4]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
+- SMP support will be key to growing mission-critical deployments `[ps=5]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
 - >10x growth, 16-way MP `[ps=4]` — [[study-hp-mainframe-alternative-fernandez-mfasc-a2179f]]
-- Systems handling >10000 simultaneous users can meet data-access needs of most enterprises `[ps=3]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
-- workgroup (SPARCserver 4/5/20), departmental (1000E), enterprise (SPARCcenter 2000E) `[ps=3]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
+- SMP technology has plenty of room for improvement; 28-way shows effective non-clustered scaling `[ps=3]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
 - DEC SMP architecture (VAX 8800 series) cited as the key technical enabler for VAX-class TP at IBM 3090 throughput `[ps=3]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+- Systems handling >10000 simultaneous users can meet data-access needs of most enterprises `[ps=0]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
 - Evaluating Options in Microprocessor Multiprocessing `[ps=0]` — [[study-aberdeen-open-online-transaction-process-ea272f]]
+- Confirmed: modern OLTP systems routinely handle 100K+ concurrent users; prediction was conservative `[ps=-1]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
+- workgroup (SPARCserver 4/5/20), departmental (1000E), enterprise (SPARCcenter 2000E) `[ps=-1]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]

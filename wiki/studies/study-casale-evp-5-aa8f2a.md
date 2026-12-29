@@ -16,11 +16,11 @@ source_file: "Casale EVP-5.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.8
+prescience_max: 0.0
+prescience_mean: null
 prescience_obs_count: 21
 ---
 
@@ -53,11 +53,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-014] Heavy weighting of final two weeks of quarterly shipments artificially inflates quarter-end DSO `[ps=5]`
-- [OBS-016] Balance sheets neglected by Wall Street and company management; P/E focus dominates `[ps=4]`
-- [OBS-018] Numbers are useful but not to the degree of precision that some wish; comparison of original vs restated figures reveals limitations `[ps=4]`
-- [OBS-017] Inventory = 40 cents/dollar (cost); Receivables = $1.00/dollar (revenue); three inventory categories vs one receivables category; 10-Q required for detail `[ps=3]`
-- [OBS-020] Continued receivables/balance sheet deterioration expected if Cost Push mode persists `[ps=3]`
 - [OBS-001] Actual revenue $478M vs plan $460M; +4% above plan; 56% YoY growth `[ps=0]`
 - [OBS-002] EPS $2.75 actual vs $2.75 plan; zero variance `[ps=0]`
 - [OBS-003] Actual receivables $190M vs plan $146M; +30% above plan `[ps=0]`
@@ -72,5 +67,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] Under 90 days `[ps=0]`
 - [OBS-013] Symptom of poor operational cost control (Cost Push mode), not credit deterioration `[ps=0]`
 - [OBS-015] Receivables quality unchanged; stated increase is presentation artifact `[ps=0]`
+- [OBS-016] Balance sheets neglected by Wall Street and company management; P/E focus dominates `[ps=0]`
+- [OBS-018] Numbers are useful but not to the degree of precision that some wish; comparison of original vs restated figures reveals limitations `[ps=0]`
 - [OBS-019] EVP 1-5 focused on hypergrowth phenomenon; series is aperiodic, issued in response to current investor interest topics `[ps=0]`
 - [OBS-020A] [UNVERIFIED] `[ps=0]`
+- [OBS-014] Heavy weighting of final two weeks of quarterly shipments artificially inflates quarter-end DSO `[ps=-1]`
+- [OBS-017] Inventory = 40 cents/dollar (cost); Receivables = $1.00/dollar (revenue); three inventory categories vs one receivables category; 10-Q required for detail `[ps=-1]`
+- [OBS-020] Continued receivables/balance sheet deterioration expected if Cost Push mode persists `[ps=-1]`

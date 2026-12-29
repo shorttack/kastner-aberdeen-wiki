@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.38
+prescience_mean: 4.5
 prescience_obs_count: 12
 ---
 
@@ -54,14 +54,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-006] Factory-installed XP on new PC is the right choice for most consumers and small businesses `[ps=5]`
-- [OBS-008] Targets both SOHO users seeking consumer media features and enterprise seeking W2K stability `[ps=5]`
+- [OBS-007] New XP PC costing around $1000 should be a bargain `[ps=5]`
 - [OBS-010] Factory-installed XP on new hardware will be the dominant adoption path for most users `[ps=5]`
-- [OBS-011] Windows XP reached end of extended support April 8 2014; ran for 13 years — substantially on new hardware as predicted `[ps=5]`
-- [OBS-012] WEP officially deprecated by IEEE 802.11i in 2004; replaced by WPA and WPA2 due to fundamental cryptographic weaknesses `[ps=5]`
-- [OBS-003] Users get enterprise stability and speed of Windows 2000 `[ps=4]`
 - [OBS-002] Upgrade advisable only if performed by a good technician `[ps=3]`
-- [OBS-004] Raft of new features supporting audio and visual digital media and networking `[ps=3]`
 - [OBS-001] $200 million marketing program backing Windows XP launch `[ps=0]`
 - [OBS-005] WEP wireless LAN (Agere/ORiNOCO) tested during upgrade — driver/compatibility challenges noted `[ps=0]`
-- [OBS-007] New XP PC costing around $1000 should be a bargain `[ps=0]`
 - [OBS-009] WEP used as wireless security standard in tested SOHO network configuration `[ps=0]`
+- [OBS-003] Users get enterprise stability and speed of Windows 2000 `[ps=-1]`
+- [OBS-004] Raft of new features supporting audio and visual digital media and networking `[ps=-1]`
+- [OBS-008] Targets both SOHO users seeking consumer media features and enterprise seeking W2K stability `[ps=-1]`
+- [OBS-011] Windows XP reached end of extended support April 8 2014; ran for 13 years — substantially on new hardware as predicted `[ps=-1]`
+- [OBS-012] WEP officially deprecated by IEEE 802.11i in 2004; replaced by WPA and WPA2 due to fundamental cryptographic weaknesses `[ps=-1]`

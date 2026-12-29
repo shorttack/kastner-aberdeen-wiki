@@ -19,7 +19,7 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 5.0
+prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -45,8 +45,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] Two big developments: (1) target-market expansion (POS, telecom) bringing in new vendors; (2) price/performance pressure pushing transaction costs per second down `[ps=5]`
-- [OBS-003] Financial services, the brokerage business, point of sale (POS), and shop floor applications are exploding within business `[ps=4]`
-- [OBS-001] $2 billion in 1987 with 40-50% annual growth through 1990 `[ps=3]`
-- [OBS-002] $1 billion in 1987, climbing to $1.2 billion by 1990 `[ps=2]`
-- [OBS-004] Total end-user revenue: $140M (1987), $180M (1989), $250M (1992), $340M (1997) `[ps=-1]`
+- [OBS-005] Two big developments: (1) target-market expansion (POS, telecom) bringing in new vendors; (2) price/performance pressure pushing transaction costs per second down `[ps=3.5]`
+- [OBS-001] $2 billion in 1987 with 40-50% annual growth through 1990 `[ps=0]`
+- [OBS-002] $1 billion in 1987, climbing to $1.2 billion by 1990 `[ps=0]`
+- [OBS-003] Financial services, the brokerage business, point of sale (POS), and shop floor applications are exploding within business `[ps=0]`
+- [OBS-004] Total end-user revenue: $140M (1987), $180M (1989), $250M (1992), $340M (1997) `[ps=0]`

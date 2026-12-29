@@ -12,8 +12,8 @@ era: "2003"
 lifecycle_at_study: "new"
 lifecycle_current: "legacy-supplanted"
 occurrence_count: 3
-prescience_max: 3.0
-prescience_mean: 2.67
+prescience_max: 5.0
+prescience_mean: 3.33
 prescience_obs_count: 15
 ---
 
@@ -24,12 +24,12 @@ prescience_obs_count: 15
 
 ## Top observations
 
+- At a minimum, the SARS epidemic will cause schedule slippages and disrupt the aggressive growth plans that global electronics companies have for the affected geographies. `[ps=5]` — [[study-sars-puts-an-end-to-business-as-usual-in-6b0471]]
+- Worst case, it could result in major supply-chain disruptions and another downdraft for an already challenged industry. `[ps=4]` — [[study-sars-puts-an-end-to-business-as-usual-in-6b0471]]
 - At a minimum, the SARS epidemic will cause schedule slippages and disrupt the aggressive growth plans that global electronics companies have for the affected geographies. `[ps=3]` — [[study-sars-high-tech-monday-update-monday-apri-ac0cb5]]
-- At a minimum, the SARS epidemic will cause schedule slippages and disrupt the aggressive growth plans that global electronics companies have for the affected geographies. `[ps=3]` — [[study-sars-puts-an-end-to-business-as-usual-in-6b0471]]
 - Kurzfristig haben wir es mit einer Unterbrechung des Reiseverkehrs von Führungskräften und Verkaufsmitarbeitern nach und aus Asien zu tun. (Short term we are dealing with disruption of executive and sales travel to and from Asia.) `[ps=3]` — [[study-sars-wirft-schatten-uber-elektronische-b-bf33b6]]
 - Sollten die Quarantänemaßnahmen jedoch zunehmen, wird das einen erheblichen Einfluss auf die Weltwirtschaft haben. Dann wird nichts mehr hergestellt — weder Kondensatoren noch Weihnachtsgeschenke. (If quarantine measures escalate it will have a significant impact on the world economy. Then nothing will be manufactured — neither capacitors nor Christmas gifts.) `[ps=3]` — [[study-sars-wirft-schatten-uber-elektronische-b-bf33b6]]
 - Worst case, it could result in major supply-chain disruptions and another downdraft for an already challenged industry. `[ps=2]` — [[study-sars-high-tech-monday-update-monday-apri-ac0cb5]]
-- Worst case, it could result in major supply-chain disruptions and another downdraft for an already challenged industry. `[ps=2]` — [[study-sars-puts-an-end-to-business-as-usual-in-6b0471]]
 - Motorola was ordered by Singapore officials to temporarily close its factory when an employee developed SARS-like symptoms. `[ps=0]` — [[study-sars-high-tech-monday-update-monday-apri-ac0cb5]]
 - Intel briefly shut its Hong Kong offices. `[ps=0]` — [[study-sars-high-tech-monday-update-monday-apri-ac0cb5]]
 - Hewlett-Packard briefly shut its Hong Kong offices. `[ps=0]` — [[study-sars-high-tech-monday-update-monday-apri-ac0cb5]]

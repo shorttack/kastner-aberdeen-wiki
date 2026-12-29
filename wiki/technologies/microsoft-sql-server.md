@@ -38,8 +38,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - NT Server clustering will emerge in 1996, thrive in 1997 (Compaq+Tandem; DEC) `[ps=4]` — [[study-informix-dsa-presentation-2-8d5fa3]]
-- Well-positioned as client-server advocate; SQLServer remarketed by Microsoft `[ps=4]` — [[study-nti-5-development-toolsets-0e71c5]]
-- Steadily picking up steam at workgroup/department level `[ps=2]` — [[study-informix-dsa-presentation-2-8d5fa3]]
+- Modest scalability; no MPP; good on Alpha `[ps=3]` — [[study-jungle-6-7af8b7]]
+- Well-positioned as client-server advocate; SQLServer remarketed by Microsoft `[ps=3]` — [[study-nti-5-development-toolsets-0e71c5]]
 - 6,671 tpmC at $90/tpmC (NT, 4-way, Microsoft SQL Server) `[ps=0]` — [[study-aberdeen-1996-digital-debunks-ntsmp-scalability-myth]]
 - Emerging enterprise RDBMS supplier; included in buying guide `[ps=0]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
 - 50% MS SQL Server, 30% Sybase, 10% IBM DB2, 5% Oracle (+ 5% other) `[ps=0]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
@@ -49,6 +49,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Largest DBMS supplier in unit sales `[ps=0]` — [[study-jungle-1-5-675c58]]
 - Overall growth 25% `[ps=0]` — [[study-jungle-1-5-675c58]]
 - 2,800 tpm_C on DEC Alpha with only 3 CPUs; leading price/performance `[ps=0]` — [[study-jungle-1-5-675c58]]
-- Modest scalability; no MPP; good on Alpha `[ps=0]` — [[study-jungle-6-7af8b7]]
+- Steadily picking up steam at workgroup/department level `[ps=-1]` — [[study-informix-dsa-presentation-2-8d5fa3]]
 - Microsoft entered the database market by inheriting Sybase's product through a 1988 partnership, not by building its own. — [[study-2026-kastner-microsoft-accidental-empire]]
 - By 1994-1995 Microsoft led database suppliers in unit sales, not revenue. Units predicted the later outcome better than revenue did. — [[study-2026-kastner-microsoft-accidental-empire]]

@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.29
+prescience_mean: 4.33
 prescience_obs_count: 8
 ---
 
@@ -56,8 +56,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-003] Drivers: declining memory prices, more OS features (security, virtualization), and web-services-driven application growth requiring larger memory footprints `[ps=5]`
 - [OBS-004] The 64-bit market is dominated by high-end proprietary systems. This will change dramatically over the remainder of the decade. Industry-standard 64-bit architectures will move down to the low-end and up into the mid-range and high-end. `[ps=5]`
 - [OBS-006] Transition for pervasive 64-bit computing is going to take some time. The server side is well familiar with this technology; the trick is on a desktop, where this is going to take longer. `[ps=5]`
-- [OBS-001] Let me make clear that 64-bit computing has been around for quite some time now, and in fact the whole UNIX RISC area already is 64-bit capable. We see it being used particularly for handling large, scalable [data]. `[ps=4]`
-- [OBS-005] In the next two to three years, one will witness a large set of enterprises going in for 64-bit systems as it offers superior performance in terms of scalability, power and reliability `[ps=4]`
+- [OBS-002] The majority of consumer market for 64-bit computing will arrive at the end of the decade. We expect mainstream desktops to need full 64-bit addressability of RAM by 2010 due to declining memory prices, more OS features, and web services. `[ps=4]`
 - [OBS-007] I believe that 64-bit technology will bring new and exciting opportunities to the mainstream market. Once you give millions [of users 64-bit, the ecosystem follows]. `[ps=4]`
-- [OBS-002] The majority of consumer market for 64-bit computing will arrive at the end of the decade. We expect mainstream desktops to need full 64-bit addressability of RAM by 2010 due to declining memory prices, more OS features, and web services. `[ps=3]`
+- [OBS-005] In the next two to three years, one will witness a large set of enterprises going in for 64-bit systems as it offers superior performance in terms of scalability, power and reliability `[ps=3]`
 - [OBS-008] Peter Kastner attributed as Aberdeen Group analyst in AMD industry-visionary curation `[ps=0]`
+- [OBS-001] Let me make clear that 64-bit computing has been around for quite some time now, and in fact the whole UNIX RISC area already is 64-bit capable. We see it being used particularly for handling large, scalable [data]. `[ps=-1]`

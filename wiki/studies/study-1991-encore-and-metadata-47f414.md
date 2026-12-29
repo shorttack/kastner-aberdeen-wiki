@@ -16,11 +16,11 @@ source_file: "1991 Encore and metadata.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.24
+prescience_max: 4.0
+prescience_mean: 2.61
 prescience_obs_count: 35
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-025] Sold storage business to Sun Microsystems for $185M in July 1997 to retire JEC debt `[ps=5]`
-- [OBS-028] Acquired by Compaq for ~$3 billion in 1997; Compaq acquired by HP 2002; HP NonStop still active `[ps=5]`
-- [OBS-005] Availability (24x7 uptime) `[ps=4]`
-- [OBS-012] SMP + Clustering + Memory-Coupling + Single-System View + High Availability `[ps=4]`
-- [OBS-016] Market leader with strong grip despite high costs and DB2 performance limitations `[ps=4]`
-- [OBS-023] Failed to penetrate financial services; ceased operations 1999 `[ps=4]`
-- [OBS-026] Sold real-time business to Gores Technology Group for $3M in January 1999; operations ceased `[ps=4]`
-- [OBS-027] IBM mainframe evolved to zSeries (2000) then IBM z Systems; still dominant in financial services `[ps=4]`
-- [OBS-029] Acquired by Compaq for $9.6B in January 1998; Compaq acquired by HP 2002; VAXcluster discontinued `[ps=4]`
-- [OBS-035] Highly fragmented with no single direct marketing vehicle (no unifying trade shows or publications) `[ps=4]`
+- [OBS-004] Reliability `[ps=4]`
+- [OBS-009] Applications availability `[ps=3.5]`
 - [OBS-001] Adaptive Computing — next-generation midrange/mainframe alternative via RMS clustering `[ps=3]`
+- [OBS-016] Market leader with strong grip despite high costs and DB2 performance limitations `[ps=3]`
 - [OBS-018] Migrating from proprietary to MIPS Risc/Unix; transition incomplete during planning period `[ps=3]`
-- [OBS-011] Rifle-shot niche strategy via Advanced Technology Planning organizations `[ps=2]`
-- [OBS-032] 100-300 TPS (regional to central switch) `[ps=2]`
-- [OBS-022] Can displace IBM S/390 in RDBMS applications with superior price/performance `[ps=1]`
+- [OBS-012] SMP + Clustering + Memory-Coupling + Single-System View + High Availability `[ps=2.5]`
+- [OBS-010] Price `[ps=2]`
+- [OBS-030] Architecture has staying power to last through seven-year buyer lifecycle (rest of 1990s) `[ps=1.5]`
 - [OBS-024] Can establish new architectural standard in financial/information services through 1990s `[ps=1]`
-- [OBS-030] Architecture has staying power to last through seven-year buyer lifecycle (rest of 1990s) `[ps=1]`
 - [OBS-002] $11.3 billion (1990) `[ps=0]`
 - [OBS-003] 19% per annum `[ps=0]`
-- [OBS-004] Reliability `[ps=0]`
 - [OBS-006] Expandability `[ps=0]`
 - [OBS-007] Performance (throughput) `[ps=0]`
 - [OBS-008] Investment protection `[ps=0]`
-- [OBS-009] Applications availability `[ps=0]`
-- [OBS-010] Price `[ps=0]`
+- [OBS-011] Rifle-shot niche strategy via Advanced Technology Planning organizations `[ps=0]`
+- [OBS-013] 1000-2000 transactions per second `[ps=0]`
+- [OBS-014] Two dual-processor Series 91s + 16 MB RMS + 4 GB DASD = ~$250,000 `[ps=0]`
+- [OBS-015] Adaptive 893: 8x Series 93 + 1 GB RAM + 4-64MB RMS + 12 GB DASD = ~$5 million `[ps=0]`
+- [OBS-017] ~50% of product revenues from financial sector `[ps=0]`
+- [OBS-019] 20000 VAXcluster installations `[ps=0]`
+- [OBS-020] $1M-$1.2M initial + $0.5M upgrades over 18 months `[ps=0]`
+- [OBS-021] $100K-$150K primary sales range `[ps=0]`
+- [OBS-022] Can displace IBM S/390 in RDBMS applications with superior price/performance `[ps=0]`
+- [OBS-031] 25 large S&Ls requiring >50 TPS `[ps=0]`
+- [OBS-033] 75 TPS peak at large brokerage firm `[ps=0]`

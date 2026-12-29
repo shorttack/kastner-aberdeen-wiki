@@ -16,11 +16,11 @@ source_file: "2002 IT Spending Shows Encouraging Signs.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.8
 prescience_obs_count: 12
 ---
 
@@ -53,15 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] IT spending grew through 2003-2004 as predicted `[ps=5]`
-- [OBS-003] contracting has stopped `[ps=4]`
+- [OBS-003] contracting has stopped `[ps=5]`
+- [OBS-007] incremental growth expected `[ps=5]`
+- [OBS-008] incremental growth expected `[ps=5]`
+- [OBS-009] incremental growth expected `[ps=5]`
 - [OBS-004] modest growth forthcoming `[ps=4]`
-- [OBS-007] incremental growth expected `[ps=4]`
-- [OBS-008] incremental growth expected `[ps=4]`
-- [OBS-012] security software became largest IT spending growth category 2003-2006 `[ps=4]`
-- [OBS-009] incremental growth expected `[ps=3]`
 - [OBS-001] +3.4% `[ps=0]`
 - [OBS-002] cautious optimism `[ps=0]`
 - [OBS-005] positive contributor to benchmark `[ps=0]`
 - [OBS-006] part of benchmark group post-merger `[ps=0]`
 - [OBS-010] top-20 IT supplier Q3 financial results `[ps=0]`
+- [OBS-011] IT spending grew through 2003-2004 as predicted `[ps=-1]`
+- [OBS-012] security software became largest IT spending growth category 2003-2006 `[ps=-1]`

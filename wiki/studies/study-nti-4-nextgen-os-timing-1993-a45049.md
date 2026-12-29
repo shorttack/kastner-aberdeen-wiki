@@ -16,11 +16,11 @@ source_file: "NTI 4 NextGen OS Timing 1993.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.88
+prescience_mean: 4.3
 prescience_obs_count: 30
 ---
 
@@ -54,27 +54,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-001] Will remain dominant desktop OS through 1995 `[ps=5]`
-- [OBS-003] Clear leader for at least 18-24 months regardless of Windows NT outcome `[ps=5]`
+- [OBS-005] Not until turn of the century (year 2000) `[ps=5]`
 - [OBS-007] No tidal wave transition until 1995 `[ps=5]`
-- [OBS-013] Single-tasking OS insufficient for robust client-server applications `[ps=5]`
-- [OBS-028] 486 Intel DOS/Windows or Macintosh through mid-1994 `[ps=5]`
-- [OBS-010] Unix derivatives employed in majority of new multi-user systems `[ps=4]`
-- [OBS-012] Oracle seen as likely source of systems software for distributed processing `[ps=4]`
-- [OBS-014] Shipped 1 million units; difficulty attracting ISV support `[ps=4]`
-- [OBS-015] First units available in 1993 despite slippage `[ps=4]`
-- [OBS-021] Full swing for new applications; RDBMS dominant glue `[ps=4]`
-- [OBS-024] Evolutionary not revolutionary process `[ps=4]`
-- [OBS-027] DEC and Sequent alliances on Windows NT; potential NCR or HP broader relationship `[ps=4]`
-- [OBS-029] Confused and overpopulated; test and prototype multiple options in 1993 `[ps=4]`
-- [OBS-017] Compete with Microsoft over next 3-5 years via integrated LAN, desktop, server OS `[ps=3]`
-- [OBS-009] Business as usual; lion's share IBM MVS `[ps=2]`
-- [OBS-022] Windows/DOS will engulf character-based environment within one year `[ps=2]`
-- [OBS-026] HP/UX 9.0 robust multi-threaded; IBM AIX uniprocessor only; Sun Solaris transitioning `[ps=2]`
+- [OBS-009] Business as usual; lion's share IBM MVS `[ps=5]`
+- [OBS-011] Future in greater jeopardy than ever `[ps=5]`
+- [OBS-012] Oracle seen as likely source of systems software for distributed processing `[ps=5]`
+- [OBS-029] Confused and overpopulated; test and prototype multiple options in 1993 `[ps=4.5]`
+- [OBS-003] Clear leader for at least 18-24 months regardless of Windows NT outcome `[ps=4]`
+- [OBS-013] Single-tasking OS insufficient for robust client-server applications `[ps=4]`
+- [OBS-022] Windows/DOS will engulf character-based environment within one year `[ps=4]`
+- [OBS-023] Not key factor in decision-making in 1993 or even 1994 `[ps=4]`
+- [OBS-028] 486 Intel DOS/Windows or Macintosh through mid-1994 `[ps=4]`
+- [OBS-030] 10 million units shipped; will continue gaining in popularity `[ps=4]`
+- [OBS-021] Full swing for new applications; RDBMS dominant glue `[ps=3]`
+- [OBS-024] Evolutionary not revolutionary process `[ps=3]`
 - [OBS-002] [UNVERIFIED] `[ps=0]`
 - [OBS-004] [UNVERIFIED] `[ps=0]`
-- [OBS-005] Not until turn of the century (year 2000) `[ps=0]`
 - [OBS-006] [UNVERIFIED] `[ps=0]`
 - [OBS-008] [UNVERIFIED] `[ps=0]`
-- [OBS-011] Future in greater jeopardy than ever `[ps=0]`
+- [OBS-010] Unix derivatives employed in majority of new multi-user systems `[ps=0]`
 - [OBS-016] [UNVERIFIED] `[ps=0]`
 - [OBS-018] Currently unaligned; will shape base technology over next two years `[ps=0]`
+- [OBS-019] Ceasing hardware; porting NextStep to Intel and broader audience `[ps=0]`
+- [OBS-020] [UNVERIFIED] `[ps=0]`
+- [OBS-025] Compaq (SystemPro/SCO), NCR 3450/3550, Sequent Symmetry/Dynix, Unisys U/6000 `[ps=0]`

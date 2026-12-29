@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Compuware (2004) then Marlin Equity (2014) then Planview (2019)"
 years_active: "1992-present"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- PSA vendor targeting consulting firms and IT organizations `[ps=5]` — [[study-1999-professional-services-automation-rpt-10e22b]]
-- Acquired by Compuware for $100M in April 2004 `[ps=4]` — [[study-1999-professional-services-automation-rpt-10e22b]]
+- PSA vendor targeting consulting firms and IT organizations `[ps=-1]` — [[study-1999-professional-services-automation-rpt-10e22b]]
+- Acquired by Compuware for $100M in April 2004 `[ps=-1]` — [[study-1999-professional-services-automation-rpt-10e22b]]

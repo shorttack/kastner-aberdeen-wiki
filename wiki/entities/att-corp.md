@@ -12,7 +12,7 @@ status: "split"
 successor: "Multiple divestitures; AT&T Inc. is now SBC-based"
 years_active: "1885-present"
 occurrence_count: 29
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 9
 ---
@@ -49,12 +49,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Telephone carriers lined up behind VidModem for ATM promotion but dependency on telco buildout poses risk (like ISDN) `[ps=4]` — [[study-1997-objective-communications--vidmodem--f3351f]]
-- AT&T Deutsche Telekom NTT hosting NDS leads to 500000 new users in 1997 `[ps=2]` — [[study-1997-novell-directory-to-the-network-str-048b05]]
-- AT&T named as industry-leading CSP using Open Market products `[ps=2]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
+- Telephone carriers lined up behind VidModem for ATM promotion but dependency on telco buildout poses risk (like ISDN) `[ps=3]` — [[study-1997-objective-communications--vidmodem--f3351f]]
 - AT&T Global Information Solutions branding (NCR under AT&T 1991-1996) `[ps=0]` — [[study-att-worldmark-wsj-ad-aberdeen-quote-1995-ec56fb]]
 - AT&T 5100M with Intel Pentium processors `[ps=0]` — [[study-att-worldmark-wsj-ad-aberdeen-quote-1995-ec56fb]]
 - AT&T Company (NCR was AT&T-owned 1991-1996) `[ps=0]` — [[study-ncr-3000-cabinet-engineering-diagram-199-fa564f]]
 - An AT&T Company tagline `[ps=0]` — [[study-ncr-att-wsj-massively-parallel-processin-f1f0a8]]
 - marketed as AT&T/NCR in fall 1993 brochures `[ps=0]` — [[study-oracle-att-ncr-customer-driven-seminar-t-b9f539]]
 - Strategic business units; Oracle products run across NCR's complete line from workstations to massively-parallel computers `[ps=0]` — [[study-oracle-att-ncr-pittsburgh-seminar-letter-98b0a4]]
+- AT&T Deutsche Telekom NTT hosting NDS leads to 500000 new users in 1997 `[ps=-1]` — [[study-1997-novell-directory-to-the-network-str-048b05]]
+- AT&T named as industry-leading CSP using Open Market products `[ps=-1]` — [[study-aberdeen-1996-open-market-web-based-commerce]]

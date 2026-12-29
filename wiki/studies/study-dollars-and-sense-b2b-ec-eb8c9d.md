@@ -16,11 +16,11 @@ source_file: "1998 The Dollars and Sense of the New Electronic Commerce- Busines
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.43
 prescience_obs_count: 25
 ---
 
@@ -53,22 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Public/private key encryption as internet commerce security foundation `[ps=5]`
+- [OBS-001] Electronic Commerce is a market in transition with new organizations breaking new ground `[ps=5]`
+- [OBS-003] It is a period of change — of opportunity and risk closely entwined `[ps=5]`
 - [OBS-015] Ariba identified as leading e-procurement platform with strong market position `[ps=5]`
 - [OBS-016] Sterling Commerce positioned as market leader in EDI VAN services `[ps=5]`
-- [OBS-019] Commerce One filed for bankruptcy October 6 2004; patents auctioned for $15.5M `[ps=5]`
-- [OBS-020] Ariba acquired by SAP AG for $4.3 billion in 2012 as cloud procurement leader `[ps=5]`
-- [OBS-002] Traditional EDI suppliers have launched significant new initiatives reflecting different technical and business models `[ps=4]`
-- [OBS-006] Business process functionality as primary EC capability dimension `[ps=4]`
-- [OBS-007] Key technical standards as EC evaluation dimension `[ps=4]`
-- [OBS-012] Trading partner full systems integration as advanced EC capability `[ps=4]`
-- [OBS-017] Harbinger positioned as acquisitive EDI VAN transitioning to internet EC `[ps=4]`
-- [OBS-024] Most ERP suppliers have launched significant EC initiatives reflecting different technical and business models `[ps=4]`
-- [OBS-001] Electronic Commerce is a market in transition with new organizations breaking new ground `[ps=3]`
+- [OBS-017] Harbinger positioned as acquisitive EDI VAN transitioning to internet EC `[ps=5]`
 - [OBS-013] Internet-based EC will become the dominant B2B commerce channel displacing traditional EDI `[ps=3]`
 - [OBS-014] Commerce One identified as new internet EC marketplace entrant with high growth potential `[ps=3]`
-- [OBS-021] Internet-based B2B commerce (XML/AS2/web services) became dominant; EDI persists only in legacy healthcare/retail `[ps=2]`
-- [OBS-003] It is a period of change — of opportunity and risk closely entwined `[ps=0]`
 - [OBS-004] 4 months of interviews with major EC suppliers and end users conducted starting March 1998 `[ps=0]`
 - [OBS-005] 17 supplier organizations profiled `[ps=0]`
 - [OBS-009] Worldwide EDI VAN market (1996) quantified `[ps=0]`
@@ -78,3 +69,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-022] GEIS rebranded as GXS in 2000; sold by GE to Francisco Partners 2002; eventually acquired by OpenText 2014 `[ps=0]`
 - [OBS-023] Sterling Commerce sold to IBM in 2010 for $1.4B; now IBM Sterling B2B Integrator `[ps=0]`
 - [OBS-025] $1495 for 115-page report `[ps=0]`
+- [OBS-002] Traditional EDI suppliers have launched significant new initiatives reflecting different technical and business models `[ps=-1]`
+- [OBS-006] Business process functionality as primary EC capability dimension `[ps=-1]`
+- [OBS-007] Key technical standards as EC evaluation dimension `[ps=-1]`
+- [OBS-008] Public/private key encryption as internet commerce security foundation `[ps=-1]`
+- [OBS-012] Trading partner full systems integration as advanced EC capability `[ps=-1]`
+- [OBS-019] Commerce One filed for bankruptcy October 6 2004; patents auctioned for $15.5M `[ps=-1]`
+- [OBS-020] Ariba acquired by SAP AG for $4.3 billion in 2012 as cloud procurement leader `[ps=-1]`
+- [OBS-021] Internet-based B2B commerce (XML/AS2/web services) became dominant; EDI persists only in legacy healthcare/retail `[ps=-1]`
+- [OBS-024] Most ERP suppliers have launched significant EC initiatives reflecting different technical and business models `[ps=-1]`

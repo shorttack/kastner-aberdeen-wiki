@@ -12,7 +12,7 @@ era: "1996-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
 occurrence_count: 9
-prescience_max: 0.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -37,4 +37,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Limited/Contested `[ps=0]` — [[study-1997-distributed-object-technology--dead-3cf2d1]]
+- Limited/Contested `[ps=3]` — [[study-1997-distributed-object-technology--dead-3cf2d1]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: 3.75
 prescience_obs_count: 10
 ---
 
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Through 2022 (CHIPS Act, ongoing US-China trade tensions) and 2025-2026 (continued tariff and decoupling measures), investor suspicion of PRC supply-chain concentration has remained elevated — directly validating Kastner & Craig's 'years to dispel' forecast. `[ps=5]`
-- [OBS-001] At a minimum, the SARS epidemic will cause schedule slippages and disrupt the aggressive growth plans that global electronics companies have for the affected geographies. `[ps=3]`
-- [OBS-003] The PRC has not been forthcoming about the situation, and until recently claimed that the outbreak had been contained. The deceit of the PRC government in hiding what has become a serious global health threat will not be quickly forgotten. `[ps=3]`
-- [OBS-002] Worst case, it could result in major supply-chain disruptions and another downdraft for an already challenged industry. `[ps=2]`
+- [OBS-001] At a minimum, the SARS epidemic will cause schedule slippages and disrupt the aggressive growth plans that global electronics companies have for the affected geographies. `[ps=5]`
+- [OBS-002] Worst case, it could result in major supply-chain disruptions and another downdraft for an already challenged industry. `[ps=4]`
+- [OBS-003] The PRC has not been forthcoming about the situation, and until recently claimed that the outbreak had been contained. The deceit of the PRC government in hiding what has become a serious global health threat will not be quickly forgotten. `[ps=4]`
 - [OBS-004] A new level of suspicion by investors of the government's ability to protect investments will take years to dispel. After all, low-cost manufacturing and disrupted supply are oil and water in a just-in-time world. `[ps=2]`
 - [OBS-005] 1,804 worldwide cases and 62 deaths as of April 1, 2003; 182 new cases and 4 new deaths in the prior 24 hours. `[ps=0]`
 - [OBS-006] Hong Kong showed the greatest increase with 155 new cases reported and 3 deaths between March 31 and April 1. `[ps=0]`
 - [OBS-007] China had the largest reported number of SARS cases with 806 diagnosed and 34 deaths per WHO; Hong Kong had 685 cases and 16 deaths. `[ps=0]`
 - [OBS-008] Sun Microsystems indefinitely postponed its SunNetwork 2003 conference originally scheduled for Shanghai April 8-9, 2003, citing health concerns. `[ps=0]`
 - [OBS-009] Intel cancelled its Intel Developer Forum (IDF) conferences in Taipei and Beijing; CEO Craig Barrett had been scheduled to keynote Taipei. IDF Tokyo and IDF Bangalore proceeded as planned. `[ps=0]`
+- [OBS-010] Through 2022 (CHIPS Act, ongoing US-China trade tensions) and 2025-2026 (continued tariff and decoupling measures), investor suspicion of PRC supply-chain concentration has remained elevated — directly validating Kastner & Craig's 'years to dispel' forecast. `[ps=-1]`

@@ -12,9 +12,9 @@ era: "1999-2005"
 lifecycle_at_study: "mature"
 lifecycle_current: "unknown [REVIEW]"
 occurrence_count: 31
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 4
 ---
 
 # AMD Athlon (non-XP)
@@ -37,6 +37,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- The A220n and A230n contain AMD Athlon processors at very attractive prices. `[ps=5]` — [[study-dct-weekly-2003-07-13]]
+- The A220n and A230n contain AMD Athlon processors at very attractive prices. `[ps=5]` — [[study-dct-weekly-2003-08-17]]
+- We expect the Pentium 4 2.0 GHz, which was introduced just a little over a year ago, at the $750 level very soon competing with AMD Athlon's. `[ps=4]` — [[study-dct-weekly-2002-12-01]]
+- The A220n and A230n contain AMD Athlon processors at very attractive prices. `[ps=0]` — [[study-dct-weekly-2003-08-24]]
 - Alienware Aurora: $1780 (2002-10-06) -> $1780 (2002-10-13); delta $+0 (+0%); min $1780 / max $1780 over 2 obs; CPU Athlon 2400+ — [[study-dct-access-pc-deals-2002-2003]]
 - Compaq 6000Z: $699 (2002-08-11) -> $699 (2002-08-11); delta $+0 (+0%); min $699 / max $699 over 1 obs; CPU Athlon 2000+ — [[study-dct-access-pc-deals-2002-2003]]
 - Compaq 6029US: $1400 (2002-07-29) -> $1200 (2002-08-11); delta $-200 (-14%); min $1200 / max $1400 over 2 obs; CPU Athlon 2100+ — [[study-dct-access-pc-deals-2002-2003]]
@@ -53,7 +57,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Compaq Presario 6000Z: $1199 (2002-08-11) -> $923 (2002-10-20); delta $-276 (-23%); min $903 / max $1199 over 3 obs; CPU Athlon 1800+ — [[study-dct-access-pc-deals-2002-2003]]
 - Compaq Presario 6016US: $1050 (2002-07-29) -> $970 (2002-09-29); delta $-80 (-8%); min $740 / max $1050 over 9 obs; CPU Athlon 1800+ — [[study-dct-access-pc-deals-2002-2003]]
 - Compaq Presario 6029US: $1250 (2002-08-18) -> $1050 (2002-10-06); delta $-200 (-16%); min $900 / max $1350 over 8 obs; CPU Athlon 2100+ — [[study-dct-access-pc-deals-2002-2003]]
-- Compaq Presario 6310US: $600 (2002-10-06) -> $600 (2002-10-20); delta $+0 (+0%); min $600 / max $600 over 2 obs; CPU Athlon 1800+ — [[study-dct-access-pc-deals-2002-2003]]
-- Compaq Presario 8000Z: $1193 (2002-07-29) -> $1103 (2002-10-20); delta $-90 (-8%); min $1009 / max $1193 over 13 obs; CPU Athlon 2200+ — [[study-dct-access-pc-deals-2002-2003]]
-- Compaq S3000X: $800 (2003-05-04) -> $800 (2003-05-04); delta $+0 (+0%); min $800 / max $800 over 1 obs; CPU Athlon 2600+ — [[study-dct-access-pc-deals-2002-2003]]
-- Compaq s3100NX: $620 (2003-03-30) -> $620 (2003-03-30); delta $+0 (+0%); min $620 / max $620 over 1 obs; CPU Athlon 2200+ — [[study-dct-access-pc-deals-2002-2003]]

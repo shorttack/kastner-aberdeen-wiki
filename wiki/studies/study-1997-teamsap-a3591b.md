@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.05
+prescience_mean: 3.83
 prescience_obs_count: 23
 ---
 
@@ -53,26 +53,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Need for R/3 plus complementary products for supply chain and other requirements `[ps=5]`
-- [OBS-014] Global Logo Partners may view SAP standards/controls as challenge to their own successful business models `[ps=5]`
-- [OBS-016] Inert model of re-engineer-then-implement being replaced by smaller continuous technology-enabled changes `[ps=5]`
-- [OBS-017] AcceleratedSAP evolved into SAP Activate methodology (2015); continues as standard SAP implementation framework for S/4HANA `[ps=5]`
-- [OBS-018] SAP S/4HANA generally available 2015; built exclusively on HANA in-memory database; successor to R/3 and ECC `[ps=5]`
-- [OBS-022] Online competency center for SAP, partner, and customer knowledge transfer `[ps=5]`
-- [OBS-004] SAP as coach throughout full R/3 lifecycle; coordinated network of products, processes, people `[ps=4]`
-- [OBS-006] Customers want rapid business results, not multi-year re-engineering — especially with Y2K and Euro urgency `[ps=4]`
-- [OBS-007] Greater SAP involvement in selection, procurement and full deployment scope `[ps=4]`
-- [OBS-011] First branded implementation solutions directly supported by SAP; SAP-derived resource estimates; shared project strategies; standardized across geographies `[ps=4]`
-- [OBS-012] Largest SAP implementation partners; 300 Andersen technicians specialized in Siebel/SAP installation by 1997; take project lead `[ps=4]`
-- [OBS-013] Lack of clear formula for SAP involvement level beyond basic coaching; risk of duplicated efforts with partners `[ps=4]`
-- [OBS-019] Andersen Consulting rebranded as Accenture in January 2001; remains world's largest management consulting firm `[ps=4]`
-- [OBS-021] Joint Development Partners (co-development with SAP); Certified Interface Partners (certified interoperability) `[ps=4]`
-- [OBS-023] Proactive system diagnostics program recognizing and remedying potential problems early `[ps=4]`
-- [OBS-005] AcceleratedSAP Partner; Powered By AcceleratedSAP (Global Logo); Certified Business Solutions (sub-$200M revenue) `[ps=3]`
-- [OBS-009] Comprehensive QA for Business Framework with SAP + partner software components `[ps=3]`
-- [OBS-015] TeamSAP will provide real benefit to customers seeking rapid and ongoing R/3 results `[ps=3]`
-- [OBS-010] Ability to turn on a dime — simultaneously reengineer and gain rapid operational improvements `[ps=2]`
+- [OBS-015] TeamSAP will provide real benefit to customers seeking rapid and ongoing R/3 results `[ps=5]`
+- [OBS-016] Inert model of re-engineer-then-implement being replaced by smaller continuous technology-enabled changes `[ps=4]`
+- [OBS-013] Lack of clear formula for SAP involvement level beyond basic coaching; risk of duplicated efforts with partners `[ps=2.5]`
 - [OBS-001] >7,000 companies worldwide `[ps=0]`
 - [OBS-002] >40% growth rate `[ps=0]`
 - [OBS-003] $2.4 billion (38% increase) `[ps=0]`
+- [OBS-014] Global Logo Partners may view SAP standards/controls as challenge to their own successful business models `[ps=0]`
 - [OBS-020] Businesses with annual revenues under $200 million `[ps=0]`
+- [OBS-004] SAP as coach throughout full R/3 lifecycle; coordinated network of products, processes, people `[ps=-1]`
+- [OBS-005] AcceleratedSAP Partner; Powered By AcceleratedSAP (Global Logo); Certified Business Solutions (sub-$200M revenue) `[ps=-1]`
+- [OBS-006] Customers want rapid business results, not multi-year re-engineering — especially with Y2K and Euro urgency `[ps=-1]`
+- [OBS-007] Greater SAP involvement in selection, procurement and full deployment scope `[ps=-1]`
+- [OBS-008] Need for R/3 plus complementary products for supply chain and other requirements `[ps=-1]`
+- [OBS-009] Comprehensive QA for Business Framework with SAP + partner software components `[ps=-1]`
+- [OBS-010] Ability to turn on a dime — simultaneously reengineer and gain rapid operational improvements `[ps=-1]`
+- [OBS-011] First branded implementation solutions directly supported by SAP; SAP-derived resource estimates; shared project strategies; standardized across geographies `[ps=-1]`
+- [OBS-012] Largest SAP implementation partners; 300 Andersen technicians specialized in Siebel/SAP installation by 1997; take project lead `[ps=-1]`
+- [OBS-017] AcceleratedSAP evolved into SAP Activate methodology (2015); continues as standard SAP implementation framework for S/4HANA `[ps=-1]`
+- [OBS-018] SAP S/4HANA generally available 2015; built exclusively on HANA in-memory database; successor to R/3 and ECC `[ps=-1]`
+- [OBS-019] Andersen Consulting rebranded as Accenture in January 2001; remains world's largest management consulting firm `[ps=-1]`
+- [OBS-021] Joint Development Partners (co-development with SAP); Certified Interface Partners (certified interoperability) `[ps=-1]`
+- [OBS-022] Online competency center for SAP, partner, and customer knowledge transfer `[ps=-1]`
+- [OBS-023] Proactive system diagnostics program recognizing and remedying potential problems early `[ps=-1]`

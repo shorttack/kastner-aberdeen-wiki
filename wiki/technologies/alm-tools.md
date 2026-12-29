@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- 75% of Best-in-Class unhappy with application development tools and plan to supplement/replace within 6 months `[ps=3]` — [[study-soa-governance-626545]]
 - Without design-time governance, programmers will not reuse services and lifecycle costs will balloon `[ps=3]` — [[study-soa-governance-626545]]
+- 75% of Best-in-Class unhappy with application development tools and plan to supplement/replace within 6 months `[ps=-1]` — [[study-soa-governance-626545]]

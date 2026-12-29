@@ -16,11 +16,11 @@ source_file: "1997 CA_s Unicenter TNG Framework PK apr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 2.72
+prescience_mean: 4.0
 prescience_obs_count: 25
 ---
 
@@ -47,24 +47,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-015] After difficult start-up phase, OpenVision sold earlier in 1997; acquired by Veritas Software `[ps=5]`
-- [OBS-017] CA revenues grew to $6.1B by 2000; Unicenter reached one-quarter of overall revenue; however CA faced major accounting fraud scandal 2004-2006; HP OpenView not permanently displaced; Tivoli remained competitive; CA acquired by Broadcom 2018 for $18.9B `[ps=5]`
-- [OBS-005] Library of all collected device information including version, release category, planning/upgrade/expansion properties `[ps=4]`
-- [OBS-008] Calendar-based job scheduling for cross-platform automated operations `[ps=4]`
-- [OBS-009] Active server-based scanning at email/attachment entry point; monitors shared folders `[ps=4]`
-- [OBS-014] Sun capably supports Solstice customers but 'more interested in partnering for future technology than building own new products' `[ps=4]`
-- [OBS-006] 2D geographic topology maps + 3D virtual-reality floor plan maps showing physical device locations within buildings `[ps=3]`
-- [OBS-007] Stores policies/operational thresholds; flags unusual conditions; updates repository as configurations change; periodic virus scanning `[ps=3]`
-- [OBS-019] Market consolidated but around IBM Tivoli, HP Operations Manager (OpenView successor), and CA; Microsoft also entered with SCOM; open-source Nagios/Prometheus disrupted by 2010 `[ps=3]`
-- [OBS-010] Razor/razor-blade model: give away Framework (razor) with server hardware; sell Unicenter TNG upgrades (razor blades) to mass market `[ps=2]`
-- [OBS-012] Serious competitor with large installed base but has 'clearly lost momentum'; HP has not decided whether to reinvigorate OpenView product development `[ps=2]`
-- [OBS-016] Framework will become de facto enterprise management standard; Unicenter TNG will earn industry leadership position and competitors' respect `[ps=2]`
-- [OBS-018] Framework's aggressive merchandising will result in competitive consolidation; fewer but stronger choices will make IT and ISV decision-making easier `[ps=2]`
-- [OBS-022] CA actively lining up SAP AG to use Framework as application management base `[ps=2]`
-- [OBS-003] 10 minutes to install on NT server and discover all enterprise devices (Aberdeen's own installation) `[ps=1]`
-- [OBS-013] CA's most obvious competitor; TME requires remote-network configuration estimates and 'days spent in network and asset evaluation' vs. CA's 10-minute Framework setup `[ps=1]`
-- [OBS-020] Those deploying distributed systems at 1000 bank branches will 'cry for joy' at Framework's easy installation and self-discovery `[ps=1]`
-- [OBS-023] CA Framework enables typical IS administrators to configure enterprise management in minutes from CD; vs. Tivoli's days for network and asset evaluation `[ps=1]`
+- [OBS-014] Sun capably supports Solstice customers but 'more interested in partnering for future technology than building own new products' `[ps=5]`
+- [OBS-016] Framework will become de facto enterprise management standard; Unicenter TNG will earn industry leadership position and competitors' respect `[ps=5]`
+- [OBS-012] Serious competitor with large installed base but has 'clearly lost momentum'; HP has not decided whether to reinvigorate OpenView product development `[ps=4]`
+- [OBS-013] CA's most obvious competitor; TME requires remote-network configuration estimates and 'days spent in network and asset evaluation' vs. CA's 10-minute Framework setup `[ps=4]`
+- [OBS-018] Framework's aggressive merchandising will result in competitive consolidation; fewer but stronger choices will make IT and ISV decision-making easier `[ps=3]`
+- [OBS-020] Those deploying distributed systems at 1000 bank branches will 'cry for joy' at Framework's easy installation and self-discovery `[ps=3]`
 - [OBS-001] $1 billion annual run rate (industry-leading) `[ps=0]`
 - [OBS-002] 7,000+ customers `[ps=0]`
 - [OBS-004] Identifies all network devices including IP devices for virtual network connections `[ps=0]`
@@ -72,3 +60,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-021] Third-largest independent software company; $4B+ annual revenue; revenues grew from ~$1.2B to $4B in seven years `[ps=0]`
 - [OBS-024] CA acquired Digital Equipment's Polycenter management products and tightly integrated them with CA management console `[ps=0]`
 - [OBS-025] $4+ billion annual revenue (Unicenter TNG at $1B run rate = ~25% of total) `[ps=0]`
+- [OBS-003] 10 minutes to install on NT server and discover all enterprise devices (Aberdeen's own installation) `[ps=-1]`
+- [OBS-005] Library of all collected device information including version, release category, planning/upgrade/expansion properties `[ps=-1]`
+- [OBS-006] 2D geographic topology maps + 3D virtual-reality floor plan maps showing physical device locations within buildings `[ps=-1]`
+- [OBS-007] Stores policies/operational thresholds; flags unusual conditions; updates repository as configurations change; periodic virus scanning `[ps=-1]`
+- [OBS-008] Calendar-based job scheduling for cross-platform automated operations `[ps=-1]`
+- [OBS-009] Active server-based scanning at email/attachment entry point; monitors shared folders `[ps=-1]`
+- [OBS-010] Razor/razor-blade model: give away Framework (razor) with server hardware; sell Unicenter TNG upgrades (razor blades) to mass market `[ps=-1]`
+- [OBS-015] After difficult start-up phase, OpenVision sold earlier in 1997; acquired by Veritas Software `[ps=-1]`
+- [OBS-017] CA revenues grew to $6.1B by 2000; Unicenter reached one-quarter of overall revenue; however CA faced major accounting fraud scandal 2004-2006; HP OpenView not permanently displaced; Tivoli remained competitive; CA acquired by Broadcom 2018 for $18.9B `[ps=-1]`
+- [OBS-019] Market consolidated but around IBM Tivoli, HP Operations Manager (OpenView successor), and CA; Microsoft also entered with SCOM; open-source Nagios/Prometheus disrupted by 2010 `[ps=-1]`
+- [OBS-022] CA actively lining up SAP AG to use Framework as application management base `[ps=-1]`
+- [OBS-023] CA Framework enables typical IS administrators to configure enterprise management in minutes from CD; vs. Tivoli's days for network and asset evaluation `[ps=-1]`

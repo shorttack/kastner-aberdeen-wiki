@@ -16,11 +16,11 @@ source_file: "2001 Aberdeen Group _ Blades_ An Evolution in Server Density.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: 5.0
 prescience_obs_count: 10
 ---
 
@@ -51,13 +51,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] 15.2% of quarterly worldwide server revenues by Q1 2011 `[ps=5]`
-- [OBS-008] Blade servers and SAN virtualization should be planned together (companion InSight title) `[ps=4]`
-- [OBS-002] Plug-in server cards offering better control and utilization of processing power `[ps=3]`
-- [OBS-006] Back-end SAN architecture critical to blade server success `[ps=3]`
-- [OBS-007] Blade servers provide economic relief for IT executives `[ps=3]`
-- [OBS-001] 30% to 50% cost savings for edge deployments `[ps=2]`
-- [OBS-003] Success depends on effective supplier and IS buyer design of blade-server and back-end storage architectures `[ps=0]`
+- [OBS-003] Success depends on effective supplier and IS buyer design of blade-server and back-end storage architectures `[ps=5]`
+- [OBS-006] Back-end SAN architecture critical to blade server success `[ps=5]`
+- [OBS-007] Blade servers provide economic relief for IT executives `[ps=5]`
 - [OBS-005] Acquired by HP in October 2005 for undisclosed sum `[ps=0]`
+- [OBS-008] Blade servers and SAN virtualization should be planned together (companion InSight title) `[ps=0]`
 - [OBS-009] Free research with sponsor registration disclosure `[ps=0]`
 - [OBS-010] 50% of worldwide blade server factory revenue by Q1 2011 `[ps=0]`
+- [OBS-001] 30% to 50% cost savings for edge deployments `[ps=-1]`
+- [OBS-002] Plug-in server cards offering better control and utilization of processing power `[ps=-1]`
+- [OBS-004] 15.2% of quarterly worldwide server revenues by Q1 2011 `[ps=-1]`

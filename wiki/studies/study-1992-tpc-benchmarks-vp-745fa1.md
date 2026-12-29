@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.09
+prescience_mean: 3.67
 prescience_obs_count: 40
 ---
 
@@ -52,16 +52,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-030] Will become very important and closely watched `[ps=5]`
-- [OBS-036] Imprecise specs led to benchmarketing chaos `[ps=5]`
-- [OBS-022] Software efficiency gains equivalent to free hardware upgrade `[ps=4]`
-- [OBS-024] VAX fire sale / Alpha transition `[ps=4]`
-- [OBS-028] No significant penalty between OS choices `[ps=4]`
-- [OBS-031] Continuing buyer benefit at least through 1993 `[ps=4]`
-- [OBS-034] 5-year lifecycle costs: hardware + software + maintenance + terminals + comms `[ps=4]`
-- [OBS-035] TPC-B has no terminal network; lower cost but less real-world relevance `[ps=4]`
-- [OBS-037] Suppliers banded together due to outrageous performance claims `[ps=4]`
-- [OBS-040] Independent auditor recommended; TPC rejected several non-compliant submittals `[ps=4]`
-- [OBS-039] Digital not prepared to concede VAX ready for Computer Museum `[ps=3]`
+- [OBS-031] Continuing buyer benefit at least through 1993 `[ps=5]`
+- [OBS-039] Digital not prepared to concede VAX ready for Computer Museum `[ps=4]`
+- [OBS-022] Software efficiency gains equivalent to free hardware upgrade `[ps=3.5]`
+- [OBS-024] VAX fire sale / Alpha transition `[ps=3.5]`
+- [OBS-008] ~$6.5K/TPS-A `[ps=1]`
 - [OBS-001] 36.5 K$/TPS-A `[ps=0]`
 - [OBS-002] 7.7 K$/TPS-A `[ps=0]`
 - [OBS-003] 79% `[ps=0]`
@@ -69,10 +64,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-005] 5x (fivefold) `[ps=0]`
 - [OBS-006] 35% `[ps=0]`
 - [OBS-007] ~$7.5K/TPS-A `[ps=0]`
-- [OBS-008] ~$6.5K/TPS-A `[ps=0]`
 - [OBS-009] 28 TPS-A at $214K total `[ps=0]`
 - [OBS-010] Led with DPX/2 `[ps=0]`
 - [OBS-011] Led with Sparcserver `[ps=0]`
 - [OBS-012] Failed to crack $10K barrier `[ps=0]`
 - [OBS-013] >200 TPS-A `[ps=0]`
 - [OBS-014] 27 TPS `[ps=0]`
+- [OBS-015] 7x improvement `[ps=0]`
+- [OBS-016] $7.69 K$/TPS-A `[ps=0]`
+- [OBS-017] $10.71 K$/TPS-A `[ps=0]`
+- [OBS-018] $7.69 to $10.71 K$/TPS-A `[ps=0]`
+- [OBS-019] Within 20% across product line `[ps=0]`
+- [OBS-020] 77% more expensive at high end `[ps=0]`

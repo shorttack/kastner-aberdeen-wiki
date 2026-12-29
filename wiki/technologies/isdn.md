@@ -14,7 +14,7 @@ lifecycle_current: "{'lifecycle_current': 'end-of-life', 'notes': 'ISDN is end-o
 occurrence_count: 8
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 5
+prescience_obs_count: 6
 ---
 
 # ISDN (Integrated Services Digital Network)
@@ -39,9 +39,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- VidModem and ATM service both declined; IP-based broadband and internet video bypassed the telco ATM path entirely `[ps=5]` — [[study-1997-objective-communications--vidmodem--f3351f]]
-- isdn-decommissioned `[ps=4]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- Flexible platforms needed for both digital (ISDN) and analog dial-in access; both segments growing `[ps=3]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
-- ISDN availability becoming more widespread and tariffing more reasonable; key technology for 3Com's SOHO growth `[ps=2]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
+- Flexible platforms needed for both digital (ISDN) and analog dial-in access; both segments growing `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
+- Cisco clearing path for carrier-class dial access market `[ps=5]` — [[study-aberdeen-1997-aberdeen-group-impacts]]
+- ISDN availability becoming more widespread and tariffing more reasonable; key technology for 3Com's SOHO growth `[ps=4]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
 - Free ISDN line ordering via 800-number team; 3Com provisions ISDN for homes, small offices and branch offices `[ps=0]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
-- Cisco clearing path for carrier-class dial access market — [[study-aberdeen-1997-aberdeen-group-impacts]]
+- VidModem and ATM service both declined; IP-based broadband and internet video bypassed the telco ATM path entirely `[ps=-1]` — [[study-1997-objective-communications--vidmodem--f3351f]]
+- isdn-decommissioned `[ps=-1]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]

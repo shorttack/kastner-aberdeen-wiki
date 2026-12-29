@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.8
+prescience_mean: 3.38
 prescience_obs_count: 30
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-014] XML/SOAP/REST/JSON emerged as dominant integration standards as predicted. SOAP-based web services peaked around 2005-2008, then REST/JSON became dominant from 2009 onwards for new integrations. `[ps=5]`
-- [OBS-016] Customer ID may vary across order entry, purchasing, web store, call center — e.g. '3M' vs 'Minnesota Mining and Manufacturing' — creating real data reconciliation work. `[ps=5]`
 - [OBS-017] Enterprises avoid 'big bang' implementations in favor of phased, application-by-application and site-by-site rollouts. `[ps=5]`
-- [OBS-018] Point-solution competitive advantage dissipates as others adopt the application; bandwagon effect flattens perceived competitive value over time. `[ps=5]`
-- [OBS-003] Total Business Process Reengineering (BPR) is a tremendous challenge; point solution tactical option is perceived to increase short-term benefits and decrease risk but may lead to protracted ROI. `[ps=4]`
-- [OBS-004] Porter: 'nearly every company is developing similar types of Internet applications... improvements in operational effectiveness will be broadly shared... very rarely will individual companies be able to gain durable advantages from deployment of best-of-breed applications.' `[ps=4]`
-- [OBS-005] Integrated enterprise application suites lag 2-3 years behind stand-alone point vendors in delivering new functionality; takes up to 3 years to reach functional parity; but when they arrive they have higher business-process integration. `[ps=4]`
-- [OBS-011] Beneficial Life reports more than 50% of IT staff involved in new product customization/integration; cost close to software cost for close architectural fit; 2-3x software cost for distinct architectures. `[ps=4]`
-- [OBS-012] OOT has had slow take-off but applied to enterprise apps shows significant benefits; basis for componentization of monolithic applications. `[ps=4]`
-- [OBS-013] XML standardization (RosettaNet, OAGI) ascribed to by Microsoft, Oracle, SAP will prove invaluable to future ease of product integration. `[ps=4]`
-- [OBS-015] Primary integration issues: variation in data models, incompatible workflow/messaging, discrete development cycles, cross-product BPI, lack of standard open persistent interfaces. `[ps=4]`
-- [OBS-020] Integrated suite consolidation occurred as predicted. Oracle acquired PeopleSoft (2004), Siebel (2006), Hyperion (2007), BEA (2008). SAP dominated organically. Best-of-breed vendors rolled up: Ariba (SAP 2012), Taleo (Oracle 2012), Kana (Verint 2014). The integrated suite prediction was substantially validated. `[ps=4]`
-- [OBS-024] Given one dollar spent on the initial software purchase (Figure 2), with fairly consistent implementation costs on a one-to-one ratio, the cost of integration rises with the number of points of integration — i.e., the number of connection points between the various single applications. `[ps=4]`
+- [OBS-018] Point-solution competitive advantage dissipates as others adopt the application; bandwagon effect flattens perceived competitive value over time. `[ps=4]`
 - [OBS-001] On average 40% of enterprise IT budget is committed to application integration — and may rise to as much as 70% in certain situations. `[ps=3]`
-- [OBS-002] Nike's four-year, $400 million SAP+Siebel+i2 integration effort caused missed quarterly earnings; problems were integration, not the underlying applications. `[ps=3]`
-- [OBS-006] Timelines: 18-24 months for full integrated enterprise suite; 3-6 months for one point solution; up to 16-20 months to integrate four point applications (often exceeding full ERP timeline). `[ps=3]`
+- [OBS-003] Total Business Process Reengineering (BPR) is a tremendous challenge; point solution tactical option is perceived to increase short-term benefits and decrease risk but may lead to protracted ROI. `[ps=3]`
+- [OBS-004] Porter: 'nearly every company is developing similar types of Internet applications... improvements in operational effectiveness will be broadly shared... very rarely will individual companies be able to gain durable advantages from deployment of best-of-breed applications.' `[ps=3]`
 - [OBS-010] Point solution requires initial integration investment equal to 3-4x license fees to reach equivalent integration; ERP implementation total can rise to 10x license fee; drops to factor of 1 for new module in integrated suite. `[ps=3]`
+- [OBS-013] XML standardization (RosettaNet, OAGI) ascribed to by Microsoft, Oracle, SAP will prove invaluable to future ease of product integration. `[ps=3]`
 - [OBS-019] Traditional ERP vendors of the 1990s (who lost marketing cachet to upstart best-of-breed) are likely the winners in the long run with packaged integrated cross-enterprise solutions. `[ps=3]`
-- [OBS-030] The bottom line, as it were, is in the perceived competitive advantage derived from the functions of the single point applications — again, possibly available on the market earlier — when compared to the integrated suite of applications over time (Figure 6). `[ps=3]`
-- [OBS-022] Carreckers (mid-market) abandoned all old disparate systems for a web-based PeopleSoft suite hosted via ASP; retained only 2 integrated applications; customized only HR essentials. `[ps=2]`
 - [OBS-007] Ariba/i2/IBM partnership launched with $1M ad campaign; dissolved in less than 6 months. `[ps=0]`
 - [OBS-008] Indian Motorcycle implemented Oracle suite in 1999 to run entire business; realized ROI within 1 year of going into production. `[ps=0]`
 - [OBS-009] State of Michigan implemented Lawson HR Management Network: 68 separate entries per person consolidated to 1; 7 legacy systems reduced to 2; payroll for 64,000 personnel; 74% reduction in management reports (457 to 163); 75% reduction in payroll transactions; 39% decrease in payroll cycle run time. `[ps=0]`
+- [OBS-012] OOT has had slow take-off but applied to enterprise apps shows significant benefits; basis for componentization of monolithic applications. `[ps=0]`
 - [OBS-021] Credit Suisse First Boston uses the PeopleSoft suite with legacy homegrown solutions in place for years. `[ps=0]`
 - [OBS-023] Figure 1 demonstrates the gap between expectations and actual return — the cumulative benefit stream — on the average application investment over time when impacted by integration. `[ps=0]`
+- [OBS-025] Integrated Point Solutions (per $1 of Software Expenditure)** `[ps=0]`
+- [OBS-026] Figure 3 shows the payback from a typical project where applications are integrated. `[ps=0]`
+- [OBS-027] Figure 4 depicts the contrast between the two strategies. `[ps=0]`
+- [OBS-028] The area between the solid line and the dashed line in Figure 4 denotes that additional benefit achieved by avoiding integration time and costs. `[ps=0]`
+- [OBS-029] It is a continual effort over time that exceeds that of the addition of a new module into the infrastructure (Figure 5). `[ps=0]`
+- [OBS-002] Nike's four-year, $400 million SAP+Siebel+i2 integration effort caused missed quarterly earnings; problems were integration, not the underlying applications. `[ps=-1]`
+- [OBS-005] Integrated enterprise application suites lag 2-3 years behind stand-alone point vendors in delivering new functionality; takes up to 3 years to reach functional parity; but when they arrive they have higher business-process integration. `[ps=-1]`
+- [OBS-006] Timelines: 18-24 months for full integrated enterprise suite; 3-6 months for one point solution; up to 16-20 months to integrate four point applications (often exceeding full ERP timeline). `[ps=-1]`
+- [OBS-011] Beneficial Life reports more than 50% of IT staff involved in new product customization/integration; cost close to software cost for close architectural fit; 2-3x software cost for distinct architectures. `[ps=-1]`
+- [OBS-014] XML/SOAP/REST/JSON emerged as dominant integration standards as predicted. SOAP-based web services peaked around 2005-2008, then REST/JSON became dominant from 2009 onwards for new integrations. `[ps=-1]`
+- [OBS-015] Primary integration issues: variation in data models, incompatible workflow/messaging, discrete development cycles, cross-product BPI, lack of standard open persistent interfaces. `[ps=-1]`

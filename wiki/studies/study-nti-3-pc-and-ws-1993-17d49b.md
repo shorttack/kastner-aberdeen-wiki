@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 3.77
 prescience_obs_count: 29
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] PC BEST; Workstation POOR `[ps=5]`
-- [OBS-013] PC approaches workstation in client-server/multiuser; BEST vs BEST in application software `[ps=5]`
-- [OBS-003] Up to 50% of enterprise capital expenditures over next several years `[ps=4]`
-- [OBS-006] All major suppliers shipping under $5,000 color systems by Q3 1993 `[ps=4]`
+- [OBS-011] Will continue in loyal IBM accounts for client-server development only `[ps=5]`
+- [OBS-023] Not expected to participate in a major way `[ps=5]`
+- [OBS-025] Workstations with RISC/Unix for mid-to-high end technical users in 1993 `[ps=5]`
+- [OBS-004] 3-5 year investment; once-in-a-generation platform decision `[ps=4]`
+- [OBS-010] PC stability POOR; Workstation GOOD `[ps=4]`
 - [OBS-024] 12-18 month semiconductor cycles require stable yet flexible platform `[ps=4]`
-- [OBS-025] Workstations with RISC/Unix for mid-to-high end technical users in 1993 `[ps=4]`
-- [OBS-004] 3-5 year investment; once-in-a-generation platform decision `[ps=3]`
-- [OBS-010] PC stability POOR; Workstation GOOD `[ps=3]`
-- [OBS-011] Will continue in loyal IBM accounts for client-server development only `[ps=3]`
-- [OBS-014] Vast majority will move to MS-DOS 6.0 and Windows 4.0 on Intel 486 `[ps=3]`
-- [OBS-029] Costs increase not decrease with distributed desktop `[ps=3]`
-- [OBS-008] Workstation BEST; PC POOR `[ps=1]`
+- [OBS-026] PCs for everybody else through 1993 `[ps=4]`
+- [OBS-029] Costs increase not decrease with distributed desktop `[ps=4]`
+- [OBS-008] Workstation BEST; PC POOR `[ps=3.5]`
+- [OBS-009] PC BEST; Workstation POOR `[ps=3.5]`
+- [OBS-006] All major suppliers shipping under $5,000 color systems by Q3 1993 `[ps=3]`
+- [OBS-013] PC approaches workstation in client-server/multiuser; BEST vs BEST in application software `[ps=3]`
+- [OBS-027] Anytime in 1994 to compete against Taligent `[ps=1]`
 - [OBS-001] Broke $4,000 barrier in 1992 `[ps=0]`
 - [OBS-002] 11 applications account for 75% of PC market `[ps=0]`
+- [OBS-003] Up to 50% of enterprise capital expenditures over next several years `[ps=0]`
 - [OBS-005] $3,000 for fully functional networked system `[ps=0]`
 - [OBS-007] [UNVERIFIED] `[ps=0]`
 - [OBS-012] [UNVERIFIED] `[ps=0]`
+- [OBS-014] Vast majority will move to MS-DOS 6.0 and Windows 4.0 on Intel 486 `[ps=0]`
 - [OBS-015] [UNVERIFIED] `[ps=0]`
 - [OBS-016] 10 million units announced early 1993 `[ps=0]`
 - [OBS-017] Now leading supplier of PC systems by revenue `[ps=0]`
 - [OBS-018] Estimated 60% of PCs sold worldwide `[ps=0]`
 - [OBS-019] Extremely late but targeting 1993 completion `[ps=0]`
-- [OBS-020] [UNVERIFIED] `[ps=0]`
-- [OBS-021] Decreased in 1992 from 1991 `[ps=0]`
-- [OBS-022] Acquired USL (Unix System 5.4) and DR-DOS author Digital Research `[ps=0]`

@@ -12,9 +12,9 @@ era: "1985-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mainstream"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Open Systems
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- HP has the highest score on visionary open-systems transition; started ~10 years ago — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- HP has the highest score on visionary open-systems transition; started ~10 years ago `[ps=3]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]

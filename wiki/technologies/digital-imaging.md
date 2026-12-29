@@ -12,7 +12,7 @@ era: "1990s-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- HP is a leader in digital imaging and photography. `[ps=3]` — [[study-hp-analyst-phone-call-6-204870]]
+- HP is a leader in digital imaging and photography. `[ps=0]` — [[study-hp-analyst-phone-call-6-204870]]

@@ -16,11 +16,11 @@ source_file: "Mobile-banking-may-render-cash-obsolete-in-the-US-The-Boston-Globe
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -51,9 +51,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Apple Pay launched October 2014 with NFC tap-to-pay on iPhone 6; Google Pay / Android Pay followed; by 2023 mobile NFC payments mainstream at most large US retailers. `[ps=5]`
-- [OBS-002] 'I don't have to be tethered to a desktop anymore. Everything I can do on a Web browser, I can do on my iPhone.' `[ps=4]`
+- [OBS-005] It will be years before most US retailers can accept cellphone payments. `[ps=5]`
 - [OBS-004] Adding RFID/NFC chip to phones enables retail tap-to-pay; 'that would be one step closer to removing currency from my life... It's as simple as that. Convenience.' `[ps=4]`
-- [OBS-005] It will be years before most US retailers can accept cellphone payments. `[ps=4]`
-- [OBS-003] 'Unfortunately, your cellphone can't give you cash.' `[ps=3]`
 - [OBS-001] Kastner (61, Westport MA consumer-electronics consultant) whips out iPhone and taps icon to connect to Bank of America; checks balances and pays bills while travelling or boating on Westport River. `[ps=0]`
+- [OBS-002] 'I don't have to be tethered to a desktop anymore. Everything I can do on a Web browser, I can do on my iPhone.' `[ps=0]`
+- [OBS-003] 'Unfortunately, your cellphone can't give you cash.' `[ps=-1]`
+- [OBS-006] Apple Pay launched October 2014 with NFC tap-to-pay on iPhone 6; Google Pay / Android Pay followed; by 2023 mobile NFC payments mainstream at most large US retailers. `[ps=-1]`

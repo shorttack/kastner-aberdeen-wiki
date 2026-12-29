@@ -12,7 +12,7 @@ status: "dissolved"
 successor: ""
 years_active: "2001-2018"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -24,8 +24,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Achieving first-rate customer satisfaction and trust `[ps=2]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
-- Customer testimonials provided as primary evidence of CRO success `[ps=2]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
-- Highly effective in achieving first-rate customer satisfaction and trust `[ps=1]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
+- Highly effective in achieving first-rate customer satisfaction and trust `[ps=3]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
 - Non-quota-carrying group of service professionals `[ps=0]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
 - Service professionals carry no sales quota `[ps=0]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
+- Achieving first-rate customer satisfaction and trust `[ps=-1]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
+- Customer testimonials provided as primary evidence of CRO success `[ps=-1]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]

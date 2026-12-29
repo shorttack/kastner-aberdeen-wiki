@@ -16,11 +16,11 @@ source_file: "1997 Hewlett-Packard's Strategy to Surpass Compaq in the Enterpris
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 2.75
 prescience_obs_count: 23
 ---
 
@@ -51,15 +51,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Endorse Exchange; OpenMail as migration bridge `[ps=5]`
-- [OBS-016] Compaq acquired DEC for $9.6B (June 1998) `[ps=5]`
-- [OBS-017] HP acquired Compaq for ~$25B (completed May 2002) `[ps=5]`
-- [OBS-018] HP did not achieve independent NT leadership; merged with Compaq instead `[ps=5]`
-- [OBS-020] Dell surpassed Compaq in PC market share by 2001 `[ps=5]`
-- [OBS-009] TCO reduction / HP-MS joint solutions / heterogeneous interoperability `[ps=4]`
-- [OBS-021] Manageability + Availability + Performance `[ps=3]`
-- [OBS-023] competitive alternatives to MS (Notes vs Exchange; DB2 vs SQL Server; Java vs ActiveX) `[ps=3]`
-- [OBS-014] HP will have time-to-market advantage via Merced co-development `[ps=1]`
+- [OBS-013] margins below 25% current level `[ps=5]`
+- [OBS-010] Endorse Exchange; OpenMail as migration bridge `[ps=3]`
+- [OBS-014] HP will have time-to-market advantage via Merced co-development `[ps=2]`
+- [OBS-011] potentially by late 1998 `[ps=1]`
 - [OBS-001] $38 billion `[ps=0]`
 - [OBS-002] $20 billion `[ps=0]`
 - [OBS-003] more than double HP marketshare `[ps=0]`
@@ -68,9 +63,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-006] 23500+ `[ps=0]`
 - [OBS-007] 38000+ distributors/VARs `[ps=0]`
 - [OBS-008] 70% world monetary transactions; 66% ATM/CC; 90% stock `[ps=0]`
-- [OBS-011] potentially by late 1998 `[ps=0]`
 - [OBS-012] at least 5 years `[ps=0]`
-- [OBS-013] margins below 25% current level `[ps=0]`
 - [OBS-015] completed 1997 `[ps=0]`
 - [OBS-019] 2001 (not 1999/2000 as expected) `[ps=0]`
 - [OBS-022] $1000 `[ps=0]`
+- [OBS-009] TCO reduction / HP-MS joint solutions / heterogeneous interoperability `[ps=-1]`
+- [OBS-016] Compaq acquired DEC for $9.6B (June 1998) `[ps=-1]`
+- [OBS-017] HP acquired Compaq for ~$25B (completed May 2002) `[ps=-1]`
+- [OBS-018] HP did not achieve independent NT leadership; merged with Compaq instead `[ps=-1]`
+- [OBS-020] Dell surpassed Compaq in PC market share by 2001 `[ps=-1]`
+- [OBS-021] Manageability + Availability + Performance `[ps=-1]`
+- [OBS-023] competitive alternatives to MS (Notes vs Exchange; DB2 vs SQL Server; Java vs ActiveX) `[ps=-1]`

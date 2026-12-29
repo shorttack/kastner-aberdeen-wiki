@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1989-present"
 occurrence_count: 8
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -39,7 +39,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Mixed: CORBA adoption peaked ~1998-2002 in enterprise (telecom, finance) but web services (SOAP 1998, REST 2000) emerged as dominant integration paradigm; CORBA largely replaced by SOA/REST/microservices by 2010 `[ps=4]` — [[study-aberdeen-1995-digital-objectbroker]]
-- Standardizing types of service requests objects universally provide; object behavior in distributed systems `[ps=4]` — [[study-nti-5-development-toolsets-0e71c5]]
 - Growing strategic importance forecast `[ps=3]` — [[study-aberdeen-1995-digital-objectbroker]]
 - 450+ companies supporting CORBA `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
+- Mixed: CORBA adoption peaked ~1998-2002 in enterprise (telecom, finance) but web services (SOAP 1998, REST 2000) emerged as dominant integration paradigm; CORBA largely replaced by SOA/REST/microservices by 2010 `[ps=-1]` — [[study-aberdeen-1995-digital-objectbroker]]
+- Standardizing types of service requests objects universally provide; object behavior in distributed systems `[ps=-1]` — [[study-nti-5-development-toolsets-0e71c5]]

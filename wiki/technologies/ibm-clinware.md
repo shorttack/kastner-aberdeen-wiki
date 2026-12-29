@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Addresses critical pharma need; streamlines data collection, decreases time-to-market `[ps=4]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
+- Addresses critical pharma need; streamlines data collection, decreases time-to-market `[ps=-1]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]

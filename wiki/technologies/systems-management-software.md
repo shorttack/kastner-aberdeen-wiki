@@ -26,7 +26,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- Confirmed — systems management/monitoring became multi-billion-dollar market (Tivoli, BMC, CA, now Datadog, Splunk, Dynatrace) `[ps=5]` — [[study-ft-mitfor~1-a56a9d]]
 - Systems management tools down to application-object level represent opportunity `[ps=5]` — [[study-ft-mitfor~1-a56a9d]]
 - Most future availability improvements will depend on system software enabling application failover without dramatic cost/complexity increase `[ps=4]` — [[study-ft-mitfor~1-a56a9d]]
-- CA ITRM is 'shining light at the end of the IT tunnel' for unified business-entity IT management `[ps=2]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
+- CA ITRM is 'shining light at the end of the IT tunnel' for unified business-entity IT management `[ps=0]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
+- Confirmed — systems management/monitoring became multi-billion-dollar market (Tivoli, BMC, CA, now Datadog, Splunk, Dynatrace) `[ps=-1]` — [[study-ft-mitfor~1-a56a9d]]

@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.38
+prescience_mean: 4.2
 prescience_obs_count: 18
 ---
 
@@ -53,15 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-001] New and distinct market in early stages of formation `[ps=5]`
+- [OBS-002] $1 billion `[ps=5]`
 - [OBS-004] EAI extends beyond traditional middleware providing flexible reusable architecture vs one-time per-application fix `[ps=5]`
-- [OBS-013] Acquired by Vista Equity Partners for $4.3 billion in December 2014 `[ps=5]`
-- [OBS-018] Acquired by IBM in 2001 for process integration capabilities `[ps=5]`
-- [OBS-001] New and distinct market in early stages of formation `[ps=4]`
 - [OBS-005] Enables isolation from back-end differences in network protocols/databases/operating systems `[ps=4]`
-- [OBS-008] EAI deployment will impact enterprise total application portfolio and supply chain planning and execution `[ps=4]`
-- [OBS-014] While EAI market has received media attention its popularly understood constituency and enterprise value remains at best misunderstood `[ps=4]`
-- [OBS-017] Integrating popular enterprise applications (not just data) is revolutionary differentiation of EAI `[ps=4]`
-- [OBS-002] $1 billion `[ps=0]`
+- [OBS-017] Integrating popular enterprise applications (not just data) is revolutionary differentiation of EAI `[ps=2]`
 - [OBS-003] $7.85 billion (2014) `[ps=0]`
 - [OBS-006] 20 EAI suppliers profiled in December 1998 report `[ps=0]`
 - [OBS-007] $895 (reduced from $895 to $495 per cover); 95 pages; December 1998 `[ps=0]`
@@ -69,5 +65,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] Acquired by webMethods for $1.3 billion in stock in August 2000 `[ps=0]`
 - [OBS-011] Profiled EAI/middleware supplier based on information bus architecture `[ps=0]`
 - [OBS-012] TIBCO IPO on July 14 1999 raising $109.5 million `[ps=0]`
+- [OBS-014] While EAI market has received media attention its popularly understood constituency and enterprise value remains at best misunderstood `[ps=0]`
 - [OBS-015] Many profiled suppliers are start-up ventures seeking large scale enterprise opportunities `[ps=0]`
 - [OBS-016] Four-month research program including interviews with EAI suppliers/EBA providers/consulting firms and early-adopter users `[ps=0]`
+- [OBS-008] EAI deployment will impact enterprise total application portfolio and supply chain planning and execution `[ps=-1]`
+- [OBS-013] Acquired by Vista Equity Partners for $4.3 billion in December 2014 `[ps=-1]`
+- [OBS-018] Acquired by IBM in 2001 for process integration capabilities `[ps=-1]`

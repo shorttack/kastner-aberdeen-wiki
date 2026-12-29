@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.27
+prescience_mean: 4.67
 prescience_obs_count: 30
 ---
 
@@ -53,19 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-017] will_systematize_value_extraction_from_databases `[ps=5]`
-- [OBS-018] increased_revenue_decreased_costs_via_customer_programs `[ps=5]`
-- [OBS-025] became_enterprise_mainstream_as_machine_learning_ai `[ps=5]`
-- [OBS-027] still_accurate_80pct_of_ml_work_is_data_prep `[ps=5]`
-- [OBS-002] vertical_industry_focus `[ps=4]`
-- [OBS-007] financial_services_retail_telecom_other `[ps=4]`
-- [OBS-013] line_of_business_led_cross_functional_team `[ps=4]`
-- [OBS-015] financial_services_retail_telecom `[ps=4]`
-- [OBS-026] deep_learning_llms_dominant `[ps=4]`
-- [OBS-028] business_issue_should_improve_bottom_line `[ps=4]`
-- [OBS-029] emerging_technology_careful_vendor_selection_needed `[ps=3]`
+- [OBS-002] vertical_industry_focus `[ps=5]`
+- [OBS-013] line_of_business_led_cross_functional_team `[ps=5]`
+- [OBS-019] significant_differences_require_careful_evaluation `[ps=5]`
+- [OBS-028] business_issue_should_improve_bottom_line `[ps=5]`
+- [OBS-003] server_platforms `[ps=4]`
+- [OBS-030] squander_potential_and_millions_of_dollars `[ps=4]`
 - [OBS-001] 75 `[ps=0]`
-- [OBS-003] server_platforms `[ps=0]`
 - [OBS-004] algorithm_breadth_and_depth `[ps=0]`
 - [OBS-005] lifecycle_arch_ease_services_company_strength `[ps=0]`
 - [OBS-006] pricing `[ps=0]`
@@ -76,5 +70,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] filed_chapter_11_august_1994 `[ps=0]`
 - [OBS-014] scalable_commercial_grade_vs_research_tools `[ps=0]`
 - [OBS-016] retail_financial_insurance `[ps=0]`
-- [OBS-019] significant_differences_require_careful_evaluation `[ps=0]`
 - [OBS-020] already_bankrupt_1994_limited_viability `[ps=0]`
+- [OBS-021] acquired_by_yahoo_1996 `[ps=0]`
+- [OBS-022] acquired_accrue_1999_then_jda_2001 `[ps=0]`
+- [OBS-024] peterson_2013_then_datawatch_2018_then_altair `[ps=0]`
+- [OBS-007] financial_services_retail_telecom_other `[ps=-1]`
+- [OBS-015] financial_services_retail_telecom `[ps=-1]`
+- [OBS-017] will_systematize_value_extraction_from_databases `[ps=-1]`
+- [OBS-018] increased_revenue_decreased_costs_via_customer_programs `[ps=-1]`

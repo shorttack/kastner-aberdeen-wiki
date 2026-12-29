@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.0
+prescience_max: 4.0
+prescience_mean: 3.8
 prescience_obs_count: 20
 ---
 
@@ -55,23 +55,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] NDS to embrace LDAP as standards-based front-end to meta-directory `[ps=5]`
-- [OBS-009] Active Directory with Windows 2000 became dominant enterprise directory standard `[ps=5]`
-- [OBS-015] NOS without strong directory services should not be considered for mid-to-large enterprise `[ps=5]`
-- [OBS-016] Maintaining multiple non-synchronized directories is neither cost-effective nor efficient `[ps=5]`
-- [OBS-018] NDS single sign-on spanning multiple servers and applications with unified object-based user profile `[ps=5]`
-- [OBS-012] LDAP consortium of 40+ vendors endorsed LDAP as internet directory protocol in April 1996 `[ps=4]`
-- [OBS-017] LDAP-based directory consolidation became standard enterprise practice; AD became single-directory standard for Windows environments `[ps=4]`
-- [OBS-003] NDS fully LDAP-enabled; eDirectory became leading LDAP directory server `[ps=3]`
-- [OBS-020] Enterprise directory services essential for VPN and e-commerce deployments over next 18 months `[ps=3]`
-- [OBS-001] De facto enterprise meta-directory candidate `[ps=2]`
-- [OBS-004] NDS for NT to be delivered mid-1997 `[ps=2]`
-- [OBS-013] AT&T Deutsche Telekom NTT hosting NDS leads to 500000 new users in 1997 `[ps=2]`
-- [OBS-014] Novell and CA announced ManageWise integration with Unicenter TNG for enterprise-wide management `[ps=2]`
-- [OBS-006] 75% of Unix servers shipping NDS by end of 1997 `[ps=1]`
-- [OBS-008] NDS positioned to become de facto enterprise meta-directory standard `[ps=1]`
-- [OBS-011] Active Directory announced but not available; mid-1998 target cited `[ps=1]`
-- [OBS-019] Oracle agreed to use NDS authentication and management on all shared platforms `[ps=1]`
+- [OBS-001] De facto enterprise meta-directory candidate `[ps=4]`
+- [OBS-008] NDS positioned to become de facto enterprise meta-directory standard `[ps=4]`
+- [OBS-015] NOS without strong directory services should not be considered for mid-to-large enterprise `[ps=4]`
+- [OBS-016] Maintaining multiple non-synchronized directories is neither cost-effective nor efficient `[ps=4]`
+- [OBS-002] NDS to embrace LDAP as standards-based front-end to meta-directory `[ps=3]`
 - [OBS-005] NDS for NT shipped 1997; Microsoft Active Directory shipped with Windows 2000 in February 2000 `[ps=0]`
 - [OBS-007] 60 million NDS users by end of 1999 per IDC estimate `[ps=0]`
 - [OBS-010] Novell acquired by Attachmate for $2.2B in 2011 `[ps=0]`
+- [OBS-020] Enterprise directory services essential for VPN and e-commerce deployments over next 18 months `[ps=0]`
+- [OBS-003] NDS fully LDAP-enabled; eDirectory became leading LDAP directory server `[ps=-1]`
+- [OBS-004] NDS for NT to be delivered mid-1997 `[ps=-1]`
+- [OBS-006] 75% of Unix servers shipping NDS by end of 1997 `[ps=-1]`
+- [OBS-009] Active Directory with Windows 2000 became dominant enterprise directory standard `[ps=-1]`
+- [OBS-011] Active Directory announced but not available; mid-1998 target cited `[ps=-1]`
+- [OBS-012] LDAP consortium of 40+ vendors endorsed LDAP as internet directory protocol in April 1996 `[ps=-1]`
+- [OBS-013] AT&T Deutsche Telekom NTT hosting NDS leads to 500000 new users in 1997 `[ps=-1]`
+- [OBS-014] Novell and CA announced ManageWise integration with Unicenter TNG for enterprise-wide management `[ps=-1]`
+- [OBS-017] LDAP-based directory consolidation became standard enterprise practice; AD became single-directory standard for Windows environments `[ps=-1]`
+- [OBS-018] NDS single sign-on spanning multiple servers and applications with unified object-based user profile `[ps=-1]`
+- [OBS-019] Oracle agreed to use NDS authentication and management on all shared platforms `[ps=-1]`

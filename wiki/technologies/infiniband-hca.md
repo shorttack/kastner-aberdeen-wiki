@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Mellanox Technologies became dominant InfiniBand HCA silicon vendor `[ps=5]` — [[study-2002-does-intel-s-decision-not-to-manufactur-iniband-si-0bd64b]]
-- Specialist silicon vendors positioned to fill gap left by Intel `[ps=4]` — [[study-2002-does-intel-s-decision-not-to-manufactur-iniband-si-0bd64b]]
-- late 2002 or early 2003 `[ps=0]` — [[study-infiniband-data-center-wp-2002]]
+- Specialist silicon vendors positioned to fill gap left by Intel `[ps=5]` — [[study-2002-does-intel-s-decision-not-to-manufactur-iniband-si-0bd64b]]
+- late 2002 or early 2003 `[ps=3]` — [[study-infiniband-data-center-wp-2002]]
+- Mellanox Technologies became dominant InfiniBand HCA silicon vendor `[ps=-1]` — [[study-2002-does-intel-s-decision-not-to-manufactur-iniband-si-0bd64b]]

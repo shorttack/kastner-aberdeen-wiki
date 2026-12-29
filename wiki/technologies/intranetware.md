@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Under Eric Schmidt leadership Novell plans products/services leveraging Java and Internet Infrastructure for installed base; must execute `[ps=4]` — [[study-1999pr~2-cd0049]]
-- IntranetWare provides extensive improvements to platform/print/file/application/security; good Internet integration `[ps=3]` — [[study-nospra~1-bd7d6a]]
+- IntranetWare provides extensive improvements to platform/print/file/application/security; good Internet integration `[ps=4]` — [[study-nospra~1-bd7d6a]]
+- Under Eric Schmidt leadership Novell plans products/services leveraging Java and Internet Infrastructure for installed base; must execute `[ps=-1]` — [[study-1999pr~2-cd0049]]

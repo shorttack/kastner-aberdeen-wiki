@@ -12,7 +12,7 @@ status: "acquired"
 successor: "IBM (WebSphere division)"
 years_active: "2000s-2006"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Webify provides pre-built customizable SOA parts, models, and business policies for insurance, healthcare, banking, and telecom markets `[ps=3]` — [[study-ma-ibm-webify-5e0d4b]]
 - 120 employees `[ps=0]` — [[study-ma-ibm-webify-5e0d4b]]
+- Webify provides pre-built customizable SOA parts, models, and business policies for insurance, healthcare, banking, and telecom markets `[ps=-1]` — [[study-ma-ibm-webify-5e0d4b]]

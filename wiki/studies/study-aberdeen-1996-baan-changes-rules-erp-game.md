@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.47
+prescience_max: 4.0
+prescience_mean: 3.43
 prescience_obs_count: 20
 ---
 
@@ -55,23 +55,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Baan's lead evaporated by 1998: revenue manipulation scandal, share price dropped 95% from peak, customers (Siemens, Carrier) switched to SAP `[ps=5]`
-- [OBS-013] Baan sold to Invensys for $700M in 2000 (peak market cap was ~$7B); then sold to SSA Global for $135M in 2003; absorbed into Infor LN by 2006 `[ps=5]`
-- [OBS-018] Three failure modes: elongated config/implementation times, rigidly imposed predefined practices, plethora of configuration parameters `[ps=5]`
-- [OBS-019] Boeing selected Baan over SAP and Oracle in 1994 in landmark competitive win for Baan `[ps=5]`
-- [OBS-002] Three key criteria: process-oriented, best-practices-based, supports continuous business improvement `[ps=4]`
-- [OBS-006] True Dynamic-ERP must encompass a continually changing business model (new, reconfigured or time-phased) `[ps=4]`
 - [OBS-009] Static ERP customers invest in upfront modeling that does not carry through to implemented system due to serial, disconnected process `[ps=4]`
-- [OBS-016] Aberdeen asserts Static-ERP must give way to Dynamic-ERP with internet enablement capabilities `[ps=4]`
+- [OBS-012] Aberdeen recommends Baan be on every serious ERP evaluation shortlist `[ps=4]`
+- [OBS-018] Three failure modes: elongated config/implementation times, rigidly imposed predefined practices, plethora of configuration parameters `[ps=4]`
+- [OBS-001] BAAN IV classified as 'Dynamic-ERP'; competitors classified as 'Static-ERP' `[ps=3]`
+- [OBS-010] Aberdeen believes Baan enjoys at least a 12-month advantage over major ERP competitors `[ps=3]`
 - [OBS-015] Aberdeen concludes that inherently dynamic BPM capability is 'the key value-added technology' for next-century manufacturing ERP `[ps=3]`
-- [OBS-017] Two model types: Reference Model (industry best practices) and Project Model (company-specific) `[ps=3]`
-- [OBS-001] BAAN IV classified as 'Dynamic-ERP'; competitors classified as 'Static-ERP' `[ps=2]`
-- [OBS-008] Must generate customized executable system without manually setting system parameters, auth codes or user interfaces `[ps=2]`
-- [OBS-010] Aberdeen believes Baan enjoys at least a 12-month advantage over major ERP competitors `[ps=2]`
-- [OBS-012] Aberdeen recommends Baan be on every serious ERP evaluation shortlist `[ps=2]`
-- [OBS-014] Technology leadership + marketing agility + strategic wins (Boeing) to displace incumbent ERP vendors `[ps=2]`
+- [OBS-016] Aberdeen asserts Static-ERP must give way to Dynamic-ERP with internet enablement capabilities `[ps=3]`
+- [OBS-002] Three key criteria: process-oriented, best-practices-based, supports continuous business improvement `[ps=0]`
 - [OBS-003] Orgware is an important decision factor for companies choosing Baan solutions `[ps=0]`
 - [OBS-004] Up to 450 customer-specific production-ready business objects, functions and workflows `[ps=0]`
 - [OBS-005] Four components: Business Function Model, Business Process Model, Business Organization Model, BAAN IV Configurator `[ps=0]`
 - [OBS-007] Must completely re-generate and link underlying business objects encompassing application logic flow `[ps=0]`
 - [OBS-020] Covers manufacturing, finance, distribution, transportation, services, and project management `[ps=0]`
+- [OBS-006] True Dynamic-ERP must encompass a continually changing business model (new, reconfigured or time-phased) `[ps=-1]`
+- [OBS-008] Must generate customized executable system without manually setting system parameters, auth codes or user interfaces `[ps=-1]`
+- [OBS-011] Baan's lead evaporated by 1998: revenue manipulation scandal, share price dropped 95% from peak, customers (Siemens, Carrier) switched to SAP `[ps=-1]`
+- [OBS-013] Baan sold to Invensys for $700M in 2000 (peak market cap was ~$7B); then sold to SSA Global for $135M in 2003; absorbed into Infor LN by 2006 `[ps=-1]`
+- [OBS-014] Technology leadership + marketing agility + strategic wins (Boeing) to displace incumbent ERP vendors `[ps=-1]`
+- [OBS-017] Two model types: Reference Model (industry best practices) and Project Model (company-specific) `[ps=-1]`
+- [OBS-019] Boeing selected Baan over SAP and Oracle in 1994 in landmark competitive win for Baan `[ps=-1]`

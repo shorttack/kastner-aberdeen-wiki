@@ -16,11 +16,11 @@ source_file: "Oracle-And-Dell-Take-Aim-At-Midsize-Businesses-Server-Center-Netwo
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 2.75
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Dell did grow to be one of the top two x86 server vendors globally; PowerEdge lineup remains Dell flagship server family. `[ps=5]`
-- [OBS-006] Dell strategy: many data centers will proliferate inexpensive Intel-based servers to meet growing IT demands rather than consolidate onto fewer, more expensive servers. `[ps=4]`
-- [OBS-007] Close relationship with Oracle won't affect Dell's relationship with Microsoft because Oracle's Standard Edition One is not a direct competitor with Microsoft. `[ps=3]`
-- [OBS-009] Oracle discontinued Standard Edition One and merged it into Standard Edition 2 in 2014 — SMB database strategy continued under different branding. `[ps=3]`
-- [OBS-001] The pre-installation arrangement between Dell and Oracle will be particularly useful to small and midsize companies; although it could take only 15 minutes for these companies to have the Oracle database installed at a later time, it could be an expensive 15 minutes if they have to hire a service provider. `[ps=2]`
-- [OBS-002] The nine-month head start for Dell could translate into 1 million shipments; as the leader in the low-end server market, Dell will be able to take the exclusivity period to the bank. `[ps=2]`
-- [OBS-008] Oracle-Dell also expanded partnership into China; Oracle certifying PowerEdge servers with Red Flag DC 4.0 Linux and Oracle Database 10g at Oracle China Development Center in Beijing. `[ps=2]`
-- [OBS-004] We have no more important partner than Dell. `[ps=1]`
+- [OBS-007] Close relationship with Oracle won't affect Dell's relationship with Microsoft because Oracle's Standard Edition One is not a direct competitor with Microsoft. `[ps=4]`
+- [OBS-006] Dell strategy: many data centers will proliferate inexpensive Intel-based servers to meet growing IT demands rather than consolidate onto fewer, more expensive servers. `[ps=2.5]`
+- [OBS-001] The pre-installation arrangement between Dell and Oracle will be particularly useful to small and midsize companies; although it could take only 15 minutes for these companies to have the Oracle database installed at a later time, it could be an expensive 15 minutes if they have to hire a service provider. `[ps=0]`
+- [OBS-002] The nine-month head start for Dell could translate into 1 million shipments; as the leader in the low-end server market, Dell will be able to take the exclusivity period to the bank. `[ps=0]`
 - [OBS-003] Oracle granted Dell the exclusive right (through 2004 year-end) to deliver preinstalled Oracle Standard Edition One on PowerEdge 2600/2650 running Red Hat Linux or Windows; pricing starts at $4,108 for 5/10/25/unlimited user variations. `[ps=0]`
+- [OBS-004] We have no more important partner than Dell. `[ps=0]`
 - [OBS-005] Dell has 30,000 customers running Oracle database software on Dell servers — double the number doing so a year ago. `[ps=0]`
+- [OBS-008] Oracle-Dell also expanded partnership into China; Oracle certifying PowerEdge servers with Red Flag DC 4.0 Linux and Oracle Database 10g at Oracle China Development Center in Beijing. `[ps=-1]`
+- [OBS-009] Oracle discontinued Standard Edition One and merged it into Standard Edition 2 in 2014 — SMB database strategy continued under different branding. `[ps=-1]`
+- [OBS-010] Dell did grow to be one of the top two x86 server vendors globally; PowerEdge lineup remains Dell flagship server family. `[ps=-1]`

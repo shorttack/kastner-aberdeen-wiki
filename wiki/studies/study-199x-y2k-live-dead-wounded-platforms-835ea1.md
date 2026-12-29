@@ -19,7 +19,7 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 3.0
+prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 22
 ---
@@ -34,8 +34,8 @@ _Published 1998, author **Peter S. Kastner (Aberdeen Group)**, type **topic-anal
 
 ## Top observations
 
-- [OBS-021] attractive: bank loan customers; insurance agencies; reinsurers; wholesalers `[ps=3]`
-- [OBS-022] unattractive: state and local government; life-and-death applications; manufacturing shop floor `[ps=2]`
+- [OBS-021] attractive: bank loan customers; insurance agencies; reinsurers; wholesalers `[ps=3.5]`
+- [OBS-022] unattractive: state and local government; life-and-death applications; manufacturing shop floor `[ps=3]`
 - [OBS-001] living `[ps=0]`
 - [OBS-002] living `[ps=0]`
 - [OBS-003] living `[ps=0]`

@@ -12,7 +12,7 @@ status: "unknown"
 successor: "unknown"
 years_active: "1964-2006"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 14
 ---
@@ -26,9 +26,9 @@ prescience_obs_count: 14
 
 ## Top observations
 
-- Current: read-only browser integration; roadmap: order entry/update, Java interactivity, security `[ps=4]` — [[study-1997-industry-matematik-international-co-c398bc]]
-- Feature-rich promotions management differentiating System ESS in CPG market `[ps=3]` — [[study-1997-industry-matematik-international-co-c398bc]]
-- Aberdeen considers IMI well-poised to be leading provider of demand-chain order fulfillment solutions `[ps=2]` — [[study-1997-industry-matematik-international-co-c398bc]]
+- Positive: manages information flow from customer back through manufacturing enterprise `[ps=5]` — [[study-1997-industry-matematik-international-co-c398bc]]
+- Feature-rich promotions management differentiating System ESS in CPG market `[ps=4]` — [[study-1997-industry-matematik-international-co-c398bc]]
+- Aberdeen considers IMI well-poised to be leading provider of demand-chain order fulfillment solutions `[ps=3]` — [[study-1997-industry-matematik-international-co-c398bc]]
 - $40 million `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
 - $18 million `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
 - $33 million working capital `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
@@ -39,4 +39,4 @@ prescience_obs_count: 14
 - Priveq became majority owner of IMI January 2021; enabled acquisition-driven growth `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
 - IMI celebrates 60 years in 2026; six acquisitions since 2021; offices in four countries; doubled revenue and headcount `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
 - Significant Fortune 500 customer wins; consistent high scores in CPG demand-chain evaluations `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
-- Positive: manages information flow from customer back through manufacturing enterprise `[ps=-1]` — [[study-1997-industry-matematik-international-co-c398bc]]
+- Current: read-only browser integration; roadmap: order entry/update, Java interactivity, security `[ps=-1]` — [[study-1997-industry-matematik-international-co-c398bc]]

@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Forrester Research (2003)"
 years_active: "1995-2003"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- standardizing on 4-6 application configs = 15-25% IT cost reduction (~$1600/system) `[ps=4]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
-- consolidating client management tools reduces support costs 30%+ `[ps=4]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
-- 75 analysts; 'Internet delivery, sharp analysis'; main buyer = CIOs and below `[ps=3]` — [[study-wsj-tech-watching-analyst-industry-1998-002531]]
+- standardizing on 4-6 application configs = 15-25% IT cost reduction (~$1600/system) `[ps=-1]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
+- consolidating client management tools reduces support costs 30%+ `[ps=-1]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
+- 75 analysts; 'Internet delivery, sharp analysis'; main buyer = CIOs and below `[ps=-1]` — [[study-wsj-tech-watching-analyst-industry-1998-002531]]

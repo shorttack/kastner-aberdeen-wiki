@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 3.3
 prescience_obs_count: 55
 ---
 
@@ -53,20 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-045] Heterogeneous multi-vendor enterprise IT is the norm `[ps=5]`
-- [OBS-023] IML: describe object implementations; MML: select among implementations `[ps=4]`
-- [OBS-040] Full-service systems integrator advantage `[ps=4]`
-- [OBS-043] ISVs building distributed multi-application integrations `[ps=4]`
-- [OBS-046] Integration is a dominant development activity `[ps=4]`
-- [OBS-1997] Mixed: CORBA adoption peaked ~1998-2002 in enterprise (telecom, finance) but web services (SOAP 1998, REST 2000) emerged as dominant integration paradigm; CORBA largely replaced by SOA/REST/microservices by 2010 `[ps=4]`
-- [OBS-1999] Failed: Microsoft pivoted to DCOM/COM+ and rejected CORBA interop; OMG OLE-CORBA bridging standard was published (1999) but never widely implemented; .NET (2002) replaced COM for new development `[ps=4]`
-- [OBS-2000] Failed: DEC acquired by Compaq 1998; ObjectBroker discontinued; IONA Technologies Orbix, Borland VisiBroker, and then IBM WebSphere MQ became enterprise middleware leaders `[ps=4]`
-- [OBS-004] per-machine hardware-tiered with volume discounts `[ps=3]`
-- [OBS-022] CORBA wrapper for legacy/procedural code `[ps=3]`
-- [OBS-026] GSS API / DCE / Kerberos security `[ps=3]`
+- [OBS-040] Full-service systems integrator advantage `[ps=5]`
+- [OBS-024] Dual-standard bridging architecture `[ps=3]`
+- [OBS-038] Market leadership in OLE-CORBA bridging `[ps=3]`
 - [OBS-047] Growing strategic importance forecast `[ps=3]`
-- [OBS-027] Remote CORBA object access from OLE clients (e.g. Excel) `[ps=2]`
-- [OBS-038] Market leadership in OLE-CORBA bridging `[ps=2]`
+- [OBS-049] Highly strategic; senior management backed `[ps=2.5]`
 - [OBS-001] $149 `[ps=0]`
 - [OBS-002] $5000 `[ps=0]`
 - [OBS-003] $980 `[ps=0]`
@@ -78,3 +69,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] Planned for ObjectBroker 2.6 `[ps=0]`
 - [OBS-011] 1991 `[ps=0]`
 - [OBS-012] >50% of Digital installed base `[ps=0]`
+- [OBS-013] ORB Core `[ps=0]`
+- [OBS-014] IDL, IML, MML Repositories `[ps=0]`
+- [OBS-015] Configuration Registries `[ps=0]`
+- [OBS-016] Context Objects `[ps=0]`
+- [OBS-017] Systems Administrator, Network Tester, Context Object Editor, Repository Manager, Implementation Viewer, OLE Network Portal, DDE Listener `[ps=0]`
+- [OBS-018] Wraps callable APIs with IDL interface `[ps=0]`
+- [OBS-019] Wraps command line interfaces `[ps=0]`
+- [OBS-020] OLE 2.0 interface to ObjectBroker registry `[ps=0]`
+- [OBS-021] Legacy DDE message bridge `[ps=0]`

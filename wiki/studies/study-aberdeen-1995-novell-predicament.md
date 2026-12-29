@@ -16,11 +16,11 @@ source_file: "1995 The Novell Predicament mvp.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.4
 prescience_obs_count: 28
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] NT Server unit sales ramping; PC server suppliers reporting NetWare sales decline vs NT growth `[ps=5]`
-- [OBS-008] little evidence NDS will achieve widespread acceptance outside Novell installed base `[ps=5]`
-- [OBS-009] acquired by Attachmate Group for $2.2B in April 2011; 882 patents sold to Microsoft consortium for $450M `[ps=5]`
-- [OBS-010] Windows NT and successors (2000/2003) became dominant enterprise network OS; NetWare marginalized `[ps=5]`
-- [OBS-015] Portable NetWare, AppWare, Tuxedo acquisition, UnixWare, WordPerfect—all failed `[ps=5]`
-- [OBS-017] few ISVs actively porting applications to NetWare; ISVs look elsewhere `[ps=5]`
-- [OBS-024] IBM acquired Lotus Development Corporation for $3.5B in 1995 `[ps=5]`
+- [OBS-003] excellent cross-platform interoperability for Novell+NT+Unix; hierarchical management view `[ps=5]`
+- [OBS-005] further erosion of Novell enterprise position projected `[ps=5]`
+- [OBS-007] LDAP will become de-facto directory services standard for Internet `[ps=5]`
+- [OBS-022] Either Novell fully integrates NDS with NT or Microsoft delivers OLE Directory interoperating with NDS `[ps=5]`
+- [OBS-025] IT executives advised to carefully evaluate NetWare use for medium and long term `[ps=5]`
+- [OBS-026] enviable marketshare, strong worldwide service/support, established indirect channel, fast file/print servers `[ps=5]`
 - [OBS-001] IT managers standardizing on Windows NT Workstation as desktop; expect NT Server to replace NetWare file/print `[ps=4]`
 - [OBS-002] 3 principal failures: annual tactic changes, technical execution failures, ISV attrition `[ps=4]`
-- [OBS-003] excellent cross-platform interoperability for Novell+NT+Unix; hierarchical management view `[ps=4]`
-- [OBS-005] further erosion of Novell enterprise position projected `[ps=4]`
-- [OBS-007] LDAP will become de-facto directory services standard for Internet `[ps=4]`
-- [OBS-011] LDAP became universal directory protocol; embedded in Active Directory, OpenLDAP, all major systems `[ps=4]`
-- [OBS-012] GroupWise lost groupware war to Exchange/Notes; retained only legacy Novell-loyal customers `[ps=4]`
-- [OBS-014] Must make NDS best on NT bar none; open new markets to dominate; embrace NT not fight it `[ps=4]`
-- [OBS-021] revenue declines confirmed; Aberdeen analysis confirms declining trend `[ps=4]`
-- [OBS-023] Active Directory shipped in Windows 2000; became dominant enterprise directory service `[ps=4]`
-- [OBS-025] IT executives advised to carefully evaluate NetWare use for medium and long term `[ps=4]`
-- [OBS-020] ManageWise vs CA Unicenter vs HP OpenView as competing network management frameworks `[ps=3]`
-- [OBS-027] NDS targeted at multimedia/telecom, home, retail POS, healthcare—beyond corporate LAN `[ps=3]`
-- [OBS-022] Either Novell fully integrates NDS with NT or Microsoft delivers OLE Directory interoperating with NDS `[ps=2]`
-- [OBS-006] Microsoft OLE Directory Services will succeed because OLE-enabled applications drag it into enterprise `[ps=1]`
+- [OBS-008] little evidence NDS will achieve widespread acceptance outside Novell installed base `[ps=3]`
+- [OBS-014] Must make NDS best on NT bar none; open new markets to dominate; embrace NT not fight it `[ps=3]`
+- [OBS-006] Microsoft OLE Directory Services will succeed because OLE-enabled applications drag it into enterprise `[ps=0]`
 - [OBS-013] SMP, distributed print, systems management, improved IP support `[ps=0]`
 - [OBS-016] Volume 9/Number 14, August 9, 1995 `[ps=0]`
 - [OBS-018] Novell GroupWise vs IBM Notes vs HP OpenMail vs Microsoft Exchange vs Netscape CollabraShare `[ps=0]`
+- [OBS-019] NDS infrastructure services marketed to AT&T, Deutsche Telekom, NTT, Telstra, Unisource `[ps=0]`
+- [OBS-028] Attachmate (2011) acquired by Micro Focus (2014) acquired by OpenText (2023) `[ps=0]`
+- [OBS-004] NT Server unit sales ramping; PC server suppliers reporting NetWare sales decline vs NT growth `[ps=-1]`
+- [OBS-009] acquired by Attachmate Group for $2.2B in April 2011; 882 patents sold to Microsoft consortium for $450M `[ps=-1]`
+- [OBS-010] Windows NT and successors (2000/2003) became dominant enterprise network OS; NetWare marginalized `[ps=-1]`
+- [OBS-011] LDAP became universal directory protocol; embedded in Active Directory, OpenLDAP, all major systems `[ps=-1]`
+- [OBS-012] GroupWise lost groupware war to Exchange/Notes; retained only legacy Novell-loyal customers `[ps=-1]`
+- [OBS-015] Portable NetWare, AppWare, Tuxedo acquisition, UnixWare, WordPerfect—all failed `[ps=-1]`
+- [OBS-017] few ISVs actively porting applications to NetWare; ISVs look elsewhere `[ps=-1]`
+- [OBS-020] ManageWise vs CA Unicenter vs HP OpenView as competing network management frameworks `[ps=-1]`
+- [OBS-021] revenue declines confirmed; Aberdeen analysis confirms declining trend `[ps=-1]`

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 4.12
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-018] Dell already a leader in Intel servers `[ps=5]`
-- [OBS-020] Palm PDA share declined from dominance (2001) to minority (2005) as Windows Mobile/Pocket PC gained in enterprise; both categories were ultimately displaced entirely by smartphones after iPhone (2007) and Android (2008). Prediction directionally correct on Palm decline; Pocket PC also displaced rather than victorious. `[ps=5]`
-- [OBS-003] HP will retain (not divest) PC business `[ps=4]`
-- [OBS-005] ~19% share, #1 position (5-6 pts ahead of Dell) `[ps=4]`
-- [OBS-006] Dell beats even combined HP/Compaq in US `[ps=4]`
-- [OBS-011] iPaq is major player in fastest-growing PDA segment `[ps=4]`
-- [OBS-016] Ink annuity on profitable printers `[ps=4]`
+- [OBS-003] HP will retain (not divest) PC business `[ps=5]`
+- [OBS-013] Windows PDAs will go mainstream next year, replacing Palm-based devices `[ps=4]`
 - [OBS-017] HP management low-balling Wall Street on merger savings; billions more in COGS reduction possible `[ps=4]`
-- [OBS-019] HP post-merger did become #1 in global PC shipments in mid-2003 and held the lead on-and-off vs Dell through 2005; Dell regained lead 2005-2006; Lenovo passed both 2013. Gartner IDC shipment data confirms HP's near-term #1 goal achieved but not durably. `[ps=4]`
-- [OBS-014] $550 iPaq PDA costs less to make than a $550 low-end PC — more profitable sale `[ps=3]`
-- [OBS-009] Only PC company with complete global product line for mass + niche markets `[ps=2]`
-- [OBS-010] Explicit goal: HP becomes world's #1 consumer IT company `[ps=2]`
-- [OBS-012] Jornada is major player alongside iPaq `[ps=2]`
-- [OBS-013] Windows PDAs will go mainstream next year, replacing Palm-based devices `[ps=2]`
+- [OBS-016] Ink annuity on profitable printers `[ps=3.5]`
 - [OBS-001] $87 billion `[ps=0]`
 - [OBS-002] $29 billion (~1/3 of $87B) `[ps=0]`
 - [OBS-004] Compaq + HP lost >$300M on PCs in Q2 CY2001 `[ps=0]`
 - [OBS-007] Strong presence in Japan `[ps=0]`
 - [OBS-008] ~40% annual growth rate in Europe amid declining worldwide PC sales `[ps=0]`
+- [OBS-014] $550 iPaq PDA costs less to make than a $550 low-end PC — more profitable sale `[ps=0]`
 - [OBS-015] Internet radio, home networking, writable DVD, digital imaging, photography, printers `[ps=0]`
+- [OBS-005] ~19% share, #1 position (5-6 pts ahead of Dell) `[ps=-1]`
+- [OBS-006] Dell beats even combined HP/Compaq in US `[ps=-1]`
+- [OBS-009] Only PC company with complete global product line for mass + niche markets `[ps=-1]`
+- [OBS-010] Explicit goal: HP becomes world's #1 consumer IT company `[ps=-1]`
+- [OBS-011] iPaq is major player in fastest-growing PDA segment `[ps=-1]`
+- [OBS-012] Jornada is major player alongside iPaq `[ps=-1]`
+- [OBS-018] Dell already a leader in Intel servers `[ps=-1]`
+- [OBS-019] HP post-merger did become #1 in global PC shipments in mid-2003 and held the lead on-and-off vs Dell through 2005; Dell regained lead 2005-2006; Lenovo passed both 2013. Gartner IDC shipment data confirms HP's near-term #1 goal achieved but not durably. `[ps=-1]`
+- [OBS-020] Palm PDA share declined from dominance (2001) to minority (2005) as Windows Mobile/Pocket PC gained in enterprise; both categories were ultimately displaced entirely by smartphones after iPhone (2007) and Android (2008). Prediction directionally correct on Palm decline; Pocket PC also displaced rather than victorious. `[ps=-1]`

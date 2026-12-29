@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
 prescience_max: 4.0
-prescience_mean: null
+prescience_mean: 2.75
 prescience_obs_count: 15
 ---
 
@@ -24,18 +24,18 @@ prescience_obs_count: 15
 
 ## Top observations
 
-- Availability (24x7 uptime) `[ps=4]` — [[study-1991-encore-and-metadata-47f414]]
-- SMP + Clustering + Memory-Coupling + Single-System View + High Availability `[ps=4]` — [[study-1991-encore-and-metadata-47f414]]
+- Reliability `[ps=4]` — [[study-1991-encore-and-metadata-47f414]]
+- Applications availability `[ps=3.5]` — [[study-1991-encore-and-metadata-47f414]]
 - Adaptive Computing — next-generation midrange/mainframe alternative via RMS clustering `[ps=3]` — [[study-1991-encore-and-metadata-47f414]]
-- Architecture has staying power to last through seven-year buyer lifecycle (rest of 1990s) `[ps=1]` — [[study-1991-encore-and-metadata-47f414]]
+- SMP + Clustering + Memory-Coupling + Single-System View + High Availability `[ps=2.5]` — [[study-1991-encore-and-metadata-47f414]]
+- Price `[ps=2]` — [[study-1991-encore-and-metadata-47f414]]
+- Architecture has staying power to last through seven-year buyer lifecycle (rest of 1990s) `[ps=1.5]` — [[study-1991-encore-and-metadata-47f414]]
 - $11.3 billion (1990) `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
 - 19% per annum `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
-- Reliability `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
 - Expandability `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
 - Performance (throughput) `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
 - Investment protection `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
-- Applications availability `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
-- Price `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
 - 1000-2000 transactions per second `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
 - Two dual-processor Series 91s + 16 MB RMS + 4 GB DASD = ~$250,000 `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
 - Adaptive 893: 8x Series 93 + 1 GB RAM + 4-64MB RMS + 12 GB DASD = ~$5 million `[ps=0]` — [[study-1991-encore-and-metadata-47f414]]
+- Availability (24x7 uptime) `[ps=-1]` — [[study-1991-encore-and-metadata-47f414]]

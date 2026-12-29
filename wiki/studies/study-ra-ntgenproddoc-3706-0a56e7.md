@@ -16,11 +16,11 @@ source_file: "ra_ntgenproddoc_3706.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: 3.57
+prescience_max: 5.0
+prescience_mean: 4.29
 prescience_obs_count: 84
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] Best in class performers integrate documentation into engineering from a process (74% more likely) and organizational perspective (69% more likely). `[ps=4]`
-- [OBS-006] For text-based documentation, best in class companies are 46% more likely to author structured documentation, 72% more likely to use design-based illustration tools, 45% more likely to manage documentation in content management systems, and 51% more likely to employ translation memory technology. . `[ps=4]`
-- [OBS-007] For graphical communications, best in class companies are twice as likely to utilize embedded 3D graphics and Web-based 3D visualization. `[ps=4]`
-- [OBS-026] In fact, the best in class performers experience one-third of the post product launch errors that the laggards experience. `[ps=4]`
-- [OBS-027] Best in class performers are 74% more likely to **integrate documentation into engineering** from a process perspective and 69% more likely form an organizational perspective. `[ps=4]`
-- [OBS-028] • For text-based documentation, best in class companies are 46% more likely to author **structured documentation** , 72% more likely to use **design-based illustration tools,** `[ps=4]`
-- [OBS-029] For text-based documentation, best in class companies are 46% more likely to author **structured documentation** , 72% more likely to use **design-based illustration tools,** and 51% more likely to employ **translation memory technology** . `[ps=4]`
+- [OBS-033] Results show integration with engineering is important (Figure 3). `[ps=5]`
+- [OBS-056] Overall, the conclusion is that the best in class companies are empowering their technical illustrators by placing technologies in their hands, so they can work independently of CAD users and, thus, save time. `[ps=5]`
+- [OBS-023] While every company aims to produce error-free and helpful product documentation, not everyone is achieving the goal (Figure 2). `[ps=4.5]`
+- [OBS-037] In this case, results again show that lock-step integration with engineering is critical (Figure 4). `[ps=4]`
 - [OBS-043] The best in class companies are incorporating documentation as another piece of the product development process. `[ps=4]`
-- [OBS-044] When asked for their response to the challenges of deploying new documentation strategies, the top answer among best in class companies was _author technical publications as structured documents_ (46%). `[ps=4]`
-- [OBS-050] The final outcome here is that the best in class companies use structured document authoring tools to develop textual documentation in a way that enables fast and easy content reuse. `[ps=4]`
-- [OBS-056] Overall, the conclusion is that the best in class companies are empowering their technical illustrators by placing technologies in their hands, so they can work independently of CAD users and, thus, save time. `[ps=4]`
-- [OBS-071] Readability is an important attribute for increasing customer satisfaction, and companies are taking important steps to check the clarity and accuracy of the data (Figure 12). `[ps=4]`
-- [OBS-074] While best in class companies lead in checking most of the above measures – _compliance to simplified English, sentence length, reading level, and percentage of reuse_ – to ensure the readability of the documentation, there is a dramatic difference between them and other companies in _percentage of reuse_ . `[ps=4]`
-- [OBS-079] Some best in class performers are replacing their text- and paper-based documentation with emerging Web-based, interactive forms of graphical communication. `[ps=4]`
-- [OBS-030] For graphical communications, best in class companies are twice as likely to utilize **embedded 3D graphics** and **Web-based 3D visualization.** `[ps=3]`
-- [OBS-031] Best in class companies are seven times more likely to track **content reuse as a measure of readability** . `[ps=3]`
-- [OBS-042] Best in class companies see documentation development as a crucial part of their product development lifecycle as compared to other companies. `[ps=3]`
-- [OBS-060] While the majority of companies are utilizing desktop or network file management, a noticeable gap exists between the use of content and document management between the best in class and laggards. `[ps=3]`
-- [OBS-077] tent reuse is a means of achieving this goal, many best in class performers are pursuing this measure as a leading indicator of document readability. `[ps=3]`
-- [OBS-012] Best in class performers execute one third of the **post product launch changes** executed by laggards. `[ps=2]`
-- [OBS-080] With over 2,400 customers worldwide and annual revenues over $110M, the company is continuing a global expansion that includes **XMetaL, XML-based content creation and lifecycle solutions** , and xfy enterprise software. `[ps=2]`
+- [OBS-062] In fact, best in class performers have readily adopted this technology (Figure 8). `[ps=4]`
+- [OBS-076] As a result, regardless of whether a company falls into the “best in class”, “industry average” or “laggard” category, the following actions can help improve its performance in creating on-time, cost-effective, and easy-to-read documentation in different languages. `[ps=3.5]`
 - [OBS-001] Best in class performers hit documentation targets on a 92% or better average. `[ps=0]`
 - [OBS-002] Laggard performers hit translation cost targets only 23% of the time. `[ps=0]`
 - [OBS-003] Best in class performers experience half the translation gap experienced by laggards. `[ps=0]`
 - [OBS-004] Best in class performers execute two-thirds fewer post product launch changes than laggards. `[ps=0]`
+- [OBS-008] Best in class companies are seven times as likely to track reuse as a measure of readability. `[ps=0]`
+- [OBS-009] Best in class performers hit **documentation targets** on a 92% or better average. `[ps=0]`
+- [OBS-010] Laggard performers hit **translation cost targets** only 23% of the time. `[ps=0]`
+- [OBS-011] Best in class performers experience half the **translation gap** experienced by laggards. `[ps=0]`
+- [OBS-013] To get a clear picture of which strategies and tactics are successful, Aberdeen categorized survey respondents by measuring five key performance indicators (KPIs) that provide _financial, process, and quality measures_ (Figure 1). `[ps=0]`
+- [OBS-016] Based on aggregate scores incorporating all five metrics, those companies in the top 20% achieved “best in class” status; those in the middle 50% were “average”; and those in the `[ps=0]`
+- [OBS-017] bottom 30% were “laggard.” As expected, companies in the different performance categories show substantial differences – with best in class hitting all five marks at an 84% or better average. `[ps=0]`
+- [OBS-018] While all of the best in class performers hit their product launch dates every single time, the laggards do so only 68% of the time. `[ps=0]`
+- [OBS-019] Although all companies try to beat this translation gap between releases, Aberdeen research shows a marked difference in the results that the best in class and laggards are achieving (Table 3). `[ps=0]`
+- [OBS-020] |||**Best in Class**|**Industry Average **|**Laggard**|| |---|---|---|---|---|---| ||Time between primary and other<br>language releases|22 days|46 days|40 days|| ||Time primary language is held<br>for completion of localization|9 days|34 days|36 days|| `[ps=0]`
+- [OBS-021] Most notably, best in class companies that employ the trickle product launch strategy experience half the translation time gap compared to industry average companies and laggards. `[ps=0]`
+- [OBS-022] Furthermore, best in class companies that employ the simultaneous product launch strategy experience even greater benefits: one-fourth the translation time gap compared to industry average and laggard companies. `[ps=0]`
+- [OBS-032] s noted earlier, the aggregated performance of surveyed companies determined whether they ranked as best in class, industry average, or laggard. `[ps=0]`
+- [OBS-036] In fact, best in class performers are 69% more likely to place the documentation department within the engineering organization. `[ps=0]`

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.43
+prescience_mean: 4.0
 prescience_obs_count: 31
 ---
 
@@ -53,20 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Acquired by Overland Storage in 2008; Overland later merged with Sphere 3D in 2014. Company did not survive as independent entity. `[ps=5]`
-- [OBS-021] NAS became ubiquitous in enterprise storage by 2008-2012 exactly as predicted. Every major vendor built out NAS product lines. `[ps=5]`
-- [OBS-008] Snap storage appliances use inexpensive ATA disks in variety of redundancy configurations — key cost advantage `[ps=4]`
-- [OBS-010] (1) SCSI-to-tape staging, (2) fixed content long-term storage, (3) light/moderate applications with storage consolidation, (4) data replication, (5) PC client backup `[ps=4]`
+- [OBS-008] Snap storage appliances use inexpensive ATA disks in variety of redundancy configurations — key cost advantage `[ps=5]`
+- [OBS-025] Aberdeen framework positions midline ATA/NAS as significant cost-saving opportunity vs FC/SCSI for non-OLTP workloads `[ps=5]`
+- [OBS-001] Number one, volume leading provider of NAS solutions from workgroup to enterprise `[ps=4]`
 - [OBS-011] IT professionals increasingly vocal about urgent need: keep up with storage growth, low-cost alternatives, simple products `[ps=4]`
-- [OBS-020] Snap's NAS + ATA product line validated as winning combination for midline storage tier `[ps=4]`
-- [OBS-023] Aberdeen research cited: Mid-Line Disk Storage Emerging As Significant Cost-Saving Opportunity (October 2003) `[ps=4]`
-- [OBS-025] Aberdeen framework positions midline ATA/NAS as significant cost-saving opportunity vs FC/SCSI for non-OLTP workloads `[ps=4]`
-- [OBS-003] First Snap Servers launched by Meridian Data in 1998; Quantum acquired company in 2000 `[ps=3]`
-- [OBS-004] Spun out of Quantum in 2002 as private company; original IPO plans shelved `[ps=3]`
-- [OBS-005] Private company with strong product line and 130k+ installed base; positioned for growth in NAS market `[ps=3]`
 - [OBS-009] Snap creatively covered all mid-line storage categories envisaged by Aberdeen `[ps=3]`
-- [OBS-001] Number one, volume leading provider of NAS solutions from workgroup to enterprise `[ps=1]`
-- [OBS-022] Founded 1994 per company facts sidebar `[ps=1]`
+- [OBS-020] Snap's NAS + ATA product line validated as winning combination for midline storage tier `[ps=3]`
 - [OBS-002] Over 130,000 NAS units installed as of October 2003 `[ps=0]`
 - [OBS-007] Sells through manufacturers, distributors, and resellers in North America, Europe, and Asia Pacific `[ps=0]`
 - [OBS-012] SMB companies and enterprises with minimal or no IT staffing — heterogeneous environments `[ps=0]`
@@ -78,3 +70,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-018] Linux-based OS for departmental and enterprise Snap Servers; snapshots and Windows ADS support; same ease of use as workgroup SnapOS `[ps=0]`
 - [OBS-019] Unlimited user license of DataKeeper desktop backup software for Windows clients included with every Snap Server `[ps=0]`
 - [OBS-024] Software partners: APC, Computer Associates, Legato, PowerQuest, SyncSort, Veritas, Sun Microsystems `[ps=0]`
+- [OBS-026] Snap Server 4500 with two Snap Disk 10 expansion arrays: up to 3TB of raw storage capacity `[ps=0]`
+- [OBS-027] Wide variety of comprehensive service programs for all Snap Servers covering support needs `[ps=0]`
+- [OBS-028] SnapOS (proprietary) `[ps=0]`
+- [OBS-029] Server-to-Server Sync available `[ps=0]`
+- [OBS-030] exclusively through manufacturers, distributors and resellers `[ps=0]`
+- [OBS-031] unknown [REVIEW] `[ps=0]`
+- [OBS-003] First Snap Servers launched by Meridian Data in 1998; Quantum acquired company in 2000 `[ps=-1]`
+- [OBS-004] Spun out of Quantum in 2002 as private company; original IPO plans shelved `[ps=-1]`

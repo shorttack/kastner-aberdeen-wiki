@@ -16,11 +16,11 @@ source_file: "https://web.archive.org/web/19970112012303/http://www.aberdeen.com
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.56
+prescience_mean: 4.67
 prescience_obs_count: 58
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-056] IBM acquired Lotus in June 1995 for $3.5B; Notes and DB2 integration deepened through late 1990s. Lotus Domino 5.0 (1999) provided tighter database integration. However Notes market share was eventually eroded by Microsoft Exchange. Product continues as HCL Notes after IBM sold to HCLSoftware in 2019. `[ps=5]`
-- [OBS-002] HP-UX and Sun Solaris; porting in progress to Siemens Nixdorf, Windows NT, and PowerPC `[ps=4]`
-- [OBS-003] major player and strong competitor in the DORS market, especially in the IBM-workstation-server market `[ps=4]`
-- [OBS-005] databases requiring connectivity to other IBM platforms; middle tier of three-tier solutions; medium-to-large-scale data-warehousing; mission-critical OLTP `[ps=4]`
-- [OBS-006] has added functionality to compete on equal technological basis with, and in some cases surpass, other major DORS suppliers `[ps=4]`
-- [OBS-007] IS buyers should take a new and closer look at DB2 for distributed, open production systems `[ps=4]`
-- [OBS-015] multithreading support for SMP scalability matching other major DORS suppliers `[ps=4]`
-- [OBS-016] query rewrite, more alternatives, better non-uniform data distribution detection, pre-fetching, parallel I/O, asynchronous writes `[ps=4]`
-- [OBS-018] parallel backup/restore on tablespace basis; integration with ADSM for mainframe and AS/400 backup `[ps=4]`
-- [OBS-019] capture-stage to staging area then apply-stage to destination; log-based; minimal overhead; operates in virtual isolation `[ps=4]`
-- [OBS-021] hotspot reduction, load balancing, fan-out, update batching, push-pull for mobile, data compression before transfer `[ps=4]`
-- [OBS-029] IBM RS/6000 HACMP clustering with failover; backup/recovery field-proven over a decade `[ps=4]`
-- [OBS-031] stored procedures, triggers (before/after insert/delete/update), column/table constraints, user-defined functions and data types `[ps=4]`
-- [OBS-034] text Extender includes information-retrieval technology; ability to detect user query patterns can improve data mining efficiency significantly `[ps=4]`
+- [OBS-003] major player and strong competitor in the DORS market, especially in the IBM-workstation-server market `[ps=5]`
+- [OBS-005] databases requiring connectivity to other IBM platforms; middle tier of three-tier solutions; medium-to-large-scale data-warehousing; mission-critical OLTP `[ps=5]`
+- [OBS-006] has added functionality to compete on equal technological basis with, and in some cases surpass, other major DORS suppliers `[ps=5]`
+- [OBS-007] IS buyers should take a new and closer look at DB2 for distributed, open production systems `[ps=5]`
+- [OBS-033] text, imaging, audio, video server extenders; fingerprint analysis; SQL querying of image content by color, shape, pattern `[ps=5]`
+- [OBS-036] upcoming incorporation of Lotus Notes into IBM product set will give DB2 close integration with leading groupware solution `[ps=5]`
+- [OBS-045] DB2 is strong competitor in DORS market with high scalability, distributed-database, data-warehouse, open replication, admin tools; especially attractive on departmental/divisional IBM-hardware systems `[ps=5]`
+- [OBS-047] IS buyers seeking RDBMS-technology with legacy integration should closely examine new DB2 `[ps=5]`
+- [OBS-057] Aberdeen predicted DB2 v2 had achieved functional parity and IS buyers should look at DB2 for distributed open production systems as serious Oracle/Sybase/Informix alternative `[ps=5]`
 - [OBS-038] mainframe/AS/400 connectivity to open servers; large-scale decision-support/data-mart; OLTP on open systems as application servers `[ps=4]`
-- [OBS-040] dedicated to being open client-server vendor; aims to incorporate best optimization technology and industrial-strength RDBMS functions plus object extensions `[ps=4]`
-- [OBS-045] DB2 is strong competitor in DORS market with high scalability, distributed-database, data-warehouse, open replication, admin tools; especially attractive on departmental/divisional IBM-hardware systems `[ps=4]`
 - [OBS-046] must fold ancillary products into DB2 bundle; upgrade client-server dev toolset; continue scalability advances; sell aggressively on non-IBM platforms; improve VAR marketing `[ps=4]`
-- [OBS-047] IS buyers seeking RDBMS-technology with legacy integration should closely examine new DB2 `[ps=4]`
-- [OBS-048] replication technology for data-warehousing; ability to incorporate mainframe and AS/400 in enterprise-scale RDBMS `[ps=4]`
-- [OBS-050] multithreading for SMP scalability, two-phase commit, large/complex data types (video, audio, text, imaging) `[ps=4]`
-- [OBS-052] IBM delivered advanced DataPropagator functionality through DB2 Replication; technology evolved into InfoSphere Data Replication. IBM DB2 revenue on UNIX/NT grew 73% in 2000 per IBM Annual Report, validating the replication investment. `[ps=4]`
-- [OBS-053] IBM planned Relational Database Extenders for text, imaging, audio, video; SQL querying of image content by color/shape/pattern; fingerprint analysis `[ps=4]`
-- [OBS-054] IBM shipped DB2 Extenders (text, image, audio, video, XML) through late 1990s-2000s, evolving into DB2 Content Manager and IBM Information Integrator. The multimedia extension concept validated; specific extender products eventually superseded by broader content management. `[ps=4]`
-- [OBS-057] Aberdeen predicted DB2 v2 had achieved functional parity and IS buyers should look at DB2 for distributed open production systems as serious Oracle/Sybase/Informix alternative `[ps=4]`
+- [OBS-022] upcoming version will deliver update-anywhere robustness to ensure global data consistency `[ps=3]`
+- [OBS-004] core DB2 RDBMS plus DataPropagator, DataRefresher, DataJoiner, DataHub, Visualizer, DB2 Parallel Edition `[ps=0]`
+- [OBS-009] TCP/IP, SPX/IPX, NetBIOS, SNA LU6.2 (APPC/APPN); interconnection to MVS, OS/400, VSE, VM via DRDA `[ps=0]`
+- [OBS-010] 11.0 suppliers `[ps=0]`
+- [OBS-012] 10.0 years `[ps=0]`
+- [OBS-013] 3119.16 tpmC `[ps=0]`
+- [OBS-014] 349.0 USD/tpmC `[ps=0]`
+- [OBS-017] loosely-coupled RS/6000s with HACMP or LAN, and IBM RS/6000 SP MPP systems; parallelizes joins, inserts, updates, deletes, index, backup `[ps=0]`
+- [OBS-024] Visualizer, Lotus Approach, Microsoft Access; IBM VisualAge; Sybase/Powersoft PowerBuilder `[ps=0]`
+- [OBS-025] two-phase commit across LAN internetworks and IBM hardware including RS/6000, PCs, AS/400 (OS/400), mainframes (MVS) via CICS, Encina, or Tuxedo TP monitors `[ps=0]`
+- [OBS-026] 1992 ANSI SQL Entry level, plus some Intermediate/Full functions and proposed SQL3 standard `[ps=0]`
+- [OBS-030] DB2 Performance Monitor, Visual Explain, SNMP subagent; database MIB support `[ps=0]`
+- [OBS-032] 2.0 gigabytes `[ps=0]`
+- [OBS-034] text Extender includes information-retrieval technology; ability to detect user query patterns can improve data mining efficiency significantly `[ps=0]`

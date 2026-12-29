@@ -26,6 +26,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- clustering, classification, prediction, association, sequential patterns, time-sequence `[ps=4]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
 - natural growth from querying to sophisticated mining via IBM value-add tools `[ps=4]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
-- discontinued ~2010; capabilities in SPSS Modeler (IBM acquired SPSS 2009) `[ps=2]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
+- clustering, classification, prediction, association, sequential patterns, time-sequence `[ps=-1]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
+- discontinued ~2010; capabilities in SPSS Modeler (IBM acquired SPSS 2009) `[ps=-1]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]

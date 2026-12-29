@@ -16,11 +16,11 @@ source_file: "Small-Is-Huge-in-PCs-These-Days-Blog-Archive-Chinese-medical-docto
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.33
+prescience_mean: 4.17
 prescience_obs_count: 9
 ---
 
@@ -51,12 +51,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Intel NUC (2012) and Mac mini (launched 2005) became the enduring SFF PC form factors through the 2010s; enthusiast builders drove a persistent niche market though overall PC unit volume shifted to laptops. `[ps=5]`
-- [OBS-009] The 'living room battle' Kastner described was ultimately won not by media-center PCs but by dedicated streaming boxes (Roku, Apple TV, Chromecast, Fire TV) and smart TVs with built-in apps — superseding the Windows Media Center PC paradigm which Microsoft discontinued in Windows 10. `[ps=5]`
-- [OBS-001] The next form factor battles are beginning to be fought in the living room. Factors including size and decor suddenly matter a lot. `[ps=4]`
+- [OBS-001] The next form factor battles are beginning to be fought in the living room. Factors including size and decor suddenly matter a lot. `[ps=5]`
 - [OBS-002] Gartner estimated that shipment volume of small PCs is expected to soar to 32.1 million units by 2008, from a scant 1.2 million units shipped in 2003. `[ps=4]`
-- [OBS-006] Widespread adoption of Universal Serial Bus connection ports, which enable most peripherals like keyboards, mice, and printers to be attached to PCs, have eliminated these concerns about small PCs sacrificing expansion. `[ps=4]`
-- [OBS-007] There's a lot of demand for the small form factor box. It's going to be unlikely you'll do much with your PC other than buy it. `[ps=4]`
+- [OBS-007] There's a lot of demand for the small form factor box. It's going to be unlikely you'll do much with your PC other than buy it. `[ps=3.5]`
 - [OBS-003] This month, Shuttle will, for the first time, sell complete, bread-box-sized PC systems in a dazzling array of colors and metallic veneers — selection of small form PCs in sleek aluminum and mirrored panels; SB51G in neon yellow, green, hot pink, red. `[ps=0]`
 - [OBS-004] Champagne-gold-exterior Gateway 901 Family Room Media Center, priced $1,000-$2,000, resembles high-end stereo component, includes DVD-R drive, HDTV/audio connectors, runs Microsoft Windows Media Center Edition. `[ps=0]`
 - [OBS-005] Hy-Tek Tek Panel 300 wide-screen flat panel monitor with built-in computer (Pentium 4 + large hard drive) priced $6,500-$9,000 — 'invisibility at a price.' `[ps=0]`
+- [OBS-006] Widespread adoption of Universal Serial Bus connection ports, which enable most peripherals like keyboards, mice, and printers to be attached to PCs, have eliminated these concerns about small PCs sacrificing expansion. `[ps=-1]`
+- [OBS-008] Intel NUC (2012) and Mac mini (launched 2005) became the enduring SFF PC form factors through the 2010s; enthusiast builders drove a persistent niche market though overall PC unit volume shifted to laptops. `[ps=-1]`
+- [OBS-009] The 'living room battle' Kastner described was ultimately won not by media-center PCs but by dedicated streaming boxes (Roku, Apple TV, Chromecast, Fire TV) and smart TVs with built-in apps — superseding the Windows Media Center PC paradigm which Microsoft discontinued in Windows 10. `[ps=-1]`

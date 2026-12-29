@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- DB2 for MVS costs too much `[ps=3]` — [[study-cab199-1-2-0cb163]]
+- DB2 for MVS costs too much `[ps=0]` — [[study-cab199-1-2-0cb163]]
 - 15% `[ps=0]` — [[study-cab199-1-2-0cb163]]

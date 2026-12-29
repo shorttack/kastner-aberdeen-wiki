@@ -16,11 +16,11 @@ source_file: "10-Maxtor-Workshop-02-09-EOD.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.95
+prescience_mean: 4.0
 prescience_obs_count: 34
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] ILM is a next-decade initiative; no single vendor can deliver on ILM vision anytime soon `[ps=5]`
-- [OBS-010] Unlike ILM software, Pools of Storage can be implemented now; has value proposition beyond TCO/ROI `[ps=4]`
-- [OBS-014] SCSI drives increasing capacity to near midline; PC ATA drives in RAID offering comparable availability at lower cost `[ps=4]`
-- [OBS-018] Midline storage includes enterprise-class high-capacity ATA disks that bridge the gap between high-use high-performance FC/SCSI disk arrays and magnetic tape storage `[ps=4]`
-- [OBS-019] 1.Define 2.Differentiate 3.Debunk 4.Define argument/position/messages 5.Deliver to influencers 6.Create awareness 7.Evangelize 8.Measure 9.Let influencers take over 10.Nurture `[ps=4]`
-- [OBS-020] A category is a distinct market segment which is watched and measured independently of other segments by market influencers `[ps=4]`
-- [OBS-028] 1.Centralize storage 2.Create Pools on 3 axes 3.Create lifecycle policies 4.Populate apps on Pools 5.Drive economies of scale 6.Implement complex ILM circa 2008 `[ps=4]`
-- [OBS-031] Atlas: high I/Os/high cost/mission-critical; MaXLine: moderate I/Os/high capacity/moderate cost/not mission-critical `[ps=4]`
-- [OBS-032] 1.ILM 2.Pools of Storage 3.Disk Drives; strategy is to drive buying discussion to Pools of Storage in 2004 while nodding to ILM `[ps=4]`
-- [OBS-033] If it's measured and reported as a separate category it will likely become a separate category `[ps=4]`
-- [OBS-017] WD should be positioned as midline competitor; already refers to Raptor as Enterprise Serial ATA; press doesn't need to understand subtleties `[ps=3]`
-- [OBS-007] ILM will come to be the big storage-related mindshare and market battle of the decade `[ps=2]`
-- [OBS-027] Aberdeen helped create CRM category which really took off once Gartner bought in and made it their own; same model for midline `[ps=2]`
-- [OBS-029] Complex ILM-based storage circa 2008; storage-related labor hours on production systems reduced by 80% `[ps=2]`
-- [OBS-034] Maxtor: FC/midline/nearline; Hitachi: FC/not interested in midline/nearline; Seagate: FC/not needed/nearline; WD: enterprise SATA/could migrate/nearline `[ps=2]`
-- [OBS-015] Seagate will deny existence of midline because midline would threaten its hegemony in FC disk `[ps=1]`
-- [OBS-016] Hitachi has IBM heritage bringing technical respect but too many diverse interests to focus on midline `[ps=1]`
-- [OBS-022] IDC or Gartner start reporting midline metrics by Q3 2004 `[ps=1]`
-- [OBS-025] 50% of IT practitioners recognize midline category by Q4 2004 `[ps=1]`
+- [OBS-010] Unlike ILM software, Pools of Storage can be implemented now; has value proposition beyond TCO/ROI `[ps=5]`
+- [OBS-032] 1.ILM 2.Pools of Storage 3.Disk Drives; strategy is to drive buying discussion to Pools of Storage in 2004 while nodding to ILM `[ps=5]`
+- [OBS-033] If it's measured and reported as a separate category it will likely become a separate category `[ps=5]`
+- [OBS-007] ILM will come to be the big storage-related mindshare and market battle of the decade `[ps=4]`
+- [OBS-009] ILM is a next-decade initiative; no single vendor can deliver on ILM vision anytime soon `[ps=4]`
+- [OBS-017] WD should be positioned as midline competitor; already refers to Raptor as Enterprise Serial ATA; press doesn't need to understand subtleties `[ps=4]`
+- [OBS-021] Must minimize Maxtor and Aberdeen visibility; avoid any opportunity for critics to say this is all a MaXLine product play `[ps=4]`
+- [OBS-016] Hitachi has IBM heritage bringing technical respect but too many diverse interests to focus on midline `[ps=3]`
+- [OBS-028] 1.Centralize storage 2.Create Pools on 3 axes 3.Create lifecycle policies 4.Populate apps on Pools 5.Drive economies of scale 6.Implement complex ILM circa 2008 `[ps=3]`
+- [OBS-029] Complex ILM-based storage circa 2008; storage-related labor hours on production systems reduced by 80% `[ps=3]`
 - [OBS-001] Kastner (VP Tech); Hill (VP Storage Research); Bunting (VP Sales); Elbaum (VP Strategic Solutions); Boyne (Director Client Engagements) `[ps=0]`
 - [OBS-002] Aberdeen founder 1988; Chief Research Officer; prior 10 years at DEC Stratus and Prime; 10 years systems integration `[ps=0]`
 - [OBS-003] 35+ years IT experience; ran Data General's IT corporate data center; ran EMC market research organization `[ps=0]`
 - [OBS-004] 15 years IT market research; deep knowledge of IT buying factors; value-chain approach to business value; experience in category creation `[ps=0]`
 - [OBS-005] Phase 1 completed Jul-03: survey storage buyers; white paper on emerging midline opportunity; sales force training materials `[ps=0]`
 - [OBS-006] Jan 2004 trial messaging survey; Feb 13 workshop; Feb 2004 call-to-action white paper; Feb 2004 business case tools; Feb-Mar 2004 evangelization road show `[ps=0]`
+- [OBS-008] [UNVERIFIED] `[ps=0]`
+- [OBS-011] Only 15% have done ILM program now; 41% will consider in future; 33% have not considered; 11% don't know `[ps=0]`
+- [OBS-012] 36% familiar; 50% somewhat familiar; only 15% little or not familiar `[ps=0]`
+- [OBS-013] Only 19% very likely to implement in 2004; 43% somewhat likely; 38% unlikely `[ps=0]`
+- [OBS-015] Seagate will deny existence of midline because midline would threaten its hegemony in FC disk `[ps=0]`
+- [OBS-022] IDC or Gartner start reporting midline metrics by Q3 2004 `[ps=0]`
+- [OBS-023] [UNVERIFIED] `[ps=0]`
+- [OBS-024] Goal is 200 press mentions by Q3 2004 `[ps=0]`
+- [OBS-025] 50% of IT practitioners recognize midline category by Q4 2004 `[ps=0]`

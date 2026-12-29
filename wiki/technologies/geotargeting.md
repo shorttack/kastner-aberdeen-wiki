@@ -12,7 +12,7 @@ era: "2002-present"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Geotargeting is widely used in digital advertising and CDN routing. Integrated into all major ad platforms (Google, Meta, LinkedIn). Active and growing.', 'source': 'https://www.aidigital.com/blog/geotargeted-advertising'}"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Working with Mirror Image on adding adaptive content action rules to improve geotargeting and ad rotation `[ps=4]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- Working with Mirror Image on adding adaptive content action rules to improve geotargeting and ad rotation `[ps=-1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]

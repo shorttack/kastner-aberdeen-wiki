@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
+- 3-5 years out `[ps=4]` — [[study-aberdeen-managing-is-amidst-it-chaos-lan-05ea75]]
 - Object technology cited as key architectural trend for utility software modernization `[ps=4]` — [[study-utilities-transformed-it-696ffb]]
-- 3-5 years out `[ps=0]` — [[study-aberdeen-managing-is-amidst-it-chaos-lan-05ea75]]

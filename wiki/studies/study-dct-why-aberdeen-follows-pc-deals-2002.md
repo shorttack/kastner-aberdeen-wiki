@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.8
+prescience_mean: 3.75
 prescience_obs_count: 19
 ---
 
@@ -53,22 +53,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] DDR faster than plain SDRAM `[ps=5]`
 - [OBS-013] XP Pro > XP Home for power/SMB users `[ps=5]`
-- [OBS-011] 17 inch flat tube <$100 in bundle `[ps=4]`
+- [OBS-012] 19 inch flat-panel 'to die for' `[ps=4]`
+- [OBS-006] Makes sense for high-end Pentium 4 only `[ps=3]`
 - [OBS-009] Faster (7200 RPM) > bigger `[ps=3]`
-- [OBS-004] 128MB significantly slower than 256MB; multimedia=512MB `[ps=2]`
 - [OBS-001] 6 (Compaq, Dell, eMachines, Gateway, HP, Sony) `[ps=0]`
 - [OBS-002] 8 (CPU, RAM, modem/NIC, HDD, monitor, OS, printer, software) `[ps=0]`
 - [OBS-003] Pentium 4 beats 1.8GHz Celeron on cache `[ps=0]`
-- [OBS-006] Makes sense for high-end Pentium 4 only `[ps=0]`
 - [OBS-007] 56Kb standard `[ps=0]`
 - [OBS-008] 10/100 Ethernet standard `[ps=0]`
 - [OBS-010] 40GB entry / 80GB multimedia `[ps=0]`
-- [OBS-012] 19 inch flat-panel 'to die for' `[ps=0]`
 - [OBS-014] $50 and up `[ps=0]`
 - [OBS-015] List - rebates + shipping (ex-sales tax) `[ps=0]`
 - [OBS-016] Adjusted several times per week `[ps=0]`
 - [OBS-017] Six coupons low-side for store purchase `[ps=0]`
 - [OBS-018] No head-to-head competition `[ps=0]`
 - [OBS-019] Open research question (post-Compaq merger) `[ps=0]`
+- [OBS-004] 128MB significantly slower than 256MB; multimedia=512MB `[ps=-1]`
+- [OBS-005] DDR faster than plain SDRAM `[ps=-1]`
+- [OBS-011] 17 inch flat tube <$100 in bundle `[ps=-1]`

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.58
+prescience_mean: 3.2
 prescience_obs_count: 32
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-027] HP's home networked video initiative (circa 2003) did not succeed as a major market. HP launched digital entertainment/media center products but the home networked video market was slow to develop. Mass-market home video networking was not realized until streaming services (Netflix, Hulu 2007-2010) and HDTV adoption. `[ps=5]`
-- [OBS-003] HP message of 'low total-cost-of-ownership provider' — not heard, not believable. `[ps=4]`
-- [OBS-004] Reduced-complexity message: believable on consumer side; lesser on IPG; no proof points on ESG; only marginal on services. `[ps=4]`
-- [OBS-005] Adaptive Enterprise is too IT-facing and too little business-executive-management-facing. `[ps=4]`
-- [OBS-006] Adaptive Enterprise is an ESG and Services initiative; PSG and IPG not tied in. `[ps=4]`
-- [OBS-007] Analysts want beef — 'too much vision and not enough what-can-I-do-and-how-can-I-do-it.' `[ps=4]`
-- [OBS-008] Neither HP Adaptive Enterprise nor IBM On Demand winning mindshare; On Demand 'too web-services-oriented and not enough infrastructure-metric-oriented.' `[ps=4]`
-- [OBS-011] ESG new management due to lack of profitability; PSG barely profitable; IPG very profitable and executing well (high-end printing could do more); consumer space doing best but not profitably. `[ps=4]`
+- [OBS-017] HP's capability to measure and maintain IT-to-business value-chain linkage is spotty — not a core competency. `[ps=5]`
+- [OBS-002] HP corporate messages have been 'very simplistic' and not communicated or drilled down at AR/analyst-facing events. `[ps=4]`
 - [OBS-014] HP is a technology components company moving to technology solutions; least believable label is 'business solutions company.' `[ps=4]`
-- [OBS-017] HP's capability to measure and maintain IT-to-business value-chain linkage is spotty — not a core competency. `[ps=4]`
-- [OBS-018] HP heterogeneous integration is adequate but not world-leading; modest IBM-mainframe integration skills. `[ps=4]`
 - [OBS-020] 'Products that work seamlessly together' across all geographies/product lines is not believable; IPG in SMB doing good delivery/satisfaction. `[ps=4]`
+- [OBS-021] HP SMB partner network could be better; still 4 different stovepipes at divisional level; SAP solutions initiative earns B-. `[ps=4]`
+- [OBS-022] HP tries to buy channel partner loyalty — probably not enough. `[ps=4]`
 - [OBS-023] HP is not a full-spectrum camera company; no interchangeable-lens model; well-focused for consumers. `[ps=4]`
-- [OBS-025] Not yet the leader in connectivity/end-to-end processing ('radical simplicity'); Internet Home Alliance research showed more customer-faced interaction needed. `[ps=4]`
-- [OBS-028] HP consumer service and support only mediocre; echoed by big PC-magazine survey; 'HP's PCs break too often.' `[ps=4]`
 - [OBS-029] HP 'wears so many different hats'; Carly has different messages for consumer, IT exec, and enterprise exec audiences — of necessity. `[ps=4]`
+- [OBS-025] Not yet the leader in connectivity/end-to-end processing ('radical simplicity'); Internet Home Alliance research showed more customer-faced interaction needed. `[ps=3.5]`
+- [OBS-005] Adaptive Enterprise is too IT-facing and too little business-executive-management-facing. `[ps=3]`
+- [OBS-006] Adaptive Enterprise is an ESG and Services initiative; PSG and IPG not tied in. `[ps=3]`
+- [OBS-008] Neither HP Adaptive Enterprise nor IBM On Demand winning mindshare; On Demand 'too web-services-oriented and not enough infrastructure-metric-oriented.' `[ps=3]`
 - [OBS-010] HP Services can handle individual projects but lacks capacity for Fortune 500 company transformation. `[ps=3]`
-- [OBS-012] HP was very late to market with Centrino-based notebooks; has products but has not earned stripes in 'Mobility as a lifestyle.' `[ps=3]`
-- [OBS-013] HP is a leader in digital imaging and photography. `[ps=3]`
+- [OBS-011] ESG new management due to lack of profitability; PSG barely profitable; IPG very profitable and executing well (high-end printing could do more); consumer space doing best but not profitably. `[ps=3]`
 - [OBS-016] Too much HP business comes from installed base — implies trouble generating new customers. `[ps=3]`
+- [OBS-019] HP has Unix expertise and growing Linux share but is underplaying the Microsoft market. `[ps=3]`
 - [OBS-024] HP has not adequately differentiated Compaq and HP brands in retail channel; marketing dollars not effective; Dell ruthlessly focused. `[ps=3]`
-- [OBS-019] HP has Unix expertise and growing Linux share but is underplaying the Microsoft market. `[ps=2]`
-- [OBS-022] HP tries to buy channel partner loyalty — probably not enough. `[ps=2]`
-- [OBS-026] HP is dropping the ball by waiting for home networked video market to evolve — letting Sony and others set standards. `[ps=2]`
+- [OBS-026] HP is dropping the ball by waiting for home networked video market to evolve — letting Sony and others set standards. `[ps=3]`
+- [OBS-004] Reduced-complexity message: believable on consumer side; lesser on IPG; no proof points on ESG; only marginal on services. `[ps=2]`
+- [OBS-009] Adaptive Enterprise essentially says 'Rip and Replace.' `[ps=2]`
+- [OBS-012] HP was very late to market with Centrino-based notebooks; has products but has not earned stripes in 'Mobility as a lifestyle.' `[ps=2]`
+- [OBS-003] HP message of 'low total-cost-of-ownership provider' — not heard, not believable. `[ps=1]`
 - [OBS-001] Primary focus: PSG and IPG; as Chief Research Officer, covers HP as a company. `[ps=0]`
+- [OBS-013] HP is a leader in digital imaging and photography. `[ps=0]`
+- [OBS-015] HP has not demonstrated to analysts that customers achieve business value from HP relationships; not a subject in briefings. `[ps=0]`

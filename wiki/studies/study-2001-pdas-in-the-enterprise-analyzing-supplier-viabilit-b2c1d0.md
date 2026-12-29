@@ -16,11 +16,11 @@ source_file: "2001 PDAs in the Enterprise_ Analyzing Supplier Viability.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.09
+prescience_mean: 5.0
 prescience_obs_count: 17
 ---
 
@@ -55,20 +55,20 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] High brand/share does not dictate PDA marketplace leadership `[ps=5]`
-- [OBS-014] Acquired by HP for $1.2 billion in 2010; Palm brand retired 2011 `[ps=5]`
-- [OBS-016] Acquired by Palm in 2003 in stock deal; Treo smartphone line absorbed `[ps=5]`
-- [OBS-017] Name dropped in 2007; superseded by Windows Mobile then Windows Phone 2010; never achieved predicted enterprise dominance `[ps=5]`
-- [OBS-003] High brand awareness and market share but leadership not guaranteed `[ps=4]`
-- [OBS-006] Evaluated under MPP; declining PDA share; pivoting to Treo smartphone `[ps=4]`
-- [OBS-007] Evaluated as established enterprise vendor with Jornada line `[ps=4]`
-- [OBS-010] UK PDA pioneer withdrawing from consumer market; pivoting to enterprise `[ps=4]`
-- [OBS-012] Pocket PC platform predicted to gain significant enterprise adoption `[ps=4]`
-- [OBS-013] Acquired by HP in May 2002 for $25 billion; brand discontinued `[ps=3]`
-- [OBS-001] Cost optimization / cutting costs driving PDA adoption in enterprises `[ps=2]`
+- [OBS-003] High brand awareness and market share but leadership not guaranteed `[ps=5]`
+- [OBS-004] Evaluated as leading enterprise PDA platform challenger `[ps=5]`
+- [OBS-005] Leading Pocket PC hardware vendor `[ps=5]`
+- [OBS-008] Enterprise wireless handheld specialist; strong vertical market position `[ps=5]`
+- [OBS-012] Pocket PC platform predicted to gain significant enterprise adoption `[ps=5]`
 - [OBS-002] Aberdeen MPP framework applied to PDA vendor evaluation `[ps=0]`
-- [OBS-004] Evaluated as leading enterprise PDA platform challenger `[ps=0]`
-- [OBS-005] Leading Pocket PC hardware vendor `[ps=0]`
-- [OBS-008] Enterprise wireless handheld specialist; strong vertical market position `[ps=0]`
 - [OBS-009] Consumer-focused Palm OS licensee with multimedia differentiation `[ps=0]`
 - [OBS-015] Acquired by Motorola for $3.9 billion in January 2007 `[ps=0]`
+- [OBS-001] Cost optimization / cutting costs driving PDA adoption in enterprises `[ps=-1]`
+- [OBS-006] Evaluated under MPP; declining PDA share; pivoting to Treo smartphone `[ps=-1]`
+- [OBS-007] Evaluated as established enterprise vendor with Jornada line `[ps=-1]`
+- [OBS-010] UK PDA pioneer withdrawing from consumer market; pivoting to enterprise `[ps=-1]`
+- [OBS-011] High brand/share does not dictate PDA marketplace leadership `[ps=-1]`
+- [OBS-013] Acquired by HP in May 2002 for $25 billion; brand discontinued `[ps=-1]`
+- [OBS-014] Acquired by HP for $1.2 billion in 2010; Palm brand retired 2011 `[ps=-1]`
+- [OBS-016] Acquired by Palm in 2003 in stock deal; Treo smartphone line absorbed `[ps=-1]`
+- [OBS-017] Name dropped in 2007; superseded by Windows Mobile then Windows Phone 2010; never achieved predicted enterprise dominance `[ps=-1]`

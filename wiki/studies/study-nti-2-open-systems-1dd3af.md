@@ -16,11 +16,11 @@ source_file: "NTI 2 Open Systems.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.5
+prescience_max: 5.0
+prescience_mean: 4.22
 prescience_obs_count: 29
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Oracle leads independents `[ps=4]`
-- [OBS-015] Will accelerate complex high-volume applications `[ps=4]`
-- [OBS-019] Applications portability vision too narrow `[ps=4]`
-- [OBS-021] Well positioned for next-generation object-oriented systems `[ps=4]`
-- [OBS-026] Hopes to regain momentum during balance of 1990s `[ps=4]`
-- [OBS-029] Will expand to link distributed systems with triggers, procedures, two-phase commit `[ps=4]`
-- [OBS-013] Critical glue with triggers, procedures, two-phase commit `[ps=3]`
-- [OBS-006] Will clearly dominate unit shipments as users upgrade to graphical apps `[ps=1]`
+- [OBS-004] low `[ps=5]`
+- [OBS-007] Not before 1995 `[ps=5]`
+- [OBS-009] dominant `[ps=5]`
+- [OBS-013] Critical glue with triggers, procedures, two-phase commit `[ps=5]`
+- [OBS-019] Applications portability vision too narrow `[ps=5]`
+- [OBS-006] Will clearly dominate unit shipments as users upgrade to graphical apps `[ps=4]`
+- [OBS-011] At risk without partner `[ps=4]`
+- [OBS-021] Well positioned for next-generation object-oriented systems `[ps=3]`
+- [OBS-002] 30 million units in 1993 `[ps=2]`
 - [OBS-001] 65% `[ps=0]`
-- [OBS-002] 30 million units in 1993 `[ps=0]`
 - [OBS-003] [UNVERIFIED] `[ps=0]`
-- [OBS-004] low `[ps=0]`
 - [OBS-005] Acquired by Silicon Graphics 1992 `[ps=0]`
-- [OBS-007] Not before 1995 `[ps=0]`
 - [OBS-008] [UNVERIFIED] `[ps=0]`
-- [OBS-009] dominant `[ps=0]`
 - [OBS-010] 26% `[ps=0]`
-- [OBS-011] At risk without partner `[ps=0]`
 - [OBS-014] Only beginning to come to market `[ps=0]`
+- [OBS-015] Will accelerate complex high-volume applications `[ps=0]`
 - [OBS-016] Response to AT&T/Sun Unix alliance threat `[ps=0]`
 - [OBS-017] Acquired USL from AT&T `[ps=0]`
 - [OBS-018] Early stage; CORBA work beginning `[ps=0]`
 - [OBS-020] [UNVERIFIED] `[ps=0]`
 - [OBS-022] [UNVERIFIED] `[ps=0]`
 - [OBS-023] Shifting from supplier to customer `[ps=0]`
+- [OBS-024] Fastest growing and most challenging area `[ps=0]`
+- [OBS-025] Only one subcommittee work actually in products `[ps=0]`
+- [OBS-027] [UNVERIFIED] `[ps=0]`

@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 2.87
+prescience_max: 3.5
+prescience_mean: 2.7
 prescience_obs_count: 25
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-017] Bull acquired by Atos SE in October 2014 for €620M; Sagister product discontinued well before acquisition as UNIX midrange market consolidated around IBM, HP, Sun `[ps=5]`
-- [OBS-022] The broader need for mainframe-discipline UNIX management proved correct; met by ITIL frameworks, HP OpenView, IBM Tivoli, and eventually cloud-native ops practices `[ps=5]`
-- [OBS-002] Datacenter must provide new-generation client-server applications for organizational efficiency `[ps=4]`
-- [OBS-003] Datacenter must maintain mainframe disciplines: 7x24x365 availability, backup, security, reliability, low costs `[ps=4]`
-- [OBS-013] HP MC/ServiceGuard may be better at clustering but HP has not undertaken ambitious mainframe-class operational functionality; relies on partners via OpenView `[ps=4]`
-- [OBS-014] Digital TruCluster with Oracle 7.3 may provide highest throughput of any UNIX platform including Sagister; but Digital has not developed datacenter operational capabilities `[ps=4]`
-- [OBS-018] Packaging proven best-of-class technology components (not inventing proprietary tech) with deep mainframe-discipline integration; positioning as 'UNIX Multiframe' `[ps=3]`
-- [OBS-024] Two-fold challenge: (1) convincing experienced UNIX users of operational cost savings; (2) convincing inexperienced UNIX users that UNIX operational problems are real `[ps=3]`
-- [OBS-009] Operations Base lowers datacenter support costs with less than 7% systems overhead increase; greater than 50% ROI vs alternative UNIX with add-ons `[ps=2]`
-- [OBS-016] Sagister's design philosophy is on target; future MVS interoperability will make it viable for non-Bull enterprises `[ps=2]`
-- [OBS-020] Bull intends to implement PowerPC 620 processor in Sagister by fall 1996; OS support dependent on IBM/Bull AIX 64-bit efforts `[ps=2]`
-- [OBS-021] IS professionals consistently state UNIX is a step down from GCOS/MVS/VMS in manageability, reliability, availability, security; Sagister fills this gap `[ps=2]`
-- [OBS-001] Aberdeen assesses Sagister as 'must-have' product for running production UNIX applications in enterprise datacenters `[ps=1]`
+- [OBS-024] Two-fold challenge: (1) convincing experienced UNIX users of operational cost savings; (2) convincing inexperienced UNIX users that UNIX operational problems are real `[ps=3.5]`
+- [OBS-007] Two-node system; 12-16 processors; supports up to 3,000 PC clients; Aberdeen's recommended production system `[ps=3]`
+- [OBS-013] HP MC/ServiceGuard may be better at clustering but HP has not undertaken ambitious mainframe-class operational functionality; relies on partners via OpenView `[ps=3]`
+- [OBS-021] IS professionals consistently state UNIX is a step down from GCOS/MVS/VMS in manageability, reliability, availability, security; Sagister fills this gap `[ps=3]`
 - [OBS-012] RS/6000 SP lacks reliability, manageability, load balancing, availability, backup/restore, ease-of-administration, or security features of Sagister `[ps=1]`
-- [OBS-015] CA-Unicenter provides similar operations functionality but lacks event management, HA functions, common graphical command icons, and Function Sets `[ps=1]`
+- [OBS-001] Aberdeen assesses Sagister as 'must-have' product for running production UNIX applications in enterprise datacenters `[ps=0]`
 - [OBS-004] Bull has over 15 years of experience implementing UNIX systems in customer operations `[ps=0]`
 - [OBS-005] Approximately 200 individuals assigned to the Sagister project `[ps=0]`
 - [OBS-006] Single 6-8 processor node; supports up to 2,000 PC clients; suited for prototyping and development `[ps=0]`
-- [OBS-007] Two-node system; 12-16 processors; supports up to 3,000 PC clients; Aberdeen's recommended production system `[ps=0]`
 - [OBS-008] Four-node FDDI-interconnected; up to 32 PowerPC processors; supports up to 5,000 users; very large databases `[ps=0]`
+- [OBS-009] Operations Base lowers datacenter support costs with less than 7% systems overhead increase; greater than 50% ROI vs alternative UNIX with add-ons `[ps=0]`
 - [OBS-010] First major Sagister application Function Set; adds security, automated ops, HA, backup, event management to SAP R/3 `[ps=0]`
 - [OBS-011] AIX 4.1 allows 10,000+ packaged applications to run on Sagister `[ps=0]`
+- [OBS-014] Digital TruCluster with Oracle 7.3 may provide highest throughput of any UNIX platform including Sagister; but Digital has not developed datacenter operational capabilities `[ps=0]`
+- [OBS-015] CA-Unicenter provides similar operations functionality but lacks event management, HA functions, common graphical command icons, and Function Sets `[ps=0]`
+- [OBS-016] Sagister's design philosophy is on target; future MVS interoperability will make it viable for non-Bull enterprises `[ps=0]`
 - [OBS-019] 1995 revenues FF 26,656M; net profit FF 306M — first profit since 1988 `[ps=0]`
 - [OBS-023] CLAM HACMP supports 8-node clusters; planned 16 shortly, 32 by end of 1997 `[ps=0]`
 - [OBS-025] Bull will support up to 16 CPUs per system by end of 1997 (from current 8 CPUs max in SMP) `[ps=0]`
+- [OBS-002] Datacenter must provide new-generation client-server applications for organizational efficiency `[ps=-1]`
+- [OBS-003] Datacenter must maintain mainframe disciplines: 7x24x365 availability, backup, security, reliability, low costs `[ps=-1]`
+- [OBS-017] Bull acquired by Atos SE in October 2014 for €620M; Sagister product discontinued well before acquisition as UNIX midrange market consolidated around IBM, HP, Sun `[ps=-1]`
+- [OBS-018] Packaging proven best-of-class technology components (not inventing proprietary tech) with deep mainframe-discipline integration; positioning as 'UNIX Multiframe' `[ps=-1]`
+- [OBS-020] Bull intends to implement PowerPC 620 processor in Sagister by fall 1996; OS support dependent on IBM/Bull AIX 64-bit efforts `[ps=-1]`
+- [OBS-022] The broader need for mainframe-discipline UNIX management proved correct; met by ITIL frameworks, HP OpenView, IBM Tivoli, and eventually cloud-native ops practices `[ps=-1]`

@@ -13,7 +13,7 @@ lifecycle_at_study: "mature/declining"
 lifecycle_current: "legacy"
 occurrence_count: 10
 prescience_max: 4.0
-prescience_mean: 2.8
+prescience_mean: null
 prescience_obs_count: 30
 ---
 
@@ -37,11 +37,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- 50% throughput increase; 3x price-performance improvement `[ps=4]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
-- Rick Case (DEC): VAX 8830 nearly matches IBM 3090 Model 200E TP throughput at ~1/5 the cost `[ps=3]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- Aggressive pricing to TPC p/p; cost per TPS stable as performance rises; rationalizes VAX pricing; VAX 6640 actually lower cost than 6410 `[ps=3]` — [[study-tpcbench92-139998]]
-- Smith (Payne-Webber): 'DEC TP will drive demand for bigger computers' as VAX TP workloads scale `[ps=2]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- Logan: DEC has a 2-3 year window to convert IBM TP customers before SAA matures `[ps=2]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+-  `[ps=4]` — [[study-dectp92-0ca51c]]
+- Aggressive pricing to TPC p/p; cost per TPS stable as performance rises; rationalizes VAX pricing; VAX 6640 actually lower cost than 6410 `[ps=3.5]` — [[study-tpcbench92-139998]]
+-  `[ps=3]` — [[study-dectp92-0ca51c]]
+-  `[ps=2]` — [[study-dectp92-0ca51c]]
 - 7.69 `[ps=0]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 - 10.71 `[ps=0]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 - 200+ `[ps=0]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
@@ -49,11 +48,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Disk -24%; memory -25%; 32MB less memory required; 25% service discount `[ps=0]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 - Within 20% from MicroVAX 3100 entry-level to VAX 6000-640 `[ps=0]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 - Still-to-be-announced as of March 1992 `[ps=0]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
+- Smith (Payne-Webber): 'DEC TP will drive demand for bigger computers' as VAX TP workloads scale `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+- Logan: DEC has a 2-3 year window to convert IBM TP customers before SAA matures `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Rick Case closes with VAX/ACMS/Rdb/DECnet bundling as 'DECtp' integrated story `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - 35% to 50% decline `[ps=0]` — [[study-ibm-rs6000-midran~1-88f049]]
 - 38.2 TPS at $36.50/TPS-A; $1.39M system `[ps=0]` — [[study-tpcbench92-139998]]
 - 27.9 TPS at $7.69/TPS-A; $214K system (27 months after HP Jan-1990 result) `[ps=0]` — [[study-tpcbench92-139998]]
 - $31.90/TPS-A in October 1990 to $10.71/TPS-A in March 1992; 50% improvement in 18 months `[ps=0]` — [[study-tpcbench92-139998]]
+- 50% throughput increase; 3x price-performance improvement `[ps=-1]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 -  `[ps=-1]` — [[study-bbn1989-1e6838]]
--  `[ps=-1]` — [[study-dectp92-0ca51c]]
--  `[ps=-1]` — [[study-dectp92-0ca51c]]

@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.55
+prescience_max: 4.0
+prescience_mean: 3.17
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Role-and-rules-based authorization separating identity/authorization from back-end; authorized access by app/app-server/location/time-of-day/day-of-week/roles; secured replication for HA `[ps=5]`
-- [OBS-011] SET protocol was abandoned by 2001; SSL/TLS became the universal payment security standard instead; 3D Secure replaced SET. Aberdeen's implicit preference for flexible crypto frameworks was correct but SET itself failed. `[ps=5]`
-- [OBS-013] ImagineCard did not achieve universal adoption; smart card adoption in enterprise remained limited until PKI/FIDO standards era; consumer smart card payments (EMV chip) achieved mainstream adoption but through Visa/Mastercard not HP framework `[ps=5]`
-- [OBS-020] Role-and-rules authorization separating identity from back-end; access by app/server/location/time/roles; HA replication; transforms mechanical ACLs into flexible business-logic `[ps=5]`
-- [OBS-001] Modular yet integrated security framework: VirtualVault (trusted gateway) + Authorization Server (business-logic) + ICF (crypto framework) + ImagineCard (authentication); business-logic-driven vs mechanical ACL approach `[ps=4]`
-- [OBS-002] B1 class SecureWare; protected reference monitor isolates web-server from Intranet resources; roles-based admin eliminating superuser; real-time audit log monitoring; already deployed by Federal banks for Internet banking `[ps=4]`
-- [OBS-005] IS executives testing small-scale pilot projects between trading partners; point-solutions found inadequate; internal-commerce-networks physically disconnected from corporate network for security `[ps=4]`
-- [OBS-007] Prediction verified: enterprise security market consolidated around integrated frameworks; HP Praesidium products were discontinued but the framework concept prevailed — IAM platforms (RSA, IBM Tivoli, Microsoft IAM) and unified security suites became the industry standard by 2005 `[ps=4]`
 - [OBS-008] Aberdeen predicts role-and-rules-based authorization will replace mechanical ACL-based security controls; transforming mechanical controls into business-logic `[ps=4]`
-- [OBS-009] RBAC became the dominant enterprise authorization model; NIST RBAC standard published 2004; RBAC is now the industry standard for enterprise IAM, supplanting traditional ACLs as Aberdeen predicted `[ps=4]`
-- [OBS-014] Praesidium could reduce or eliminate $300,000 up-front cost to establish account with third-party CA; enterprises with large transaction volumes can run own secured back-end operations `[ps=4]`
-- [OBS-017] Credentials: passwords, smart cards, X.509 certificates, biometrics; ImagineCard for multi-credential; HP integrating diverse credential types including SET and public-key systems `[ps=4]`
-- [OBS-019] B1-class trusted gateway isolating web apps from Intranet; roles-based admin; real-time audit; goes beyond firewall protection; shields against internal threats and external `[ps=4]`
-- [OBS-010] Praesidium plans to integrate with SET for credit card transactions; SET and X.509 cited as key authentication standards to support `[ps=3]`
-- [OBS-016] Praesidium framework intentionally modeled on HP OpenView's successful network management framework approach; ISV partner recruitment strategy parallels OpenView ecosystem development `[ps=3]`
-- [OBS-006] Aberdeen concludes point-solutions will not work for production-grade enterprise e-commerce; integrated framework required; Praesidium approach will prevail `[ps=2]`
+- [OBS-015] HP Praesidium could do for commercial cyber-transactions what vaults did for banks; provides tools for IS executives to secure Intranet and conduct Internet commerce `[ps=4]`
+- [OBS-006] Aberdeen concludes point-solutions will not work for production-grade enterprise e-commerce; integrated framework required; Praesidium approach will prevail `[ps=3]`
+- [OBS-014] Praesidium could reduce or eliminate $300,000 up-front cost to establish account with third-party CA; enterprises with large transaction volumes can run own secured back-end operations `[ps=3]`
+- [OBS-018] ICF resolves national encryption export control impasse; enables per-country crypto policy; protects credentials and message traffic in transit over wire and wireless networks `[ps=3]`
 - [OBS-012] ImagineCard may provide features needed for universal adoption as a multi-credential smart card for enterprise and consumer authentication `[ps=2]`
-- [OBS-015] HP Praesidium could do for commercial cyber-transactions what vaults did for banks; provides tools for IS executives to secure Intranet and conduct Internet commerce `[ps=2]`
-- [OBS-018] ICF resolves national encryption export control impasse; enables per-country crypto policy; protects credentials and message traffic in transit over wire and wireless networks `[ps=2]`
-- [OBS-004] Designed to resolve national encryption export control impasse; enables enterprises to use politically-approved crypto per political boundary; HP-proposed open standard `[ps=1]`
+- [OBS-001] Modular yet integrated security framework: VirtualVault (trusted gateway) + Authorization Server (business-logic) + ICF (crypto framework) + ImagineCard (authentication); business-logic-driven vs mechanical ACL approach `[ps=-1]`
+- [OBS-002] B1 class SecureWare; protected reference monitor isolates web-server from Intranet resources; roles-based admin eliminating superuser; real-time audit log monitoring; already deployed by Federal banks for Internet banking `[ps=-1]`
+- [OBS-003] Role-and-rules-based authorization separating identity/authorization from back-end; authorized access by app/app-server/location/time-of-day/day-of-week/roles; secured replication for HA `[ps=-1]`
+- [OBS-004] Designed to resolve national encryption export control impasse; enables enterprises to use politically-approved crypto per political boundary; HP-proposed open standard `[ps=-1]`
+- [OBS-005] IS executives testing small-scale pilot projects between trading partners; point-solutions found inadequate; internal-commerce-networks physically disconnected from corporate network for security `[ps=-1]`
+- [OBS-007] Prediction verified: enterprise security market consolidated around integrated frameworks; HP Praesidium products were discontinued but the framework concept prevailed — IAM platforms (RSA, IBM Tivoli, Microsoft IAM) and unified security suites became the industry standard by 2005 `[ps=-1]`
+- [OBS-009] RBAC became the dominant enterprise authorization model; NIST RBAC standard published 2004; RBAC is now the industry standard for enterprise IAM, supplanting traditional ACLs as Aberdeen predicted `[ps=-1]`
+- [OBS-010] Praesidium plans to integrate with SET for credit card transactions; SET and X.509 cited as key authentication standards to support `[ps=-1]`
+- [OBS-011] SET protocol was abandoned by 2001; SSL/TLS became the universal payment security standard instead; 3D Secure replaced SET. Aberdeen's implicit preference for flexible crypto frameworks was correct but SET itself failed. `[ps=-1]`
+- [OBS-013] ImagineCard did not achieve universal adoption; smart card adoption in enterprise remained limited until PKI/FIDO standards era; consumer smart card payments (EMV chip) achieved mainstream adoption but through Visa/Mastercard not HP framework `[ps=-1]`
+- [OBS-016] Praesidium framework intentionally modeled on HP OpenView's successful network management framework approach; ISV partner recruitment strategy parallels OpenView ecosystem development `[ps=-1]`
+- [OBS-017] Credentials: passwords, smart cards, X.509 certificates, biometrics; ImagineCard for multi-credential; HP integrating diverse credential types including SET and public-key systems `[ps=-1]`
+- [OBS-019] B1-class trusted gateway isolating web apps from Intranet; roles-based admin; real-time audit; goes beyond firewall protection; shields against internal threats and external `[ps=-1]`
+- [OBS-020] Role-and-rules authorization separating identity from back-end; access by app/server/location/time/roles; HA replication; transforms mechanical ACLs into flexible business-logic `[ps=-1]`

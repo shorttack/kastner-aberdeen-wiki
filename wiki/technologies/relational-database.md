@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.79
+prescience_mean: 3.78
 prescience_obs_count: 22
 ---
 
@@ -35,7 +35,6 @@ prescience_obs_count: 22
 - The 1993 Report Card inversion — choose the database platform and let it dictate the hardware — is called 'the truest call of my career.' `[ps=4]` — [[study-2026-kastner-database-decade-rdbms]]
 - The migrated dot-com's new HP 9000/Oracle system went in smoothly and everyone was ecstatic; the following year the dot-com went bust anyway — 'such was the late 1990s Internet land grab.' `[ps=4]` — [[study-2026-kastner-database-decade-rdbms]]
 - IBM's own research lab invented the relational model and SQL, then IBM spent roughly fifteen years as a follower in the market it had created — the great paradox of the relational era. `[ps=4]` — [[study-2026-kastner-database-decade-rdbms]]
-- up to 5x cheaper per transaction `[ps=4]` — [[study-aberdeen-open-oltp-enterprise-managers-k-3fc536]]
 - When relational database movement gathered force in mid-1980s, Prime’s non-relational, non-standard application ecosystem had nowhere to migrate. `[ps=4]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
 - Prime INFORMATION’s non-relational, non-standard Pick foundation had nowhere to migrate when relational database movement gathered force in mid-1980s. `[ps=4]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
 - Predicted data analytics would become a strategic capability—correct, but later than forecast; organizational resistance to cross-functional data integration deeper than models captured. `[ps=4]` — [[study-volume-1-epilogue-argument-with-reality]]
@@ -44,3 +43,4 @@ prescience_obs_count: 22
 - The relational database won its argument so completely that the industry stopped having it; that total victory is precisely why the database decade fades from memory, and exactly why it deserves this record. `[ps=3]` — [[study-2026-kastner-database-decade-rdbms]]
 - Ended that same London afternoon at Speaker's Corner shouting about the doom of Y2K, calling the experience cathartic. `[ps=1]` — [[study-2026-kastner-database-decade-rdbms]]
 - On a 1993 HP/Oracle/American Software speaking tour, a Caracas stop was postponed for a coup; the group ended the night at the hotel bar under armed guard with Guns N' Roses — the literal origin of the 'Welcome to the Jungle' framing. `[ps=0]` — [[study-2026-kastner-database-decade-rdbms]]
+- In Buenos Aires the Friday before the planned Caracas coup, the touring group responded to the postponement by going out to tango and discos before ending up guarded by machine-gun-carrying troops at the hotel. `[ps=0]` — [[study-2026-kastner-database-decade-rdbms]]

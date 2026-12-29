@@ -16,11 +16,11 @@ source_file: "2000 Enterprise Application Integration1.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 4.0
+prescience_max: 3.0
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] EAI market will consolidate as e-Business demands reshape supplier landscape `[ps=5]`
-- [OBS-001] EAI and e-Commerce are the two most important CIO initiatives in the Global 2000 for 2000 `[ps=4]`
-- [OBS-003] Convergence between e-Business Integration (eBI) and traditional EAI is reshaping best practices for the Extended Enterprise `[ps=4]`
-- [OBS-005] EAI suppliers must evolve strategies to incorporate e-Business capabilities `[ps=4]`
-- [OBS-008] webMethods acquired by Software AG for $546M (2007); TIBCO taken private by Vista Equity (2014); IBM MQ remained dominant `[ps=4]`
-- [OBS-009] Cloud integration platforms (MuleSoft founded 2006; Boomi founded 2000; Dell Boomi acquired 2010) fulfilled eBI vision; MuleSoft acquired by Salesforce for $6.5B in 2018 `[ps=4]`
 - [OBS-002] e-Commerce is the greatest challenge currently facing traditional EAI suppliers `[ps=3]`
 - [OBS-004] 50 EAI supplier profiles in Third Edition (up from 19 in prior edition) `[ps=0]`
 - [OBS-007] Report reviews 1998 predictions for 1999 and how they played out `[ps=0]`
 - [OBS-010] Report priced at $2000 for 203-page market study `[ps=0]`
+- [OBS-001] EAI and e-Commerce are the two most important CIO initiatives in the Global 2000 for 2000 `[ps=-1]`
+- [OBS-003] Convergence between e-Business Integration (eBI) and traditional EAI is reshaping best practices for the Extended Enterprise `[ps=-1]`
+- [OBS-005] EAI suppliers must evolve strategies to incorporate e-Business capabilities `[ps=-1]`
+- [OBS-006] EAI market will consolidate as e-Business demands reshape supplier landscape `[ps=-1]`
+- [OBS-008] webMethods acquired by Software AG for $546M (2007); TIBCO taken private by Vista Equity (2014); IBM MQ remained dominant `[ps=-1]`
+- [OBS-009] Cloud integration platforms (MuleSoft founded 2006; Boomi founded 2000; Dell Boomi acquired 2010) fulfilled eBI vision; MuleSoft acquired by Salesforce for $6.5B in 2018 `[ps=-1]`

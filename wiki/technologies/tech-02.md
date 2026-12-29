@@ -12,7 +12,7 @@ era: "1990-present"
 lifecycle_at_study: "active-growth"
 lifecycle_current: "unknown [REVIEW]"
 occurrence_count: 1
-prescience_max: 0.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- relegated to light-query status `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- forecasting and what-if analysis strength `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- relegated to light-query status `[ps=3]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - consumer packaged goods market `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- forecasting and what-if analysis strength `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]

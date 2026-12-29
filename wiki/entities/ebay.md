@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1995-present"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Consumer auction marketplace; IPO in 1998; model distinct from retailer-operated storefronts `[ps=5]` — [[study-1998-internet-sales-report-4cde3f]]
-- eBay still active with $75B GMV in 2024; profitable but significantly outpaced by Amazon and mass-market retailers `[ps=5]` — [[study-1998-internet-sales-report-4cde3f]]
+- Consumer auction marketplace; IPO in 1998; model distinct from retailer-operated storefronts `[ps=-1]` — [[study-1998-internet-sales-report-4cde3f]]
+- eBay still active with $75B GMV in 2024; profitable but significantly outpaced by Amazon and mass-market retailers `[ps=-1]` — [[study-1998-internet-sales-report-4cde3f]]

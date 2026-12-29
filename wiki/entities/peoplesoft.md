@@ -13,7 +13,7 @@ successor: "PeopleSoft -> Oracle (hostile acquisition 2004)"
 years_active: "1884-present"
 occurrence_count: 45
 prescience_max: 5.0
-prescience_mean: 3.48
+prescience_mean: 3.8
 prescience_obs_count: 56
 ---
 
@@ -45,23 +45,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Oracle completed hostile acquisition of PeopleSoft for $10.3B in January 2005 `[ps=5]` — [[study-1997-industry-matematik-international-co-c398bc]]
-- Employee self-service for HR functions became standard enterprise practice by 2005-2010; HR portals reduced HR department headcount per employee by 15-30% at many enterprises; all major HCM vendors (Workday, SAP, Oracle) followed this model `[ps=5]` — [[study-1997-peoplesoft-works-the-internet-452445]]
-- Two years ago only visionary few IS budgets allocated funding for Internet; today any IS organization without such a budget line item is behind the times `[ps=5]` — [[study-1997-peoplesoft-works-the-internet-452445]]
+- People-centric, roles-based Internet enablement — contrasted with technology-driven network-centric approaches of competitors `[ps=5]` — [[study-1997-peoplesoft-works-the-internet-452445]]
+- Aberdeen applauds PeopleSoft's ease-of-use, people-centric approach; advocates enterprises look into PeopleSoft Internet initiatives `[ps=5]` — [[study-1997-peoplesoft-works-the-internet-452445]]
 - Lost independence — acquired by Oracle `[ps=5]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
 - Acquired by Oracle December 2004 for $10.3B; CRM leadership bid ended `[ps=5]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
-- Acquired by Oracle December 2004 for $10.3B; long-term strategy terminated `[ps=5]` — [[study-2003-the-new-peoplesoft-long-term-strategy-near-term-be-5cb14f]]
-- PeopleSoft HCM and Financials modules still sold by Oracle under Oracle PeopleSoft brand `[ps=5]` — [[study-2003-the-new-peoplesoft-long-term-strategy-near-term-be-5cb14f]]
-- PeopleSoft acquired by Oracle for $10.3 billion in January 2005 after hostile takeover battle `[ps=5]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
-- Oracle completed its $10.3B hostile takeover of PeopleSoft on Jan 7 2005 after an 18-month battle — one of many 2005-2006 enterprise-software consolidations. `[ps=5]` — [[study-tech-s-best-hope-pockets-of-prosperity-2-17d6cf]]
-- People-centric, roles-based Internet enablement — contrasted with technology-driven network-centric approaches of competitors `[ps=4]` — [[study-1997-peoplesoft-works-the-internet-452445]]
-- Internet browser-based navigational framework requiring no training; workflow integration; exception-to-action progression `[ps=4]` — [[study-1997-peoplesoft-works-the-internet-452445]]
-- Internet Desktop Layer — starts as browser; evolves to sophisticated UI delivering broad applications and information `[ps=4]` — [[study-1997-peoplesoft-works-the-internet-452445]]
-- Connectivity Layer — user-transparent access to Intranets, Extranets, and Internet `[ps=4]` — [[study-1997-peoplesoft-works-the-internet-452445]]
-- Internet Utilities Layer — Application Navigator, integrated Email, Groupware, security, and directory services `[ps=4]` — [[study-1997-peoplesoft-works-the-internet-452445]]
+- Will sell integratability of HR solution plus Finance and Distribution `[ps=5]` — [[study-erpv2p~1-b15573]]
+- PeopleSoft will become leading EBA supplier for Internet-enabled enterprise through its people-centric approach and Universal Applications `[ps=4]` — [[study-1997-peoplesoft-works-the-internet-452445]]
 - Web-based self-service for occasional users (HR, benefits, expense reporting) will dramatically reduce enterprise overhead `[ps=4]` — [[study-1997-peoplesoft-works-the-internet-452445]]
-- PeopleSoft (excluded from study as nascent ERP player) was acquired by Oracle in hostile takeover for $10.3B in 2005 — becoming an important ERP asset despite Aberdeen's 1997 dismissal `[ps=4]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
-- ERP giant extending project/services capabilities to compete in PSA `[ps=4]` — [[study-1999-professional-services-automation-rpt-10e22b]]
 - Significant — both firms showing bruising `[ps=4]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
+- Cross-industry capability expansion: each firm brings unique capabilities to previously underserved verticals `[ps=4]` — [[study-2003-the-new-peoplesoft-long-term-strategy-near-term-be-5cb14f]]
 - PeopleSoft has quickly become leading supplier of client-server HR applications `[ps=4]` — [[study-aberdeen-1996-data-general-corporation]]
-- Will sell integratability of HR solution plus Finance and Distribution `[ps=4]` — [[study-erpv2p~1-b15573]]
+- Fighting hostile takeover while integrating JDE acquisition `[ps=3]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
+- #3 CRM vendor; gaining momentum `[ps=3]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
+- Should note interesting cross-industry capabilities from merger — incremental value from existing suites `[ps=3]` — [[study-2003-the-new-peoplesoft-long-term-strategy-near-term-be-5cb14f]]
+- Carefully orchestrated leadership position among global enterprise software vendors `[ps=2]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
+- Closed July 18 2003 for $1.75B `[ps=1]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
+- 15 employee and business-partner self-service pilot modules released with PeopleSoft 7 `[ps=0]` — [[study-1997-peoplesoft-works-the-internet-452445]]
+- Two years ago only visionary few IS budgets allocated funding for Internet; today any IS organization without such a budget line item is behind the times `[ps=0]` — [[study-1997-peoplesoft-works-the-internet-452445]]
+- Uncertain — both parties showing damage `[ps=0]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
+- $2.9 billion `[ps=0]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
+- 11900 customers `[ps=0]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]

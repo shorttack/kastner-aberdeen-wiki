@@ -12,7 +12,7 @@ era: "1993-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Pre-integration by Unisys substantially enhances using HMP for sophisticated client/server applications; single-cabinet management `[ps=3]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- Pre-integration by Unisys substantially enhances using HMP for sophisticated client/server applications; single-cabinet management `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]

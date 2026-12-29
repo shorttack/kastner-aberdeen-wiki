@@ -16,11 +16,11 @@ source_file: "1999 professional services automation rpt.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.17
+prescience_mean: null
 prescience_obs_count: 22
 ---
 
@@ -55,25 +55,25 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] End-to-end project lifecycle tracking from proposal to delivery `[ps=5]`
-- [OBS-006] Connecting project delivery to billing and revenue recognition `[ps=5]`
-- [OBS-009] Engineering firms and advertising agencies as PSA targets `[ps=5]`
-- [OBS-011] PSA vendor targeting consulting firms and IT organizations `[ps=5]`
-- [OBS-018] Acquired by Computer Associates (CA Technologies) for $350M in 2005 `[ps=5]`
-- [OBS-001] PSA market projected to grow through 2003 with significant efficiency gains `[ps=4]`
+- [OBS-017] PSA market will consolidate as larger ERP and specialist vendors acquire smaller players `[ps=5]`
 - [OBS-002] PSA solutions have same potential for services orgs that MRP/ERP had for manufacturing `[ps=4]`
-- [OBS-003] Core PSA function automating professional time recording and expense reporting `[ps=4]`
-- [OBS-004] Matching staff skills to project requirements across the organization `[ps=4]`
-- [OBS-007] IT consulting and systems integration firms as primary PSA target `[ps=4]`
-- [OBS-008] Law firms and legal services organizations as PSA target `[ps=4]`
-- [OBS-012] IT resource management and PSA platform for enterprise IT departments `[ps=4]`
-- [OBS-013] Enterprise portfolio and resource planning for IT and professional services `[ps=4]`
-- [OBS-014] ERP giant extending project/services capabilities to compete in PSA `[ps=4]`
-- [OBS-015] SAP competing in PSA via PS (Professional Services) module in R/3 `[ps=4]`
-- [OBS-017] PSA market will consolidate as larger ERP and specialist vendors acquire smaller players `[ps=4]`
-- [OBS-019] Acquired by Compuware for $100M in April 2004 `[ps=4]`
-- [OBS-016] PSA will achieve widespread adoption following same arc as ERP in manufacturing `[ps=2]`
 - [OBS-010] Leading PSA platform for IT project portfolio management `[ps=0]`
 - [OBS-021] Report contains competitive landscape and buyer selection guide for PSA purchasing decisions `[ps=0]`
 - [OBS-022] 14 comprehensive profiles plus 10 additional PSA solution providers identified `[ps=0]`
+- [OBS-001] PSA market projected to grow through 2003 with significant efficiency gains `[ps=-1]`
+- [OBS-003] Core PSA function automating professional time recording and expense reporting `[ps=-1]`
+- [OBS-004] Matching staff skills to project requirements across the organization `[ps=-1]`
+- [OBS-005] End-to-end project lifecycle tracking from proposal to delivery `[ps=-1]`
+- [OBS-006] Connecting project delivery to billing and revenue recognition `[ps=-1]`
+- [OBS-007] IT consulting and systems integration firms as primary PSA target `[ps=-1]`
+- [OBS-008] Law firms and legal services organizations as PSA target `[ps=-1]`
+- [OBS-009] Engineering firms and advertising agencies as PSA targets `[ps=-1]`
+- [OBS-011] PSA vendor targeting consulting firms and IT organizations `[ps=-1]`
+- [OBS-012] IT resource management and PSA platform for enterprise IT departments `[ps=-1]`
+- [OBS-013] Enterprise portfolio and resource planning for IT and professional services `[ps=-1]`
+- [OBS-014] ERP giant extending project/services capabilities to compete in PSA `[ps=-1]`
+- [OBS-015] SAP competing in PSA via PS (Professional Services) module in R/3 `[ps=-1]`
+- [OBS-016] PSA will achieve widespread adoption following same arc as ERP in manufacturing `[ps=-1]`
+- [OBS-018] Acquired by Computer Associates (CA Technologies) for $350M in 2005 `[ps=-1]`
+- [OBS-019] Acquired by Compuware for $100M in April 2004 `[ps=-1]`
 - [OBS-020] PSA/PPM market matured into standard enterprise software category; Gartner covers as distinct Magic Quadrant `[ps=-1]`

@@ -25,7 +25,7 @@ prescience_obs_count: 5
 ## Top observations
 
 - e-Learning listed as Enhanced Practice Opportunity (Level 3-4) `[ps=4]` — [[study-2001-kickoff-content-1db48b]]
-- Analyst provides customized strategy acceleration including e-Learning-based sales training; enables sales teams to improve and shorten sales efforts `[ps=4]` — [[study-aberdeen-corporate-collateral-combined-1-9674e4]]
-- e-Learning-based sales training as part of Strategy Acceleration services `[ps=4]` — [[study-aberdeen-corporate-presentation-98680d]]
-- e-Learning-based sales training for client sales forces `[ps=4]` — [[study-aberdeen-overview-presentation-v10-29-a665b8]]
 - Leading Telecomm Supplier; Computer Systems Supplier; E-Commerce Applications; Application supplier repositioning; four years as new-hire sales rep technology training content providers at leading software company `[ps=0]` — [[study-aberdeen-corporate-collateral-2001-v2-b4b001]]
+- Analyst provides customized strategy acceleration including e-Learning-based sales training; enables sales teams to improve and shorten sales efforts `[ps=0]` — [[study-aberdeen-corporate-collateral-combined-1-9674e4]]
+- e-Learning-based sales training as part of Strategy Acceleration services `[ps=-1]` — [[study-aberdeen-corporate-presentation-98680d]]
+- e-Learning-based sales training for client sales forces `[ps=-1]` — [[study-aberdeen-overview-presentation-v10-29-a665b8]]

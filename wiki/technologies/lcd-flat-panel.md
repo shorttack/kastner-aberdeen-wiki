@@ -13,8 +13,8 @@ lifecycle_at_study: "mature"
 lifecycle_current: "unknown [REVIEW]"
 occurrence_count: 21
 prescience_max: 5.0
-prescience_mean: 3.62
-prescience_obs_count: 11
+prescience_mean: 4.0
+prescience_obs_count: 13
 ---
 
 # LCD Flat Panel Monitor
@@ -41,23 +41,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- LCD sales at $800 million a month, with roughly 2 million displays selling for an average price of $400 each `[ps=5]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
-- Because there's often a latency when it comes to displaying full-motion video on an LCD, games freaks and DVD aficionados are going to quibble with the picture and probably will stick with CRTs for the time being `[ps=5]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
+- There are still issues with watching movies or video clips on the Internet, but response time is getting better and better `[ps=5]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
+- (We favor USB-driven memory drives in 2003) • Monitor: 15" or 17" XGA resolution LCD flat panel • Communications: 10/100 Ethernet or better. `[ps=4]` — [[study-dct-business-2002-12-17-pc-deals]]
+- The World if Flat - Flat Panels, That Is We've mentioned this recently, but we'll say it again because PC Deals is so impressed with the pricing of LCD flat-panel monitors. `[ps=4]` — [[study-dct-weekly-2003-03-02]]
 - In 2003, they say, we'll finally see LCDs outnumber CRTs as the standard monitor sold with PCs. `[ps=4]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
-- There are still issues with watching movies or video clips on the Internet, but response time is getting better and better `[ps=4]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
 - By 2006, LCDs will outnumber CRTs by 5 to 1. `[ps=4]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
-- LCDs account for only 40 percent of the desktop display market, with roughly 2 million units sold per month `[ps=3]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
-- LCD market share at around 29 percent `[ps=3]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
-- 2003 was the first year LCD monitor shipments exceeded CRT monitor shipments per DisplaySearch/iSuppli tracking `[ps=1]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
+- Because there's often a latency when it comes to displaying full-motion video on an LCD, games freaks and DVD aficionados are going to quibble with the picture and probably will stick with CRTs for the time being `[ps=3]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
 - 3 percent in the first quarter of 2000 `[ps=0]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
 - 5 percent in early 2001 `[ps=0]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
 - 21 percent in January of this year `[ps=0]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
-- (We favor USB-driven memory drives in 2003) • Monitor: 15" or 17" XGA resolution LCD flat panel • Communications: 10/100 Ethernet or better. — [[study-dct-business-2002-12-17-pc-deals]]
+- LCDs account for only 40 percent of the desktop display market, with roughly 2 million units sold per month `[ps=-1]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
+- LCD sales at $800 million a month, with roughly 2 million displays selling for an average price of $400 each `[ps=-1]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
+- LCD market share at around 29 percent `[ps=-1]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
+- 2003 was the first year LCD monitor shipments exceeded CRT monitor shipments per DisplaySearch/iSuppli tracking `[ps=-1]` — [[study-death-of-crt-monitor-pcmag-2002-977c17]]
 - (We favor USB-driven memory drives in 2003) • Monitor: 15" or 17" XGA resolution LCD flat panel • Communications: 10/100 Ethernet or better. — [[study-dct-business-2002-12-19-pc-deals]]
 - (Try www.smb.compaq.com.) We had to take a 15" LCD flat panel display with the D510 desktop. — [[study-dct-business-2002-12-pc-deals]]
 - Flat Panel (LCD) Monitors: Another hot product this holiday season will be flat-panel PC monitors, which are also falling drastically in price. — [[study-dct-pitch-2002-11-08-christmas]]
 - Last but not least, check out the new all-in-one machines: LCD flat-panel monitor houses the Pentium 4 machine, ala Macintosh. — [[study-dct-weekly-2002-08-24-pc-deals-analysis]]
 - Second, Gateway announced yesterday its new all-in-one machines: an LCD flat-panel monitor houses the Pentium 4 machine, ala Apple Macintosh. — [[study-dct-weekly-2002-08-24-pc-deals-script]]
 - Buy a richly configured 700L at $3,400 with dual hard drives, a 19" LCD flat panel, and a top-of-the-line Pentium 4 at 3.06 GHz - and get a Celeron-based 300L second machine for free (monitor sold separately). — [[study-dct-weekly-2002-12-15]]
-- The World if Flat - Flat Panels, That Is We've mentioned this recently, but we'll say it again because PC Deals is so impressed with the pricing of LCD flat-panel monitors. — [[study-dct-weekly-2003-03-02]]
 - Dell has launched new 15" and 17" LCD flat panel monitors. — [[study-dct-weekly-2003-04-13]]

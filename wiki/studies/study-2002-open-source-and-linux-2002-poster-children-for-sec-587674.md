@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.8
+prescience_mean: 3.25
 prescience_obs_count: 11
 ---
 
@@ -45,14 +45,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Linux became dominant server OS with strong enterprise security reputation `[ps=5]`
-- [OBS-009] CERT advisory count methodology widely criticized; active disclosure seen as sign of health not weakness `[ps=5]`
-- [OBS-007] open source will remain major security concern for IT buyers `[ps=4]`
+- [OBS-007] open source will remain major security concern for IT buyers `[ps=5]`
 - [OBS-003] major source of elevated security vulnerabilities `[ps=3]`
-- [OBS-010] CERT/CC security advisory count as vulnerability proxy `[ps=2]`
+- [OBS-006] from Microsoft to open source/Linux `[ps=3]`
+- [OBS-004] no longer the primary security poster child `[ps=2]`
 - [OBS-001] January through October 2002 `[ps=0]`
 - [OBS-002] more than half (>50%) `[ps=0]`
-- [OBS-004] no longer the primary security poster child `[ps=0]`
-- [OBS-006] from Microsoft to open source/Linux `[ps=0]`
 - [OBS-011] 16 of total advisories (per The Register coverage) `[ps=0]`
 - [OBS-005] contributor to majority of CERT advisories `[ps=-1]`
+- [OBS-008] Linux became dominant server OS with strong enterprise security reputation `[ps=-1]`
+- [OBS-009] CERT advisory count methodology widely criticized; active disclosure seen as sign of health not weakness `[ps=-1]`
+- [OBS-010] CERT/CC security advisory count as vulnerability proxy `[ps=-1]`

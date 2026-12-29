@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Novell (acquired USL from AT&T 1993 for ~$300M); Unix rights transferred to X/Open (1994)"
 years_active: "1990-1993"
 occurrence_count: 3
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -28,5 +28,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- USL (now Novell division) introducing new generation of transaction monitors to tie islands of disparate databases `[ps=3]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
 - USL Release 4.2 `[ps=0]` — [[study-aberdeen-open-online-transaction-process-ea272f]]
+- USL (now Novell division) introducing new generation of transaction monitors to tie islands of disparate databases `[ps=-1]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]

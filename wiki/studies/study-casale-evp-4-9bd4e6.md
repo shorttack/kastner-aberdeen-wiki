@@ -16,11 +16,11 @@ source_file: "Casale EVP-4.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "high"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 4.25
+prescience_mean: null
 prescience_obs_count: 25
 ---
 
@@ -51,14 +51,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Factory management planned push on February 29 1982 (non-leap year); shipments went out during wee hours of February 30; shipping dock date stamp stuck on February 28. `[ps=5]`
 - [OBS-019] Stage 1 (legitimate): Sales promotions, discounting, compensation adders. Stage 2 (legitimate): Borrowing sales from future periods via backlog. Stage 3 (legitimate): New product introductions, customer incentives, extended payment terms. Stage 4 (GAAP-violating): Cover the clock at quarter end. Stage 5: Book shipments where paperwork is questionable. Stage 6: Take contingency sales into revenue.  `[ps=5]`
-- [OBS-022] Auditors (CPA firm) are not paid to tell management how to smooth earnings; quarterly review less stringent than annual audit; stopped-clock shipment timing would require exhaustive investigation to detect. `[ps=5]`
-- [OBS-001] Revenue Pull: manage business for smooth order/shipment flow even at cost of market share; emphasis on cost control. Cost Push: ramp product development, marketing, and capacity ahead of hard orders; emphasis on market share. Most fast-track firms operate in Cost Push mode. `[ps=4]`
-- [OBS-016] Nearly $20 million of incremental sales required just to cover the incremental expenses running ahead of plan. `[ps=4]`
-- [OBS-018] Quarterly financial statements are technically 'interim statements': neither audited nor carry same weight as annual statements. Many annual expenses (benefits, annual report costs) occur in peaks but are spread over quarters per matching principle. `[ps=4]`
-- [OBS-024] After a banner year, investors and management mutually reinforce each other; explicit urgings to make FY83 even better; the cycle resets at a higher baseline of expectation. `[ps=4]`
-- [OBS-009] $2 million of advertising expenses lost in rudimentary control system; had been pushed from Q1 into Q2. Impact: 6 cents EPS at $110M revenue — equivalent to Q1 earnings. `[ps=3]`
+- [OBS-022] Auditors (CPA firm) are not paid to tell management how to smooth earnings; quarterly review less stringent than annual audit; stopped-clock shipment timing would require exhaustive investigation to detect. `[ps=3]`
 - [OBS-002] $460 million `[ps=0]`
 - [OBS-003] 40.0% `[ps=0]`
 - [OBS-004] 10.0% `[ps=0]`
@@ -75,4 +69,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-020] FTI's rudimentary control system is identified as a structural weakness; CFO warns another $1-2M oversight could pop up at any time; MBA defers control system upgrade to FY84. `[ps=0]`
 - [OBS-021] [UNVERIFIED] `[ps=0]`
 - [OBS-023] Auditors noted Q3 sales paperwork was not as tidy as liked; by end Q4, problem mostly resolved; question of revenue restatement was a close call; CPA recommended better controls to Audit Committee. `[ps=0]`
+- [OBS-024] After a banner year, investors and management mutually reinforce each other; explicit urgings to make FY83 even better; the cycle resets at a higher baseline of expectation. `[ps=0]`
 - [OBS-025] Balance sheet will provide additional evidence of cost-push severity, but some exaggerated signals; to be analyzed in next edition. `[ps=0]`
+- [OBS-001] Revenue Pull: manage business for smooth order/shipment flow even at cost of market share; emphasis on cost control. Cost Push: ramp product development, marketing, and capacity ahead of hard orders; emphasis on market share. Most fast-track firms operate in Cost Push mode. `[ps=-1]`
+- [OBS-009] $2 million of advertising expenses lost in rudimentary control system; had been pushed from Q1 into Q2. Impact: 6 cents EPS at $110M revenue — equivalent to Q1 earnings. `[ps=-1]`
+- [OBS-011] Factory management planned push on February 29 1982 (non-leap year); shipments went out during wee hours of February 30; shipping dock date stamp stuck on February 28. `[ps=-1]`
+- [OBS-016] Nearly $20 million of incremental sales required just to cover the incremental expenses running ahead of plan. `[ps=-1]`
+- [OBS-018] Quarterly financial statements are technically 'interim statements': neither audited nor carry same weight as annual statements. Many annual expenses (benefits, annual report costs) occur in peaks but are spread over quarters per matching principle. `[ps=-1]`

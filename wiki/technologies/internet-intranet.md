@@ -12,7 +12,7 @@ era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Described as large-scale and rapidly growing; no specific TAM figure cited `[ps=4]` — [[study-1997-unify-vision-8fcfc3]]
-- Companies amassing digital data creating information warehouses that are dispersed and hard to manage — industry-wide problem `[ps=4]` — [[study-perspecta-inc-september-1997-b8e81d]]
+- Described as large-scale and rapidly growing; no specific TAM figure cited `[ps=3]` — [[study-1997-unify-vision-8fcfc3]]
+- Companies amassing digital data creating information warehouses that are dispersed and hard to manage — industry-wide problem `[ps=-1]` — [[study-perspecta-inc-september-1997-b8e81d]]

@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "Intel -> TPG -> McAfee -> STG"
 years_active: "1997-2004"
 occurrence_count: 3
-prescience_max: 2.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Acquiring Magic Solutions for help desk; integrating with McAfee ServiceDesk `[ps=2]` — [[study-cispra~1-23a333]]
+- Acquiring Magic Solutions for help desk; integrating with McAfee ServiceDesk `[ps=-1]` — [[study-cispra~1-23a333]]

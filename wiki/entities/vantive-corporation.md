@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "PeopleSoft (acquired 1999)"
 years_active: "1992-1999"
 occurrence_count: 7
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 6
 ---
@@ -39,9 +39,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Acquired by PeopleSoft in $433M stock-for-stock deal (December 1999); PeopleSoft then acquired by Oracle ($10.3B, 2004); Vantive brand dissolved `[ps=5]` — [[study-1997-cis-report-ba825e]]
-- Acquired by PeopleSoft for $433M (October 1999) `[ps=5]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
-- Vantive positioned as integrated CRM vendor; expected to grow as market consolidates `[ps=2]` — [[study-1997-cis-report-ba825e]]
 - CRM suite vendor covering SFA, call center, and field service; publicly traded `[ps=0]` — [[study-1997-cis-report-ba825e]]
 - Vantive acquired by PeopleSoft for $433M October 1999 `[ps=0]` — [[study-1998-cis-report-customer-interaction-software-631068]]
 - $117 million `[ps=0]` — [[study-cispra~1-23a333]]
+- Vantive positioned as integrated CRM vendor; expected to grow as market consolidates `[ps=-1]` — [[study-1997-cis-report-ba825e]]
+- Acquired by PeopleSoft in $433M stock-for-stock deal (December 1999); PeopleSoft then acquired by Oracle ($10.3B, 2004); Vantive brand dissolved `[ps=-1]` — [[study-1997-cis-report-ba825e]]
+- Acquired by PeopleSoft for $433M (October 1999) `[ps=-1]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]

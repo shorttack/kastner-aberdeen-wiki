@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "Microsoft Business Solutions (acquired 2001); Microsoft Dynamics GP"
 years_active: "1981-2000"
 occurrence_count: 8
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -35,6 +35,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Acquired by Microsoft for $1.1B in 2001; became Microsoft Business Solutions; now Microsoft Dynamics GP `[ps=5]` — [[study-aberdeen-1997-lawson-insight-process-orientation-business-management]]
 - 2001 `[ps=0]` — [[study-2002-microsoft-business-solutions-the-new-wave-at-stamp-532ae4]]
 - $1.1B Dec 2000 `[ps=0]` — [[study-psbj-meisner-microsoft-consulting-acquis-7b85c8]]
+- Acquired by Microsoft for $1.1B in 2001; became Microsoft Business Solutions; now Microsoft Dynamics GP `[ps=-1]` — [[study-aberdeen-1997-lawson-insight-process-orientation-business-management]]

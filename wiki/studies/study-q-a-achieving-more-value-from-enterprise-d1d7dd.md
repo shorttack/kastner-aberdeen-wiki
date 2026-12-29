@@ -16,11 +16,11 @@ source_file: "Q-A-Achieving-More-Value-from-Enterprise-Applications-Enterprise-S
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.75
+prescience_max: 5.0
+prescience_mean: 4.8
 prescience_obs_count: 8
 ---
 
@@ -53,11 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] One reason IT isn't as agile as it should be is due to the poor integration between applications. There are siloed applications connected with the software equivalent of chewing gum and baling wire. `[ps=4]`
-- [OBS-004] SOA takes planning, lest IT fall into what we call an 'accidental architecture.' If IT takes a project-by-project approach to implementing SOA, they must pay particular attention to the SOA infrastructure and tools they pick. `[ps=4]`
-- [OBS-005] Three key considerations for SOA infrastructure and tools: cross-platform, cross-process, cross-application capabilities. `[ps=4]`
+- [OBS-001] One reason IT isn't as agile as it should be is due to the poor integration between applications. There are siloed applications connected with the software equivalent of chewing gum and baling wire. `[ps=5]`
+- [OBS-004] SOA takes planning, lest IT fall into what we call an 'accidental architecture.' If IT takes a project-by-project approach to implementing SOA, they must pay particular attention to the SOA infrastructure and tools they pick. `[ps=5]`
+- [OBS-005] Three key considerations for SOA infrastructure and tools: cross-platform, cross-process, cross-application capabilities. `[ps=5]`
+- [OBS-007] Business process management isn't integrated well with the rest of IT; the silos were never designed for cross-application communications, and it is expensive to re-plumb the IT infrastructure. `[ps=5]`
 - [OBS-006] Some SOA buyers believe they can upgrade to the SOA versions of their ERP applications and then use the result as their SOA toolset. We warn against that approach in our report — it is dangerous. `[ps=4]`
-- [OBS-007] Business process management isn't integrated well with the rest of IT; the silos were never designed for cross-application communications, and it is expensive to re-plumb the IT infrastructure. `[ps=4]`
-- [OBS-008] Microservices era (2015-present) repeatedly produced accidental architectures at scale (microservices sprawl, distributed monoliths); teams adopted service meshes and platform engineering to contain, validating Kastner's 2006 warning. `[ps=4]`
-- [OBS-002] More than half of enterprises surveyed report they are unhappy with the ROI of the investment in enterprise applications. `[ps=3]`
-- [OBS-003] Over two-thirds of survey respondents see SOA technologies such as Web services and open middleware as the means of improving enterprise application integration. `[ps=3]`
+- [OBS-002] More than half of enterprises surveyed report they are unhappy with the ROI of the investment in enterprise applications. `[ps=-1]`
+- [OBS-003] Over two-thirds of survey respondents see SOA technologies such as Web services and open middleware as the means of improving enterprise application integration. `[ps=-1]`
+- [OBS-008] Microservices era (2015-present) repeatedly produced accidental architectures at scale (microservices sprawl, distributed monoliths); teams adopted service meshes and platform engineering to contain, validating Kastner's 2006 warning. `[ps=-1]`

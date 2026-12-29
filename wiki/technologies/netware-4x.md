@@ -12,7 +12,7 @@ era: "1993-2009"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 1.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Market share leader for file/print services; lacks stability for integrated database/application server role `[ps=1]` — [[study-aberdeen-1996-ibm-os2-warp-server]]
+- Market share leader for file/print services; lacks stability for integrated database/application server role `[ps=3]` — [[study-aberdeen-1996-ibm-os2-warp-server]]

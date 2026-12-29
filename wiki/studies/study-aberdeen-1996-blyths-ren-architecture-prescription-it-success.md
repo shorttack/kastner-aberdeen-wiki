@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.69
+prescience_mean: 4.17
 prescience_obs_count: 22
 ---
 
@@ -53,25 +53,25 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Repository-based application life-cycle management tools `[ps=5]`
-- [OBS-010] Manages HTML, graphics, CGI scripts, Java applets in single version-controlled site; time-sensitive content publishing `[ps=5]`
 - [OBS-020] Mission-critical Net applications should grow dramatically in 1997 and beyond as Net-enabled electronic commerce takes off `[ps=5]`
-- [OBS-005] Reusable software components (Weblets) `[ps=4]`
-- [OBS-007] TCP sockets, FTP, SMTP/POP3/MIME email, HTTP client/server, HTML generation, Java code generation `[ps=4]`
-- [OBS-014] Web development middleware market commoditized by 2000; ASP.NET, PHP, Java EE dominated; Blyth's products could not scale to mainstream adoption `[ps=4]`
+- [OBS-001] More comprehensive Net development vision than competition: dual-track traditional + Net client-server `[ps=4.5]`
 - [OBS-015] Word-of-mouth growth + VAR channel + early 'Net market entry; avoid HTML server and page-generation commodity; focus on mission-critical Net middleware `[ps=4]`
-- [OBS-017] IS professionals will soon be 'up to their necks in a swamp of immature Net development products'; will favor high-end tools `[ps=4]`
-- [OBS-018] Component marketplace: Blyth + customers + third parties submit components for negotiated payments — buy vs. make decision `[ps=4]`
 - [OBS-019] Net application development requires same rigor and tool classes as client-server; most developers not yet aware of this `[ps=4]`
-- [OBS-021] Second-generation CADE with application logic partitioning, deeper OO, templates/wizards, SQL-aware objects `[ps=4]`
-- [OBS-009] Vista-based user/group privilege system controlling table and column-level access for web database queries `[ps=3]`
-- [OBS-012] Never became IT household name; renamed Omnis Technology (1997), Raining Data (2000), TigerLogic (2008); sold to Cliftech Solutions in 2017 `[ps=3]`
-- [OBS-022] Past success inhibited by less-than-stellar distribution and marketing; must ensure Net developers discover the company `[ps=3]`
-- [OBS-006] Industrial-strength, complex business applications; cross-platform Windows/OS2/Mac; binary compatible `[ps=2]`
-- [OBS-011] Successful REN execution could propel Blyth from respected-but-small vendor to IT household name `[ps=1]`
-- [OBS-001] More comprehensive Net development vision than competition: dual-track traditional + Net client-server `[ps=0]`
+- [OBS-022] Past success inhibited by less-than-stellar distribution and marketing; must ensure Net developers discover the company `[ps=4]`
+- [OBS-013] Aberdeen believes Blyth has a twelve month or more advantage over most competitors on Web Enabler-style functionality `[ps=3.5]`
 - [OBS-002] Development tools (traditional + Net) `[ps=0]`
 - [OBS-003] Database tools (traditional + Net) `[ps=0]`
 - [OBS-008] Web Enabler demonstrated accessing FedEx parcel-tracking website and updating internal database automatically `[ps=0]`
-- [OBS-013] Aberdeen believes Blyth has a twelve month or more advantage over most competitors on Web Enabler-style functionality `[ps=0]`
+- [OBS-011] Successful REN execution could propel Blyth from respected-but-small vendor to IT household name `[ps=0]`
 - [OBS-016] Named customers include Barclays Bank, Federal Express, Harvard University, Lockheed Martin, Northern Telecom `[ps=0]`
+- [OBS-017] IS professionals will soon be 'up to their necks in a swamp of immature Net development products'; will favor high-end tools `[ps=0]`
+- [OBS-018] Component marketplace: Blyth + customers + third parties submit components for negotiated payments — buy vs. make decision `[ps=0]`
+- [OBS-004] Repository-based application life-cycle management tools `[ps=-1]`
+- [OBS-005] Reusable software components (Weblets) `[ps=-1]`
+- [OBS-006] Industrial-strength, complex business applications; cross-platform Windows/OS2/Mac; binary compatible `[ps=-1]`
+- [OBS-007] TCP sockets, FTP, SMTP/POP3/MIME email, HTTP client/server, HTML generation, Java code generation `[ps=-1]`
+- [OBS-009] Vista-based user/group privilege system controlling table and column-level access for web database queries `[ps=-1]`
+- [OBS-010] Manages HTML, graphics, CGI scripts, Java applets in single version-controlled site; time-sensitive content publishing `[ps=-1]`
+- [OBS-012] Never became IT household name; renamed Omnis Technology (1997), Raining Data (2000), TigerLogic (2008); sold to Cliftech Solutions in 2017 `[ps=-1]`
+- [OBS-014] Web development middleware market commoditized by 2000; ASP.NET, PHP, Java EE dominated; Blyth's products could not scale to mainstream adoption `[ps=-1]`
+- [OBS-021] Second-generation CADE with application logic partitioning, deeper OO, templates/wizards, SQL-aware objects `[ps=-1]`

@@ -16,11 +16,11 @@ source_file: "2002 CA Does the Right Thing; Customers Say CRO Rocks.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.29
+prescience_mean: null
 prescience_obs_count: 13
 ---
 
@@ -51,16 +51,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Multiple executives convicted of securities fraud related to premature revenue recognition `[ps=5]`
-- [OBS-001] Self-initiated comprehensive internal reform covering products/processes/policies/personnel `[ps=2]`
-- [OBS-002] Operating below public radar while executing innovative programs `[ps=2]`
-- [OBS-004] Achieving first-rate customer satisfaction and trust `[ps=2]`
-- [OBS-005] New CA identity will be validated by customer satisfaction improvement `[ps=2]`
-- [OBS-013] Customer testimonials provided as primary evidence of CRO success `[ps=2]`
-- [OBS-008] Highly effective in achieving first-rate customer satisfaction and trust `[ps=1]`
+- [OBS-005] New CA identity will be validated by customer satisfaction improvement `[ps=5]`
+- [OBS-008] Highly effective in achieving first-rate customer satisfaction and trust `[ps=3]`
 - [OBS-003] Non-quota-carrying group of service professionals `[ps=0]`
 - [OBS-006] Broken products processes policies and personnel `[ps=0]`
 - [OBS-007] The new CA `[ps=0]`
 - [OBS-009] CRO embodies the values of the new CA `[ps=0]`
 - [OBS-010] Acquired by Broadcom for $18.9 billion `[ps=0]`
 - [OBS-012] Service professionals carry no sales quota `[ps=0]`
+- [OBS-001] Self-initiated comprehensive internal reform covering products/processes/policies/personnel `[ps=-1]`
+- [OBS-002] Operating below public radar while executing innovative programs `[ps=-1]`
+- [OBS-004] Achieving first-rate customer satisfaction and trust `[ps=-1]`
+- [OBS-011] Multiple executives convicted of securities fraud related to premature revenue recognition `[ps=-1]`
+- [OBS-013] Customer testimonials provided as primary evidence of CRO success `[ps=-1]`

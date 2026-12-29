@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.64
+prescience_mean: 3.4
 prescience_obs_count: 33
 ---
 
@@ -51,20 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-019] Multi-functional C-level sale: CTO/IT (CRM); Sales & Marketing; Operations; Finance; Customer Service — multiple decision makers with different value propositions, seldom concurrent purchases `[ps=5]`
-- [OBS-028] Doug Witt FedEx: 'I very much like that Omnigy is offered on an ASP basis… I like ASP because of the low up front cost and the fact that it is a scalable system' `[ps=5]`
-- [OBS-008] Market wants rapid time-to-market, low investment 'commerce platform'; ASP model preferred for low capital expenditure and scalability `[ps=4]`
-- [OBS-011] Customers want ASPs with established hosting track record; performance risks drive preference for proven vendors; Digital River had 700+ stores as proof `[ps=4]`
-- [OBS-012] Existing ERP, Siebel, and OMS installations create go/no-go hurdle; financially and emotionally difficult to scrap existing systems `[ps=4]`
-- [OBS-014] eCRM importance and complexity highest for Clicks&Bricks/e-Tailer; lowest for e-Marketplace; varies by supply chain position `[ps=4]`
-- [OBS-016] Phase 1: Project Planning/Analysis Internal Data; Phase 2: Market Research; Phase 3: Competitive Analysis; Phase 4: Develop/Assess Strategic Alternatives; Final Review and Action Plan `[ps=4]`
-- [OBS-032] Market wants broad functionality especially in back-end; not necessarily tied to full-service providers; front-end (CRM, shopping cart) complex piece `[ps=4]`
+- [OBS-012] Existing ERP, Siebel, and OMS installations create go/no-go hurdle; financially and emotionally difficult to scrap existing systems `[ps=5]`
 - [OBS-013] Focus on 'Supplier Enablement' opportunity; B2C low priority; Supplier Enablement = >$10M/sale vs B2C $1M+/-; 100s of customers per sale vs 1; viral marketing vs one-offs `[ps=3]`
-- [OBS-021] Bill only time spent productively; commit to not-to-exceed total; frequently put portion at risk; progress payment schedule; reimbursement for incurred expenses `[ps=3]`
 - [OBS-023] Leverage 3rd party fulfillment as primary channel; investigate web consulting channel; focus direct sales on very few target markets (B2B e-marketplaces, B2C e-tail if resources permit) `[ps=3]`
-- [OBS-029] Chris Fletcher, Aberdeen Group: 'If Omnigy is saying that a single customer record is added value, that is exaggerated. Many other companies have this [capability].' `[ps=3]`
+- [OBS-028] Doug Witt FedEx: 'I very much like that Omnigy is offered on an ASP basis… I like ASP because of the low up front cost and the fact that it is a scalable system' `[ps=3]`
 - [OBS-030] Supplier Enablement: >$10M/sale; 100s of customers/sale; exchange dynamics/viral marketing. B2C: ~$1M/sale; 1 customer/sale; each sale unique. FSI recommends Supplier Enablement `[ps=3]`
-- [OBS-018] Digital River; Escalate; OrderFusion; CommerceOne; multi-point solution providers with order management and fulfillment management `[ps=2]`
 - [OBS-001] 1983 `[ps=0]`
 - [OBS-002] Successful commercialization; differentiating competitive strategy; increased growth (rate and new sources); enhanced profitability `[ps=0]`
 - [OBS-003] New ventures 50%; Established corps launching ventures 40%; Operating divisions 10% `[ps=0]`
@@ -76,3 +67,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] Difficult to articulate simple compelling description; targeted new undefined space; semantics issue with similar language from competitors `[ps=0]`
 - [OBS-015] Healthcare Practice Group (healthcare IT, pharma/biotech, medical devices); Corporate Growth (mature growth, new business innovation, competitive differentiation); High Technology (Internet, e-commerce, software, imaging, networking, telecom) `[ps=0]`
 - [OBS-017] 45 interviews across B2C/B2B companies, 3rd party fulfillers, web consultants, component/point solution providers `[ps=0]`
+- [OBS-020] IPO clients include: Anadigics $26M; C.P. Clare $113M; Cytyc $48M; Ingram Micro $414M; Wang $144M; others; Acquisition clients: Lotus Development $3.3B; McData $1B+; others `[ps=0]`
+- [OBS-022] Bias toward action; profit/value oriented; aid decision making; emphasize answers/options; commitment to cost/deadlines; client loyalty; integrity/objectivity; strategy development; practice area expertise; cost effective `[ps=0]`
+- [OBS-024] White Paper ($37,500); Retainers; Seminars; Webcasts; Training; FSI brings Aberdeen into client kickoffs `[ps=0]`
+- [OBS-025] Strategy consultants from premier firms; extensive high technology experience; more senior people on average than other firms `[ps=0]`
+- [OBS-026] CEO FSI; formerly BCG Manager; Wharton Faculty; MA Finance Wharton; USAF Captain/Pilot; Board: AutoImmune, Nitinol, AnySoft, Bachman Information Systems, Children's Hospital `[ps=0]`
+- [OBS-027] President FSI; MBA Stanford; Engineer NASA; VP Strategy Raymark Corporation; MS/BS Aero/Astronautical Engineering Stanford `[ps=0]`
+- [OBS-029] Chris Fletcher, Aberdeen Group: 'If Omnigy is saying that a single customer record is added value, that is exaggerated. Many other companies have this [capability].' `[ps=0]`
+- [OBS-031] Commits to maintaining confidentiality; willing to sign NDA; will return/destroy information; staff does not work for direct competitors within relevant time frame `[ps=0]`
+- [OBS-032] Market wants broad functionality especially in back-end; not necessarily tied to full-service providers; front-end (CRM, shopping cart) complex piece `[ps=0]`

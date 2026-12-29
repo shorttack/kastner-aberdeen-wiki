@@ -12,7 +12,7 @@ era: "1995-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-superseded"
 occurrence_count: 2
-prescience_max: 3.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -26,8 +26,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Confirmed: SAP NetWeaver/ESA (2003) and Salesforce (1999) represented architectural remake of EBA `[ps=3]` — [[study-1997-infinite-resource-planning-wp-893815]]
-- Choosing the right EBA supplier presents a formidable challenge for process manufacturers `[ps=3]` — [[study-process-of-process-eba-335083]]
-- Leading EBA suppliers claim process manufacturing presence but lack process-specific applications `[ps=3]` — [[study-process-of-process-eba-335083]]
-- All enterprise app suppliers will remake products with IRP architecture `[ps=2]` — [[study-1997-infinite-resource-planning-wp-893815]]
+- All enterprise app suppliers will remake products with IRP architecture `[ps=4]` — [[study-1997-infinite-resource-planning-wp-893815]]
+- Choosing the right EBA supplier presents a formidable challenge for process manufacturers `[ps=4]` — [[study-process-of-process-eba-335083]]
 - 90-page primary research report with in-depth supplier analysis `[ps=0]` — [[study-process-of-process-eba-335083]]
+- Confirmed: SAP NetWeaver/ESA (2003) and Salesforce (1999) represented architectural remake of EBA `[ps=-1]` — [[study-1997-infinite-resource-planning-wp-893815]]
+- Leading EBA suppliers claim process manufacturing presence but lack process-specific applications `[ps=-1]` — [[study-process-of-process-eba-335083]]

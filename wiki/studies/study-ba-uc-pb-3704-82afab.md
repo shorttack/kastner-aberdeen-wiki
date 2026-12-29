@@ -16,11 +16,11 @@ source_file: "ba_uc_pb_3704.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 4.29
 prescience_obs_count: 80
 ---
 
@@ -49,28 +49,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-032] For the cost-conscious organization, capital costs often in the range of $500-$1000/user for modern communications functionality can be converted into a period cost of $40-$50/user/month through a hosted service from any number of service providers. `[ps=5]`
-- [OBS-004] All Best-in-Class organizations measure their communications service availability, audio quality and capacity performance in real-time or on a daily basis `[ps=4]`
-- [OBS-017] As well, the Best-in-Class have made these investments in consistently larger measure than the average and substantially larger measure than the laggards: audio, video and web conferencing (60% more), Instant Messaging and Presence (70% more) and Mobility (27% more). `[ps=4]`
-- [OBS-036] s shown in figure 2, the adoption of Unified Communications solutions is primarily driven by needs for increase in employee productivity, improved collaboA ration within the organization, and better responsiveness to customer needs. `[ps=4]`
+- [OBS-010] In this Benchmark report the Best-in-Class, when compared to the rest of the sample had superior performance: `[ps=5]`
+- [OBS-045] Clearly, the industry average and laggards have recognized security as an important obstacle to the effective deployment of Unified Communications, but represent a greater opportunity for security education and technology adoption than the Best-in-Class. `[ps=5]`
+- [OBS-069] Collaboration in work execution and Unified Communications further reveals how the Best-in-Class make solutions decisions. `[ps=5]`
+- [OBS-002] 48% of organizations will be implementing new Unified Communications solutions within next 12 months `[ps=4]`
+- [OBS-018] Yet, despite the evidence of extensive penetration of sophisticated applications throughout this market there is still plenty of growth available: 48% of respondents expect to implement technology solutions for Unified Communications within the next twelve months, and there are new capabilities emerging in virtually every category of Unified Communications applications. `[ps=4]`
 - [OBS-042] The Best-in-Class see security as a greater challenge for the information infrastructure of the entire organization and are developing enterprise-wide policies to address that business need. `[ps=4]`
-- [OBS-043] Sixty-seven percent of the Best-in-Class organizations see security as the biggest challenge and an even higher proportion of the Best-in-Class (82%) are developing enterprise-wide security policies to address this issue. `[ps=4]`
-- [OBS-044] Unified security policy is also a major component of 94% of the Best-in-Class Unified Communications strategy (figure 4). `[ps=4]`
-- [OBS-045] Clearly, the industry average and laggards have recognized security as an important obstacle to the effective deployment of Unified Communications, but represent a greater opportunity for security education and technology adoption than the Best-in-Class. `[ps=4]`
-- [OBS-046] Figure 2 shows 72% of survey respondents selecting user productivity as the top factor driving Unified Communications adoption; `[ps=4]`
-- [OBS-047] Figure 3 shows large numbers of Best-inClass companies choosing the collaborative applications of web, video and audio conferencing, mobility, instant messaging and presence; and, `[ps=4]`
-- [OBS-049] It seems that some of the Best-in-Class have chosen a new approach to fulfilling the promise of feature transparency and interoperability: open source software. `[ps=4]`
-- [OBS-057] • 70% of Best-in-Class organizations leverage collaborative applications including audio, video and web conferencing, instant messaging & presence and mobility `[ps=4]`
-- [OBS-060] That capability shows not only that Best-in-Class organizations are able to immediately detect and respond to defects in service performance, but also that these organizations understand the high impact of availability and audio quality performance of the enterprise communications network on overall effectiveness of the organization. `[ps=4]`
-- [OBS-063] Instead, Aberdeen’s research shows that the Best-in-Class organizations measure frequently regardless of the network geometry and regardless of the size of the organization. `[ps=4]`
-- [OBS-064] While average and laggard segments are well aware of Unified Communications solutions that are available and the benefits of deploying these solutions, only 22% of these considered their ability to measure the ROI of Unified Communications as high or very high. `[ps=4]`
-- [OBS-072] For the Best-in-Class, these goals are achieved through the adoption of the collaborative Unified Communications applications – web, audio and video conferencing, instant messaging and presence, and mobility – which are a priority for more organizations than the average and laggard segments. `[ps=4]`
-- [OBS-075] Finally, the role of measurement of service performance is a fundamental that Best-in-Class organizations consider most important. `[ps=4]`
-- [OBS-001] 66% of organizations have at least five Unified Communications applications, and only 5% have just one `[ps=3]`
-- [OBS-005] 77% of organizations are deploying Unified Communications solutions to improve responsiveness to customer’s needs `[ps=3]`
-- [OBS-016] As shown in figure 3 above, a large proportion of the Best-in-Class have invested in the _collaborative_ applications of Web, Audio and Video Conferencing (86%), Instant Messaging and Presence (75%) and Mobility (71%). `[ps=3]`
-- [OBS-018] Yet, despite the evidence of extensive penetration of sophisticated applications throughout this market there is still plenty of growth available: 48% of respondents expect to implement technology solutions for Unified Communications within the next twelve months, and there are new capabilities emerging in virtually every category of Unified Communications applications. `[ps=3]`
-- [OBS-020] As shown in figure 4 below, the Best-in-Class top five components of their organizations’ strategy: unified vision, unified security and usage policies, unified location-based services, unified purchasing and unified service providers. `[ps=3]`
-- [OBS-026] Unified Communications, for the Best-in-Class is a suite of productivity applications unified by vision, security and usage policies, location-based services, unified purchasing and unified service providers. `[ps=3]`
-- [OBS-027] More of the Best-in-Class have deployed _collaboration_ applications, more have updated their communications strategy in the past 12 months and more consider the five critical components to their strategy than average or laggards. `[ps=3]`
 - [OBS-031] Pilot programs are recommended for larger organizations where the design and implementation of a small scale initiative can be a powerful organizational learning platform. 62% of the Best-in-Class use a system of pilot programs to reduce technology risks. `[ps=3]`
+- [OBS-003] The Best-in-Class, have superior performance: `[ps=0]`
+- [OBS-006] Two-thirds of Best-in-Class organizations have revised their communications strategy within the past 12 months `[ps=0]`
+- [OBS-007] Figure 1 below shows that 66% of the respondents have at least five applications, and only 5% have just one. `[ps=0]`
+- [OBS-008] ## **About the Best-in-Class** `[ps=0]`
+- [OBS-009] Aberdeen defines the Best-in-Class as no more than 20% of the respondents through the process, organization, knowledge and technology results reported. `[ps=0]`
+- [OBS-012] In Figure 2 below, the top five factors driving implementation of Unified Communications are shown. `[ps=0]`
+- [OBS-019] There was little variation in the 12-month future purchase intent of the Best-in-Class, the average and the laggards. `[ps=0]`
+- [OBS-023] Interestingly, it wasn’t just that the Best-in-Class companies chose these specific elements more frequently than industry average and more frequently than laggards. `[ps=0]`
+- [OBS-024] The Best-in-Class companies make decisions, and make them often, revisiting the enterprise communications strategy more often than average, and considerably more often than laggards. `[ps=0]`
+- [OBS-025] Two thirds of the Best-in-Class reported the latest `[ps=0]`
+- [OBS-028] Also, as shown in figure 5 below, more of the Best-in-Class also reported the same performance level or an increase in performance this period compared to last period in ROI, availability, audio quality and user satisfaction than industry average or laggards. `[ps=0]`
+- [OBS-034] 36% of the Best-in-Class look to open source software solutions to enable interoperability `[ps=0]`
+- [OBS-035] 35% of organizations are sourcing communications technology from system integrators or service providers `[ps=0]`
+- [OBS-037] Specifically, as shown in figure 6 below, it is the improvement in productivity to address customer needs that remains the highest goal. `[ps=0]`
+- [OBS-041] However, even though 57% of respondents see security as the most serious challenge, only 39% are specifically implementing a security policy. `[ps=0]`
+- [OBS-048] Figure 10 shows productivity as a key performance indicator (KPI). `[ps=0]`
+- [OBS-049] It seems that some of the Best-in-Class have chosen a new approach to fulfilling the promise of feature transparency and interoperability: open source software. `[ps=0]`
+- [OBS-051] Although 64% did not make open source a top three selection, it is nonetheless important to consider the high degree of credibility that 36% of the Best-in-Class lends onto the open source model at addressing this challenge. `[ps=0]`

@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1979-present"
 occurrence_count: 15
-prescience_max: 2.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -37,9 +37,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Aberdeen helped create CRM category which took off once Gartner bought in and made it their own; apply same model to midline `[ps=2]` — [[study-12-steps-to-category-creation-0abd5a]]
-- IDC or Gartner start reporting midline metrics by Q3 2004 `[ps=1]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
+- IDC or Gartner start reporting midline metrics by Q3 2004 `[ps=0]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
 - [UNVERIFIED] `[ps=0]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
+- Aberdeen helped create CRM category which took off once Gartner bought in and made it their own; apply same model to midline `[ps=-1]` — [[study-12-steps-to-category-creation-0abd5a]]
 - Gartner predicts that through 2005, Itanium servers, servers based on true 64-bit technology, and those priced below $5,000 will be the top sellers in the overall server market. — [[study-64-bit-computing-59b60f]]
 - Gartner's Michael Blechar cited Allen Systems Group, Computer Associates, Logic Library, and Flashline as overall leaders in the metadata repository market. — [[study-compliance-and-interoperability-spark-ne-5f4d1a]]
 - DCT 2003 commentary treated Gartner's +6.6% IT spending forecast as optimistic; implied read closer to +5%. — [[study-dct-memoir-ramp-vs-dct-prescience-2026]]

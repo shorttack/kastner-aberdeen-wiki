@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Automated e-commerce and supply-chain integration predicted as major benefit of network computing `[ps=5]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
-- E-commerce became multi-trillion dollar global sector; Aberdeen prediction highly accurate `[ps=5]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
+- E-commerce became multi-trillion dollar global sector; Aberdeen prediction highly accurate `[ps=-1]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]

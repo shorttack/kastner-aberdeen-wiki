@@ -16,11 +16,11 @@ source_file: "1997 Powerful Network Management Made Easy pvp.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.22
+prescience_max: 4.0
+prescience_mean: 2.96
 prescience_obs_count: 27
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Dynamically updated groups of nodes (e.g. 'down routers' 'all printers'); automatic addition when router goes down; improves exception reporting and proactive management `[ps=5]`
-- [OBS-022] TME 10 NetView evolved into IBM Tivoli NetView; Tivoli brand became dominant IBM systems management platform through 2000s; NetView for z/OS still active as of 2026 for mainframe management `[ps=5]`
-- [OBS-003] Mid-Level Manager agents collect data on branch office devices and filter only relevant data up to centralized server; Central NetView + Regional NetView + MLM agents `[ps=4]`
-- [OBS-011] HP reached success then lost momentum; competitors filled vacuum; complacency and lack of investment in product R&D caused NNM to fall behind in user-friendliness / efficiency / breadth `[ps=4]`
-- [OBS-014] TME 10 NetView advantage: prebuilt report formats launchable with single click; dynamic event updates without user intervention; SmartSets for proactive exception reporting `[ps=4]`
-- [OBS-027] IBM acquisition prior to v5.0 brought additional technical resources and expertise providing catalyst for significant enhancements from TME 10 NetView version 4.1 `[ps=4]`
-- [OBS-001] HP leads network management market in both market share and mindshare; large installed base of hardware and software; worldwide presence; strong marketing `[ps=3]`
-- [OBS-004] HP NNM requires full package licensed and deployed at each location to be monitored; processes all event data unfiltered; leads to wasted bandwidth and system delays `[ps=3]`
-- [OBS-005] TME 10 NetView was first network management product to adopt Dynamic Host Configuration Protocol (DHCP); reduces false alarms from users turning off terminals `[ps=3]`
-- [OBS-007] HP NNM web browser is static text-only HTML format; requires third-party supplier separately; text-based table reports time-consuming to decipher `[ps=3]`
-- [OBS-008] NetView uses Netscape browser with combination of Java / JavaScript / HTML formats; view-only at publication time; full security/remote management planned by end 1998 `[ps=3]`
+- [OBS-001] HP leads network management market in both market share and mindshare; large installed base of hardware and software; worldwide presence; strong marketing `[ps=4]`
+- [OBS-015] TME 10 NetView advantage: Regional NetView small footprint for branch offices; fraction of cost of full implementation; Mid-Level Managers reduce hardware/admin overhead `[ps=4]`
+- [OBS-017] Integrated network and systems management is a 'two-horse race' between IBM Tivoli TME and Computer Associates CA-Unicenter at enterprise level; HP and Sun lead below enterprise level `[ps=4]`
+- [OBS-020] Aberdeen highly recommends TME 10 NetView for managers evaluating cost-effective robust scalable NT management options; leadership role in market `[ps=3.5]`
 - [OBS-009] TME 10 NetView fully exploits Windows APIs; drop-down menus parallel Microsoft Office suite; reduces training time; NNM navigation time-consuming with excessive windows `[ps=3]`
-- [OBS-012] HP recently announced addition of 200-300 new sales staff for OpenView — described as a small step but not addressing root problem `[ps=3]`
+- [OBS-011] HP reached success then lost momentum; competitors filled vacuum; complacency and lack of investment in product R&D caused NNM to fall behind in user-friendliness / efficiency / breadth `[ps=3]`
 - [OBS-013] TME 10 NetView advantage: Windows-native GUI; Office-parallel drop-down menus; drag-and-drop; sidebar navigation history; reduces training time and cost `[ps=3]`
-- [OBS-021] HP discontinued NNM version 6.4/6.41 effective December 31 2007; final version was 7.5x discontinued May 2010; product line sold to MicroFocus then OpenText `[ps=3]`
+- [OBS-014] TME 10 NetView advantage: prebuilt report formats launchable with single click; dynamic event updates without user intervention; SmartSets for proactive exception reporting `[ps=3]`
+- [OBS-016] TME 10 NetView advantage: first to adopt DHCP; reduces false alarms from powered-off devices; distinguishes blue (off) from red (broken) `[ps=3]`
+- [OBS-004] HP NNM requires full package licensed and deployed at each location to be monitored; processes all event data unfiltered; leads to wasted bandwidth and system delays `[ps=2]`
 - [OBS-019] Aberdeen predicts NNM destined to fall further behind as Tivoli moves forward unless HP redirects commitment to customer needs `[ps=2]`
-- [OBS-020] Aberdeen highly recommends TME 10 NetView for managers evaluating cost-effective robust scalable NT management options; leadership role in market `[ps=2]`
-- [OBS-017] Integrated network and systems management is a 'two-horse race' between IBM Tivoli TME and Computer Associates CA-Unicenter at enterprise level; HP and Sun lead below enterprise level `[ps=1]`
+- [OBS-007] HP NNM web browser is static text-only HTML format; requires third-party supplier separately; text-based table reports time-consuming to decipher `[ps=1]`
 - [OBS-002] Tivoli completely rewrote TME 10 NetView 5.0 to fully exploit Windows APIs; designed for branch office NT environments with Mid-Level Manager agent architecture `[ps=0]`
 - [OBS-010] SAM revises multiple locations simultaneously with single button press; NNM requires manual updates at each location; SAM ships on Unix; usable from Unix to execute on NT `[ps=0]`
-- [OBS-015] TME 10 NetView advantage: Regional NetView small footprint for branch offices; fraction of cost of full implementation; Mid-Level Managers reduce hardware/admin overhead `[ps=0]`
-- [OBS-016] TME 10 NetView advantage: first to adopt DHCP; reduces false alarms from powered-off devices; distinguishes blue (off) from red (broken) `[ps=0]`
 - [OBS-018] Released September 1997 `[ps=0]`
 - [OBS-023] Hewlett-Packard split into HP Inc. and Hewlett Packard Enterprise in 2015; HP Software division (including OpenView heritage products) sold to MicroFocus in 2017 and then to OpenText in 2022 `[ps=0]`
 - [OBS-024] TME 10 NetView supports: Unix AIX / Digital UX / Solaris / NT on Alpha and Intel `[ps=0]`
+- [OBS-025] HP NNM supports: Solaris / HP-UX / NT Server environments `[ps=0]`
+- [OBS-026] Tivoli suffers from inadequate support staff due to substantial recent growth in demand for TME 10 NetView; neither company has strong advantage in sales/support `[ps=0]`
+- [OBS-003] Mid-Level Manager agents collect data on branch office devices and filter only relevant data up to centralized server; Central NetView + Regional NetView + MLM agents `[ps=-1]`
+- [OBS-005] TME 10 NetView was first network management product to adopt Dynamic Host Configuration Protocol (DHCP); reduces false alarms from users turning off terminals `[ps=-1]`
+- [OBS-006] Dynamically updated groups of nodes (e.g. 'down routers' 'all printers'); automatic addition when router goes down; improves exception reporting and proactive management `[ps=-1]`
+- [OBS-008] NetView uses Netscape browser with combination of Java / JavaScript / HTML formats; view-only at publication time; full security/remote management planned by end 1998 `[ps=-1]`
+- [OBS-012] HP recently announced addition of 200-300 new sales staff for OpenView — described as a small step but not addressing root problem `[ps=-1]`
+- [OBS-021] HP discontinued NNM version 6.4/6.41 effective December 31 2007; final version was 7.5x discontinued May 2010; product line sold to MicroFocus then OpenText `[ps=-1]`

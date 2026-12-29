@@ -12,9 +12,9 @@ era: "1995-2001"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-concepts"
 occurrence_count: 2
-prescience_max: 0.0
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 3
 ---
 
 # Component-Based Development (CBD)
@@ -24,6 +24,6 @@ prescience_obs_count: 1
 
 ## Top observations
 
+- Component-based development can more easily reflect the internal business process. `[ps=5]` — [[study-the-new-face-of-application-development-89e2ba]]
+- Component-based development will require repositories and modeling tools. `[ps=3.5]` — [[study-the-new-face-of-application-development-89e2ba]]
 - Defined target market for component-based development; substantiated Go To Market, Product, and Professional Services strategies; secured partners and investors `[ps=0]` — [[study-aberdeen-workshop-qualifying-questions-and-success-stories-2001-b6a001]]
-- Component-based development will require repositories and modeling tools. — [[study-the-new-face-of-application-development-89e2ba]]
-- Component-based development can more easily reflect the internal business process. — [[study-the-new-face-of-application-development-89e2ba]]

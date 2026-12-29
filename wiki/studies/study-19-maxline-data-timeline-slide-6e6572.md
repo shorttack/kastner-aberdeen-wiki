@@ -16,11 +16,11 @@ source_file: "19-MaXLine-Data-Timeline-Slide.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.9
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 15
 ---
 
@@ -51,18 +51,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Tape; low-speed storage; direct/SAN attached; sequential data access; removable media; low I/O performance `[ps=5]`
-- [OBS-007] Off-Line Storage / Tape Library; low-speed; removable; sequential; low I/O `[ps=5]`
-- [OBS-001] Two axes: Data Value (Y-axis: high to low) and Data Duration (X-axis: minutes to years) `[ps=4]`
-- [OBS-003] MaXLine; medium-speed bulk storage; network attached; sequential & random data access; low cost per GB; moderate I/O performance `[ps=4]`
-- [OBS-005] Near-Line Storage / Content Storage; network attached; sequential and random access `[ps=4]`
 - [OBS-009] ATA positioned in spectrum below MaXLine toward consumer/low-reliability zone `[ps=4]`
-- [OBS-010] A distinct disk-based nearline tier (MaXLine) will emerge between high-performance SCSI and tape in enterprise data centers `[ps=4]`
-- [OBS-014] Sequential and random data access (both) — unlike tape which is sequential-only `[ps=4]`
-- [OBS-002] High-End SCSI (Atlas); high-speed storage; direct/NAS/SAN attached; random data access; high I/O performance `[ps=3]`
-- [OBS-012] Two-axis (Data Value / Data Duration) model will be adopted as the standard way to classify storage tiers `[ps=2]`
 - [OBS-006] High-end Performance Storage / On-Line Server; high-speed; direct/NAS/SAN attached; random access; high I/O `[ps=0]`
 - [OBS-008] Low cost per GB `[ps=0]`
 - [OBS-011] [UNVERIFIED] `[ps=0]`
 - [OBS-013] [UNVERIFIED] `[ps=0]`
 - [OBS-015] Network attached (vs Atlas which is direct/NAS/SAN) `[ps=0]`
+- [OBS-001] Two axes: Data Value (Y-axis: high to low) and Data Duration (X-axis: minutes to years) `[ps=-1]`
+- [OBS-002] High-End SCSI (Atlas); high-speed storage; direct/NAS/SAN attached; random data access; high I/O performance `[ps=-1]`
+- [OBS-003] MaXLine; medium-speed bulk storage; network attached; sequential & random data access; low cost per GB; moderate I/O performance `[ps=-1]`
+- [OBS-004] Tape; low-speed storage; direct/SAN attached; sequential data access; removable media; low I/O performance `[ps=-1]`
+- [OBS-005] Near-Line Storage / Content Storage; network attached; sequential and random access `[ps=-1]`
+- [OBS-007] Off-Line Storage / Tape Library; low-speed; removable; sequential; low I/O `[ps=-1]`
+- [OBS-010] A distinct disk-based nearline tier (MaXLine) will emerge between high-performance SCSI and tape in enterprise data centers `[ps=-1]`
+- [OBS-012] Two-axis (Data Value / Data Duration) model will be adopted as the standard way to classify storage tiers `[ps=-1]`
+- [OBS-014] Sequential and random data access (both) — unlike tape which is sequential-only `[ps=-1]`

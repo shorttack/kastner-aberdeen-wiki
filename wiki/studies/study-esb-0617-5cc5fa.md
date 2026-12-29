@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.39
+prescience_max: 3.5
+prescience_mean: 3.0
 prescience_obs_count: 36
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-030] Concur with decision by respondents to preserve existing EAI middleware investments while moving forward with SOA, rather than rip-and-replace `[ps=5]`
-- [OBS-001] $1.3 trillion in global enterprise IT spending in 2006 `[ps=4]`
-- [OBS-004] 1/5 of enterprise-size organizations (>$1B) have more than 1 year SOA programming experience vs 1/16 of mid-size `[ps=4]`
-- [OBS-005] Almost 80% of small companies have no immediate plans to start SOA programming `[ps=4]`
-- [OBS-013] Microsoft: 22% primary SOA vendor; 6% primary ESB vendor; dominant only for .Net-only sites `[ps=4]`
-- [OBS-016] Creating metadata repository/registry stymied 50% overall and 73% of BIC `[ps=4]`
-- [OBS-024] ESB deployments to drive 3700-5500 edge application servers and 2700-4500 datacenter servers; approximately 0.15-0.25% of projected 4 million servers in 2006 `[ps=4]`
-- [OBS-026] Majority of mid-size and almost 4/5 of small companies have no plans to use ESB in SOA rollout `[ps=4]`
-- [OBS-031] 2/3 of BIC and 1/2 of overall survey chose ESB over EAI products `[ps=4]`
-- [OBS-034] Over 80% of BIC will buy ESB based on ROI across multiple projects (cross-company deployment goal) `[ps=4]`
-- [OBS-002] $143 billion/year business value from application maintenance gap between BIC and average organizations (11% of IT budget) `[ps=3]`
-- [OBS-011] IBM WebSphere: 37% primary SOA vendor; 22% ESB vendor installed `[ps=3]`
-- [OBS-014] Oracle (Fusion): 18% primary SOA vendor; 8% primary ESB vendor; combined Oracle/SAP 19% indicating SOA ERP as valid category `[ps=3]`
-- [OBS-015] SAP (NetWeaver): 16% primary SOA vendor; 4% primary ESB vendor; 1/6 view SAP as primary SOA vendor `[ps=3]`
-- [OBS-019] Testing and deployment stages problematic: 43% overall, 27% BIC `[ps=3]`
-- [OBS-020] Ease of integration flexibility with current/planned applications: 43% Very Important (top factor) `[ps=3]`
-- [OBS-022] 3/5 (61% all, 36% BIC) creating composite applications supporting web services `[ps=3]`
-- [OBS-028] Half implementing SOA using Java J2EE; about one-third implementing on both Java and .NET `[ps=3]`
-- [OBS-029] Application maintenance cost gap between BIC and average organizations is 11% of IT budget `[ps=3]`
-- [OBS-032] 64% overall and 27% BIC considered BPM/BPI alongside ESB in selection `[ps=3]`
-- [OBS-035] SOA value equation trades off computing inefficiency (XML) for higher labor productivity; trading hardware/SOA software for programmer labor is right approach `[ps=3]`
-- [OBS-012] webMethods: 29% primary SOA vendor overall; EAI functional equivalency protecting incumbent position `[ps=2]`
-- [OBS-036] Fiorano: leading choice in pure-play ESBs alongside IONA Technologies `[ps=2]`
-- [OBS-003] 90% of survey respondents will exit 2006 with experience in SOA planning, design, and/or programming `[ps=0]`
+- [OBS-003] 90% of survey respondents will exit 2006 with experience in SOA planning, design, and/or programming `[ps=3.5]`
+- [OBS-035] SOA value equation trades off computing inefficiency (XML) for higher labor productivity; trading hardware/SOA software for programmer labor is right approach `[ps=3.5]`
+- [OBS-012] webMethods: 29% primary SOA vendor overall; EAI functional equivalency protecting incumbent position `[ps=3]`
+- [OBS-036] Fiorano: leading choice in pure-play ESBs alongside IONA Technologies `[ps=3]`
+- [OBS-023] 46% will deliver more than 3 major application integration projects using SOA in 2006 (BIC) vs 33% overall `[ps=2]`
 - [OBS-006] 64% of survey has ESB software deployed `[ps=0]`
+- [OBS-007] 55% of survey has XML accelerators deployed `[ps=0]`
+- [OBS-008] 46% of survey has SOA metadata repository/registry deployed `[ps=0]`
+- [OBS-009] 36% have SOA security and SOA management and governance deployed `[ps=0]`
+- [OBS-010] BEA Systems (AquaLogic): 57% primary SOA vendor; 14% ESB vendor installed `[ps=0]`
+- [OBS-017] Scaling to production volumes/reliability/availability: 50% overall, 36% BIC `[ps=0]`
+- [OBS-018] Establishing ESB security, governance, management: 46% BIC, 36% overall `[ps=0]`
+- [OBS-021] ESB business process control, change, management, governance, lifecycle features: 29% Very Important, 35% Somewhat Important `[ps=0]`
+- [OBS-024] ESB deployments to drive 3700-5500 edge application servers and 2700-4500 datacenter servers; approximately 0.15-0.25% of projected 4 million servers in 2006 `[ps=0]`
+- [OBS-025] 5/6 of large enterprises (>$1B) have already installed ESB technology; 10% will install in 2006 `[ps=0]`
+- [OBS-027] Slightly less than half plan to standardize on SOA software from single vendor; about same using best-of-breed strategy `[ps=0]`
+- [OBS-030] Concur with decision by respondents to preserve existing EAI middleware investments while moving forward with SOA, rather than rip-and-replace `[ps=0]`
+- [OBS-033] 64% BIC and 50% overall considered EAI alongside ESB in selection `[ps=0]`
+- [OBS-034] Over 80% of BIC will buy ESB based on ROI across multiple projects (cross-company deployment goal) `[ps=0]`
+- [OBS-001] $1.3 trillion in global enterprise IT spending in 2006 `[ps=-1]`
+- [OBS-002] $143 billion/year business value from application maintenance gap between BIC and average organizations (11% of IT budget) `[ps=-1]`
+- [OBS-004] 1/5 of enterprise-size organizations (>$1B) have more than 1 year SOA programming experience vs 1/16 of mid-size `[ps=-1]`
+- [OBS-005] Almost 80% of small companies have no immediate plans to start SOA programming `[ps=-1]`
+- [OBS-011] IBM WebSphere: 37% primary SOA vendor; 22% ESB vendor installed `[ps=-1]`
+- [OBS-013] Microsoft: 22% primary SOA vendor; 6% primary ESB vendor; dominant only for .Net-only sites `[ps=-1]`

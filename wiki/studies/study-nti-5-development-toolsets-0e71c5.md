@@ -16,11 +16,11 @@ source_file: "NTI 5 Development Toolsets.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.52
+prescience_mean: 4.21
 prescience_obs_count: 30
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Development expertise constraining overall industry growth despite new tools `[ps=5]`
+- [OBS-002] Mega enterprise repository is failed concept `[ps=5]`
+- [OBS-003] 3-5 years out for production systems from 1993 `[ps=5]`
+- [OBS-020] MIS buyers confused by huge variety of client-server toolsets `[ps=5]`
 - [OBS-023] Not always necessary to select RDBMS supplier's toolkit; can supplement or replace `[ps=5]`
-- [OBS-027] C continued emphasis; gradual migration to object orientation in ISV community `[ps=5]`
-- [OBS-002] Mega enterprise repository is failed concept `[ps=4]`
-- [OBS-008] Well-positioned as client-server advocate; SQLServer remarketed by Microsoft `[ps=4]`
-- [OBS-009] Less visible in market since ASK Computer acquisition `[ps=4]`
-- [OBS-014] Language of choice for large-scale mainframe; data centers in maintenance mode `[ps=4]`
-- [OBS-020] MIS buyers confused by huge variety of client-server toolsets `[ps=4]`
+- [OBS-029] Pilot workgroup tools must scale to hundreds or thousands of clients `[ps=5]`
+- [OBS-005] Will revolutionize industry by end of 1990s `[ps=4]`
+- [OBS-013] Viable 3GL component; mostly-tools-some-C multi-component strategy emerging `[ps=4]`
+- [OBS-018] Major GUI alternatives: Windows, Macintosh, Motif, OpenLook; ISVs struggling with multi-GUI expense `[ps=4]`
+- [OBS-021] No universally satisfactory client; organizations dealing with Windows, OS/2, Mac, Unix `[ps=4]`
 - [OBS-022] Enhance legacy systems + create strategic applications + continuous staff training `[ps=4]`
-- [OBS-024] Standardizing types of service requests objects universally provide; object behavior in distributed systems `[ps=4]`
 - [OBS-026] CDD+ repository large base; strategy uncertain post-reorganization `[ps=4]`
-- [OBS-029] Pilot workgroup tools must scale to hundreds or thousands of clients `[ps=4]`
-- [OBS-005] Will revolutionize industry by end of 1990s `[ps=3]`
-- [OBS-007] Revenue leader; Oracle7 aggressive positioning `[ps=3]`
-- [OBS-012] Widely used IBM mainframe; recent thrust to HP 9000 and NCR System 3000 `[ps=3]`
-- [OBS-013] Viable 3GL component; mostly-tools-some-C multi-component strategy emerging `[ps=3]`
-- [OBS-018] Major GUI alternatives: Windows, Macintosh, Motif, OpenLook; ISVs struggling with multi-GUI expense `[ps=3]`
-- [OBS-019] Core enterprise data still in hierarchical IMS files; SQL bridges required `[ps=3]`
-- [OBS-010] Traditional strength in DEC and HP installed base `[ps=2]`
-- [OBS-030] Powersoft and Gupta lead for Windows/DOS; Forte and Cooperative Solutions for enterprise OLTP `[ps=2]`
-- [OBS-021] No universally satisfactory client; organizations dealing with Windows, OS/2, Mac, Unix `[ps=1]`
-- [OBS-003] 3-5 years out for production systems from 1993 `[ps=0]`
+- [OBS-027] C continued emphasis; gradual migration to object orientation in ISV community `[ps=4]`
+- [OBS-001] Development expertise constraining overall industry growth despite new tools `[ps=3]`
+- [OBS-008] Well-positioned as client-server advocate; SQLServer remarketed by Microsoft `[ps=3]`
 - [OBS-004] [UNVERIFIED] `[ps=0]`
 - [OBS-006] [UNVERIFIED] `[ps=0]`
 - [OBS-011] Dramatic revenue growth last several quarters; excellent ISV platform reputation `[ps=0]`
+- [OBS-015] Disappointing; being reworked `[ps=0]`
+- [OBS-016] Leading Windows GUI builder for PC development `[ps=0]`
+- [OBS-017] Full-blown integrated client-server for complex transaction processing `[ps=0]`
+- [OBS-025] European BKS Poet, Object Design, Objectivity, Ontos, Servio, Versant offer OODBMS `[ps=0]`
+- [OBS-028] [UNVERIFIED] `[ps=0]`
+- [OBS-007] Revenue leader; Oracle7 aggressive positioning `[ps=-1]`
+- [OBS-009] Less visible in market since ASK Computer acquisition `[ps=-1]`
+- [OBS-010] Traditional strength in DEC and HP installed base `[ps=-1]`

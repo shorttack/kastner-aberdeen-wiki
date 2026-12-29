@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.82
+prescience_mean: 4.14
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Daily/virtual close did not become a mainstream ERP requirement by 2015. While real-time financial reporting capabilities improved significantly with cloud ERP (Oracle Fusion, SAP S/4HANA), the daily accounting close remained a niche capability. Most enterprises still operated monthly or quarterly close cycles. SAP S/4HANA offered near-instant financial close simulation but it was not universally  `[ps=5]`
-- [OBS-010] ERP SaaS/cloud adoption trajectory was validated. Cloud ERP grew from near-zero in 2002 to majority of new ERP deployments by 2015-2020. Oracle Cloud ERP, SAP S/4HANA Cloud, Workday, and NetSuite all became major players. By 2019, cloud ERP adoption rate reached ~38% with strong growth trajectory. `[ps=5]`
-- [OBS-016] Oracle's outsourcing campaign progressing on global basis, not limited to North America `[ps=5]`
-- [OBS-020] Oracle's cloud/SaaS applications business became a multi-billion dollar business. Oracle acquired PeopleSoft (2004), Siebel (2006), and numerous other enterprise app companies. Oracle Cloud Applications (Fusion Applications) launched commercially in 2012 and grew to billions in revenue. By 2015-2020, cloud ERP SaaS dominated new enterprise app deployments. `[ps=5]`
-- [OBS-003] Prior integration and customization investments, re-implementation requirements, organizational change management; initial Oracle 11i QA problems further dampened enthusiasm `[ps=4]`
-- [OBS-004] Oracle 11i enables daily close for any part of organization; concept of virtual close growing in financial circles; Lawson Software users had this capability earlier `[ps=4]`
-- [OBS-005] Virtual close growing primarily to facilitate shorter period-end closing cycles, more timely financial results, improved decision-making; should appeal to Oracle users `[ps=4]`
-- [OBS-007] Oracle shifted from exclusive hosting model to encouraging partners for application management; Larry Ellison now pushes partner ecosystem `[ps=4]`
+- [OBS-003] Prior integration and customization investments, re-implementation requirements, organizational change management; initial Oracle 11i QA problems further dampened enthusiasm `[ps=5]`
+- [OBS-015] Businesses won't be rushed for reasons relating to economy, general slowdown in IT investment, and magnitude of upgrade effort (post-dot-com bust context) `[ps=5]`
 - [OBS-009] ASP providers at Apps World claimed positive customer response and growth in outsourcing-seeking users; Aberdeen expects customers to respond positively `[ps=4]`
-- [OBS-012] Newest version = basic platform for extended functionality; upgrade unlocks additional revenue opportunities within installed base `[ps=4]`
+- [OBS-013] Keeping up with revision release is declining across all enterprise business environments today (2002) `[ps=4]`
 - [OBS-014] Aberdeen: generating and maintaining customer loyalty helps companies weather crises; witness Baan `[ps=4]`
-- [OBS-015] Businesses won't be rushed for reasons relating to economy, general slowdown in IT investment, and magnitude of upgrade effort (post-dot-com bust context) `[ps=4]`
-- [OBS-017] Apps World marked rapprochement with Oracle Application User Group (OAUG); previously strained relationship `[ps=4]`
-- [OBS-018] Oracle renewed its 'we'll do it for you' outsourcing pledge to users, even offering to buy back customer investment in hardware and IT staff to support the application suite. `[ps=3]`
-- [OBS-008] Oracle claims outsourcing to Oracle saves 31% to 84% on IT infrastructure costs; service response improves up to 50% `[ps=2]`
-- [OBS-011] New focus on customers: 11i customers testifying onstage; Mark Barranchea moved from CRM to spearhead customer care; new top-level customer care role created `[ps=2]`
-- [OBS-013] Keeping up with revision release is declining across all enterprise business environments today (2002) `[ps=2]`
+- [OBS-005] Virtual close growing primarily to facilitate shorter period-end closing cycles, more timely financial results, improved decision-making; should appeal to Oracle users `[ps=3.5]`
+- [OBS-012] Newest version = basic platform for extended functionality; upgrade unlocks additional revenue opportunities within installed base `[ps=3.5]`
 - [OBS-001] Different feel: no major new product announcements; emphasis on installed base satisfaction and upgrade pathways to 11i `[ps=0]`
 - [OBS-002] Approximately 50% of Oracle client base (approx. 1,500 customers) using 10x release not yet upgraded to 11i `[ps=0]`
 - [OBS-019] Larry Ellison's tone at Apps World was markedly more conciliatory toward partners and customers than in prior years ('A Kinder, Gentler Larry Ellison?'). `[ps=0]`
+- [OBS-004] Oracle 11i enables daily close for any part of organization; concept of virtual close growing in financial circles; Lawson Software users had this capability earlier `[ps=-1]`
+- [OBS-006] Daily/virtual close did not become a mainstream ERP requirement by 2015. While real-time financial reporting capabilities improved significantly with cloud ERP (Oracle Fusion, SAP S/4HANA), the daily accounting close remained a niche capability. Most enterprises still operated monthly or quarterly close cycles. SAP S/4HANA offered near-instant financial close simulation but it was not universally  `[ps=-1]`
+- [OBS-007] Oracle shifted from exclusive hosting model to encouraging partners for application management; Larry Ellison now pushes partner ecosystem `[ps=-1]`
+- [OBS-008] Oracle claims outsourcing to Oracle saves 31% to 84% on IT infrastructure costs; service response improves up to 50% `[ps=-1]`
+- [OBS-010] ERP SaaS/cloud adoption trajectory was validated. Cloud ERP grew from near-zero in 2002 to majority of new ERP deployments by 2015-2020. Oracle Cloud ERP, SAP S/4HANA Cloud, Workday, and NetSuite all became major players. By 2019, cloud ERP adoption rate reached ~38% with strong growth trajectory. `[ps=-1]`
+- [OBS-011] New focus on customers: 11i customers testifying onstage; Mark Barranchea moved from CRM to spearhead customer care; new top-level customer care role created `[ps=-1]`
+- [OBS-016] Oracle's outsourcing campaign progressing on global basis, not limited to North America `[ps=-1]`
+- [OBS-017] Apps World marked rapprochement with Oracle Application User Group (OAUG); previously strained relationship `[ps=-1]`
+- [OBS-018] Oracle renewed its 'we'll do it for you' outsourcing pledge to users, even offering to buy back customer investment in hardware and IT staff to support the application suite. `[ps=-1]`
+- [OBS-020] Oracle's cloud/SaaS applications business became a multi-billion dollar business. Oracle acquired PeopleSoft (2004), Siebel (2006), and numerous other enterprise app companies. Oracle Cloud Applications (Fusion Applications) launched commercially in 2012 and grew to billions in revenue. By 2015-2020, cloud ERP SaaS dominated new enterprise app deployments. `[ps=-1]`

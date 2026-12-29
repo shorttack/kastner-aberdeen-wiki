@@ -16,12 +16,12 @@ source_file: "handhelds.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 3.75
+prescience_obs_count: 4
 ---
 
 # Mobile Handheld Devices: Enabling Enterprise Communications and Data Management
@@ -34,7 +34,7 @@ _Published 2001, author **Aberdeen Group**, type **topic-analysis**._
 
 ## Top observations
 
-- [OBS-002] Single-function mobile handheld devices such as bar code scanners, pagers, and electronic organizers represent the legacy of mobile handhelds in the enterprise.
-- [OBS-003] The next stage of development for mobile computing will involve the deployment of wireless, expandable devices that manage enterprise data management and communications with greater efficiency and at a lower total cost than their predecessors.
-- [OBS-004] Device suppliers stand at the cusp of the transition from a B-to-C (business-to-consumer)- to a B-to-B (business-to-business)-oriented marketplace.
-- [OBS-005] Leading vendors are developing the next generation of devices that will dictate how enterprise users access and manage data and voice communications from a mobile access point.
+- [OBS-005] Leading vendors are developing the next generation of devices that will dictate how enterprise users access and manage data and voice communications from a mobile access point. `[ps=5]`
+- [OBS-002] Single-function mobile handheld devices such as bar code scanners, pagers, and electronic organizers represent the legacy of mobile handhelds in the enterprise. `[ps=4]`
+- [OBS-003] The next stage of development for mobile computing will involve the deployment of wireless, expandable devices that manage enterprise data management and communications with greater efficiency and at a lower total cost than their predecessors. `[ps=3]`
+- [OBS-004] Device suppliers stand at the cusp of the transition from a B-to-C (business-to-consumer)- to a B-to-B (business-to-business)-oriented marketplace. `[ps=3]`

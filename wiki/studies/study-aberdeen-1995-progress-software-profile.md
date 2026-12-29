@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.12
+prescience_mean: 4.17
 prescience_obs_count: 25
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-005] experience-driven engineering driving scalability and flexibility `[ps=5]`
 - [OBS-008] component-based development will improve productivity for complex applications `[ps=5]`
-- [OBS-010] survived as OpenEdge; pivoted to infrastructure software `[ps=5]`
-- [OBS-011] category collapsed; displaced by Java, .NET, and later web frameworks `[ps=5]`
+- [OBS-009] full software lifecycle support is required for long-term CADE viability `[ps=5]`
 - [OBS-007] scalable toolsets will displace first-generation CADEs `[ps=4]`
-- [OBS-021] wrapping legacy code as persistent procedures for OOP reuse `[ps=4]`
-- [OBS-002] multiple RDBMS via DataServer native drivers `[ps=3]`
-- [OBS-006] database-independent, multi-platform CADE targeting complex applications `[ps=3]`
-- [OBS-012] obsolete; replaced by OCX/ActiveX/COM in 1996 `[ps=3]`
+- [OBS-014] Progress 8.0 edge for complex client-server via DataServer performance `[ps=3]`
 - [OBS-015] foreign-language translation support as competitive differentiator `[ps=3]`
-- [OBS-022] extends CADE to power users via Report Builder VPE `[ps=3]`
-- [OBS-023] UIB Trigger Editor + Progress 4GL enhanced for event-driven programming `[ps=3]`
-- [OBS-009] full software lifecycle support is required for long-term CADE viability `[ps=2]`
-- [OBS-014] Progress 8.0 edge for complex client-server via DataServer performance `[ps=2]`
-- [OBS-020] Progress Toolkit: schema freeze, minor upgrades, security, batch/startup customization `[ps=2]`
-- [OBS-024] multi-vendor RDBMS support via DataServer is long-term competitive advantage `[ps=2]`
-- [OBS-013] acquired by SAP for $5.8B in 2010 `[ps=1]`
 - [OBS-001] first-generation limitations becoming visible `[ps=0]`
 - [OBS-003] object classes, encapsulation, inheritance via SMARTOBJECT `[ps=0]`
 - [OBS-004] OLE2, VBX, Browser, Combo-box, Print dialog, 3-D support `[ps=0]`
-- [OBS-005] experience-driven engineering driving scalability and flexibility `[ps=0]`
 - [OBS-016] scalability, database-independence, lifecycle support, legacy migration `[ps=0]`
 - [OBS-017] Bedford, MA; phone 617-280-4000 `[ps=0]`
 - [OBS-018] SmartFolder, SmartBrowse, SmartViewer, SmartPanel, SmartQuery, SmartWindow, SmartDialog `[ps=0]`
 - [OBS-019] team-programming features added in v8.0 `[ps=0]`
 - [OBS-025] $753 million USD `[ps=0]`
+- [OBS-002] multiple RDBMS via DataServer native drivers `[ps=-1]`
+- [OBS-006] database-independent, multi-platform CADE targeting complex applications `[ps=-1]`
+- [OBS-010] survived as OpenEdge; pivoted to infrastructure software `[ps=-1]`
+- [OBS-011] category collapsed; displaced by Java, .NET, and later web frameworks `[ps=-1]`
+- [OBS-012] obsolete; replaced by OCX/ActiveX/COM in 1996 `[ps=-1]`
+- [OBS-013] acquired by SAP for $5.8B in 2010 `[ps=-1]`
+- [OBS-020] Progress Toolkit: schema freeze, minor upgrades, security, batch/startup customization `[ps=-1]`
+- [OBS-021] wrapping legacy code as persistent procedures for OOP reuse `[ps=-1]`
+- [OBS-022] extends CADE to power users via Report Builder VPE `[ps=-1]`
+- [OBS-023] UIB Trigger Editor + Progress 4GL enhanced for event-driven programming `[ps=-1]`
+- [OBS-024] multi-vendor RDBMS support via DataServer is long-term competitive advantage `[ps=-1]`

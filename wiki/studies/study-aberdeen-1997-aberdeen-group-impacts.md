@@ -16,12 +16,12 @@ source_file: "1996-1997 Aberdeen Group Impacts.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 5.0
+prescience_obs_count: 7
 ---
 
 # Aberdeen Group Impacts: Technology Briefings 1997
@@ -34,17 +34,17 @@ _Published 1997, author **Aberdeen Group**, type **market-study**._
 
 ## Top observations
 
-- [OBS-001] Impact assessment: positive; Aberdeen endorsed MVL as viable high-speed home access technology
-- [OBS-002] Standards push will benefit home access market
+- [OBS-001] Impact assessment: positive; Aberdeen endorsed MVL as viable high-speed home access technology `[ps=5]`
+- [OBS-002] Standards push will benefit home access market `[ps=5]`
+- [OBS-006] World-class financial management extends value of distributed ERP `[ps=5]`
+- [OBS-008] Cisco clearing path for carrier-class dial access market `[ps=5]`
+- [OBS-005] NCR adopting price-sensitive positioning with new product lines `[ps=0]`
+- [OBS-009] Building strategic business alliances for next-stage ATM deployment `[ps=0]`
+- [OBS-011] Tackles routing performance bottlenecks head-on `[ps=0]`
 - [OBS-003] Proof of concept confirmed in production environments
 - [OBS-004] Aberdeen assessed NDS for NT as viable interoperability solution
-- [OBS-005] NCR adopting price-sensitive positioning with new product lines
-- [OBS-006] World-class financial management extends value of distributed ERP
 - [OBS-007] SAP targeting mid-market with rapid implementation program
-- [OBS-008] Cisco clearing path for carrier-class dial access market
-- [OBS-009] Building strategic business alliances for next-stage ATM deployment
 - [OBS-010] Working in NT Tandem: Compaq/Tandem acquisition context; 3Com-USR merger creates networking giant
-- [OBS-011] Tackles routing performance bottlenecks head-on
 - [OBS-012] Linking SecureFast Architecture and IP Switching technology
 - [OBS-013] Aberdeen Impact briefing published for Lucent in 03/97 context
 - [OBS-014] New backup/restore technology assessed positively

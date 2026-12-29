@@ -13,7 +13,7 @@ lifecycle_at_study: "mainstream"
 lifecycle_current: "legacy-supported"
 occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 4.3
+prescience_mean: 4.0
 prescience_obs_count: 16
 ---
 
@@ -34,11 +34,11 @@ prescience_obs_count: 16
 - Kastner was at Stratus when fault-tolerant computing became commercially mainstream, 1981-1987, in competition with Tandem and IBM. `[ps=3]` — [[study-volume-1-appendix-career-timeline]]
 - ATM network processing 10,000 transactions/hour at $40 average value: straightforward arithmetic for cost-per-hour of downtime. `[ps=3]` — [[study-volume-1-ch05-stratus-fault-tolerant-wars-1981-1987]]
 - Fault-tolerant niche defended not by patents but by difficulty of making 'uptime' viscerally real to a buying committee and by the 'pull the board' demonstration. `[ps=3]` — [[study-volume-1-epilogue-argument-with-reality]]
+- $5 billion `[ps=1]` — [[study-businessweek-stratus-launch-fail-safe-ba-82c028]]
 - Who Cares if the Computer Breaks `[ps=0]` — [[study-boston-globe-mit-enterprise-forum-kastne-2a3462]]
 - President Powerstation Technologies Inc. `[ps=0]` — [[study-boston-globe-mit-enterprise-forum-kastne-2a3462]]
 - $109 million `[ps=0]` — [[study-businessweek-stratus-launch-fail-safe-ba-82c028]]
 - 142% `[ps=0]` — [[study-businessweek-stratus-launch-fail-safe-ba-82c028]]
-- $5 billion `[ps=0]` — [[study-businessweek-stratus-launch-fail-safe-ba-82c028]]
 - >$12,000 `[ps=0]` — [[study-businessweek-stratus-launch-fail-safe-ba-82c028]]
 - Helped build marketing at Stratus for fault-tolerant computing against Tandem and IBM — [[study-volume-1-about-the-author]]
 - Developed competitive marketing frameworks that made reliability tangible to enterprise buyers who had never seen a self-repairing computer — [[study-volume-1-about-the-author]]

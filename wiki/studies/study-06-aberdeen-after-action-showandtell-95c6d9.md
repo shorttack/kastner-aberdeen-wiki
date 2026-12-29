@@ -16,11 +16,11 @@ source_file: "06-Aberdeen-After-Action-ShowAndTell.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 3.0
+prescience_mean: null
 prescience_obs_count: 30
 ---
 
@@ -53,14 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Maxtor makes disk drives — a commodity; needs to move up the storage value chain; influence end-user buyers instead of purchasing agents at computer companies `[ps=4]`
-- [OBS-024] Must factor in client organization's ability to absorb and efficiently use our research `[ps=4]`
-- [OBS-026] Getting decision maker buy-in and sales close does not mean the organization has bought in `[ps=4]`
-- [OBS-017] Funded development of Pools of Storage Flash-based web browser simulation — Aberdeen's first research-delivery-by-simulation next-generation tool `[ps=3]`
-- [OBS-025] It's not hours charged but gaining and maintaining client satisfaction while getting deliverable done; 'Deliverable % completion' metrics needed `[ps=3]`
-- [OBS-028] Traditional 16-page white papers that ramble are a huge waste of effort `[ps=3]`
-- [OBS-021] Tool development is like programming; requires complete specs and user sign-off `[ps=2]`
-- [OBS-008] Client said 'Aberdeen created Unix-RDBMS and CRM markets' and selected us; sought Aberdeen principals not the analyst `[ps=1]`
+- [OBS-028] Traditional 16-page white papers that ramble are a huge waste of effort `[ps=4]`
+- [OBS-007] Maxtor makes disk drives — a commodity; needs to move up the storage value chain; influence end-user buyers instead of purchasing agents at computer companies `[ps=3]`
 - [OBS-001] $128000 fixed price `[ps=0]`
 - [OBS-002] 60 days `[ps=0]`
 - [OBS-003] 150 days (2.5x planned) `[ps=0]`
@@ -78,3 +72,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-018] Funded development of 50 maturity grids and training/process for doing same — received applause `[ps=0]`
 - [OBS-019] Allows Aberdeen to sell into top-tier storage and computer companies with actionable compelling research and a simple yet sexy tool `[ps=0]`
 - [OBS-020] Macromedia EVP Al Ramadan saw PoS tool demo and immediately asked if Aberdeen would work with them on a case study on Aberdeen's use of Macromedia development tools — to be turned into a sales opportunity `[ps=0]`
+- [OBS-021] Tool development is like programming; requires complete specs and user sign-off `[ps=0]`
+- [OBS-022] Schedules are advisory not deadlines for tool development projects `[ps=0]`
+- [OBS-023] Hard sales press for end-Q1 extension was a client turn-off `[ps=0]`
+- [OBS-024] Must factor in client organization's ability to absorb and efficiently use our research `[ps=0]`
+- [OBS-025] It's not hours charged but gaining and maintaining client satisfaction while getting deliverable done; 'Deliverable % completion' metrics needed `[ps=0]`
+- [OBS-026] Getting decision maker buy-in and sales close does not mean the organization has bought in `[ps=0]`

@@ -12,7 +12,7 @@ era: "1999-2004"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- WEP proven cryptographically broken; replaced by WPA (Wi-Fi Protected Access) standard in 2003 `[ps=5]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]
-- WEP passwords must be converted into hexadecimal — practical user friction point noted `[ps=2]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]
+- WEP passwords must be converted into hexadecimal — practical user friction point noted `[ps=-1]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]
+- WEP proven cryptographically broken; replaced by WPA (Wi-Fi Protected Access) standard in 2003 `[ps=-1]` — [[study-2001-living-with-windows-xp-media-player-and-wireless-s-02f8a8]]

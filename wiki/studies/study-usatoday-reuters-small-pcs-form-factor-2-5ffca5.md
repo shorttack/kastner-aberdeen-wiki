@@ -16,11 +16,11 @@ source_file: "USATODAY.com-Small-is-huge-in-PCs-these-days.webarchive"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.25
 prescience_obs_count: 6
 ---
 
@@ -51,9 +51,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] The next form factor battles are beginning to be fought in the living room `[ps=4]`
-- [OBS-002] Factors including size and decor suddenly matter a lot `[ps=4]`
-- [OBS-006] Gateway, Sony, HP and a handful of lesser-known manufacturers leading the charge to shrink the PC `[ps=2]`
+- [OBS-001] The next form factor battles are beginning to be fought in the living room `[ps=5]`
+- [OBS-002] Factors including size and decor suddenly matter a lot `[ps=5]`
+- [OBS-004] 32.1 million units expected by 2008 `[ps=4]`
+- [OBS-006] Gateway, Sony, HP and a handful of lesser-known manufacturers leading the charge to shrink the PC `[ps=3]`
 - [OBS-003] 1.2 million units shipped in 2003 `[ps=0]`
-- [OBS-004] 32.1 million units expected by 2008 `[ps=0]`
 - [OBS-005] Champagne gold-exterior Gateway 901 Family Room Media Center costs between $1,000 and $2,000 `[ps=0]`

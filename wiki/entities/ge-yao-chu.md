@@ -12,9 +12,9 @@ status: "unknown"
 successor: ""
 years_active: "1950s-1960s"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Dr. Ge Yao Chu
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Chu was 'major player at the company' producing 'much of the fine work,' yet mentioned only once in 'Lessons' — Trantanella criticism — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]
+- Chu was 'major player at the company' producing 'much of the fine work,' yet mentioned only once in 'Lessons' — Trantanella criticism `[ps=0]` — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]

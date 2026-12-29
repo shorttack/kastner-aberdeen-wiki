@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "Fujitsu (wholly owned subsidiary 1997 for $878M); exited mainframes 2000"
 years_active: "1970-1997"
 occurrence_count: 10
-prescience_max: 3.0
+prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -41,8 +41,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Primary IBM-compatible mainframe alternative; competitive pricing against IBM; focused on existing IBM mainframe customer base `[ps=3]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
-- Amdahl Corporation dissolved in 2000; ceased mainframe operations; Fujitsu absorbed remaining assets `[ps=3]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
-- Viable alternative mainframe vendor with Millennium series; competitive with IBM S/390 `[ps=2]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
-- Amdahl is NT/mainframe integration specialist not just mainframe maker; EnVista line with ESCON channel for mainframe connectivity `[ps=2]` — [[study-ntpspr~1-728dc3]]
+- Amdahl is NT/mainframe integration specialist not just mainframe maker; EnVista line with ESCON channel for mainframe connectivity `[ps=3.5]` — [[study-ntpspr~1-728dc3]]
+- Viable alternative mainframe vendor with Millennium series; competitive with IBM S/390 `[ps=3]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
 - 30% vs 45% for PC-clone manufacturers `[ps=0]` — [[study-nti-9-mainframe-role-1993-77fc40]]
+- Primary IBM-compatible mainframe alternative; competitive pricing against IBM; focused on existing IBM mainframe customer base `[ps=-1]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
+- Amdahl Corporation dissolved in 2000; ceased mainframe operations; Fujitsu absorbed remaining assets `[ps=-1]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]

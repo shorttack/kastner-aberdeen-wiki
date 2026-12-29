@@ -12,9 +12,9 @@ era: "1995-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Internet Commerce / Service-Oriented Internet
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Internet is a 'truly dog-eat-dog competitive world' — survival requires real-time customer-engagement infrastructure — [[study-portal-software-infranet-real-time-billing-742af3]]
+- Internet is a 'truly dog-eat-dog competitive world' — survival requires real-time customer-engagement infrastructure `[ps=4]` — [[study-portal-software-infranet-real-time-billing-742af3]]

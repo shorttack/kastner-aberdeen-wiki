@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 0.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- predicted `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- predicted `[ps=5]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - confirmed `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - $28-$67/unit `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - ~300M units `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]

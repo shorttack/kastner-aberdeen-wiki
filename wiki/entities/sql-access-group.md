@@ -12,7 +12,7 @@ status: "merged"
 successor: "Merged into X/Open (1995)"
 years_active: "1989-1995"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- database-interoperability-standard `[ps=3]` — [[study-aberdeen-dops-distributed-open-prod-syst-cbae77]]
+- database-interoperability-standard `[ps=-1]` — [[study-aberdeen-dops-distributed-open-prod-syst-cbae77]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.44
+prescience_mean: 3.56
 prescience_obs_count: 30
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-028] Revenue increase via new sales channel; competitive advantage; cost reduction via process efficiency; fear of being perceived as behind the times `[ps=5]`
+- [OBS-013] Internet threatens to outflank highly profitable VANs; EDI/VAN integrators must embrace internet to survive `[ps=5]`
 - [OBS-001] $2.6 billion in 1996 to $220+ billion by 2001 `[ps=4]`
 - [OBS-002] $8 billion in 1997 to $327 billion in 2002 `[ps=4]`
-- [OBS-005] IS decision-makers receive hundreds of calls yearly from professional services providers; it is a buyers market `[ps=4]`
-- [OBS-008] Product immaturity; inexperience at professional services level; lack of standards; legacy integration issues; fear of disclosure; cost barriers `[ps=4]`
+- [OBS-007] One to two years away from one-stop shop EC implementation; today individual suppliers provide 80-90% of required functionality `[ps=4]`
 - [OBS-009] E-commerce systems should be considered to last at best only a few years; highly dynamic entity `[ps=4]`
 - [OBS-012] He who lingers is lost; companies hesitating to adopt full-blown EC strategy may find themselves trailing competitors `[ps=4]`
-- [OBS-013] Internet threatens to outflank highly profitable VANs; EDI/VAN integrators must embrace internet to survive `[ps=4]`
-- [OBS-026] Microsoft is not intent on becoming a major market force in professional services; will stick to selling software licenses `[ps=4]`
-- [OBS-029] Secure internet-based EC servers; sales capture/fulfillment automation; call center streamlining; supply chain streamlining `[ps=4]`
-- [OBS-004] PC home penetration still less than 50% `[ps=3]`
-- [OBS-006] $2000 to $5000 per day per consultant for strategy and process reengineering; $750 to $3000 per day for implementation and support `[ps=3]`
-- [OBS-010] Enterprises with EDI origin generally quicker to understand internet EC due to legacy/systems integration experience `[ps=3]`
 - [OBS-025] Fewer than 1000 employees; baby among big three EDI/VAN integrators; lead in PC-based EDI `[ps=3]`
 - [OBS-030] Pronounced lack of skilled personnel; marketplace immaturity; solution immaturity (scalability/availability/security); real and perceived web stability concerns `[ps=3]`
-- [OBS-007] One to two years away from one-stop shop EC implementation; today individual suppliers provide 80-90% of required functionality `[ps=2]`
-- [OBS-011] Infrastructure skills foremost; then architectural design; then installation; then integration/customization; then EDI/security/benchmarking `[ps=2]`
-- [OBS-014] ERP providers have the best way in to the enterprise for EC services `[ps=2]`
+- [OBS-026] Microsoft is not intent on becoming a major market force in professional services; will stick to selling software licenses `[ps=1]`
 - [OBS-003] Less than 15% of users within an organization `[ps=0]`
+- [OBS-005] IS decision-makers receive hundreds of calls yearly from professional services providers; it is a buyers market `[ps=0]`
+- [OBS-014] ERP providers have the best way in to the enterprise for EC services `[ps=0]`
 - [OBS-015] 120000 professionals in Global Services; 10000 dedicated to E-business `[ps=0]`
 - [OBS-016] $6.2 billion `[ps=0]`
 - [OBS-017] $5.4 billion; 40% of company revenue `[ps=0]`
 - [OBS-018] 10000+ consultants in 55 countries; $5.6B in sales `[ps=0]`
 - [OBS-019] Running in 7000+ companies worldwide including Microsoft IBM and General Motors `[ps=0]`
 - [OBS-020] Joint venture with Intel (Pandesic LLC) announced August 1997 to bring SAP applications to mid-range and small enterprises `[ps=0]`
+- [OBS-021] 70% of new business internet-related in 1997; up from 50% in 1996 `[ps=0]`
+- [OBS-022] E-commerce only 2% of revenues in 1997 `[ps=0]`
+- [OBS-023] 2000 service professionals dedicated to E-commerce; only IBM claims more `[ps=0]`
+- [OBS-024] Number two EDI/VAN integrator; most progressive in moving to Internet/EDI; second in size only to GEIS `[ps=0]`
+- [OBS-027] OEMs; Software Solution Suppliers (SSPs); Independent Professional Services Providers (IPSPs); EDI/VAN integrators `[ps=0]`
+- [OBS-004] PC home penetration still less than 50% `[ps=-1]`
+- [OBS-006] $2000 to $5000 per day per consultant for strategy and process reengineering; $750 to $3000 per day for implementation and support `[ps=-1]`

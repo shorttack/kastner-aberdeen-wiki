@@ -16,11 +16,11 @@ source_file: "2000 Oracle The e-Business Supply Chain_ Meeting Cu...r Requiremen
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.08
+prescience_mean: 4.43
 prescience_obs_count: 13
 ---
 
@@ -53,16 +53,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Oracle E-Business Suite 12.2.15 released 2025; support extended through 2035; still widely deployed enterprise platform `[ps=5]`
-- [OBS-013] Ariba acquired by SAP for $4.3 billion in 2012; became SAP Ariba — major supply chain platform `[ps=5]`
+- [OBS-003] Must support demand-driven business procedures `[ps=5]`
+- [OBS-004] Must provide a common data model for the entire supply chain `[ps=5]`
+- [OBS-005] Must enable extensive reporting, analysis, and planning `[ps=5]`
 - [OBS-001] Must be built on Internet computing architecture `[ps=4]`
 - [OBS-002] Must enable universal self-service access `[ps=4]`
-- [OBS-003] Must support demand-driven business procedures `[ps=4]`
-- [OBS-004] Must provide a common data model for the entire supply chain `[ps=4]`
-- [OBS-005] Must enable extensive reporting, analysis, and planning `[ps=4]`
-- [OBS-006] Must support integration with vital business systems `[ps=4]`
-- [OBS-007] Must provide an open platform for communication, transactions, and collaboration across the entire supply chain `[ps=4]`
-- [OBS-008] Must deliver modular or component-based solutions `[ps=4]`
 - [OBS-009] Well positioned to deliver comprehensive, fully integrated Internet-based e-Business supply-chain solution `[ps=4]`
 - [OBS-010] e-Business winners will leverage Internet to build dynamic supply nets — assembling and adjusting supply chains for rapid response to customer demand `[ps=4]`
-- [OBS-011] Oracle positioned as comprehensive e-Business supply chain leader over next 5 years `[ps=3]`
+- [OBS-006] Must support integration with vital business systems `[ps=-1]`
+- [OBS-007] Must provide an open platform for communication, transactions, and collaboration across the entire supply chain `[ps=-1]`
+- [OBS-008] Must deliver modular or component-based solutions `[ps=-1]`
+- [OBS-011] Oracle positioned as comprehensive e-Business supply chain leader over next 5 years `[ps=-1]`
+- [OBS-012] Oracle E-Business Suite 12.2.15 released 2025; support extended through 2035; still widely deployed enterprise platform `[ps=-1]`
+- [OBS-013] Ariba acquired by SAP for $4.3 billion in 2012; became SAP Ariba — major supply chain platform `[ps=-1]`

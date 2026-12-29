@@ -16,11 +16,11 @@ source_file: "1997 Tandem Object Relational Data Mining Architecture pr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.53
+prescience_mean: 4.38
 prescience_obs_count: 21
 ---
 
@@ -53,24 +53,24 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] Determine what data will likely return best results — precedes algorithm execution `[ps=5]`
-- [OBS-007] Coding the data — formatting data to work best with selected algorithm `[ps=5]`
-- [OBS-012] Compaq acquired Tandem in 1997; ORDM architecture was deprioritized; de facto standard SQL data mining interface goal not achieved; Oracle/Microsoft/Informix did not adopt the standard `[ps=5]`
-- [OBS-020] ServerWare discontinued after Compaq acquisition; NT-based product line did not survive consolidation `[ps=5]`
-- [OBS-021] Tandem Computers acquired by Compaq for approximately $3B in 1997; became NonStop server division `[ps=5]`
-- [OBS-003] Data-manipulation functions integrated into RDBMS; enterprise executes against data directly in warehouse; no flat-file extract required `[ps=4]`
-- [OBS-006] Data scrubbing — removing data and field inconsistencies `[ps=4]`
-- [OBS-008] Algorithm execution and results review; re-tuning model and re-running algorithm iteratively `[ps=4]`
-- [OBS-009] Three initial solutions packages: credit card marketing; micromerchandising (market basket analysis); claims analysis `[ps=4]`
-- [OBS-013] In-database analytics became dominant approach in modern MPP systems (Teradata, Greenplum, Vertica, Snowflake, BigQuery); Tandem's architectural vision proven correct `[ps=4]`
-- [OBS-014] Directional Consulting designs and builds data mining environment within 90 days; charter is knowledge transfer not prolonged engagement; leaves software toolbox `[ps=3]`
-- [OBS-016] Parallel-scalable architecture; 5 integrated data mining partner algorithms; solutions packages with vertical templates; consulting services — end-to-end capability `[ps=3]`
-- [OBS-001] Create de facto standard SQL interface between data mining tools and RDBMS using SQL extensions `[ps=2]`
-- [OBS-004] Scales from SMP to MPP as data mining demands grow; runs on ServerWare/NT or Himalaya servers `[ps=2]`
-- [OBS-018] ORDM increases overall reliability of supplier code; saves data mining suppliers from writing redundant code; encourages more value-added development `[ps=2]`
-- [OBS-019] ORDM on ServerWare/NT will enable cost-sensitive scale from Windows NT to Himalaya in cost-sensitive increments `[ps=2]`
-- [OBS-011] Tandem's ORDM architecture will become an end-to-end enterprise weapon for competitive advantage; Aberdeen believes enterprises can look to it as the standard solution `[ps=1]`
+- [OBS-016] Parallel-scalable architecture; 5 integrated data mining partner algorithms; solutions packages with vertical templates; consulting services — end-to-end capability `[ps=5]`
+- [OBS-019] ORDM on ServerWare/NT will enable cost-sensitive scale from Windows NT to Himalaya in cost-sensitive increments `[ps=5]`
+- [OBS-011] Tandem's ORDM architecture will become an end-to-end enterprise weapon for competitive advantage; Aberdeen believes enterprises can look to it as the standard solution `[ps=4]`
+- [OBS-001] Create de facto standard SQL interface between data mining tools and RDBMS using SQL extensions `[ps=3.5]`
 - [OBS-002] Five data mining partners integrated into ORDM: Angoss (KnowledgeSEEKER); Data Distilleries (Data Surveyor); Magnify (PATTERN:Detect/Profit); NeoVista (Decision Series); Syllogic (DM Tool/MP) `[ps=0]`
 - [OBS-010] Object Relational Data Mining architecture available Q3 1997 on ServerWare/NT and Himalaya; credit card/micromerchandising/claims packages available without SQL extensions immediately `[ps=0]`
 - [OBS-015] 98.8% scalability across 112 CPUs in TPC-C benchmark — cited from Aberdeen 1994 Product Viewpoint on Himalaya K10000 `[ps=0]`
 - [OBS-017] $360M+ annual software sales cited; key accounts in finance/insurance/retail/telecoms `[ps=0]`
+- [OBS-018] ORDM increases overall reliability of supplier code; saves data mining suppliers from writing redundant code; encourages more value-added development `[ps=0]`
+- [OBS-003] Data-manipulation functions integrated into RDBMS; enterprise executes against data directly in warehouse; no flat-file extract required `[ps=-1]`
+- [OBS-004] Scales from SMP to MPP as data mining demands grow; runs on ServerWare/NT or Himalaya servers `[ps=-1]`
+- [OBS-005] Determine what data will likely return best results — precedes algorithm execution `[ps=-1]`
+- [OBS-006] Data scrubbing — removing data and field inconsistencies `[ps=-1]`
+- [OBS-007] Coding the data — formatting data to work best with selected algorithm `[ps=-1]`
+- [OBS-008] Algorithm execution and results review; re-tuning model and re-running algorithm iteratively `[ps=-1]`
+- [OBS-009] Three initial solutions packages: credit card marketing; micromerchandising (market basket analysis); claims analysis `[ps=-1]`
+- [OBS-012] Compaq acquired Tandem in 1997; ORDM architecture was deprioritized; de facto standard SQL data mining interface goal not achieved; Oracle/Microsoft/Informix did not adopt the standard `[ps=-1]`
+- [OBS-013] In-database analytics became dominant approach in modern MPP systems (Teradata, Greenplum, Vertica, Snowflake, BigQuery); Tandem's architectural vision proven correct `[ps=-1]`
+- [OBS-014] Directional Consulting designs and builds data mining environment within 90 days; charter is knowledge transfer not prolonged engagement; leaves software toolbox `[ps=-1]`
+- [OBS-020] ServerWare discontinued after Compaq acquisition; NT-based product line did not survive consolidation `[ps=-1]`
+- [OBS-021] Tandem Computers acquired by Compaq for approximately $3B in 1997; became NonStop server division `[ps=-1]`

@@ -16,11 +16,11 @@ source_file: "AberdeenMaxtorToolDemo_03-2.swf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 4.0
+prescience_max: 4.5
+prescience_mean: null
 prescience_obs_count: 12
 ---
 
@@ -51,17 +51,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] SWF binary format requires Flash Player to render; Flash EOL means the demo is no longer playable without emulation (e.g. Ruffle); historical artifact of early interactive content marketing `[ps=5]`
-- [OBS-001] Macromedia Flash 6 compressed binary SWF; binary file — direct text extraction not possible `[ps=4]`
-- [OBS-002] Early example (2003) of interactive analyst/consulting content as a sales tool; demonstrates Aberdeen's willingness to create interactive digital deliverables for clients `[ps=4]`
-- [OBS-003] Visualization of storage pyramid tiers positioning SATA/ATA midline drives between FC high-end storage and desktop/tape storage `[ps=4]`
-- [OBS-005] Interactive analyst-created content tools will become standard in enterprise technology marketing; ROI/TCO visualization tools prove value to buyers `[ps=4]`
-- [OBS-006] Adobe Flash reached end-of-life December 31 2020; all major browsers removed Flash support; billions of SWF files became inaccessible `[ps=4]`
-- [OBS-007] Interactive ROI/TCO tools survived and thrived as SaaS-based web applications built in HTML5/JavaScript; Gartner Forrester and vendor marketing teams now standard users of interactive assessment tools `[ps=4]`
-- [OBS-011] Aberdeen Group functioning not just as analyst/researcher but as interactive content production studio; unusual for analyst firm in 2003 `[ps=3]`
-- [OBS-004] Likely includes ILM/cost comparison elements consistent with the white paper; ROI/TCO visualization of midline storage savings `[ps=0]`
+- [OBS-004] Likely includes ILM/cost comparison elements consistent with the white paper; ROI/TCO visualization of midline storage savings `[ps=4.5]`
+- [OBS-002] Early example (2003) of interactive analyst/consulting content as a sales tool; demonstrates Aberdeen's willingness to create interactive digital deliverables for clients `[ps=0]`
 - [OBS-008] Sales enablement tool for Maxtor CMO Stephen DiFranco's midline storage initiative; used in press/analyst interactions and at trade shows to visualize storage hierarchy `[ps=0]`
 - [OBS-010] Corresponds to 'Pools of Storage Decision Tool' and/or 'Competitive Value Prospect Tool' described in Attachment A of engagement letter; part of Phase 2 toolkit deliverables `[ps=0]`
 - [OBS-012] Interactive demo served as a tangible visual anchor for the abstract 'Pools of Storage' concept; made the four-tier storage hierarchy concrete and communicable `[ps=0]`
+- [OBS-001] Macromedia Flash 6 compressed binary SWF; binary file — direct text extraction not possible `[ps=-1]`
+- [OBS-003] Visualization of storage pyramid tiers positioning SATA/ATA midline drives between FC high-end storage and desktop/tape storage `[ps=-1]`
+- [OBS-005] Interactive analyst-created content tools will become standard in enterprise technology marketing; ROI/TCO visualization tools prove value to buyers `[ps=-1]`
+- [OBS-006] Adobe Flash reached end-of-life December 31 2020; all major browsers removed Flash support; billions of SWF files became inaccessible `[ps=-1]`
+- [OBS-007] Interactive ROI/TCO tools survived and thrived as SaaS-based web applications built in HTML5/JavaScript; Gartner Forrester and vendor marketing teams now standard users of interactive assessment tools `[ps=-1]`
+- [OBS-009] SWF binary format requires Flash Player to render; Flash EOL means the demo is no longer playable without emulation (e.g. Ruffle); historical artifact of early interactive content marketing `[ps=-1]`
+- [OBS-011] Aberdeen Group functioning not just as analyst/researcher but as interactive content production studio; unusual for analyst firm in 2003 `[ps=-1]`
 - [OBS-013] Early example of interactive analyst content as sales enablement tool; Aberdeen-created for Maxtor CMO DiFranco
 - [OBS-014] Enterprise storage pyramid visualization; FC vs midline ATA vs desktop drive positioning; ILM tier hierarchy

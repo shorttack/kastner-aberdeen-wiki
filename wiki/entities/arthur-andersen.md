@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "dissolved 2002 post-Enron"
 years_active: "1913-2002"
 occurrence_count: 6
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -35,7 +35,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Arthur Andersen dissolved 2002 following Enron accounting scandal `[ps=5]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
-- Dissolved 2002 following Enron accounting scandal conviction `[ps=5]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - Cited as a collaboration user that was both technologically sophisticated and organizationally sophisticated. `[ps=0]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
 - First venture investment by Arthur Andersen audit partnership in firm history `[ps=0]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
+- Arthur Andersen dissolved 2002 following Enron accounting scandal `[ps=-1]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
+- Dissolved 2002 following Enron accounting scandal conviction `[ps=-1]` — [[study-aberdeen-1997-acceleratedsap-strategy]]

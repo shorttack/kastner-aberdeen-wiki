@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.17
+prescience_mean: 4.19
 prescience_obs_count: 45
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] IE's long-term viability was questionable regardless of IT outcome — the PC distribution industry was consolidating to 2-3 major players `[ps=5]`
-- [OBS-014] AS/400 was a viable platform for distribution in 1994 with strong RPG developer ecosystem and proven reliability `[ps=5]`
 - [OBS-015] AS/400 platform would remain viable for distribution applications well beyond IE's planning horizon `[ps=5]`
-- [OBS-016] IBM AS/400 (now IBM i) remains active and supported in 2025 — over 30 years after IE case; still widely used in distribution `[ps=5]`
-- [OBS-027] Client-server became the dominant enterprise architecture by late 1990s before evolving to web-based and then cloud architectures `[ps=5]`
-- [OBS-031] SAP became the dominant enterprise ERP system globally; evolved from R/3 to ECC to S/4HANA `[ps=5]`
-- [OBS-034] Tech Data merged with SYNNEX in 2021 to form TD SYNNEX — the other surviving major distributor `[ps=5]`
-- [OBS-036] PC distribution industry consolidating from 10+ players to 2-3 major full-line distributors; mid-tier players being squeezed by margin compression `[ps=5]`
-- [OBS-039] Enterprise systems integration in 1994 was inherently high-risk — industry failure rates for large IT transformations exceeded 50% `[ps=5]`
-- [OBS-041] RPG programming language had a mature but shrinking developer pool in 1994 — finding RPG talent was increasingly difficult `[ps=5]`
-- [OBS-042] IE's market share was declining as Ingram Micro and Tech Data gained share through scale advantages and lower margins `[ps=5]`
-- [OBS-045] Even with successful IT implementation IE would likely have been acquired or dissolved due to structural industry dynamics — IT was necessary but not sufficient for survival `[ps=5]`
-- [OBS-009] Option 2 (build new client-server system while maintaining legacy) was the best strategic choice among the three options presented `[ps=4]`
-- [OBS-012] MicroAge filed for bankruptcy on April 13, 2000 — another mid-tier PC distributor eliminated by consolidation `[ps=4]`
-- [OBS-017] HP 3000 was already in decline by 1994 — losing market share and developer support `[ps=4]`
-- [OBS-020] Upgrading MSD (Issue 1) was not the right course: building a new system on so poor a foundation was an enormous business risk, and Option 2, the interim CDF/1 and CDF/2 systems, was the right option to pursue `[ps=4]`
-- [OBS-026] Client-server architecture was the correct strategic direction for IE — replacing terminal-based AS/400 applications with modern interfaces `[ps=4]`
-- [OBS-029] IE revenue approximately $3 billion in 1993 — peak before decline `[ps=4]`
-- [OBS-030] SAP R/3 (Option 3) was evaluated but deemed too risky and expensive for IE — implementation timeline would exceed IE's survival window `[ps=4]`
+- [OBS-017] HP 3000 was already in decline by 1994 — losing market share and developer support `[ps=5]`
+- [OBS-005] IE's fundamental strategic error was pursuing a reseller/value-added model rather than low-cost distributor model as industry consolidated `[ps=4]`
+- [OBS-010] IE's long-term viability was questionable regardless of IT outcome — the PC distribution industry was consolidating to 2-3 major players `[ps=4]`
 - [OBS-032] Ingram Micro was the largest PC distributor — exemplified the low-cost high-volume model that was winning `[ps=4]`
-- [OBS-025] Andersen's Application Software Factory (ASF) methodology was a reasonable development approach — standard for large SI engagements of the era `[ps=3]`
-- [OBS-033] Ingram Micro survived as a leading distributor until acquired by Platinum Equity in 2021 for $7.2B — validating the full-line distributor model `[ps=3]`
-- [OBS-013] Inacom filed for bankruptcy on June 16, 2000 — third mid-tier PC distributor eliminated `[ps=1]`
-- [OBS-018] HP announced the end of the HP 3000 on November 14, 2001; HP support ended December 31, 2010 `[ps=1]`
+- [OBS-036] PC distribution industry consolidating from 10+ players to 2-3 major full-line distributors; mid-tier players being squeezed by margin compression `[ps=4]`
+- [OBS-045] Even with successful IT implementation IE would likely have been acquired or dissolved due to structural industry dynamics — IT was necessary but not sufficient for survival `[ps=4]`
+- [OBS-014] AS/400 was a viable platform for distribution in 1994 with strong RPG developer ecosystem and proven reliability `[ps=3.5]`
 - [OBS-001] $3 billion revenue; third-largest US PC distributor behind Ingram Micro and Tech Data `[ps=0]`
+- [OBS-002] Speed of IT implementation was critical — IE needed to transform IT within 12-18 months to survive competitive pressure `[ps=0]`
+- [OBS-003] IE positioned itself as leading-edge technology company — a reseller not just a distributor `[ps=0]`
+- [OBS-004] IE lacked internal IT competency to execute a major systems transformation without external help `[ps=0]`
+- [OBS-006] Andersen Consulting performed competently on the IE/2000 engagement given the constraints imposed by IE `[ps=0]`
+- [OBS-007] IE owned the IE/2000 project — IE management made all key decisions including scope, timing, and technology choices `[ps=0]`
+- [OBS-008] Andersen's IT Strategy Report was an excellent piece of work — thorough, well-researched, and appropriate for IE's situation `[ps=0]`
+- [OBS-009] Option 2 (build new client-server system while maintaining legacy) was the best strategic choice among the three options presented `[ps=0]`
+- [OBS-011] IE sold its distribution businesses to Ingram Micro and GE Capital in July 1997; Xerox completed its purchase of the remaining company on May 20, 1998 `[ps=0]`
+- [OBS-019] MSD was IE's order management system on the HP 3000, a highly modified and largely undocumented version of an MTI package, in a poor state of construction and disrepair `[ps=0]`
+- [OBS-020] Upgrading MSD (Issue 1) was not the right course: building a new system on so poor a foundation was an enormous business risk, and Option 2, the interim CDF/1 and CDF/2 systems, was the right option to pursue `[ps=0]`
+- [OBS-021] Andersen's resignation from the IE/2000 project was justified given IE's failure to meet commitments and changing project conditions `[ps=0]`
+- [OBS-022] IE repeatedly changed project scope and requirements — a key factor in IE/2000 difficulties `[ps=0]`
+- [OBS-023] Andersen's work product quality was comparable to industry standards for major SI firms based on Aberdeen's research across 7 major SI firms `[ps=0]`
+- [OBS-024] Andersen's staffing levels and expertise were appropriate for the IE/2000 engagement scope `[ps=0]`
+- [OBS-025] Andersen's Application Software Factory (ASF) methodology was a reasonable development approach — standard for large SI engagements of the era `[ps=0]`
+- [OBS-026] Client-server architecture was the correct strategic direction for IE — replacing terminal-based AS/400 applications with modern interfaces `[ps=0]`

@@ -12,7 +12,7 @@ era: "1994-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- CMOS processors replacing bipolar: dramatically reduced cost and power consumption; foundational to mainframe price/performance competitiveness `[ps=5]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
-- New generation mainframes: dramatically lower priced, less bulky, no plumbing required, substantially less electricity `[ps=4]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
+- New generation mainframes: dramatically lower priced, less bulky, no plumbing required, substantially less electricity `[ps=-1]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
+- CMOS processors replacing bipolar: dramatically reduced cost and power consumption; foundational to mainframe price/performance competitiveness `[ps=-1]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]

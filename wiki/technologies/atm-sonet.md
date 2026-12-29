@@ -12,7 +12,7 @@ era: "1991-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Enterprise users investigating migration to ATM and SONET for high-speed on-demand multimedia LAN/WAN `[ps=2]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
-- Must secure ATM technology to meet proposed ATM-enabled upgrade in timely fashion `[ps=2]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
+- Must secure ATM technology to meet proposed ATM-enabled upgrade in timely fashion `[ps=4]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
+- Enterprise users investigating migration to ATM and SONET for high-speed on-demand multimedia LAN/WAN `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]

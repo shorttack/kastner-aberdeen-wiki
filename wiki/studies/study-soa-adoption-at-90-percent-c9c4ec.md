@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 3.75
 prescience_obs_count: 8
 ---
 
@@ -51,11 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-003] SOA is broadly seen as a real technology step forward, with the largest companies, who have the biggest integration problems, leading the way. `[ps=5]`
 - [OBS-005] Enterprise SOA — a suite of middleware for mission-critical and complex installations, best suited for mid-to-large companies. `[ps=5]`
-- [OBS-002] Redesigning business processes, high IT integration costs, and customization challenges are eating up 40% of the IT budget in integration expenditures. `[ps=4]`
-- [OBS-003] SOA is broadly seen as a real technology step forward, with the largest companies, who have the biggest integration problems, leading the way. `[ps=4]`
-- [OBS-007] By 2015-2020, SOA and ESBs were largely displaced by REST microservices, cloud-native API gateways (AWS API Gateway, Kong, Apigee), and iPaaS (MuleSoft, Boomi, Workato) — though integration still consumed a sizeable portion of IT budgets, validating the underlying Kastner thesis that integration is structurally expensive. `[ps=4]`
-- [OBS-008] Multiple industry surveys (Salesforce MuleSoft State of Integration, Gartner, IDC) show integration consuming 25-40% of IT spend through 2023 — Kastner's 40% figure remained durable as the approximate integration-tax on enterprise IT. `[ps=4]`
 - [OBS-004] SOA 'light' — based on open-source programs and industry standards, best suited for small companies, lightweight integration, and simple web services such as employee self-service. `[ps=3]`
-- [OBS-006] SOA ERP — an approach that offers mid-size and some large companies an entry to SOA via extensions to enterprise-resource-planning application software. `[ps=3]`
-- [OBS-001] Nine of every 10 companies are adopting or have adopted service-oriented architectures and will exit 2006 with SOA planning, design, and programming experience. `[ps=1]`
+- [OBS-001] Nine of every 10 companies are adopting or have adopted service-oriented architectures and will exit 2006 with SOA planning, design, and programming experience. `[ps=2]`
+- [OBS-002] Redesigning business processes, high IT integration costs, and customization challenges are eating up 40% of the IT budget in integration expenditures. `[ps=-1]`
+- [OBS-006] SOA ERP — an approach that offers mid-size and some large companies an entry to SOA via extensions to enterprise-resource-planning application software. `[ps=-1]`
+- [OBS-007] By 2015-2020, SOA and ESBs were largely displaced by REST microservices, cloud-native API gateways (AWS API Gateway, Kong, Apigee), and iPaaS (MuleSoft, Boomi, Workato) — though integration still consumed a sizeable portion of IT budgets, validating the underlying Kastner thesis that integration is structurally expensive. `[ps=-1]`
+- [OBS-008] Multiple industry surveys (Salesforce MuleSoft State of Integration, Gartner, IDC) show integration consuming 25-40% of IT spend through 2023 — Kastner's 40% figure remained durable as the approximate integration-tax on enterprise IT. `[ps=-1]`

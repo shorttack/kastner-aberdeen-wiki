@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.35
+prescience_max: 5.0
+prescience_mean: 4.17
 prescience_obs_count: 130
 ---
 
@@ -53,24 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] In Figure 3, note that higher user satisfaction and quicker business reaction rate considerably higher than improving IT or merely lowering costs. `[ps=4]`
-- [OBS-010] Also note that Best in Class organizations have governance processes in place to focus on line-of-business user satisfaction. `[ps=4]`
-- [OBS-014] The browser is now the common denominator for delivering application functionality, and most companies represented in the Aberdeen survey are already building and delivering composite browser-based and portal applications, much more so than non browser-based applications (Figure 4). `[ps=4]`
-- [OBS-020] This supports a key finding from our recent _Legacy Application Modernization Benchmark Report_ , in which we found that **Best in Class organizations had strong enterprise-wide buy-in for SOA** . `[ps=4]`
-- [OBS-025] Half of large companies take the Enterprise SOA approach while 53% of small organizations prefer SOA Lite, which is not a surprise given the resource constraints that are endemic among small companies. `[ps=4]`
-- [OBS-028] To become even better, Best in Class organizations must build the experience level of their IT staff through training and via the expertise of services partners. `[ps=4]`
-- [OBS-029] Indeed, Best in Class organizations recognize this, which is why they are more likely to target composite application development at supply chain and customerfacing functions. `[ps=4]`
-- [OBS-030] **Invest in the development tools needed for the long term.** One key finding is that the design, software development, testing, quality assurance, and deployment technology and methods that worked with earlier application development methodologies are not optimized for composite application development. `[ps=4]`
-- [OBS-033] Best in Class organizations were the least likely of the three Competitive Framework groups to bring in outside help to enhance internal composite application development skills. `[ps=4]`
-- [OBS-002] Best in Class firms realize the inadequacy of their present development tools and are actively investing in new composite development technology. `[ps=3]`
-- [OBS-018] Best in Class enterprises identified in previous studies are installing certain suites of SOA capabilities that are mandatory in the long run but can be skipped on a single project: registry/repository, enterprise service bus, security, management, and governance. `[ps=3]`
-- [OBS-026] Most large and mid-size organizations have implemented or are planning to install **enterprise service bus (ESB)** middleware (Figure 7). `[ps=3]`
-- [OBS-034] Industry Average companies take, on average, about twice as long as the Best in Class to complete a composite application project. `[ps=3]`
-- [OBS-036] Most Best in Class and Industry Average companies cited higher user satisfaction and quicker enterprise reaction to competitive pressures as benefits from composite application development. `[ps=3]`
-- [OBS-019] Given that the objective is to reduce the 40% of IT budget spent on integration, we are confident that the early investments in entire suites of SOA management and operational capabilities will be recovered quickly, and at the lowest life-cycle costs. `[ps=2]`
-- [OBS-035] Unlike Best in Class firms represented in the Aberdeen survey, Industry Average and Laggard companies are more likely to develop composite applications for many business processes. `[ps=2]`
-- [OBS-045] 40% `[ps=2]`
+- [OBS-030] **Invest in the development tools needed for the long term.** One key finding is that the design, software development, testing, quality assurance, and deployment technology and methods that worked with earlier application development methodologies are not optimized for composite application development. `[ps=5]`
+- [OBS-028] To become even better, Best in Class organizations must build the experience level of their IT staff through training and via the expertise of services partners. `[ps=4.5]`
+- [OBS-019] Given that the objective is to reduce the 40% of IT budget spent on integration, we are confident that the early investments in entire suites of SOA management and operational capabilities will be recovered quickly, and at the lowest life-cycle costs. `[ps=3]`
 - [OBS-001] Here are three key findings from our research for this report: `[ps=0]`
+- [OBS-002] Best in Class firms realize the inadequacy of their present development tools and are actively investing in new composite development technology. `[ps=0]`
 - [OBS-003] Simpler integration with the technology infrastructure and a key to easier and faster platform consolidation (Figure 2). `[ps=0]`
 - [OBS-005] detail how leading, that is, Best in Class, companies are facing the issue of building composite applications, and how their approaches lead them to perform better than Industry Average and Laggard companies within Aberdeen’s Competitive Framework. `[ps=0]`
 - [OBS-009] Best in Class organizations scored higher than the average in most of these five categories, which demonstrates that while they recognize the impact composite applications can have on the business, they’re also much more adept at lowering costs while simultane- `[ps=0]`
@@ -78,3 +65,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] ## **Determining the Best in Class** `[ps=0]`
 - [OBS-013] For this report, Aberdeen determined its Best in Class organizations as the best 20% of the survey population with the following quantitative and qualitative characteristics: `[ps=0]`
 - [OBS-016] A second group (Figure 5) is building out an SOA infrastructure with middleware products, `[ps=0]`
+- [OBS-018] Best in Class enterprises identified in previous studies are installing certain suites of SOA capabilities that are mandatory in the long run but can be skipped on a single project: registry/repository, enterprise service bus, security, management, and governance. `[ps=0]`
+- [OBS-021] But half of those taking the SOA ERP route are generating more than 10% ROI from their composite application implementations, while 55% of Enterprise SOA organizations are getting double-digit payback (Figure 6). `[ps=0]`
+- [OBS-023] The survey’s response pool was close to evenly distributed by company size, but the story lines between the three groups (large company: at least $1 billion in annual reve- `[ps=0]`
+- [OBS-024] nue; mid-size: $50 million to $1 billion; small: up to $50 million) reveal some interesting differences. `[ps=0]`
+- [OBS-027] ## **Figure 7: Organizations Investing in Enterprise Service Bus (ESB) Middleware** `[ps=0]`
+- [OBS-031] ## **Best in Class Next Steps** `[ps=0]`
+- [OBS-032] The Best in Class adhere to this more than the Industry Average and Laggard organizations. `[ps=0]`
+- [OBS-037] The key performance indicators (KPIs) that separated leading, or Best in Class, companies from others in composite application development. `[ps=0]`
+- [OBS-038] High technology and software manufacturers represented 19% of the sample, followed by finance/banking/accounting (9%); public sector organizations (9%); transportation/logistics (8%); computer equipment and peripherals (6%); insurance, real estate and legal services (5%); industrial equipment manufacturing (4%); and retail(4%). `[ps=0]`
+- [OBS-039] _**Company size** :_ About 34% of respondents were from large enterprises (annual revenues above US$1 billion); 32% were from midsize enterprises (annual revenues be- `[ps=0]`
+- [OBS-040] tween $50 million and $1 billion); and 34% of respondents were from small businesses (annual revenues of $50 million or less). `[ps=0]`
+- [OBS-001] 40% `[ps=0]`
+- [OBS-002] ~135 enterprises `[ps=0]`

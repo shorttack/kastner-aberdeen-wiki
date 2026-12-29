@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 2.8
+prescience_max: 5.0
+prescience_mean: 2.83
 prescience_obs_count: 42
 ---
 
@@ -51,21 +51,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-041] Leading up to LT market introduction over 2+ year period from Q4-2003 `[ps=4]`
-- [OBS-025] business-adoption-spillover `[ps=3]`
-- [OBS-029] Consumers: highest volume; B2C: second; B2B: lowest `[ps=3]`
-- [OBS-034] US, Canada, Japan, Germany, UK (France/Italy substitute; Mexico optional; China excluded as political case) `[ps=2]`
-- [OBS-037] Addressable consumer market for LT exists at time of introduction; worth pursuing `[ps=2]`
+- [OBS-004] business-only `[ps=5]`
+- [OBS-025] business-adoption-spillover `[ps=4]`
+- [OBS-010] hardware and software must be ubiquitous `[ps=3.5]`
+- [OBS-005] consumer-expansion `[ps=3]`
+- [OBS-037] Addressable consumer market for LT exists at time of introduction; worth pursuing `[ps=3]`
+- [OBS-029] Consumers: highest volume; B2C: second; B2B: lowest `[ps=2.5]`
+- [OBS-007] privacy-and-identity-protection `[ps=2]`
+- [OBS-009] b2b-value-chains `[ps=1.5]`
+- [OBS-002] 10M+ units `[ps=1]`
 - [OBS-001] $150M+ `[ps=0]`
-- [OBS-002] 10M+ units `[ps=0]`
 - [OBS-003] $100 per PC `[ps=0]`
-- [OBS-004] business-only `[ps=0]`
-- [OBS-005] consumer-expansion `[ps=0]`
 - [OBS-006] LT + OS + applications `[ps=0]`
-- [OBS-007] privacy-and-identity-protection `[ps=0]`
 - [OBS-008] b2c-value-chains `[ps=0]`
-- [OBS-009] b2b-value-chains `[ps=0]`
-- [OBS-010] hardware and software must be ubiquitous `[ps=0]`
 - [OBS-011] identity-theft-fear `[ps=0]`
 - [OBS-012] virus-scares `[ps=0]`
 - [OBS-013] intra-family-privacy `[ps=0]`
@@ -76,3 +74,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-018] US; Canada; Japan; Germany; UK; France; Italy; China; Brazil; Mexico `[ps=0]`
 - [OBS-019] 74% `[ps=0]`
 - [OBS-020] political-special-case `[ps=0]`
+- [OBS-021] evolving-with-experience `[ps=0]`
+- [OBS-022] Intel TXT `[ps=0]`

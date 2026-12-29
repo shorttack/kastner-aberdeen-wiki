@@ -12,7 +12,7 @@ era: "1993-1996"
 lifecycle_at_study: "incumbent-flagship"
 lifecycle_current: "superseded"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- halted 12-Dec-1994 `[ps=5]` — [[study-usatoday-maney-pentium-fdiv-kastner-1994-13a035]]
 - down 2% closing $60.625, 16M shares traded `[ps=0]` — [[study-usatoday-maney-pentium-fdiv-kastner-1994-13a035]]
+- halted 12-Dec-1994 `[ps=-1]` — [[study-usatoday-maney-pentium-fdiv-kastner-1994-13a035]]

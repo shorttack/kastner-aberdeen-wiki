@@ -12,9 +12,9 @@ status: "acquired"
 successor: "ASK (1990)/CA (1994)/Actian (renamed)"
 years_active: "1980-present"
 occurrence_count: 15
-prescience_max: 5.0
-prescience_mean: 2.8
-prescience_obs_count: 12
+prescience_max: 4.0
+prescience_mean: 3.0
+prescience_obs_count: 16
 ---
 
 # Ingres Corporation
@@ -45,22 +45,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Ingres sold to ASK Group (1990), CA (1994), spun out (2005), became Actian (2011); acquired by HCL for $330M (2018); Ingres 12.0 active in 2024 `[ps=5]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
 - Admired Ingres's engineering — rated it best-in-class — and watched it lose the market anyway; the report-card scoring could not change the sales outcome. `[ps=4]` — [[study-2026-kastner-database-decade-rdbms]]
 - Described Ingres, painfully, as 'the slow, late vehicle, losing the race' — accurate, and by the author's own admission, a eulogy. `[ps=4]` — [[study-2026-kastner-database-decade-rdbms]]
-- Less visible in market since ASK Computer acquisition `[ps=4]` — [[study-nti-5-development-toolsets-0e71c5]]
-- Aggressive MS-Windows client support; best-in-class client-server dev tools `[ps=3]` — [[study-nti-6-rdbms-technology-48f4aa]]
-- Ingres users extremely satisfied; many Sybase customers would prefer Ingres; no Ingres users reported reliability problems `[ps=2]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
-- Aberdeen predicts Ingres 6.3 as reliable, stable preferred supplier for Bull; Ingres customers show higher loyalty than Sybase `[ps=2]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
-- Ingres, Oracle, Informix all best-in-class; none lacking `[ps=2]` — [[study-nti-6-rdbms-technology-48f4aa]]
-- Ingres version 6 provides all growth path customers can implement today (especially with Knowledge Manager); Cadre/Ingres CASE tools anticipated `[ps=1]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
-- Ingres best-in-class; all others far behind `[ps=1]` — [[study-nti-6-rdbms-technology-48f4aa]]
+- Ingres = slow / late vehicle — losing the race `[ps=4]` — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
+- Ingres Windows 4GL brings technical workstations into commercial use `[ps=4]` — [[study-ingres-windows-4gl-1990-gui-development-tools-75ade0]]
+- Ingres version 6 provides all growth path customers can implement today (especially with Knowledge Manager); Cadre/Ingres CASE tools anticipated `[ps=3]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
+- Ingres Windows 4GL expands the population of who can develop applications `[ps=3]` — [[study-ingres-windows-4gl-1990-gui-development-tools-75ade0]]
+- Ingres can establish leadership in GUI dev tools for commercial platforms — first-mover advantage `[ps=3]` — [[study-ingres-windows-4gl-1990-gui-development-tools-75ade0]]
+- Ingres, Oracle, Informix all best-in-class; none lacking `[ps=3]` — [[study-nti-6-rdbms-technology-48f4aa]]
+- Aggressive MS-Windows client support; best-in-class client-server dev tools `[ps=2]` — [[study-nti-6-rdbms-technology-48f4aa]]
+- Ingres best-in-class; all others far behind `[ps=2]` — [[study-nti-6-rdbms-technology-48f4aa]]
+- Aberdeen predicts Ingres 6.3 as reliable, stable preferred supplier for Bull; Ingres customers show higher loyalty than Sybase `[ps=1]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
 - The author appeared in a TV commercial for Ingres. `[ps=0]` — [[study-2026-kastner-database-decade-rdbms]]
 - Approximately $250 million `[ps=0]` — [[study-nti-6-rdbms-technology-48f4aa]]
+- Ingres users extremely satisfied; many Sybase customers would prefer Ingres; no Ingres users reported reliability problems `[ps=-1]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
+- Ingres sold to ASK Group (1990), CA (1994), spun out (2005), became Actian (2011); acquired by HCL for $330M (2018); Ingres 12.0 active in 2024 `[ps=-1]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
+- Less visible in market since ASK Computer acquisition `[ps=-1]` — [[study-nti-5-development-toolsets-0e71c5]]
 - Ingres -4% (loss) — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
 - Ingres -6% (contraction) — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
-- Ingres = slow / late vehicle — losing the race — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
-- Ingres Windows 4GL expands the population of who can develop applications — [[study-ingres-windows-4gl-1990-gui-development-tools-75ade0]]
-- Ingres Windows 4GL brings technical workstations into commercial use — [[study-ingres-windows-4gl-1990-gui-development-tools-75ade0]]
-- Ingres can establish leadership in GUI dev tools for commercial platforms — first-mover advantage — [[study-ingres-windows-4gl-1990-gui-development-tools-75ade0]]
 - [DEFERRED] — [[study-ingres-windows-4gl-1990-gui-development-tools-75ade0]]

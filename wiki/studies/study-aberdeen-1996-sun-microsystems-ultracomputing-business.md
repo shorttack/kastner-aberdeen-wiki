@@ -16,11 +16,11 @@ source_file: "1996 Sun Microsystems Computer Company_ UltraComputing for Busines
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 4.25
+prescience_max: 4.5
+prescience_mean: 3.3
 prescience_obs_count: 20
 ---
 
@@ -51,23 +51,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Aberdeen forecasts another significant increase in Sun's revenues from commercial accounts for 1996 `[ps=5]`
-- [OBS-004] Sun achieved peak revenues of ~$15B by FY2001; commercial Unix server leadership maintained through late 1990s before internet bust `[ps=5]`
-- [OBS-008] Aberdeen opinion: Sun has again set industry vision for important emerging IS opportunity with Java internet/intranet applications `[ps=5]`
-- [OBS-009] Java became the dominant enterprise application runtime; billions of devices; Oracle acquired Sun for $7.4B largely for Java IP `[ps=5]`
-- [OBS-016] Sun's 'network is the computer' concept derided in mid-1980s is now a de facto standard for distributed information systems design `[ps=5]`
-- [OBS-007] Java has taken the ISV community including industry giants by storm; many business-critical applications expected within following months `[ps=4]`
-- [OBS-010] Three-pillar commercial strategy: BusinessWare (ERP/transactional), Customer Management Solutions, Decision Warehouse (analytics) `[ps=4]`
-- [OBS-011] Ability to efficiently and cost-effectively scale system as needs grow `[ps=4]`
-- [OBS-012] Ability to keep total system availability 7x24 `[ps=4]`
+- [OBS-003] Aberdeen forecasts another significant increase in Sun's revenues from commercial accounts for 1996 `[ps=4.5]`
+- [OBS-008] Aberdeen opinion: Sun has again set industry vision for important emerging IS opportunity with Java internet/intranet applications `[ps=4]`
 - [OBS-017] Pure Unix play with Solaris 2.5 at center stage; no OS identity crisis unlike multi-platform competitors `[ps=4]`
-- [OBS-014] Ability of software packages to work well with total system solution `[ps=3]`
-- [OBS-019] Sun professional services specializes in building links between existing production applications and new distributed Java applets `[ps=3]`
+- [OBS-007] Java has taken the ISV community including industry giants by storm; many business-critical applications expected within following months `[ps=3]`
+- [OBS-006] Other Unix SMP implementations require 15-30% CPU overhead when adding processors; Solaris 2.5 finely tuned for near-linear SMP scaling `[ps=1]`
 - [OBS-001] Over $2 billion in sales from commercial applications market in 1995 `[ps=0]`
 - [OBS-002] $5.1 billion in revenues for 9 months ending March 1996, up nearly 20% over prior year `[ps=0]`
 - [OBS-005] 2x processing power, 5x bandwidth, 20% latency reduction vs prior SPARC architecture `[ps=0]`
-- [OBS-006] Other Unix SMP implementations require 15-30% CPU overhead when adding processors; Solaris 2.5 finely tuned for near-linear SMP scaling `[ps=0]`
 - [OBS-013] Ability to easily manage the system `[ps=0]`
 - [OBS-015] New Internet-based electronic commerce programs announced March 1996; Netra servers for remote e-commerce deployment `[ps=0]`
 - [OBS-018] Sun has contributed to more than a dozen worldwide standards organizations; extensive ISV partner network `[ps=0]`
 - [OBS-020] New Enterprise Server line is totally new design inside and out; not a simple update of older SPARCservers `[ps=0]`
+- [OBS-004] Sun achieved peak revenues of ~$15B by FY2001; commercial Unix server leadership maintained through late 1990s before internet bust `[ps=-1]`
+- [OBS-009] Java became the dominant enterprise application runtime; billions of devices; Oracle acquired Sun for $7.4B largely for Java IP `[ps=-1]`
+- [OBS-010] Three-pillar commercial strategy: BusinessWare (ERP/transactional), Customer Management Solutions, Decision Warehouse (analytics) `[ps=-1]`
+- [OBS-011] Ability to efficiently and cost-effectively scale system as needs grow `[ps=-1]`
+- [OBS-012] Ability to keep total system availability 7x24 `[ps=-1]`
+- [OBS-014] Ability of software packages to work well with total system solution `[ps=-1]`
+- [OBS-016] Sun's 'network is the computer' concept derided in mid-1980s is now a de facto standard for distributed information systems design `[ps=-1]`
+- [OBS-019] Sun professional services specializes in building links between existing production applications and new distributed Java applets `[ps=-1]`

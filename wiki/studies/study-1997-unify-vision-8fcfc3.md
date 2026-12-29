@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.27
+prescience_mean: 3.4
 prescience_obs_count: 25
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Rapidly emerging — vendors must support n-tier for enterprise credibility `[ps=5]`
-- [OBS-006] Reduced deployment costs vs. traditional methods `[ps=4]`
-- [OBS-009] Java will become the dominant enterprise application language within 2-3 years `[ps=4]`
-- [OBS-010] Java achieved dominant enterprise language status by 2000-2001; J2EE became the standard `[ps=4]`
-- [OBS-011] Tools without Java/internet support will become obsolete or lose enterprise relevance `[ps=4]`
-- [OBS-012] PowerBuilder (Sybase) and SQLWindows (Gupta) declined sharply post-2000; 4GL tools displaced by J2EE frameworks `[ps=4]`
-- [OBS-017] Supports client-server and beginning to support three-tier; internet architecture transitional `[ps=4]`
-- [OBS-018] Cross-platform: Windows; Linux; Unix — broad OS coverage `[ps=4]`
-- [OBS-020] Leading Windows RAD tool; strong but at risk from internet transition `[ps=4]`
+- [OBS-025] Microsoft component model cited as important for Windows desktop integration `[ps=5]`
+- [OBS-004] Rapidly emerging — vendors must support n-tier for enterprise credibility `[ps=4]`
+- [OBS-013] VISION positioned to compete as top-tier enterprise development platform if Java roadmap executed `[ps=4]`
 - [OBS-021] Niche Windows/Unix RAD tool; declining relative to PowerBuilder `[ps=4]`
-- [OBS-022] Described as large-scale and rapidly growing; no specific TAM figure cited `[ps=4]`
-- [OBS-023] Enterprises should require Java commitment from toolset vendors before purchasing `[ps=4]`
-- [OBS-025] Microsoft component model cited as important for Windows desktop integration `[ps=4]`
-- [OBS-005] Capable of thousands-of-users deployments; 911 CAD systems cited as example `[ps=3]`
-- [OBS-016] Java embedding on product roadmap; not yet fully delivered `[ps=3]`
-- [OBS-019] Mature 4GL RAD capabilities; forms/report generation; workflow; proven in production `[ps=3]`
-- [OBS-001] High-end 4GL with mature client-server and emerging internet capability `[ps=2]`
+- [OBS-024] Emerging enterprise middleware; VISION should integrate with CORBA for object distribution `[ps=4]`
+- [OBS-011] Tools without Java/internet support will become obsolete or lose enterprise relevance `[ps=3]`
+- [OBS-022] Described as large-scale and rapidly growing; no specific TAM figure cited `[ps=3]`
+- [OBS-023] Enterprises should require Java commitment from toolset vendors before purchasing `[ps=3]`
 - [OBS-002] Critical — toolsets without Java commitment will lose enterprise relevance `[ps=2]`
-- [OBS-015] VISION supports thousands-of-users deployments; mission-critical 911 CAD proven `[ps=2]`
-- [OBS-024] Emerging enterprise middleware; VISION should integrate with CORBA for object distribution `[ps=2]`
-- [OBS-007] Faster competitive-advantage upgrades than alternatives `[ps=1]`
-- [OBS-013] VISION positioned to compete as top-tier enterprise development platform if Java roadmap executed `[ps=1]`
+- [OBS-009] Java will become the dominant enterprise application language within 2-3 years `[ps=2]`
 - [OBS-003] Mature — approaching obsolescence as internet architectures emerge `[ps=0]`
 - [OBS-008] Partial — Java embedding planned but not yet fully implemented at time of study `[ps=0]`
+- [OBS-001] High-end 4GL with mature client-server and emerging internet capability `[ps=-1]`
+- [OBS-005] Capable of thousands-of-users deployments; 911 CAD systems cited as example `[ps=-1]`
+- [OBS-006] Reduced deployment costs vs. traditional methods `[ps=-1]`
+- [OBS-007] Faster competitive-advantage upgrades than alternatives `[ps=-1]`
+- [OBS-010] Java achieved dominant enterprise language status by 2000-2001; J2EE became the standard `[ps=-1]`
+- [OBS-012] PowerBuilder (Sybase) and SQLWindows (Gupta) declined sharply post-2000; 4GL tools displaced by J2EE frameworks `[ps=-1]`
 - [OBS-014] Unify failed to achieve enterprise leadership; accounting fraud scandal 2000; CEO convicted 2003; delisted from Nasdaq; pivoted away from VISION `[ps=-1]`
+- [OBS-015] VISION supports thousands-of-users deployments; mission-critical 911 CAD proven `[ps=-1]`
+- [OBS-016] Java embedding on product roadmap; not yet fully delivered `[ps=-1]`
+- [OBS-017] Supports client-server and beginning to support three-tier; internet architecture transitional `[ps=-1]`
+- [OBS-018] Cross-platform: Windows; Linux; Unix — broad OS coverage `[ps=-1]`
+- [OBS-019] Mature 4GL RAD capabilities; forms/report generation; workflow; proven in production `[ps=-1]`
+- [OBS-020] Leading Windows RAD tool; strong but at risk from internet transition `[ps=-1]`

@@ -27,6 +27,6 @@ prescience_obs_count: 4
 ## Top observations
 
 - HA clusters first (1997 Wolfpack), then performance clusters (late 1997 to 1999) `[ps=5]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
-- Microsoft released MSCS (Wolfpack) in Windows NT 4.0 Enterprise Edition in Q4 1997 as predicted `[ps=5]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
-- More than 100,000 NT/HA servers will have been sold by end 1998 `[ps=2]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
-- NT performance clusters (two 4-way servers) will exceed 20,000 tpmC by early 1999 `[ps=-1]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
+- NT performance clusters (two 4-way servers) will exceed 20,000 tpmC by early 1999 `[ps=4]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
+- More than 100,000 NT/HA servers will have been sold by end 1998 `[ps=0]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
+- Microsoft released MSCS (Wolfpack) in Windows NT 4.0 Enterprise Edition in Q4 1997 as predicted `[ps=-1]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]

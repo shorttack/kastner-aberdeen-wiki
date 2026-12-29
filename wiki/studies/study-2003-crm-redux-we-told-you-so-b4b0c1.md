@@ -16,11 +16,11 @@ source_file: "2003 CRM Redux - We Told You So.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.78
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
@@ -51,13 +51,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] You cannot build a $15 billion industry out of something that does not deliver value; evidence rolling in `[ps=5]`
-- [OBS-006] Global CRM market reached ~$91B by 2025; Salesforce.com alone valued at $200B+; prediction fully vindicated `[ps=5]`
-- [OBS-004] BusinessWeek May 2003 special section on e-business and CRM documented wisdom that CRM delivers value `[ps=4]`
-- [OBS-008] Evidence rolling in from multiple sources (Aberdeen, BusinessWeek, others) showing CRM does deliver ROI `[ps=4]`
+- [OBS-005] You cannot build a $15 billion industry out of something that does not deliver value; evidence rolling in `[ps=4]`
 - [OBS-009] CRM market entering validation phase after hype cycle; evidence-based era beginning `[ps=4]`
-- [OBS-001] $15 billion industry (CRM vendors and solution set) `[ps=3]`
-- [OBS-002] Industry pundits failed to cover bets with primary research; recycled each other's opinions about CRM failures `[ps=3]`
-- [OBS-003] First comprehensive study of a large CRM client base documenting evidence of value delivery `[ps=3]`
-- [OBS-007] Aberdeen positioned primary research with large CRM client base as superior to secondary recycled opinion `[ps=3]`
+- [OBS-002] Industry pundits failed to cover bets with primary research; recycled each other's opinions about CRM failures `[ps=0]`
 - [OBS-010] BusinessWeek, Aberdeen, and others all published CRM and e-business sections in May 2003 `[ps=0]`
+- [OBS-001] $15 billion industry (CRM vendors and solution set) `[ps=-1]`
+- [OBS-003] First comprehensive study of a large CRM client base documenting evidence of value delivery `[ps=-1]`
+- [OBS-004] BusinessWeek May 2003 special section on e-business and CRM documented wisdom that CRM delivers value `[ps=-1]`
+- [OBS-006] Global CRM market reached ~$91B by 2025; Salesforce.com alone valued at $200B+; prediction fully vindicated `[ps=-1]`
+- [OBS-007] Aberdeen positioned primary research with large CRM client base as superior to secondary recycled opinion `[ps=-1]`
+- [OBS-008] Evidence rolling in from multiple sources (Aberdeen, BusinessWeek, others) showing CRM does deliver ROI `[ps=-1]`

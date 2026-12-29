@@ -19,9 +19,9 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # PC Deals Special: Pentium 4 with HyperThreading
@@ -34,10 +34,10 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- [OBS-001] HT technology works by providing hardware support for a second executing compute task. There is still only a single central processor unit (CPU).
-- [OBS-002] uct line as Intel rolls out more speed improvements in 2003. It will cost over $2,000 to get into a richky configured HT machine now, but we forecast 3.06 GHz machin
+- [OBS-001] HT technology works by providing hardware support for a second executing compute task. There is still only a single central processor unit (CPU). `[ps=5]`
+- [OBS-004] We see the HT technology pushing down the product line as Intel rolls out more speed improvements in 2003. `[ps=5]`
+- [OBS-002] uct line as Intel rolls out more speed improvements in 2003. It will cost over $2,000 to get into a richky configured HT machine now, but we forecast 3.06 GHz machin `[ps=0]`
 - [OBS-003] hky configured HT machine now, but we forecast 3.06 GHz machines will be in our $1,350 price band by next April 1st. No fooling! Please take a look at the custom-co
-- [OBS-004] We see the HT technology pushing down the product line as Intel rolls out more speed improvements in 2003.
 - [OBS-005] HT rolled out across Pentium 4 line as predicted: shipped Nov 14 2002 at 3.06 GHz; pushed to 3.2 GHz June 23 2003; became standard across mainstream P4 processors through 2004, reaching sub-$1,350 price bands by April 2003 — exactly as the commentary predicted.
 - [OBS-006] will be in our $1,350 price band by next April 1st.
 - [OBS-007] Confirmed: HT-enabled Pentium 4 systems reached sub-$1,350 price bands by April 2003 as Intel cut chip prices and OEMs integrated HT across product lines; pattern visible in contemporaneous PC Deals weekly price tables.

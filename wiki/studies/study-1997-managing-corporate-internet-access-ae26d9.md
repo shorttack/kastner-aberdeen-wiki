@@ -16,11 +16,11 @@ source_file: "1997 Managing Corporate Internet Access_ A Business Priority wp.pd
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.67
+prescience_mean: 4.2
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] Frame Relay largely replaced by MPLS and broadband internet by mid-2000s; enterprise WAN market shifted to MPLS VPNs; Frame Relay revenues peaked around 2000 `[ps=5]`
-- [OBS-015] ATM largely abandoned by enterprises by early 2000s as IP/Ethernet dominated; planned ATM support for Access Point became moot as ATM market collapsed `[ps=5]`
-- [OBS-018] Throwing bandwidth at network problems is not always the complete solution; proper management of existing bandwidth is essential for maximum utilization `[ps=5]`
-- [OBS-019] Lucent Technologies merged with Alcatel in 2006; Nokia acquired Alcatel-Lucent in 2016; Xedia's Access Point technology was absorbed and eventually superseded by Cisco/Juniper QoS implementations `[ps=5]`
-- [OBS-002] IT managers face increasing pressure to guarantee users access bandwidth for business-critical applications and accurately assign bandwidth charges `[ps=4]`
-- [OBS-005] Web browser with Java presentation for management; ability to monitor usage of traffic classes and bandwidth; relevant as RMON probe equivalent for IT managers `[ps=4]`
-- [OBS-010] Corporate access to internet must be subdivided among many users and applications and managed to ensure business efficiency and business success `[ps=4]`
-- [OBS-011] Fully validated: internet became foundation of business operations by 2000s; bandwidth management (QoS DSCP MPLS WFQ) became standard network engineering practice `[ps=4]`
-- [OBS-012] Network managers need hierarchical classification of flows priority and bandwidth allocation and in-depth buffering for managed internet access `[ps=4]`
-- [OBS-013] QoS became standard in enterprise networking through DSCP/DiffServ WFQ and MPLS QoS; SD-WAN (2014+) represents modern evolution of exactly the dynamic bandwidth allocation Aberdeen described `[ps=4]`
-- [OBS-016] Network managers frequently faced with reduced staff and budget while network grows in strategic importance `[ps=4]`
-- [OBS-006] Aberdeen strongly encourages IT administrators building internet into business strategy to seriously consider adding Xedia's Access Point `[ps=2]`
-- [OBS-014] Xedia uses RISC-based software architecture delivering flexibility and affordability at 50% below connectivity-only solutions with Frame Relay first then ATM support `[ps=2]`
-- [OBS-020] Aberdeen views Class Based Queuing and Xedia's IQ approach as giant step forward in providing quality access and cost savings for internet-centric enterprise networks `[ps=2]`
-- [OBS-001] TCP/IP cannot deliver controlled bandwidth distribution and has no ability to prioritize applications or ensure fair user access to remote resources `[ps=1]`
+- [OBS-010] Corporate access to internet must be subdivided among many users and applications and managed to ensure business efficiency and business success `[ps=5]`
+- [OBS-020] Aberdeen views Class Based Queuing and Xedia's IQ approach as giant step forward in providing quality access and cost savings for internet-centric enterprise networks `[ps=5]`
+- [OBS-006] Aberdeen strongly encourages IT administrators building internet into business strategy to seriously consider adding Xedia's Access Point `[ps=4]`
+- [OBS-018] Throwing bandwidth at network problems is not always the complete solution; proper management of existing bandwidth is essential for maximum utilization `[ps=4]`
+- [OBS-012] Network managers need hierarchical classification of flows priority and bandwidth allocation and in-depth buffering for managed internet access `[ps=3]`
 - [OBS-003] Xedia Access Point currently at 50% below cost of connectivity-only based solutions currently on the market `[ps=0]`
 - [OBS-004] Access Point's IQ software permits IT managers to establish traffic priorities and allocate bandwidth percentages; class defined by IP address range TCP/UDP ports `[ps=0]`
 - [OBS-007] Lucent Technologies acquired Xedia Corporation for $246 million in August 1999; strong validation of Aberdeen's positive assessment `[ps=0]`
 - [OBS-008] Frame Relay cited as most widely used transmission uplink technology currently being selected by ISP customers `[ps=0]`
 - [OBS-017] Access Point can be configured at central site and shipped to enterprise site; supports OSPF2 and RIP2; compatible with installed hubs routers switches `[ps=0]`
+- [OBS-001] TCP/IP cannot deliver controlled bandwidth distribution and has no ability to prioritize applications or ensure fair user access to remote resources `[ps=-1]`
+- [OBS-002] IT managers face increasing pressure to guarantee users access bandwidth for business-critical applications and accurately assign bandwidth charges `[ps=-1]`
+- [OBS-005] Web browser with Java presentation for management; ability to monitor usage of traffic classes and bandwidth; relevant as RMON probe equivalent for IT managers `[ps=-1]`
+- [OBS-009] Frame Relay largely replaced by MPLS and broadband internet by mid-2000s; enterprise WAN market shifted to MPLS VPNs; Frame Relay revenues peaked around 2000 `[ps=-1]`
+- [OBS-011] Fully validated: internet became foundation of business operations by 2000s; bandwidth management (QoS DSCP MPLS WFQ) became standard network engineering practice `[ps=-1]`
+- [OBS-013] QoS became standard in enterprise networking through DSCP/DiffServ WFQ and MPLS QoS; SD-WAN (2014+) represents modern evolution of exactly the dynamic bandwidth allocation Aberdeen described `[ps=-1]`
+- [OBS-014] Xedia uses RISC-based software architecture delivering flexibility and affordability at 50% below connectivity-only solutions with Frame Relay first then ATM support `[ps=-1]`
+- [OBS-015] ATM largely abandoned by enterprises by early 2000s as IP/Ethernet dominated; planned ATM support for Access Point became moot as ATM market collapsed `[ps=-1]`
+- [OBS-016] Network managers frequently faced with reduced staff and budget while network grows in strategic importance `[ps=-1]`
+- [OBS-019] Lucent Technologies merged with Alcatel in 2006; Nokia acquired Alcatel-Lucent in 2016; Xedia's Access Point technology was absorbed and eventually superseded by Cisco/Juniper QoS implementations `[ps=-1]`

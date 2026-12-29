@@ -12,7 +12,7 @@ era: "1950s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Tape; low-speed storage; direct/SAN attached; sequential data access; removable media; low I/O performance `[ps=5]` — [[study-19-maxline-data-timeline-slide-6e6572]]
-- Off-Line Storage / Tape Library; low-speed; removable; sequential; low I/O `[ps=5]` — [[study-19-maxline-data-timeline-slide-6e6572]]
+- Tape; low-speed storage; direct/SAN attached; sequential data access; removable media; low I/O performance `[ps=-1]` — [[study-19-maxline-data-timeline-slide-6e6572]]
+- Off-Line Storage / Tape Library; low-speed; removable; sequential; low I/O `[ps=-1]` — [[study-19-maxline-data-timeline-slide-6e6572]]

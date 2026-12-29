@@ -16,11 +16,11 @@ source_file: "1998 CIS Report customer interaction software.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.15
+prescience_mean: 4.3
 prescience_obs_count: 18
 ---
 
@@ -52,20 +52,20 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-004] Web-architected CIS represents the future of the market `[ps=5]`
-- [OBS-005] Salesforce.com founded 1999; validated SaaS CRM thesis; IPO 2004; became market leader `[ps=5]`
-- [OBS-008] Siebel acquired by Oracle for $5.85B in 2006 `[ps=5]`
-- [OBS-009] Nortel acquired Clarify for $2.1B in October 1999 `[ps=5]`
+- [OBS-011] Core established module; market leaders competing on integration depth `[ps=5]`
+- [OBS-012] Customer support/service and help desk diverging from SFA path `[ps=4.5]`
 - [OBS-006] CIS integration with enterprise business applications is a rapidly emerging trend `[ps=4]`
-- [OBS-011] Core established module; market leaders competing on integration depth `[ps=4]`
-- [OBS-012] Customer support/service and help desk diverging from SFA path `[ps=4]`
-- [OBS-013] Remote access and data replication/synchronization enabling field CIS use `[ps=4]`
-- [OBS-014] CTI identified as important additional CIS technology `[ps=4]`
-- [OBS-016] Organizations using CIS are pulling ahead in customer satisfaction and profitability `[ps=4]`
-- [OBS-018] Emerging application targeting sales professionals focused on quota and commissions `[ps=4]`
-- [OBS-010] New CIS category rapidly gaining mindshare; critical for end-user adoption `[ps=3]`
-- [OBS-017] Embryonic in terms of actual revenues `[ps=3]`
+- [OBS-016] Organizations using CIS are pulling ahead in customer satisfaction and profitability `[ps=3]`
 - [OBS-001] Fourth annual report (since approximately 1994) `[ps=0]`
 - [OBS-002] Over 50 `[ps=0]`
 - [OBS-003] $895 for 211-page report with 20 illustrations `[ps=0]`
 - [OBS-007] Vantive acquired by PeopleSoft for $433M October 1999 `[ps=0]`
+- [OBS-010] New CIS category rapidly gaining mindshare; critical for end-user adoption `[ps=0]`
 - [OBS-015] Number 1 front office software maker `[ps=0]`
+- [OBS-005] Salesforce.com founded 1999; validated SaaS CRM thesis; IPO 2004; became market leader `[ps=-1]`
+- [OBS-008] Siebel acquired by Oracle for $5.85B in 2006 `[ps=-1]`
+- [OBS-009] Nortel acquired Clarify for $2.1B in October 1999 `[ps=-1]`
+- [OBS-013] Remote access and data replication/synchronization enabling field CIS use `[ps=-1]`
+- [OBS-014] CTI identified as important additional CIS technology `[ps=-1]`
+- [OBS-017] Embryonic in terms of actual revenues `[ps=-1]`
+- [OBS-018] Emerging application targeting sales professionals focused on quota and commissions `[ps=-1]`

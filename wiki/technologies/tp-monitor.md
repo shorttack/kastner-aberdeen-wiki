@@ -12,7 +12,7 @@ era: "1970s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 6
-prescience_max: 5.0
+prescience_max: 4.5
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -24,9 +24,9 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Interaction manager maintains persistent connections; caches user profiles, content, categories; amortizes database cost over multiple sessions `[ps=5]` — [[study-1997-broadvision-dynamic-web-application-5f10bb]]
-- Eliminates CGI process start/stop overhead; multithreaded; load balances across multiple DB servers; query optimization on SQL construction `[ps=5]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
-- Aberdeen urges: architecture must include TP-monitor-like middleware for scalable commercial web-database applications `[ps=4]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
-- TP-monitor-as-web-middleware became the dominant enterprise architecture; J2EE application servers (WebLogic, WebSphere) codified this pattern; all major early app server companies acquired by 1998 `[ps=4]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
+- Aberdeen urges: architecture must include TP-monitor-like middleware for scalable commercial web-database applications `[ps=4.5]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Centura supports Novell Tuxedo TP monitor with Tuxedo Deployment Suite; middleware access to IBM CICS and Encina; 3-Tier Wizard for simplified TP programming `[ps=0]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
+- Interaction manager maintains persistent connections; caches user profiles, content, categories; amortizes database cost over multiple sessions `[ps=-1]` — [[study-1997-broadvision-dynamic-web-application-5f10bb]]
+- Eliminates CGI process start/stop overhead; multithreaded; load balances across multiple DB servers; query optimization on SQL construction `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
+- TP-monitor-as-web-middleware became the dominant enterprise architecture; J2EE application servers (WebLogic, WebSphere) codified this pattern; all major early app server companies acquired by 1998 `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - The queue between requesters and servers in Stratus's 1983 transaction software is the pattern later middleware repeated at larger scale. — [[study-2026-kastner-integration-wars]]

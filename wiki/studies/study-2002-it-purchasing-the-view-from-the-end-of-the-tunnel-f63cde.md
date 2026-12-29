@@ -16,11 +16,11 @@ source_file: "2002 IT Purchasing--The View From the End of the Tunnel PSK.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.18
+prescience_mean: 4.25
 prescience_obs_count: 13
 ---
 
@@ -53,16 +53,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Security is a key technology priority for post-recession IT spending `[ps=5]`
-- [OBS-007] CRM is a key technology priority for post-recession IT spending `[ps=5]`
-- [OBS-011] IT security became one of fastest-growing IT spending categories from 2003 onward `[ps=5]`
-- [OBS-012] CRM software market recovered strongly from 2003; Salesforce.com led cloud CRM boom `[ps=5]`
+- [OBS-002] IT spending will pick up from current trough; recovery is coming `[ps=5]`
+- [OBS-003] IT management must recognize key directional changes as industry emerges from recession `[ps=5]`
 - [OBS-001] Top 20 IT company revenues suggest spending at or near the trough of current IT recession `[ps=4]`
-- [OBS-002] IT spending will pick up from current trough; recovery is coming `[ps=4]`
-- [OBS-005] EAI (Enterprise Application Integration) is a key technology priority for post-recession IT spending `[ps=4]`
-- [OBS-009] Recovery timing is critical; early movers on structural changes will capture market share `[ps=4]`
-- [OBS-013] 2002 represents trough year for IT recession that began in 2001 following dot-com bust `[ps=4]`
-- [OBS-004] Out-of-step IT suppliers will lose market share when spending recovers `[ps=3]`
-- [OBS-010] IT spending grew 9% in 2003 (after approximately flat 2002 and -8% 2001); recovery materialized `[ps=3]`
-- [OBS-003] IT management must recognize key directional changes as industry emerges from recession `[ps=0]`
+- [OBS-007] CRM is a key technology priority for post-recession IT spending `[ps=3]`
+- [OBS-004] Out-of-step IT suppliers will lose market share when spending recovers `[ps=0]`
 - [OBS-008] Organizations must recognize structural IT management changes to avoid missed opportunities `[ps=0]`
+- [OBS-005] EAI (Enterprise Application Integration) is a key technology priority for post-recession IT spending `[ps=-1]`
+- [OBS-006] Security is a key technology priority for post-recession IT spending `[ps=-1]`
+- [OBS-009] Recovery timing is critical; early movers on structural changes will capture market share `[ps=-1]`
+- [OBS-010] IT spending grew 9% in 2003 (after approximately flat 2002 and -8% 2001); recovery materialized `[ps=-1]`
+- [OBS-011] IT security became one of fastest-growing IT spending categories from 2003 onward `[ps=-1]`
+- [OBS-012] CRM software market recovered strongly from 2003; Salesforce.com led cloud CRM boom `[ps=-1]`
+- [OBS-013] 2002 represents trough year for IT recession that began in 2001 following dot-com bust `[ps=-1]`

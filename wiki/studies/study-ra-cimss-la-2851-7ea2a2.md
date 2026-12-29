@@ -16,11 +16,11 @@ source_file: "ra_cimss_la_2851.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 29
 ---
 
@@ -45,12 +45,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] In 2005, Aberdeen surveyed companies across industries to benchmark how customer intelligence was managed, analyzed, and applied toward profitable growth and found that 74% of Best in Class firms are focusing on customer intelligence as a strategic initiative, and have embarked on creating a culture of customer-centricity as a means to understand and respond to high-value customers in order to dri `[ps=4]`
-- [OBS-005] In 2005, Aberdeen surveyed companies across industries to benchmark how customer intelligence was managed, analyzed, and applied towards profitable growth and found that 74% of Best in Class firms are focusing on customer intelligence as a strategic initiative, and have embarked on creating a culture of customer-centricity as a means to understand and respond to high value customers in order to dr `[ps=4]`
-- [OBS-006] In parallel, providers of goods and services are focusing on building higher value relationships with their best customers (Figure 1) as a strategic initiative designed to grow revenues and to reduce customer churn rates as well as operational costs. `[ps=4]`
-- [OBS-009] While all of the following recommendations will improve performance, Aberdeen found the greatest impact resulted from the creation of flexible, scalable, and repeatable, closedloop processes. (Figure 3.) In short, companies that truly “walk the walk” in fostering a `[ps=4]`
 - [OBS-011] “What used to take a couple people several days, now only takes one person less than an hour... it is a more technical and robust analyst tool that is easier to use,” said an IT Project Leader at an $8.8b financial services firm…“and helps us achieve the end result much faster.” Another success strategy winner agreed. “Modern business has to use data management to grow, run, and expand the busines `[ps=4]`
-- [OBS-013] n 2005, Aberdeen surveyed companies across industries to benchmark how customer intelligence was managed, analyzed, and applied toward profitable growth and found I that 74% of Best in Class firms are focusing on customer intelligence as a strategic initiative, and have embarked on creating a culture of customer-centricity as a means to understand and respond to high value customers in order to dr `[ps=4]`
+- [OBS-009] While all of the following recommendations will improve performance, Aberdeen found the greatest impact resulted from the creation of flexible, scalable, and repeatable, closedloop processes. (Figure 3.) In short, companies that truly “walk the walk” in fostering a `[ps=3]`
 - [OBS-002] ## **Key Findings and Recommendations** `[ps=0]`
 - [OBS-003] Companies that want to effectively leverage their valuable customer assets should consider these key findings: `[ps=0]`
 - [OBS-004] Figure 1: Top Pressures Driving Companies to Improve Customer Intelligence...2 Figure 2: Top Challenges in Customer Intelligence Performance Improvements .3 Figure 3: Framework for Leveraging Customer Intelligence.................................5 Figure 4: Four Categories of Customer Intelligence Solution Providers...............8 `[ps=0]`
@@ -70,3 +66,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-026] Bell Canada, a $17b (CDN) telecommunications services provider with 40,000 employees, serves both B2C and B2B customers. `[ps=0]`
 - [OBS-027] $17b (CDN) telecommunications company providing comprehensive communication and information technology solutions to residential consumers and commercial businesses. `[ps=0]`
 - [OBS-028] Consumer electronics retailer with over 170,000 products has 240 locations, an online store, and over $1b in revenues. `[ps=0]`
+- [OBS-029] Approximately 75% of these organizations were selected for additional in-depth personal and/or telephone assessment by Aberdeen analysts. `[ps=0]`
+- [OBS-001] In 2005, Aberdeen surveyed companies across industries to benchmark how customer intelligence was managed, analyzed, and applied toward profitable growth and found that 74% of Best in Class firms are focusing on customer intelligence as a strategic initiative, and have embarked on creating a culture of customer-centricity as a means to understand and respond to high-value customers in order to dri `[ps=-1]`
+- [OBS-005] In 2005, Aberdeen surveyed companies across industries to benchmark how customer intelligence was managed, analyzed, and applied towards profitable growth and found that 74% of Best in Class firms are focusing on customer intelligence as a strategic initiative, and have embarked on creating a culture of customer-centricity as a means to understand and respond to high value customers in order to dr `[ps=-1]`
+- [OBS-006] In parallel, providers of goods and services are focusing on building higher value relationships with their best customers (Figure 1) as a strategic initiative designed to grow revenues and to reduce customer churn rates as well as operational costs. `[ps=-1]`

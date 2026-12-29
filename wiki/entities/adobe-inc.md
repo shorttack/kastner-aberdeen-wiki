@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1982-present"
 occurrence_count: 6
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -41,7 +41,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Mac-centric apps like PhotoShop benefit from G5 `[ps=3]` — [[study-dct-apple-powermac-g5-2003-06]]
+- Mac-centric apps like PhotoShop benefit from G5 `[ps=-1]` — [[study-dct-apple-powermac-g5-2003-06]]
 - Founded 1982 — [[study-dct-adobe-company-snapshot-2002]]
 - 345 Park Avenue, San Jose CA 95110-2704; 408-536-6000 — [[study-dct-adobe-company-snapshot-2002]]
 - Second-largest PC software company — [[study-dct-adobe-company-snapshot-2002]]

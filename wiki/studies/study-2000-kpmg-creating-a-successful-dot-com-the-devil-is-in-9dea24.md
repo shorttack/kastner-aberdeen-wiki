@@ -16,11 +16,11 @@ source_file: "2000 KPMG Creating a Successful dot.com_ The Devil Is in the Detai
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.83
+prescience_max: 3.0
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Traditional firms must redesign strategy, processes, and technology to compete in Internet economy `[ps=5]`
-- [OBS-005] Consulting firms restructuring practices to deliver e-business advisory services `[ps=5]`
-- [OBS-009] NASDAQ peaked March 2000 (just 5 weeks after publication), fell 78% by Oct 2002; most dot-coms failed `[ps=5]`
-- [OBS-003] Pure-play dot-coms face operational scaling challenges as they grow `[ps=4]`
-- [OBS-004] Early dot-com winners face commoditization as followers copy business models `[ps=3]`
-- [OBS-007] KPMG Consulting well-positioned to capture e-business consulting market as premier provider `[ps=1]`
+- [OBS-007] KPMG Consulting well-positioned to capture e-business consulting market as premier provider `[ps=3]`
 - [OBS-001] Launched Microsoft Dot.com Practice — co-branded e-business consulting offering with Microsoft `[ps=0]`
 - [OBS-006] Focused on helping existing and would-be dot.com companies deal with Internet economy challenges `[ps=0]`
 - [OBS-008] KPMG Consulting renamed BearingPoint 2002; US operations filed Chapter 11 bankruptcy Feb 2009 `[ps=0]`
 - [OBS-010] Vendor-sponsored white paper (KPMG Consulting sponsor); not independent research `[ps=0]`
+- [OBS-002] Traditional firms must redesign strategy, processes, and technology to compete in Internet economy `[ps=-1]`
+- [OBS-003] Pure-play dot-coms face operational scaling challenges as they grow `[ps=-1]`
+- [OBS-004] Early dot-com winners face commoditization as followers copy business models `[ps=-1]`
+- [OBS-005] Consulting firms restructuring practices to deliver e-business advisory services `[ps=-1]`
+- [OBS-009] NASDAQ peaked March 2000 (just 5 weeks after publication), fell 78% by Oct 2002; most dot-coms failed `[ps=-1]`

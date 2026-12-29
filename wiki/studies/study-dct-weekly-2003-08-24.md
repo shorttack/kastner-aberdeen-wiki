@@ -19,9 +19,9 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
+prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 5
 ---
 
 # PC Deals Weekly Update: August 24, 2003
@@ -34,7 +34,11 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- [OBS-001] Gateway lowered its prices on its 500S, 500X, and 500XL desktops by $100, making these models much more competitive. We suspect this much needed drop in Gateway's desktop prices comes as Dell announces price cuts ranging from 6% in consumer desktops to 22% for business servers.
+- [OBS-001] Gateway lowered its prices on its 500S, 500X, and 500XL desktops by $100, making these models much more competitive. We suspect this much needed drop in Gateway's desktop prices comes as Dell announces price cuts ranging from 6% in consumer desktops to 22% for business servers. `[ps=3]`
+- [OBS-017] s to yield high prices, especially in contrast with HP's winning machine in our $1,600-plus category, so we have not yet included any Dell PCs with this technology. `[ps=3]`
+- [OBS-019] The A220n and A230n contain AMD Athlon processors at very attractive prices. `[ps=0]`
+- [OBS-020] However, now that HP has fully released its new line of media center PCs (M200 series), we're not as impressed with HP's pricing. `[ps=0]`
+- [OBS-023] We were impressed with the Creation Station HP and Compaq desktops shown on the fourth page of BestBuy's flyer; we would increase the system's amount of DDR memory, though. `[ps=0]`
 - [OBS-002] Best Buy has revamped its Web site completely. You will find the link to its weekly ad at the bottom, center of the home page along with the store locator link.
 - [OBS-003] Save up to $400 on select desktop computer packages and enjoy no interest for 12 months. Circuitcity.com continues its free shipping offer on all of its online items.
 - [OBS-004] No CompUSA flyer appeared in the Atlanta Journal-Constitution this week. CompUSA.com tends to continue selling "older" PC models after BestBuy.com and CircuitCity.com have removed them.
@@ -50,10 +54,6 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 - [OBS-014] rs free shipping and no interest until January 2004. Circuit City Save up to $400 on select desktop computer packages and enjoy no interest for 12 months. Cir
 - [OBS-015] in the second bay and free shipping on all models. This week's prices reflect $150 and $200 instant savings on the Dimension 4600 and 8300, respectively. While p
 - [OBS-016] econd bay and free shipping on all models. This week's prices reflect $150 and $200 instant savings on the Dimension 4600 and 8300, respectively. While prices ros
-- [OBS-017] s to yield high prices, especially in contrast with HP's winning machine in our $1,600-plus category, so we have not yet included any Dell PCs with this technology.
 - [OBS-018] Customizing a high-end PC with the latest HT-based Intel processor with 3.2 GHz continues to yield high prices, especially in contrast with HP's winning machine in our $1,600-plus category, so we have not yet included any Dell PCs with this technology.
-- [OBS-019] The A220n and A230n contain AMD Athlon processors at very attractive prices.
-- [OBS-020] However, now that HP has fully released its new line of media center PCs (M200 series), we're not as impressed with HP's pricing.
 - [OBS-021] This Week's Analysis of PC Deals PC Deals Trends and Commentary Gateway lowered its prices on its 500S, 500X, and 500XL desktops by $100, making these models much more competitive.
 - [OBS-022] The media center lineup is meant to be the high end of HP's desktops, with DVD+RWs and media software standard.
-- [OBS-023] We were impressed with the Creation Station HP and Compaq desktops shown on the fourth page of BestBuy's flyer; we would increase the system's amount of DDR memory, though.

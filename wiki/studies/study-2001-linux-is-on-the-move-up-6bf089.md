@@ -16,11 +16,11 @@ source_file: "2001 Linux Is on the Move - Up!.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.22
+prescience_mean: 4.0
 prescience_obs_count: 10
 ---
 
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] IDC 2004 predicted Windows would overtake Unix by 2008; Linux grew from 8.4% to 14.9% server share by 2008; Unix declined from 39.6% to 31.9% `[ps=5]`
-- [OBS-005] Linux server revenue reached $1.6B quarterly by 2005 with 14th consecutive quarter of double-digit growth; Linux became dominant public cloud OS by 2010 `[ps=5]`
-- [OBS-007] IBM positioned both z/OS (mainframe) and Linux as strategic platforms — Linux for distributed; z/OS for mainframe `[ps=5]`
-- [OBS-001] Linux developing faster than any other commercial OS to date `[ps=4]`
-- [OBS-002] Linux will leapfrog Windows to replace Unix on the high end within 7-8 years (by 2008-2009) `[ps=4]`
-- [OBS-004] Linux will join IBM z/OS and Microsoft Windows as the primary server OSes before end of decade (by 2010) `[ps=4]`
-- [OBS-006] Compaq, HP, IBM and many smaller companies contributing to Linux development efforts `[ps=4]`
-- [OBS-008] Unix occupying high-end server market that Linux is predicted to displace `[ps=4]`
-- [OBS-009] Linux server market share reached 28.3% of server sales by 2004 per IDC (combined Unix+Linux 1.48M units) `[ps=3]`
+- [OBS-001] Linux developing faster than any other commercial OS to date `[ps=5]`
+- [OBS-004] Linux will join IBM z/OS and Microsoft Windows as the primary server OSes before end of decade (by 2010) `[ps=5]`
+- [OBS-002] Linux will leapfrog Windows to replace Unix on the high end within 7-8 years (by 2008-2009) `[ps=2]`
 - [OBS-010] Linux server revenue grew 63% to $960 million in Q4 2003 (IDC) `[ps=0]`
+- [OBS-003] IDC 2004 predicted Windows would overtake Unix by 2008; Linux grew from 8.4% to 14.9% server share by 2008; Unix declined from 39.6% to 31.9% `[ps=-1]`
+- [OBS-005] Linux server revenue reached $1.6B quarterly by 2005 with 14th consecutive quarter of double-digit growth; Linux became dominant public cloud OS by 2010 `[ps=-1]`
+- [OBS-006] Compaq, HP, IBM and many smaller companies contributing to Linux development efforts `[ps=-1]`
+- [OBS-007] IBM positioned both z/OS (mainframe) and Linux as strategic platforms — Linux for distributed; z/OS for mainframe `[ps=-1]`
+- [OBS-008] Unix occupying high-end server market that Linux is predicted to displace `[ps=-1]`
+- [OBS-009] Linux server market share reached 28.3% of server sales by 2004 per IDC (combined Unix+Linux 1.48M units) `[ps=-1]`

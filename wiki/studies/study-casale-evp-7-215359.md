@@ -16,11 +16,11 @@ source_file: "Casale EVP-7.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.47
+prescience_mean: 4.21
 prescience_obs_count: 21
 ---
 
@@ -51,24 +51,24 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-018] Top performers bring 70-80% of business in tech companies `[ps=5]`
-- [OBS-001] Earnings estimates scaled up by pennies/nickels/dimes to justify lofty P/E multiples when numerator (stock price) in runaway bull market `[ps=4]`
-- [OBS-002] Major customers on calendar year; Q1 is breather after year-end close. January nullity; February signs of life; March bookings hopefully strong. `[ps=4]`
-- [OBS-003] New spending budgets not turned on full force in Q1; period of reflection and re-examination; 'squirrel away a penny or two' mentality `[ps=4]`
-- [OBS-004] Informal institutionalization of modest March quarter; annual sales conferences, vacations for top performers (who bring 70-80% of business); planning conferences `[ps=4]`
+- [OBS-014] Stock punished for missing March quarter that was 'supposedly discounted' into price; confirms industry's comments about short-term nature of investors `[ps=5]`
+- [OBS-015] Casale positive about longer-term prospects for high tech sector overall `[ps=5]`
+- [OBS-016] Raging bull leg of market has led many to expect too much too soon from too many; earnings disappointments and P/E compression likely `[ps=5]`
 - [OBS-006] Worst recession in fifty years; stretched all companies to limit and some beyond `[ps=4]`
-- [OBS-007] High Tech America did outstanding job: hunkered down, invested for future (depressing near-term margins), prepared for recovery `[ps=4]`
-- [OBS-008] Logic: if tech firms did well in recession, recovery will bring massive sales increases and margin expansion. Casale calls this investor logic 'inevitible' `[ps=4]`
-- [OBS-014] Stock punished for missing March quarter that was 'supposedly discounted' into price; confirms industry's comments about short-term nature of investors `[ps=4]`
-- [OBS-015] Casale positive about longer-term prospects for high tech sector overall `[ps=4]`
-- [OBS-017] Can only manipulate denominator (EPS) when numerator (price) is running away; leads to artificially inflated earnings estimates `[ps=4]`
-- [OBS-009] During deep recession firms cut discretionary spend then hit bone; strong pressure to restore investments before competitors gain ground keeps margins low `[ps=3]`
-- [OBS-010] 20%+ revenue growth is minimum for high-tech group; a year's incremental gains can be squeezed from existing headcount but penalizes future; new hires cost money `[ps=3]`
-- [OBS-011] Career plans in tech assume onward/upward progression; static headcount hurts morale; new hires and support cost money `[ps=3]`
-- [OBS-012] If all competitors in same depressed earnings boat, rational to do right for long term; invest now as long as enough business covers costs and modest margins `[ps=3]`
-- [OBS-013] A few companies have snapped too-tightly-stretched cord pursuing quarterly earnings needed to justify lofty multiples; stock prices punished for missing supposedly discounted calendar 1983 `[ps=3]`
-- [OBS-019] 20%+ revenue growth is stated minimum requirement for high-tech group membership `[ps=3]`
-- [OBS-016] Raging bull leg of market has led many to expect too much too soon from too many; earnings disappointments and P/E compression likely `[ps=2]`
-- [OBS-005] New Year's Resolution effect: buyers and sellers urge to 'think it through' rather than leap onto quarterly treadmill to keep analysts at bay `[ps=1]`
+- [OBS-012] If all competitors in same depressed earnings boat, rational to do right for long term; invest now as long as enough business covers costs and modest margins `[ps=4]`
+- [OBS-001] Earnings estimates scaled up by pennies/nickels/dimes to justify lofty P/E multiples when numerator (stock price) in runaway bull market `[ps=3.5]`
+- [OBS-007] High Tech America did outstanding job: hunkered down, invested for future (depressing near-term margins), prepared for recovery `[ps=3]`
+- [OBS-009] During deep recession firms cut discretionary spend then hit bone; strong pressure to restore investments before competitors gain ground keeps margins low `[ps=0]`
+- [OBS-010] 20%+ revenue growth is minimum for high-tech group; a year's incremental gains can be squeezed from existing headcount but penalizes future; new hires cost money `[ps=0]`
+- [OBS-011] Career plans in tech assume onward/upward progression; static headcount hurts morale; new hires and support cost money `[ps=0]`
 - [OBS-015A] [UNVERIFIED] `[ps=0]`
 - [OBS-016A] [UNVERIFIED] `[ps=0]`
+- [OBS-002] Major customers on calendar year; Q1 is breather after year-end close. January nullity; February signs of life; March bookings hopefully strong. `[ps=-1]`
+- [OBS-003] New spending budgets not turned on full force in Q1; period of reflection and re-examination; 'squirrel away a penny or two' mentality `[ps=-1]`
+- [OBS-004] Informal institutionalization of modest March quarter; annual sales conferences, vacations for top performers (who bring 70-80% of business); planning conferences `[ps=-1]`
+- [OBS-005] New Year's Resolution effect: buyers and sellers urge to 'think it through' rather than leap onto quarterly treadmill to keep analysts at bay `[ps=-1]`
+- [OBS-008] Logic: if tech firms did well in recession, recovery will bring massive sales increases and margin expansion. Casale calls this investor logic 'inevitible' `[ps=-1]`
+- [OBS-013] A few companies have snapped too-tightly-stretched cord pursuing quarterly earnings needed to justify lofty multiples; stock prices punished for missing supposedly discounted calendar 1983 `[ps=-1]`
+- [OBS-017] Can only manipulate denominator (EPS) when numerator (price) is running away; leads to artificially inflated earnings estimates `[ps=-1]`
+- [OBS-018] Top performers bring 70-80% of business in tech companies `[ps=-1]`
+- [OBS-019] 20%+ revenue growth is stated minimum requirement for high-tech group membership `[ps=-1]`

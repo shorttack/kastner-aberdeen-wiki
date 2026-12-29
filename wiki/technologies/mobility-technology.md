@@ -12,7 +12,7 @@ era: "2000s"
 lifecycle_at_study: "growth"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
+- Enterprise WAN and related managed services may be an outsourcing candidate `[ps=5]` — [[study-enterprise-integration-perspective-2-cb6165]]
 - Mobility technology technically mature enough in 2006 but many enterprises have only tepid reactive strategy for generating business value `[ps=4]` — [[study-enterprise-integration-perspective-2-cb6165]]
-- Enterprise WAN and related managed services may be an outsourcing candidate `[ps=4]` — [[study-enterprise-integration-perspective-2-cb6165]]

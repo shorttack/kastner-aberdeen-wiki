@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.56
+prescience_mean: 3.8
 prescience_obs_count: 23
 ---
 
@@ -53,26 +53,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-020] 'Firmly believing that the home of today is the office of tomorrow' — Cisco's vision of networking from enterprise core to home `[ps=5]`
-- [OBS-003] Cisco IOS has become the de facto standard in internetworking; provides cohesion to disparate networks; functions as a unifying thread `[ps=4]`
-- [OBS-006] Management and security services including TACACS+, CiscoSecure AAA `[ps=4]`
-- [OBS-007] Scalability services enabling migration path for growth and change across enterprise and SMB `[ps=4]`
-- [OBS-009] Exclusively two-tiered distribution for SMB; premier channel partners (Tech Data, Ingram Micro) responsible for VAR/integrator sales `[ps=4]`
-- [OBS-013] Cisco's goal is to make IOS ubiquitous throughout the industry, becoming a force to be contended with on all fronts of the remote access market `[ps=4]`
-- [OBS-014] Cisco grew to $18.9B revenue by FY2000 (from $2B in 1996); IOS became definitively the de facto internetworking OS; Cisco dominated all four ABU segments `[ps=4]`
+- [OBS-003] Cisco IOS has become the de facto standard in internetworking; provides cohesion to disparate networks; functions as a unifying thread `[ps=5]`
 - [OBS-015] Cisco's strategy to add software value-add for ISPs looking to offer more value will prove attractive; IOS software sell will prove compelling long-term `[ps=4]`
-- [OBS-016] Ascend Communications acquired by Lucent Technologies in 1999 for $20B; Cisco defeated Ascend in ISP/access server market through IOS differentiation `[ps=4]`
 - [OBS-018] ISPs shifting from price-only to demanding intelligent software, managed modems, security, and single-vendor solutions `[ps=4]`
-- [OBS-019] Phase 1: market engagement; Phase 2: end-to-end solutions rollout; Phase 3 (current): enhanced services and enterprise-wide scalability `[ps=4]`
-- [OBS-022] 1994 assessment: Cisco blueprint carefully crafted but lacked dial-up depth and channel relationships. 1996: channel and dial-up gaps largely closed `[ps=4]`
-- [OBS-002] Multi-pronged targeting of four segments: ROBO (regional/branch office), dial-up/access server, SOHO/professional office, embedded and server-based systems `[ps=3]`
-- [OBS-005] WAN optimization services including compression, bandwidth-on-demand, dial-on-demand routing `[ps=3]`
 - [OBS-011] Triple-A security: authorization, authentication, accounting + NAT via TACACS+; per-user access control at server level `[ps=3]`
-- [OBS-008] Cisco acquired Combinet in August 1995; spawned 750 ISDN series for SOHO and home `[ps=2]`
-- [OBS-017] Shiva Corporation filed Chapter 11 bankruptcy in 1999; Cisco won the SOHO remote access market `[ps=2]`
-- [OBS-023] ABU has marched toward 50% market share in key remote access segments `[ps=2]`
+- [OBS-022] 1994 assessment: Cisco blueprint carefully crafted but lacked dial-up depth and channel relationships. 1996: channel and dial-up gaps largely closed `[ps=3]`
 - [OBS-001] 50% of Cisco's $2 billion overall revenues derived from the Access Business Unit `[ps=0]`
 - [OBS-004] Reliable, adaptive routing services `[ps=0]`
 - [OBS-010] Integrates CSU, comms server, channel banks, modems, switches, routers in single chassis; 48 (T1) or 60 (E1) integrated modems; digital + analog dial-in `[ps=0]`
 - [OBS-012] Integrates Network TeleSystems TCP/IP, Farallon Timbuktu Pro, AirSoft Powerburst, Netscape Navigator 1.2, Qualcomm Eudora 1.5.2, Cisco IOS extensions `[ps=0]`
 - [OBS-021] TACACS+ announced March 1995; supports independent user authentication, authorization, accounting, and encryption `[ps=0]`
+- [OBS-002] Multi-pronged targeting of four segments: ROBO (regional/branch office), dial-up/access server, SOHO/professional office, embedded and server-based systems `[ps=-1]`
+- [OBS-005] WAN optimization services including compression, bandwidth-on-demand, dial-on-demand routing `[ps=-1]`
+- [OBS-006] Management and security services including TACACS+, CiscoSecure AAA `[ps=-1]`
+- [OBS-007] Scalability services enabling migration path for growth and change across enterprise and SMB `[ps=-1]`
+- [OBS-008] Cisco acquired Combinet in August 1995; spawned 750 ISDN series for SOHO and home `[ps=-1]`
+- [OBS-009] Exclusively two-tiered distribution for SMB; premier channel partners (Tech Data, Ingram Micro) responsible for VAR/integrator sales `[ps=-1]`
+- [OBS-013] Cisco's goal is to make IOS ubiquitous throughout the industry, becoming a force to be contended with on all fronts of the remote access market `[ps=-1]`
+- [OBS-014] Cisco grew to $18.9B revenue by FY2000 (from $2B in 1996); IOS became definitively the de facto internetworking OS; Cisco dominated all four ABU segments `[ps=-1]`
+- [OBS-016] Ascend Communications acquired by Lucent Technologies in 1999 for $20B; Cisco defeated Ascend in ISP/access server market through IOS differentiation `[ps=-1]`
+- [OBS-017] Shiva Corporation filed Chapter 11 bankruptcy in 1999; Cisco won the SOHO remote access market `[ps=-1]`
+- [OBS-019] Phase 1: market engagement; Phase 2: end-to-end solutions rollout; Phase 3 (current): enhanced services and enterprise-wide scalability `[ps=-1]`
+- [OBS-020] 'Firmly believing that the home of today is the office of tomorrow' — Cisco's vision of networking from enterprise core to home `[ps=-1]`
+- [OBS-023] ABU has marched toward 50% market share in key remote access segments `[ps=-1]`

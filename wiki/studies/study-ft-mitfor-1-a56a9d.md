@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.17
+prescience_mean: 3.9
 prescience_obs_count: 24
 ---
 
@@ -53,27 +53,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Commercial computers transitioned from book-keeping to money-making role; failures now catastrophic `[ps=5]`
-- [OBS-012] RAID disk storage is a recommended hardware approach to minimize downtime `[ps=5]`
-- [OBS-014] Stratus exemplifies hardware self-checking failover architecture `[ps=5]`
-- [OBS-019] Confirmed — systems management/monitoring became multi-billion-dollar market (Tivoli, BMC, CA, now Datadog, Splunk, Dynatrace) `[ps=5]`
+- [OBS-021] Self-repairing networks identified as an emerging opportunity `[ps=5]`
 - [OBS-022] Systems management tools down to application-object level represent opportunity `[ps=5]`
-- [OBS-004] Software fails due to complexity exceeding human capacity, poor design/testing, repeated rework `[ps=4]`
-- [OBS-005] Network availability is a key inhibitor to growth of distributed computing `[ps=4]`
+- [OBS-023] Disaster backup services for client-server applications identified as new business opportunity `[ps=5]`
 - [OBS-006] 99.9% uptime is a floor not the ceiling in today's business world `[ps=4]`
-- [OBS-013] Primary/secondary heartbeat failover: primary saves key data, sends heartbeat; secondary monitors and restarts `[ps=4]`
-- [OBS-015] Tandem exemplifies N+1 failover architecture `[ps=4]`
-- [OBS-016] Digital Equipment exemplifies shared disk failover architecture `[ps=4]`
+- [OBS-017] RDBMS and OLTP software ensures data recoverability `[ps=4]`
 - [OBS-018] Most future availability improvements will depend on system software enabling application failover without dramatic cost/complexity increase `[ps=4]`
-- [OBS-020] Buyers want highest availability but unwilling to pay much more than commodity prices `[ps=4]`
-- [OBS-021] Self-repairing networks identified as an emerging opportunity `[ps=4]`
-- [OBS-023] Disaster backup services for client-server applications identified as new business opportunity `[ps=4]`
-- [OBS-024] Confirmed — disaster recovery for distributed systems became standard practice; cloud DR services now mainstream `[ps=4]`
 - [OBS-003] Unit reliability improves; system reliability declines due to more components `[ps=3]`
-- [OBS-017] RDBMS and OLTP software ensures data recoverability `[ps=3]`
+- [OBS-004] Software fails due to complexity exceeding human capacity, poor design/testing, repeated rework `[ps=3]`
+- [OBS-005] Network availability is a key inhibitor to growth of distributed computing `[ps=3]`
+- [OBS-020] Buyers want highest availability but unwilling to pay much more than commodity prices `[ps=3]`
 - [OBS-001] 45% of U.S. workers now using PCs `[ps=0]`
 - [OBS-007] 5,259.6 minutes per year `[ps=0]`
 - [OBS-008] 526.0 minutes per year `[ps=0]`
 - [OBS-009] 52.6 minutes per year `[ps=0]`
 - [OBS-010] 5.3 minutes per year `[ps=0]`
 - [OBS-011] 0.5 minutes per year `[ps=0]`
+- [OBS-002] Commercial computers transitioned from book-keeping to money-making role; failures now catastrophic `[ps=-1]`
+- [OBS-012] RAID disk storage is a recommended hardware approach to minimize downtime `[ps=-1]`
+- [OBS-013] Primary/secondary heartbeat failover: primary saves key data, sends heartbeat; secondary monitors and restarts `[ps=-1]`
+- [OBS-014] Stratus exemplifies hardware self-checking failover architecture `[ps=-1]`
+- [OBS-015] Tandem exemplifies N+1 failover architecture `[ps=-1]`
+- [OBS-016] Digital Equipment exemplifies shared disk failover architecture `[ps=-1]`
+- [OBS-019] Confirmed — systems management/monitoring became multi-billion-dollar market (Tivoli, BMC, CA, now Datadog, Splunk, Dynatrace) `[ps=-1]`
+- [OBS-024] Confirmed — disaster recovery for distributed systems became standard practice; cloud DR services now mainstream `[ps=-1]`

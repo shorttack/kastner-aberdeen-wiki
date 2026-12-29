@@ -53,22 +53,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-016] Disk costs are small compared to administrative costs `[ps=5]`
-- [OBS-025] Cannot afford staff time to clean up; new disk cheaper than cleanup labor `[ps=5]`
-- [OBS-001] Privately held; consumer manufacturing (watches) `[ps=4]`
-- [OBS-015] Administrative management overhead exceeds disk cost savings `[ps=4]`
-- [OBS-028] Cannot guarantee all critical data can be restored; backup is operational burden; restore time too long `[ps=4]`
-- [OBS-035] 'The Bobs' — budget-constrained ops managers; complexity-averse; potential but unreachable without automation `[ps=4]`
-- [OBS-020] Headcount being reduced; must reduce complexity `[ps=3]`
-- [OBS-029] Zero dedicated storage staff; responsibility spread across system admins `[ps=3]`
-- [OBS-032] Active archiving = 'planned storage hierarching'; online archiving = historical archive; nearline = CD archiving; low-cost = CD/floppy `[ps=2]`
-- [OBS-031] Issue of manageability would prevent movement to less expensive disk media `[ps=1]`
+- [OBS-017] Transparency and significant cost savings `[ps=5]`
+- [OBS-028] Cannot guarantee all critical data can be restored; backup is operational burden; restore time too long `[ps=4.5]`
+- [OBS-016] Disk costs are small compared to administrative costs `[ps=4]`
+- [OBS-025] Cannot afford staff time to clean up; new disk cheaper than cleanup labor `[ps=4]`
+- [OBS-007] 10% increase `[ps=3]`
+- [OBS-018] Low without automation; management complexity will block adoption `[ps=3]`
+- [OBS-020] Headcount being reduced; must reduce complexity `[ps=2.5]`
+- [OBS-031] Issue of manageability would prevent movement to less expensive disk media `[ps=2]`
 - [OBS-002] $10M-$24M annual `[ps=0]`
 - [OBS-003] Reports to CFO `[ps=0]`
 - [OBS-004] 6 TB `[ps=0]`
 - [OBS-005] 10 TB `[ps=0]`
 - [OBS-006] 80% in use `[ps=0]`
-- [OBS-007] 10% increase `[ps=0]`
 - [OBS-008] 10% increase `[ps=0]`
 - [OBS-009] 80% FC `[ps=0]`
 - [OBS-010] 20% SCSI `[ps=0]`
@@ -76,5 +73,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] 2 out of 7 `[ps=0]`
 - [OBS-013] 2 out of 7 `[ps=0]`
 - [OBS-014] 2 out of 7 — unlikely `[ps=0]`
-- [OBS-017] Transparency and significant cost savings `[ps=0]`
-- [OBS-018] Low without automation; management complexity will block adoption `[ps=0]`
+- [OBS-019] [UNVERIFIED] `[ps=0]`
+- [OBS-021] Flat or declining; trying to reduce `[ps=0]`
+- [OBS-022] 1 TB `[ps=0]`
+- [OBS-023] HP FC60 DAS; array dedicated to application; FC interface `[ps=0]`
+- [OBS-024] ~1 TB `[ps=0]`

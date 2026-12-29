@@ -19,7 +19,7 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 22
 ---
@@ -49,10 +49,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] This places its performance above industry peers – most of which lack and formal contracting processes – but below best-in-class performers that typically standardize procedures for both contract negotiation and contract administration companywide. `[ps=4]`
-- [OBS-012] Best-in-class performers have a centralized contract repository for all supplier contracts. `[ps=4]`
-- [OBS-022] However, Aberdeen’s research suggests that upwards of 60% of total spend and supplier relationships can be leveraged and managed consistently across IGS divisions. `[ps=4]`
-- [OBS-020] _**Impact**_ : With 28% of total spending not in compliance with supplier contracts, IGS is exposed to higher incidences of maverick buying and higher supply prices/costs. `[ps=3]`
 - [OBS-001] IGS is below best-in-class performance in every category and is being outperformed by its industry peers in all areas except process standardization and organizational structure and decision-making alignment. `[ps=0]`
 - [OBS-004] _**Issue:**_ IGS currently spends $470 million annually on products and services from more than 9,500 suppliers. `[ps=0]`
 - [OBS-005] IGS estimates that only 53% of its total spending is governed by a formal contract, placing it below both industry peers and best-in-class performers. `[ps=0]`
@@ -65,9 +61,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-018] ## **Figure 8: Areas of Contract Performance Measured** `[ps=0]`
 - [OBS-019] IGS underperformed best-in-class organizations in every major KPI area. `[ps=0]`
 - [OBS-021] ## **Figure 9: Contract Key Performance Indicators** `[ps=0]`
+- [OBS-022] However, Aberdeen’s research suggests that upwards of 60% of total spend and supplier relationships can be leveraged and managed consistently across IGS divisions. `[ps=0]`
 - [OBS-002] **Figure 1: IGS Performance Well Below Average** `[ps=-1]`
 - [OBS-003] **----- Start of picture text -----**<br> Process<br>Process:Process: 2/52/5<br>Below AverageBelow Average<br>PerformanceMetrics 2/5 Organization Organization:Organization: 2/5 2/5<br>Below AverageBelow Average<br>2/5<br>Knowledge:Knowledge: 1.5/51.5/5<br>0/5<br>LaggingLagging<br>Technology:Technology: 2/52/5<br>1/5 1.5/5 Below AverageBelow Average<br>Performance Performance<br>Industry Norm Metri `[ps=-1]`
+- [OBS-008] This places its performance above industry peers – most of which lack and formal contracting processes – but below best-in-class performers that typically standardize procedures for both contract negotiation and contract administration companywide. `[ps=-1]`
 - [OBS-009] **Figure 3: Contract Management Procedures** `[ps=-1]`
+- [OBS-012] Best-in-class performers have a centralized contract repository for all supplier contracts. `[ps=-1]`
 - [OBS-014] **Figure 5: Contract repository and search capabilities** `[ps=-1]`
 - [OBS-016] **Figure 6: Technology Used for Online Negotiation & Authoring** `[ps=-1]`
 - [OBS-017] **Figure 7: Contract repository and search capabilities** `[ps=-1]`
+- [OBS-020] _**Impact**_ : With 28% of total spending not in compliance with supplier contracts, IGS is exposed to higher incidences of maverick buying and higher supply prices/costs. `[ps=-1]`

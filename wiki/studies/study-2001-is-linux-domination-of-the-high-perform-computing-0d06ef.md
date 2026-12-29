@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.89
+prescience_mean: 5.0
 prescience_obs_count: 10
 ---
 
@@ -54,12 +54,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-001] Linux positioned to dominate HPC within three years (by 2004) `[ps=5]`
-- [OBS-002] By November 2004 Top500: Linux-based clusters became dominant; majority of Top500 systems ran Linux by mid-2000s `[ps=5]`
 - [OBS-003] Linux clusters offer superior price/performance vs. proprietary HPC systems `[ps=5]`
 - [OBS-004] Linux will be successful alternative to proprietary systems in HPC `[ps=5]`
-- [OBS-005] SGI filed bankruptcy 2006 (emerged 2007); Cray survived as niche vendor; Sun Solaris HPC largely displaced `[ps=5]`
-- [OBS-006] Linux development moving faster than any other commercial OS; multiple reasons cited for HPC suitability `[ps=5]`
-- [OBS-007] By November 2017, Linux ran on 100% of Top500 supercomputer systems `[ps=5]`
-- [OBS-008] Linux cluster commodity approach enables HPC cost reduction vs. proprietary parallel systems `[ps=5]`
-- [OBS-009] Multiple Linux-based clusters in Top20: Columbia SGI Altix (Linux), MCR Linux Cluster, Lightning Linux Cluster visible in Top500 Nov 2004 `[ps=4]`
+- [OBS-006] Linux development moving faster than any other commercial OS; multiple reasons cited for HPC suitability `[ps=0]`
 - [OBS-010] Linux server revenue grew 63% to $960M Q4 2003; topped $1B quarterly Q3 2004 (42.6% YoY growth) `[ps=0]`
+- [OBS-002] By November 2004 Top500: Linux-based clusters became dominant; majority of Top500 systems ran Linux by mid-2000s `[ps=-1]`
+- [OBS-005] SGI filed bankruptcy 2006 (emerged 2007); Cray survived as niche vendor; Sun Solaris HPC largely displaced `[ps=-1]`
+- [OBS-007] By November 2017, Linux ran on 100% of Top500 supercomputer systems `[ps=-1]`
+- [OBS-008] Linux cluster commodity approach enables HPC cost reduction vs. proprietary parallel systems `[ps=-1]`
+- [OBS-009] Multiple Linux-based clusters in Top20: Columbia SGI Altix (Linux), MCR Linux Cluster, Lightning Linux Cluster visible in Top500 Nov 2004 `[ps=-1]`

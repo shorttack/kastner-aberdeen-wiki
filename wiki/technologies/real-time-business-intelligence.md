@@ -12,7 +12,7 @@ era: "2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "evolved"
 occurrence_count: 2
-prescience_max: 2.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Mostly large companies with RTBI experience consider business value generation so critical that the 'how' becomes a company secret — a competitive weapon `[ps=2]` — [[study-enterprise-integration-perspective-2-cb6165]]
+- Mostly large companies with RTBI experience consider business value generation so critical that the 'how' becomes a company secret — a competitive weapon `[ps=0]` — [[study-enterprise-integration-perspective-2-cb6165]]
 - Integrating Real-Time Technology and Business Management Benchmark `[ps=0]` — [[study-soa-aon-webinar-022206a-125e6b]]

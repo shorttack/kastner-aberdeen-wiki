@@ -12,7 +12,7 @@ era: "1974-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "SQL remains the dominant relational database query language; ANSI/ISO standard continuously updated"
 occurrence_count: 10
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -39,6 +39,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- metadata dictionaries translate SQL to business terms `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- Need for user staff to understand SQL/relational model is major adoption barrier; outside consulting needed for all surveyed companies `[ps=3]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
-- Core enterprise data still in hierarchical IMS files; SQL bridges required `[ps=3]` — [[study-nti-5-development-toolsets-0e71c5]]
+- metadata dictionaries translate SQL to business terms `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- Need for user staff to understand SQL/relational model is major adoption barrier; outside consulting needed for all surveyed companies `[ps=0]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
+- Core enterprise data still in hierarchical IMS files; SQL bridges required `[ps=-1]` — [[study-nti-5-development-toolsets-0e71c5]]

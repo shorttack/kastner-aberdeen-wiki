@@ -12,8 +12,8 @@ era: "1996-2008"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-superseded"
 occurrence_count: 2
-prescience_max: 5.0
-prescience_mean: 3.57
+prescience_max: 4.0
+prescience_mean: 3.2
 prescience_obs_count: 7
 ---
 
@@ -24,10 +24,10 @@ prescience_obs_count: 7
 
 ## Top observations
 
-- Microsoft Windows Server 2003 Cluster Service improved to 8 nodes; Windows Server 2008 reached 16 nodes; enterprise-grade WSFC emerged but Tandem's prediction of third-party HA need proved accurate for 1997-2003 period `[ps=5]` — [[study-1997-tandem-s-nonstop-software-enterprise-clustering-fo-815776]]
 - Wolfpack Phase 1 limited to 2 nodes; only simple failover model; insufficient enterprise manageability; cannot guarantee around-the-clock uptime; better positioned for workgroup/departmental apps only `[ps=4]` — [[study-1997-tandem-s-nonstop-software-enterprise-clustering-fo-815776]]
-- Wolfpack alone will merely better NT Server's position in workgroup/departmental applications; for the foreseeable future Wolfpack alone is no panacea for enterprise `[ps=4]` — [[study-1997-tandem-s-nonstop-software-enterprise-clustering-fo-815776]]
 - Enterprises should wait ~2 years before betting on Microsoft-only Wolfpack `[ps=4]` — [[study-leader-of-the-pack-23-nov-1996-computing-f2353f]]
 - No single Wolfpack vendor had the whole clustering toolkit at launch; 'all at the starting gate' `[ps=3]` — [[study-leader-of-the-pack-23-nov-1996-computing-f2353f]]
 - Microsoft Cluster Server two-node shipped 1997; full 4-node capability only with Windows 2000 Advanced Server (2000) `[ps=3]` — [[study-leader-of-the-pack-23-nov-1996-computing-f2353f]]
 - Two factions: Servernet backers (Compaq, Dell, Tandem) vs Microsoft-centric `[ps=2]` — [[study-leader-of-the-pack-23-nov-1996-computing-f2353f]]
+- Wolfpack alone will merely better NT Server's position in workgroup/departmental applications; for the foreseeable future Wolfpack alone is no panacea for enterprise `[ps=-1]` — [[study-1997-tandem-s-nonstop-software-enterprise-clustering-fo-815776]]
+- Microsoft Windows Server 2003 Cluster Service improved to 8 nodes; Windows Server 2008 reached 16 nodes; enterprise-grade WSFC emerged but Tandem's prediction of third-party HA need proved accurate for 1997-2003 period `[ps=-1]` — [[study-1997-tandem-s-nonstop-software-enterprise-clustering-fo-815776]]

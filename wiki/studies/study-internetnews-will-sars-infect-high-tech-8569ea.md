@@ -16,11 +16,11 @@ source_file: "Will-SARS-Infect-High-Tech-InternetNews.com.webarchive"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.71
+prescience_mean: 3.8
 prescience_obs_count: 9
 ---
 
@@ -54,11 +54,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-001] SARS is a very real problem, but at the moment it seems unlikely to untrack either the global electronics industry, or the U.S. economy `[ps=5]`
-- [OBS-002] A month ago Aberdeen was warning high-tech firms about transportation breakdown disrupting electronic-parts supply chain — many shipments are carried on passenger jets and Singapore Air, JAL, Cathay, Korean and US/EU carriers have all cut flights `[ps=4]`
-- [OBS-005] Projects for which the presence of nonresident personnel are required (sales reps, product applications engineers, semiconductor capital equipment specialists) will slip schedules, and equipment or process failures requiring similar human resources to fix will go unrepaired until the epidemic is past `[ps=3]`
-- [OBS-009] $50 billion a year in foreign investment is a real stimulus to the Chinese economy. That money could go away overnight, if the government were shown to be untrustworthy. Kicking and screaming the PRC government is being dragged into the 21st century global economy. `[ps=3]`
-- [OBS-008] Most have already instituted logistics war room planning exercises — with frequent reports to the CEO. The planning consensus includes rapidly qualifying second and third supply sources outside Asia. `[ps=2]`
-- [OBS-003] The likelihood of some sort of a transportation breakdown has been reduced `[ps=1]`
+- [OBS-003] The likelihood of some sort of a transportation breakdown has been reduced `[ps=5]`
+- [OBS-005] Projects for which the presence of nonresident personnel are required (sales reps, product applications engineers, semiconductor capital equipment specialists) will slip schedules, and equipment or process failures requiring similar human resources to fix will go unrepaired until the epidemic is past `[ps=4]`
+- [OBS-009] $50 billion a year in foreign investment is a real stimulus to the Chinese economy. That money could go away overnight, if the government were shown to be untrustworthy. Kicking and screaming the PRC government is being dragged into the 21st century global economy. `[ps=4]`
 - [OBS-004] The People's Republic of China is the world's second largest consumer of PCs, and it's almost certainly headed for a recession because of the SARS epidemic `[ps=1]`
 - [OBS-006] Sun Microsystems canceled an April 7th product launch to have been held in Shanghai `[ps=0]`
 - [OBS-007] Intel called off Intel Developer Forums scheduled for Taiwan and Beijing in April `[ps=0]`
+- [OBS-002] A month ago Aberdeen was warning high-tech firms about transportation breakdown disrupting electronic-parts supply chain — many shipments are carried on passenger jets and Singapore Air, JAL, Cathay, Korean and US/EU carriers have all cut flights `[ps=-1]`
+- [OBS-008] Most have already instituted logistics war room planning exercises — with frequent reports to the CEO. The planning consensus includes rapidly qualifying second and third supply sources outside Asia. `[ps=-1]`

@@ -16,11 +16,11 @@ source_file: "source/_raw_text.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 0.0
-prescience_mean: null
+prescience_max: 4.0
+prescience_mean: 3.25
 prescience_obs_count: 120
 ---
 
@@ -40,6 +40,10 @@ _Published 2006, author **Peter S. Kastner, Aberdeen Group**, type **employer-re
 
 ## Top observations
 
+- [OBS-115] qualitative `[ps=4]`
+- [OBS-117] qualitative `[ps=4]`
+- [OBS-118] qualitative `[ps=3]`
+- [OBS-116] qualitative `[ps=2]`
 - [OBS-121] 58% `[ps=0]`
 - [OBS-001] 160+ Global 5000 enterprises `[ps=0]`
 - [OBS-002] 30 `[ps=0]`
@@ -61,7 +65,3 @@ _Published 2006, author **Peter S. Kastner, Aberdeen Group**, type **employer-re
 - [OBS-018] 1 minute or less `[ps=0]`
 - [OBS-019] 35% `[ps=0]`
 - [OBS-020] 52% `[ps=0]`
-- [OBS-021] 13% `[ps=0]`
-- [OBS-022] 22% `[ps=0]`
-- [OBS-023] 72% `[ps=0]`
-- [OBS-024] 6% `[ps=0]`

@@ -16,11 +16,11 @@ source_file: "1995 rdbms Cray Research Inc pr.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: null
+prescience_mean: 3.0
 prescience_obs_count: 28
 ---
 
@@ -53,10 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] acquired_by_SGI `[ps=5]`
-- [OBS-017] smp_will_dominate_enterprise_db `[ps=5]`
+- [OBS-026] independent_vendor_viability `[ps=5]`
+- [OBS-017] smp_will_dominate_enterprise_db `[ps=4]`
+- [OBS-028] evaluate_cray_before_ibm_sp2 `[ps=2]`
 - [OBS-011] major_force_in_commercial_db `[ps=1]`
-- [OBS-028] evaluate_cray_before_ibm_sp2 `[ps=1]`
 - [OBS-001] 50% `[ps=0]`
 - [OBS-002] 10% `[ps=0]`
 - [OBS-003] 5TB `[ps=0]`

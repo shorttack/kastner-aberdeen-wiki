@@ -12,7 +12,7 @@ era: "2000s"
 lifecycle_at_study: "growth"
 lifecycle_current: "evolved"
 occurrence_count: 2
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- IBM WebSphere: 37% primary SOA vendor; 22% ESB vendor installed `[ps=3]` — [[study-esb-0617-5cc5fa]]
+- IBM WebSphere: 37% primary SOA vendor; 22% ESB vendor installed `[ps=-1]` — [[study-esb-0617-5cc5fa]]

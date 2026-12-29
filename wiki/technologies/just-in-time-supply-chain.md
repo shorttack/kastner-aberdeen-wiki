@@ -12,7 +12,7 @@ era: "1970-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Dell keeps two hours of inventory. Therefore, if Dell's supplier's supplier has a plant fire, you want to know about that, because this could back up the assembly line tomorrow. `[ps=4]` — [[study-tech-s-best-hope-pockets-of-prosperity-2-17d6cf]]
+- Dell keeps two hours of inventory. Therefore, if Dell's supplier's supplier has a plant fire, you want to know about that, because this could back up the assembly line tomorrow. `[ps=5]` — [[study-tech-s-best-hope-pockets-of-prosperity-2-17d6cf]]

@@ -16,11 +16,11 @@ source_file: "source/_raw_text.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: 0.0
-prescience_mean: null
+prescience_max: 4.0
+prescience_mean: 3.3
 prescience_obs_count: 121
 ---
 
@@ -40,12 +40,21 @@ _Published 2005, author **Aberdeen Group (institutional; William Mougayar, VP & 
 
 ## Top observations
 
+- [OBS-047] 64% `[ps=4]`
+- [OBS-071] 48% `[ps=4]`
+- [OBS-074] 31% `[ps=4]`
+- [OBS-077] 20% `[ps=4]`
+- [OBS-006] $53 billion `[ps=3]`
+- [OBS-014] 25% `[ps=3]`
+- [OBS-015] ~$30 million `[ps=3]`
+- [OBS-075] 31% `[ps=3]`
+- [OBS-076] 30% `[ps=3]`
+- [OBS-073] 33% `[ps=2]`
 - [OBS-001] 16% `[ps=0]`
 - [OBS-002] 21% `[ps=0]`
 - [OBS-003] 15% `[ps=0]`
 - [OBS-004] 27% `[ps=0]`
 - [OBS-005] 41% `[ps=0]`
-- [OBS-006] $53 billion `[ps=0]`
 - [OBS-007] 50% `[ps=0]`
 - [OBS-008] 29.6% `[ps=0]`
 - [OBS-009] 18.5% `[ps=0]`
@@ -53,15 +62,6 @@ _Published 2005, author **Aberdeen Group (institutional; William Mougayar, VP & 
 - [OBS-011] 27.3% `[ps=0]`
 - [OBS-012] 284 companies `[ps=0]`
 - [OBS-013] 64% `[ps=0]`
-- [OBS-014] 25% `[ps=0]`
-- [OBS-015] ~$30 million `[ps=0]`
 - [OBS-016] 23% `[ps=0]`
 - [OBS-017] 28% `[ps=0]`
 - [OBS-018] 22% `[ps=0]`
-- [OBS-019] 29% `[ps=0]`
-- [OBS-020] 15% `[ps=0]`
-- [OBS-021] 12% `[ps=0]`
-- [OBS-022] 26% `[ps=0]`
-- [OBS-023] 16% `[ps=0]`
-- [OBS-024] 21% `[ps=0]`
-- [OBS-025] 14% `[ps=0]`

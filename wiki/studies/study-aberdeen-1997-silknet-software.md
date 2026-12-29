@@ -16,11 +16,11 @@ source_file: "1997 app Silknet Software pvp.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.89
+prescience_mean: 4.33
 prescience_obs_count: 24
 ---
 
@@ -57,23 +57,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-005] Customer self-service gains prominence — bypassing call center, 24x7 access, reduced wait times `[ps=5]`
 - [OBS-006] Integration with complementary enterprise-class applications (SFA, field service, manufacturing, logistics, billing) `[ps=5]`
 - [OBS-007] Increasing use of multimedia — images, schematics, video, remote session control to enhance support interactions `[ps=5]`
-- [OBS-011] eService administered from single centralized site; latest version auto-downloaded at each session; eliminates client-side upgrade coordination `[ps=5]`
-- [OBS-014] Internet-based CIS self-service is only scratching the surface; virtual call centers, peer forums, universal access are the real value `[ps=5]`
-- [OBS-016] Successful internet CIS ISVs must excel at: 1) Ease-of-Use, 2) Solution/Information Access, 3) Customer Communication `[ps=5]`
-- [OBS-009] Built from ground up for customer (not support agent) as primary end-user; natural language problem description; personalized interface `[ps=4]`
+- [OBS-009] Built from ground up for customer (not support agent) as primary end-user; natural language problem description; personalized interface `[ps=5]`
+- [OBS-020] As software suppliers address new user requirements, new market leaders will emerge; incumbent call-tracking vendors at risk `[ps=5]`
 - [OBS-010] Not inherently designed for customer self-service; complex navigation; specialized training required; Web front-ends bolted on as afterthought `[ps=4]`
-- [OBS-013] Must maintain client-server for installed base while developing internet solution; hybrid web front-end strategy inadequate `[ps=4]`
-- [OBS-020] As software suppliers address new user requirements, new market leaders will emerge; incumbent call-tracking vendors at risk `[ps=4]`
-- [OBS-021] Total CIS ISV market reaching $3.4 billion by year 2000 `[ps=4]`
-- [OBS-008] Thin-client; Netscape or IE browser; object-oriented ActiveX; call control server; firewall-secured; single central administration site `[ps=3]`
-- [OBS-015] As with all fundamental technology shifts, some suppliers will make transition to Internet, others will not `[ps=3]`
-- [OBS-023] Salesforce.com (2000), RightNow Technologies (2000), Kana/Silknet established internet CIS dominance; traditional call-tracking vendors (Clarify, Vantive) absorbed or marginalized `[ps=3]`
-- [OBS-012] Category creation: first-mover in pure internet-native CIS; distinct market segment vs. call tracking incumbents `[ps=2]`
-- [OBS-018] Introduced March 10 1997; first viable internet-native CIS; caused 'desperate scramble among competitors to catch-up' `[ps=2]`
-- [OBS-019] Unless competitors move fast, leadership in this new internet CIS market is Silknet's for the taking `[ps=2]`
+- [OBS-011] eService administered from single centralized site; latest version auto-downloaded at each session; eliminates client-side upgrade coordination `[ps=4]`
+- [OBS-015] As with all fundamental technology shifts, some suppliers will make transition to Internet, others will not `[ps=4]`
+- [OBS-016] Successful internet CIS ISVs must excel at: 1) Ease-of-Use, 2) Solution/Information Access, 3) Customer Communication `[ps=4]`
+- [OBS-012] Category creation: first-mover in pure internet-native CIS; distinct market segment vs. call tracking incumbents `[ps=3]`
+- [OBS-014] Internet-based CIS self-service is only scratching the surface; virtual call centers, peer forums, universal access are the real value `[ps=3]`
 - [OBS-001] $1 billion+ (68% increase over prior year) `[ps=0]`
 - [OBS-002] Over 60% of CIS market `[ps=0]`
 - [OBS-003] $7.3 million `[ps=0]`
+- [OBS-013] Must maintain client-server for installed base while developing internet solution; hybrid web front-end strategy inadequate `[ps=0]`
 - [OBS-017] 68% revenue increase from 1995 to 1996; $1B+ total market `[ps=0]`
+- [OBS-019] Unless competitors move fast, leadership in this new internet CIS market is Silknet's for the taking `[ps=0]`
+- [OBS-021] Total CIS ISV market reaching $3.4 billion by year 2000 `[ps=0]`
 - [OBS-022] Acquired by Kana Communications for $4.2B in Feb 2000; combined entity served ~450 enterprise clients including eBay `[ps=0]`
 - [OBS-024] CIS/CRM market exceeded $3.4B estimate; Gartner reported CRM software market at ~$3.7B in 2000, exceeding Aberdeen's forecast `[ps=0]`
+- [OBS-008] Thin-client; Netscape or IE browser; object-oriented ActiveX; call control server; firewall-secured; single central administration site `[ps=-1]`
+- [OBS-018] Introduced March 10 1997; first viable internet-native CIS; caused 'desperate scramble among competitors to catch-up' `[ps=-1]`
+- [OBS-023] Salesforce.com (2000), RightNow Technologies (2000), Kana/Silknet established internet CIS dominance; traditional call-tracking vendors (Clarify, Vantive) absorbed or marginalized `[ps=-1]`

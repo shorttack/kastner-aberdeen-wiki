@@ -16,11 +16,11 @@ source_file: "Inovant RAMP Interview for Maxtor Project.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.88
+prescience_max: 5.0
+prescience_mean: 4.67
 prescience_obs_count: 34
 ---
 
@@ -53,14 +53,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-022] Applications development organizations with cradle-to-grave responsibility may be actual storage decision makers over ops `[ps=4]`
-- [OBS-023] Challenge is to change thinking about which applications could use low-cost disk alternatives `[ps=4]`
-- [OBS-030] 10TB dispute image app is ideal candidate for lower-cost storage tier if availability barriers overcome `[ps=4]`
-- [OBS-006] 5% SCSI / 95% FC `[ps=3]`
-- [OBS-026] CPU bottlenecks; no disk bottlenecks `[ps=3]`
-- [OBS-005] Windows=100% DAS / Unix-Linux=100% NAS `[ps=2]`
-- [OBS-028] very unlikely for primary and SLA-bound storage `[ps=2]`
-- [OBS-021] Organizations running customer-facing applications with strong SLAs will not consider low-cost disk for those applications `[ps=1]`
+- [OBS-023] Challenge is to change thinking about which applications could use low-cost disk alternatives `[ps=5]`
+- [OBS-015] growth as more banks sign up `[ps=4.5]`
+- [OBS-030] 10TB dispute image app is ideal candidate for lower-cost storage tier if availability barriers overcome `[ps=4.5]`
 - [OBS-001] 20 TB `[ps=0]`
 - [OBS-002] 30% `[ps=0]`
 - [OBS-003] $70M `[ps=0]`
@@ -73,8 +68,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] supercritical `[ps=0]`
 - [OBS-013] 50% `[ps=0]`
 - [OBS-014] 10 TB `[ps=0]`
-- [OBS-015] growth as more banks sign up `[ps=0]`
 - [OBS-016] DB2 centralized; replication planned `[ps=0]`
 - [OBS-017] San Mateo CA (15TB); McLean VA (5TB); Denver CO `[ps=0]`
 - [OBS-018] 8-10 `[ps=0]`
 - [OBS-019] no problem with window but jobs fail at unacceptable rate `[ps=0]`
+- [OBS-020] less than once per year `[ps=0]`
+- [OBS-021] Organizations running customer-facing applications with strong SLAs will not consider low-cost disk for those applications `[ps=0]`
+- [OBS-022] Applications development organizations with cradle-to-grave responsibility may be actual storage decision makers over ops `[ps=0]`
+- [OBS-024] EMC `[ps=0]`
+- [OBS-025] dedicated full-time storage team `[ps=0]`
+- [OBS-027] optical or virtual tape `[ps=0]`

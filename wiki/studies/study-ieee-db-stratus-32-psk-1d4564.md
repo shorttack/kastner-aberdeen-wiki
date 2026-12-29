@@ -16,11 +16,11 @@ source_file: "IEEE-DB-Stratus-32-PSK.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.89
+prescience_mean: null
 prescience_obs_count: 28
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Each disk can have a duplicate on a separate controller; writes go to both; reads come from the disk that is not busy or whose heads are best positioned; read errors retried from mirror `[ps=5]`
-- [OBS-018] Single message queue can connect any number of servers with any number of requesters; queues redirect dynamically by changing the pathname to point to another module — applications scale without recompile `[ps=5]`
-- [OBS-025] Verified: location transparency (paths resolve to remote storage) became universal in NFS, AFS, DFS, modern object stores and global file systems `[ps=5]`
-- [OBS-026] Verified: 2PC is the textbook distributed-commit protocol in 2026; XA standard, modern systems still implement Phase I/Phase II with prepare-flag durability `[ps=5]`
-- [OBS-027] Verified: automatic call-home telemetry for predictive maintenance is now ubiquitous in enterprise hardware (HPE, Dell EMC, NetApp, IBM, Cisco, hyperscalers) `[ps=5]`
-- [OBS-028] Verified: disk mirroring (RAID-1) was formalized by Patterson/Gibson/Katz 1988 and became the default redundancy mode for transactional systems through the 2010s; SSD/NVMe and erasure coding now dominate at hyperscale but mirroring remains in transactional tiers `[ps=5]`
-- [OBS-003] Fully redundant / partially redundant / non-redundant; configurable per module; reconfiguration on-line without affecting running programs `[ps=4]`
-- [OBS-006] All VOS service requests have a uniform interface independent of which module performs the work (e.g., file open is identical regardless of disk location) `[ps=4]`
-- [OBS-014] On hard failure, maintenance software process automatically calls the Stratus national service center and transmits a data packet with site and failure info; 'Stratus service people know within a minute of customer failures' `[ps=4]`
-- [OBS-015] A failed board can be replaced in a running system by a non-technical person without special tools and without affecting any user's program; VOS dynamically reconfigures `[ps=4]`
-- [OBS-017] Multi-tasking, multiple transaction servers, large program address space; terminal-handling requesters and application servers can reside anywhere within a system or network of systems `[ps=4]`
-- [OBS-020] START / COMMIT / ABORT primitives in TPF; ABORT restores all files to pre-START state regardless of whether data is on a single processing module or distributed `[ps=4]`
-- [OBS-021] System administrator can permit, permit-after-network-password, or deny incoming requests on each system node; access-control lists enforced across the network `[ps=4]`
-- [OBS-022] Every file has an access-control list of (user-id, rights ∈ {execute, read, read/write}); per-user or per-group; no embedded passwords in programs; enforced regardless of access program/command `[ps=4]`
-- [OBS-005] VOS runs in every module; all modules equal; transparent local networking makes the federation appear as a single virtual computer to programs, programmers and users `[ps=3]`
-- [OBS-013] Dual StrataLINKs run as parallel separate links; on failure of one, data are retransmitted over the survivor without affecting users `[ps=3]`
-- [OBS-024] 'The synergy of hardware-based fault tolerance and high data integrity system software creates an efficient and friendly transaction processing environment.' `[ps=3]`
-- [OBS-009] Single CPU board = 4 Motorola 68000s organized as 2 software-visible CPUs; redundant virtual/physical address-translation maps; redundant partner CPU board for board-level fault tolerance `[ps=2]`
-- [OBS-004] 'Multiple modules are used only to achieve greater system capacity; they never serve as backup for other modules.' `[ps=1]`
+- [OBS-024] 'The synergy of hardware-based fault tolerance and high data integrity system software creates an efficient and friendly transaction processing environment.' `[ps=5]`
 - [OBS-001] Up to 32 processing modules per Stratus system, connected via StrataLINK high-speed coax `[ps=0]`
 - [OBS-002] Memory + 2 Motorola 68000 CPUs (software-visible) + ≥1 disk + peripheral controllers; CPU board contains 4 actual 68000 dies (2 self-checking pairs) `[ps=0]`
 - [OBS-007] Single 125 nsec cycle-time high-speed bus implemented as two parallel buses with independent data and control-logic paths `[ps=0]`
 - [OBS-008] Each board runs two parallel sets of logic; on output, results are compared; mismatch lights red LED, raises bus interrupt, takes board off-line; redundant partner continues; no other component is aware `[ps=0]`
 - [OBS-010] Approximately $100 per Motorola 68000 in 1983 `[ps=0]`
 - [OBS-011] Redundant config: N MB program-visible memory implemented as 2N MB physical, split across 2 controllers; 64K RAMs on 2MB boards; 375 nsec read cycle; 4-way interleaved; redundancy can be turned on/off dynamically `[ps=0]`
+- [OBS-016] Application programs may be written in COBOL, PL/I, BASIC, FORTRAN or Pascal; all language features usable, including I/O statements `[ps=0]`
+- [OBS-019] Phase I writes all updated records to disk and sets 'Phase I Commit' flag in file header; original disk image preserved; all involved nodes must report Phase I success before VOS authorizes Phase II commit; restart-salvage detects Phase I Commit flag `[ps=0]`
+- [OBS-023] 'Stratus Computer uses hardware to detect failures before incorrect data can corrupt processing and databases. Redundant hardware allows the Stratus/32 to continue processing without performance loss in spite of a component failure.' `[ps=0]`
+- [OBS-003] Fully redundant / partially redundant / non-redundant; configurable per module; reconfiguration on-line without affecting running programs `[ps=-1]`
+- [OBS-004] 'Multiple modules are used only to achieve greater system capacity; they never serve as backup for other modules.' `[ps=-1]`
+- [OBS-005] VOS runs in every module; all modules equal; transparent local networking makes the federation appear as a single virtual computer to programs, programmers and users `[ps=-1]`
+- [OBS-006] All VOS service requests have a uniform interface independent of which module performs the work (e.g., file open is identical regardless of disk location) `[ps=-1]`
+- [OBS-009] Single CPU board = 4 Motorola 68000s organized as 2 software-visible CPUs; redundant virtual/physical address-translation maps; redundant partner CPU board for board-level fault tolerance `[ps=-1]`
+- [OBS-012] Each disk can have a duplicate on a separate controller; writes go to both; reads come from the disk that is not busy or whose heads are best positioned; read errors retried from mirror `[ps=-1]`
+- [OBS-013] Dual StrataLINKs run as parallel separate links; on failure of one, data are retransmitted over the survivor without affecting users `[ps=-1]`
+- [OBS-014] On hard failure, maintenance software process automatically calls the Stratus national service center and transmits a data packet with site and failure info; 'Stratus service people know within a minute of customer failures' `[ps=-1]`
+- [OBS-015] A failed board can be replaced in a running system by a non-technical person without special tools and without affecting any user's program; VOS dynamically reconfigures `[ps=-1]`
+- [OBS-017] Multi-tasking, multiple transaction servers, large program address space; terminal-handling requesters and application servers can reside anywhere within a system or network of systems `[ps=-1]`
+- [OBS-018] Single message queue can connect any number of servers with any number of requesters; queues redirect dynamically by changing the pathname to point to another module — applications scale without recompile `[ps=-1]`
+- [OBS-020] START / COMMIT / ABORT primitives in TPF; ABORT restores all files to pre-START state regardless of whether data is on a single processing module or distributed `[ps=-1]`
+- [OBS-021] System administrator can permit, permit-after-network-password, or deny incoming requests on each system node; access-control lists enforced across the network `[ps=-1]`
+- [OBS-022] Every file has an access-control list of (user-id, rights ∈ {execute, read, read/write}); per-user or per-group; no embedded passwords in programs; enforced regardless of access program/command `[ps=-1]`
+- [OBS-025] Verified: location transparency (paths resolve to remote storage) became universal in NFS, AFS, DFS, modern object stores and global file systems `[ps=-1]`

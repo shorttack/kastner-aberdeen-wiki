@@ -19,7 +19,7 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 2.0
+prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 10
 ---
@@ -40,13 +40,13 @@ _Published 1987, author **Peter S. Kastner (with Raphael Frommer, Clark Hodder, 
 
 ## Top observations
 
-- [OBS-010] Devising our own, new OLTP benchmark standard `[ps=2]`
+- [OBS-006] 5 `[ps=3.5]`
 - [OBS-001] 208 `[ps=0]`
 - [OBS-002] 58 `[ps=0]`
 - [OBS-003] 10-15 `[ps=0]`
+- [OBS-004] Tandem is not as awesomely good as first appears. And Digital is not nearly as bad as corporate mythology would have us believe `[ps=0]`
 - [OBS-005] 0.4 audit msgs/tx; 0.5 checkpoints/tx `[ps=0]`
-- [OBS-006] 5 `[ps=0]`
 - [OBS-007] 6 options: do similar test; ignore; raise stakes; deemphasize ET-1; devise own standard; embrace RAMP-C `[ps=0]`
 - [OBS-008] 8% (16-cpu); 10% (32-cpu) `[ps=0]`
 - [OBS-009] Stratus Aug 1987 -> DEC Corporate Systems Group Jan 1988 `[ps=0]`
-- [OBS-004] Tandem is not as awesomely good as first appears. And Digital is not nearly as bad as corporate mythology would have us believe `[ps=-1]`
+- [OBS-010] Devising our own, new OLTP benchmark standard `[ps=-1]`

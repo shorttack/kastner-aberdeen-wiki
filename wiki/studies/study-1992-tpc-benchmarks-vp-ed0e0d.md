@@ -16,11 +16,11 @@ source_file: "1992-TPC-Benchmarks-VP.docx"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.5
 prescience_obs_count: 32
 ---
 
@@ -56,10 +56,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-019] Under public review; expected approval summer 1992 `[ps=5]`
-- [OBS-001] De facto industry standard for measuring commercial performance and price-performance `[ps=4]`
-- [OBS-011] 50% throughput increase; 3x price-performance improvement `[ps=4]`
-- [OBS-027] Early price-performance leader; overtaken by DEC, HP, IBM by 1992 `[ps=4]`
-- [OBS-026] Mandate TPC-A results in RFPs; use independent auditor for large acquisitions `[ps=3]`
+- [OBS-026] Mandate TPC-A results in RFPs; use independent auditor for large acquisitions `[ps=5]`
+- [OBS-020] ~2.5K terminals-only at $250/terminal minimum cost `[ps=4]`
+- [OBS-029] Approaching $7.5K/TPS-A; expected slow near 6.5K by 1994 `[ps=4]`
 - [OBS-002] 36.5 `[ps=0]`
 - [OBS-003] 7.7 `[ps=0]`
 - [OBS-004] 79% industry drop in K$/TPS-A `[ps=0]`
@@ -76,7 +75,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-016] Led TPC-A price-performance below $10K/TPS-A in Q1 1992 `[ps=0]`
 - [OBS-017] Led TPC-A price-performance in Q1 1992 `[ps=0]`
 - [OBS-018] Over 40 members `[ps=0]`
-- [OBS-020] ~2.5K terminals-only at $250/terminal minimum cost `[ps=0]`
 - [OBS-021] Published 1985 in Datamation anonymously by ~20 academics and industry developers `[ps=0]`
 - [OBS-022] Late 1988 `[ps=0]`
 - [OBS-023] Within 20% from MicroVAX 3100 entry-level to VAX 6000-640 `[ps=0]`
+- [OBS-024] Aberdeen Group has audited several TPC benchmarks `[ps=0]`
+- [OBS-025] Advanced from also-ran to serious-contender `[ps=0]`

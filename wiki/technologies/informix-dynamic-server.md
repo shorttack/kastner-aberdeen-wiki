@@ -12,7 +12,7 @@ era: "1997-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "legacy-supported"
 occurrence_count: 3
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- Acquired by IBM in 2001 for approximately $1 billion; product line continues as IBM Informix `[ps=5]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
-- Can capture high-end OLTP/BI/ERP but will struggle in commoditized NT segments `[ps=4]` — [[study-dbmspr~1-7c854e]]
+- Revenue restatement and lowering in 1997; refocused strategy `[ps=4]` — [[study-dbmspr~1-7c854e]]
+- Can capture high-end OLTP/BI/ERP but will struggle in commoditized NT segments `[ps=2]` — [[study-dbmspr~1-7c854e]]
 - Viable independent enterprise RDBMS competitor with strong distributed capabilities `[ps=0]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
-- Revenue restatement and lowering in 1997; refocused strategy `[ps=0]` — [[study-dbmspr~1-7c854e]]
+- Acquired by IBM in 2001 for approximately $1 billion; product line continues as IBM Informix `[ps=-1]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]

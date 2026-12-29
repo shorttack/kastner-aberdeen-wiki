@@ -16,11 +16,11 @@ source_file: "The-Laptop-Performance-Bottleneck-Smallbiztechnology.com-3.webarch
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.33
 prescience_obs_count: 6
 ---
 
@@ -54,8 +54,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-001] 'Hard drive speed counts for an awful lot of overall computing responsiveness' — Peter Kastner, EVP and Chief Research Officer, Aberdeen Group, to NewsFactor `[ps=5]`
-- [OBS-004] Ray predicts users can ditch desktops once laptops + docking + external displays reach parity `[ps=5]`
 - [OBS-002] 'Get a good laptop, docking station, external monitor and a few more things... and then ditch your desktop' `[ps=4]`
-- [OBS-003] Designers of mobile disk drives face unique constraints: less space, less power, more shock-resistant than desktop HDDs; disk drives are the most noticeable lagging mobile component `[ps=4]`
-- [OBS-005] Q2 2008: US consumer notebook shipments exceeded desktop shipments for the first time (Gartner/IDC data). Laptop-as-primary-device pattern became mainstream ~5-6 years after Ray's prediction. `[ps=4]`
-- [OBS-006] By 2015 majority of new consumer laptops shipped with SSDs; by 2018 SSDs were the default. The shift was driven by exactly the I/O-bottleneck reasoning Kastner articulated in 2002. `[ps=2]`
+- [OBS-004] Ray predicts users can ditch desktops once laptops + docking + external displays reach parity `[ps=4]`
+- [OBS-003] Designers of mobile disk drives face unique constraints: less space, less power, more shock-resistant than desktop HDDs; disk drives are the most noticeable lagging mobile component `[ps=-1]`
+- [OBS-005] Q2 2008: US consumer notebook shipments exceeded desktop shipments for the first time (Gartner/IDC data). Laptop-as-primary-device pattern became mainstream ~5-6 years after Ray's prediction. `[ps=-1]`
+- [OBS-006] By 2015 majority of new consumer laptops shipped with SSDs; by 2018 SSDs were the default. The shift was driven by exactly the I/O-bottleneck reasoning Kastner articulated in 2002. `[ps=-1]`

@@ -16,11 +16,11 @@ source_file: "HP Can Boost SOA Offerings with Acquisition of Mercury (2006).pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.5
+prescience_max: 5.0
+prescience_mean: 4.27
 prescience_obs_count: 24
 ---
 
@@ -53,27 +53,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Mercury acquired Systinet in January 2006 for SOA management and registry capabilities `[ps=4]`
-- [OBS-006] Cross-platform product trusted at many enterprises; extends far beyond HP hardware customers `[ps=4]`
-- [OBS-007] Widely used to test and monitor complicated enterprise applications, infrastructure, and client-server performance `[ps=4]`
-- [OBS-009] Regulatory compliance (especially SOX 404); policy compliance; alignment of IT assets with business strategies `[ps=4]`
+- [OBS-011] HP less attractive for companies with mixed environments including mainframes; not committed to deeper mainframe penetration `[ps=5]`
+- [OBS-018] Mercury adds SOA management (via Systinet), governance, performance, dev lifecycle; highly complementary not duplicative `[ps=5]`
+- [OBS-019] Acquisition will bring strength to HP IT system and application management; users should examine proposed product roadmap and deliverable timetable `[ps=5]`
+- [OBS-020] Drawing on Mercury's relationship with BEA would make for interesting discussions; HP on acquisitive path toward competing with IBM `[ps=5]`
+- [OBS-024] Aberdeen recommended IT governance as requirement for successful enterprise SOA strategy `[ps=5]`
+- [OBS-003] Giant step closer to competing on a level playing field with IBM; distances from CA and BMC `[ps=4]`
 - [OBS-010] Bulk of the market (especially SMB) needs considerable education on IT governance `[ps=4]`
-- [OBS-011] HP less attractive for companies with mixed environments including mainframes; not committed to deeper mainframe penetration `[ps=4]`
-- [OBS-012] Mainframes heavily involved in enterprise-size ($1B+) SOA plans `[ps=4]`
+- [OBS-013] 3,000-person Mercury organization; large workforce turnover could delay deliverables and compromise IP `[ps=4]`
 - [OBS-016] Highly likely HP will remain on acquisitive path; will strengthen HP IT system/application management especially in SOA development `[ps=4]`
-- [OBS-018] Mercury adds SOA management (via Systinet), governance, performance, dev lifecycle; highly complementary not duplicative `[ps=4]`
-- [OBS-019] Acquisition will bring strength to HP IT system and application management; users should examine proposed product roadmap and deliverable timetable `[ps=4]`
-- [OBS-020] Drawing on Mercury's relationship with BEA would make for interesting discussions; HP on acquisitive path toward competing with IBM `[ps=4]`
-- [OBS-021] SOA affects entire design-code-test-deploy-maintain application lifecycle plus new operational monitoring capabilities `[ps=4]`
-- [OBS-022] Many large enterprises have more than a year's SOA development experience as of July 2006 `[ps=4]`
-- [OBS-024] Aberdeen recommended IT governance as requirement for successful enterprise SOA strategy `[ps=4]`
-- [OBS-001] HP acquiring Mercury Interactive; strategic move to extend OpenView SOA management capabilities `[ps=3]`
-- [OBS-005] IBM positive growth and financial performance in SOA area `[ps=3]`
-- [OBS-003] Giant step closer to competing on a level playing field with IBM; distances from CA and BMC `[ps=2]`
-- [OBS-004] 90% of all companies will exit 2006 with SOA activities at least underway `[ps=2]`
-- [OBS-013] 3,000-person Mercury organization; large workforce turnover could delay deliverables and compromise IP `[ps=2]`
-- [OBS-015] Customer distraction from Windows Vista/Vista Server introduction will complicate integration cycle `[ps=2]`
+- [OBS-004] 90% of all companies will exit 2006 with SOA activities at least underway `[ps=3]`
+- [OBS-015] Customer distraction from Windows Vista/Vista Server introduction will complicate integration cycle `[ps=3]`
 - [OBS-008] Large enterprises with complex networks, application integration, many IT development projects, multi-site computing `[ps=0]`
 - [OBS-014] Scheduled over next 18 months from July 2006 `[ps=0]`
 - [OBS-017] [UNVERIFIED] `[ps=0]`
 - [OBS-023] Supports Unix, Linux, and Microsoft Windows Server `[ps=0]`
+- [OBS-001] HP acquiring Mercury Interactive; strategic move to extend OpenView SOA management capabilities `[ps=-1]`
+- [OBS-002] Mercury acquired Systinet in January 2006 for SOA management and registry capabilities `[ps=-1]`
+- [OBS-005] IBM positive growth and financial performance in SOA area `[ps=-1]`
+- [OBS-006] Cross-platform product trusted at many enterprises; extends far beyond HP hardware customers `[ps=-1]`
+- [OBS-007] Widely used to test and monitor complicated enterprise applications, infrastructure, and client-server performance `[ps=-1]`
+- [OBS-009] Regulatory compliance (especially SOX 404); policy compliance; alignment of IT assets with business strategies `[ps=-1]`
+- [OBS-012] Mainframes heavily involved in enterprise-size ($1B+) SOA plans `[ps=-1]`
+- [OBS-021] SOA affects entire design-code-test-deploy-maintain application lifecycle plus new operational monitoring capabilities `[ps=-1]`
+- [OBS-022] Many large enterprises have more than a year's SOA development experience as of July 2006 `[ps=-1]`

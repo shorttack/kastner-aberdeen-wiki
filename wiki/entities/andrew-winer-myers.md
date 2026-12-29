@@ -12,7 +12,7 @@ status: "Deferred Review"
 successor: ""
 years_active: "circa-2001"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- I'm very pleased. The idea of splitting up the company was absurd `[ps=4]` — [[study-informationweek-ca-victorious-incumbents-143e3b]]
+- I'm very pleased. The idea of splitting up the company was absurd `[ps=0]` — [[study-informationweek-ca-victorious-incumbents-143e3b]]

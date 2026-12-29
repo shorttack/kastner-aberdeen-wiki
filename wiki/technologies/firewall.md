@@ -12,7 +12,7 @@ era: "1990s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 4
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- commoditizing; fragmenting to high-end and low-end; embedding into routers `[ps=4]` — [[study-securi~1-3e7ced]]
-- Prediction proved accurate; Check Point maintained high-end while low-end commoditized. `[ps=4]` — [[study-securi~1-3e7ced]]
+- commoditizing; fragmenting to high-end and low-end; embedding into routers `[ps=3]` — [[study-securi~1-3e7ced]]
+- Prediction proved accurate; Check Point maintained high-end while low-end commoditized. `[ps=-1]` — [[study-securi~1-3e7ced]]

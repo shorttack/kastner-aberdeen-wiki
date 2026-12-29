@@ -12,7 +12,7 @@ era: "1999-2007"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Uniquely used by WebEx; ideally suited for live data-rich business communications `[ps=2]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- Utility-grade conferencing infrastructure as competitive moat `[ps=2]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
+- Utility-grade conferencing infrastructure as competitive moat `[ps=5]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
+- Uniquely used by WebEx; ideally suited for live data-rich business communications `[ps=3]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]

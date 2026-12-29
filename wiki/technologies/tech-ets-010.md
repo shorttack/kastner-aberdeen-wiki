@@ -25,6 +25,6 @@ prescience_obs_count: 4
 ## Top observations
 
 - Internet/Intranet adding new TP patterns for e-commerce `[ps=5]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
-- Java application servers (WebSphere, JBoss, WebLogic) confirmed TP-monitor pattern at Internet scale `[ps=4]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
-- Web servers creating scalability bottlenecks `[ps=3]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
-- TP-monitor middleware most critical to Internet architecture scalability `[ps=2]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
+- TP-monitor middleware most critical to Internet architecture scalability `[ps=0]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
+- Web servers creating scalability bottlenecks `[ps=-1]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
+- Java application servers (WebSphere, JBoss, WebLogic) confirmed TP-monitor pattern at Internet scale `[ps=-1]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]

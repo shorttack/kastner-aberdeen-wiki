@@ -16,11 +16,11 @@ source_file: "LinuxSME99.docx"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.2
+prescience_max: 5.0
+prescience_mean: 4.25
 prescience_obs_count: 20
 ---
 
@@ -55,11 +55,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-012] Likely front-runner for e-commerce solutions for small businesses `[ps=5]`
 - [OBS-002] Viable alternative in cost-effective reliable solutions `[ps=4]`
-- [OBS-012] Likely front-runner for e-commerce solutions for small businesses `[ps=4]`
-- [OBS-004] Estimated 50 million businesses globally `[ps=3]`
-- [OBS-019] Buyers will not care about underlying OS if solution is cost-effective and reliable `[ps=3]`
-- [OBS-001] Emerging; small business segment seen as early adopter alongside large enterprises `[ps=2]`
+- [OBS-016] Well positioned after early-1999 G2500 Linux adoption study; now pursuing SMB `[ps=4]`
+- [OBS-019] Buyers will not care about underlying OS if solution is cost-effective and reliable `[ps=4]`
 - [OBS-003] unknown `[ps=0]`
 - [OBS-005] $20M to $100M annual revenue `[ps=0]`
 - [OBS-006] 25 on-site interviews planned `[ps=0]`
@@ -71,7 +70,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-013] unknown `[ps=0]`
 - [OBS-014] Aberdeen reserves right to cancel if insufficient sponsor interest by Oct 1 1999 `[ps=0]`
 - [OBS-015] Findings proprietary to subscribers for 3 months after completion `[ps=0]`
-- [OBS-016] Well positioned after early-1999 G2500 Linux adoption study; now pursuing SMB `[ps=0]`
 - [OBS-017] January 31, 2000 `[ps=0]`
 - [OBS-018] Over 45 research analysts `[ps=0]`
 - [OBS-020] unknown `[ps=0]`
+- [OBS-001] Emerging; small business segment seen as early adopter alongside large enterprises `[ps=-1]`
+- [OBS-004] Estimated 50 million businesses globally `[ps=-1]`

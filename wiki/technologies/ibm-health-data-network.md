@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Combination of EIS, benchmark analytics, clinical performance tracking with APM consulting `[ps=4]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
 - ~450 physicians linked in health network covering ~half of state covered lives `[ps=0]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
+- Combination of EIS, benchmark analytics, clinical performance tracking with APM consulting `[ps=-1]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]

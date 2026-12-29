@@ -19,9 +19,9 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # Crossroads Software launch event (June 1997): Industry of Collaborations for Plug-and-Play Integration
@@ -40,12 +40,12 @@ _Published 1997, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
+- [OBS-006] Future of integration is an industry of collaborations across software vendors `[ps=4]`
+- [OBS-004] Great idea — after market validation `[ps=0]`
+- [OBS-007] Integration Promised Land is closer with Crossroads category emerging `[ps=0]`
 - [OBS-001] Three people in a phone booth a year ago — now launching a category
 - [OBS-002] $1-5M per integration pair between front and back office apps
 - [OBS-003] $50-100B annual US programmer spend on in-house integration
-- [OBS-004] Great idea — after market validation
 - [OBS-005] No other company doing exactly what Crossroads is doing in plug-and-play integration
-- [OBS-006] Future of integration is an industry of collaborations across software vendors
-- [OBS-007] Integration Promised Land is closer with Crossroads category emerging
 - [OBS-008] Crossroads' plug-and-play integration category will succeed
 - [OBS-009] [DEFERRED]

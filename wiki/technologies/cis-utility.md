@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Customer information systems as core utility billing and customer management application `[ps=4]` — [[study-utilities-transformed-it-696ffb]]
-- Essential for marketers and distributors; regulated utilities with archaic systems must aggressively compete `[ps=3]` — [[study-utilit~1-0596b5]]
+- Essential for marketers and distributors; regulated utilities with archaic systems must aggressively compete `[ps=4]` — [[study-utilit~1-0596b5]]
+- Customer information systems as core utility billing and customer management application `[ps=-1]` — [[study-utilities-transformed-it-696ffb]]

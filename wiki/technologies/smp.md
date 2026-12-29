@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "unknown"
 occurrence_count: 12
 prescience_max: 5.0
-prescience_mean: 3.89
+prescience_mean: 4.5
 prescience_obs_count: 15
 ---
 
@@ -39,19 +39,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- smp_will_dominate_enterprise_db `[ps=5]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
-- SMP scalability declines as processors are added due to parasitic resource contention. `[ps=5]` — [[study-dell-sap-v6-d08820]]
+- Established credibility in 1995 `[ps=5]` — [[study-aberdeen-1996-risc-unix-market]]
+- Advanced servers based upon multiple microprocessor architectures will become standard server platforms of mid-to-late 1990s `[ps=5]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
 - Advanced multiprocessor architecture servers will become standard platforms of mid-to-late 1990s `[ps=5]` — [[study-nti-12-client-server-goals-1993-15a519]]
-- SMP scales well to 4 processors, fairly to 8, and rarely beyond 10 in commercial systems. `[ps=4]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
+- Good to 4 processors; fair to 8; few do more than 10 well; Sequent does very well `[ps=4]` — [[study-1996-sequent-38f0b1]]
 - Good scaling to 4 processors; fair to 8; diminishing returns beyond 10 `[ps=4]` — [[study-1996-sequent-38f0b1]]
-- IBM RS/6000 SMP models became mainstream by 1997-98; AIX 4's SMP support proved essential for enterprise adoption `[ps=4]` — [[study-aberdeen-1996-ibm-aix-4-not-your-fathers-325]]
-- Advanced servers based upon multiple microprocessor architectures will become standard server platforms of mid-to-late 1990s `[ps=4]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
-- Good to 4 processors; fair to 8; few do more than 10 well; Sequent does very well `[ps=2]` — [[study-1996-sequent-38f0b1]]
-- Aberdeen predicts SMP will become the primary driver of AIX 4 adoption as RS/6000 SMP hardware ships `[ps=2]` — [[study-aberdeen-1996-ibm-aix-4-not-your-fathers-325]]
+- smp_will_dominate_enterprise_db `[ps=4]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
 - Well understood technology with new chip-set accelerators and inexpensive engineering `[ps=0]` — [[study-1996-sequent-38f0b1]]
-- Established credibility in 1995 `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]
+- Aberdeen predicts SMP will become the primary driver of AIX 4 adoption as RS/6000 SMP hardware ships `[ps=0]` — [[study-aberdeen-1996-ibm-aix-4-not-your-fathers-325]]
 - $540 million `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]
 - 20% `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]
 - [UNVERIFIED] `[ps=0]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
 - [UNVERIFIED] `[ps=0]` — [[study-nti-12-client-server-goals-1993-15a519]]
+- SMP scales well to 4 processors, fairly to 8, and rarely beyond 10 in commercial systems. `[ps=-1]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
+- IBM RS/6000 SMP models became mainstream by 1997-98; AIX 4's SMP support proved essential for enterprise adoption `[ps=-1]` — [[study-aberdeen-1996-ibm-aix-4-not-your-fathers-325]]
+- SMP scalability declines as processors are added due to parasitic resource contention. `[ps=-1]` — [[study-dell-sap-v6-d08820]]
 - HP used a few very fast processors and Sun used many slower ones. In 1996 HP delivered about three times Sun's transactions per processor, but system price/performance was within 3%. — [[study-2026-kastner-hp-after-minicomputer]]

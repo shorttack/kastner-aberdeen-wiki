@@ -12,7 +12,7 @@ era: "1994-present"
 lifecycle_at_study: "active"
 lifecycle_current: "unknown [REVIEW]"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- multi-pass SQL generation `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- multi-pass SQL generation `[ps=-1]` — [[study-aberdeen-1995-data-warehouse-olap]]

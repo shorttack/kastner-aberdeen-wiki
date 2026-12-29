@@ -41,17 +41,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Logan: DEC has a 2-3 year window to convert IBM TP customers before SAA matures `[ps=2]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- Aberdeen helps clients understand why Microsoft's desktop orientation is not transferable to enterprise IS; intended to help executives build consensus on where/where not to use Microsoft beyond desktop `[ps=1]` — [[study-1997-microsoft--the-joker-of-enterprise--158636]]
-- Logan (Aberdeen), as quoted by Kastner: 'Digital may well become the vendor of choice for TP in the 1990s' `[ps=1]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+- Logan (Aberdeen), as quoted by Kastner: 'Digital may well become the vendor of choice for TP in the 1990s' `[ps=2]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Online TP Into the 1990s: The Hardware Suppliers `[ps=0]` — [[study-aberdeen-open-online-transaction-process-ea272f]]
 - Aberdeen Executive Vice President; personal beat = midrange/IBM, DEC, H-P, etc., software companies, distributed architectures `[ps=0]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]
 - Vice-President, Aberdeen Group, 92 State Street, Boston MA 02109 (617) 723-7890 `[ps=0]` — [[study-aberdeen-trends-90s-logan-1991-648c68]]
+- Logan: DEC has a 2-3 year window to convert IBM TP customers before SAA matures `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Former colleague from Prime Computer who had settled at Yankee Group; retained Kastner for OLTP ghostwriting. `[ps=0]` — [[study-volume-1-ch05-stratus-fault-tolerant-wars-1981-1987]]
 - Former Prime Computer colleague who moved to Yankee Group; commissioned Kastner's ghost-written report on transaction processing. `[ps=0]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - Harvard MBA; previously published Kastner’s Yankee Group study on transaction processing; covered financial side of Aberdeen. `[ps=0]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Minicomputers. `[ps=0]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - one-of-the-cheapest-tricks-IBM-could-have-pulled `[ps=0]` — [[study-wsj-digital-challenges-ibm-tests-bulkele-e2e227]]
+- Aberdeen helps clients understand why Microsoft's desktop orientation is not transferable to enterprise IS; intended to help executives build consensus on where/where not to use Microsoft beyond desktop `[ps=-1]` — [[study-1997-microsoft--the-joker-of-enterprise--158636]]
 - John Logan's 1997 argument that Microsoft's desktop strengths would not transfer directly to enterprise computing held for years. — [[study-2026-kastner-microsoft-accidental-empire]]
 - CEO, Obian Group — [[study-aberdeen-company-profile-post-kastner-b01a12]]
 - Co-founded Aberdeen Group with Kastner in 1988; former Prime Computer colleague — [[study-volume-1-about-the-author]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.14
+prescience_mean: 4.17
 prescience_obs_count: 13
 ---
 
@@ -51,16 +51,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-005] Uses system-level I/O benchmarks not used by industry for processor-only measurement `[ps=5]`
 - [OBS-008] Methodology is fundamentally flawed and unlikely to be sustained `[ps=5]`
+- [OBS-002] Assumes specific usage model not applicable to many users `[ps=4]`
 - [OBS-003] Ignores critical platform differences including memory type `[ps=4]`
-- [OBS-002] Assumes specific usage model not applicable to many users `[ps=3]`
-- [OBS-007] Inexperienced buyers accept the misleading ratings `[ps=3]`
-- [OBS-011] Dominant clock-speed marketing set market expectation AMD had to counter `[ps=3]`
-- [OBS-013] Processor-only benchmarks; I/O not included in CPU measurement `[ps=3]`
-- [OBS-009] AMD launched Athlon 64 in September 2003 without GHz-Equivalency PR ratings `[ps=1]`
+- [OBS-007] Inexperienced buyers accept the misleading ratings `[ps=4]`
+- [OBS-006] Bad science / slippery slope `[ps=3]`
 - [OBS-001] Using clock-speed GHz equivalency ratings pegged to Intel Pentium 4 `[ps=0]`
 - [OBS-004] Inconsistent ratings between mobile and desktop processor lines `[ps=0]`
-- [OBS-005] Uses system-level I/O benchmarks not used by industry for processor-only measurement `[ps=0]`
-- [OBS-006] Bad science / slippery slope `[ps=0]`
 - [OBS-010] Reference platform for AMD's equivalency claims `[ps=0]`
 - [OBS-012] Athlon XP 2100+ runs at 1733 MHz; implies equivalence to Intel Pentium 4 at 2100 MHz `[ps=0]`
+- [OBS-009] AMD launched Athlon 64 in September 2003 without GHz-Equivalency PR ratings `[ps=-1]`
+- [OBS-011] Dominant clock-speed marketing set market expectation AMD had to counter `[ps=-1]`
+- [OBS-013] Processor-only benchmarks; I/O not included in CPU measurement `[ps=-1]`

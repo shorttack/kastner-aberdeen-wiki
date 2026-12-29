@@ -16,12 +16,12 @@ source_file: "transcript CNBC 8_6_1994 Technology Edge show.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 4.18
+prescience_obs_count: 16
 ---
 
 # CNBC Technology Edge: IBM, DEC, and HP Transitions to Open Systems
@@ -40,28 +40,28 @@ _Published 1994, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
-- [OBS-001] HP has the highest score on visionary open-systems transition; started ~10 years ago
-- [OBS-002] IBM has solid low-end AS/400 foundation; RISC chip planned for next year to accelerate
-- [OBS-003] DEC introduced Alpha much too soon; no apps, third-party support absent, 64-bit unused
-- [OBS-004] Shift from Ultrix to OSF causes the same migration cost as moving to Sun, HP, or IBM — opens the door for competitors
-- [OBS-005] DEC will focus on a thousand companies and sell through channels — others must dial 1-800-DIGITAL
+- [OBS-002] IBM has solid low-end AS/400 foundation; RISC chip planned for next year to accelerate `[ps=5]`
+- [OBS-011] Mainframes will be around for a long, long time because of installed software `[ps=5]`
+- [OBS-013] HP-Intel alliance to build post-2000 chips says a lot to HP and Intel customers about direction `[ps=5]`
+- [OBS-014] HP-Intel partnership will set the dominant chip architecture after 2000 `[ps=5]`
+- [OBS-018] Hardware vendors must show how technology helps the business complete its mission faster, better, cheaper than competitors — a new computer is just a commodity `[ps=5]`
+- [OBS-020] IBM, DEC, HP are 'dinosaurs' that must metamorphose or face extinction `[ps=5]`
+- [OBS-023] Consolidation is a trend that will be with us for years, if not decades `[ps=5]`
+- [OBS-004] Shift from Ultrix to OSF causes the same migration cost as moving to Sun, HP, or IBM — opens the door for competitors `[ps=4]`
+- [OBS-009] DEC could be sold way below book value to a cash-rich company, perhaps an RBOC `[ps=4]`
+- [OBS-005] DEC will focus on a thousand companies and sell through channels — others must dial 1-800-DIGITAL `[ps=3.5]`
+- [OBS-001] HP has the highest score on visionary open-systems transition; started ~10 years ago `[ps=3]`
+- [OBS-003] DEC introduced Alpha much too soon; no apps, third-party support absent, 64-bit unused `[ps=3]`
+- [OBS-008] DEC installed base will be there a long time, but company doesn't understand how important it is to re-satisfy VAX base `[ps=3]`
+- [OBS-019] Vendors must partner with third parties to deliver integrated solutions rather than commodities `[ps=3]`
+- [OBS-016] Apple, IBM, Motorola OLE and object-orientation will play significant role via embedded tech and faster apps `[ps=0]`
+- [OBS-017] Open-ended technology acquisition is over; service sector now demands measurable productivity paybacks due to deregulation and globalization `[ps=0]`
 - [OBS-006] DEC's VAX/VMS business declining at 20-40% annually
 - [OBS-007] DEC now ~40% of sales from PCs — company 'tearing itself apart internally'
-- [OBS-008] DEC installed base will be there a long time, but company doesn't understand how important it is to re-satisfy VAX base
-- [OBS-009] DEC could be sold way below book value to a cash-rich company, perhaps an RBOC
 - [OBS-010] [DEFERRED]
-- [OBS-011] Mainframes will be around for a long, long time because of installed software
 - [OBS-012] [DEFERRED]
-- [OBS-013] HP-Intel alliance to build post-2000 chips says a lot to HP and Intel customers about direction
-- [OBS-014] HP-Intel partnership will set the dominant chip architecture after 2000
 - [OBS-015] [DEFERRED]
-- [OBS-016] Apple, IBM, Motorola OLE and object-orientation will play significant role via embedded tech and faster apps
-- [OBS-017] Open-ended technology acquisition is over; service sector now demands measurable productivity paybacks due to deregulation and globalization
-- [OBS-018] Hardware vendors must show how technology helps the business complete its mission faster, better, cheaper than competitors — a new computer is just a commodity
-- [OBS-019] Vendors must partner with third parties to deliver integrated solutions rather than commodities
-- [OBS-020] IBM, DEC, HP are 'dinosaurs' that must metamorphose or face extinction
 - [OBS-021] Product introduction was measured in years; now every six months — no one is willing to wait
 - [OBS-022] NCR was purchased by AT&T — example of consolidation Kastner expects to continue
-- [OBS-023] Consolidation is a trend that will be with us for years, if not decades
 - [OBS-024] [DEFERRED]
 - [OBS-025] Ingersoll Rand spends ~$70M/year on technology; buys from IBM, HP, and DEC

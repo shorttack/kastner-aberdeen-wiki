@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 4.08
+prescience_max: 4.0
+prescience_mean: 3.8
 prescience_obs_count: 30
 ---
 
@@ -53,19 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] $354 million (fiscal 1993) `[ps=5]`
-- [OBS-014] At risk — financial losses and sub-$500M revenue make survival uncertain `[ps=5]`
-- [OBS-015] Confirmed risk — Sequent's financial fragility noted; acquired by IBM July 1999 for $810M due to inability to sustain independently `[ps=5]`
-- [OBS-023] Motorola 88K chipset identified as approaching end of life `[ps=5]`
-- [OBS-025] Confirmed — Motorola 88K officially EOL January 1998; Data General forced to transition to Intel; DG acquired by EMC 1999 `[ps=5]`
-- [OBS-009] Best-in-class SMP parallelism up to 30 processors `[ps=4]`
-- [OBS-010] Under-$500-million size; financial losses; lack of long-term profitability `[ps=4]`
-- [OBS-017] $1 billion (fiscal 1993) `[ps=4]`
+- [OBS-012] Positioning NT on Intel for early adopters while maintaining UNIX leadership `[ps=4]`
+- [OBS-014] At risk — financial losses and sub-$500M revenue make survival uncertain `[ps=4]`
 - [OBS-024] Motorola 88K EOL creates serious platform continuity risk for DG `[ps=4]`
-- [OBS-029] Reported loss in 1Q94; financial problems cited as key customer concern `[ps=4]`
-- [OBS-012] Positioning NT on Intel for early adopters while maintaining UNIX leadership `[ps=3]`
-- [OBS-027] Aggressive pricing/price-performance as primary differentiator `[ps=3]`
-- [OBS-026] Government, health-care, finance, retail, and telecomm; strong in medical via VARs `[ps=2]`
+- [OBS-027] Aggressive pricing/price-performance as primary differentiator `[ps=4]`
+- [OBS-009] Best-in-class SMP parallelism up to 30 processors `[ps=3]`
 - [OBS-001] 30 `[ps=0]`
 - [OBS-003] 183.34 tps-A `[ps=0]`
 - [OBS-004] 1002.37 tps-A `[ps=0]`
@@ -78,3 +70,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-016] 16 `[ps=0]`
 - [OBS-018] 130.9 tps-A `[ps=0]`
 - [OBS-019] $5,780 per tps-A `[ps=0]`
+- [OBS-020] 523.64 tps-A `[ps=0]`
+- [OBS-021] $5,357 per tps-A `[ps=0]`
+- [OBS-022] 2 TB `[ps=0]`
+- [OBS-028] 2-4 system clustering supported `[ps=0]`
+- [OBS-030] Direct sales only (no VARs) `[ps=0]`
+- [OBS-002] $354 million (fiscal 1993) `[ps=-1]`
+- [OBS-010] Under-$500-million size; financial losses; lack of long-term profitability `[ps=-1]`
+- [OBS-015] Confirmed risk — Sequent's financial fragility noted; acquired by IBM July 1999 for $810M due to inability to sustain independently `[ps=-1]`

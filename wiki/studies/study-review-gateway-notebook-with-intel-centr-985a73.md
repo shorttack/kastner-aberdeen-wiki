@@ -19,7 +19,7 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 7
 ---
@@ -51,10 +51,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Designed from the get-go to maximize effective performance while squeezing every watt out of batteries, the Centrino platform is becoming mainstream for business laptops. `[ps=5]`
-- [OBS-007] IEEE 802.11g ratified June 2003 (matching Kastner timing); widespread enterprise deployment by 2004-2005. `[ps=5]`
+- [OBS-001] Designed from the get-go to maximize effective performance while squeezing every watt out of batteries, the Centrino platform is becoming mainstream for business laptops. `[ps=4]`
 - [OBS-004] 802.11b at 11 Mbps today, with 802.11a this summer and 802.11g next year. `[ps=4]`
-- [OBS-006] By 2006 most enterprise business laptops shipped with Centrino branding; Intel led the corporate mobile-CPU market unchallenged until ARM/Apple Silicon emergence in the 2020s. `[ps=4]`
 - [OBS-002] High marks for the Gateway 450: excels at performance, battery life, screen visibility, and ability to pull in distant Wi-Fi signals. `[ps=0]`
 - [OBS-003] Intel's $300 million Centrino 'unwired experience' ad campaign. `[ps=0]`
 - [OBS-005] Centrino notebooks are not yet a common sight on airplanes or in corporate conference rooms. `[ps=0]`
+- [OBS-006] By 2006 most enterprise business laptops shipped with Centrino branding; Intel led the corporate mobile-CPU market unchallenged until ARM/Apple Silicon emergence in the 2020s. `[ps=-1]`
+- [OBS-007] IEEE 802.11g ratified June 2003 (matching Kastner timing); widespread enterprise deployment by 2004-2005. `[ps=-1]`

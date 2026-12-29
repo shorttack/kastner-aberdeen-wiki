@@ -12,7 +12,7 @@ status: "Deferred Review"
 successor: "Deferred Review"
 years_active: "1983-present"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- DB2 Relational Extenders for text/imaging/audio/video; not yet deep in architecture or sophisticated client-server toolset `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
+- DB2 Relational Extenders for text/imaging/audio/video; not yet deep in architecture or sophisticated client-server toolset `[ps=3.5]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]

@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Dell (2006); operates as Dell gaming subsidiary"
 years_active: "1996-present"
 occurrence_count: 5
-prescience_max: 3.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Alienware Navigator Media Center PC: compact Shuttle-based form-factor; 7.4x7.88x11.82 inch footprint; stereo-component black; fits with media components rack; filled with top-end components; Kastner asks 'Who says the PC can't fit in the living room?' `[ps=3]` — [[study-dct-weekly-2003-01-19-mx]]
+- Alienware Navigator Media Center PC: compact Shuttle-based form-factor; 7.4x7.88x11.82 inch footprint; stereo-component black; fits with media components rack; filled with top-end components; Kastner asks 'Who says the PC can't fit in the living room?' `[ps=5]` — [[study-dct-weekly-2003-01-19-mx]]
 - Alienware Area 51 hybrid: $2176 (2003-03-23) -> $2025 (2003-08-24); delta $-151 (-7%); min $2025 / max $2818 over 20 obs; CPU Pentium 4 HT — [[study-dct-access-pc-deals-2002-2003]]
 - Alienware Area 51 series: $2500 (2002-12-08) -> $2648 (2003-03-16); delta $+148 (+6%); min $2439 / max $3201 over 8 obs; CPU Pentium 4 HT — [[study-dct-access-pc-deals-2002-2003]]
 - Alienware Aurora: $1780 (2002-10-06) -> $1780 (2002-10-13); delta $+0 (+0%); min $1780 / max $1780 over 2 obs; CPU Athlon 2400+ — [[study-dct-access-pc-deals-2002-2003]]

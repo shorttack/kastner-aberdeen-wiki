@@ -12,7 +12,7 @@ status: "unknown"
 successor: ""
 years_active: "1980s-present"
 occurrence_count: 8
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -35,6 +35,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- The dependable supply of key component building blocks is threatened by SARS, not just the assembly plants in China `[ps=4]` — [[study-electronic-news-videoconferencing-sars-c-044642]]
-- Worst case, it could result in major supply-chain disruptions and another downdraft for an already challenged industry. `[ps=2]` — [[study-sars-puts-an-end-to-business-as-usual-in-6b0471]]
+- The dependable supply of key component building blocks is threatened by SARS, not just the assembly plants in China `[ps=5]` — [[study-electronic-news-videoconferencing-sars-c-044642]]
+- Worst case, it could result in major supply-chain disruptions and another downdraft for an already challenged industry. `[ps=4]` — [[study-sars-puts-an-end-to-business-as-usual-in-6b0471]]
 - Research Director, Semiconductors `[ps=0]` — [[study-dct-webinar-announcement-2002-11]]

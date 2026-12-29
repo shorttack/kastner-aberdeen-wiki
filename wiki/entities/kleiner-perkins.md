@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1972-present"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Linux became dominant enterprise server OS; IBM acquired Red Hat for $34B in 2019; KPCB's early Linux thesis proved visionary `[ps=5]` — [[study-linuxcare-profile-1999]]
 - Kleiner Perkins Caulfield and Byers chose Linuxcare as its first Linux-related investment `[ps=0]` — [[study-linuxcare-profile-1999]]
+- Linux became dominant enterprise server OS; IBM acquired Red Hat for $34B in 2019; KPCB's early Linux thesis proved visionary `[ps=-1]` — [[study-linuxcare-profile-1999]]

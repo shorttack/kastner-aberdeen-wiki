@@ -13,8 +13,8 @@ successor: ""
 years_active: "1911-present"
 occurrence_count: 347
 prescience_max: 5.0
-prescience_mean: 3.54
-prescience_obs_count: 852
+prescience_mean: 3.76
+prescience_obs_count: 869
 ---
 
 # IBM (International Business Machines)
@@ -73,23 +73,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- MIPS invalid for AS/400 vs. HPPA comparison; AS/400 MIPS undisclosed by IBM; multiprocessor architecture makes definition unclear `[ps=5]` — [[study-1989-vidmar-as400-hp3000-and-metadata-a32d04]]
-- AS/400 evolved through iSeries, System i to IBM i on Power Systems; still actively supported in 2026 with 100,000+ installations `[ps=5]` — [[study-1989-vidmar-as400-hp3000-and-metadata-a32d04]]
-- ibm_will_support_javabeans_and_corba `[ps=5]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
-- IBM acquired Cognos for ~$5B (January 2008) `[ps=5]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
-- active product (IBM Db2 family) `[ps=5]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
-- semantic layer translating raw data into business-defined views `[ps=5]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
-- Assured once-and-only-once delivery with connection independence `[ps=5]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
+-  `[ps=5]` — [[study-10ibmiss-f66945]]
+-  `[ps=5]` — [[study-10ibmiss-f66945]]
+- leverage IBM network-computing ecosystem; not standalone tech `[ps=5]` — [[study-1997-ibm-application-development-product-895c4d]]
+- Will continue integrating products and development tools with the Internet `[ps=5]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
+- Will extend multimedia capabilities for Web-site and Internet needs `[ps=5]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
 - Internet/Intranet adding new TP patterns for e-commerce `[ps=5]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
-- Enterprises facing proliferating data archipelagoes requiring ever-faster merging of larger data streams `[ps=5]` — [[study-1997-ibm-information-integration-family--29351c]]
 - Key value: reuse information integration middleware across recurring projects vs. one-off builds `[ps=5]` — [[study-1997-ibm-information-integration-family--29351c]]
-- Legacy data access and integration identified as critical for network computing ROI `[ps=5]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
-- MQSeries renamed WebSphere MQ 2002; renamed IBM MQ 2014; active enterprise messaging platform `[ps=5]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
-- OS/2 is being abandoned despite operational stability `[ps=5]` — [[study-1997-nt-case-41-56aa2e]]
-- IBM ended OS/2 support in 2006 `[ps=5]` — [[study-1997-nt-case-41-56aa2e]]
-- Lotus Domino and Java scheduled for general availability Q1 1998 in native mode `[ps=5]` — [[study-1997-the-new-as-400e-series-aa9cac]]
-- OS/400 renamed i5/OS (2004) then IBM i (2008); still in active development IBM i 7.5 (2022) `[ps=5]` — [[study-1997-the-new-as-400e-series-aa9cac]]
-- System i and System p merged into IBM Power Systems in April 2008; IBM i continues as OS option `[ps=5]` — [[study-1997-the-new-as-400e-series-aa9cac]]
-- E-business; Supply chain; CRM; Data Warehousing `[ps=5]` — [[study-1998as400-1-146289]]
-- IBM positioned both z/OS (mainframe) and Linux as strategic platforms — Linux for distributed; z/OS for mainframe `[ps=5]` — [[study-2001-linux-is-on-the-move-up-6bf089]]
+- Will enable 'write-once' apps accessing multiple legacy backend databases over Intranet `[ps=5]` — [[study-1997-ibm-information-integration-family--29351c]]
+- DB2 serves as hub for heterogeneous replication when combined with DataJoiner and DataPropagator `[ps=5]` — [[study-1997-ibm-information-integration-family--29351c]]
+- Targets enterprises with multiple-supplier databases; positions reuse as competitive differentiator `[ps=5]` — [[study-1997-ibm-information-integration-family--29351c]]
+- 70% further improvement over current 12-way `[ps=5]` — [[study-1997-the-new-as-400e-series-aa9cac]]
+- IBM porting each new Java release to AS/400e as soon as possible; object-based OS/400 highly complementary `[ps=5]` — [[study-1997-the-new-as-400e-series-aa9cac]]
+- Scalability; Systems Management; Security; Storage; Stability; RAS `[ps=5]` — [[study-1998as400-1-146289]]
+- Integrated operating environment; Simplicity of installation and operations; Lower TCO; Standardization `[ps=5]` — [[study-1998as400-1-146289]]
+- Success contingent on winning ISVs, distributors, consultants, and SIs `[ps=5]` — [[study-1998as400-1-146289]]
 - IBM sold x86 server business to Lenovo in 2014 for $2.3B `[ps=5]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
+- Missed entirely: Eclipse, the largest blind spot in the record. `[ps=5]` — [[study-2026-kastner-appdev-tools-gui-cade]]
+- Gerstner cancels breakup; services pivot; AS/400 survival; OS/2 abandoned; Linux bet; IBM buys PwC Consulting `[ps=5]` — [[study-2026-kastner-ibm-longitudinal]]
+- Watson AI over-promised; Watson Health sold; Red Hat acquisition; Kyndryl spinout; hybrid cloud / quantum bets active `[ps=5]` — [[study-2026-kastner-ibm-longitudinal]]
+- IBM mainframe evolved to zSeries (2000) then IBM Z; never discontinued; 2022 z16 still actively sold `[ps=5]` — [[study-2026-kastner-ibm-longitudinal]]

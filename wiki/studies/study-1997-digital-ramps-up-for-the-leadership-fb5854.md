@@ -16,11 +16,11 @@ source_file: "1997 Digital Ramps Up For The Leadership Role apr.pdf"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.21
+prescience_max: 3.5
+prescience_mean: 2.71
 prescience_obs_count: 28
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-023] Compaq acquired DEC for $9.6 billion June 1998. HPTC (HP Technical Computing) group dissolved. Alpha continued under Compaq/HP until 2007. `[ps=5]`
-- [OBS-024] Compaq phased out Alpha in favor of Intel Itanium; sold Alpha IP to Intel in 2001. Last Alpha system sold by HP in April 2007. `[ps=5]`
-- [OBS-026] Linux-based x86 Beowulf clusters dramatically disrupted proprietary RISC HPTC (High Performance Technical Computing) by early 2000s. Aberdeen did not foresee this 1997, but the x86 Linux cluster disruption was real and substantial. `[ps=5]`
-- [OBS-005] Very Large Memory (VLM) support beyond 2GB `[ps=4]`
-- [OBS-009] Not investing in Convex HPTC; too small a portion of HP `[ps=4]`
-- [OBS-010] Uncertain long-term commitment to HPTC `[ps=4]`
-- [OBS-013] EDA, MCAD, geoscience, energy, financial services, biosciences, entertainment `[ps=4]`
-- [OBS-014] NT workstation expansion driving need for Unix compute backend `[ps=4]`
-- [OBS-025] SGI filed Chapter 11 in May 2006 and again in April 2009 (Chapter 7/liquidation). Assets acquired by Rackable Systems (which renamed itself SGI). Aberdeen's criticism of SGI's NT transition proved accurate. `[ps=4]`
-- [OBS-027] IBM's RS/6000 SP technology evolved into ASCI White and IBM Blue Gene systems. IBM Power-based systems dominated TOP500 HPC list multiple times through the 2000s-2010s. `[ps=4]`
-- [OBS-028] Aberdeen's prediction that HP was not investing in Convex HPTC proved accurate. HP focused on mainstream ProLiant servers; Convex architecture was effectively abandoned. `[ps=4]`
+- [OBS-022] Increasing Alpha clockrates will win more industry-standard benchmarks `[ps=3.5]`
 - [OBS-008] 32-bit MPP; overly expensive for typical HPTC; slow-to-market in 64-bit Unix `[ps=3]`
-- [OBS-007] Lack of NT transition commitment differentiates from Digital `[ps=2]`
-- [OBS-012] HPTC customers demand both Unix and NT options `[ps=2]`
-- [OBS-016] Four quadrant coverage: Unix/NT x workstation/server `[ps=2]`
-- [OBS-022] Increasing Alpha clockrates will win more industry-standard benchmarks `[ps=2]`
-- [OBS-018] Digital #1; SGI #2; IBM #3; HP/Convex and Sun secondary `[ps=1]`
-- [OBS-019] Well-positioned for additional market share gains over next several years `[ps=1]`
-- [OBS-021] SGI's lack of NT commitment gives Digital sustained competitive edge `[ps=1]`
+- [OBS-009] Not investing in Convex HPTC; too small a portion of HP `[ps=3]`
+- [OBS-010] Uncertain long-term commitment to HPTC `[ps=3]`
+- [OBS-021] SGI's lack of NT commitment gives Digital sustained competitive edge `[ps=3]`
+- [OBS-020] Looking overly expensive and slow for typical production HPTC `[ps=2]`
+- [OBS-019] Well-positioned for additional market share gains over next several years `[ps=1.5]`
 - [OBS-001] Under 60 min vs 80+ min (Digital wins) `[ps=0]`
 - [OBS-002] $10,000 `[ps=0]`
 - [OBS-003] 12 CPUs `[ps=0]`
 - [OBS-004] Crossbar switch Memory Channel `[ps=0]`
 - [OBS-006] 132 and 264 MB/sec PCI I/O `[ps=0]`
+- [OBS-007] Lack of NT transition commitment differentiates from Digital `[ps=0]`
 - [OBS-011] 5 primary criteria `[ps=0]`
+- [OBS-015] Standalone HPTC group + Visual Computing Workstation group `[ps=0]`
+- [OBS-017] Dual OS support on single Alpha hardware `[ps=0]`
+- [OBS-005] Very Large Memory (VLM) support beyond 2GB `[ps=-1]`
+- [OBS-012] HPTC customers demand both Unix and NT options `[ps=-1]`
+- [OBS-013] EDA, MCAD, geoscience, energy, financial services, biosciences, entertainment `[ps=-1]`
+- [OBS-014] NT workstation expansion driving need for Unix compute backend `[ps=-1]`
+- [OBS-016] Four quadrant coverage: Unix/NT x workstation/server `[ps=-1]`
+- [OBS-018] Digital #1; SGI #2; IBM #3; HP/Convex and Sun secondary `[ps=-1]`
+- [OBS-023] Compaq acquired DEC for $9.6 billion June 1998. HPTC (HP Technical Computing) group dissolved. Alpha continued under Compaq/HP until 2007. `[ps=-1]`
+- [OBS-024] Compaq phased out Alpha in favor of Intel Itanium; sold Alpha IP to Intel in 2001. Last Alpha system sold by HP in April 2007. `[ps=-1]`
+- [OBS-025] SGI filed Chapter 11 in May 2006 and again in April 2009 (Chapter 7/liquidation). Assets acquired by Rackable Systems (which renamed itself SGI). Aberdeen's criticism of SGI's NT transition proved accurate. `[ps=-1]`

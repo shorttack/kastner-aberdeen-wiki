@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: 4.0
 prescience_obs_count: 30
 ---
 
@@ -53,18 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-015] dun_bradstreet_corp_preparing_spinoff `[ps=5]`
-- [OBS-016] acquired_by_geac `[ps=5]`
-- [OBS-023] data_and_processing_across_multiple_servers `[ps=5]`
-- [OBS-030] formed_1990_merger_mccormack_dodge_msa `[ps=5]`
-- [OBS-017] geac_abandoned_smartstream_manufacturing `[ps=4]`
-- [OBS-020] not_fulfilled_acquired_and_product_abandoned `[ps=4]`
-- [OBS-007] cooperative_client_server_server_centric `[ps=3]`
-- [OBS-013] single_rdbms_persistent_competitive_disadvantage `[ps=3]`
-- [OBS-024] largest_sybase_sql_server_isv `[ps=2]`
-- [OBS-026] comprehensive_css_competitive_with_migration_path `[ps=2]`
-- [OBS-018] top_tier_css_application_supplier `[ps=1]`
-- [OBS-019] will_take_leadership_in_distributed_erp `[ps=1]`
+- [OBS-018] top_tier_css_application_supplier `[ps=5]`
+- [OBS-013] single_rdbms_persistent_competitive_disadvantage `[ps=4]`
+- [OBS-014] no_deliverable_solution_for_host_integration `[ps=4]`
+- [OBS-028] well_served_by_evaluating_smartstream_de `[ps=4]`
+- [OBS-019] will_take_leadership_in_distributed_erp `[ps=3]`
 - [OBS-001] 100m_plus `[ps=0]`
 - [OBS-002] 40_pct_new_customers_or_150_pct_over_1994 `[ps=0]`
 - [OBS-003] 10000_plus_customer_sites `[ps=0]`
@@ -76,5 +69,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] still_developing_in_1996 `[ps=0]`
 - [OBS-011] still_developing_in_1996 `[ps=0]`
 - [OBS-012] sybase_sql_server_only `[ps=0]`
-- [OBS-014] no_deliverable_solution_for_host_integration `[ps=0]`
 - [OBS-021] powerbuilder_cpp_sybase_sql_stored_procs `[ps=0]`
+- [OBS-022] smartstream_de_v4_0 `[ps=0]`
+- [OBS-025] mainframe_commitment_and_enhancement `[ps=0]`
+- [OBS-027] windows_win95_windowsnt_unix_aix_solaris_hp_ux_dg_ux `[ps=0]`
+- [OBS-029] support_as_long_as_demand_exists `[ps=0]`
+- [OBS-007] cooperative_client_server_server_centric `[ps=-1]`
+- [OBS-015] dun_bradstreet_corp_preparing_spinoff `[ps=-1]`
+- [OBS-016] acquired_by_geac `[ps=-1]`
+- [OBS-017] geac_abandoned_smartstream_manufacturing `[ps=-1]`

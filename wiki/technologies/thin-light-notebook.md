@@ -12,7 +12,7 @@ era: "2000s"
 lifecycle_at_study: "mature"
 lifecycle_current: "current"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,7 +26,7 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- At 6.2 lbs the Gateway 450 is heavier than Kastner's preferred 4lb thin-and-light class but acceptable for corridor cruisers; true road warriors should wait for thin-and-light Centrino models; desktop-replacement form factor viable for many use cases `[ps=4]` — [[study-dct-traveling-with-centrino-2003-05-mx]]
+- At 6.2 lbs the Gateway 450 is heavier than Kastner's preferred 4lb thin-and-light class but acceptable for corridor cruisers; true road warriors should wait for thin-and-light Centrino models; desktop-replacement form factor viable for many use cases `[ps=5]` — [[study-dct-traveling-with-centrino-2003-05-mx]]
 - LifeBook S6110 FPCM40533: M-P3 1.2GHz, 256MB, DVD/CD-RW, 40GB, 13.3in XGA, 4.5lbs, XP Home, WLAN(b); MSRP $1749; Smart card reader — [[study-dct-fujitsu-notebook-lineup-2002-mx]]
 - LifeBook S6110 FPCM40535: M-P3 1.2GHz, 256MB, DVD/CD-RW, 30GB, 13.3in XGA, 4.5lbs, XP Home; MSRP $1649; Smart card reader — [[study-dct-fujitsu-notebook-lineup-2002-mx]]
 - LifeBook S6110 FPCM40534: M-P3 1.2GHz, 256MB, mod bay, 30GB, 13.3in XGA, 3.85lbs, XP Home; MSRP $1499; Smart card reader — [[study-dct-fujitsu-notebook-lineup-2002-mx]]

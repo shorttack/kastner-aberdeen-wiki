@@ -16,11 +16,11 @@ source_file: "1997 Object Technology Meets Demand Manageme...hes Towards Real Va
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.75
+prescience_mean: 4.38
 prescience_obs_count: 12
 ---
 
@@ -53,15 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Java and component-based frameworks became dominant for enterprise application development by 2000s `[ps=5]`
-- [OBS-009] Enterprise Business Application systems will facilitate inter-operation of businesses and creation of virtual enterprises `[ps=5]`
-- [OBS-005] OOT will enable electronically-enabled virtual enterprises and true supply chain management `[ps=4]`
-- [OBS-006] Virtual enterprise concept realized via web services SOA and B2B integration platforms (EDI AS2 XML) `[ps=4]`
-- [OBS-007] Objects further segment client and server sides into intelligent components that cooperatively interact on business process basis `[ps=4]`
-- [OBS-008] IS buyers must keep business revolution and technology revolution in sync simultaneously `[ps=4]`
-- [OBS-010] SAP Oracle i2 Manugistics and others dominated; supply chain management became standard enterprise application category `[ps=4]`
-- [OBS-011] Manufacturers and distributors must adopt systems capable of supporting continuous improvement and adaptable core business processes `[ps=4]`
-- [OBS-001] Moving aggressively to adopt client-server as production standards after much struggle `[ps=3]`
-- [OBS-002] Object technology will deliver impressive gains in conducting business particularly for Demand Chain Management `[ps=3]`
-- [OBS-004] Object architecture embraces design capable of leading next phase of technology and business revolution `[ps=3]`
-- [OBS-012] Aberdeen Fortune-class clients extending across supply chains and realizing need for next paradigm shift — objects `[ps=2]`
+- [OBS-008] IS buyers must keep business revolution and technology revolution in sync simultaneously `[ps=5]`
+- [OBS-011] Manufacturers and distributors must adopt systems capable of supporting continuous improvement and adaptable core business processes `[ps=5]`
+- [OBS-012] Aberdeen Fortune-class clients extending across supply chains and realizing need for next paradigm shift — objects `[ps=4]`
+- [OBS-004] Object architecture embraces design capable of leading next phase of technology and business revolution `[ps=3.5]`
+- [OBS-001] Moving aggressively to adopt client-server as production standards after much struggle `[ps=-1]`
+- [OBS-002] Object technology will deliver impressive gains in conducting business particularly for Demand Chain Management `[ps=-1]`
+- [OBS-003] Java and component-based frameworks became dominant for enterprise application development by 2000s `[ps=-1]`
+- [OBS-005] OOT will enable electronically-enabled virtual enterprises and true supply chain management `[ps=-1]`
+- [OBS-006] Virtual enterprise concept realized via web services SOA and B2B integration platforms (EDI AS2 XML) `[ps=-1]`
+- [OBS-007] Objects further segment client and server sides into intelligent components that cooperatively interact on business process basis `[ps=-1]`
+- [OBS-009] Enterprise Business Application systems will facilitate inter-operation of businesses and creation of virtual enterprises `[ps=-1]`
+- [OBS-010] SAP Oracle i2 Manugistics and others dominated; supply chain management became standard enterprise application category `[ps=-1]`

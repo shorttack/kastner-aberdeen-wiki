@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.09
+prescience_mean: 3.04
 prescience_obs_count: 72
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-070] Object navigation will become desirable for some apps such as Jasmine `[ps=5]`
-- [OBS-011] More limited ISV tool selection than Informix/Oracle/Sybase; tools improving `[ps=4]`
-- [OBS-017] Financial stumble in 1997 hurts credibility `[ps=4]`
-- [OBS-019] Limited visibility/experience at CIO level `[ps=4]`
-- [OBS-023] Products seldom lead in technology but are robust and enterprise-capable `[ps=4]`
-- [OBS-028] No 2nd-generation client-server tools; so-so on Windows `[ps=4]`
-- [OBS-029] Service/consulting drive makes ISV partnering tough `[ps=4]`
-- [OBS-031] 1980s architecture runs out of steam; needs System 11 now `[ps=4]`
-- [OBS-032] Poor scalability in SMP `[ps=4]`
-- [OBS-041] Major language supplier; ISV leader `[ps=4]`
-- [OBS-047] CA sales force does not understand the Unix world well `[ps=4]`
-- [OBS-049] OPENROAD left customers with character 4GL behind — incompatible environment `[ps=4]`
+- [OBS-040] Great for PC apps; OLE; ODBC `[ps=5]`
+- [OBS-043] Highly aggressive pricing `[ps=5]`
+- [OBS-024] Good replication including peer-peer; evolving network computing model `[ps=4]`
+- [OBS-025] Tools in transition; OO failed in 1997 `[ps=4]`
+- [OBS-026] Most aggressive in multimedia marketing; light objects in Oracle8 `[ps=4]`
+- [OBS-030] Oracle is beatable by focused selling `[ps=4]`
 - [OBS-050] CA-Ingres is number four in RDBMS and trailing `[ps=4]`
-- [OBS-071] Almost half of Oracle revenues are services `[ps=4]`
-- [OBS-001] DB2 for MVS costs too much `[ps=3]`
-- [OBS-004] Strength: query optimizer and multimedia query `[ps=3]`
-- [OBS-006] DB2/6000 does not have attention/understanding of IBM sales force `[ps=3]`
+- [OBS-070] Object navigation will become desirable for some apps such as Jasmine `[ps=4]`
+- [OBS-003] DB2/2 PE on SP credible but lags Informix `[ps=3]`
 - [OBS-007] Competitive but not leading on SMP `[ps=3]`
-- [OBS-012] Fast moving DB2 into searchable audio/video/user-defined data types `[ps=3]`
-- [OBS-025] Tools in transition; OO failed in 1997 `[ps=3]`
-- [OBS-038] Modest scalability; no MPP; good on DEC Alpha `[ps=3]`
-- [OBS-040] Great for PC apps; OLE; ODBC `[ps=3]`
-- [OBS-046] No Ingres people remain — but few customers have defected `[ps=3]`
-- [OBS-003] DB2/2 PE on SP credible but lags Informix `[ps=2]`
-- [OBS-013] Informix wins most head-to-head benchmarks it competes in `[ps=2]`
+- [OBS-008] Only compatible SMP and MPP story except NCR `[ps=3]`
+- [OBS-010] Full 2-way DRDA and ODBC; limited non-IBM gateways `[ps=3]`
+- [OBS-023] Products seldom lead in technology but are robust and enterprise-capable `[ps=3]`
+- [OBS-031] 1980s architecture runs out of steam; needs System 11 now `[ps=3]`
+- [OBS-036] Best gateway breadth overall; most flexible `[ps=3]`
+- [OBS-044] Behind in universal server, data warehousing, clustering `[ps=3]`
+- [OBS-072] Best ORDBMS framework in DataBlades; same searchable data types as IBM `[ps=3]`
+- [OBS-018] Limited resources and customer base `[ps=2]`
+- [OBS-037] Momentum is downwards but could recover in 1996 `[ps=2]`
+- [OBS-002] DB2/6000 on SMP suffers from weak RS/6000 SMP story `[ps=1.5]`
+- [OBS-029] Service/consulting drive makes ISV partnering tough `[ps=1.5]`
+- [OBS-032] Poor scalability in SMP `[ps=1]`
+- [OBS-045] RDBMS architecture is behind — no parallel/scalable `[ps=1]`
+- [OBS-001] DB2 for MVS costs too much `[ps=0]`
+- [OBS-005] Do not believe the cross-platform story `[ps=0]`

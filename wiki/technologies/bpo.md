@@ -27,4 +27,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - BPO/On Demand are new account control mechanisms that adversely affect many service providers. `[ps=4]` — [[study-dell-services-kastner-051904-4-87b363]]
-- Ranges from simple app outsourcing (e-mail) to full BPO of major processes (general ledger, accounts payable) `[ps=4]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]
+- Ranges from simple app outsourcing (e-mail) to full BPO of major processes (general ledger, accounts payable) `[ps=-1]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]

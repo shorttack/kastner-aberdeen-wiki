@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- IBM did add NT Server support options for AS/400 users; but AS/400 users used NT as complementary not replacement; FSIOP line eventually discontinued `[ps=5]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
-- Aberdeen anticipates NT Server will be supported on AS/400 FSIOP in the future `[ps=4]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
+- Aberdeen anticipates NT Server will be supported on AS/400 FSIOP in the future `[ps=5]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
+- IBM did add NT Server support options for AS/400 users; but AS/400 users used NT as complementary not replacement; FSIOP line eventually discontinued `[ps=-1]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]

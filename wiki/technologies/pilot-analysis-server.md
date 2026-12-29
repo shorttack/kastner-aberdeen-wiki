@@ -12,7 +12,7 @@ era: "1993-2000"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- Multidimensional Database (MDB) organizes data in typical business terms: revenues/costs/gross margins vs. customers/products/regions/time `[ps=4]` — [[study-pilot-internet-publisher-51e601]]
 - AT&T UNIX SVR4, Digital UNIX, HP UX, IBM AIX, Sequent DYNIX, Sun Solaris `[ps=0]` — [[study-pilot-internet-publisher-51e601]]
 - Native connections to Oracle and Sybase; ODBC to SQL Server / Informix / IBM DB2 `[ps=0]` — [[study-pilot-internet-publisher-51e601]]
 - $20000 per Windows NT Server or $30000 per UNIX server `[ps=0]` — [[study-pilot-internet-publisher-51e601]]
+- Multidimensional Database (MDB) organizes data in typical business terms: revenues/costs/gross margins vs. customers/products/regions/time `[ps=-1]` — [[study-pilot-internet-publisher-51e601]]

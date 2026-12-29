@@ -38,7 +38,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Ken Olsen, DEC's founder, famously resisted Unix, workstations, and x86 architecture throughout the late 1980s and early 1990s. `[ps=5]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
-- Market surveys are a serious danger; customers only want what they have seen; that's not where new ideas come from `[ps=4]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
-- VMS is more modern than Unix — 12 years old vs Unix 19 years old; VMS designed for the whole job to last almost forever `[ps=2]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
-- DEC deliberately chose not to compete in personal computers for the home; positioned this as a strategic strength not weakness `[ps=1]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
+- DEC deliberately chose not to compete in personal computers for the home; positioned this as a strategic strength not weakness `[ps=1.5]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
 - Steul named CFO by Olsen in June 1992, weeks before board asked Olsen to resign as president — 'rise had been controversial because he had not worked in the finance operation for more than a decade' `[ps=0]` — [[study-boston-globe-dec-steul-cfo-resigns-1994-4013c6]]
+- Market surveys are a serious danger; customers only want what they have seen; that's not where new ideas come from `[ps=0]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
+- VMS is more modern than Unix — 12 years old vs Unix 19 years old; VMS designed for the whole job to last almost forever `[ps=0]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]

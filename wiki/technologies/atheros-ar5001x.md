@@ -12,7 +12,7 @@ era: "2002-2004"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- High-performance at attractive prices `[ps=4]` — [[study-2002-802-11a-b-wireless-comes-of-age-6a071d]]
-- Market leader / vendor to beat `[ps=0]` — [[study-2002-802-11a-b-wireless-comes-of-age-6a071d]]
+- High-performance at attractive prices `[ps=5]` — [[study-2002-802-11a-b-wireless-comes-of-age-6a071d]]
+- Market leader / vendor to beat `[ps=4]` — [[study-2002-802-11a-b-wireless-comes-of-age-6a071d]]

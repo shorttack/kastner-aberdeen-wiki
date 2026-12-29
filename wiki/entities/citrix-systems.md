@@ -13,7 +13,7 @@ successor: "Vista/Evergreen → Cloud Software Group (2022)"
 years_active: "1989-present"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 4.8
+prescience_mean: null
 prescience_obs_count: 12
 ---
 
@@ -26,7 +26,6 @@ prescience_obs_count: 12
 
 ## Top observations
 
-- Citrix identified as leading thin-client enabling software solutions provider for NT `[ps=5]` — [[study-1998-microsoft-nt-windows-2000-multi-user-computing-5f91e4]]
 - $591.6M (FY ended Dec 31 2001) `[ps=5]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - 1997 agreement paid Citrix $175M in royalties — expired May 2002 `[ps=5]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - Citrix Systems acquired by Vista Equity Partners and Evergreen Coast Capital 2022; merged with TIBCO to form Cloud Software Group; previously >$3B revenue, $23B market cap `[ps=5]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
@@ -38,3 +37,4 @@ prescience_obs_count: 12
 - Three-year agreement giving Citrix continued Microsoft code access at no cost (new structure vs. 1997 royalty deal) `[ps=0]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - 1,900 employees; CTXS on Nasdaq; HQ Fort Lauderdale `[ps=0]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - Recently spent $55M on two new buildings to consolidate workers from four scattered sites `[ps=0]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
+- Citrix identified as leading thin-client enabling software solutions provider for NT `[ps=-1]` — [[study-1998-microsoft-nt-windows-2000-multi-user-computing-5f91e4]]

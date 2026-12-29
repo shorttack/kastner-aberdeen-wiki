@@ -16,11 +16,11 @@ source_file: "1997 Viasoft y2K apr.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.57
+prescience_mean: 4.25
 prescience_obs_count: 16
 ---
 
@@ -53,19 +53,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Primary Y2K-affected language; c.era explicitly supports COBOL remediation across MVS and AS/400 platforms `[ps=5]`
+- [OBS-007] Raises Y2K awareness and improves risk management for enterprise `[ps=5]`
+- [OBS-008] Captures valuable information assets from existing systems; by-product creates reusable components for post-Y2K use `[ps=5]`
 - [OBS-010] Y2K scope typically greater than anticipated; heterogeneous environments require multi-vendor approach; no single vendor can fix all issues `[ps=5]`
-- [OBS-012] After Y2K deadline passed revenues collapsed; Viasoft acquired by Allen Systems Group for $152M in April 2000 ($8.40/share) — stock had traded at much higher levels in 1997-1998 `[ps=5]`
-- [OBS-013] Project scope typically greater than anticipated; impact on each department and system is very different `[ps=5]`
-- [OBS-014] Y2K remediation was an ~$600 billion global effort (est.); heterogeneous multi-vendor approaches were indeed required; no catastrophic failures occurred `[ps=5]`
-- [OBS-002] Core technology tying process steps and technologies together; IT asset warehouse for programs/applications/enterprise information `[ps=4]`
-- [OBS-007] Raises Y2K awareness and improves risk management for enterprise `[ps=4]`
-- [OBS-001] Cooperative ecosystem platform; unique approach to Y2K requiring multi-vendor cooperation; single-point-of-contact model `[ps=3]`
-- [OBS-009] Framework enables: Y2K efforts; data warehousing; Eurocurrency introduction; modernization; packaged-application implementation `[ps=3]`
+- [OBS-009] Framework enables: Y2K efforts; data warehousing; Eurocurrency introduction; modernization; packaged-application implementation `[ps=4]`
+- [OBS-004] Organizations use c.era as single point of contact for all Y2K vendor selection and management `[ps=3.5]`
 - [OBS-011] Organizations that leverage Y2K efforts for future strategic initiatives will gain competitive advantage; Viasoft positioned to deliver this `[ps=3]`
-- [OBS-016] Designed for large-scale complex Y2K efforts; particularly for unique or industry-specific problems; banking/finance/securities/telecom/aerospace/government/insurance named `[ps=3]`
-- [OBS-006] Gathers best tools and practices through pre-qualification; fosters cooperation among multiple vendor projects `[ps=2]`
-- [OBS-008] Captures valuable information assets from existing systems; by-product creates reusable components for post-Y2K use `[ps=2]`
-- [OBS-004] Organizations use c.era as single point of contact for all Y2K vendor selection and management `[ps=1]`
 - [OBS-005] Includes process model plus Rochade repository plus enabling technology infrastructure across all major platforms `[ps=0]`
+- [OBS-006] Gathers best tools and practices through pre-qualification; fosters cooperation among multiple vendor projects `[ps=0]`
 - [OBS-015] Founded 1983 as Software Renovation Technology; 14 years helping Global 5000 organizations manage software assets before Y2K `[ps=0]`
+- [OBS-001] Cooperative ecosystem platform; unique approach to Y2K requiring multi-vendor cooperation; single-point-of-contact model `[ps=-1]`
+- [OBS-002] Core technology tying process steps and technologies together; IT asset warehouse for programs/applications/enterprise information `[ps=-1]`
+- [OBS-003] Primary Y2K-affected language; c.era explicitly supports COBOL remediation across MVS and AS/400 platforms `[ps=-1]`
+- [OBS-012] After Y2K deadline passed revenues collapsed; Viasoft acquired by Allen Systems Group for $152M in April 2000 ($8.40/share) — stock had traded at much higher levels in 1997-1998 `[ps=-1]`
+- [OBS-013] Project scope typically greater than anticipated; impact on each department and system is very different `[ps=-1]`
+- [OBS-014] Y2K remediation was an ~$600 billion global effort (est.); heterogeneous multi-vendor approaches were indeed required; no catastrophic failures occurred `[ps=-1]`
+- [OBS-016] Designed for large-scale complex Y2K efforts; particularly for unique or industry-specific problems; banking/finance/securities/telecom/aerospace/government/insurance named `[ps=-1]`

@@ -13,7 +13,7 @@ lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'HP OpenView was rebranded as HP BTO (Business Technology Optimization) Software in 2007 after HP acquired Mercury Interactive. HPE Software was subsequently sold to Micro Focus in 2017. The HP OpenView brand no longer exists; products live on under Micro Focus (now OpenText) portfolio.', 'source': 'https://en.wikipedia.org/wiki/HP_OpenView'}"
 occurrence_count: 21
 prescience_max: 5.0
-prescience_mean: 3.09
+prescience_mean: 4.17
 prescience_obs_count: 16
 ---
 
@@ -45,21 +45,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- HP OpenView rebranded as HP Software Division products in 2007 after acquisitions of Mercury Interactive and Peregrine Systems; eventually sold to MicroFocus; now part of OpenText `[ps=5]` — [[study-1997-desktop-and-systems-management-the--169a9b]]
-- OpenView identified as HP enterprise management platform strength `[ps=4]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]
-- Cross-platform product trusted at many enterprises; extends far beyond HP hardware customers `[ps=4]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
-- Mercury adds SOA management (via Systinet), governance, performance, dev lifecycle; highly complementary not duplicative `[ps=4]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
-- Market success in both Windows and Unix versions; backed by exemplary service and support `[ps=3]` — [[study-aberdeen-1996-hp-networking-vision-workgroups]]
-- Praesidium framework intentionally modeled on HP OpenView's successful network management framework approach; ISV partner recruitment strategy parallels OpenView ecosystem development `[ps=3]` — [[study-aberdeen-1996-hp-praesidium-family]]
+- OpenView identified as HP enterprise management platform strength `[ps=5]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]
+- Mercury adds SOA management (via Systinet), governance, performance, dev lifecycle; highly complementary not duplicative `[ps=5]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
+- Serious competitor with large installed base but has 'clearly lost momentum'; HP has not decided whether to reinvigorate OpenView product development `[ps=4]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
+- Market success in both Windows and Unix versions; backed by exemplary service and support `[ps=4]` — [[study-aberdeen-1996-hp-networking-vision-workgroups]]
+- Giant step closer to competing on a level playing field with IBM; distances from CA and BMC `[ps=4]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
 - HP OpenView provides bottoms-up view of enterprise; Tivoli provides top-down view based on IT management policies/procedures `[ps=3]` — [[study-aberdeen-1996-ibm-tivoli]]
-- Computing Technologies & Professional Services — reliable scalable computing, open systems, Internet/intranet, HP OpenView, enterprise architecture consulting `[ps=3]` — [[study-aberdeen-1997-hp-andover-working-group]]
-- Serious competitor with large installed base but has 'clearly lost momentum'; HP has not decided whether to reinvigorate OpenView product development `[ps=2]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
-- Giant step closer to competing on a level playing field with IBM; distances from CA and BMC `[ps=2]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
-- HP is the only major workstation supplier committed to deploying and managing mixed NT-Unix environments `[ps=1]` — [[study-aberdeen-1996-hp-vectra-xw-personal-workstation]]
 - HP OpenView Professional Suite manages small-to-medium companies with 10-2,000 nodes; OpenView Network Node Manager supports LANs and WANs with more than 250 nodes `[ps=0]` — [[study-1997-desktop-and-systems-management-the--169a9b]]
 - Large enterprises with complex networks, application integration, many IT development projects, multi-site computing `[ps=0]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
 - Scheduled over next 18 months from July 2006 `[ps=0]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
 - Supports Unix, Linux, and Microsoft Windows Server `[ps=0]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
 - leader of Best-of-Breed camp `[ps=0]` — [[study-system~1-36ba8c]]
+- HP OpenView rebranded as HP Software Division products in 2007 after acquisitions of Mercury Interactive and Peregrine Systems; eventually sold to MicroFocus; now part of OpenText `[ps=-1]` — [[study-1997-desktop-and-systems-management-the--169a9b]]
+- Praesidium framework intentionally modeled on HP OpenView's successful network management framework approach; ISV partner recruitment strategy parallels OpenView ecosystem development `[ps=-1]` — [[study-aberdeen-1996-hp-praesidium-family]]
+- HP is the only major workstation supplier committed to deploying and managing mixed NT-Unix environments `[ps=-1]` — [[study-aberdeen-1996-hp-vectra-xw-personal-workstation]]
+- Computing Technologies & Professional Services — reliable scalable computing, open systems, Internet/intranet, HP OpenView, enterprise architecture consulting `[ps=-1]` — [[study-aberdeen-1997-hp-andover-working-group]]
+- Cross-platform product trusted at many enterprises; extends far beyond HP hardware customers `[ps=-1]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
 - Aberdeen was kindest to the HP software products that died and hardest on OpenView, the one that lasted longest. — [[study-2026-kastner-hp-after-minicomputer]]
 - OpenView, which Aberdeen scolded for complacency in 1997, was the foundation HP built on when it bought Mercury Interactive in 2006. — [[study-2026-kastner-hp-after-minicomputer]]

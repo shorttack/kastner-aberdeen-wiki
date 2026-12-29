@@ -16,12 +16,12 @@ source_file: "Business PC Deals 12-17-02.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 4.33
+prescience_obs_count: 3
 ---
 
 # Business PC Deals: December 17, 2002
@@ -34,6 +34,9 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
+- [OBS-013] Aberdeen Group's Enterprise Reference Desktop PC With the upgrade this month to the microprocessor speed, our current recommendation for mainstream desktop personal computers that offer the best combination of price, value, and longevity is: • Microprocesso... `[ps=5]`
+- [OBS-010] Desktop Currents - December 2002 The desktop PC business has always been about making products that are "better, faster, cheaper, and smaller". `[ps=4]`
+- [OBS-016] (We favor USB-driven memory drives in 2003) • Monitor: 15" or 17" XGA resolution LCD flat panel • Communications: 10/100 Ethernet or better. `[ps=4]`
 - [OBS-001] "Take Her Up to 2.4 GHz, Mr. Scott" For the past three months, our reference corporate mainstream desktop model has used a 2.0 GHz Pentium 4 microprocessor.
 - [OBS-002] differences in Aberdeen reference managed desktop towers (without monitor). At $1,089, Dell enjoys a $115 price advantage over Gateway, and almost a $200 advantage ov
 - [OBS-003] n reference managed desktop towers (without monitor). At $1,089, Dell enjoys a $115 price advantage over Gateway, and almost a $200 advantage over HP and IBM for c
@@ -43,10 +46,7 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 - [OBS-007] onfiguration. IBM tacks on $10 and Compaq $54. This leaves Dell with a $49 to $185 price disadvantage to the competition on machines with equivalent configuration
 - [OBS-008] Typically, this means you can go online and configure a desktop machine with a 1.8, 2.0, 2.2, or 2.4 GHz Intel Pentium 4 microprocessor - and pay the exact same price at checkout.
 - [OBS-009] Typically, this means you can go online and configure a desktop machine with a 1.8, 2.0, 2.2, or 2.4 GHz Intel Pentium 4 microprocessor - and pay the exact same price at checkout.
-- [OBS-010] Desktop Currents - December 2002 The desktop PC business has always been about making products that are "better, faster, cheaper, and smaller".
 - [OBS-011] In order to create the jewel-box tiny package, Dell's engineers chose to use notebook peripherals.
 - [OBS-012] Desktop Currents - December 2002 The desktop PC business has always been about making products that are "better, faster, cheaper, and smaller".
-- [OBS-013] Aberdeen Group's Enterprise Reference Desktop PC With the upgrade this month to the microprocessor speed, our current recommendation for mainstream desktop personal computers that offer the best combination of price, value, and longevity is: • Microprocesso...
 - [OBS-014] • Operating System: Windows XP Pro service pack 1 • Warranty: 3-year, next business day on-site repair • Software: Antivirus and Microsoft Office XP We track managed enterprise PCs, with a focus on the Dell GX260, the Gateway E-4000 Special Deluxe, the HP C...
 - [OBS-015] • Operating System: Windows XP Pro service pack 1 • Warranty: 3-year, next business day on-site repair • Software: Antivirus and Microsoft Office XP We track managed enterprise PCs, with a focus on the Dell GX260, the Gateway E-4000 Special Deluxe, the HP C...
-- [OBS-016] (We favor USB-driven memory drives in 2003) • Monitor: 15" or 17" XGA resolution LCD flat panel • Communications: 10/100 Ethernet or better.

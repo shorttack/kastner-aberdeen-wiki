@@ -35,10 +35,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- acquired_by_SGI `[ps=5]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
-- smp_will_dominate_enterprise_db `[ps=5]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
+- independent_vendor_viability `[ps=5]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
+- smp_will_dominate_enterprise_db `[ps=4]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
+- evaluate_cray_before_ibm_sp2 `[ps=2]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
 - major_force_in_commercial_db `[ps=1]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
-- evaluate_cray_before_ibm_sp2 `[ps=1]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
 - 50% `[ps=0]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
 - 10% `[ps=0]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]
 - 5TB `[ps=0]` — [[study-aberdeen-1995-rdbms-cray-research-inc]]

@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - DEC VT 100/200 terminals in emulation mode were a standard warehouse communication method `[ps=4]` — [[study-ie-appendix-jones-wms-memo-2e5d6c]]
-- Analysts predicted death of terminals replaced by PCs — that didn't happen; terminals remain preferred for many applications; shipping 500000+ terminals this year `[ps=2]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
+- Analysts predicted death of terminals replaced by PCs — that didn't happen; terminals remain preferred for many applications; shipping 500000+ terminals this year `[ps=-1]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]

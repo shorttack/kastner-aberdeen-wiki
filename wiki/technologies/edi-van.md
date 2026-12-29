@@ -25,7 +25,7 @@ prescience_obs_count: 8
 ## Top observations
 
 - Sterling Commerce positioned as market leader in EDI VAN services `[ps=5]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
-- Harbinger positioned as acquisitive EDI VAN transitioning to internet EC `[ps=4]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
+- Harbinger positioned as acquisitive EDI VAN transitioning to internet EC `[ps=5]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
 - 95% `[ps=0]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
 - 2% of businesses with 5+ employees `[ps=0]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
 - $1.00 to $5.00 per transaction `[ps=0]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]

@@ -16,11 +16,11 @@ source_file: "soa-aon-webinar-022206a-125e6b.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.38
+prescience_max: 5.0
+prescience_mean: 4.29
 prescience_obs_count: 70
 ---
 
@@ -51,14 +51,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-057] Changes within IT organization required to mirror service-delivery aspects of SOA `[ps=4]`
-- [OBS-059] Lines between network and software architecture blurring due to SOA and XML traffic `[ps=4]`
-- [OBS-060] Changing technology landscape as SOA development integrates with legacy applications and development tools `[ps=4]`
-- [OBS-066] Companies Are Bullish on SOA Adoption, But the Market is Immature `[ps=4]`
-- [OBS-067] SOA, EAI, ETL, B2BI, EII, XML, CORBA named as core enterprise integration technologies `[ps=3]`
+- [OBS-032] qualitative `[ps=5]`
+- [OBS-033] qualitative `[ps=5]`
+- [OBS-057] Changes within IT organization required to mirror service-delivery aspects of SOA `[ps=5]`
+- [OBS-066] Companies Are Bullish on SOA Adoption, But the Market is Immature `[ps=5]`
+- [OBS-058] Network traffic shifting from binary data packets to XML-based content routing and web services messaging due to SOA `[ps=4]`
+- [OBS-046] qualitative `[ps=3]`
 - [OBS-068] SOA enables IT to be more productive under ongoing budget pressures `[ps=3]`
-- [OBS-070] SOA Benefits Begin with IT for Mid-Size Enterprises; SOA is Made to Order for Mid-Size Manufacturers; Complexity Drives Discrete Manufacturers to SOA `[ps=3]`
-- [OBS-058] Network traffic shifting from binary data packets to XML-based content routing and web services messaging due to SOA `[ps=2]`
 - [OBS-001] 92% `[ps=0]`
 - [OBS-002] >50% `[ps=0]`
 - [OBS-003] 32% `[ps=0]`
@@ -76,3 +75,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-015] 29% `[ps=0]`
 - [OBS-016] 24% `[ps=0]`
 - [OBS-017] 37% `[ps=0]`
+- [OBS-018] 27% `[ps=0]`

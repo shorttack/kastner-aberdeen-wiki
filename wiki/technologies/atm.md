@@ -12,9 +12,9 @@ era: "1988-2005"
 lifecycle_at_study: "emerging-mainstream"
 lifecycle_current: "obsolete"
 occurrence_count: 8
-prescience_max: 5.0
-prescience_mean: 4.12
-prescience_obs_count: 10
+prescience_max: 4.0
+prescience_mean: null
+prescience_obs_count: 11
 ---
 
 # ATM (Asynchronous Transfer Mode)
@@ -43,14 +43,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- ATM failed to gain broad enterprise LAN/WAN adoption; displaced by Gigabit Ethernet and MPLS `[ps=5]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
-- ATM largely abandoned by enterprises by early 2000s as IP/Ethernet dominated; planned ATM support for Access Point became moot as ATM market collapsed `[ps=5]` — [[study-1997-managing-corporate-internet-access--ae26d9]]
-- ATM never achieved mass enterprise adoption; bypassed by IP/MPLS; largely obsolete by 2005 `[ps=5]` — [[study-1998-network-integration-services-report-f75108]]
-- ATM uplinks shipped but ATM failed to achieve predicted workgroup dominance; Gigabit Ethernet emerged as alternative by 1997-1998 `[ps=5]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- ATM did NOT become the desktop/workgroup successor; Gigabit Ethernet (1998) and 10GbE (2002) won. ATM limited to WAN/carrier backbones. `[ps=5]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- Telephone carriers lined up behind VidModem for ATM promotion but dependency on telco buildout poses risk (like ISDN) `[ps=4]` — [[study-1997-objective-communications--vidmodem--f3351f]]
-- ATM predicted to expand as standards evolve `[ps=2]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
-- Users plan ATM backbone implementation in 1996 timeframe `[ps=2]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- Positive outlook: expected to grow for high-bandwidth applications `[ps=0]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
+- Positive outlook: expected to grow for high-bandwidth applications `[ps=4]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
+- Telephone carriers lined up behind VidModem for ATM promotion but dependency on telco buildout poses risk (like ISDN) `[ps=3]` — [[study-1997-objective-communications--vidmodem--f3351f]]
+- ATM is a mature technology with advantages of scalability and QoS but is costly, complicated, and unfamiliar to network managers. `[ps=3]` — [[study-networking-dynamics-trends-and-challenge-669fbd]]
 - Q1 1996 `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- ATM is a mature technology with advantages of scalability and QoS but is costly, complicated, and unfamiliar to network managers. — [[study-networking-dynamics-trends-and-challenge-669fbd]]
+- ATM predicted to expand as standards evolve `[ps=-1]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
+- ATM failed to gain broad enterprise LAN/WAN adoption; displaced by Gigabit Ethernet and MPLS `[ps=-1]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
+- ATM largely abandoned by enterprises by early 2000s as IP/Ethernet dominated; planned ATM support for Access Point became moot as ATM market collapsed `[ps=-1]` — [[study-1997-managing-corporate-internet-access--ae26d9]]
+- ATM never achieved mass enterprise adoption; bypassed by IP/MPLS; largely obsolete by 2005 `[ps=-1]` — [[study-1998-network-integration-services-report-f75108]]
+- Users plan ATM backbone implementation in 1996 timeframe `[ps=-1]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- ATM uplinks shipped but ATM failed to achieve predicted workgroup dominance; Gigabit Ethernet emerged as alternative by 1997-1998 `[ps=-1]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- ATM did NOT become the desktop/workgroup successor; Gigabit Ethernet (1998) and 10GbE (2002) won. ATM limited to WAN/carrier backbones. `[ps=-1]` — [[study-aberdeen-1995-3com-lanplex-2500]]

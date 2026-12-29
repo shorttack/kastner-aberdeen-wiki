@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "evolved-to-contract-testing"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: 3.56
 prescience_obs_count: 20
 ---
 
@@ -25,7 +25,6 @@ prescience_obs_count: 20
 ## Top observations
 
 - Expand quality focus: take end-to-end perspective and test interoperability across entire business process `[ps=5]` — [[study-soa-web-services-2007-c3297b]]
-- Testing/QA consistently top-of-list concern: 43% in ESB/Middleware Benchmark July 2006; 48% planned new testing strategies in SOA Middleware study June 2007 `[ps=4]` — [[study-aberdeen-rb-testing-soa-web-apps-2007-e2096f]]
 - 81% of Best-in-Class manage quality throughout lifecycle vs 63% of others `[ps=4]` — [[study-soa-web-services-2007-c3297b]]
 - 55-56% of all companies cite reducing time to deliver as top QA driver `[ps=4]` — [[study-soa-web-services-2007-c3297b]]
 - 38% BIC vs 28% Avg vs 21% Laggard use automation for requirements tracking `[ps=4]` — [[study-soa-web-services-2007-c3297b]]
@@ -44,3 +43,4 @@ prescience_obs_count: 20
 - 60% Best-in-Class vs 52% others cite reducing defects as QA driver `[ps=0]` — [[study-soa-web-services-2007-c3297b]]
 - 28% BIC vs 43% others cite risk reduction as QA driver `[ps=0]` — [[study-soa-web-services-2007-c3297b]]
 - 81% of BIC manage requirements throughout software lifecycle vs 72% Avg, 54% Laggard `[ps=0]` — [[study-soa-web-services-2007-c3297b]]
+- Testing/QA consistently top-of-list concern: 43% in ESB/Middleware Benchmark July 2006; 48% planned new testing strategies in SOA Middleware study June 2007 `[ps=-1]` — [[study-aberdeen-rb-testing-soa-web-apps-2007-e2096f]]

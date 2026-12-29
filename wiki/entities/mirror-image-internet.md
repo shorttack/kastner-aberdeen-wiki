@@ -13,7 +13,7 @@ successor: "Limelight Networks"
 years_active: "1997-present"
 occurrence_count: 1
 prescience_max: 5.0
-prescience_mean: 2.91
+prescience_mean: 4.2
 prescience_obs_count: 14
 ---
 
@@ -25,16 +25,16 @@ prescience_obs_count: 14
 ## Top observations
 
 - Non-IT groups empowered with direct control over content delivery reducing IT mediation burden `[ps=5]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
-- Customer programs content rules based on geotargeting time of day place in rotation and wild card image replacements `[ps=4]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
-- IT and Web operations can remove themselves from being key masters of content delivery; non-IT staff insert content directly `[ps=4]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
-- IT groups + marketing/e-commerce/creative teams should evaluate distributed application delivery capabilities `[ps=4]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- IT and Web operations can remove themselves from being key masters of content delivery; non-IT staff insert content directly `[ps=5]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- Smart Content platform positioned as next evolution of CDN services enabling non-IT content management `[ps=5]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
 - Regional data center approach minimizes infrastructure costs and increases control security and manageability `[ps=3]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
-- Smart Content platform positioned as next evolution of CDN services enabling non-IT content management `[ps=3]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
-- Smart Content platform did not achieve widespread adoption; Mirror Image acquired before full market penetration `[ps=3]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
-- minimizes Mirror Image infrastructure costs; translates to lower client costs `[ps=2]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
-- positioned to succeed as CDN evolves to application delivery `[ps=2]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
-- Mirror Image Internet acquired by Limelight Networks in 2006 `[ps=1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
-- one of top CDN vendors post-shakeout `[ps=1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- minimizes Mirror Image infrastructure costs; translates to lower client costs `[ps=3]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
 - Mirror Image moved from request to production level monitoring tool in less than 45 days `[ps=0]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
 - 75 employees `[ps=0]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
 - 1997 `[ps=0]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- IT groups + marketing/e-commerce/creative teams should evaluate distributed application delivery capabilities `[ps=0]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- Customer programs content rules based on geotargeting time of day place in rotation and wild card image replacements `[ps=-1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- Mirror Image Internet acquired by Limelight Networks in 2006 `[ps=-1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- Smart Content platform did not achieve widespread adoption; Mirror Image acquired before full market penetration `[ps=-1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- one of top CDN vendors post-shakeout `[ps=-1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]
+- positioned to succeed as CDN evolves to application delivery `[ps=-1]` — [[study-mirror-image-profile-v2-050404-97e2a6]]

@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Sybase System 11 and Oracle 7.x/8.x updates delivered significant memory-optimized improvements in 1996-1998. 64-bit Alpha/Oracle combination held TPC-C records. Performance improvements were confirmed but LIMD as distinct category was absorbed into mainstream RDBMS architecture by late 1990s. `[ps=3]` — [[study-aberdeen-1995-limd-technology]]
-- Aberdeen forecast up to order-of-magnitude performance improvements arriving over next 2 years as ISV applications were rewritten for LIMD architectures `[ps=1]` — [[study-aberdeen-1995-limd-technology]]
+- Aberdeen forecast up to order-of-magnitude performance improvements arriving over next 2 years as ISV applications were rewritten for LIMD architectures `[ps=3]` — [[study-aberdeen-1995-limd-technology]]
 -  `[ps=-1]` — [[study-aberdeen-1995-limd-technology]]
+- Sybase System 11 and Oracle 7.x/8.x updates delivered significant memory-optimized improvements in 1996-1998. 64-bit Alpha/Oracle combination held TPC-C records. Performance improvements were confirmed but LIMD as distinct category was absorbed into mainstream RDBMS architecture by late 1990s. `[ps=-1]` — [[study-aberdeen-1995-limd-technology]]

@@ -12,7 +12,7 @@ status: "dissolved"
 successor: ""
 years_active: "2002-2005"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Boundaries blurring; non-traditional competitors in contact `[ps=4]` — [[study-dct-webinar-announcement-2002-11]]
+- Boundaries blurring; non-traditional competitors in contact `[ps=5]` — [[study-dct-webinar-announcement-2002-11]]
 - 6 (Compaq, Dell, eMachines, Gateway, HP, Sony) `[ps=0]` — [[study-dct-why-aberdeen-follows-pc-deals-2002]]
 - 8 (CPU, RAM, modem/NIC, HDD, monitor, OS, printer, software) `[ps=0]` — [[study-dct-why-aberdeen-follows-pc-deals-2002]]
 - List - rebates + shipping (ex-sales tax) `[ps=0]` — [[study-dct-why-aberdeen-follows-pc-deals-2002]]

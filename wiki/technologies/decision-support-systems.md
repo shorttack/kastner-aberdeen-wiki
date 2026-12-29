@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Computer-as-Accounting-Machine-to-Decision-Support `[ps=5]` — [[study-aberdeen-customer-driven-info-systems-at-2f9724]]
-- Emerging; data warehousing and retail analytics nascent in 1998 `[ps=4]` — [[study-1998-information-technology-in-the-retail-sector-the-in-33dc54]]
 - 1000-red-summer-dresses-keep-discount-or-ship-to-Boston `[ps=0]` — [[study-aberdeen-customer-driven-info-systems-at-2f9724]]
+- Emerging; data warehousing and retail analytics nascent in 1998 `[ps=-1]` — [[study-1998-information-technology-in-the-retail-sector-the-in-33dc54]]

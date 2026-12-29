@@ -19,7 +19,7 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
+prescience_max: 1.0
 prescience_mean: null
 prescience_obs_count: 38
 ---
@@ -55,8 +55,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] 45.3 million units (-6.3%) `[ps=5]`
-- [OBS-025] 0.20um DRAM and 0.40um SRAM phaseout Q4 2001 `[ps=1]`
+- [OBS-024] Below Toshiba expectations [PSK disagrees] `[ps=1]`
 - [OBS-001] 30.4 million units (-1.9% YoY) `[ps=0]`
 - [OBS-003] 3% (revised from 7%) `[ps=0]`
 - [OBS-004] 17.5% (revised from 15.5%) `[ps=0]`
@@ -79,4 +78,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-021] $14 billion (-55.5% from $31.5B) `[ps=0]`
 - [OBS-022] <$2 mid-2001 `[ps=0]`
 - [OBS-023] Extra 128MB for <$20 vs $120 year earlier `[ps=0]`
-- [OBS-024] Below Toshiba expectations [PSK disagrees] `[ps=0]`
+- [OBS-026] -50% US / -40% WW `[ps=0]`
+- [OBS-027] 9.22 million units (+31%) `[ps=0]`

@@ -12,7 +12,7 @@ era: "1995-"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy"
 occurrence_count: 3
-prescience_max: 2.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -28,4 +28,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- TPC-D equals decision support — industry theme `[ps=2]` — [[study-cab199-1-2-0cb163]]
+- TPC-D equals decision support — industry theme `[ps=-1]` — [[study-cab199-1-2-0cb163]]

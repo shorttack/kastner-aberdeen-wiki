@@ -12,7 +12,7 @@ era: "1990s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Enterprises must ensure secure data destruction (DoD standard) before disposal to protect sensitive data `[ps=4]` — [[study-2003-dell-asset-recovery-services-white--142827]]
+- Enterprises must ensure secure data destruction (DoD standard) before disposal to protect sensitive data `[ps=3]` — [[study-2003-dell-asset-recovery-services-white--142827]]

@@ -12,7 +12,7 @@ era: "1980s-present"
 lifecycle_at_study: "current-1992"
 lifecycle_current: "ubiquitous"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Atomicity / Consistency / Isolation / Durability `[ps=5]` — [[study-aberdeen-open-oltp-enterprise-managers-k-3fc536]]
+- Atomicity / Consistency / Isolation / Durability `[ps=-1]` — [[study-aberdeen-open-oltp-enterprise-managers-k-3fc536]]

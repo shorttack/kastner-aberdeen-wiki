@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1995-present"
 occurrence_count: 3
-prescience_max: 2.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Fiorano: leading choice in pure-play ESBs alongside IONA Technologies `[ps=2]` — [[study-esb-0617-5cc5fa]]
+- Fiorano: leading choice in pure-play ESBs alongside IONA Technologies `[ps=3]` — [[study-esb-0617-5cc5fa]]

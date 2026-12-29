@@ -16,12 +16,12 @@ source_file: "SECURI~1.PPT"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 4.4
+prescience_obs_count: 6
 ---
 
 # Information Security: Market and Supplier Dynamics
@@ -34,12 +34,14 @@ _Published 1998, author **Aberdeen Group**, type **presentation**._
 
 ## Top observations
 
+- [OBS-006] Traditional production values are imperative for IS executives, including scalability, manageability, reliability, serviceability and availability. `[ps=5]`
+- [OBS-017] There are far too many suppliers in information security for IS departments to manage. `[ps=5]`
+- [OBS-004] The Web is becoming the common infrastructure for business partners, suppliers, customers and employees, making security key for maintaining business advantage. `[ps=4]`
+- [OBS-005] IS executives are willing to reward consolidation over the next three years. `[ps=4]`
+- [OBS-022] Winners must identify new solution categories, respond rapidly to market shifts, and invest in brand-awareness. `[ps=4]`
+- [OBS-002] Total information security spending in 2000 is forecast at $10,005 million. `[ps=0]`
 - [OBS-001] Total information security spending in 1997 was $4,285 million.
-- [OBS-002] Total information security spending in 2000 is forecast at $10,005 million.
 - [OBS-003] Electronic business-process integration and common Web and Net-based infrastructures are new processes driving security spending.
-- [OBS-004] The Web is becoming the common infrastructure for business partners, suppliers, customers and employees, making security key for maintaining business advantage.
-- [OBS-005] IS executives are willing to reward consolidation over the next three years.
-- [OBS-006] Traditional production values are imperative for IS executives, including scalability, manageability, reliability, serviceability and availability.
 - [OBS-007] Business unit executives involved in security purchase decisions are looking to IS for guidance and challenging IS for alternatives.
 - [OBS-008] Financial officers involved in security purchase decisions are motivated by managing risk and look to advice from big 5 firms.
 - [OBS-009] Supplier consolidation is causing the big suppliers to get bigger through breadth of product line and depth of channels.
@@ -50,10 +52,8 @@ _Published 1998, author **Aberdeen Group**, type **presentation**._
 - [OBS-014] Some suppliers become road-kill due to consolidation, including Dr. Solomon and Haystack Labs.
 - [OBS-015] Some suppliers emerge as new category leaders, including Internet Security Systems and VeriSign.
 - [OBS-016] Spending in the information security market had a CAGR of 24% through 2000.
-- [OBS-017] There are far too many suppliers in information security for IS departments to manage.
 - [OBS-018] IS executives reward suppliers that can meet the bulk of their needs.
 - [OBS-019] Market share has been dramatically altered in the information security market.
 - [OBS-020] Solutions for Web-transformation are being rewarded in the market.
 - [OBS-021] Sub-categories undergo dramatic redefinition in the information security market.
-- [OBS-022] Winners must identify new solution categories, respond rapidly to market shifts, and invest in brand-awareness.
 - [OBS-023] Winners must respond rapidly to market shifts.

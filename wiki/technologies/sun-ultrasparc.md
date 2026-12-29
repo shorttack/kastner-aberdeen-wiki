@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 2
-prescience_max: 2.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Sun's UltraSPARC chips can really strut their stuff in systems with up to 100 processors operating simultaneously `[ps=2]` — [[study-computerworld-itanium-2-vs-sun-kastner-2-1e4505]]
 - 73 `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - acquired_oracle_2010 `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
+- Sun's UltraSPARC chips can really strut their stuff in systems with up to 100 processors operating simultaneously `[ps=-1]` — [[study-computerworld-itanium-2-vs-sun-kastner-2-1e4505]]

@@ -12,7 +12,7 @@ status: "Deferred Review"
 successor: "Deferred Review"
 years_active: "Deferred Review"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Used collaboration to extend management and control across widely separated sites. `[ps=4]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
+- Used collaboration to extend management and control across widely separated sites. `[ps=-1]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]

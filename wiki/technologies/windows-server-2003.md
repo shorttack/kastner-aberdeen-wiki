@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Server 2003 + Exchange 2003 + SQL Server more efficient users of resources `[ps=4]` — [[study-dct-pc-replacement-insight1-2003-04]]
+- improved `[ps=4]` — [[study-why-you-need-to-replace-those-windows-98-and-nt-ma-9b9622]]
 - Proven on Microsoft campus `[ps=0]` — [[study-intel-centrino-pk-8ecf9a]]
-- improved `[ps=0]` — [[study-why-you-need-to-replace-those-windows-98-and-nt-ma-9b9622]]

@@ -12,7 +12,7 @@ era: "1990s-2000s"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Aberdeen analyst perspective/opinion publication; shorter than profile; focused on single trend or issue `[ps=4]` — [[study-aberdeen-training-book-day-3-03cfc1]]
+- Aberdeen analyst perspective/opinion publication; shorter than profile; focused on single trend or issue `[ps=-1]` — [[study-aberdeen-training-book-day-3-03cfc1]]

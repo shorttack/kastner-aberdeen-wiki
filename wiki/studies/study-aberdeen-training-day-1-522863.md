@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.71
+prescience_mean: 4.0
 prescience_obs_count: 32
 ---
 
@@ -55,13 +55,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Largest continuous advisory service; 'safe' choice for mainstream IT executives `[ps=5]`
-- [OBS-003] Research, analyze, and report business impact of emerging technologies `[ps=4]`
-- [OBS-021] No single IT supplier; faster supplier-employee turnover; faster tech introduction; IT impact on business performance `[ps=4]`
-- [OBS-030] Define basic categories; bring order to chaos in emerging technologies `[ps=4]`
-- [OBS-013] 2-3 years out; current specialty e-business `[ps=3]`
+- [OBS-027] Matrixed view: servers > databases > enterprise apps > web > networking > business outcomes `[ps=5]`
+- [OBS-030] Define basic categories; bring order to chaos in emerging technologies `[ps=5]`
+- [OBS-031] Evaluate impact of new introductions; identify leaders as they emerge `[ps=5]`
+- [OBS-011] Largest continuous advisory service; 'safe' choice for mainstream IT executives `[ps=4]`
 - [OBS-019] Evaluates suppliers according to criteria of users, not personal analyst vision `[ps=3]`
-- [OBS-027] Matrixed view: servers > databases > enterprise apps > web > networking > business outcomes `[ps=3]`
+- [OBS-021] No single IT supplier; faster supplier-employee turnover; faster tech introduction; IT impact on business performance `[ps=3]`
+- [OBS-026] Not knowledgeable about IT deployment and IT dynamics `[ps=3]`
 - [OBS-001] 12 hours (four sessions) `[ps=0]`
 - [OBS-002] Boston, Palo Alto, Amsterdam `[ps=0]`
 - [OBS-004] Chief Operating Officer and CIO `[ps=0]`

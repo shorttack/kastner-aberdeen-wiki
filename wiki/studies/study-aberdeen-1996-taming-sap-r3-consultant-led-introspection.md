@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.33
+prescience_mean: 4.32
 prescience_obs_count: 21
 ---
 
@@ -51,24 +51,24 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Vast majority of senior executives evaluating or implementing R/3 recognize that use of outside professional services firms is mandatory `[ps=5]`
 - [OBS-005] Company's ability to adopt best practice processes embedded in R/3 must be assessed before implementation `[ps=5]`
-- [OBS-008] Prolonged blue-sky reengineering planning projects proven wasteful; customers frustrated; multi-million technology investment underemployed `[ps=5]`
+- [OBS-006] Availability of internal skills and resources to accomplish both anticipated business and technology changes must be assessed `[ps=5]`
 - [OBS-010] Strategic R/3 change requires: explicit business objective consensus; evaluation of all critical processes; coordination of reengineering with R/3 functionality; aggressive change management `[ps=5]`
-- [OBS-011] Aberdeen separately published 'Decision-Makers Guide to Professional Services Support for SAP America Implementations' indicating large consultant-led market `[ps=5]`
 - [OBS-013] Aberdeen implies R/3 will be implemented broadly; professional services for R/3 will be a major industry `[ps=5]`
-- [OBS-015] Organization must identify: executive sponsor; core team knowledge workers; change agents in business units `[ps=5]`
 - [OBS-018] End-user project control is critical; questions raised by R/3 implementation must be answered at senior levels quickly and decisively `[ps=5]`
-- [OBS-019] R/3 pioneers report massive reengineering required with strong change management expertise `[ps=5]`
-- [OBS-020] Aberdeen recommends outside firm with R/3 knowledge AND business grounding to facilitate enterprise introspection before any R/3 project `[ps=5]`
+- [OBS-012] Enterprise must assess both strategic need for change AND desire for change; executives and managers may differ on both dimensions `[ps=4.5]`
 - [OBS-001] Implementing SAP R/3 throughout an enterprise is a once-in-twenty-year project transforming operational infrastructure `[ps=4]`
 - [OBS-002] SAP customers tell Aberdeen R/3 has more functionality than any other client-server integrated business process application `[ps=4]`
 - [OBS-004] Organization must honestly evaluate corporate need and desire for fundamental enterprise change before implementing R/3 `[ps=4]`
-- [OBS-006] Availability of internal skills and resources to accomplish both anticipated business and technology changes must be assessed `[ps=4]`
-- [OBS-007] Departmentally-focused Big Bang implementation: appeal to customers anxious about costs; misses opportunity for enterprise-wide process reengineering `[ps=4]`
 - [OBS-009] Consultants can play critical role in raising and framing strategic questions but should not answer them; project team must answer proactively `[ps=4]`
-- [OBS-012] Enterprise must assess both strategic need for change AND desire for change; executives and managers may differ on both dimensions `[ps=4]`
-- [OBS-014] SAP R/3/ECC became dominant global ERP platform; SAP consulting became $50B+ annual industry; ASAP methodology institutionalized the introspection process Aberdeen described `[ps=4]`
 - [OBS-016] Mismatch of R/3 implementation strategy with sought-after business improvements avoidable via early enterprise introspection `[ps=4]`
-- [OBS-021] SAP ASAP methodology (1996), project management frameworks, and pre-implementation readiness assessments became industry standard; Aberdeen's recommendation institutionalized `[ps=3]`
-- [OBS-017] Strategic change = enterprise-level wholesale process reengineering; Tactical change = business unit operating efficiency improvement `[ps=2]`
+- [OBS-020] Aberdeen recommends outside firm with R/3 knowledge AND business grounding to facilitate enterprise introspection before any R/3 project `[ps=4]`
+- [OBS-007] Departmentally-focused Big Bang implementation: appeal to customers anxious about costs; misses opportunity for enterprise-wide process reengineering `[ps=3.5]`
+- [OBS-008] Prolonged blue-sky reengineering planning projects proven wasteful; customers frustrated; multi-million technology investment underemployed `[ps=3.5]`
+- [OBS-003] Vast majority of senior executives evaluating or implementing R/3 recognize that use of outside professional services firms is mandatory `[ps=-1]`
+- [OBS-011] Aberdeen separately published 'Decision-Makers Guide to Professional Services Support for SAP America Implementations' indicating large consultant-led market `[ps=-1]`
+- [OBS-014] SAP R/3/ECC became dominant global ERP platform; SAP consulting became $50B+ annual industry; ASAP methodology institutionalized the introspection process Aberdeen described `[ps=-1]`
+- [OBS-015] Organization must identify: executive sponsor; core team knowledge workers; change agents in business units `[ps=-1]`
+- [OBS-017] Strategic change = enterprise-level wholesale process reengineering; Tactical change = business unit operating efficiency improvement `[ps=-1]`
+- [OBS-019] R/3 pioneers report massive reengineering required with strong change management expertise `[ps=-1]`
+- [OBS-021] SAP ASAP methodology (1996), project management frameworks, and pre-implementation readiness assessments became industry standard; Aberdeen's recommendation institutionalized `[ps=-1]`

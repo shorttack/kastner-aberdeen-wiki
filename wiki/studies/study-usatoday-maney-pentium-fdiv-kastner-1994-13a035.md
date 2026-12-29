@@ -16,11 +16,11 @@ source_file: "Intel-fail-quote-psk-1994-USA-Today-2.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.86
+prescience_mean: 3.25
 prescience_obs_count: 11
 ---
 
@@ -53,14 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] halted 12-Dec-1994 `[ps=5]`
-- [OBS-011] could end up dealing with all customers `[ps=5]`
-- [OBS-010] Intel minimizes, IBM maximizes `[ps=3]`
+- [OBS-010] Intel minimizes, IBM maximizes `[ps=5]`
+- [OBS-008] you can always contrive situations `[ps=4]`
+- [OBS-011] could end up dealing with all customers `[ps=4]`
+- [OBS-003] seconds vs 15 minutes recalc daily `[ps=3.5]`
 - [OBS-001] industry will get bloodied `[ps=2]`
-- [OBS-004] once every 27,000 years `[ps=2]`
-- [OBS-006] 1 in 100 million `[ps=2]`
-- [OBS-005] once per 24 days `[ps=1]`
-- [OBS-002] negative `[ps=0]`
-- [OBS-003] seconds vs 15 minutes recalc daily `[ps=0]`
+- [OBS-002] negative `[ps=1]`
 - [OBS-007] down 2% closing $60.625, 16M shares traded `[ps=0]`
-- [OBS-008] you can always contrive situations `[ps=0]`
+- [OBS-004] once every 27,000 years `[ps=-1]`
+- [OBS-005] once per 24 days `[ps=-1]`
+- [OBS-006] 1 in 100 million `[ps=-1]`
+- [OBS-009] halted 12-Dec-1994 `[ps=-1]`

@@ -51,9 +51,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Convergent voice+data wireless = hottest segment `[ps=5]`
-- [OBS-001] Boundaries blurring; non-traditional competitors in contact `[ps=4]`
-- [OBS-006] Acronym soup inundating consumers `[ps=4]`
+- [OBS-001] Boundaries blurring; non-traditional competitors in contact `[ps=5]`
+- [OBS-002] Convergent voice+data wireless = hottest segment `[ps=4]`
 - [OBS-003] Slower than expected `[ps=0]`
 - [OBS-004] Diverse; no dominant approach yet `[ps=0]`
 - [OBS-005] Aberdeen view to be presented `[ps=0]`
@@ -63,3 +62,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] Research Associate, Emerging Technologies Intelligence Group `[ps=0]`
 - [OBS-011] 2002-11-01 11:30 AM Eastern (GMT-04:00) `[ps=0]`
 - [OBS-012] 1 hour including Q&A `[ps=0]`
+- [OBS-006] Acronym soup inundating consumers `[ps=-1]`

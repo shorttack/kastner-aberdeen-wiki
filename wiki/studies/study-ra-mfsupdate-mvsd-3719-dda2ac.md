@@ -16,11 +16,11 @@ source_file: "ra_mfsupdate_mvsd_3719.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: 3.76
+prescience_mean: null
 prescience_obs_count: 57
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Best-in-class field service organizations are nearly three times as likely as others to measure their field service performance in real-time. `[ps=4]`
-- [OBS-005] Location-Based Services top the field service technology purchasing intentions of best-in-class service organizations. `[ps=4]`
-- [OBS-008] An effective service chain framework integrates asset-centric and customer-centric functions such as service logistics, contract and warranty management, call centers, and field service (Figure 1). `[ps=4]`
-- [OBS-025] Coupled with a 21% boost in first-call resolution rates, it is of no surprise that firms are seeing a large improvement in customer retention and overall service revenues (Figure 5). `[ps=4]`
-- [OBS-027] Location-Based Services top the technology purchasing intentions of best-in-class service firms. `[ps=4]`
-- [OBS-029] Fully 86% of best-in-class service organizations are actively led by director, vicepresident or C-level executives who monitor service-driven profits and revenues. `[ps=4]`
-- [OBS-031] ## **Scheduling/Routing Optimization Differentiates Best-in-Class** `[ps=4]`
-- [OBS-033] Further, leading service organizations are almost twice as likely to be using business intelligence/analytics to uncover performance trends (Figure 6). `[ps=4]`
-- [OBS-037] ||**Solution Usage Plans**|**% Selected(Best-in-class)**|| |---|---|---|---| ||Location-Based Services|40%|| ||Business Intelligence/Analytics|31%|| ||Field Service Automation|28%|| ||Best-of-breed Service Management Systems|28%|| ||Field Service Scheduling/Routing Solutions|17%|| ||CRM Systems|6%|| ||ERP Systems|6%|| `[ps=4]`
-- [OBS-047] Thirty percent of companies state the usability of devices and applications is a key factor in solution selection and as such are taking steps to select the most appropriate solutions to match the needs of their field force (Figure 9). `[ps=4]`
-- [OBS-049] With 41% of laggards stating scant management of service-related P&L, a vital step to ensuring mobile field service automation success is to enhance executive-level visibility into and accountability for service operations. `[ps=4]`
 - [OBS-050] Service organizations striving to become best-in-class need to take the necessary steps to move away from paper- and spreadsheet- based systems to measure and forecast service requirements. `[ps=4]`
-- [OBS-052] According to Aberdeen’s study on location-based services, best-in-class firms are looking to invest in RFID and other technologies to do just this, in order to effectively coordinate the flow of people, vehicles, and parts in the service chain. `[ps=4]`
-- [OBS-006] • 83% of service organizations indicate that their customers require response times of **less than 24 hours** . `[ps=3]`
-- [OBS-028] hile best-in-class service organizations differentiate themselves from the rest in terms of key productivity, customer satisfaction, and service profitability W metrics, they are also the most likely to establish an organizational framework in support of their technology initiatives. `[ps=3]`
-- [OBS-044] Polled companies indicate that back-office integration tops their list of solution requirements, with real-time connectivity and total cost of ownership also important considerations (Figure 8). `[ps=3]`
-- [OBS-051] Nearly 45% of top companies are actively using business intelligence/analytics to provide their executive decision makers with the required information to track and forecast service budgeting, resource usage, and overall performance. `[ps=3]`
 - [OBS-001] Best-in-class firms top others in terms of work order completion, SLA compliance, and mean time to repair. `[ps=0]`
 - [OBS-002] |**Metric**||**Average Response**|**Average Response**| |---|---|---|---| ||**Best in Class**|**Industry**<br>**Average **|**Laggards**| |**# of work orders completed per day per**<br>**technician**|**4.9**|4.5|3.7| |**SLA Compliance**|**91.2%**|78.7%|73.6%| |**Mean Time to Repair (in hours)**|**6.3**|7.9|14.2| |**Service-driven Profits (as % of Service Reve-**<br>**nues)**|**17.2%**|14.7%|11.4%| `[ps=0]`
 - [OBS-003] 86% of best-in-class firms indicate director or vice-president level oversight of their field service operations. `[ps=0]`
 - [OBS-007] ully 72% of C-level executives Aberdeen recently surveyed stated that post-sales service was either very or extremely important to their companies’ overall finan- `[ps=0]`
+- [OBS-008] An effective service chain framework integrates asset-centric and customer-centric functions such as service logistics, contract and warranty management, call centers, and field service (Figure 1). `[ps=0]`
 - [OBS-010] Aberdeen’s latest research found that 83% of service organizations support customers that require 24-hour service response times, and another 32% must respond within four hours. `[ps=0]`
 - [OBS-011] But only 54% of companies said they could consistently respond within 24 hours, and 24% said they could respond within 4 hours. `[ps=0]`
 - [OBS-012] What is more, 34% of polled companies reported they were unable to even report or track their actual response times (Figure 2). `[ps=0]`
 - [OBS-014] With a spotty track record of providing adequate service within ever-shrinking service response windows, service executives are displaying marginal levels of satisfaction with their current field service operations, with 55% reporting they were only somewhat satisfied or not satisfied at all (Figure 3). `[ps=0]`
+- [OBS-016] For instance, 44% of `[ps=0]`
+- [OBS-017] Change in service scheduling window from 4 hours, which was met 75% of the time, to 2 hours which is being met 93% of the time. `[ps=0]`
+- [OBS-018] Aberdeen used three key performance criteria to distinguish best-in-class companies from average and laggard companies. `[ps=0]`
+- [OBS-019] Based on aggregate scores that incorporated current and past-two-year performance in these metrics, those companies in the top 20% achieved “best-in-class” status, those in the middle 50% were “average,” and those in the bottom 30% were “laggard.” `[ps=0]`
+- [OBS-020] |**Metric**||**Average Response**|**Average Response**| |---|---|---|---| ||**Best in Class**|**Industry**<br>**Average **|**Laggards**| |**# of work orders completed per day per**<br>**technician**|**4.9**|4.5|3.7| |**SLA Compliance**|**91%**|79%|74%| |**Mean Time to Repair (in hours)**|**6.3**|7.9|14.2| |**Service-driven Profits (as % of Service Reve-**<br>**nues)**|**17.2%**|14.7%|11.4%| `[ps=0]`
+- [OBS-021] Nearly one-third of polled companies indicated that their field technicians complete fewer than two orders per day (Figure 4). `[ps=0]`
+- [OBS-023] At **General Binding Corp. (GBC)** – a $2 billion document finishing equipment manufacturer – a pager- and phone-based system supported 175 field technicians in North America. `[ps=0]`
+- [OBS-024] Reduced service costs by an average of 28% `[ps=0]`
+- [OBS-028] hile best-in-class service organizations differentiate themselves from the rest in terms of key productivity, customer satisfaction, and service profitability W metrics, they are also the most likely to establish an organizational framework in support of their technology initiatives. `[ps=0]`
+- [OBS-030] Meanwhile, 41% of laggards report no discrete management for service chain activities. `[ps=0]`
+- [OBS-032] About two-thirds of best-in-class respondents have deployed CRM systems, and half are using field service scheduling/routing optimization solutions. `[ps=0]`
+- [OBS-036] **Table 8: Best-in-Class Look Ahead to LBS and BI** `[ps=0]`
+- [OBS-038] One-third of best-in-class firms are measuring performance on a real-time basis with only 12% of all other firms reporting the same level of measurement (Figure 7). `[ps=0]`
+- [OBS-041] Forty percent of best-in-class service organizations indicate that field service data is captured and systematically shared with other value chain counterparts. `[ps=0]`
+- [OBS-042] Another 31% of these organizations state that this data is held in the service organization and periodically shared with counterparts in sales, marketing, product design etc. `[ps=0]`

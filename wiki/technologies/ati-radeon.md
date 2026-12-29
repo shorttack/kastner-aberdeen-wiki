@@ -12,7 +12,7 @@ era: "2000-2006"
 lifecycle_at_study: "mature"
 lifecycle_current: "discontinued"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- ATI and nVidia innovate and compete, driving GPU advances `[ps=4]` — [[study-dct-kastner-wish-list-2002-12]]
+- ATI and nVidia innovate and compete, driving GPU advances `[ps=-1]` — [[study-dct-kastner-wish-list-2002-12]]

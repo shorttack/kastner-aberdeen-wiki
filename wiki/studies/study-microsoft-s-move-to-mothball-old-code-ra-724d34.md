@@ -16,11 +16,11 @@ source_file: "Microsoft-s-Move-To-Mothball-Old-Code-Raises-Concerns-7.webarchive
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.8
+prescience_mean: 5.0
 prescience_obs_count: 7
 ---
 
@@ -53,10 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Microsoft Trustworthy Computing produced measurable security improvements: Windows XP SP2 (2004), Vista UAC, defender, certification; 9x formally retired 2006. `[ps=5]`
-- [OBS-003] Microsoft will say they've been advising enterprise customers for years to move to Windows NT - based on newer 32-bit code. `[ps=4]`
-- [OBS-006] Kastner and the article imply the old-code retirement is necessary for Microsoft to earn credibility on security. `[ps=4]`
-- [OBS-001] 'I think it's the only answer they could give and still be true to the mantra of: if we find security-prone problems in our code, we will fix it.' Code otherwise working is being ripped out because it has fundamental security flaws. `[ps=3]`
-- [OBS-004] Microsoft announced policy of ripping out legacy pre-NT code rather than patching individual vulnerabilities. `[ps=3]`
+- [OBS-001] 'I think it's the only answer they could give and still be true to the mantra of: if we find security-prone problems in our code, we will fix it.' Code otherwise working is being ripped out because it has fundamental security flaws. `[ps=5]`
+- [OBS-005] 'What will have trouble and what won't depends on what Microsoft finds and what replaces the legacy code. If the new code operates the same…' `[ps=5]`
+- [OBS-006] Kastner and the article imply the old-code retirement is necessary for Microsoft to earn credibility on security. `[ps=5]`
 - [OBS-002] Tens of millions still using Windows 9x, including millions still on Windows 95. `[ps=0]`
-- [OBS-005] 'What will have trouble and what won't depends on what Microsoft finds and what replaces the legacy code. If the new code operates the same…' `[ps=0]`
+- [OBS-003] Microsoft will say they've been advising enterprise customers for years to move to Windows NT - based on newer 32-bit code. `[ps=-1]`
+- [OBS-004] Microsoft announced policy of ripping out legacy pre-NT code rather than patching individual vulnerabilities. `[ps=-1]`
+- [OBS-007] Microsoft Trustworthy Computing produced measurable security improvements: Windows XP SP2 (2004), Vista UAC, defender, certification; 9x formally retired 2006. `[ps=-1]`

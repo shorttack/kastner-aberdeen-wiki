@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- deep_learning_llms_dominant `[ps=4]` — [[study-1997-data-mining-buying-guide-71e463]]
 - prediction `[ps=0]` — [[study-1997-data-mining-buying-guide-71e463]]
+- deep_learning_llms_dominant `[ps=-1]` — [[study-1997-data-mining-buying-guide-71e463]]

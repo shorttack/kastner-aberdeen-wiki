@@ -12,7 +12,7 @@ era: "2003-2004"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Enterprise WiFi is now foundational infrastructure. WiFi 6 and WiFi 6E are current standards. Market growing with IoT and mobile-first enterprise needs.', 'source': 'pre-verified'}"
 occurrence_count: 1
-prescience_max: 1.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- ~30% of enterprise computers are laptops; few takers for dramatic increase `[ps=1]` — [[study-technology-themes-2003-04]]
+- ~30% of enterprise computers are laptops; few takers for dramatic increase `[ps=-1]` — [[study-technology-themes-2003-04]]

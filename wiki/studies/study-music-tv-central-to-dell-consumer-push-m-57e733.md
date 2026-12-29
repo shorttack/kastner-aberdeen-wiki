@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.4
+prescience_mean: 3.33
 prescience_obs_count: 7
 ---
 
@@ -51,10 +51,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Dell discontinued the Dell DJ line by 2006; iPod continued to dominate the portable digital music player category until iPhone displaced it. `[ps=5]`
-- [OBS-007] Dell exited branded TV business by 2008; consumer-electronics pivot retreated to PCs + gaming peripherals (Alienware). `[ps=5]`
-- [OBS-004] Apple referenced as first online music store to garner major label support; also upgraded iPod line and notebooks. `[ps=3]`
+- [OBS-005] Mike Moeller for Gateway: 'There's a lot more (in the consumer space) that just selling music or TVs.' `[ps=5]`
+- [OBS-002] Kastner: state of the market and Dell's experience with low-cost business model should pay off, even though competitors have a head start. `[ps=3]`
 - [OBS-001] 'What is working for Gateway and H-P can certainly work for Dell too, with Dell.com becoming even more of an online electronics superstore.' `[ps=2]`
-- [OBS-002] Kastner: state of the market and Dell's experience with low-cost business model should pay off, even though competitors have a head start. `[ps=2]`
 - [OBS-003] Dell unveiled its Dell Digital Jukebox digital music player and 17" LCD TV as part of consumer-electronics expansion. `[ps=0]`
-- [OBS-005] Mike Moeller for Gateway: 'There's a lot more (in the consumer space) that just selling music or TVs.' `[ps=0]`
+- [OBS-004] Apple referenced as first online music store to garner major label support; also upgraded iPod line and notebooks. `[ps=-1]`
+- [OBS-006] Dell discontinued the Dell DJ line by 2006; iPod continued to dominate the portable digital music player category until iPhone displaced it. `[ps=-1]`
+- [OBS-007] Dell exited branded TV business by 2008; consumer-electronics pivot retreated to PCs + gaming peripherals (Alienware). `[ps=-1]`

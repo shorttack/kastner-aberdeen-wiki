@@ -12,7 +12,7 @@ era: "1997 (proposed)"
 lifecycle_at_study: "Proposed"
 lifecycle_current: "Never adopted"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- ECTF S.300 and S.400 standards never achieved significant market adoption. VoIP/SIP architecture replaced the ECTF framework before these standards gained traction. `[ps=5]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
+- ECTF S.300 and S.400 standards never achieved significant market adoption. VoIP/SIP architecture replaced the ECTF framework before these standards gained traction. `[ps=-1]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]

@@ -12,7 +12,7 @@ era: "1988-1995"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Kastner was the first analyst to predict the emergence of transaction processing at the workgroup level — a trend that will shake up many of the established suppliers `[ps=4]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]
+- Kastner was the first analyst to predict the emergence of transaction processing at the workgroup level — a trend that will shake up many of the established suppliers `[ps=3]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]

@@ -12,7 +12,7 @@ status: "Absorbed"
 successor: "Absorbed into Lucent Technologies"
 years_active: "1995-2000s"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- elemedia codec was superseded by open standards (G.729 G.711 and later Opus); elemedia absorbed into Lucent; Netscape Media Server died with Netscape; Opus open-source codec now dominates `[ps=4]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
-- elemedia SX7300P codec delivers near toll-grade sound quality through extensive call processing experience `[ps=0]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- elemedia SX7300P codec delivers near toll-grade sound quality through extensive call processing experience `[ps=3]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- elemedia codec was superseded by open standards (G.729 G.711 and later Opus); elemedia absorbed into Lucent; Netscape Media Server died with Netscape; Opus open-source codec now dominates `[ps=-1]` — [[study-1997-lucent-delivers-internet-telephony--888598]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 3.48
+prescience_mean: 3.33
 prescience_obs_count: 32
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Nike's four-year, $400M SAP+Siebel+i2 integration effort caused missed quarterly earnings due to integration failures (not application failures). `[ps=4]`
-- [OBS-003] Porter: 'very rarely will individual companies be able to gain durable advantages from deployment of best-of-breed applications.' `[ps=4]`
-- [OBS-012] XML/web services became the dominant integration layer by 2001-2003 as predicted, with SOA frameworks solidifying by 2005-2008. The prediction that XML would underpin integration architectures was validated. `[ps=4]`
-- [OBS-013] Primary integration issues: data model variation, workflow/messaging incompatibility, discrete dev cycles, cross-product BPI, lack of standard open persistent interfaces. `[ps=4]`
-- [OBS-015] ERP vendors of 1990s are likely the winners in the long run with packaged integrated cross-enterprise solutions. `[ps=4]`
-- [OBS-016] Oracle consolidated PeopleSoft (2004), Siebel (2006), JD Edwards (via PeopleSoft), Hyperion (2007). SAP maintained ERP dominance. The integrated platform consolidation prediction was validated by actual M&A activity. `[ps=4]`
-- [OBS-020] Integrated suite recommended for core processes `[ps=4]`
-- [OBS-021] Vendor management skill gap in IT `[ps=4]`
-- [OBS-022] Common data objects coded differently across point solutions `[ps=4]`
+- [OBS-001] 40% of enterprise IT budget on average is committed to application integration; may rise to 70% in certain situations. `[ps=4]`
 - [OBS-023] Competitive advantage dissipates rapidly as others adopt `[ps=4]`
-- [OBS-025] Figure 1 demonstrates the gap between expectations and actual return — the cumulative benefit stream — on the average application investment over time when impacted by integration. `[ps=4]`
-- [OBS-026] Given one dollar spent on the initial software purchase (Figure 2), with fairly consistent implementation costs on a one-to-one ratio, the cost of integration rises with the number of points of integration — i.e., the number of connection points between the various single applications. `[ps=4]`
-- [OBS-001] 40% of enterprise IT budget on average is committed to application integration; may rise to 70% in certain situations. `[ps=3]`
-- [OBS-005] 18-24 months for integrated suite; 3-6 months for one point solution; 16-20 months to integrate four point applications. `[ps=3]`
-- [OBS-006] Ariba/i2/IBM partnership launched with $1M ad campaign; dissolved less than 6 months later. `[ps=3]`
-- [OBS-009] Point solution requires 3-4x license fees in initial integration investment; ERP total can reach 10x license fee; suite module drops to factor of 1. `[ps=3]`
-- [OBS-010] When third-party software is architecturally close to existing: integration cost ≈ software cost; when distinctly different: 2-3x software cost. `[ps=3]`
 - [OBS-011] XML standardization via RosettaNet/OAGI (adopted by Microsoft, Oracle, SAP) will prove invaluable to future integration ease. `[ps=3]`
 - [OBS-014] Paper concludes: 'Oracle provides such an application suite, enabled with comprehensive intra-enterprise and business-to-business best practice business processes designed to generate a sustainable benefit stream.' `[ps=3]`
-- [OBS-004] 2-3 year lag between stand-alone point vendors and integrated suite releases of same functionality; ~3 years to functional parity; but suite version has higher BPI. `[ps=2]`
-- [OBS-019] Best-of-breed boom dissipating `[ps=2]`
+- [OBS-015] ERP vendors of 1990s are likely the winners in the long run with packaged integrated cross-enterprise solutions. `[ps=3]`
+- [OBS-020] Integrated suite recommended for core processes `[ps=3]`
+- [OBS-003] Porter: 'very rarely will individual companies be able to gain durable advantages from deployment of best-of-breed applications.' `[ps=0]`
 - [OBS-007] Beneficial Life (Oracle Applications customer) reports more than 50% of IT staff on customization/integration. `[ps=0]`
 - [OBS-008] Indian Motorcycle implemented Oracle suite in 1999 to run entire business; ROI realized within 1 year of production cutover. `[ps=0]`
 - [OBS-017] Pattern of sponsored-then-vendor-neutral paper release evidenced by this study (June) preceding study 6 (July) — same core research, different framing. `[ps=0]`
 - [OBS-018] Close to software cost (1x) `[ps=0]`
+- [OBS-019] Best-of-breed boom dissipating `[ps=0]`
+- [OBS-024] 7 to 1,500 IT staff; midsize to large `[ps=0]`
+- [OBS-027] Figure 3 shows the payback from a typical project where applications are integrated. `[ps=0]`
+- [OBS-028] Figure 4 depicts the contrast between the two strategies. `[ps=0]`
+- [OBS-029] The area between the solid line and the dashed line in Figure 4 denotes that additional benefit achieved by avoiding integration time and costs. `[ps=0]`
+- [OBS-030] Beneficial Life reported that more than 50% of its IT staff is involved in new product customization, including integration; however, when there is a very close match between the product to be integrated — the same data models, application programming interfaces (APIs), and a close fit with the architecture — the cost of integration is very close to the same as the cost of the software. `[ps=0]`
+- [OBS-031] It is a continual effort over time that exceeds that of the addition of a new module into the infrastructure (Figure 5). `[ps=0]`
+- [OBS-032] The bottom line, as it were, is in the perceived competitive advantage derived from the functions of the single point applications — again, possibly available on the market earlier — when compared to the integrated suite of applications over time (Figure 6). `[ps=0]`
+- [OBS-002] Nike's four-year, $400M SAP+Siebel+i2 integration effort caused missed quarterly earnings due to integration failures (not application failures). `[ps=-1]`
+- [OBS-004] 2-3 year lag between stand-alone point vendors and integrated suite releases of same functionality; ~3 years to functional parity; but suite version has higher BPI. `[ps=-1]`
+- [OBS-005] 18-24 months for integrated suite; 3-6 months for one point solution; 16-20 months to integrate four point applications. `[ps=-1]`
+- [OBS-006] Ariba/i2/IBM partnership launched with $1M ad campaign; dissolved less than 6 months later. `[ps=-1]`
+- [OBS-009] Point solution requires 3-4x license fees in initial integration investment; ERP total can reach 10x license fee; suite module drops to factor of 1. `[ps=-1]`
+- [OBS-010] When third-party software is architecturally close to existing: integration cost ≈ software cost; when distinctly different: 2-3x software cost. `[ps=-1]`

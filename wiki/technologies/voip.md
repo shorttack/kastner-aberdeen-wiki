@@ -24,9 +24,9 @@ prescience_obs_count: 6
 
 ## Top observations
 
-- Identified as new option beginning to challenge circuit-switched telephony `[ps=5]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- VoIP became dominant enterprise telephony protocol; traditional PBX market in sustained decline from 2008 `[ps=5]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- VoIP/packet-switched telephony replaced traditional PBX as dominant enterprise telephony by 2010 `[ps=4]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Technically feasible but back-office (billing/provisioning/care) gaps remain `[ps=5]` — [[study-teleco~1-c01702]]
 - Internet VoIP suffers all security and privacy flaws of Internet; biggest Web conferencing drawback `[ps=3]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - dominant-protocol `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- Technically feasible but back-office (billing/provisioning/care) gaps remain `[ps=0]` — [[study-teleco~1-c01702]]
+- VoIP/packet-switched telephony replaced traditional PBX as dominant enterprise telephony by 2010 `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Identified as new option beginning to challenge circuit-switched telephony `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- VoIP became dominant enterprise telephony protocol; traditional PBX market in sustained decline from 2008 `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]

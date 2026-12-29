@@ -13,7 +13,7 @@ successor: "[none]"
 years_active: "1986-present"
 occurrence_count: 33
 prescience_max: 5.0
-prescience_mean: 3.38
+prescience_mean: 4.11
 prescience_obs_count: 80
 ---
 
@@ -39,23 +39,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Unisys offers adequate clustered OLTP today, but its recent MPP plans lack credibility and investment. `[ps=5]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
-- Significant price-performance advantages over Unix-based systems `[ps=5]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
-- Unisys Corporation remains active as IT services company; focuses on digital workplace and cloud solutions rather than hardware `[ps=5]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
+- Benchmark gorilla — systematic pursuit of industry performance records to establish credibility `[ps=5]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
+- Unisys Information Services Group (ISG) serves as in-house systems integrator; provides tight supplier ecosystem control unavailable to pure hardware vendors `[ps=5]` — [[study-aberdeen-1996-unisys-clearpath-smp-servers]]
+- Clear path for A Series and OS 2200 customers to migrate to multi-tier open architectures while preserving existing investments `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- Customers capitalize on combined benefits of robust mainframe OS environment and open Windows NT or Unix environment in single cabinet `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
 - CMOS delivers smaller footprint, power savings vs ECL; cost-effective upgrades preserve customer investments `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- Unisys successfully transitioned to services-dominant company; ClearPath OS 2200 and MCP still actively supported; OS 2200 now available on AWS (June 2025) `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- ClearPath OS 2200 and MCP remain in active production; ClearPath Forward product line updated through 2024; OS 2200 deployed on AWS June 2025 `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- Running on Datacenter 2000 and SQL Server 2000 for mission-critical configurations `[ps=4]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
-- Unisys exited hardware manufacturing circa 2015; transformed into IT services and solutions company; ES7000 line discontinued `[ps=4]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
-- Since 1994 Aberdeen profile, Unisys mission evolved from systems-centric to solution-centric enterprise computing `[ps=4]` — [[study-aberdeen-1996-unisys-clearpath-smp-servers]]
-- Clear path for A Series and OS 2200 customers to migrate to multi-tier open architectures while preserving existing investments `[ps=4]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- 0.5-micron CMOS technology (IBM-fabricated) expected to deliver 40-60 MIPS; replaces ECL systems `[ps=4]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- Customers capitalize on combined benefits of robust mainframe OS environment and open Windows NT or Unix environment in single cabinet `[ps=4]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- New enterprise server models preserve customers' investments in mission-critical applications; natural evolution rather than forced migration `[ps=4]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- Unisys committed to transforming into services-based information management company while sustaining hardware revenue `[ps=4]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- Transitioning from large-scale computer hardware company to services-based information management company; hardware still 40% of revenue `[ps=4]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- ClearPath HMP announcement is important for Unisys and its customers; provides effective architecture for modernization and re-engineering `[ps=4]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- ClearPath A Series (MCP) customers can implement client/server at sensible pace; path to new cost-effective CMOS upgrades `[ps=4]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- New enterprise server models preserve customers' investments in mission-critical applications; natural evolution rather than forced migration `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- ClearPath HMP provides effective architecture for modernization; gives 8,500+ customers clear path to multi-tier applications of the future `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- Pre-integration by Unisys substantially enhances using HMP for sophisticated client/server applications; single-cabinet management `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- ClearPath HMP announcement is important for Unisys and its customers; provides effective architecture for modernization and re-engineering `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- ClearPath A Series (MCP) customers can implement client/server at sensible pace; path to new cost-effective CMOS upgrades `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- 0.5-micron CMOS technology (IBM-fabricated) expected to deliver 40-60 MIPS; replaces ECL systems `[ps=4.5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
 - lower emphasis on cost control vs. Wipro clients `[ps=4]` — [[study-ma-unisyswipro-rs-3747-36dd33]]
 - implementing new or revised vendor management processes (majority) `[ps=4]` — [[study-ma-unisyswipro-rs-3747-36dd33]]
-- ES7000 line continued through decade; Unisys remained active enterprise IT vendor `[ps=3]` — [[study-2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2]]
+- Unisys becomes first supplier of large-scale enterprise servers to replace entire line -- including high-end -- with CMOS alternatives `[ps=3.5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- Unisys learned from missed PC/Unix opportunities; strong NT-legacy mainframe integration especially in banking/finance verticals `[ps=3.5]` — [[study-ntpspr~1-728dc3]]
+- Unisys offers adequate clustered OLTP today, but its recent MPP plans lack credibility and investment. `[ps=3]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
+- Significant price-performance advantages over Unix-based systems `[ps=3]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
+- IT buyers choosing ES7000 for Windows re-centralization `[ps=3]` — [[study-2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2]]
+- SCM (Synchronous Coherent Memory) passive backplane: 64-bit, 533 MBps; up to 24 processors expected by year-end upgrade `[ps=3]` — [[study-aberdeen-1996-unisys-clearpath-smp-servers]]
+- Aberdeen expects Unisys to enhance SCM bus by year-end to support 24 processors in SMP61000 `[ps=3]` — [[study-aberdeen-1996-unisys-clearpath-smp-servers]]

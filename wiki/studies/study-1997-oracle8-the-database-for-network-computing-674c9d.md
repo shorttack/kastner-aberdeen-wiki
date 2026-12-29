@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.86
+prescience_mean: 4.0
 prescience_obs_count: 22
 ---
 
@@ -55,20 +55,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-013] Oracle8 table partitioning allows dividing tables into smaller chunks for manageability, performance, and reduced downtime `[ps=5]`
+- [OBS-001] Database must scale in users, database size, and performance; Oracle8 targets all three `[ps=5]`
 - [OBS-017] Oracle will add further object-relational features, further integrate relational and object data, and improve object-access performance over next 1-2 years `[ps=5]`
-- [OBS-018] Oracle8i (1998) delivered Java VM integration, XML support, and further OR enhancements; Oracle9i (2001) added RAC and XML DB; predictions proved substantially correct `[ps=5]`
-- [OBS-021] Java access to Oracle8 object data to be supported in Oracle 8.1 `[ps=5]`
-- [OBS-001] Database must scale in users, database size, and performance; Oracle8 targets all three `[ps=4]`
+- [OBS-002] Database must deliver support for rapid change via relational and object-relational data models `[ps=4]`
 - [OBS-003] Database must cut deployment/administration/maintenance costs; Oracle8 targets with partitioning and automated backup `[ps=4]`
-- [OBS-010] Object-relational value lies in increased developer productivity via richer data model, not primarily in multimedia `[ps=4]`
-- [OBS-011] Oracle8 extensibility mechanism allows ISV/IS-created data cartridges to access core RDBMS functions including query optimizer and indexing `[ps=4]`
 - [OBS-019] Aberdeen/Kastner concludes Oracle8 is 'powerful and profound' — sets new standard for handling exceptionally broad range of customer needs `[ps=4]`
-- [OBS-002] Database must deliver support for rapid change via relational and object-relational data models `[ps=3]`
 - [OBS-009] Upgrade from Oracle7 to Oracle8 is relatively fast and simple; existing applications work without change `[ps=3]`
-- [OBS-020] Oracle NCA incorporates major standards including Java and CORBA with open interfaces `[ps=3]`
-- [OBS-022] Oracle8 can support hundreds of terabytes of data `[ps=3]`
-- [OBS-012] Oracle8 Advanced Queuing places messaging in the database engine, reducing middleware complexity and improving performance `[ps=2]`
+- [OBS-010] Object-relational value lies in increased developer productivity via richer data model, not primarily in multimedia `[ps=3]`
 - [OBS-004] Oracle8 reduces per-user memory requirements by approximately 50% vs Oracle7 via pooled and multiplexed connections `[ps=0]`
 - [OBS-005] Oracle8 supports more than 10,000 end users per node; dramatic increase over Oracle7 `[ps=0]`
 - [OBS-006] Oracle8 improves performance on 2.7-million row star query by order of magnitude over Oracle 7.3, two orders of magnitude over Oracle 7.0 `[ps=0]`
@@ -77,3 +70,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-014] Oracle8 adds support for images and time-series data beyond Oracle7's text/spatial/video; plus extensibility for custom types `[ps=0]`
 - [OBS-015] Bristol Myers cited as large-scale real-world customer using Oracle7 multimedia capabilities `[ps=0]`
 - [OBS-016] Pacific Bell cited as large-scale real-world customer using Oracle7 spatial data capabilities `[ps=0]`
+- [OBS-011] Oracle8 extensibility mechanism allows ISV/IS-created data cartridges to access core RDBMS functions including query optimizer and indexing `[ps=-1]`
+- [OBS-012] Oracle8 Advanced Queuing places messaging in the database engine, reducing middleware complexity and improving performance `[ps=-1]`
+- [OBS-013] Oracle8 table partitioning allows dividing tables into smaller chunks for manageability, performance, and reduced downtime `[ps=-1]`
+- [OBS-018] Oracle8i (1998) delivered Java VM integration, XML support, and further OR enhancements; Oracle9i (2001) added RAC and XML DB; predictions proved substantially correct `[ps=-1]`
+- [OBS-020] Oracle NCA incorporates major standards including Java and CORBA with open interfaces `[ps=-1]`
+- [OBS-021] Java access to Oracle8 object data to be supported in Oracle 8.1 `[ps=-1]`
+- [OBS-022] Oracle8 can support hundreds of terabytes of data `[ps=-1]`

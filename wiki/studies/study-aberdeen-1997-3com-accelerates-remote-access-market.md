@@ -16,11 +16,11 @@ source_file: "1997 3Com Accelerates into Remote Access Market pr.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.87
+prescience_mean: 4.0
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] Centrum Communications acquired February 1994; brought AccessBuilder product line `[ps=5]`
-- [OBS-001] Billion-dollar-plus market `[ps=4]`
-- [OBS-004] 30-35% of cost of ownership is line costs; 40-45% is support requirements `[ps=4]`
-- [OBS-017] Channel strength proved durable for SOHO segment but insufficient for enterprise/carrier; 3Com's Enterprise segment discontinuation in 2000 confirmed Aberdeen's enterprise-challenge prediction `[ps=4]`
-- [OBS-005] Data-centric mainframe roots; needs lower TCO, legacy support, security, investment protection; 3Com targets with AccessBuilder high-performance servers `[ps=3]`
-- [OBS-008] New segment requiring robustness, reliability, scalability; 3Com targeting with AccessBuilder 5000 and 8000 `[ps=3]`
-- [OBS-015] 3Com gained dominance in SOHO/consumer modems via USRobotics merger; failed to establish enterprise/ISP leadership; exited enterprise networking entirely in 2000; acquired by HP 2010 for $2.7B `[ps=3]`
-- [OBS-016] 3Com's channels are its most valued asset and most important element in its remote access strategy `[ps=3]`
-- [OBS-003] Systems approach: full-range solutions across all four market segments (enterprise, SOHO, individual, ISP/carrier) with focus on total cost of ownership reduction `[ps=2]`
-- [OBS-006] Fastest growing segment; Aberdeen considers 3Com best-established and most competitive here `[ps=2]`
-- [OBS-007] Foundation of remote access market; 3Com targets with Impact ISDN modems and AccessBuilder Internet `[ps=2]`
-- [OBS-013] Coherent framework for scaling performance, growth management, and network reach from core to remote; 3Com's consistent management philosophy `[ps=2]`
-- [OBS-014] Aberdeen expects 3Com to continue enjoying increasing success in remote access, especially SOHO; enterprise/ISP segments will be harder to crack `[ps=2]`
-- [OBS-018] ISDN availability becoming more widespread and tariffing more reasonable; key technology for 3Com's SOHO growth `[ps=2]`
-- [OBS-019] Two global business units: one for low/mid-tier customers, one for high-end enterprise/ISP/telco; positions company to address full remote access spectrum `[ps=2]`
+- [OBS-013] Coherent framework for scaling performance, growth management, and network reach from core to remote; 3Com's consistent management philosophy `[ps=5]`
+- [OBS-016] 3Com's channels are its most valued asset and most important element in its remote access strategy `[ps=4]`
+- [OBS-018] ISDN availability becoming more widespread and tariffing more reasonable; key technology for 3Com's SOHO growth `[ps=4]`
+- [OBS-014] Aberdeen expects 3Com to continue enjoying increasing success in remote access, especially SOHO; enterprise/ISP segments will be harder to crack `[ps=3]`
 - [OBS-002] Growing in excess of 150% per year `[ps=0]`
 - [OBS-010] Acquired June 1995; dominant provider of integrated remote access to network service providers worldwide `[ps=0]`
 - [OBS-011] Free ISDN line ordering via 800-number team; 3Com provisions ISDN for homes, small offices and branch offices `[ps=0]`
 - [OBS-012] 7 and 17-slot chassis; up to 256 WAN ports; multiple LAN segments; RISC processors; Ethernet or Token-Ring `[ps=0]`
 - [OBS-020] Range from 15-minute install terminal adapters to complex integrated access switching platforms with ISP/carrier-grade redundancy `[ps=0]`
+- [OBS-001] Billion-dollar-plus market `[ps=-1]`
+- [OBS-003] Systems approach: full-range solutions across all four market segments (enterprise, SOHO, individual, ISP/carrier) with focus on total cost of ownership reduction `[ps=-1]`
+- [OBS-004] 30-35% of cost of ownership is line costs; 40-45% is support requirements `[ps=-1]`
+- [OBS-005] Data-centric mainframe roots; needs lower TCO, legacy support, security, investment protection; 3Com targets with AccessBuilder high-performance servers `[ps=-1]`
+- [OBS-006] Fastest growing segment; Aberdeen considers 3Com best-established and most competitive here `[ps=-1]`
+- [OBS-007] Foundation of remote access market; 3Com targets with Impact ISDN modems and AccessBuilder Internet `[ps=-1]`
+- [OBS-008] New segment requiring robustness, reliability, scalability; 3Com targeting with AccessBuilder 5000 and 8000 `[ps=-1]`
+- [OBS-009] Centrum Communications acquired February 1994; brought AccessBuilder product line `[ps=-1]`
+- [OBS-015] 3Com gained dominance in SOHO/consumer modems via USRobotics merger; failed to establish enterprise/ISP leadership; exited enterprise networking entirely in 2000; acquired by HP 2010 for $2.7B `[ps=-1]`
+- [OBS-017] Channel strength proved durable for SOHO segment but insufficient for enterprise/carrier; 3Com's Enterprise segment discontinuation in 2000 confirmed Aberdeen's enterprise-challenge prediction `[ps=-1]`
+- [OBS-019] Two global business units: one for low/mid-tier customers, one for high-end enterprise/ISP/telco; positions company to address full remote access spectrum `[ps=-1]`

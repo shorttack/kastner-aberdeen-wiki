@@ -26,5 +26,5 @@ prescience_obs_count: 4
 
 - Unconvinced Tivoli's product as currently constituted will remain viable without major rearchitecture `[ps=4]` — [[study-2026-kastner-ibm-longitudinal]]
 - Tivoli TME repeatedly rearchitected post-acquisition; product continuity partially verified `[ps=4]` — [[study-2026-kastner-ibm-longitudinal]]
--  `[ps=-1]` — [[study-caunic-ltr98-80140d]]
+-  `[ps=4]` — [[study-caunic-ltr98-80140d]]
 -  `[ps=-1]` — [[study-caunic-ltr98-80140d]]

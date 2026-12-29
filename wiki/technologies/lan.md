@@ -12,7 +12,7 @@ era: "1980-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 0.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- dominant `[ps=0]` — [[study-nti-2-open-systems-1dd3af]]
+- dominant `[ps=5]` — [[study-nti-2-open-systems-1dd3af]]
+- At risk without partner `[ps=4]` — [[study-nti-2-open-systems-1dd3af]]
 - 26% `[ps=0]` — [[study-nti-2-open-systems-1dd3af]]
-- At risk without partner `[ps=0]` — [[study-nti-2-open-systems-1dd3af]]
 - Fastest growing and most challenging area `[ps=0]` — [[study-nti-2-open-systems-1dd3af]]

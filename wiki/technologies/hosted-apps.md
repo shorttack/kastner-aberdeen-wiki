@@ -12,7 +12,7 @@ era: "1999-present"
 lifecycle_at_study: "growing"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Larger providers and ERP vendors re-discovering all-inclusive hosted solutions as means to deliver value, flexibility, transformation and scalable solutions. `[ps=5]` — [[study-dell-services-kastner-051904-4-87b363]]
+- Larger providers and ERP vendors re-discovering all-inclusive hosted solutions as means to deliver value, flexibility, transformation and scalable solutions. `[ps=-1]` — [[study-dell-services-kastner-051904-4-87b363]]

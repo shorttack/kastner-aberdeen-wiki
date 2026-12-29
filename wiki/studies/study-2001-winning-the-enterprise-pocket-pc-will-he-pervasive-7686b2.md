@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.5
+prescience_mean: 4.67
 prescience_obs_count: 12
 ---
 
@@ -53,15 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Palm OS showing varying levels of enterprise success contrary to its market share position `[ps=5]`
-- [OBS-005] Palm OS success in consumer does not translate directly to enterprise adoption `[ps=5]`
-- [OBS-009] Pocket PC name dropped 2007; superseded by Windows Mobile then Windows Phone 2010; never became the dominant enterprise handheld `[ps=5]`
-- [OBS-010] Apple launched iPhone June 29 2007 creating entirely new smartphone/handheld paradigm; both Pocket PC and Palm OS made irrelevant `[ps=5]`
-- [OBS-011] Palm acquired by HP in 2010 for $1.2 billion; webOS failed; Palm brand retired 2011 `[ps=5]`
-- [OBS-012] Windows Mobile market share collapsed from 23% in 2004 to 7.9% in Q3 2009; Windows Phone announced February 2010 `[ps=5]`
-- [OBS-001] Pocket PC will eclipse Palm OS as the leading handheld platform by 2005 — the study's title-level claim `[ps=4]`
-- [OBS-003] Higher enterprise adoption rate than Palm OS despite smaller total market share `[ps=4]`
-- [OBS-004] Enterprises select PDA platforms based on operating system; Pocket PC benefits from Microsoft relationship `[ps=4]`
-- [OBS-006] Compaq iPAQ identified as leading Pocket PC hardware driving enterprise Pocket PC adoption `[ps=4]`
-- [OBS-007] Enterprises beginning to purchase and deploy PDAs; supplier selection driven by OS `[ps=4]`
+- [OBS-001] Pocket PC will eclipse Palm OS as the leading handheld platform by 2005 — the study's title-level claim `[ps=5]`
+- [OBS-006] Compaq iPAQ identified as leading Pocket PC hardware driving enterprise Pocket PC adoption `[ps=5]`
 - [OBS-008] Consumer market share dominance does not reflect enterprise adoption; run contrary to respective market shares `[ps=4]`
+- [OBS-002] Palm OS showing varying levels of enterprise success contrary to its market share position `[ps=-1]`
+- [OBS-003] Higher enterprise adoption rate than Palm OS despite smaller total market share `[ps=-1]`
+- [OBS-004] Enterprises select PDA platforms based on operating system; Pocket PC benefits from Microsoft relationship `[ps=-1]`
+- [OBS-005] Palm OS success in consumer does not translate directly to enterprise adoption `[ps=-1]`
+- [OBS-007] Enterprises beginning to purchase and deploy PDAs; supplier selection driven by OS `[ps=-1]`
+- [OBS-009] Pocket PC name dropped 2007; superseded by Windows Mobile then Windows Phone 2010; never became the dominant enterprise handheld `[ps=-1]`
+- [OBS-010] Apple launched iPhone June 29 2007 creating entirely new smartphone/handheld paradigm; both Pocket PC and Palm OS made irrelevant `[ps=-1]`
+- [OBS-011] Palm acquired by HP in 2010 for $1.2 billion; webOS failed; Palm brand retired 2011 `[ps=-1]`
+- [OBS-012] Windows Mobile market share collapsed from 23% in 2004 to 7.9% in Q3 2009; Windows Phone announced February 2010 `[ps=-1]`

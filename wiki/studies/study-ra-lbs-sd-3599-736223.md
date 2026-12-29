@@ -16,11 +16,11 @@ source_file: "ra_lbs_sd_3599.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: 3.43
+prescience_max: 5.0
+prescience_mean: 4.5
 prescience_obs_count: 81
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] 66% of respondents claim that field service is either “very” or "extremely” important to their operational and financial performance, while only 13% state the same level of satisfaction with their field service operations. `[ps=4]`
-- [OBS-006] • 69% of firms aim to purchase/upgrade technology to automate portions of their field service operations. `[ps=4]`
-- [OBS-011] As a top strategy, 69% of respondents state they are looking to purchase or upgrade technology solutions to automate their field service operations (Table 1). `[ps=4]`
-- [OBS-029] GPS handhelds with data and voice are used by 64% of best-in-class and 42% report the use of AVL in their field service. `[ps=4]`
-- [OBS-031] Best-in-class service organizations adopt a holistic field service approach that addresses these four pillars in conjunction with technology deployment. `[ps=4]`
+- [OBS-008] nhanced customer satisfaction via post-sales service is no longer the hidden secret of best-in-class companies. `[ps=5]`
+- [OBS-031] Best-in-class service organizations adopt a holistic field service approach that addresses these four pillars in conjunction with technology deployment. `[ps=5]`
+- [OBS-042] With best-in-class firms clearly outperforming laggards in terms of key performance metrics – it is vital to map out the performance gains from a strategic field service management approach. `[ps=5]`
+- [OBS-060] Best-in-class firms though, due to their strategic support of their LBS investment, perform better in key areas when compared to firms that just adopt LBS technology as a solution **(Table 5 vs. `[ps=5]`
+- [OBS-078] This implies a large opportunity for best-in-class firms to use the collected asset or customer-centric data for non-service related initiatives to meet/exceed customer expectations. `[ps=5]`
 - [OBS-046] With real-time system integration being a key pain point for LBS adoption – it is vital to note that best-in-class companies are almost two times more likely to have real-time integration and flow of data within their overall field service and enterprise systems. `[ps=4]`
-- [OBS-047] From the point of view of organizational support for mobile field service, fully 89% of best-in-class firms indicated that they have either director or vice-president oversight for field service profit and loss, cost cutting, and productivity targets. `[ps=4]`
-- [OBS-060] Best-in-class firms though, due to their strategic support of their LBS investment, perform better in key areas when compared to firms that just adopt LBS technology as a solution **(Table 5 vs. `[ps=4]`
-- [OBS-064] Forty-six percent of best-in-class firms stated the use of a field force scheduling system which indicates the combination of GPS handhelds and scheduling technology by best-in-class firms to strengthen their overall routing and field force capabilities in order to effectively meet customer requests. `[ps=4]`
-- [OBS-070] GPS handhelds with data, voice, and barcode capabilities also were a higher priority on the best-in-class shopping list. `[ps=4]`
-- [OBS-078] This implies a large opportunity for best-in-class firms to use the collected asset or customer-centric data for non-service related initiatives to meet/exceed customer expectations. `[ps=4]`
-- [OBS-001] Fully 66% of firms state that field service is either “very” or “extremely” important to their operational and financial performance with only 13% stating a similar level of satisfaction with their field service. `[ps=3]`
-- [OBS-008] nhanced customer satisfaction via post-sales service is no longer the hidden secret of best-in-class companies. `[ps=3]`
-- [OBS-014] Nearly 60% of firms that currently leverage LBS solutions state that customer demand for better service performance is the top market driver (Figure 2). `[ps=3]`
-- [OBS-026] • 83% of best-in-class firms use LBS in their field service operations compared to 51% for laggards. `[ps=3]`
-- [OBS-027] 83% of best-in-class firms use LBS in their field service operations compared to 51% for laggards. `[ps=3]`
-- [OBS-042] With best-in-class firms clearly outperforming laggards in terms of key performance metrics – it is vital to map out the performance gains from a strategic field service management approach. `[ps=3]`
-- [OBS-051] Within the strategic service framework in support of LBS, best-in-class firms actively measure the effect of their technology deployments with key metrics that fall in two buckets: `[ps=3]`
-- [OBS-059] As such, 83% of best-in-class firms use location-based solutions in their field service as compared to only 51% of laggards. `[ps=3]`
-- [OBS-067] In terms of fleet management, a notable best-in-class standout was that 42% of top firms use Automatic Vehicle Location (AVL) compared to only 29% of all other suspects. `[ps=3]`
-- [OBS-071] The future usage plans of best-in-class with regard to RFID and scanners reflects their interest in optimizing, not only their scheduling and routing solutions, but also their proactive desire to integrate and optimize their service parts flow within their field service operations. `[ps=3]`
-- [OBS-074] A number of companies interviewed by Aberdeen stated that a major issue with LBS adoption or upgrade was the lack of internal support from upper management. 40% of respondents claim that lack of IT resources are a major barrier to adoption of LBS and field service technology. `[ps=3]`
-- [OBS-030] Nearly 56% of best-in-class plan on using RFID tags for their service parts in the near future. `[ps=2]`
+- [OBS-058] Technology in isolation – while effective in boosting results – can be leveraged to provide even greater returns when it is supported by best-in-class organizational strategy. `[ps=4]`
+- [OBS-030] Nearly 56% of best-in-class plan on using RFID tags for their service parts in the near future. `[ps=3]`
 - [OBS-002] Eighty-three percent of best-in-class firms state that they currently use LBS tools vs. 51% of laggards. `[ps=0]`
 - [OBS-003] **Table i: Best-in-Class Firms Achieve Top Service Performance** `[ps=0]`
+- [OBS-004] ||**Metric**||**Average Response**|**Average Response**|| |---|---|---|---|---|---| ||||**Best in Class**|**All Others**|| ||**No: of work orders completed per day per technician**||5.0|4.2|| ||**Work/Travel Time**||2.5|1.7|| ||**Serviceable asset uptime**||83.3%|81.4%|| ||**Service-driven Profits (as % of Service Revenues)**||17.1%|14.8%|| `[ps=0]`
+- [OBS-007] In terms of technology usage, 63% of firms state they currently use LBS in their field service operations. `[ps=0]`
+- [OBS-009] But only 13% of respondents are “very satisfied” or “extremely satisfied” with their field service operations (Figure 1). `[ps=0]`
+- [OBS-012] In fact, 63% of respondents currently state they use some form of location-based solutions to improve their field service performance. `[ps=0]`
+- [OBS-013] • 33% of companies that use LBS state that they have seen an increase in customer retention since the adoption of specific LBS tools. `[ps=0]`
+- [OBS-016] In a poll of the current uses for LBS solutions, 61% of companies reported that they were using location intelligence as an input parameter for field service scheduling and routing applications (Table 2). `[ps=0]`
+- [OBS-017] To integrate the functionality of the various LBS tools, 47% of respondents use mobile field service applications while 36% use a specific field force scheduling application (Figure 3). `[ps=0]`
+- [OBS-019] Fully 30% of companies that use LBS state that they have seen an increase in customer retention, and 33% report an increase in service revenues since LBS deployment. `[ps=0]`
+- [OBS-020] Specific to field force management, 44% of companies have seen a drop in overtime pay with another 36% stating a reduction in mean time to repair (MTTR). `[ps=0]`
+- [OBS-021] This increase is driven in part by improved resolution times and rates (Figure 4). `[ps=0]`
+- [OBS-023] Even with such improvements seen in key performance metrics, 37% of companies polled by Aberdeen still do not use any type of location-based solutions in their field service organizations (Figure 5). `[ps=0]`
+- [OBS-025] Best-in-class firms average 5 work orders per day per technician, display a work/travel ratio of 2.5 and service margins of 17.1%. `[ps=0]`
+- [OBS-028] 89% of best-in-class firms have vice-president or director level oversight of their field service P&L, cost-cutting, and productivity targets. `[ps=0]`
+- [OBS-032] Aberdeen defines “best-in-class” companies as the top performers in two areas: 1) current performance in critical performance metrics, and 2) positive change in these metrics over the past two years. `[ps=0]`
+- [OBS-033] ## **Best-in-Class: Enhance Margins by 230 Basis Points** `[ps=0]`

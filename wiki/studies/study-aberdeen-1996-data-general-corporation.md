@@ -16,11 +16,11 @@ source_file: "1996 Data General Corporation pr.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 2.75
+prescience_max: 4.0
+prescience_mean: 3.0
 prescience_obs_count: 23
 ---
 
@@ -53,18 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-017] Acquired by EMC for $1.1 billion (Oct 1999); AViiON discontinued; only CLARiiON continued `[ps=5]`
-- [OBS-008] Fault-tolerant high-availability storage for UNIX and NT `[ps=4]`
-- [OBS-012] Impressive pace of R/3 sales will continue for foreseeable future `[ps=4]`
 - [OBS-016] PeopleSoft has quickly become leading supplier of client-server HR applications `[ps=4]`
-- [OBS-021] CLARiiON integration provides great HA features `[ps=4]`
-- [OBS-007] 1 to 32 processors with near-linear scaling `[ps=3]`
-- [OBS-022] Demonstrated ability to support systems on a worldwide basis `[ps=3]`
-- [OBS-020] Near-linear SMP scaling experience cited as key differentiator `[ps=2]`
-- [OBS-011] DG has found sustainable balance: small enough to respond flexibly, large enough for worldwide support `[ps=1]`
-- [OBS-015] Strong viability predicted based on ISV partnership depth and customer satisfaction `[ps=1]`
-- [OBS-018] Acquired by Oracle for $10.3B (January 2005); brand integrated into Oracle HCM suite `[ps=1]`
-- [OBS-019] Customers cited exceptional price:performance as primary selection criterion `[ps=1]`
+- [OBS-012] Impressive pace of R/3 sales will continue for foreseeable future `[ps=3]`
+- [OBS-015] Strong viability predicted based on ISV partnership depth and customer satisfaction `[ps=3]`
+- [OBS-011] DG has found sustainable balance: small enough to respond flexibly, large enough for worldwide support `[ps=2]`
 - [OBS-001] $1.0B to $1.2B `[ps=0]`
 - [OBS-002] >90% of product revenues `[ps=0]`
 - [OBS-003] >$620M `[ps=0]`
@@ -76,3 +68,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-013] 25 jointly hired engineers at Oracle headquarters `[ps=0]`
 - [OBS-014] DG sent 5 engineers to SAP Germany HQ in 1994; established Competency Center in North Carolina `[ps=0]`
 - [OBS-023] DG provides consulting and training on AViiON + ISV app + database simultaneously `[ps=0]`
+- [OBS-007] 1 to 32 processors with near-linear scaling `[ps=-1]`
+- [OBS-008] Fault-tolerant high-availability storage for UNIX and NT `[ps=-1]`
+- [OBS-017] Acquired by EMC for $1.1 billion (Oct 1999); AViiON discontinued; only CLARiiON continued `[ps=-1]`
+- [OBS-018] Acquired by Oracle for $10.3B (January 2005); brand integrated into Oracle HCM suite `[ps=-1]`
+- [OBS-019] Customers cited exceptional price:performance as primary selection criterion `[ps=-1]`
+- [OBS-020] Near-linear SMP scaling experience cited as key differentiator `[ps=-1]`
+- [OBS-021] CLARiiON integration provides great HA features `[ps=-1]`
+- [OBS-022] Demonstrated ability to support systems on a worldwide basis `[ps=-1]`

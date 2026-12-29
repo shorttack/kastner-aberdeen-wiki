@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- The question for corporations and higher education is not simply whether to build a warehouse, but when. `[ps=5]` — [[study-data-warehouse-2-years-later-cause-1994-721bb1]]
-- A data warehouse is often the first client/server application that institutions attempt. `[ps=2]` — [[study-data-warehouse-2-years-later-cause-1994-721bb1]]
+- A data warehouse is often the first client/server application that institutions attempt. `[ps=5]` — [[study-data-warehouse-2-years-later-cause-1994-721bb1]]
+- The question for corporations and higher education is not simply whether to build a warehouse, but when. `[ps=3]` — [[study-data-warehouse-2-years-later-cause-1994-721bb1]]

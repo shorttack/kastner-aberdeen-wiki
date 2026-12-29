@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 2
-prescience_max: 2.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Face-to-face > Telephone > Audio Conference > Video Conference > Web Conference (hierarchy) `[ps=2]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - 2-telephone-call `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - 3-audio-conference `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- Face-to-face > Telephone > Audio Conference > Video Conference > Web Conference (hierarchy) `[ps=-1]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]

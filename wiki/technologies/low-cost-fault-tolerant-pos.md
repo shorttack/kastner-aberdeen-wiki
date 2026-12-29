@@ -12,7 +12,7 @@ era: "1986-1990s"
 lifecycle_at_study: "current-1987"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- $25,000-$45,000 low-cost fault-tolerant POS systems `[ps=3]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
+- $25,000-$45,000 low-cost fault-tolerant POS systems `[ps=-1]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]

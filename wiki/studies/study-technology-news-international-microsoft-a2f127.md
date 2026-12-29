@@ -16,11 +16,11 @@ source_file: "Technology-News-International-Microsoft-Vows-To-Appeal-EU-Ruling-2
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.11
+prescience_mean: 4.3
 prescience_obs_count: 11
 ---
 
@@ -51,14 +51,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] €497M / $612M proposed fine against Microsoft `[ps=5]`
-- [OBS-006] $2B Microsoft payment to Sun for technology licensing in Apr 2004 `[ps=5]`
+- [OBS-001] it will be interesting to note which companies emerge as allies to the Redmond-based giant; Microsoft has many 'silent friends' who might become vocal as the case goes forward `[ps=5]`
 - [OBS-008] about as much chance of success as it did before. It's a long shot. But they'll definitely fight every step of the way. `[ps=5]`
-- [OBS-009] Court of First Instance ruled against Microsoft on 2007-09-17, upholding EC's antitrust decision and fine `[ps=5]`
-- [OBS-002] How Microsoft does business has been determined as legal in the U.S. So, for the EU to set a totally different standard for business conduct threatens not only Microsoft, but every other global company as well. `[ps=4]`
-- [OBS-003] They could have paid. Doing an appeal was not their only option. But paying would have meant they couldn't address the issues of law and commerce that they're seeking to clarify now. `[ps=4]`
-- [OBS-011] the impact of the commission's decision goes beyond Microsoft and toward other companies `[ps=4]`
-- [OBS-010] Digital Markets Act (DMA) 2022 entered force Mar 2024; designated Microsoft/Apple/Google/Meta/Amazon/ByteDance as gatekeepers; fines against Google cumulative $8.25B through 2023; Apple €1.8B DMA fine 2024 `[ps=3]`
-- [OBS-001] it will be interesting to note which companies emerge as allies to the Redmond-based giant; Microsoft has many 'silent friends' who might become vocal as the case goes forward `[ps=2]`
+- [OBS-011] the impact of the commission's decision goes beyond Microsoft and toward other companies `[ps=5]`
+- [OBS-002] How Microsoft does business has been determined as legal in the U.S. So, for the EU to set a totally different standard for business conduct threatens not only Microsoft, but every other global company as well. `[ps=3.5]`
+- [OBS-003] They could have paid. Doing an appeal was not their only option. But paying would have meant they couldn't address the issues of law and commerce that they're seeking to clarify now. `[ps=3]`
 - [OBS-005] 5 years of EU investigation preceded the ruling `[ps=0]`
 - [OBS-007] It's quite a chunk of change. They won't pay it one minute before it's due. `[ps=0]`
+- [OBS-004] €497M / $612M proposed fine against Microsoft `[ps=-1]`
+- [OBS-006] $2B Microsoft payment to Sun for technology licensing in Apr 2004 `[ps=-1]`
+- [OBS-009] Court of First Instance ruled against Microsoft on 2007-09-17, upholding EC's antitrust decision and fine `[ps=-1]`
+- [OBS-010] Digital Markets Act (DMA) 2022 entered force Mar 2024; designated Microsoft/Apple/Google/Meta/Amazon/ByteDance as gatekeepers; fines against Google cumulative $8.25B through 2023; Apple €1.8B DMA fine 2024 `[ps=-1]`

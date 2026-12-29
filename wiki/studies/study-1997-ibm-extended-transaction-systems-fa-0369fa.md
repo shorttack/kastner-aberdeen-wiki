@@ -16,11 +16,11 @@ source_file: "1997 IBM Extended Transaction Systems Family pr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.79
+prescience_mean: 4.38
 prescience_obs_count: 25
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Sold by IBM to HCL for $1.8B; lost collaboration market to Microsoft 365 `[ps=5]`
-- [OBS-019] Assured once-and-only-once delivery with connection independence `[ps=5]`
+- [OBS-011] Will continue integrating products and development tools with the Internet `[ps=5]`
+- [OBS-013] Will extend multimedia capabilities for Web-site and Internet needs `[ps=5]`
 - [OBS-025] Internet/Intranet adding new TP patterns for e-commerce `[ps=5]`
 - [OBS-001] Most popular TP monitor worldwide `[ps=4]`
-- [OBS-006] Very-large-database data-warehousing proven `[ps=4]`
+- [OBS-004] Most popular LAN groupware product `[ps=4]`
 - [OBS-008] Migration path for IBM mainframe shops to network computing `[ps=4]`
 - [OBS-009] Will add third-party and IBM tools for ORBs and commercial-messaging applications `[ps=4]`
-- [OBS-011] Will continue integrating products and development tools with the Internet `[ps=4]`
-- [OBS-016] Java application servers (WebSphere, JBoss, WebLogic) confirmed TP-monitor pattern at Internet scale `[ps=4]`
-- [OBS-020] CICS Gateway for Java; Web and Lotus Notes integration `[ps=4]`
-- [OBS-021] Large data types up to 2 GB; Relational Extenders for complex types `[ps=4]`
-- [OBS-022] Covers both IBM and non-IBM sites via open middleware interoperability `[ps=4]`
-- [OBS-023] IMS accessible via Web browser through Internet Connection Server / MQSeries gateway `[ps=4]`
-- [OBS-005] Most-used mainframe DBMS `[ps=3]`
-- [OBS-007] Web servers creating scalability bottlenecks `[ps=3]`
-- [OBS-013] Will extend multimedia capabilities for Web-site and Internet needs `[ps=3]`
-- [OBS-014] DB2 UDB shipped with extensive multimedia/XML/Extender support `[ps=3]`
-- [OBS-024] ETS deserves IS buyers' closest attention; highly attractive network-computing family `[ps=3]`
-- [OBS-015] TP-monitor middleware most critical to Internet architecture scalability `[ps=2]`
+- [OBS-024] ETS deserves IS buyers' closest attention; highly attractive network-computing family `[ps=4]`
 - [OBS-002] Unix, OS/2, Windows NT, Digital VAX, MVS/ESA servers; Unix/DOS/OS/2/Win95/NT clients `[ps=0]`
 - [OBS-003] Performance approaching RPC `[ps=0]`
-- [OBS-004] Most popular LAN groupware product `[ps=0]`
 - [OBS-010] Renamed and expanded; ORB integrations added `[ps=0]`
+- [OBS-015] TP-monitor middleware most critical to Internet architecture scalability `[ps=0]`
 - [OBS-017] Encina removed from TXSeries V6.1 in 2006 `[ps=0]`
 - [OBS-018] CICS TS 6.3 released September 2025; actively developed with Jakarta EE 10, Spring Boot 3 support `[ps=0]`
+- [OBS-005] Most-used mainframe DBMS `[ps=-1]`
+- [OBS-006] Very-large-database data-warehousing proven `[ps=-1]`
+- [OBS-007] Web servers creating scalability bottlenecks `[ps=-1]`
+- [OBS-012] Sold by IBM to HCL for $1.8B; lost collaboration market to Microsoft 365 `[ps=-1]`
+- [OBS-014] DB2 UDB shipped with extensive multimedia/XML/Extender support `[ps=-1]`
+- [OBS-016] Java application servers (WebSphere, JBoss, WebLogic) confirmed TP-monitor pattern at Internet scale `[ps=-1]`
+- [OBS-019] Assured once-and-only-once delivery with connection independence `[ps=-1]`
+- [OBS-020] CICS Gateway for Java; Web and Lotus Notes integration `[ps=-1]`
+- [OBS-021] Large data types up to 2 GB; Relational Extenders for complex types `[ps=-1]`
+- [OBS-022] Covers both IBM and non-IBM sites via open middleware interoperability `[ps=-1]`
+- [OBS-023] IMS accessible via Web browser through Internet Connection Server / MQSeries gateway `[ps=-1]`

@@ -12,7 +12,7 @@ era: "1999-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "failed"
 occurrence_count: 2
-prescience_max: 0.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
+- Makes sense for high-end Pentium 4 only `[ps=3]` — [[study-dct-why-aberdeen-follows-pc-deals-2002]]
 - Limited demand per Toshiba [PSK disagrees] `[ps=0]` — [[study-dct-personal-it-forecast-research-2001]]
-- Makes sense for high-end Pentium 4 only `[ps=0]` — [[study-dct-why-aberdeen-follows-pc-deals-2002]]

@@ -12,9 +12,9 @@ status: "active"
 successor: ""
 years_active: "n/a"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # Stephen Roach
@@ -24,6 +24,6 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Open-ended technology acquisition is over; service sector now demands measurable productivity paybacks due to deregulation and globalization — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
-- Consolidation is a trend that will be with us for years, if not decades — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- Consolidation is a trend that will be with us for years, if not decades `[ps=5]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- Open-ended technology acquisition is over; service sector now demands measurable productivity paybacks due to deregulation and globalization `[ps=0]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
 - [DEFERRED] — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]

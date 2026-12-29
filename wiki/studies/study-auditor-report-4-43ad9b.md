@@ -16,11 +16,11 @@ source_file: "Archive-1/auditor_report_4.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 2.0
+prescience_mean: 1.62
 prescience_obs_count: 23
 ---
 
@@ -53,11 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-015] Comparable scalability; capable of handling high-end volume workloads `[ps=4]`
-- [OBS-018] Viable; sufficient throughput and headroom demonstrated `[ps=3]`
+- [OBS-003] 40% `[ps=2]`
+- [OBS-015] Comparable scalability; capable of handling high-end volume workloads `[ps=2]`
+- [OBS-014] Acceptable; response times similar to LoadRunner results on Pentium III 750-MHz 256MB via 11-Mbps wireless `[ps=1.5]`
+- [OBS-018] Viable; sufficient throughput and headroom demonstrated `[ps=1]`
 - [OBS-001] 65,637 transactions `[ps=0]`
 - [OBS-002] >1,000 transactions per minute `[ps=0]`
-- [OBS-003] 40% `[ps=0]`
 - [OBS-004] 0.54s avg (geom); 1.62s 99th pct; 6,525 transactions `[ps=0]`
 - [OBS-005] 0.12s avg (geom); 0.36s 99th pct; 17,986 transactions `[ps=0]`
 - [OBS-006] 0.09s avg (geom); 0.25s 99th pct; 21,549 transactions `[ps=0]`
@@ -67,7 +68,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] 11.85 seconds `[ps=0]`
 - [OBS-011] 721,158 transactions over 715 minutes `[ps=0]`
 - [OBS-013] 82 different transaction types `[ps=0]`
-- [OBS-014] Acceptable; response times similar to LoadRunner results on Pentium III 750-MHz 256MB via 11-Mbps wireless `[ps=0]`
 - [OBS-016] Sub-2-second for all transaction types `[ps=0]`
 - [OBS-017] Early summer 2004 `[ps=0]`
 - [OBS-019] [UNVERIFIED] `[ps=0]`

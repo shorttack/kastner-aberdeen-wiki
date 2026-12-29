@@ -28,4 +28,4 @@ prescience_obs_count: 3
 
 - Underestimated speed at which web transformed from document distribution to full application platform. Also touted thin-client hardware; market chose client-server where browser became ever-heavier. `[ps=5]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Thin Clients ranked slowest ROI in Aberdeen 2003 PC lifecycle Best Practices framework `[ps=3]` — [[study-kastner-sipp-pc-lifecycle-dynamics-2003-4395fd]]
-- 15 percent will be using thin clients or other information appliances, such as handhelds `[ps=2]` — [[study-technology-news-trends-desktop-pcs-decli-7993aa]]
+- 15 percent will be using thin clients or other information appliances, such as handhelds `[ps=-1]` — [[study-technology-news-trends-desktop-pcs-decli-7993aa]]

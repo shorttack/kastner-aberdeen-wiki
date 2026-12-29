@@ -12,7 +12,7 @@ status: "unknown"
 successor: "Deferred Review"
 years_active: "1987-present"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- 77% of IT executives purchase secondary-market equipment; 46% plan to increase spending in that area by at least 15%. `[ps=3]` — [[study-dell-ars-wp-2-72fd7f]]
+- 77% of IT executives purchase secondary-market equipment; 46% plan to increase spending in that area by at least 15%. `[ps=-1]` — [[study-dell-ars-wp-2-72fd7f]]

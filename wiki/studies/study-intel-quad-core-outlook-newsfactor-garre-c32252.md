@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.56
+prescience_max: 4.0
+prescience_mean: 3.25
 prescience_obs_count: 9
 ---
 
@@ -53,12 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] 'Quad-core becomes really exciting for the many IT organizations that are looking at server consolidation through virtualization' — Kastner on enterprise server driver `[ps=5]`
-- [OBS-003] 'On a server, which can use multiple cores, almost by nature this should be very attractive for a huge percentage of volume server shipments' — Kastner on quad-core server TAM `[ps=5]`
-- [OBS-009] By 2012 server virtualization had become the dominant enterprise-server architecture (VMware + Hyper-V + KVM), exactly as Kastner framed it as quad-core's killer app in 2006 `[ps=5]`
-- [OBS-001] 'I see a rapid adoption reaching mainstream in Q2 of next year. These should ramp up very rapidly because Intel has priced them to drive market acceptance.' — Peter Kastner, Aberdeen Group `[ps=4]`
-- [OBS-005] Xeon 5300 up to 50% faster than dual-core Xeon 5100; Core 2 Extreme up to 80% faster for highly threaded apps `[ps=4]`
-- [OBS-004] Kastner described quad-core performance in gaming, multimedia, and high-end consumer apps as 'awesome.' 'All the reviews I've read have said this is your Christmas dream' `[ps=3]`
-- [OBS-007] Dell finally launched Opteron-based servers in 2006 despite years of Intel-exclusivity — triggering Intel's quad-core urgency `[ps=3]`
-- [OBS-008] Core 2 Quad Q6600 launched Jan 2007 at $851, dropped to $266 by July 2007, driving mainstream quad-core adoption in Q2-Q3 2007 exactly as Kastner predicted `[ps=2]`
-- [OBS-006] 'In one year, we've achieved a four-fold increase in performance. That is stunning.' — Pat Gelsinger, Intel (via Financial Times) `[ps=1]`
+- [OBS-002] 'Quad-core becomes really exciting for the many IT organizations that are looking at server consolidation through virtualization' — Kastner on enterprise server driver `[ps=4]`
+- [OBS-003] 'On a server, which can use multiple cores, almost by nature this should be very attractive for a huge percentage of volume server shipments' — Kastner on quad-core server TAM `[ps=4]`
+- [OBS-001] 'I see a rapid adoption reaching mainstream in Q2 of next year. These should ramp up very rapidly because Intel has priced them to drive market acceptance.' — Peter Kastner, Aberdeen Group `[ps=3]`
+- [OBS-006] 'In one year, we've achieved a four-fold increase in performance. That is stunning.' — Pat Gelsinger, Intel (via Financial Times) `[ps=2]`
+- [OBS-004] Kastner described quad-core performance in gaming, multimedia, and high-end consumer apps as 'awesome.' 'All the reviews I've read have said this is your Christmas dream' `[ps=-1]`
+- [OBS-005] Xeon 5300 up to 50% faster than dual-core Xeon 5100; Core 2 Extreme up to 80% faster for highly threaded apps `[ps=-1]`
+- [OBS-007] Dell finally launched Opteron-based servers in 2006 despite years of Intel-exclusivity — triggering Intel's quad-core urgency `[ps=-1]`
+- [OBS-008] Core 2 Quad Q6600 launched Jan 2007 at $851, dropped to $266 by July 2007, driving mainstream quad-core adoption in Q2-Q3 2007 exactly as Kastner predicted `[ps=-1]`
+- [OBS-009] By 2012 server virtualization had become the dominant enterprise-server architecture (VMware + Hyper-V + KVM), exactly as Kastner framed it as quad-core's killer app in 2006 `[ps=-1]`

@@ -12,7 +12,7 @@ era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mainstream"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- 1-7 members; full staffing includes developer, QA person, documentation member `[ps=4]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
-- 1 to 6 weeks per Sprint `[ps=4]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
-- Mid-Sprint platform change (OS/2 to Windows NT Client) assigned to teams at next Sprint start—SCRUM flexibility demonstrated `[ps=4]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
-- Sprint review includes teams, project manager, customers/prospects, enterprise senior executives `[ps=3]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
+- 1-7 members; full staffing includes developer, QA person, documentation member `[ps=-1]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
+- 1 to 6 weeks per Sprint `[ps=-1]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
+- Sprint review includes teams, project manager, customers/prospects, enterprise senior executives `[ps=-1]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
+- Mid-Sprint platform change (OS/2 to Windows NT Client) assigned to teams at next Sprint start—SCRUM flexibility demonstrated `[ps=-1]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]

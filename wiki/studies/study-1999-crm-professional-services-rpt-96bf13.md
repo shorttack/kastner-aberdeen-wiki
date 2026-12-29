@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.35
+prescience_mean: 4.4
 prescience_obs_count: 30
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Links between front-office and back-office transaction systems expanding to manufacturing and supply chain `[ps=5]`
 - [OBS-009] Time-share computing: CRM application rentals as cost-effective rapid deployment alternative `[ps=5]`
-- [OBS-010] CRM application rentals offer cost-effective rapid deployment alternative to in-house implementation `[ps=5]`
-- [OBS-011] Salesforce.com became dominant CRM vendor; SaaS/cloud delivery became industry standard `[ps=5]`
-- [OBS-014] Renamed Accenture on January 1 2001; separated from Arthur Andersen parent; now NYSE: ACN `[ps=5]`
-- [OBS-016] Acquired by Novell for $266M in 2001; Jack Messman became Novell CEO `[ps=5]`
-- [OBS-018] Active as Capgemini SE; revenues €22.5B in 2025; one of world's largest IT services firms `[ps=5]`
-- [OBS-022] Consulting arm sold to IBM for $3.5B in 2002; became IBM Business Consulting Services `[ps=5]`
 - [OBS-025] Data knowledge and decision support systems increasingly integrated with CRM `[ps=5]`
-- [OBS-030] CRM service lines modeled on ERP practices — broad business consulting to technical integration `[ps=5]`
-- [OBS-004] Shifted from cost-reduction focus to revenue growth and customer loyalty focus over past five years `[ps=4]`
-- [OBS-005] ROI shifting from cost reduction to revenue growth and customer loyalty `[ps=4]`
-- [OBS-006] CRM made top business and IT planning priority; organizational stovepipes and incompatible IT systems exposed `[ps=4]`
-- [OBS-007] Internet growth as channel pushing CRM issues to forefront of e-commerce strategy `[ps=4]`
-- [OBS-013] Global multidisciplinary CRM services with business transformation focus `[ps=4]`
-- [OBS-019] Big Four consulting firm with CRM practice embedded in broader technology consulting `[ps=4]`
-- [OBS-024] Computer telephony integration middleware key to call center CRM deployments `[ps=4]`
-- [OBS-026] Noticeable gap between planning and actual deployments due to IT expertise shortage `[ps=4]`
-- [OBS-027] Services suppliers range from multi-billion-dollar global firms to small niche implementation players `[ps=3]`
-- [OBS-002] Will likely continue as fastest-growing IT services segment well into the new millennium `[ps=2]`
+- [OBS-026] Noticeable gap between planning and actual deployments due to IT expertise shortage `[ps=5]`
+- [OBS-008] Links between front-office and back-office transaction systems expanding to manufacturing and supply chain `[ps=4]`
+- [OBS-002] Will likely continue as fastest-growing IT services segment well into the new millennium `[ps=3]`
 - [OBS-001] Nearly 40% annually `[ps=0]`
 - [OBS-015] Fixed-price rapid delivery systems integration with CRM focus `[ps=0]`
 - [OBS-017] Global IT consulting and CRM implementation services `[ps=0]`
 - [OBS-020] Spun off as BearingPoint 2001; BearingPoint filed for Chapter 11 bankruptcy in 2009 `[ps=0]`
 - [OBS-021] Global consulting and CRM implementation with process transformation focus `[ps=0]`
+- [OBS-023] CRM-specific outsourcing and contact center services subsidiary of EDS `[ps=0]`
+- [OBS-028] Pure-play CRM services firm with rapid deployment focus `[ps=0]`
+- [OBS-029] Pure-play CRM analytics and loyalty consulting firm `[ps=0]`
+- [OBS-003] CRM software and services market grew to ~$20B by 2005; Salesforce.com emerged as dominant SaaS player `[ps=-1]`
+- [OBS-004] Shifted from cost-reduction focus to revenue growth and customer loyalty focus over past five years `[ps=-1]`
+- [OBS-005] ROI shifting from cost reduction to revenue growth and customer loyalty `[ps=-1]`
+- [OBS-006] CRM made top business and IT planning priority; organizational stovepipes and incompatible IT systems exposed `[ps=-1]`
+- [OBS-007] Internet growth as channel pushing CRM issues to forefront of e-commerce strategy `[ps=-1]`
+- [OBS-010] CRM application rentals offer cost-effective rapid deployment alternative to in-house implementation `[ps=-1]`
+- [OBS-011] Salesforce.com became dominant CRM vendor; SaaS/cloud delivery became industry standard `[ps=-1]`
+- [OBS-012] Vast majority of CRM practice areas less than two years old `[ps=-1]`
+- [OBS-013] Global multidisciplinary CRM services with business transformation focus `[ps=-1]`
+- [OBS-014] Renamed Accenture on January 1 2001; separated from Arthur Andersen parent; now NYSE: ACN `[ps=-1]`
+- [OBS-016] Acquired by Novell for $266M in 2001; Jack Messman became Novell CEO `[ps=-1]`
+- [OBS-018] Active as Capgemini SE; revenues €22.5B in 2025; one of world's largest IT services firms `[ps=-1]`

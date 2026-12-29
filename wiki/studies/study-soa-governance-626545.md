@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.57
+prescience_max: 4.0
+prescience_mean: 3.44
 prescience_obs_count: 39
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-024] Design in SOA management and governance; manageability, reuse policies, security most economically designed in not bolted on `[ps=5]`
-- [OBS-001] Predominant reason: inexperience exacerbated by inadequate tools for automated management and governance of growing plethora and complexity of web services and applications under SOA `[ps=4]`
-- [OBS-002] 68% of Best-in-Class achieving positive ROI on SOA investments and seeing lower application development costs; 77% of overall survey has yet to see SOA payback `[ps=4]`
-- [OBS-003] Best-in-Class companies have implemented design-time governance and re-use policy to minimize lifecycle service costs compared to 26% overall `[ps=4]`
 - [OBS-005] Operational governance ensures that eligible services are given the resources they need, and that performance and security issues are managed. It also helps manage the complexity of loosely-coupled services running on multiple servers in a highly distributed fashion — the hallmark of an SOA. `[ps=4]`
 - [OBS-006] The inefficiencies caused by a lack of SOA management and governance lower IT performance, raise current operating costs, and collar IT with long-term software maintenance costs that will endure for decades `[ps=4]`
-- [OBS-007] Organizations that are dawdling with web services and with no firm enterprise plan for an SOA are falling behind. Get focused training to bring not just specialists but the whole IT organization up to snuff. SOA is not a fad. It will be with us for decades. `[ps=4]`
-- [OBS-001] Between 1/3 and 1/2 of 950 companies surveyed in 2006 had serious difficulties deploying SOA applications into stable production `[ps=4]`
-- [OBS-003] 68% of Best-in-Class achieving positive ROI on SOA investments vs 23% overall (77% have yet to see payback) `[ps=4]`
-- [OBS-004] More than 80% of Best-in-Class have implemented automated solution for SOA operations and governance, typically third-party software `[ps=4]`
-- [OBS-007] 44% cite establishment of operational security, governance, and management as top SOA stumbling block `[ps=4]`
-- [OBS-008] 39% cite security issues as different from older IT as stumbling block `[ps=4]`
-- [OBS-009] 38% cite SLAs/scaling to production volumes/reliability and availability as stumbling block `[ps=4]`
-- [OBS-010] 35% cite debugging problems with complex services and composites as stumbling block `[ps=4]`
-- [OBS-011] 34% cite data management of SOA services as problematic `[ps=4]`
-- [OBS-014] 42% overall cite management of IT complexity as second driver; 44% of BIC (higher than average due to more experience) `[ps=4]`
-- [OBS-022] Banking/brokerage/insurance most focused on compliance governance; manufacturing on operational complexity `[ps=4]`
-- [OBS-010] Industry: 52% manufacturing/supply-chain (53% of which manufacturing); services (banking, brokerage, insurance, healthcare) 40%; public sector 8% `[ps=3]`
-- [OBS-005] 90% of Global 10,000 organizations have embarked on SOA journeys `[ps=3]`
-- [OBS-013] 45% of survey and 46% of supply chain organizations cite developing new business capabilities as top SOA governance driver `[ps=3]`
-- [OBS-017] 75% of Best-in-Class unhappy with application development tools and plan to supplement/replace within 6 months `[ps=3]`
-- [OBS-018] Re-usage of applications via Web Services: BIC 47%, Average 43%, Laggard 36% `[ps=3]`
+- [OBS-023] Organizations dawdling with web services and no firm SOA plan are falling behind peers `[ps=4]`
+- [OBS-024] Design in SOA management and governance; manageability, reuse policies, security most economically designed in not bolted on `[ps=3.5]`
+- [OBS-007] Organizations that are dawdling with web services and with no firm enterprise plan for an SOA are falling behind. Get focused training to bring not just specialists but the whole IT organization up to snuff. SOA is not a fad. It will be with us for decades. `[ps=3]`
+- [OBS-020] 50% code reuse under SOA governance cuts lines of maintained code in half permanently `[ps=3]`
 - [OBS-021] 40% of IT budget dedicated to application integration; SOA positioned as solution `[ps=3]`
-- [OBS-023] Organizations dawdling with web services and no firm SOA plan are falling behind peers `[ps=3]`
 - [OBS-025] Without design-time governance, programmers will not reuse services and lifecycle costs will balloon `[ps=3]`
+- [OBS-004] Close to half of Best-in-Class have set minimizing application software lifecycle costs as a measurable management objective `[ps=0]`
+- [OBS-008] Aberdeen Group examined SOA management strategies of more than 200 companies between November 2006 and January 2007, supplemented by telephone interviews `[ps=0]`
+- [OBS-009] Geography distribution: North America 57%; Central/South America 4%; Asia/Pacific 16%; EMEA 24% `[ps=0]`
+- [OBS-011] Company size: 46% large enterprises (>$1B revenue, 27% >$5B); 38% midsize ($50M-$1B); 28% small businesses (<$50M) `[ps=0]`
+- [OBS-012] Mindreef products used by over 3,000 customers at over 1,200 organizations worldwide, including 40 of the Fortune 100 `[ps=0]`
+- [OBS-013] Filename PKRS_040307a indicates co-authorship by Peter Kastner and Rick Saia (PKRS), Aberdeen Group, March 2007 `[ps=0]`
+- [OBS-002] 33% of Best-in-Class have more than 2 years experience with SOA technology `[ps=0]`
+- [OBS-012] About 25% of Global 10,000 organizations employing design-time governance `[ps=0]`
+- [OBS-015] More than 50% of Best-in-Class have at least 12 months production experience with deployed SOA apps vs 30% of overall survey `[ps=0]`
+- [OBS-016] 33% of Best-in-Class have more than 24 months SOA experience vs 12% of overall `[ps=0]`
+- [OBS-019] Speed of IT implementations: Laggard 43%, Average 30%, BIC 32% `[ps=0]`
+- [OBS-026] None of survey participants will ignore SOA management and governance investments; BIC have it now, Industry Average is planning `[ps=0]`
+- [OBS-001] Predominant reason: inexperience exacerbated by inadequate tools for automated management and governance of growing plethora and complexity of web services and applications under SOA `[ps=-1]`
+- [OBS-002] 68% of Best-in-Class achieving positive ROI on SOA investments and seeing lower application development costs; 77% of overall survey has yet to see SOA payback `[ps=-1]`
+- [OBS-003] Best-in-Class companies have implemented design-time governance and re-use policy to minimize lifecycle service costs compared to 26% overall `[ps=-1]`
+- [OBS-010] Industry: 52% manufacturing/supply-chain (53% of which manufacturing); services (banking, brokerage, insurance, healthcare) 40%; public sector 8% `[ps=-1]`
+- [OBS-001] Between 1/3 and 1/2 of 950 companies surveyed in 2006 had serious difficulties deploying SOA applications into stable production `[ps=-1]`

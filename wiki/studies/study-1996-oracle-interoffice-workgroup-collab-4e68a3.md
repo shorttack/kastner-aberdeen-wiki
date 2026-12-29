@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.65
+prescience_mean: 3.46
 prescience_obs_count: 42
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Extends face-to-face communication across organizational and geographic boundaries while eliminating the requirement for face-to-face interaction. `[ps=5]`
-- [OBS-013] Geographically dispersed enterprises create persistent demand for better collaboration. `[ps=5]`
-- [OBS-018] Future groupware systems must look outward to customers, suppliers, and even competitors rather than only inward to a workgroup. `[ps=5]`
 - [OBS-019] The Internet will expand collaboration outside the enterprise and become the backbone for worldwide collaboration. `[ps=5]`
 - [OBS-022] Groupware is a starting point for applications rather than the finish line, so infrastructure is a better long-term investment than a workgroup-only point solution. `[ps=5]`
-- [OBS-030] A simple ROI spreadsheet is the wrong tool for collaboration because benefits are broad, diffuse, and often appear negative in narrow models. `[ps=5]`
-- [OBS-011] Electronic mail already ties worldwide companies together. `[ps=4]`
-- [OBS-012] Workflow can automate routine processes, remove unnecessary steps, and offset reduced clerical support. `[ps=4]`
-- [OBS-014] Cycle-time pressure pushes firms toward virtual organizations and round-the-clock project teams. `[ps=4]`
+- [OBS-002] Most organizations have needed at least a decade to deploy workgroup collaboration systems, yet complaints about cost, security, manageability, and interoperability remain common. `[ps=4]`
 - [OBS-015] Leveraging organizational knowledge is becoming a competitive weapon. `[ps=4]`
-- [OBS-021] Electronic mail is the logical first step in collaboration rollout, and top executives should use it first; IBM is cited as an example. `[ps=4]`
-- [OBS-023] Key requirements are scalability, platform and network breadth, open standards, internet awareness, and application extensibility. `[ps=4]`
-- [OBS-024] Used collaboration to extend management and control across widely separated sites. `[ps=4]`
-- [OBS-025] Used collaboration to extend management and control across widely separated sites. `[ps=4]`
-- [OBS-032] Ideal groupware should be portable, high-performance, scalable, easy to use, efficient in protocol design, and strong in distributed management, distributed security, and legacy interoperability. `[ps=4]`
-- [OBS-033] InterOffice takes a server-centric approach built around fewer, larger servers that are easier to administer than a server-per-workgroup model. `[ps=4]`
+- [OBS-018] Future groupware systems must look outward to customers, suppliers, and even competitors rather than only inward to a workgroup. `[ps=4]`
+- [OBS-041] Oracle7 is the robust, proven, scalable data repository underneath InterOffice. `[ps=4]`
 - [OBS-003] Many suppliers, including Novell, lack a clear vision of future collaboration requirements. `[ps=3]`
-- [OBS-016] There will be two types of organizations in the future: the quick and the dead. `[ps=3]`
-- [OBS-020] An enterprise groupware strategy cannot come from the IT department alone and requires senior-management direction. `[ps=3]`
-- [OBS-035] InterOffice can add collaboration functions such as email, workflow, and scheduling to specific business applications. `[ps=3]`
-- [OBS-041] Oracle7 is the robust, proven, scalable data repository underneath InterOffice. `[ps=3]`
-- [OBS-034] InterOffice offers broad standards coverage across platforms and is ready for both internet and intranet deployment. `[ps=2]`
-- [OBS-036] InterOffice gains value from integration with Oracle RDBMS, ConText, video services, and OLAP. `[ps=2]`
-- [OBS-038] Integration leads the market by 6-12 months. `[ps=2]`
-- [OBS-040] Standards such as MAPI let InterOffice work with other vendors' best-of-breed and legacy products. `[ps=2]`
+- [OBS-012] Workflow can automate routine processes, remove unnecessary steps, and offset reduced clerical support. `[ps=3]`
+- [OBS-021] Electronic mail is the logical first step in collaboration rollout, and top executives should use it first; IBM is cited as an example. `[ps=3]`
+- [OBS-030] A simple ROI spreadsheet is the wrong tool for collaboration because benefits are broad, diffuse, and often appear negative in narrow models. `[ps=3]`
+- [OBS-036] InterOffice gains value from integration with Oracle RDBMS, ConText, video services, and OLAP. `[ps=3]`
+- [OBS-042] Kastner argues that Oracle runs on its own products, including InterOffice, whereas 'that's not true with a Microsoft'; buyers should seek references from fast-growing sites and test whether products were over-promised and have a future. `[ps=3]`
+- [OBS-038] Integration leads the market by 6-12 months. `[ps=1]`
+- [OBS-004] $1.7 billion `[ps=0]`
+- [OBS-005] $5.5 billion `[ps=0]`
+- [OBS-006] 13.6 million users `[ps=0]`
+- [OBS-007] Over 5 million seats `[ps=0]`
+- [OBS-008] 15% per year `[ps=0]`
+- [OBS-009] 15 million users `[ps=0]`
+- [OBS-014] Cycle-time pressure pushes firms toward virtual organizations and round-the-clock project teams. `[ps=0]`
+- [OBS-016] There will be two types of organizations in the future: the quick and the dead. `[ps=0]`
+- [OBS-017] 25,000 calls eliminated `[ps=0]`
+- [OBS-020] An enterprise groupware strategy cannot come from the IT department alone and requires senior-management direction. `[ps=0]`
+- [OBS-026] Used collaboration as part of reengineering to survive. `[ps=0]`
+- [OBS-027] Cited as a collaboration user that was both technologically sophisticated and organizationally sophisticated. `[ps=0]`

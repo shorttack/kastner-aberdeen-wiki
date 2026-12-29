@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.42
+prescience_mean: 3.8
 prescience_obs_count: 20
 ---
 
@@ -51,23 +51,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Windows 2000 shipped February 2000 — verify actual date. `[ps=5]`
+- [OBS-002] NT 5.0 is a 1999 production issue — no relief coming in 1998; buyers must sort out 1998 on their own `[ps=5]`
 - [OBS-010] Battle between Novell NDS (shipping) and Microsoft Active Directory (upcoming) is truly strategic `[ps=5]`
-- [OBS-011] Internet INCREASES need for powerful NOSs — directory services `[ps=5]`
-- [OBS-017] Microsoft is mindshare leader; leveraging desktop dominance to push NT Server; massive ISV/channel recruitment `[ps=5]`
-- [OBS-001] NT Server 4.0 being overused for enterprise-scale implementations it cannot support; NOS use mostly workgroup `[ps=4]`
-- [OBS-002] NT 5.0 is a 1999 production issue — no relief coming in 1998; buyers must sort out 1998 on their own `[ps=4]`
-- [OBS-014] Three forces driving NOS re-examination: 1) LAN linking into WANs; 2) M&A creating multi-NOS environments; 3) concentration in Microsoft/IBM/Novell/Unix `[ps=4]`
-- [OBS-015] NT 4.0 compliant with minor issues; requires Service Pack 3 plus Site Server Express 3.0 plus QFE fixes; NT 3.51 must upgrade `[ps=4]`
-- [OBS-016] NetWare 4.11a and 3.2 are Y2K ready; older versions need downloadable upgrades from Novell website `[ps=4]`
-- [OBS-019] NOS implementations so complex they often require outside assistance; especially true for NT Server enterprise deployments `[ps=4]`
+- [OBS-011] Internet INCREASES need for powerful NOSs — directory services `[ps=4]`
+- [OBS-017] Microsoft is mindshare leader; leveraging desktop dominance to push NT Server; massive ISV/channel recruitment `[ps=4]`
+- [OBS-018] IntranetWare provides extensive improvements to platform/print/file/application/security; good Internet integration `[ps=4]`
+- [OBS-007] IBM not anticipating significant market share gains; maintaining installed base; $30B IBM revenue relies on OS/2 `[ps=3.5]`
+- [OBS-009] NT Server has almost non-existent security at Windows desktop level vs. very adequate Unix and IBM/Novell NOS `[ps=3.5]`
+- [OBS-001] NT Server 4.0 being overused for enterprise-scale implementations it cannot support; NOS use mostly workgroup `[ps=3]`
 - [OBS-004] Novell is still technology and market-share NOS leader; not a dead company; NetWare 5 expected summer 1998 `[ps=3]`
-- [OBS-007] IBM not anticipating significant market share gains; maintaining installed base; $30B IBM revenue relies on OS/2 `[ps=3]`
-- [OBS-012] Sales of all three major NOS vendors increased over past two years as market expands and orgs upgrade/consolidate `[ps=3]`
-- [OBS-018] IntranetWare provides extensive improvements to platform/print/file/application/security; good Internet integration `[ps=3]`
-- [OBS-020] More IT decisions based on emotional/political reasons rather than careful assessment; risks now capable of destroying companies `[ps=3]`
-- [OBS-009] NT Server has almost non-existent security at Windows desktop level vs. very adequate Unix and IBM/Novell NOS `[ps=2]`
-- [OBS-013] Vast majority of NT Server NOS sales are in workgroup; few network managers seriously consider it as enterprise NOS `[ps=2]`
-- [OBS-005] NetWare 5 launch on track; beta testing on schedule; customer feedback favorable; good chance to recapture mindshare `[ps=1]`
-- [OBS-008] OS/2 Warp Server excellent for file/print; exceeds NT Server functionality even with NT extra-cost utilities `[ps=1]`
+- [OBS-005] NetWare 5 launch on track; beta testing on schedule; customer feedback favorable; good chance to recapture mindshare `[ps=3]`
 - [OBS-006] Verify NetWare 5 reception and market impact. `[ps=0]`
+- [OBS-008] OS/2 Warp Server excellent for file/print; exceeds NT Server functionality even with NT extra-cost utilities `[ps=0]`
+- [OBS-020] More IT decisions based on emotional/political reasons rather than careful assessment; risks now capable of destroying companies `[ps=0]`
+- [OBS-003] Windows 2000 shipped February 2000 — verify actual date. `[ps=-1]`
+- [OBS-012] Sales of all three major NOS vendors increased over past two years as market expands and orgs upgrade/consolidate `[ps=-1]`
+- [OBS-013] Vast majority of NT Server NOS sales are in workgroup; few network managers seriously consider it as enterprise NOS `[ps=-1]`
+- [OBS-014] Three forces driving NOS re-examination: 1) LAN linking into WANs; 2) M&A creating multi-NOS environments; 3) concentration in Microsoft/IBM/Novell/Unix `[ps=-1]`
+- [OBS-015] NT 4.0 compliant with minor issues; requires Service Pack 3 plus Site Server Express 3.0 plus QFE fixes; NT 3.51 must upgrade `[ps=-1]`
+- [OBS-016] NetWare 4.11a and 3.2 are Y2K ready; older versions need downloadable upgrades from Novell website `[ps=-1]`
+- [OBS-019] NOS implementations so complex they often require outside assistance; especially true for NT Server enterprise deployments `[ps=-1]`

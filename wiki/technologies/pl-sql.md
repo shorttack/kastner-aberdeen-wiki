@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Software efficiency gains equivalent to free hardware upgrade `[ps=4]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - PL/SQL stored procedures remain Oracle's single most effective switching-cost mechanism — unchanged from Kastner's 1993 identification `[ps=4]` — [[study-2026-kastner-oracle-longitudinal]]
+- Software efficiency gains equivalent to free hardware upgrade `[ps=3.5]` — [[study-1992-tpc-benchmarks-vp-745fa1]]

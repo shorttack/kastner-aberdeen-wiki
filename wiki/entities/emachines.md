@@ -12,9 +12,9 @@ status: "dissolved"
 successor: "Gateway (2004); then Acer (2007); brand discontinued 2013"
 years_active: "1998-2004"
 occurrence_count: 65
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 10
+prescience_obs_count: 22
 ---
 
 # eMachines, Inc.
@@ -41,23 +41,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- went private 3 years before 2004 acquisition `[ps=5]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- stays in PC value segment (low price) `[ps=4]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- eMachines built quiet brand loyalty through big-box electronics and computer stores `[ps=3]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- Don't believe retailers have the inherent competency to create and manage a brand, particularly in after-sale service `[ps=2]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
+- Circuit City and Best Buy sell a couple models not available at eMachines.com that PC Deals covers. Bundled deals from these national retailers continue to supply the best bang for your buck on eMachines desktops. `[ps=4]` — [[study-dct-weekly-2003-06-22]]
+- eMachines mission is affordable PCs without mail-in rebate hassle; Kastner endorses this approach noting rebates can take over three months `[ps=4]` — [[study-dct-weekly-2003-07-06-mx]]
+- Don't believe retailers have the inherent competency to create and manage a brand, particularly in after-sale service `[ps=3]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
 - privately-held `[ps=0]` — [[study-dct-gateway-acquires-emachines-2004-03]]
 - #2 brand in retail stores in United States `[ps=0]` — [[study-dct-gateway-acquires-emachines-2004-03]]
 - major shelf space at Best Buy, Circuit City, CompUSA `[ps=0]` — [[study-dct-gateway-acquires-emachines-2004-03]]
 - No eMachines retail deals this week; neither Best Buy nor Circuit City advertised any eMachines models `[ps=0]` — [[study-dct-weekly-2002-10-27-mx]]
+- PC demand is price elastic; eMachines' low-price strategy demonstrates classic price elasticity in a down market `[ps=0]` — [[study-dct-weekly-2002-12-15-mx]]
+- BestBuy's eMachines T2085 (end-of-season stock) and Circuit City's Compaq 6350US are great post-Christmas deals that retailers are trying to move as new models arrive `[ps=0]` — [[study-dct-weekly-2002-12-30-mx]]
 - eMachines unveiled new models T2042 and T1842; BestBuy already advertising deals on both; T1842 (lower-end) has CD-ROM only vs. T1840's CD-RW+DVD-ROM; T2042 has slightly faster processor and CD-RW+DVD-ROM `[ps=0]` — [[study-dct-weekly-2003-01-05-mx]]
 - All four eMachines models now in stores; T2460 for approximately $650 with monitor and printer at BestBuy stores `[ps=0]` — [[study-dct-weekly-2003-01-19-mx]]
-- eMachines A26EV17F: $680 (2003-01-18) -> $680 (2003-01-18); delta $+0 (+0%); min $680 / max $680 over 1 obs; CPU Athlon 2000+ — [[study-dct-access-pc-deals-2002-2003]]
-- eMachines D2586: $698 (2003-08-24) -> $698 (2003-08-24); delta $+0 (+0%); min $698 / max $698 over 1 obs; CPU Athlon 2500+ — [[study-dct-access-pc-deals-2002-2003]]
-- eMachines T1220: $400 (2002-07-29) -> $400 (2002-09-15); delta $+0 (+0%); min $400 / max $500 over 7 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
-- eMachines T1221: $400 (2002-08-31) -> $400 (2002-09-29); delta $+0 (+0%); min $400 / max $475 over 4 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
-- eMachines T1440: $500 (2002-07-29) -> $500 (2002-09-29); delta $+0 (+0%); min $400 / max $500 over 9 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
-- eMachines T1742: $400 (2002-10-06) -> $400 (2002-12-23); delta $+0 (+0%); min $400 / max $400 over 12 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
-- eMachines T1840: $550 (2002-10-06) -> $500 (2002-12-23); delta $-50 (-9%); min $500 / max $600 over 12 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
-- eMachines T1842: $440 (2003-01-04) -> $400 (2003-03-30); delta $-40 (-9%); min $390 / max $520 over 12 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
-- eMachines T1860: $760 (2002-07-29) -> $600 (2002-08-18); delta $-160 (-21%); min $600 / max $760 over 3 obs; CPU Athlon 1800+ — [[study-dct-access-pc-deals-2002-2003]]
-- eMachines T1862: $600 (2002-08-24) -> $600 (2002-09-07); delta $-0 (-0%); min $600 / max $760 over 3 obs; CPU Celeron — [[study-dct-access-pc-deals-2002-2003]]
+- Circuit City and Best Buy sell eMachines models not available at eMachines.com; bundled retail deals continue to offer best value `[ps=0]` — [[study-dct-weekly-2003-06-15-mx]]
+- Circuit City and Best Buy sell most of eMachines' new line-up and they continue to sell a few older models. Bundled deals from these national retailers supply the best bang for your buck on eMachines desktops, except in the case of the T2615 that is only appears at www.emachin... `[ps=0]` — [[study-dct-weekly-2003-07-06]]
+- eMachines T2615 with AMD Athlon 2600+ processor, 512MB DDR, 120GB at $649 unbundled; outstanding price performer in $750 category `[ps=0]` — [[study-dct-weekly-2003-07-06-mx]]
+- Circuit City and Best Buy sell all four models in eMachines' new line-up and they continue to sell a few older models. Bundled deals from these national retailers supply the best bang for your buck on eMachines desktops. `[ps=0]` — [[study-dct-weekly-2003-07-13]]
+- Circuit City and Best Buy sell all four models in eMachines' new line-up and they continue to sell a few older models. Bundled deals from these national retailers supply the best bang for your buck on eMachines desktops. `[ps=0]` — [[study-dct-weekly-2003-07-26]]
+- Circuit City and Best Buy sell all four models in eMachines' new line-up and they continue to sell a few older models. Bundled deals from these national retailers supply the best bang for your buck on eMachines desktops. `[ps=0]` — [[study-dct-weekly-2003-08-03]]
+- Circuit City and Best Buy sell all four models in eMachines' new line-up and they continue to sell a few older models. Bundled deals from these national retailers supply the best bang for your buck on eMachines desktops. `[ps=0]` — [[study-dct-weekly-2003-08-10]]
+- Circuit City and Best Buy sell all four models in eMachines' new lineup and they continue to sell a few older models. Bundled deals from these national retailers supply the best bang for your buck on eMachines desktops. `[ps=0]` — [[study-dct-weekly-2003-08-17]]
+- went private 3 years before 2004 acquisition `[ps=-1]` — [[study-dct-gateway-acquires-emachines-2004-03]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.62
+prescience_mean: 3.6
 prescience_obs_count: 11
 ---
 
@@ -54,13 +54,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-009] 'HP and Compaq sales forces will be combined and reshuffled — it's quite likely that at least some of the people assigned to an account are likely to be new over the next six months.' `[ps=5]`
-- [OBS-010] Nasdaq spokesman: 'Our CIO has been in discussions with Compaq and they have reassured us that they will continue to support and have direct investments in the Himalaya line.' `[ps=5]`
-- [OBS-006] Merged company will be spending next year reorganizing while competitors move ahead with new products and services `[ps=4]`
-- [OBS-007] 'The top 500 combined customers of HP and Compaq should continue to see very high levels of sales and support. But those below the 500 who may have been higher up in the pecking order of the smaller company may see less support.' `[ps=4]`
-- [OBS-011] HPE NonStop platform continues to operate the world's exchanges and securities processing in 2025 — Kastner's middle-path forecast (preserve top, friction below) more accurate than Travis's 'starve to death' prediction `[ps=4]`
-- [OBS-002] Power 106 of the world's 120 stock exchanges `[ps=3]`
-- [OBS-004] 'We've already assured all of our customers, on every product front, that they can count on our ongoing long-term support.' `[ps=2]`
-- [OBS-005] 'HP doesn't have anything directly to replace the Himalaya, [but] there is a risk that it will get shoved aside and starved to death. I think it behooves people to start looking for alternatives.' `[ps=2]`
+- [OBS-008] Kastner recommends IT organizations at major financial firms plan on holding information-exchange meetings so newly-assigned people can come up to speed on present and future needs `[ps=4]`
+- [OBS-005] 'HP doesn't have anything directly to replace the Himalaya, [but] there is a risk that it will get shoved aside and starved to death. I think it behooves people to start looking for alternatives.' `[ps=3]`
+- [OBS-006] Merged company will be spending next year reorganizing while competitors move ahead with new products and services `[ps=3]`
+- [OBS-007] 'The top 500 combined customers of HP and Compaq should continue to see very high levels of sales and support. But those below the 500 who may have been higher up in the pecking order of the smaller company may see less support.' `[ps=3]`
 - [OBS-003] Includes J.D. Edwards, Prudential Securities, T.D. Waterhouse, Nasdaq Stock Market `[ps=0]`
-- [OBS-008] Kastner recommends IT organizations at major financial firms plan on holding information-exchange meetings so newly-assigned people can come up to speed on present and future needs `[ps=0]`
 - [OBS-001] 95% of world's securities transactions go through Compaq Himalaya mainframes `[ps=-1]`
+- [OBS-002] Power 106 of the world's 120 stock exchanges `[ps=-1]`
+- [OBS-004] 'We've already assured all of our customers, on every product front, that they can count on our ongoing long-term support.' `[ps=-1]`
+- [OBS-010] Nasdaq spokesman: 'Our CIO has been in discussions with Compaq and they have reassured us that they will continue to support and have direct investments in the Himalaya line.' `[ps=-1]`
+- [OBS-011] HPE NonStop platform continues to operate the world's exchanges and securities processing in 2025 — Kastner's middle-path forecast (preserve top, friction below) more accurate than Travis's 'starve to death' prediction `[ps=-1]`

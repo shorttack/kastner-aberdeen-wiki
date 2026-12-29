@@ -13,7 +13,7 @@ lifecycle_at_study: "mainstream"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'EDI remains in widespread use in B2B supply chain and retail, but is a mature/legacy standard. Still actively used in 95%+ of large-company supply chains, particularly in retail and healthcare, though newer standards (APIs, XML) are growing.', 'source': 'General knowledge / industry consensus'}"
 occurrence_count: 15
 prescience_max: 5.0
-prescience_mean: 3.4
+prescience_mean: null
 prescience_obs_count: 9
 ---
 
@@ -45,12 +45,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- EDI is EC predecessor being supplemented by Internet Commerce `[ps=5]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
-- Partially confirmed: EDI persists in legacy supply chains but internet-based B2B dominant `[ps=4]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
-- Must audit Y2K progress of customers and suppliers and test EDI links through 1999. `[ps=4]` — [[study-ca-y2k-cfo-executive-exchange-1997-c59ca4]]
-- EDI will be supplemented and eventually replaced by Internet-based EC `[ps=3]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
-- as2_ietf_standard_2002 `[ps=1]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- Must audit Y2K progress of customers and suppliers and test EDI links through 1999. `[ps=5]` — [[study-ca-y2k-cfo-executive-exchange-1997-c59ca4]]
+- ~5% — concentrated in Fortune 500; widely expected to grow substantially `[ps=4]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
+- 5_years `[ps=3]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - EDI for purchase orders/invoices `[ps=0]` — [[study-1996-electronic-commerce-25d31b]]
-- ~5% — concentrated in Fortune 500; widely expected to grow substantially `[ps=0]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
-- 5_years `[ps=0]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - EDI links were a frequent source of Y2K remediation scope creep in 1999; Kastner's early-audit recommendation was widely adopted through 1998-1999. `[ps=0]` — [[study-ca-y2k-cfo-executive-exchange-1997-c59ca4]]
+- EDI is EC predecessor being supplemented by Internet Commerce `[ps=-1]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
+- EDI will be supplemented and eventually replaced by Internet-based EC `[ps=-1]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
+- Partially confirmed: EDI persists in legacy supply chains but internet-based B2B dominant `[ps=-1]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
+- as2_ietf_standard_2002 `[ps=-1]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]

@@ -16,11 +16,11 @@ source_file: "image00002-3.jpg"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 3.33
 prescience_obs_count: 7
 ---
 
@@ -53,10 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Stratus has the upper hand in the OLTP market; the company does not intend to complacently watch Sequoia `[ps=4]`
-- [OBS-003] IBM agreed in 1987 to buy and resell Stratus products — first time IBM had turned to another vendor for hardware/software OLTP products `[ps=3]`
-- [OBS-004] OLTP is the fastest growing segment of the computer industry `[ps=3]`
-- [OBS-005] Computer companies are in the business of solving problems, and success is dependent upon solutions; a better abstract idea is not going to have customers beating a trail to your door `[ps=3]`
+- [OBS-006] Stratus has the upper hand in the OLTP market; the company does not intend to complacently watch Sequoia `[ps=5]`
+- [OBS-007] The marketplace tends to be unforgiving, and its easy to run out of money `[ps=4]`
+- [OBS-004] OLTP is the fastest growing segment of the computer industry `[ps=1]`
 - [OBS-001] $17 billion/year per Stratus (Kastner) `[ps=0]`
 - [OBS-002] ~55% of OLTP market 1987 per Stratus (Kastner) `[ps=0]`
-- [OBS-007] The marketplace tends to be unforgiving, and its easy to run out of money `[ps=0]`
+- [OBS-005] Computer companies are in the business of solving problems, and success is dependent upon solutions; a better abstract idea is not going to have customers beating a trail to your door `[ps=0]`
+- [OBS-003] IBM agreed in 1987 to buy and resell Stratus products — first time IBM had turned to another vendor for hardware/software OLTP products `[ps=-1]`

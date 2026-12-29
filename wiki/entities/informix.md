@@ -13,8 +13,8 @@ successor: "IBM Corporation (2001)"
 years_active: "1980-2001"
 occurrence_count: 66
 prescience_max: 5.0
-prescience_mean: 3.18
-prescience_obs_count: 77
+prescience_mean: 3.54
+prescience_obs_count: 84
 ---
 
 # Informix Software Corp.
@@ -59,23 +59,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Informix benchmark leadership proven by TPC-C result but accounting fraud scandal (1997) undermined company `[ps=5]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
-- Limited follow-through; Informix accounting scandal and SGI commercial difficulties curtailed benchmark activity `[ps=5]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
-- Informix database sold to IBM for $1 billion in 2001 after accounting fraud scandal `[ps=5]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- Informix accounting fraud scandal in 1997; CEO Phillip White later convicted `[ps=5]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Informix has strong VAR channel for mid-market customers `[ps=5]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - Ingres's fate is the clearest lesson of the jungle: in enterprise software, technical superiority is necessary but nowhere near sufficient to survive; the market rewarded Oracle's salesforce over Ingres's engineering. `[ps=5]` — [[study-2026-kastner-database-decade-rdbms]]
-- Informix + Illustra DataBlades object-relational solution to be merged by 1997 `[ps=5]` — [[study-aberdeen-1996-computer-telephony-integration]]
-- Acquired by IBM in 2001 for approximately $1 billion; product line continues as IBM Informix `[ps=5]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
+- Illustra+Informix-OnLine combination leads in Universal Server; 25 DataBlade modules expected by end of 1995 `[ps=5]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
+- Informix = Aerostar van — practical, profitable, room to grow `[ps=5]` — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
 - Partially right on category, wrong on Informix specifically — Informix continued to lose ground post-1996, declared accounting issues 1997, acquired by IBM 2001 for $1B in database assets only (as IBM Informix). `[ps=5]` — [[study-upgrades-boost-database-market-iweek-fol-f19804]]
 - Named alongside Computer Associates as Aberdeen clients where executives faced legal consequences for revenue manipulation; contrasted with Prime’s compliance. `[ps=5]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
-- Informix is betting the company on parallel RDBMS; the technology is good, but the company lacks board-room visibility. `[ps=4]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
-- MetaCube discontinued after IBM acquired Informix database division for $1B in 2001; IBM focused on DB2+Cognos for BI `[ps=4]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
-- Strong candidate to be a long-term RDBMS market player `[ps=4]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- ROLAP partnership with MicroStrategy `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- VLDB support and parallel loading/indexing `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- RDBMS offering efficient access to complex data types and open extensible user-defined data types `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
-- IBM acquired Informix database assets for $1B in April 2001; Informix leadership ended `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
-- Informix Universal Server (1996) integrated Illustra DataBlades; prediction accurate; Informix acquired by IBM 2001 `[ps=4]` — [[study-aberdeen-1996-computer-telephony-integration]]
-- Financial stumble in 1997 hurts credibility `[ps=4]` — [[study-cab199-1-2-0cb163]]
-- Limited visibility/experience at CIO level `[ps=4]` — [[study-cab199-1-2-0cb163]]
-- Can capture high-end OLTP/BI/ERP but will struggle in commoditized NT segments `[ps=4]` — [[study-dbmspr~1-7c854e]]
+- More performance-increasing benchmarks expected from Informix and SGI `[ps=4]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
+- Informix attractive to Internet providers as web database server `[ps=4]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Informix still the leader that others must follow in Universal Server technology `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
+- Informix + Illustra DataBlades object-relational solution to be merged by 1997 `[ps=4]` — [[study-aberdeen-1996-computer-telephony-integration]]
+- Revenue restatement and lowering in 1997; refocused strategy `[ps=4]` — [[study-dbmspr~1-7c854e]]
+- Informix stock to reach $44/share `[ps=4]` — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
+- Informix will catch up to Sybase Replication Server by late 1994 `[ps=4]` — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
+- Universal Server claimed 10x to 1000x faster than equivalent middleware approaches across workloads `[ps=3.5]` — [[study-informix-universal-server-launch-object-relational-fb2cd4]]
+- Informix is betting the company on parallel RDBMS; the technology is good, but the company lacks board-room visibility. `[ps=3]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
+- Continues to deliver outstanding benchmark results; 28-way SMP efficiency demonstrated `[ps=3]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
+- Strong candidate to be a long-term RDBMS market player `[ps=3]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Described Informix as 'an Aerostar van — practical, profitable, room to grow' in sales-audience talks. `[ps=3]` — [[study-2026-kastner-database-decade-rdbms]]
+- Best ORDBMS framework in DataBlades; same searchable data types as IBM `[ps=3]` — [[study-cab199-1-2-0cb163]]
+- Shipped to 20-30 customers Sept 30 1996; general availability today (Dec 1996); 'twelve to eighteen months ahead of anybody in the industry' `[ps=3]` — [[study-informix-universal-server-launch-object-relational-fb2cd4]]

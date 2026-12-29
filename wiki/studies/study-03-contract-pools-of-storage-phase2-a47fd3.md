@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.45
+prescience_mean: 4.17
 prescience_obs_count: 30
 ---
 
@@ -53,17 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] A SAS/SATA backplane allowing plug play and population of any mix of SAS and SATA drives in detached storage arrays — next-generation enterprise storage packaging `[ps=5]`
-- [OBS-001] On-line (Transactional Processing) / Mid-line (Fixed Content) / Near-Line (Disk Backup & Staging & Spooling) / Off-line (Tape Archive) `[ps=4]`
-- [OBS-005] Maxtor and Aberdeen have mutually identified launching new midline storage category within a year (by end 2004) as imperative `[ps=4]`
+- [OBS-008] Enterprise customers must feel the TCO pain of storing fixed content on highly priced drives designed for speed instead of capacity `[ps=5]`
+- [OBS-026] Program goal includes gaining internal Maxtor consensus on Pools of Storage messaging in the bigger picture of ILM — implies internal misalignment `[ps=5]`
+- [OBS-027] Pools of Storage must be an integral part of enterprise ILM; not just a standalone storage reorganization concept `[ps=5]`
 - [OBS-007] Maxtor must prevent misperception that Pools of Storage means hierarchical storage management (HSM) — it is a set of systems adapting to business objectives `[ps=4]`
-- [OBS-008] Enterprise customers must feel the TCO pain of storing fixed content on highly priced drives designed for speed instead of capacity `[ps=4]`
-- [OBS-012] Value-based decision tools published to public web sites to validate efficiencies in capital and labor from Pools of Storage program `[ps=4]`
-- [OBS-023] Plan to create web site Center of Excellence on Pools of Storage where users can learn model savings and learn best practices `[ps=4]`
-- [OBS-027] Pools of Storage must be an integral part of enterprise ILM; not just a standalone storage reorganization concept `[ps=4]`
 - [OBS-002] If ILM is 'getting control over storage' then Pools of Storage is the economic and flexibility 'best approach' `[ps=3]`
-- [OBS-003] All players in the Serial Storage ecosystem will adopt Maxtor's 'Pools' lexicon as imperative to successfully launching midline storage within a year `[ps=1]`
-- [OBS-020] In synchronization with external program Maxtor aligns specific HDD brands with Pools of Storage — empowering Maxtor to have significant voice in next-generation enterprise storage `[ps=1]`
+- [OBS-003] All players in the Serial Storage ecosystem will adopt Maxtor's 'Pools' lexicon as imperative to successfully launching midline storage within a year `[ps=3]`
 - [OBS-004] [UNVERIFIED] `[ps=0]`
 - [OBS-006] [UNVERIFIED] `[ps=0]`
 - [OBS-009] Endorsement for Pools of Storage required from industry publications in US and Europe and from at least four Fortune 500 company CIOs `[ps=0]`
@@ -78,3 +73,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-021] Presentations to user storage groups including SNIA as part of evangelism phase `[ps=0]`
 - [OBS-022] Aberdeen retains sole copyright ownership of Phase 3 white paper; it will be publicly displayed with Aberdeen logo and note of Maxtor's sponsorship `[ps=0]`
 - [OBS-024] 100-250 internet surveys plus 5-8 face-to-face or telephone interviews testing attractiveness and resonance of proposed Pools of Storage messages `[ps=0]`
+- [OBS-025] $3000 for Phases 1-3 travel; $5500 for Phase 4 press tour travel `[ps=0]`
+- [OBS-028] Tool to generate highly qualified and information-rich leads from users for Maxtor sales team `[ps=0]`
+- [OBS-029] [UNVERIFIED] `[ps=0]`
+- [OBS-030] Face-to-face interviews with early adopters of Pools of Storage and publication of best practices in storage pools `[ps=0]`
+- [OBS-001] On-line (Transactional Processing) / Mid-line (Fixed Content) / Near-Line (Disk Backup & Staging & Spooling) / Off-line (Tape Archive) `[ps=-1]`

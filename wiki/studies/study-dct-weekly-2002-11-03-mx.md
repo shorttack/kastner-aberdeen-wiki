@@ -16,11 +16,11 @@ source_file: "PC DEals November 3 Update.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 5.0
-prescience_mean: null
+prescience_max: 4.0
+prescience_mean: 3.67
 prescience_obs_count: 12
 ---
 
@@ -45,10 +45,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] Price fluctuations continue in both retail and manufacturer channels; Dell varies over $100 week to week; PC Deals predicts prices will drop or consumer gets more for same price as holiday season nears `[ps=5]`
-- [OBS-012] Manufacturers and retailers continue to push extras (printers, digital cameras, scanners) because these sell well while PC sales fall; retail chains corner this space over online manufacturers due to shipping costs and bundled PC deals `[ps=2]`
+- [OBS-002] $1,050 is the sweet spot: $150 more than $900 buys Intel P4 2.53 GHz without monitor or P4 2.4 GHz with monitor; $1,200 stagnates at P4 2.4 GHz `[ps=4]`
+- [OBS-005] Price fluctuations continue in both retail and manufacturer channels; Dell varies over $100 week to week; PC Deals predicts prices will drop or consumer gets more for same price as holiday season nears `[ps=4]`
+- [OBS-012] Manufacturers and retailers continue to push extras (printers, digital cameras, scanners) because these sell well while PC sales fall; retail chains corner this space over online manufacturers due to shipping costs and bundled PC deals `[ps=3]`
 - [OBS-001] AMD Athlon machines win the $600, $750, and $900 price categories this week; Kastner recommends AMD for great basic home PC `[ps=0]`
-- [OBS-002] $1,050 is the sweet spot: $150 more than $900 buys Intel P4 2.53 GHz without monitor or P4 2.4 GHz with monitor; $1,200 stagnates at P4 2.4 GHz `[ps=0]`
 - [OBS-003] Dell Dimension 2300 with Celeron 1.8 GHz jumped from $709 to $848; all Dimension 4550 machines decreased by about $50 `[ps=0]`
 - [OBS-004] Dell offers: free CD-Burner and hard drive upgrades `[ps=0]`
 - [OBS-006] BestBuy offers free 64 MB nVidia GeForce4 MX440 graphics card with any customized Sony Vaio machine ('Sony Creation Station'); prices competitive with Sony retail models `[ps=0]`

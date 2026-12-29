@@ -13,7 +13,7 @@ lifecycle_at_study: "mainstream-legacy"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'COBOL remains in heavy use in banking, insurance, and government, processing ~70-80% of world's business transactions. Not used for new projects but actively maintained on mainframes. Reached TIOBE Top 10 in 2024.', 'source': 'https://zmainframes.com/zlog/cobol-in-2024-is-it-still-relevant-or-a-dying-language/'}"
 occurrence_count: 21
 prescience_max: 5.0
-prescience_mean: 4.15
+prescience_mean: 3.71
 prescience_obs_count: 17
 ---
 
@@ -41,15 +41,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Primary Y2K-affected language; c.era explicitly supports COBOL remediation across MVS and AS/400 platforms `[ps=5]` — [[study-1997-viasoft-y2k-c2e540]]
-- Project scope typically greater than anticipated; impact on each department and system is very different `[ps=5]` — [[study-1997-viasoft-y2k-c2e540]]
-- Y2K remediation was an ~$600 billion global effort (est.); heterogeneous multi-vendor approaches were indeed required; no catastrophic failures occurred `[ps=5]` — [[study-1997-viasoft-y2k-c2e540]]
 - Y2K is hard to detect due to many programming styles, languages, and environments that often lack key information such as documentation or source code `[ps=5]` — [[study-aberdeen-1997-picks-right-tools-year-2000]]
-- One problem many mainframe shops face is the growing number of retirements of old COBOL programmers. Options are to pay them to retain them, hire them back as consultants, or outsource the work to someone else who has a supply of COBOL programmers. `[ps=5]` — [[study-seven-ways-to-prepare-for-the-economic-u-0a7d35]]
 - COBOL was the primary language for large application systems at commercial service bureaus in 1969; teams wrote it by hand one procedure at a time. `[ps=5]` — [[study-volume-1-ch02-physics-of-the-machine-1969-1972]]
-- COBOL dominant `[ps=4]` — [[study-intelitaniummfewp1[1]-773ea2]]
-- Language of choice for large-scale mainframe; data centers in maintenance mode `[ps=4]` — [[study-nti-5-development-toolsets-0e71c5]]
-- NJ Governor Phil Murphy publicly appealed for COBOL programmers in April 2020 when the state's unemployment insurance mainframe system could not handle COVID-era claim volumes — a vivid illustration of the COBOL retirement crisis Kastner flagged in 2004. `[ps=4]` — [[study-seven-ways-to-prepare-for-the-economic-u-0a7d35]]
+- One problem many mainframe shops face is the growing number of retirements of old COBOL programmers. Options are to pay them to retain them, hire them back as consultants, or outsource the work to someone else who has a supply of COBOL programmers. `[ps=4]` — [[study-seven-ways-to-prepare-for-the-economic-u-0a7d35]]
 - 'Zero-code advantage': on Stratus/System/88, standard COBOL or FORTRAN worked with fault tolerance as invisible infrastructure; no specialized NonStop programmers needed. `[ps=4]` — [[study-volume-1-ch05-stratus-fault-tolerant-wars-1981-1987]]
 - Bug-free COBOL code was the currency of the Chase migration; 25 million lines delivered in one year by two Cosmos experts. `[ps=3]` — [[study-volume-1-ch03-physics-of-consulting-1972-1979]]
 - Prime INFORMATION positioned as eliminating need for army of COBOL programmers; faster application development and tighter integration. `[ps=3]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
@@ -58,6 +52,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - no `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]
 - Siegel confirmed the One-Instruction Switch optimization was achievable in COBOL, not just assembly. `[ps=0]` — [[study-volume-1-ch02-physics-of-the-machine-1969-1972]]
 - Two Cosmos experts delivered 25 million lines of bug-free COBOL code in one year. `[ps=0]` — [[study-volume-1-ch03-physics-of-consulting-1972-1979]]
+- Primary Y2K-affected language; c.era explicitly supports COBOL remediation across MVS and AS/400 platforms `[ps=-1]` — [[study-1997-viasoft-y2k-c2e540]]
+- Project scope typically greater than anticipated; impact on each department and system is very different `[ps=-1]` — [[study-1997-viasoft-y2k-c2e540]]
+- Y2K remediation was an ~$600 billion global effort (est.); heterogeneous multi-vendor approaches were indeed required; no catastrophic failures occurred `[ps=-1]` — [[study-1997-viasoft-y2k-c2e540]]
+- COBOL dominant `[ps=-1]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- Language of choice for large-scale mainframe; data centers in maintenance mode `[ps=-1]` — [[study-nti-5-development-toolsets-0e71c5]]
+- NJ Governor Phil Murphy publicly appealed for COBOL programmers in April 2020 when the state's unemployment insurance mainframe system could not handle COVID-era claim volumes — a vivid illustration of the COBOL retirement crisis Kastner flagged in 2004. `[ps=-1]` — [[study-seven-ways-to-prepare-for-the-economic-u-0a7d35]]
 - Chase IT project produced 400 written COBOL programs with no system flow chart — [[study-adl-commercial-engagements-kastner-1972-1979-b8b001]]
 - Design documents and COBOL code written in English; forms documents translated by professional translators — [[study-adl-commercial-engagements-kastner-1972-1979-b8b001]]
 - Peter Kastner's wife Kate (COBOL programmer) joined the UFRJ project; ADL paid two reduced stipends — [[study-adl-commercial-engagements-kastner-1972-1979-b8b001]]

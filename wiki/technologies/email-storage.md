@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Write-once read-few email pattern creates accumulating storage demand suited to lower-cost nearline `[ps=4]` — [[study-15-classification-key-applications-55b6be]]
-- Write once; read once to many times `[ps=3]` — [[study-15-classification-key-applications-55b6be]]
 - Write-once / read-once-to-many times — personal productivity category `[ps=1]` — [[study-maxtor-ramp-interview-guide-first-draft-c68ebd]]
+- Write once; read once to many times `[ps=-1]` — [[study-15-classification-key-applications-55b6be]]

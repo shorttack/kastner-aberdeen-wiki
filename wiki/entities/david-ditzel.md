@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1950s-present"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- potential is high `[ps=4]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]
+- potential is high `[ps=5]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]

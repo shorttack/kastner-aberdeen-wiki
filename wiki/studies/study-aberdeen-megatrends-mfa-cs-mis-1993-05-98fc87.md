@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 4.0
+prescience_max: 4.0
+prescience_mean: 3.4
 prescience_obs_count: 7
 ---
 
@@ -51,10 +51,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Simply put, the flip side of the new super-low-cost computing units being delivered by the new computing industry is a huge integration task — but also a tremendous business opportunity. The smart companies are laying the foundation now for doing this kind of integration work. `[ps=5]`
-- [OBS-007] Three-tier plus is state-of-the-art (consistent with 1991 Logan + 1992 PSK SNR) `[ps=5]`
-- [OBS-001] Up to 50% of capital expenditure is now for IT `[ps=4]`
-- [OBS-003] Object technology becomes a requirement 3-5 years out `[ps=4]`
+- [OBS-006] Simply put, the flip side of the new super-low-cost computing units being delivered by the new computing industry is a huge integration task — but also a tremendous business opportunity. The smart companies are laying the foundation now for doing this kind of integration work. `[ps=4]`
+- [OBS-007] Three-tier plus is state-of-the-art (consistent with 1991 Logan + 1992 PSK SNR) `[ps=4]`
+- [OBS-003] Object technology becomes a requirement 3-5 years out `[ps=3]`
 - [OBS-004] If MIS is the competitive advantage of the 1990s, mainframes do not provide a differentiator. New mainframes are not good long-term investment. `[ps=3]`
 - [OBS-005] Consolidate data centers; Cheap MIPS - used or non-IBM; Outsource - particularly static applications; Freeze/lower MIS budgets; Downsize with replicated systems; Non-MIS divisional/departmental installations `[ps=3]`
 - [OBS-002] 95,000 MIPS / 5,100 CPUs / $22.8M / 250 WMIPs `[ps=0]`
+- [OBS-001] Up to 50% of capital expenditure is now for IT `[ps=-1]`

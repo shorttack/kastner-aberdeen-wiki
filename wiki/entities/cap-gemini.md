@@ -12,7 +12,7 @@ status: "active"
 successor: "Capgemini SE"
 years_active: "1967-present"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Active as Capgemini SE; revenues €22.5B in 2025; one of world's largest IT services firms `[ps=5]` — [[study-1999-crm-professional-services-rpt-96bf13]]
 - Global IT consulting and CRM implementation services `[ps=0]` — [[study-1999-crm-professional-services-rpt-96bf13]]
+- Active as Capgemini SE; revenues €22.5B in 2025; one of world's largest IT services firms `[ps=-1]` — [[study-1999-crm-professional-services-rpt-96bf13]]

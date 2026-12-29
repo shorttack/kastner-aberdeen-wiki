@@ -16,11 +16,11 @@ source_file: "Aberdeen-Preso-for-EMC-Final-Storage-5.ppt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.62
+prescience_mean: 4.3
 prescience_obs_count: 36
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Driver 4: Consolidation of datacenters. `[ps=5]`
-- [OBS-022] Big concept short on solutions — no one can deliver on the ILM vision anytime soon. `[ps=5]`
+- [OBS-021] ILM definition is too vague, but vagueness gives ability to morph the concept over time as products mature. `[ps=5]`
 - [OBS-024] Immediate services opportunity around ILM despite long product roadmap. `[ps=5]`
-- [OBS-002] EMC has a strong technology-first brand but is not well known for either business insight or services. `[ps=4]`
-- [OBS-004] Top policy driver: Mandate to lower overall costs. `[ps=4]`
-- [OBS-005] Driver 2: Consolidation within the datacenter. `[ps=4]`
-- [OBS-008] Driver 5: Changing data retention policies to retain more information. `[ps=4]`
-- [OBS-009] Driver 6: Staging data on devices based on an information lifecycle plan. `[ps=4]`
-- [OBS-010] Driver 7: Regulation or compliance. `[ps=4]`
+- [OBS-025] Info access & storage requirements accelerate; new data capture & storage costs create significant budget trade-offs. `[ps=5]`
+- [OBS-027] Security challenges grow as access and permission moves outside the company. `[ps=4.5]`
 - [OBS-013] But market is not yet buying in pools. `[ps=4]`
-- [OBS-019] The 'decade-long battle' for ILM leadership was won not by a single vendor but by cloud storage economics. EMC, IBM, and HP competed through the 2000s, but by 2010-2015 cloud object storage (AWS S3, Azure Blob) disrupted traditional tiered storage ILM frameworks. The battle outcome was ultimately displacement rather than vendor consolidation. `[ps=4]`
-- [OBS-021] ILM definition is too vague, but vagueness gives ability to morph the concept over time as products mature. `[ps=4]`
+- [OBS-015] ILM is a classic 'Great New Idea' with all the challenges and opportunities. `[ps=4]`
+- [OBS-018] ILM will come to be the big storage-related market battle of the decade — whether called ILM or not. `[ps=4]`
+- [OBS-020] Winners: None yet. Opening gun just went off. EMC making waves. `[ps=4]`
 - [OBS-023] ILM looks like 'more IT infrastructure' with few tangible business benefits to non-IT execs — likely cause of impeded growth in ILM market. `[ps=4]`
-- [OBS-025] Info access & storage requirements accelerate; new data capture & storage costs create significant budget trade-offs. `[ps=4]`
-- [OBS-027] Security challenges grow as access and permission moves outside the company. `[ps=4]`
-- [OBS-028] Business apps must be upgraded for functionality and integration. `[ps=4]`
-- [OBS-001] Three EMC goals: (a) align EMC with prospect business issues; (b) align prospect executives with EMC solutions; (c) pull through storage solutions via services. `[ps=3]`
-- [OBS-003] Strong brand recognition within CIO's team but limited access to the CIO; sales executives lack business-level insight to be credible with LOB executives. `[ps=3]`
-- [OBS-011] Top acquisition-importance attributes: improved backup/restore times; better I/O throughput per drive; improved MTBF; lower cost per GB; improved TCO. `[ps=3]`
-- [OBS-015] ILM is a classic 'Great New Idea' with all the challenges and opportunities. `[ps=3]`
-- [OBS-016] ILM Timeframe: the next decade (analogous to systems management in the 1990s). `[ps=3]`
-- [OBS-017] ILM (Information Lifecycle Management) as a formal product category emerged around 2003-2006 with EMC, IBM, and HP offering tiered storage solutions. The timeframe for mainstream ILM adoption was approximately 2003-2007, broadly consistent with predictions in this study. Automated storage tiering became a standard feature of enterprise storage arrays by mid-2000s. `[ps=3]`
-- [OBS-018] ILM will come to be the big storage-related market battle of the decade — whether called ILM or not. `[ps=3]`
-- [OBS-026] 24x7 operations and management mean no down time. `[ps=3]`
-- [OBS-029] Sarbanes-Oxley requires track-and-trace of supplier relationships end-to-end. `[ps=2]`
+- [OBS-022] Big concept short on solutions — no one can deliver on the ILM vision anytime soon. `[ps=3.5]`
+- [OBS-002] EMC has a strong technology-first brand but is not well known for either business insight or services. `[ps=0]`
+- [OBS-003] Strong brand recognition within CIO's team but limited access to the CIO; sales executives lack business-level insight to be credible with LOB executives. `[ps=0]`
+- [OBS-006] Driver 3: Improving business value of IT. `[ps=0]`
+- [OBS-012] 3/4 of respondents moderately-to-very familiar with the concept of Pools of Storage. `[ps=0]`
+- [OBS-014] 1/3 of respondents believe they have no fixed-content or static data — a drag on the midline pool. `[ps=0]`
+- [OBS-016] ILM Timeframe: the next decade (analogous to systems management in the 1990s). `[ps=0]`
+- [OBS-028] Business apps must be upgraded for functionality and integration. `[ps=0]`
+- [OBS-030] Aberdeen research drives EMC sales acceleration across three loops: Educate the Market, Create Demand, Accelerate Sales. `[ps=0]`
+- [OBS-031] Components: 80+ research agenda studies, ILM consulting tool, Pools of Storage tool, webinars, speaking events, sales force training, sales team analyst access. `[ps=0]`
+- [OBS-032] ~150,000 registered users of Aberdeen research, growing at 20%/qtr. `[ps=0]`
+- [OBS-033] Distribution: Enterprise Apps 21.3%, Supply Chain 16.6%, Customer-Facing Exec 15.6%, E-Business 13.9%, Tech/Platform Mgmt 12.4%, Data/Knowledge Mgmt 11.6%, Security/Risk 8.7%. `[ps=0]`
+- [OBS-034] 20K+ weekly newsletter readers; 17K+ weekly uniques; 5,100+ qualified members (DIR/VP LOB 50%, DIR/VP IT 25%, CIO 15%, CFO/Controller 10%). `[ps=0]`
+- [OBS-036] Tailored research + services program focused on Leads and Deals: Pools of Storage sponsorship, CIO agenda thought leadership, qualified leads for phase-1 services, research content and frameworks for accelerated decision-making leveraging ILM Consulting tool, consistent delivery of services to drive pull-through. `[ps=0]`
+- [OBS-001] Three EMC goals: (a) align EMC with prospect business issues; (b) align prospect executives with EMC solutions; (c) pull through storage solutions via services. `[ps=-1]`
+- [OBS-004] Top policy driver: Mandate to lower overall costs. `[ps=-1]`

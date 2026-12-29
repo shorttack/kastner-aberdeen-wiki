@@ -12,8 +12,8 @@ era: "1996-1999"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
-prescience_mean: 3.33
+prescience_max: 5.0
+prescience_mean: null
 prescience_obs_count: 11
 ---
 
@@ -24,14 +24,14 @@ prescience_obs_count: 11
 
 ## Top observations
 
-- Hundreds of databases 100GB+ implemented; growing 6-7x every 18 months `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
-- 99.99% availability required for mission-critical systems (less than 1 hour downtime/year) `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
-- Large-scale DSS applications growing at rates exceeding 3x per year; expanding into terabyte range `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
-- Fusion technology: SMP + MPP + commodity servers; experience-driven solutions; best-of-breed RDBMS packaging `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
-- Sequent solutions worth a close look for enterprise IS buyers; data-center-ready; technology investment protection validated `[ps=3]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
-- All hardware suppliers will move towards fusion technology within the next 2 to 5 years `[ps=1]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- Sequent solutions worth a close look for enterprise IS buyers; data-center-ready; technology investment protection validated `[ps=5]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- Large-scale DSS applications growing at rates exceeding 3x per year; expanding into terabyte range `[ps=3]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
 - 252 processors (63 quads) demonstrated in-lab; 32 GB/s bus bandwidth; 16 GB/s I/O bandwidth; 64 GB RAM; 100 terabytes storage `[ps=0]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
 - Up to order-of-magnitude (10x) performance increase over previous high-end Symmetry systems `[ps=0]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
 - Simulation of up to 10,000 user login sessions at 35% CPU utilization `[ps=0]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
 - Up to 500 GB per hour backup performance `[ps=0]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- 99.99% availability required for mission-critical systems (less than 1 hour downtime/year) `[ps=0]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- All hardware suppliers will move towards fusion technology within the next 2 to 5 years `[ps=0]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- Hundreds of databases 100GB+ implemented; growing 6-7x every 18 months `[ps=-1]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- Fusion technology: SMP + MPP + commodity servers; experience-driven solutions; best-of-breed RDBMS packaging `[ps=-1]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
 - IBM/HP/Sun adopted NUMA-like architectures within 2-5 years as predicted; IBM x440 (2002) used ccNUMA derived from Sequent acquisition `[ps=-1]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]

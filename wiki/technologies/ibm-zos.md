@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- IBM positioned both z/OS (mainframe) and Linux as strategic platforms — Linux for distributed; z/OS for mainframe `[ps=5]` — [[study-2001-linux-is-on-the-move-up-6bf089]]
-- HP less attractive for companies with mixed environments including mainframes; not committed to deeper mainframe penetration `[ps=4]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
+- HP less attractive for companies with mixed environments including mainframes; not committed to deeper mainframe penetration `[ps=5]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
+- IBM positioned both z/OS (mainframe) and Linux as strategic platforms — Linux for distributed; z/OS for mainframe `[ps=-1]` — [[study-2001-linux-is-on-the-move-up-6bf089]]

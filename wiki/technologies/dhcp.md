@@ -12,7 +12,7 @@ era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "dominant"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- DHCP -- more flexible IP allocation; important scalability for large deployments `[ps=5]` — [[study-netcompute-e6c378]]
+- DHCP -- more flexible IP allocation; important scalability for large deployments `[ps=-1]` — [[study-netcompute-e6c378]]

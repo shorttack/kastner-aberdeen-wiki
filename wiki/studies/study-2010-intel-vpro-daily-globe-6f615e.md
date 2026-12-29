@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 4.0
+prescience_max: 5.0
+prescience_mean: 4.17
 prescience_obs_count: 46
 ---
 
@@ -51,12 +51,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] business-norm `[ps=4]`
-- [OBS-018] active-mainstream `[ps=4]`
-- [OBS-023] fortune-500-hacking `[ps=4]`
-- [OBS-035] smb-lack-of-specialists `[ps=4]`
-- [OBS-044] Ecosystem-based; VMware, Symantec, Citrix, Microsoft partners `[ps=4]`
-- [OBS-046] Lost/stolen notebooks with encrypted drives eliminate data liability `[ps=4]`
+- [OBS-010] business-norm `[ps=5]`
+- [OBS-020] cost-effective-third-party `[ps=5]`
+- [OBS-028] spend-smart;do-more;be-more-secure `[ps=5]`
+- [OBS-036] crisp-response `[ps=4]`
+- [OBS-012] mainstream-business `[ps=3]`
+- [OBS-046] Lost/stolen notebooks with encrypted drives eliminate data liability `[ps=3]`
 - [OBS-001] 2 `[ps=0]`
 - [OBS-002] 4 `[ps=0]`
 - [OBS-003] 90 `[ps=0]`
@@ -67,12 +67,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-008] 1-2 `[ps=0]`
 - [OBS-009] hardware-instructions `[ps=0]`
 - [OBS-011] universal-standard `[ps=0]`
-- [OBS-012] mainstream-business `[ps=0]`
 - [OBS-013] default-enabled `[ps=0]`
 - [OBS-014] 500 `[ps=0]`
 - [OBS-015] 2500 `[ps=0]`
 - [OBS-016] full-remote-support `[ps=0]`
 - [OBS-017] smb-expansion `[ps=0]`
 - [OBS-019] full-remote-diagnosis-and-repair `[ps=0]`
-- [OBS-020] cost-effective-third-party `[ps=0]`
 - [OBS-021] essential-for-distributed-workforce `[ps=0]`
+- [OBS-022] remote-lockdown-and-recovery `[ps=0]`
+- [OBS-024] <1000 `[ps=0]`

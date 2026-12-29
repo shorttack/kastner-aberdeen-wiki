@@ -39,10 +39,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- low `[ps=5]` — [[study-nti-2-open-systems-1dd3af]]
 - Motorola Inc. split Jan 4 2011 into Motorola Mobility (handsets/set-top boxes — sold to Google Aug 2011 for $12.5B, then Lenovo Jan 2014 for $2.9B) and Motorola Solutions (enterprise/public-safety radios — continues as a public company). `[ps=5]` — [[study-technology-news-boardroom-former-sun-exe-bc336f]]
 - Zander resigned as Motorola CEO on Jan 3 2008 after a $4.3B 2007 handset-division loss, missed smartphone-transition window, and ongoing activist pressure from Carl Icahn — ending the Kastner-endorsed reinvention era short of long-term success. `[ps=4]` — [[study-technology-news-boardroom-former-sun-exe-bc336f]]
 - Temporary closure; 305 workers quarantined `[ps=0]` — [[study-2003-sars-electronics-supply-chain-ec0375]]
-- low `[ps=0]` — [[study-nti-2-open-systems-1dd3af]]
 - Motorola was ordered by Singapore officials to temporarily close its factory when an employee developed SARS-like symptoms. `[ps=0]` — [[study-sars-high-tech-monday-update-monday-apri-ac0cb5]]
 - Motorola temporarily closed the night shift at a Singapore factory (communication equipment manufacturing), with 532 workers affected, after an employee was hospitalized with SARS. `[ps=0]` — [[study-sars-wirft-schatten-uber-elektronische-b-bf33b6]]
 - 305 `[ps=0]` — [[study-sars2-hot-topic-cf91d4]]

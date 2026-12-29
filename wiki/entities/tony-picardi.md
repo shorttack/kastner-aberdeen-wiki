@@ -12,7 +12,7 @@ status: "active-then"
 successor: ""
 years_active: "1990s-2000s"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- compelling-advance-in-application-dev-deployment-integration `[ps=2]` — [[study-ca-jasmine-ii-brochure-kastner-endorseme-6588be]]
+- compelling-advance-in-application-dev-deployment-integration `[ps=3]` — [[study-ca-jasmine-ii-brochure-kastner-endorseme-6588be]]

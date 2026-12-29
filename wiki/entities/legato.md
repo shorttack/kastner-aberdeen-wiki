@@ -12,7 +12,7 @@ status: "acquired"
 successor: "EMC Corporation (acquired October 2003; operated as Legato Software division of EMC)"
 years_active: "1988-2003"
 occurrence_count: 6
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -37,5 +37,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- EMC acquired Legato Systems for $1.3 billion in 2003. Legato NetWorker became part of EMC and later Dell Technologies portfolio. `[ps=4]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
 - backup and recovery software via Networker `[ps=0]` — [[study-storag~1-262bc7]]
+- EMC acquired Legato Systems for $1.3 billion in 2003. Legato NetWorker became part of EMC and later Dell Technologies portfolio. `[ps=-1]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]

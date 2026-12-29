@@ -16,11 +16,11 @@ source_file: "1996 Progress Software's WebSpeed_ Business Transaction Processing
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.58
+prescience_mean: 4.21
 prescience_obs_count: 24
 ---
 
@@ -53,27 +53,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-014] Progress Software survived; WebSpeed became legacy; company pivoted to OpenEdge, Telerik, Corticon `[ps=5]`
-- [OBS-020] Developers can rewrap existing stored procedures as web objects; reuse field-proven legacy apps `[ps=5]`
-- [OBS-001] Internet development tool merging proven Progress CADE with TP-monitor-like web middleware `[ps=4]`
-- [OBS-004] Transaction Agents maintain state across browser disconnects; enables full client-server transaction robustness `[ps=4]`
-- [OBS-005] Spreads transaction load across multiple servers; proven effective for data-intensive apps `[ps=4]`
-- [OBS-006] Four-tier: browser client / web server (Messenger) / Transaction Server / database server `[ps=4]`
-- [OBS-009] CGI lacks robust transaction processing features necessary to scale without help `[ps=4]`
-- [OBS-012] Aberdeen recommends enterprises focus on suppliers tackling broad Internet challenges like Progress `[ps=4]`
-- [OBS-015] Java/J2EE became dominant enterprise internet platform by 2000; Progress 4GL relegated to legacy `[ps=4]`
-- [OBS-018] Positive user authentication + SecurID randomly generated access codes during secure transactions `[ps=4]`
-- [OBS-021] Generates information for runtime merge processing; allows web pages to change based on data `[ps=4]`
-- [OBS-022] Authentication technology provider integrating with web development platforms `[ps=4]`
-- [OBS-007] Transaction Server provides two-phase commit for multi-database data integrity; rolls back on failure `[ps=3]`
-- [OBS-008] 4GL superior to immature Java for complex data-intensive programming in 1996 `[ps=3]`
+- [OBS-008] 4GL superior to immature Java for complex data-intensive programming in 1996 `[ps=5]`
+- [OBS-009] CGI lacks robust transaction processing features necessary to scale without help `[ps=5]`
+- [OBS-013] Products using proven technology will succeed; WebSpeed adds proven scalability to internet `[ps=5]`
+- [OBS-012] Aberdeen recommends enterprises focus on suppliers tackling broad Internet challenges like Progress `[ps=4.5]`
+- [OBS-024] Proven technology; adds data-intensive application scalability via state/TP-monitor support plus CADE productivity `[ps=4]`
+- [OBS-016] Visual Basic is major CADE; lags in crucial Internet application technology support `[ps=3]`
 - [OBS-017] Internet toolsets lead in web authoring but lack traditional database technology and legacy integration `[ps=3]`
-- [OBS-019] Drag-and-drop VPE; rapid creation of data-based web forms; links database schemas `[ps=3]`
-- [OBS-013] Products using proven technology will succeed; WebSpeed adds proven scalability to internet `[ps=2]`
-- [OBS-016] Visual Basic is major CADE; lags in crucial Internet application technology support `[ps=2]`
-- [OBS-024] Proven technology; adds data-intensive application scalability via state/TP-monitor support plus CADE productivity `[ps=2]`
 - [OBS-002] $200 million `[ps=0]`
 - [OBS-003] Approximately 20% `[ps=0]`
 - [OBS-010] Workshop: Windows 95/NT; Transaction Server: NT, Sun Solaris, Digital Unix, IBM AIX `[ps=0]`
 - [OBS-011] DB2/400, Oracle, PROGRESS databases `[ps=0]`
 - [OBS-023] Supports Microsoft IIS and Netscape servers; open architecture `[ps=0]`
+- [OBS-001] Internet development tool merging proven Progress CADE with TP-monitor-like web middleware `[ps=-1]`
+- [OBS-004] Transaction Agents maintain state across browser disconnects; enables full client-server transaction robustness `[ps=-1]`
+- [OBS-005] Spreads transaction load across multiple servers; proven effective for data-intensive apps `[ps=-1]`
+- [OBS-006] Four-tier: browser client / web server (Messenger) / Transaction Server / database server `[ps=-1]`
+- [OBS-007] Transaction Server provides two-phase commit for multi-database data integrity; rolls back on failure `[ps=-1]`
+- [OBS-014] Progress Software survived; WebSpeed became legacy; company pivoted to OpenEdge, Telerik, Corticon `[ps=-1]`
+- [OBS-015] Java/J2EE became dominant enterprise internet platform by 2000; Progress 4GL relegated to legacy `[ps=-1]`
+- [OBS-018] Positive user authentication + SecurID randomly generated access codes during secure transactions `[ps=-1]`
+- [OBS-019] Drag-and-drop VPE; rapid creation of data-based web forms; links database schemas `[ps=-1]`
+- [OBS-020] Developers can rewrap existing stored procedures as web objects; reuse field-proven legacy apps `[ps=-1]`
+- [OBS-021] Generates information for runtime merge processing; allows web pages to change based on data `[ps=-1]`
+- [OBS-022] Authentication technology provider integrating with web development platforms `[ps=-1]`

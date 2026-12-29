@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.42
+prescience_mean: 3.05
 prescience_obs_count: 54
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Aberdeen defines the 'Electronic Economic Community' as a new economic paradigm created by the Internet enabling businesses, partners, suppliers, and customers to communicate and transact without traditional electronic walls or geographic borders `[ps=5]`
-- [OBS-028] Every messaging and groupware vendor in the market is scrambling to integrate their offerings to the Internet; most have initially tried to implement SMTP and Web gateways offering very limited services `[ps=5]`
-- [OBS-036] The Web delivers a whole new environment to IS allowing applications to keep control of data while simultaneously allowing access by any user with a standard Web browser, using a common data format and interaction metaphor `[ps=5]`
-- [OBS-050] Oracle InterOffice failed to gain significant market share against Microsoft Exchange and Lotus Notes. In September 1997 Oracle released InterOffice 4.1 but it failed to gain ground. In January 2002 Oracle CEO Larry Ellison announced Oracle would stop using Oracle InterOffice internally, switching to Internet Messaging. Product discontinued. `[ps=5]`
-- [OBS-054] The concept of internet-enabled borderless business communication was fully realized. E-commerce, B2B platforms, web APIs, and eventually cloud collaboration (Slack, Teams, etc.) represent the Electronic Economic Community Aberdeen envisioned. Direction 100% correct; Oracle InterOffice was not the vehicle. `[ps=5]`
-- [OBS-002] Aberdeen states that Oracle is aggressively changing its business model and products to attack the Internet opportunity faster than companies half its size `[ps=4]`
-- [OBS-004] Modular cross-platform components for messaging, document management, workflow, and calendaring `[ps=4]`
-- [OBS-023] Oracle InterOffice is implemented as functional modules (mail, document management, calendars, schedulers, workflow) sharing a common database engine and common access layer; modules are independent yet functionally enhance each other `[ps=4]`
-- [OBS-024] Messaging features include mail & directory with synchronization, attachments, templates, conferencing, shared & public folders, filters, mobile support `[ps=4]`
-- [OBS-030] The three key roadblocks preventing IS from incorporating business partners and customers are: (1) Network Connectivity, (2) Authentication/Security, and (3) Application Access `[ps=4]`
-- [OBS-031] Aberdeen argues there is a trade-press misconception that Internet security is inadequate; Aberdeen believes Internet security can be established to a high degree and that IS organizations use security as an excuse to avoid Internet adoption `[ps=4]`
-- [OBS-032] Aberdeen believes many IS organizations have avoided key Internet-related business issues, using security as an excuse `[ps=4]`
-- [OBS-033] The World Wide Web solves the partner/customer application access problem by establishing a single common browser environment and user interface for every platform deployed `[ps=4]`
-- [OBS-035] Before the Web, data was held hostage by the applications that created it; IS had to either install the application on every user's desktop or build a costly data gateway between applications `[ps=4]`
-- [OBS-037] Once Web infrastructure is installed, IS resources become free to help department managers integrate corporate data into business processes and extend them to business partners and customers `[ps=4]`
+- [OBS-034] Today's World Wide Web browsers are already evolving to include distributed objects including OLE and Java, enabling tighter data integration beyond HTML-only interactions `[ps=5]`
+- [OBS-028] Every messaging and groupware vendor in the market is scrambling to integrate their offerings to the Internet; most have initially tried to implement SMTP and Web gateways offering very limited services `[ps=4]`
 - [OBS-038] Aberdeen predicts that when traditional electronic walls are finally exterminated, businesses and consumers will communicate in ways not yet predicted, tied together by technology into an Electronic Economic Community `[ps=4]`
-- [OBS-039] Oracle InterOffice approaches data integration in a new way: server applications access via standard SQL, desktop clients through Web browsers, OLE Automation and OCX controls today, and Java objects tomorrow `[ps=4]`
-- [OBS-048] A properly designed Internet Firewall coupled with a properly designed application like Oracle InterOffice offers safe and secure communications for most business transactions `[ps=4]`
-- [OBS-052] Oracle did develop Java-based messaging capabilities but InterOffice failed commercially. Oracle pivoted to Internet-native applications and Oracle 9iAS. The Java integration prediction was technically pursued but irrelevant given product discontinuation by 2002. `[ps=4]`
-- [OBS-053] Aberdeen predicted that when traditional electronic walls are exterminated, businesses and consumers will communicate in ways not yet predicted, tied by technology into an Electronic Economic Community `[ps=4]`
-- [OBS-005] Oracle InterOffice deconstructs earlier monolithic Oracle products: Document Management, Oracle Office, ConText, and Workflow `[ps=3]`
-- [OBS-009] Oracle InterOffice is described as the first groupware product designed to meet the challenges imposed by the Internet, with Internet integration built in rather than added as a gateway `[ps=3]`
-- [OBS-012] Oracle InterOffice makes extensive use of threads enabling multiprocessor configurations where each thread can be dispatched to its own processor `[ps=3]`
-- [OBS-013] Oracle InterOffice messaging infrastructure supports thousands of users on a single server, data storage limited only by platform physical constraints, and networks of hundreds of mail servers `[ps=3]`
-- [OBS-016] Oracle InterOffice comes pre-packaged so that all popular clients, including any World Wide Web browser, can access Oracle InterOffice functionality `[ps=3]`
+- [OBS-045] Aberdeen is impressed with Oracle's ability to construct a robust, open, and flexible product with the InterOffice architecture `[ps=4]`
+- [OBS-002] Aberdeen states that Oracle is aggressively changing its business model and products to attack the Internet opportunity faster than companies half its size `[ps=3]`
+- [OBS-037] Once Web infrastructure is installed, IS resources become free to help department managers integrate corporate data into business processes and extend them to business partners and customers `[ps=3]`
+- [OBS-008] The unique capability to easily incorporate business partners and customers into any Oracle InterOffice enabled business process sets it apart from any other product Aberdeen has researched `[ps=2.5]`
+- [OBS-031] Aberdeen argues there is a trade-press misconception that Internet security is inadequate; Aberdeen believes Internet security can be established to a high degree and that IS organizations use security as an excuse to avoid Internet adoption `[ps=2]`
+- [OBS-040] Oracle InterOffice's multi-interface approach (SQL, OLE, OCX, Web, Java) defines a new breed of product that every other vendor will need to catch up to `[ps=2]`
+- [OBS-007] Aberdeen believes Oracle has a 6–12 month lead over its nearest competitors with Oracle InterOffice `[ps=1]`
+- [OBS-001] 3000000000 USD `[ps=0]`
+- [OBS-003] Oracle InterOffice was originally code-named Pegasus prior to its December 13, 1995 announcement `[ps=0]`
+- [OBS-010] 25 platform-count `[ps=0]`
+- [OBS-011] Oracle InterOffice clients available for Windows NT, Windows 95, Windows 3.1, Motif, Macintosh, ASCII terminals, and Web browsers; with varying levels of functionality per device `[ps=0]`
+- [OBS-014] Oracle InterOffice supports MAPI 1.0 and the Service Provider Interface (SPI), enabling any MS Mail client, Windows 95 In-Box, and MAPI-compliant applications to access Oracle InterOffice `[ps=0]`
+- [OBS-015] Oracle was working with several manufacturers to produce PDA clients that would enable these devices to access Oracle InterOffice `[ps=0]`
+- [OBS-018] Any desktop or server application can access all data stored in Oracle InterOffice using standard SQL through the Oracle System 7 Database; applications can also use PL/SQL for direct server-side data manipulation `[ps=0]`
+- [OBS-019] Oracle InterOffice visual components are packaged as OCX controls for rapid application development in C++, Visual Basic, and other OCX-aware environments including Oracle PowerObjects `[ps=0]`
+- [OBS-020] Oracle InterOffice provides mapping for ODMA (Open Document Management Access) standard interface enabling integration with document management-aware applications `[ps=0]`
+- [OBS-021] Oracle InterOffice will eventually support the Work Flow API (WFAPI) standard for workflow interoperability `[ps=0]`
+- [OBS-025] Scheduling features include day & week views, alarms, to-do lists, automatic meetings, attendee-free-time views, access control, time zones `[ps=0]`
+- [OBS-026] Document management features include support for any document type, check-in & out, version control, full-text search, access control, renewable document attributes `[ps=0]`
+- [OBS-027] Workflow features include graphical design, routing, access control, PL/SQL engine `[ps=0]`
+- [OBS-029] SMTP and Web gateway approaches offer very limited Internet services, require substantial system resources, and demand new administrative processes `[ps=0]`
+- [OBS-032] Aberdeen believes many IS organizations have avoided key Internet-related business issues, using security as an excuse `[ps=0]`

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.75
+prescience_mean: 4.1
 prescience_obs_count: 122
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Y2K remediation gave India IT industry global foothold `[ps=5]`
-- [OBS-014] Managing outsourced staff requires specialized skills `[ps=5]`
-- [OBS-021] The benefits from outsourcing application development and maintenance map well to the chief drivers or pressures (Figure 3), which are reducing IT operating costs and the desire to have internal IT focus more heavily on strategic tasks. `[ps=5]`
-- [OBS-039] 2. _Know where your IT organization excels ─ and where it doesn’t._ Most Industry Average and Best in Class enterprises retain the most strategic functions associated with application development and maintenance, such as project management, business process optimization, and systems architecture. `[ps=5]`
-- [OBS-006] BIC: retain strategic work, involve business units in provider management `[ps=4]`
-- [OBS-008] China, Eastern Europe, Brazil, Canada, Mexico emerging as ADM alternatives `[ps=4]`
-- [OBS-009] Best in Class have cross-functional relationship management team `[ps=4]`
-- [OBS-013] Near-shore trend driven by time zone and knowledge transfer needs `[ps=4]`
-- [OBS-020] But according to our survey, organizations with more experience at outsourcing application development or maintenance look beyond the money to other key benefits, notably _**improved internal processes, better version control and lifecycle management,**_ and two key IT human asset management payoffs: _**freedom to refocus IT staff on more strategic initiatives,**_ , and _**the boost in skills the  `[ps=4]`
-- [OBS-028] However, the responses to those challenges ─ especially the top two ─echo a key finding from Aberdeen’s July 2006 benchmark report, _The Business Value of IT Outsourcing:_ Achieving the goals of IT outsourcing sometimes requires stronger management of providers. `[ps=4]`
-- [OBS-032] 46% of respondents’ companies outsource the majority of their application development work to India; the U.S. picks up 30%. `[ps=4]`
+- [OBS-008] China, Eastern Europe, Brazil, Canada, Mexico emerging as ADM alternatives `[ps=5]`
+- [OBS-028] However, the responses to those challenges ─ especially the top two ─echo a key finding from Aberdeen’s July 2006 benchmark report, _The Business Value of IT Outsourcing:_ Achieving the goals of IT outsourcing sometimes requires stronger management of providers. `[ps=5]`
 - [OBS-037] Best in Class companies can get better results from outsourcing ─ and for their IT groups ─ by hanging onto strategic work and involving the business units in helping manage outsourcing providers. `[ps=4]`
+- [OBS-011] Shared development speeds learning exponentially `[ps=3.5]`
 - [OBS-002] Mid-market prioritizes expertise over cost savings `[ps=3]`
-- [OBS-004] Java/web site development #1 outsource target `[ps=3]`
-- [OBS-011] Shared development speeds learning exponentially `[ps=3]`
-- [OBS-015] 65% of NA companies sensitive to language/culture gaps `[ps=3]`
-- [OBS-017] Best in Class organizations excel at saving significantly more money (an average of 56% over in-house development, more than twice that of Industry Average companies), achieving higher user satisfaction, and delivering better project performance than Industry Average and Laggard organizations. `[ps=3]`
-- [OBS-019] According to respondents to an Aberdeen survey for the recent _Business Value of IT Outsourcing Benchmark Report_ , application development and maintenance is the prime IT outsourcing target (Figure 1), with end-user computing (help desk, desktop support) a close second. `[ps=3]`
-- [OBS-035] And, as Figure 8 shows, cost reduction is a secondary benefit for these companies compared with improved operations, a better skilled staff, and more strategic work for the IT organization with the outsourcing providers taking on the more tactical functions. `[ps=3]`
-- [OBS-010] Outsource development before maintenance for new practitioners `[ps=2]`
 - [OBS-001] Slightly more satisfied with India providers `[ps=0]`
 - [OBS-003] 39% NA, 27% APAC, 26% Europe `[ps=0]`
 - [OBS-005] Start small with short-term pilot projects `[ps=0]`
+- [OBS-006] BIC: retain strategic work, involve business units in provider management `[ps=0]`
+- [OBS-010] Outsource development before maintenance for new practitioners `[ps=0]`
 - [OBS-012] 62% achieved IT strategic focus benefit `[ps=0]`
+- [OBS-014] Managing outsourced staff requires specialized skills `[ps=0]`
 - [OBS-016] Here are three key findings from Aberdeen’s research: `[ps=0]`
+- [OBS-018] This is especially true of Best in Class organizations. `[ps=0]`
+- [OBS-022] Best in Class organizations excel at saving more money, higher user satisfaction, and better project delivery performance over Industry Average and Laggard organizations. `[ps=0]`
+- [OBS-023] However, leading companies, what Aberdeen refers to as Best in Class, excel in three key measurements ─ **higher cost savings, greater user satisfaction,** and **improved project delivery performance** ─ over Industry Average and Laggard firms within Aberdeen’s Competitive Framework. `[ps=0]`
+- [OBS-024] To determine the Best in Class for this `[ps=0]`
+- [OBS-025] report, Aberdeen looked at the major drivers behind application development and maintenance outsourcing (Figure 3 from Chapter One), then examined respondents’ answers to a series of key performance questions, starting with cost savings. `[ps=0]`
+- [OBS-027] Table 1 highlights the other differences among the Best in Class, Industry Average, and Laggard firms in their processes, knowledge, and organizational strategies in application development and maintenance outsourcing. `[ps=0]`
+- [OBS-029] In Aberdeen’s survey for _The Business Value of IT Outsourcing Benchmark Report_ from July 2006, Best in Class firms excelled in this area. `[ps=0]`
+- [OBS-030] This survey reaffirms leading companies’ affinity for those two responses, along with renegotiating an outsourcing contract (Figure 5). `[ps=0]`
+- [OBS-033] The right side of Figure 6 shows the proportion of application development work going to providers in India and the U.S., as well as to other countries. `[ps=0]`
+- [OBS-034] However, mid-size enterprises tell a different story (Figure 7). `[ps=0]`
+- [OBS-036] This could very well explain how many of these companies are more sensitive to cost-related issues when asked about their outsourcing “experiences” (Figure 9). `[ps=0]`
+- [OBS-038] Best in Class companies invariably have well disciplined and managed IT processes with predictable results. `[ps=0]`

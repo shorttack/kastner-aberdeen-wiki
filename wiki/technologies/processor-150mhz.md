@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 0.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
+- acceptable `[ps=5]` — [[study-1998-pc-impact-and-metadata-e2a169]]
 - 150 `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]
 - 32 `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]
 - 2000 `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]
-- acceptable `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]

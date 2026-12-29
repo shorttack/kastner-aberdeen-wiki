@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Excelon/ObjectStore via Progress Software"
 years_active: "1989-2002"
 occurrence_count: 3
-prescience_max: 2.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Requires purchase of ODBMS as part of solution; less resource investment in object caching than Persistence `[ps=2]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
+- Requires purchase of ODBMS as part of solution; less resource investment in object caching than Persistence `[ps=0]` — [[study-aberdeen-1996-live-object-caching-high-performance]]

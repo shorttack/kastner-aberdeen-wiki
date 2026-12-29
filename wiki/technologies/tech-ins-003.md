@@ -26,4 +26,4 @@ prescience_obs_count: 3
 
 - Competitive pressures drive IS to build new applications rapidly and cost-effectively `[ps=4]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]
 - Enterprise-scale distributed accessware will be a requirement for competitive IS organizations `[ps=4]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]
-- Confirmed: middleware/integration market grew substantially; evolved from EAI to ESB to API management; IBM MQ, Tibco, MuleSoft, etc. `[ps=4]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]
+- Confirmed: middleware/integration market grew substantially; evolved from EAI to ESB to API management; IBM MQ, Tibco, MuleSoft, etc. `[ps=-1]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]

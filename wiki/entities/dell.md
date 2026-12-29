@@ -13,8 +13,8 @@ successor: "Dell Technologies (went private 2013; re-listed 2018 via VMware trac
 years_active: "1984-present"
 occurrence_count: 195
 prescience_max: 5.0
-prescience_mean: 3.7
-prescience_obs_count: 193
+prescience_mean: 3.89
+prescience_obs_count: 224
 ---
 
 # Dell Computer Corporation
@@ -47,23 +47,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Dell surpassed Compaq in PC market share by 2001 `[ps=5]` — [[study-1997-hewlett-packard’s-strategy-to-surpa-905013]]
+- Dell positioned to gain market share from merged HP-Compaq entity `[ps=5]` — [[study-2002-hp-s-consumer-pc-business-will-shrink-psk-ef3cd5]]
 - Dell poised to enter PDA market with Pocket PC device `[ps=5]` — [[study-2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1]]
-- Dell discontinued entire Axim PDA line in April 2007 `[ps=5]` — [[study-2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1]]
-- Dell Asset Recovery Services remains active in 2024 with updated lifecycle assessment reports and expanded environmental compliance services `[ps=5]` — [[study-2003-dell-asset-recovery-services-white--142827]]
+- predicted `[ps=5]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- recommended `[ps=5]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- experience/track-record/geography/financial-strength `[ps=5]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- recommended `[ps=5]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- compelling `[ps=5]` — [[study-2003-dell-ars-white-paper-53d13d]]
+- not core competency `[ps=5]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - Dell's negative cash-conversion-cycle was a late-1990s achievement (41 days 1994 -> negative 18 by FY2000), NOT a 1984 design feature — the legend gets this wrong. `[ps=5]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
-- Dell already a leader in Intel servers `[ps=5]` — [[study-dct-hp-compaq-pcs-insight-2001-09]]
+- powerful Pocket PC 'without breaking the bank' `[ps=5]` — [[study-dct-kastner-wish-list-2002-12]]
 - Drive a standards-based, low-risk transition to 64-bit via Intel-based ecosystem (DDR2 + PCIe + SATA RAID + EM64T). `[ps=5]` — [[study-dell-precision-workstations-3-581e89]]
-- Obtaining satisfactory performance at less cost via midline products is emerging as a major buyer trend `[ps=5]` — [[study-dell-storage-profile-2004]]
+- Three fundamental Dell storage strategies: (1) deliver industry-leading value, (2) drive standards, (3) move high-end functionality downstream `[ps=5]` — [[study-dell-storage-profile-2004]]
+- Superior SCM techniques and ability to quickly pass cost reductions to customer are Dell's key ongoing advantages `[ps=5]` — [[study-dell-storage-profile-2004]]
+- Partnership demonstrates long-term value both companies see from the relationship; expected to continue post-2008 `[ps=5]` — [[study-dell-storage-profile-2004]]
+- Aberdeen research shows obtaining satisfactory performance at less cost is emerging as a major buyer trend — satisfied by new midline products `[ps=5]` — [[study-dell-storage-profile-2004]]
+- Viewing Dell as storage integrator (not OEM) explains its efforts to simplify disk array, tape, and software selection `[ps=5]` — [[study-dell-storage-profile-2004]]
+- Dell chose Windows Storage Server 2003 over proprietary NAS OS to eliminate IT administrator learning curve `[ps=5]` — [[study-dell-storage-profile-2004]]
 - Kastner cites Dell as the canonical example: unit shipments up almost 30% year-over-year, but revenues up only 18% — the revenue treadmill deflation compels hardware vendors onto. `[ps=5]` — [[study-tech-investor-deflation-the-dropping-dol-c85a61]]
 - OptiPlex desktop and Latitude notebook lines retain three-year warranties with NBD on-site service `[ps=5]` — [[study-warranty-week-dell-warranty-policies-kas-0c084d]]
-- Dell targeting more computer resellers instead of just selling directly — channel expansion `[ps=4]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
-- Dell positioned to gain market share from merged HP-Compaq entity `[ps=4]` — [[study-2002-hp-s-consumer-pc-business-will-shrink-psk-ef3cd5]]
-- Jointly announced shared vision of tomorrow's enterprise data center based on standardized technologies dominated by clusters of small servers running Linux `[ps=4]` — [[study-2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba]]
-- not core competency `[ps=4]` — [[study-2003-dell-ars-white-paper-53d13d]]
-- Comprehensive IT asset recovery: refurbishment + data destruction + parts recovery + recycling + Plug Into Recycling for small volumes `[ps=4]` — [[study-2003-dell-asset-recovery-services-white--142827]]
-- Enterprises must ensure secure data destruction (DoD standard) before disposal to protect sensitive data `[ps=4]` — [[study-2003-dell-asset-recovery-services-white--142827]]
-- Dell ARS will become a model for secure compliant cost-effective IT asset disposition; enterprises adopting proactive asset recovery strategies will save millions `[ps=4]` — [[study-2003-dell-asset-recovery-services-white--142827]]
-- Dell's advantage was supply-chain architecture, not price or product; the direct model's working-capital machine let it price a configured box at or below Compaq's channel cost. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
-- The same direct-model pattern that decided the desktop showed up in servers: the low end went direct first, exactly as in PCs. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
-- Kastner underweighted how fast the 'we can do it ourselves' attitude would spread from the server closet to the whole enterprise desktop. `[ps=4]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
+- Dell is the only vendor capable of thwarting the new HP's total domination of the Wintel marketplace. `[ps=4]` — [[study-09010007-2a8be4]]

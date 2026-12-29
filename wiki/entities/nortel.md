@@ -12,8 +12,8 @@ status: "dissolved"
 successor: "Various patent buyers; Ericsson; Ciena"
 years_active: "1895-2009"
 occurrence_count: 6
-prescience_max: 5.0
-prescience_mean: 3.36
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 15
 ---
 
@@ -39,19 +39,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Nortel filed for Chapter 11 bankruptcy in January 2009. Nortel's patent portfolio was sold for $4.5 billion in 2011. `[ps=5]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]
-- Accounting fraud discovered 2003-2004; executives fired and charged; $6B+ revenue misreported 1998-2003 `[ps=5]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
-- Nortel filed for bankruptcy January 2009; patents sold `[ps=5]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- Approximately 60,000-70,000 employees at time of study (pre-peak) `[ps=4]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
-- Nortel Magellan Passport enables true multimedia network carrying voice, data, and video for telemedicine `[ps=4]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
-- Annual CO software upgrades disappearing; replaced by third-vendor OSS on open platforms `[ps=4]` — [[study-teleco~1-c01702]]
-- Nortel filed for bankruptcy January 14, 2009; liquidated by end of 2009 `[ps=3]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
-- World leader in end-to-end multimedia network solutions in the Integrated Enterprise `[ps=2]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
-- Magellan ATM/Frame Relay switches #1 in multimedia networking `[ps=2]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Magellan ATM/Frame Relay switches #1 in multimedia networking `[ps=4]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- World leader in end-to-end multimedia network solutions in the Integrated Enterprise `[ps=3]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - Nortel well-positioned as market leader; best-of-breed benchmark for networking industry `[ps=2]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
-- Data traffic surpassed voice traffic on world's networks for first time in 1996 `[ps=1]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - 2,000 professionals (80% engineers) in 100 countries `[ps=0]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - $435,000 per year in reduced line costs for 1,600-user 10-county frame relay network `[ps=0]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - 24-36 months payback for Nortel Magellan multimedia network `[ps=0]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - $297-400 billion peak market cap; ~35-38% of Toronto Stock Exchange `[ps=0]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Nortel filed for Chapter 11 bankruptcy in January 2009. Nortel's patent portfolio was sold for $4.5 billion in 2011. `[ps=-1]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]
+- Data traffic surpassed voice traffic on world's networks for first time in 1996 `[ps=-1]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Nortel filed for bankruptcy January 14, 2009; liquidated by end of 2009 `[ps=-1]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Accounting fraud discovered 2003-2004; executives fired and charged; $6B+ revenue misreported 1998-2003 `[ps=-1]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Approximately 60,000-70,000 employees at time of study (pre-peak) `[ps=-1]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Nortel Magellan Passport enables true multimedia network carrying voice, data, and video for telemedicine `[ps=-1]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Nortel filed for bankruptcy January 2009; patents sold `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Annual CO software upgrades disappearing; replaced by third-vendor OSS on open platforms `[ps=-1]` — [[study-teleco~1-c01702]]
 - IBM 370/158 with CICS and TOTAL database for Nortel North American order processing — [[study-adl-commercial-engagements-kastner-1972-1979-b8b001]]

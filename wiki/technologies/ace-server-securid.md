@@ -12,7 +12,7 @@ era: "1986-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Positive user authentication + SecurID randomly generated access codes during secure transactions `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
-- Authentication technology provider integrating with web development platforms `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
+- Positive user authentication + SecurID randomly generated access codes during secure transactions `[ps=-1]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
+- Authentication technology provider integrating with web development platforms `[ps=-1]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]

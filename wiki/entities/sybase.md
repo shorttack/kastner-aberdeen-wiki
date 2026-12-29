@@ -13,8 +13,8 @@ successor: "SAP AG (2010, $5.8B)"
 years_active: "1910-present"
 occurrence_count: 62
 prescience_max: 5.0
-prescience_mean: 3.43
-prescience_obs_count: 71
+prescience_mean: 3.62
+prescience_obs_count: 74
 ---
 
 # Sybase Inc
@@ -49,23 +49,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Acquired by SAP for $5.8 billion in July 2010 `[ps=5]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - Described Sybase as 'a race car — fast, but not yet a daily driver,' technically brilliant but never quite the safe enterprise default. `[ps=5]` — [[study-2026-kastner-database-decade-rdbms]]
-- Sybase lost RDBMS market share through late 1990s; acquired by SAP 2010 for $5.8B; ASE became niche product `[ps=5]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
+- Sybase has a good DBMS but is tied to the slumping Unix segment, and is the market leader in the mobile user market. `[ps=5]` — [[study-aberdeen-strategic-database-management-s-fd5914]]
+- Sybase needs System 11 now to fix performance problems `[ps=5]` — [[study-jungle-1-5-675c58]]
 - Sybase's not supporting row-level locking was a deal-breaker for SAP. There was a lot of hope at Sybase that they would be able to do some sort of patch to enable SAP to work with their database, but it did not happen. `[ps=5]` — [[study-sap-sybase-face-off-f2612e]]
 - SAP R/3 ASE support eventually arrived but Sybase was never a major share-holder of the SAP database installed base. SAP customers continued to split between Oracle, IBM DB2, SQL Server, and later SAP HANA. `[ps=5]` — [[study-sap-sybase-face-off-f2612e]]
 - Partially right — Sybase grew into niche-enterprise-and-mobile segments through 2000s but lost RDBMS leadership; acquired by SAP 2010 for $5.8B. Solid but not 'robust double-digit rates' sustained. `[ps=5]` — [[study-upgrades-boost-database-market-iweek-fol-f19804]]
-- Financial difficulties may threaten long-term viability `[ps=4]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- Migration to System 11 requires hardware expansion, stored procedure rewrites, administrator retraining `[ps=4]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- 1980s architecture runs out of steam; needs System 11 now `[ps=4]` — [[study-cab199-1-2-0cb163]]
-- Poor scalability in SMP `[ps=4]` — [[study-cab199-1-2-0cb163]]
-- Adaptive Server + Jaguar CTS + PowerDynamo + Enterprise CONNECT + Powersoft = integrated platform; challenge: Powersoft perceived as proprietary; market unaware of Sybase middleware `[ps=4]` — [[study-intern~1-45df51]]
-- Sybase needs System 11 now to fix performance problems `[ps=4]` — [[study-jungle-1-5-675c58]]
-- Well-positioned as client-server advocate; SQLServer remarketed by Microsoft `[ps=4]` — [[study-nti-5-development-toolsets-0e71c5]]
+- Sybase was first RDBMS supplier to show vision of high-performance OLTP and tailor products to win customers; Ingres consistently poorer marketer `[ps=4]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
+- Suffering from marketplace dynamics despite good product; mobile and tools products driving fortunes `[ps=4]` — [[study-dbmspr~1-7c854e]]
+- Poor scalability beyond 4 processors; 1980s architecture running out of steam `[ps=4]` — [[study-jungle-1-5-675c58]]
 - There is no doubt Sybase is missing a huge amount of business with SAP. Just look at what a great business SAP has been for Informix. `[ps=4]` — [[study-sap-sybase-face-off-f2612e]]
-- Sybase pro-actively supports only Sun Microsystems and PS/2-OS/2; lacks resources to support Bull's wide family of platforms `[ps=3]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
-- Sybase was first RDBMS supplier to show vision of high-performance OLTP and tailor products to win customers; Ingres consistently poorer marketer `[ps=3]` — [[study-1990-bull-rdbms-1990-and-2024-metadata-fe61bf]]
-- End of support within 18 months `[ps=3]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- Suffering from marketplace dynamics despite good product; mobile and tools products driving fortunes `[ps=3]` — [[study-dbmspr~1-7c854e]]
-- Financial difficulties obscure broad product suite with loyal customers; PowerBuilder being revamped for component support; must reassure customers of long-term viability `[ps=3]` — [[study-develo~1-d25652]]
-- Poor scalability beyond 4 processors; 1980s architecture running out of steam `[ps=3]` — [[study-jungle-1-5-675c58]]
+- Of all the database suppliers, Sybase's tools are the least tied to the database, due to Powersoft's origin as a separate company. `[ps=4]` — [[study-the-new-face-of-application-development-89e2ba]]
+- Sybase talks enterprise but actually sells departmental systems, and Navigation Server is an embarrassment. `[ps=3]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
+- 100 GB-per-hour `[ps=3]` — [[study-aberdeen-1995-limd-technology]]
+- 1980s architecture runs out of steam; needs System 11 now `[ps=3]` — [[study-cab199-1-2-0cb163]]
+- Best gateway breadth overall; most flexible `[ps=3]` — [[study-cab199-1-2-0cb163]]
+- 1980s architecture; poor SMP scalability; few ISV partners; North American phenomenon; over-reaching sales tactics `[ps=3]` — [[study-jungle-6-7af8b7]]
+- Well-positioned as client-server advocate; SQLServer remarketed by Microsoft `[ps=3]` — [[study-nti-5-development-toolsets-0e71c5]]
+- Sybase and Ingres best-in-class; Progress lacking `[ps=3]` — [[study-nti-6-rdbms-technology-48f4aa]]
+- Financial difficulties may threaten long-term viability `[ps=2]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Momentum is downwards but could recover in 1996 `[ps=2]` — [[study-cab199-1-2-0cb163]]

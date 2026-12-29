@@ -16,11 +16,11 @@ source_file: "2003 Business Process Orientation Changes Ap...le_ _Flows_ Define 
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.55
+prescience_max: 5.0
+prescience_mean: 4.25
 prescience_obs_count: 11
 ---
 
@@ -53,14 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Oracle shifting to process-flow orientation where 'flows' define solutions rather than functional modules `[ps=4]`
-- [OBS-003] Supporting workflow must make business processes fluid including touchpoints outside the organization itself `[ps=4]`
-- [OBS-005] Keys to good business practices include processes specific to vertical markets (government, education, healthcare) `[ps=4]`
-- [OBS-008] SAP referenced as benchmark for process-oriented enterprise software approach `[ps=4]`
-- [OBS-009] SAP S/4HANA adopted process-flow and simplified data model as core architecture; prediction directionally correct `[ps=4]`
-- [OBS-010] CRM identified as key domain requiring process-flow orientation alongside ERP `[ps=4]`
+- [OBS-003] Supporting workflow must make business processes fluid including touchpoints outside the organization itself `[ps=5]`
+- [OBS-004] Keys to good business practices include business-generic processes `[ps=5]`
 - [OBS-011] ERP must transition from module-centric to flow-centric design to meet customer needs `[ps=4]`
-- [OBS-002] Customers think in process terms — how something works within their particular business `[ps=3]`
-- [OBS-004] Keys to good business practices include business-generic processes `[ps=3]`
-- [OBS-007] Oracle Fusion Applications launched 2011 with process-flow architecture as core design; prediction proved correct `[ps=3]`
-- [OBS-006] Oracle's adoption of process-flow architecture will be critical to competitiveness against SAP `[ps=2]`
+- [OBS-006] Oracle's adoption of process-flow architecture will be critical to competitiveness against SAP `[ps=3]`
+- [OBS-001] Oracle shifting to process-flow orientation where 'flows' define solutions rather than functional modules `[ps=-1]`
+- [OBS-002] Customers think in process terms — how something works within their particular business `[ps=-1]`
+- [OBS-005] Keys to good business practices include processes specific to vertical markets (government, education, healthcare) `[ps=-1]`
+- [OBS-007] Oracle Fusion Applications launched 2011 with process-flow architecture as core design; prediction proved correct `[ps=-1]`
+- [OBS-008] SAP referenced as benchmark for process-oriented enterprise software approach `[ps=-1]`
+- [OBS-009] SAP S/4HANA adopted process-flow and simplified data model as core architecture; prediction directionally correct `[ps=-1]`
+- [OBS-010] CRM identified as key domain requiring process-flow orientation alongside ERP `[ps=-1]`

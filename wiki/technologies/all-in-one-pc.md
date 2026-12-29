@@ -12,7 +12,7 @@ era: "1999-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "current"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Gateway high-end all-in-one media center + eMachines low-end = full-line HP competitor `[ps=2]` — [[study-dct-gateway-acquires-emachines-2004-03]]
+- Gateway high-end all-in-one media center + eMachines low-end = full-line HP competitor `[ps=4]` — [[study-dct-gateway-acquires-emachines-2004-03]]

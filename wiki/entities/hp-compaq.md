@@ -12,9 +12,9 @@ status: "merged"
 successor: ""
 years_active: "1939-2015"
 occurrence_count: 6
-prescience_max: 0.0
-prescience_mean: null
-prescience_obs_count: 1
+prescience_max: 5.0
+prescience_mean: 3.88
+prescience_obs_count: 35
 ---
 
 # Hewlett-Packard / Compaq
@@ -37,23 +37,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- part of benchmark group post-merger `[ps=0]` — [[study-2002-it-spending-shows-encouraging-signs-0d61cd]]
-- According to Aberdeen research, Itanium will be successful. — [[study-09010002-18ee8a]]
-- Aberdeen recommends that the port of Tru64 UNIX to Itanium should not be completed and HP/Compaq should quickly develop a plan to migrate Tru64 UNIX users to HP-UX. — [[study-09010002-18ee8a]]
-- Aberdeen recommends that the port of OpenVMS to Itanium should not be completed and HP/Compaq should focus on using existing customer relationships to become the preferred platform vendor for OpenVMS customers wanting to jump to a more contemporary platform. — [[study-09010002-18ee8a]]
-- Aberdeen recommends that HP/Compaq should complete the port of NonStop Kernel to Itanium because this technology has little credible competition now that Stratus is no longer a serious player and cannot be replaced by HP-UX. — [[study-09010002-18ee8a]]
-- Without the NonStop Kernel port to Itanium, the new HP/Compaq will lose this market and the high margins that come with it to IBM, as well as damage relationships established at household name customers like Nasdaq. — [[study-09010002-18ee8a]]
-- Aberdeen concludes that the HP marketing organization should take the lead for the remaining server OSs because it has focused on Itanium over the past year and has functioning marketing programs in place. — [[study-09010002-18ee8a]]
-- Aberdeen concludes that the high-end/Unix OS strategy that HP/Compaq develops should be formulated quickly to remove confusion, as any hesitation will make it easier for IBM and Sun to migrate Tru64 UNIX and OpenVMS users to their Unix platforms. — [[study-09010002-18ee8a]]
-- Aberdeen sees no viable long-term future in an HP/Compaq without a healthy PC business. — [[study-09010005-d36601]]
-- On a worldwide basis, the new HP will have about 19% market share and the number one position, beating current number-one Dell by 5 to 6 market share points. — [[study-09010005-d36601]]
-- Compaq and HP together have a complete product line that allows the new HP to attack both mass and niche markets globally — the only PC company with such an ability. — [[study-09010005-d36601]]
-- No other IT supplier is going after the digital home with the HP/Compaq vision and focus. — [[study-09010005-d36601]]
-- A ruthless cost-reducing integration plan could cut billions more from cost of goods sold for the combined HP/Compaq. — [[study-09010005-d36601]]
-- Aberdeen Group judges that combined HP and Compaq storage could become a net plus to IT buyers, provided the right storage moves are made sooner rather than later. — [[study-09010006-f43488]]
-- Aberdeen Group recommends that HP/Compaq should continue to source its enterprise disk storage systems from Hitachi Ltd. — [[study-09010006-f43488]]
-- Aberdeen Group recommends that StorageApps should be the survivor over Compaq's VersaStor in the virtualization space. — [[study-09010006-f43488]]
-- Aberdeen Group concludes that overall the HP/Compaq merger could bring a better storage world for the IT buyer, with customers realizing virtualization and IP-based storage networking benefits far sooner. — [[study-09010006-f43488]]
-- HP and Compaq customers are worried, believing the new HP will concentrate inwardly on the complex internal-integration challenges. — [[study-09010008-931106]]
-- Deciding what products and services to keep, and then communicating effectively with those concerned, but loyal, customers should be job #1. — [[study-09010008-931106]]
-- Both HP and Compaq are working with Intel's 64-bit Itanium microprocessor as a common architecture for future Windows and Unix operating environments. — [[study-09010008-931106]]
+- Aberdeen recommends that HP/Compaq should complete the port of NonStop Kernel to Itanium because this technology has little credible competition now that Stratus is no longer a serious player and cannot be replaced by HP-UX. `[ps=5]` — [[study-09010002-18ee8a]]
+- A ruthless cost-reducing integration plan could cut billions more from cost of goods sold for the combined HP/Compaq. `[ps=5]` — [[study-09010005-d36601]]
+- Aberdeen Group recommends that HP/Compaq should continue to source its enterprise disk storage systems from Hitachi Ltd. `[ps=5]` — [[study-09010006-f43488]]
+- Deciding what products and services to keep, and then communicating effectively with those concerned, but loyal, customers should be job #1. `[ps=5]` — [[study-09010008-931106]]
+- The product overlap and organizational integration issues will be significant. `[ps=5]` — [[study-09010008-931106]]
+- The road to merger success requires sustained outward focus on customers through the transition, and deciding what products and services to keep then communicating effectively with loyal but concerned customers is job #1. `[ps=5]` — [[study-written-hp-compaq-kastner-insight1-753142]]
+- The combined marketing departments have a Herculean – but not impossible – job of articulating to customers why the new HP is more than the sum of its parts. `[ps=5]` — [[study-written-hp-compaq-kastner-insight1-753142]]
+- A lot of retraining will be necessary for the sales force, and the delicate balance between enterprise sales, channels and dealers, and consumer retail must be carefully aligned to avoid conflicts. `[ps=5]` — [[study-written-hp-compaq-kastner-insight1-753142]]
+- Given the early customer concerns, immediate steps are needed even prior to the merger completion to assure continued strong customer support. `[ps=5]` — [[study-written-hp-compaq-kastner-insight1-753142]]
+- Aberdeen recommends that the port of Tru64 UNIX to Itanium should not be completed and HP/Compaq should quickly develop a plan to migrate Tru64 UNIX users to HP-UX. `[ps=4]` — [[study-09010002-18ee8a]]
+- Aberdeen concludes that the high-end/Unix OS strategy that HP/Compaq develops should be formulated quickly to remove confusion, as any hesitation will make it easier for IBM and Sun to migrate Tru64 UNIX and OpenVMS users to their Unix platforms. `[ps=4]` — [[study-09010002-18ee8a]]
+- Compaq and HP together have a complete product line that allows the new HP to attack both mass and niche markets globally — the only PC company with such an ability. `[ps=4]` — [[study-09010005-d36601]]
+- Aberdeen Group judges that combined HP and Compaq storage could become a net plus to IT buyers, provided the right storage moves are made sooner rather than later. `[ps=4]` — [[study-09010006-f43488]]
+- The combination of HP and Compaq could indeed create a powerhouse as management argues. `[ps=4]` — [[study-09010008-931106]]
+- The services organization will be much more comparable to IBM's Global Services, and better able to provide higher level services to more global clients. `[ps=4]` — [[study-09010008-931106]]
+- For the next two years, and likely longer, HP/Compaq must keep a high touch and outward focus on its customers, otherwise the winners will surely be Dell, IBM, and Sun. `[ps=4]` — [[study-09010008-931106]]
+- Given early customer concerns, immediate steps are needed prior to acquisition completion to ensure continued strong customer support. `[ps=4]` — [[study-09010008-931106]]
+- While sales and marketing expense may seem like obvious overhead to cost-cutting bean-counters, spending money on quality programs and retraining the sales force offer a better prescription for integration success. `[ps=4]` — [[study-09010008-931106]]
+- Aberdeen believes customers are confused and worried that there is a merger emphasis on more — more products, more customers, more employees, and more redundancy — rather than better. `[ps=4]` — [[study-written-hp-compaq-kastner-insight1-753142]]
+- The combined services organization will be much more comparable to IBM's Global Services, and better able to provide higher-level services to more global clients. `[ps=4]` — [[study-written-hp-compaq-kastner-insight1-753142]]

@@ -25,9 +25,9 @@ prescience_obs_count: 5
 ## Top observations
 
 - Question is not will it grow but how fast `[ps=5]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
-- IC will grow explosively; real question is how fast `[ps=5]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
-- Confirmed: global e-commerce exceeded $6.38T by 2024; grew from near-zero in 1997 `[ps=5]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
 - Assess and evaluate EC and IC supplier technologies `[ps=0]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
 - Map organizational requirements to supplier product functionality `[ps=0]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
+- IC will grow explosively; real question is how fast `[ps=-1]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
+- Confirmed: global e-commerce exceeded $6.38T by 2024; grew from near-zero in 1997 `[ps=-1]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
 - Kastner suggests the area to watch for the next killer application to appear will be Internet commerce. — [[study-new-market-winners-144ae4]]
 - Kastner says when someone builds the right Internet commerce application, and the market is confident that it will work and be secure, they will make a fortune. — [[study-new-market-winners-144ae4]]

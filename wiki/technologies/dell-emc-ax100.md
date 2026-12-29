@@ -24,8 +24,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- SATA-based entry-level SANs became standard at workgroup/branch level by 2008. AX100 concept validated and expanded by EMC's later CX4 and VNXe product lines. `[ps=4]` — [[study-dell-storage-profile-2004]]
-- Large companies with many remote sites and small organizations deterred by SAN complexity and cost; AX100 addresses this `[ps=3]` — [[study-dell-storage-profile-2004]]
+- Large companies with many remote sites and small organizations deterred by SAN complexity and cost; AX100 addresses this `[ps=4]` — [[study-dell-storage-profile-2004]]
 - Dell conceived AX100 to meet customers' needs for easier-to-use Fibre Channel system at lower price than CX line `[ps=0]` — [[study-dell-storage-profile-2004]]
 - AX100 scales up to 3 TB on SATA drives; wizard-based setup; dual controllers; mirrored cache `[ps=0]` — [[study-dell-storage-profile-2004]]
 - Up to 3 TB on SATA drives `[ps=0]` — [[study-dell-storage-profile-2004]]
+- SATA-based entry-level SANs became standard at workgroup/branch level by 2008. AX100 concept validated and expanded by EMC's later CX4 and VNXe product lines. `[ps=-1]` — [[study-dell-storage-profile-2004]]

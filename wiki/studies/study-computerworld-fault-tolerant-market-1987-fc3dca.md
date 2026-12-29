@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: 3.4
+prescience_max: 5.0
+prescience_mean: 3.75
 prescience_obs_count: 10
 ---
 
@@ -49,13 +49,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Two big developments: target-market expansion and price/performance pressure on TPS `[ps=4]`
-- [OBS-008] Targeting Unix-based systems at telecom and niche apps like law enforcement `[ps=4]`
-- [OBS-005] Two-man fight: Stratus vs Tandem; IBM on edge unable to land solid punch `[ps=3]`
-- [OBS-006] Recently introduced series of low-cost systems with expandable processor counts `[ps=3]`
-- [OBS-007] $25,000-$45,000 low-cost fault-tolerant POS systems `[ps=3]`
+- [OBS-004] Two big developments: target-market expansion and price/performance pressure on TPS `[ps=5]`
+- [OBS-005] Two-man fight: Stratus vs Tandem; IBM on edge unable to land solid punch `[ps=5]`
+- [OBS-003] $1B in 1987, $1.2B by 1990 (more conservative) `[ps=4]`
+- [OBS-002] U.S. fault-tolerant market $2B in 1987, growing 40-50% per year through 1990 `[ps=1]`
 - [OBS-001] Pete Kastner, manager of marketing development at Stratus `[ps=0]`
 - [OBS-009] banking, telecommunications, manufacturing, federal government `[ps=0]`
 - [OBS-010] Telephone-network trouble monitoring; battery backup; FT system core `[ps=0]`
-- [OBS-002] U.S. fault-tolerant market $2B in 1987, growing 40-50% per year through 1990 `[ps=-1]`
-- [OBS-003] $1B in 1987, $1.2B by 1990 (more conservative) `[ps=-1]`
+- [OBS-006] Recently introduced series of low-cost systems with expandable processor counts `[ps=-1]`
+- [OBS-007] $25,000-$45,000 low-cost fault-tolerant POS systems `[ps=-1]`
+- [OBS-008] Targeting Unix-based systems at telecom and niche apps like law enforcement `[ps=-1]`

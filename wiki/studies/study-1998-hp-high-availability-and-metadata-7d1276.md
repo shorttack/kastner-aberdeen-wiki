@@ -16,11 +16,11 @@ source_file: "1998 HP high availability and metadata.pdf"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 3.47
 prescience_obs_count: 35
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-002] credible `[ps=5]`
+- [OBS-026] critical-for-end-to-end `[ps=5]`
+- [OBS-004] defendable-and-sustainable `[ps=4]`
 - [OBS-018] broaden-beyond-unix-oltp `[ps=4]`
-- [OBS-031] continued-as-hpe-serviceguard `[ps=4]`
-- [OBS-004] defendable-and-sustainable `[ps=2]`
+- [OBS-023] direct-and-indirect `[ps=4]`
+- [OBS-024] telcos-finance-retail `[ps=4]`
+- [OBS-028] expected-1999 `[ps=4]`
+- [OBS-006] recommended `[ps=3.5]`
+- [OBS-005] average `[ps=3]`
+- [OBS-008] recommended `[ps=3]`
+- [OBS-010] transition-away-recommended `[ps=3]`
+- [OBS-019] longer-term `[ps=3]`
+- [OBS-022] high `[ps=3]`
+- [OBS-025] challenging `[ps=3]`
+- [OBS-012] not-pursued `[ps=2]`
+- [OBS-013] poor-to-fair `[ps=2]`
 - [OBS-001] 40 `[ps=0]`
-- [OBS-002] credible `[ps=0]`
 - [OBS-003] 12-18 `[ps=0]`
-- [OBS-005] average `[ps=0]`
-- [OBS-006] recommended `[ps=0]`
 - [OBS-007] unavailable `[ps=0]`
-- [OBS-008] recommended `[ps=0]`
 - [OBS-009] did-not-occur `[ps=0]`
-- [OBS-010] transition-away-recommended `[ps=0]`
 - [OBS-011] low-among-executives `[ps=0]`
-- [OBS-012] not-pursued `[ps=0]`
-- [OBS-013] poor-to-fair `[ps=0]`
 - [OBS-014] absent `[ps=0]`
 - [OBS-015] rack-mounted-clusters-only `[ps=0]`
 - [OBS-016] not-pursued `[ps=0]`
 - [OBS-017] installed-base-only `[ps=0]`
-- [OBS-019] longer-term `[ps=0]`
-- [OBS-020] confirmed-gradual `[ps=0]`
-- [OBS-021] high `[ps=0]`
-- [OBS-022] high `[ps=0]`
-- [OBS-023] direct-and-indirect `[ps=0]`
-- [OBS-024] telcos-finance-retail `[ps=0]`

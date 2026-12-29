@@ -12,7 +12,7 @@ era: "2002-2004"
 lifecycle_at_study: "new"
 lifecycle_current: "end-of-life"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Windows XP Pro Service Pack 1 is out in the field and working well indeed. No stability problems here. It's a great client operating system on today's more powerful desktops and laptops. `[ps=4]` — [[study-pc-refresh-or-refurb-smb-computing-6-37f090]]
+- Windows XP Pro Service Pack 1 is out in the field and working well indeed. No stability problems here. It's a great client operating system on today's more powerful desktops and laptops. `[ps=5]` — [[study-pc-refresh-or-refurb-smb-computing-6-37f090]]

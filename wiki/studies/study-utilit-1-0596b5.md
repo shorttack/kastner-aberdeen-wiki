@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.83
+prescience_mean: 4.17
 prescience_obs_count: 20
 ---
 
@@ -53,18 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Mature; new versions of controls systems will link to heterogeneous environments for ERP purposes `[ps=5]`
-- [OBS-008] Will ultimately become essential; moving from paper to e-commerce with real-time transactions `[ps=5]`
+- [OBS-006] Utilities will gradually integrate existing specialized apps over networks using new infrastructures and ERP `[ps=5]`
+- [OBS-010] Cost control needs from deregulation plus customizable app suites incentivize shift from proprietary `[ps=5]`
+- [OBS-011] Make sense because utilities have facilities and expertise giving head start in telecom business `[ps=5]`
 - [OBS-003] Conservative; many will wait until forced by deregulation; some will then outsource `[ps=4]`
-- [OBS-005] Provide new distribution mechanism feeding back-end billing and operational support; strategic IT asset `[ps=4]`
-- [OBS-006] Utilities will gradually integrate existing specialized apps over networks using new infrastructures and ERP `[ps=4]`
-- [OBS-010] Cost control needs from deregulation plus customizable app suites incentivize shift from proprietary `[ps=4]`
+- [OBS-004] Essential for marketers and distributors; regulated utilities with archaic systems must aggressively compete `[ps=4]`
+- [OBS-008] Will ultimately become essential; moving from paper to e-commerce with real-time transactions `[ps=4]`
 - [OBS-018] Must leverage existing industry competencies; offer integration/outsourcing; provide pre-packaged object-based solutions `[ps=4]`
-- [OBS-019] Utilities selling generation assets; ISOs overseeing regional power markets; next-hour trading `[ps=4]`
+- [OBS-007] Mature; new versions of controls systems will link to heterogeneous environments for ERP purposes `[ps=3.5]`
 - [OBS-002] Utilities going same route as banking telecommunications and transportation `[ps=3]`
-- [OBS-004] Essential for marketers and distributors; regulated utilities with archaic systems must aggressively compete `[ps=3]`
-- [OBS-009] Real-time operational systems (EMS) raise most dire Y2K possibilities; driving system replacement `[ps=3]`
-- [OBS-011] Make sense because utilities have facilities and expertise giving head start in telecom business `[ps=3]`
 - [OBS-001] $300 billion+ `[ps=0]`
 - [OBS-012] Strong global presence; unique position to support large facilities engineering contracts with IT `[ps=0]`
 - [OBS-013] Well-positioned to sell/integrate software; strategic consultant for restructuring decisions `[ps=0]`
@@ -73,3 +70,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-016] Growing very rapidly; best for AS/400 users; well-suited for mid-sized T&D companies `[ps=0]`
 - [OBS-017] Increasingly popular; playing important role in integration and data conversion projects involving multiple suppliers `[ps=0]`
 - [OBS-020] Partnered to market transmission trading service for utilities; IBM is lead integrator for Western Exchange `[ps=0]`
+- [OBS-005] Provide new distribution mechanism feeding back-end billing and operational support; strategic IT asset `[ps=-1]`
+- [OBS-009] Real-time operational systems (EMS) raise most dire Y2K possibilities; driving system replacement `[ps=-1]`
+- [OBS-019] Utilities selling generation assets; ISOs overseeing regional power markets; next-hour trading `[ps=-1]`

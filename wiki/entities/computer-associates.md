@@ -13,7 +13,7 @@ successor: "Broadcom Inc. (November 2018); rebranded as CA Technologies then Bro
 years_active: "1976-present"
 occurrence_count: 75
 prescience_max: 5.0
-prescience_mean: 2.92
+prescience_mean: 3.58
 prescience_obs_count: 134
 ---
 
@@ -55,23 +55,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- CA revenues grew to $6.1B by 2000; Unicenter reached one-quarter of overall revenue; however CA faced major accounting fraud scandal 2004-2006; HP OpenView not permanently displaced; Tivoli remained competitive; CA acquired by Broadcom 2018 for $18.9B `[ps=5]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
-- CA Technologies acquired by Broadcom for $18.9B in 2018; many CA products discontinued or reduced support `[ps=5]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
-- Multiple executives convicted of securities fraud related to premature revenue recognition `[ps=5]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
-- CA Technologies (renamed 2010) acquired by Broadcom 2018 for $18.9B — ending CA's independent existence after the 2001 governance reform package failed to prevent further upheaval `[ps=5]` — [[study-eweek-ca-team-victorious-proxy-fight-200-c424f4]]
+- Framework will become de facto enterprise management standard; Unicenter TNG will earn industry leadership position and competitors' respect `[ps=5]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
+- CA ITRM is positioned as the solution for IT-as-business; implies CA will be dominant ITSM vendor `[ps=5]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
+- New CA identity will be validated by customer satisfaction improvement `[ps=5]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
+- CA-Unicenter Internet Commerce Enabled (ICE) exemplifies trend toward enterprise-class systems management of internet computing `[ps=5]` — [[study-aberdeen-1996-computer-telephony-integration]]
 - CA Technologies acquired by Broadcom in 2018 for USD 18.9B; systems-management brands dispersed or retired `[ps=5]` — [[study-management-heavies-seek-broader-base-8-723197]]
-- Library of all collected device information including version, release category, planning/upgrade/expansion properties `[ps=4]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
-- Calendar-based job scheduling for cross-platform automated operations `[ps=4]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
-- Active server-based scanning at email/attachment entry point; monitors shared folders `[ps=4]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
-- CA Technologies acquired by Broadcom for $18.9B in 2018; CA security products did not dominate market; CrowdStrike, Palo Alto Networks prevailed `[ps=4]` — [[study-2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413]]
 - Running IT as unified business is difficult due to diversity of objectives and systems across IT operations, Help Desk, and Accounting `[ps=4]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
-- Aberdeen research provided free to readers; Aberdeen shares registration details with sponsors `[ps=4]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
-- Aberdeen field experience at odds with NY Times negative view of Computer Associates viability `[ps=4]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
-- CA-Unicenter Internet Commerce Enabled (ICE) exemplifies trend toward enterprise-class systems management of internet computing `[ps=4]` — [[study-aberdeen-1996-computer-telephony-integration]]
-- CA sales force does not understand the Unix world well `[ps=4]` — [[study-cab199-1-2-0cb163]]
-- OPENROAD left customers with character 4GL behind — incompatible environment `[ps=4]` — [[study-cab199-1-2-0cb163]]
 - CA-Ingres is number four in RDBMS and trailing `[ps=4]` — [[study-cab199-1-2-0cb163]]
+- 'Ask for the #1 product by name' branding stage `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
 - instrument name-brand first-tier business apps for Unicenter management `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
-- establish a partner-run national fault-response center for small companies `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
-- new support model for unserved small companies via partners `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
-- New plan lets customers sign long-term contracts but add or subtract specific packages — subscription-flexibility ahead of its time `[ps=4]` — [[study-eweek-ca-team-victorious-proxy-fight-200-c424f4]]
+- aggressive worldwide VAR program for lower/middle-tier markets `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
+- can tie computing resources together — past, present, and future `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
+- CIOs hold service contracts with user orgs; Unicenter can raise service levels, scale, cut costs `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
+-  `[ps=4]` — [[study-caunic-ltr98-80140d]]
+-  `[ps=4]` — [[study-caunic-ltr98-80140d]]
+-  `[ps=4]` — [[study-caunic-ltr98-80140d]]
+- Customer Lane: 'I've seen they're a little more willing to negotiate contracts. And I've got no complaints about CA support.' `[ps=4]` — [[study-eweek-ca-team-victorious-proxy-fight-200-c424f4]]
+- Long-standing CA reputation problem with customers was substantially reduced by mid-2001. `[ps=4]` — [[study-letter-to-sanjay-kumar-ca-world-2001-d60b1b]]
+- Uninformed press still operating from 'old, bad CA' mindset; Kastner recommends quietly focused PR campaign to mitigate over time. `[ps=4]` — [[study-letter-to-sanjay-kumar-ca-world-2001-d60b1b]]
+- Behind Oracle, Sybase, and Informix; not much of market factor outside installed base; hard to sell as number four `[ps=4]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
+- Unlike Computer Associates and Informix (later Aberdeen clients), no one from Prime ever went to jail for cooking the books. `[ps=4]` — [[study-volume-1-ch04-prime-computer-1979-1981]]

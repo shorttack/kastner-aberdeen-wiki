@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Oracle Fusion Applications launched 2011 as next-generation cloud-native replacement for E-Business Suite and PeopleSoft `[ps=3]` — [[study-2026-kastner-oracle-longitudinal]]
-- Oracle process-model-driven Fusion applications expected next year (2007) `[ps=3]` — [[study-ma-ibm-webify-5e0d4b]]
+- Oracle process-model-driven Fusion applications expected next year (2007) `[ps=1]` — [[study-ma-ibm-webify-5e0d4b]]

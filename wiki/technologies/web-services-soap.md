@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Web services technology promises flexible integration across internal apps and external partners; many firms stand to benefit `[ps=5]` — [[study-lansa-composer-powerpoint-9f4257]]
-- Jupiter Research analysts report 82% of executives say their companies use web services in some capacity — Jupiter warns the term has been bandied about so much it has reached 'hysteria levels.' `[ps=4]` — [[study-tech-forecasts-idc-keeps-score-114e08]]
+- Jupiter Research analysts report 82% of executives say their companies use web services in some capacity — Jupiter warns the term has been bandied about so much it has reached 'hysteria levels.' `[ps=-1]` — [[study-tech-forecasts-idc-keeps-score-114e08]]

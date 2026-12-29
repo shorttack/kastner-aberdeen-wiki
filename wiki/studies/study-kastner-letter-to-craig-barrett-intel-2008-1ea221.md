@@ -16,11 +16,11 @@ source_file: "Craig-Barrett-Intel-letter-June-2008.rtf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: 4.38
 prescience_obs_count: 16
 ---
 
@@ -53,19 +53,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Two Haitian cities: total AC power grid failures at least once a day, at random times, duration minutes to hours `[ps=5]`
-- [OBS-015] OLPC Foundation wound down by 2014; XO tablet failed; project achieved <3M units vs 150M target `[ps=5]`
-- [OBS-007] Third world demand for Microsoft software surprisingly high due to job-skill development `[ps=4]`
-- [OBS-009] Child laptops (EePC, ClassMate, OLPC) of lower demand/interest than desktops in third world `[ps=4]`
+- [OBS-007] Third world demand for Microsoft software surprisingly high due to job-skill development `[ps=5]`
+- [OBS-001] Kastner 'strongly concurs with Intel's efforts through ClassMate PC, Intel Teach, and market-driven products aimed at the next billion' `[ps=4.5]`
 - [OBS-010] Limited screen real estate (less than VGA) is a usability problem `[ps=4]`
-- [OBS-012] Concern for theft/loss; lack of capital for loss replacement drives preference for desktops `[ps=3]`
-- [OBS-013] Classroom PCs must come without IT infrastructure — no trained admins available `[ps=3]`
-- [OBS-014] Intel should grow trained IT staff as third-world PC market evolves `[ps=3]`
-- [OBS-016] Intel ClassMate PC discontinued ~2012 `[ps=3]`
-- [OBS-001] Kastner 'strongly concurs with Intel's efforts through ClassMate PC, Intel Teach, and market-driven products aimed at the next billion' `[ps=2]`
-- [OBS-006] Integrate UPS into PC power supply for emerging markets: filtered DC power + ride-through `[ps=2]`
-- [OBS-008] Deliberate moves away from Microsoft in first and second world (e.g., EC) `[ps=2]`
+- [OBS-014] Intel should grow trained IT staff as third-world PC market evolves `[ps=4]`
 - [OBS-003] Five 3-year-old Dell Dimension computers all dead with motherboard failures `[ps=0]`
 - [OBS-004] 20-PC classroom in Jacmel, Haiti required $25K installed infrastructure (35 Kw diesel, industrial AC, overhead cable, UPS per seat) `[ps=0]`
 - [OBS-005] Additional $10K fundraising for solar-powered battery bank and inverter `[ps=0]`
+- [OBS-006] Integrate UPS into PC power supply for emerging markets: filtered DC power + ride-through `[ps=0]`
 - [OBS-011] Plurality want desktops with large (19") LCDs to sit two students per PC `[ps=0]`
+- [OBS-002] Two Haitian cities: total AC power grid failures at least once a day, at random times, duration minutes to hours `[ps=-1]`
+- [OBS-008] Deliberate moves away from Microsoft in first and second world (e.g., EC) `[ps=-1]`
+- [OBS-009] Child laptops (EePC, ClassMate, OLPC) of lower demand/interest than desktops in third world `[ps=-1]`
+- [OBS-012] Concern for theft/loss; lack of capital for loss replacement drives preference for desktops `[ps=-1]`
+- [OBS-013] Classroom PCs must come without IT infrastructure — no trained admins available `[ps=-1]`
+- [OBS-015] OLPC Foundation wound down by 2014; XO tablet failed; project achieved <3M units vs 150M target `[ps=-1]`
+- [OBS-016] Intel ClassMate PC discontinued ~2012 `[ps=-1]`

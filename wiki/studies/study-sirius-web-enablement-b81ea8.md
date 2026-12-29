@@ -16,11 +16,11 @@ source_file: "1997 Sirius – The Case For Web Enablement By Mainframe Upgrade p
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.33
 prescience_obs_count: 12
 ---
 
@@ -54,14 +54,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-004] Upgrade in place — web-enable mainframe application while keeping it on mainframe `[ps=5]`
-- [OBS-005] Paradoxically positive — made it easier to keep and web-enable mainframe apps rather than replace them `[ps=5]`
-- [OBS-008] Acquired by Rocket Software in November 2012 for undisclosed sum; products continued under Rocket M204 brand `[ps=5]`
-- [OBS-009] IBM mainframe (z/OS) remains in active production at major banks and government agencies nearly 30 years after study `[ps=5]`
-- [OBS-012] Computer Corporation of America acquired by Rocket Software in March 2010; Model 204 rebranded as Rocket M204 `[ps=5]`
-- [OBS-002] Rewrite — write application from scratch on Web server `[ps=4]`
+- [OBS-007] Product expected to improve and gain adoption for mainframe web-enablement `[ps=5]`
+- [OBS-005] Paradoxically positive — made it easier to keep and web-enable mainframe apps rather than replace them `[ps=4]`
+- [OBS-006] Migration or rewriting results in applications that are less scalable and robust than original mainframe apps `[ps=4]`
 - [OBS-010] Senior IS managers should reconsider rewriting or migrating mainframe apps; use new mainframe-software tools to web-enable in place `[ps=4]`
 - [OBS-011] In-place web-enablement offers cost-effective Internet connectivity with minimal impact on production environment `[ps=4]`
-- [OBS-001] Tools arriving and improving; Janus Web Server cited as key example `[ps=3]`
-- [OBS-003] Migrate and upgrade — move mainframe app to web server then web-enable it `[ps=3]`
-- [OBS-007] Product expected to improve and gain adoption for mainframe web-enablement `[ps=3]`
-- [OBS-006] Migration or rewriting results in applications that are less scalable and robust than original mainframe apps `[ps=2]`
+- [OBS-001] Tools arriving and improving; Janus Web Server cited as key example `[ps=-1]`
+- [OBS-002] Rewrite — write application from scratch on Web server `[ps=-1]`
+- [OBS-003] Migrate and upgrade — move mainframe app to web server then web-enable it `[ps=-1]`
+- [OBS-008] Acquired by Rocket Software in November 2012 for undisclosed sum; products continued under Rocket M204 brand `[ps=-1]`
+- [OBS-009] IBM mainframe (z/OS) remains in active production at major banks and government agencies nearly 30 years after study `[ps=-1]`
+- [OBS-012] Computer Corporation of America acquired by Rocket Software in March 2010; Model 204 rebranded as Rocket M204 `[ps=-1]`

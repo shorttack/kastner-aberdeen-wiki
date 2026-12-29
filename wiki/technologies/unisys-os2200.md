@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- ClearPath OS 2200 and MCP remain in active production; ClearPath Forward product line updated through 2024; OS 2200 deployed on AWS June 2025 `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
-- ClearPath HMP provides effective architecture for modernization; gives 8,500+ customers clear path to multi-tier applications of the future `[ps=-1]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- ClearPath HMP provides effective architecture for modernization; gives 8,500+ customers clear path to multi-tier applications of the future `[ps=5]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]
+- ClearPath OS 2200 and MCP remain in active production; ClearPath Forward product line updated through 2024; OS 2200 deployed on AWS June 2025 `[ps=-1]` — [[study-aberdeen-1996-unisys-clears-path-a-series-os2200]]

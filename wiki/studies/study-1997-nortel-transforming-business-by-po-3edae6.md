@@ -19,7 +19,7 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: 3.0
 prescience_obs_count: 21
 ---
@@ -53,24 +53,24 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] Accounting fraud discovered 2003-2004; executives fired and charged; $6B+ revenue misreported 1998-2003 `[ps=5]`
-- [OBS-013] IP/Ethernet/MPLS displaced ATM for most enterprise and carrier applications by mid-2000s `[ps=5]`
-- [OBS-017] Cisco became the dominant enterprise networking vendor; Nortel collapsed `[ps=5]`
-- [OBS-011] Approximately 60,000-70,000 employees at time of study (pre-peak) `[ps=4]`
-- [OBS-015] Nortel Magellan Passport enables true multimedia network carrying voice, data, and video for telemedicine `[ps=4]`
-- [OBS-019] Network services becoming carrier/WAN-centric; NSP market emerging `[ps=4]`
-- [OBS-008] Nortel filed for bankruptcy January 14, 2009; liquidated by end of 2009 `[ps=3]`
+- [OBS-002] Magellan ATM/Frame Relay switches #1 in multimedia networking `[ps=4]`
+- [OBS-001] World leader in end-to-end multimedia network solutions in the Integrated Enterprise `[ps=3]`
+- [OBS-012] ATM will consolidate multimedia (voice/data/video) traffic on enterprise and carrier backbones `[ps=3]`
+- [OBS-014] Six sigma (99.999%) reliability required for multimedia calls and carrier networks `[ps=3]`
 - [OBS-016] Cisco lacks integrated LAN/WAN ATM solutions and end-to-end integration capability `[ps=3]`
-- [OBS-018] Many large enterprises facing make vs. buy decision on WAN management `[ps=3]`
-- [OBS-001] World leader in end-to-end multimedia network solutions in the Integrated Enterprise `[ps=2]`
-- [OBS-002] Magellan ATM/Frame Relay switches #1 in multimedia networking `[ps=2]`
+- [OBS-020] Computer Telephony Integration as Nortel competitive advantage vs. routing-only vendors `[ps=3]`
 - [OBS-007] Nortel well-positioned as market leader; best-of-breed benchmark for networking industry `[ps=2]`
-- [OBS-012] ATM will consolidate multimedia (voice/data/video) traffic on enterprise and carrier backbones `[ps=2]`
-- [OBS-014] Six sigma (99.999%) reliability required for multimedia calls and carrier networks `[ps=2]`
-- [OBS-020] Computer Telephony Integration as Nortel competitive advantage vs. routing-only vendors `[ps=2]`
-- [OBS-021] Nortel-Sun Microsystems partnership for next-generation multimedia client-server telephones `[ps=2]`
-- [OBS-004] Data traffic surpassed voice traffic on world's networks for first time in 1996 `[ps=1]`
 - [OBS-003] 2,000 professionals (80% engineers) in 100 countries `[ps=0]`
 - [OBS-005] $435,000 per year in reduced line costs for 1,600-user 10-county frame relay network `[ps=0]`
 - [OBS-006] 24-36 months payback for Nortel Magellan multimedia network `[ps=0]`
 - [OBS-010] $297-400 billion peak market cap; ~35-38% of Toronto Stock Exchange `[ps=0]`
+- [OBS-019] Network services becoming carrier/WAN-centric; NSP market emerging `[ps=0]`
+- [OBS-004] Data traffic surpassed voice traffic on world's networks for first time in 1996 `[ps=-1]`
+- [OBS-008] Nortel filed for bankruptcy January 14, 2009; liquidated by end of 2009 `[ps=-1]`
+- [OBS-009] Accounting fraud discovered 2003-2004; executives fired and charged; $6B+ revenue misreported 1998-2003 `[ps=-1]`
+- [OBS-011] Approximately 60,000-70,000 employees at time of study (pre-peak) `[ps=-1]`
+- [OBS-013] IP/Ethernet/MPLS displaced ATM for most enterprise and carrier applications by mid-2000s `[ps=-1]`
+- [OBS-015] Nortel Magellan Passport enables true multimedia network carrying voice, data, and video for telemedicine `[ps=-1]`
+- [OBS-017] Cisco became the dominant enterprise networking vendor; Nortel collapsed `[ps=-1]`
+- [OBS-018] Many large enterprises facing make vs. buy decision on WAN management `[ps=-1]`
+- [OBS-021] Nortel-Sun Microsystems partnership for next-generation multimedia client-server telephones `[ps=-1]`

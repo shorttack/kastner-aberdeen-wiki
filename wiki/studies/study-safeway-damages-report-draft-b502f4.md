@@ -16,11 +16,11 @@ source_file: "Safeway-Damages-Report-01-Draft-2003-12.doc-2.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.88
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 40
 ---
 
@@ -53,23 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-024] Teradata spun off from NCR as independent company in 2007; became publicly traded on NYSE `[ps=5]`
-- [OBS-037] Teradata remains active as independent company in 2025; shifted to cloud (Teradata Vantage) but faces competition from Snowflake and Databricks `[ps=5]`
-- [OBS-011] Planned application rollouts delayed by the incident — opportunity cost beyond direct damages `[ps=4]`
-- [OBS-012] Risk of permanent loss of data confidence — users may not trust data warehouse outputs after corruption event `[ps=4]`
-- [OBS-014] Business interruption during recovery — grocery retail operations depend on daily/weekly data cycles `[ps=4]`
-- [OBS-016] Inability to evolve the system during recovery period — platform frozen while competitors advanced `[ps=4]`
-- [OBS-023] Sun Microsystems acquired by Oracle in 2010 for $7.4B — SPARC platform eventually discontinued `[ps=4]`
-- [OBS-027] Walmart operated the world's largest Teradata system — Safeway benchmarked its DW ambitions against Walmart and Kroger `[ps=4]`
-- [OBS-028] Used Teradata equipment had limited resale market — replacement cost significantly exceeds residual value `[ps=4]`
-- [OBS-029] Safeway was building an Operational Data Store (Class 3 applications) for real-time retail data — most advanced tier of DW deployment `[ps=4]`
-- [OBS-035] Data warehouse is a strategic asset — loss or degradation would permanently impair Safeway's competitive position in grocery retail `[ps=4]`
-- [OBS-038] Damages calculated using three-tier methodology: direct recovery costs; direct replacement costs; business interruption costs — standard approach for IT disaster claims `[ps=4]`
-- [OBS-040] Safeway's DW investment trajectory — from $10.2M initial to $16.7M total — demonstrated increasing strategic commitment to analytics-driven retail `[ps=4]`
-- [OBS-013] Risk of undetected data loss — some corrupted data may not be identified until much later `[ps=3]`
-- [OBS-022] Informix acquired by IBM in 2001 for $1B — validating Safeway's decision to migrate away `[ps=3]`
-- [OBS-036] Teradata platform expected to remain the leading purpose-built data warehouse for large-scale retail analytics `[ps=3]`
-- [OBS-039] Expert opinion: full replacement preferred over repair due to data integrity concerns and risk of latent hardware damage from fire suppression chemicals `[ps=3]`
+- [OBS-036] Teradata platform expected to remain the leading purpose-built data warehouse for large-scale retail analytics `[ps=4]`
+- [OBS-012] Risk of permanent loss of data confidence — users may not trust data warehouse outputs after corruption event `[ps=3]`
 - [OBS-001] $1.226 billion Teradata division revenue `[ps=0]`
 - [OBS-002] Approximately 700 Teradata systems installed worldwide; ~100 new systems per year `[ps=0]`
 - [OBS-003] 40-node Teradata system by February 2002; original 28 nodes bought January 2000, 6 added July 2001, 4 more bought October 2001 `[ps=0]`
@@ -78,3 +63,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-006] Inergen fire suppression system discharged on February 6 2002 at Consonus Salt Lake City data center `[ps=0]`
 - [OBS-007] 144+ hours of complete system downtime following the fire suppression discharge `[ps=0]`
 - [OBS-008] 111 hours of degraded performance after initial recovery `[ps=0]`
+- [OBS-009] 359.5 person-hours of IT staff time for incident recovery `[ps=0]`
+- [OBS-010] Multiple applications required partial or complete rewrites after data corruption from the incident `[ps=0]`
+- [OBS-013] Risk of undetected data loss — some corrupted data may not be identified until much later `[ps=0]`
+- [OBS-014] Business interruption during recovery — grocery retail operations depend on daily/weekly data cycles `[ps=0]`
+- [OBS-015] Risk of losing NCR maintenance coverage — incident may have voided warranty or maintenance terms `[ps=0]`
+- [OBS-016] Inability to evolve the system during recovery period — platform frozen while competitors advanced `[ps=0]`
+- [OBS-017] $1,311,542.76 in direct recovery costs (labor; hardware repair/replacement; emergency services) `[ps=0]`
+- [OBS-018] $11,742,608.18 in direct replacement costs (new hardware; new software; migration; installation) `[ps=0]`
+- [OBS-019] $2,939,903.00 in business interruption damages (lost productivity; delayed projects; opportunity cost) `[ps=0]`
+- [OBS-020] $15,994,053.94 total damages claimed (direct recovery + direct replacement + business interruption) `[ps=0]`
+- [OBS-021] Safeway migrated from Informix/Sun to Teradata due to Informix performance limitations and Sun hardware constraints `[ps=0]`
+- [OBS-025] Safeway acquired by Albertsons/Cerberus Capital Management in 2015 for $9.4B `[ps=0]`
+- [OBS-026] Safeway's Teradata implementation was among the more sophisticated in grocery retail — 25+ applications across 3 tiers `[ps=0]`
+- [OBS-030] Trickle feed was a custom Safeway application for real-time data loading into the ODS layer `[ps=0]`
+- [OBS-031] $199,688 in damages attributed to Call Center application recovery and rebuild `[ps=0]`

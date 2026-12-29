@@ -16,11 +16,11 @@ source_file: "IBM-Major-Account-Plan-8.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: null
+prescience_max: 4.5
+prescience_mean: 4.33
 prescience_obs_count: 28
 ---
 
@@ -53,9 +53,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] IBM's revenue run-rate outcomes for the 2001 major account plan are internal proprietary data not publicly available. IBM's total revenue for 2001 was approximately $85.9 billion, declining from $88.4 billion in 2000 due to the dot-com recession. Specific account-level outcomes cannot be verified. `[ps=5]`
+- [OBS-020] Use Linda Sanford lever to rest of IBM executive team; keep her engaged (example: Sept 5 voicemail by Peter offering to brief her on Aberdeen HP-Compaq analysis). `[ps=4.5]`
+- [OBS-023] Try to approach IBM on multiple projects tied to a single IBM initiative: eLiza, pervasive computing, or WebSphere infrastructure. `[ps=4.5]`
 - [OBS-006] Despite lack of success, Aberdeen should continue to invest in marketing to IBM — IBM is a leader or player in virtually all Aberdeen practice areas and is an industry survivor; success could leverage to a dozen or more pods. `[ps=4]`
-- [OBS-023] Try to approach IBM on multiple projects tied to a single IBM initiative: eLiza, pervasive computing, or WebSphere infrastructure. `[ps=3]`
 - [OBS-001] Through six months: $31,000 Aberdeen revenue from IBM versus $491,000 for full year 2000. `[ps=0]`
 - [OBS-002] IBM has been locked down to Aberdeen for new purchase orders for two quarters. `[ps=0]`
 - [OBS-003] Sales executive Cindy Murray was on maternity leave during this period. `[ps=0]`
@@ -73,8 +73,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-017] 2002 revenue mix target: 20% ETI, 35% amplification, 20% retainers, 25% consulting. `[ps=0]`
 - [OBS-018] Goal: get a plan from every practice area manager and execute. `[ps=0]`
 - [OBS-019] Q3/4-2001: Aberdeen corporate capabilities presentation to IBM. `[ps=0]`
-- [OBS-020] Use Linda Sanford lever to rest of IBM executive team; keep her engaged (example: Sept 5 voicemail by Peter offering to brief her on Aberdeen HP-Compaq analysis). `[ps=0]`
 - [OBS-021] Use 20-25% of Cindy's time on IBM through Q1, then measure effectiveness. `[ps=0]`
 - [OBS-022] Use Peter where appropriate in briefings, projects and sales. `[ps=0]`
 - [OBS-024] Attend all IBM analyst conferences and analyst briefings. `[ps=0]`
 - [OBS-025] Brief Linda Sanford quarterly plus ad hoc event conference calls (i.e., HP acquires Compaq). `[ps=0]`
+- [OBS-026] Dedicate 10% of Peter to IBM business development. `[ps=0]`

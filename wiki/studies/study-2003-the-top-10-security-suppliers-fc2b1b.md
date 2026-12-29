@@ -16,11 +16,11 @@ source_file: "2003 The Top 10 Security Suppliers.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 15
 ---
 
@@ -51,13 +51,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-014] Enterprise security division sold to Broadcom for $10.7B in 2019; consumer unit became NortonLifeLock `[ps=5]`
-- [OBS-007] Multi-dimensional: solutions + geographies + channels + industries + channels-to-market `[ps=4]`
-- [OBS-008] Suppliers must grow via multiple solution sectors `[ps=4]`
-- [OBS-009] Suppliers must pursue international geographies `[ps=4]`
-- [OBS-010] Suppliers must leverage multiple channels `[ps=4]`
-- [OBS-012] Suppliers must diversify go-to-market channels `[ps=4]`
-- [OBS-011] Suppliers must target specific industry verticals `[ps=3]`
+- [OBS-008] Suppliers must grow via multiple solution sectors `[ps=5]`
 - [OBS-001] $16.3 billion (products and services) `[ps=0]`
 - [OBS-002] 54% of all spending ($16.3B total) `[ps=0]`
 - [OBS-003] 36% of spending `[ps=0]`
@@ -66,3 +60,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-006] 16% across all solution sectors (now ended) `[ps=0]`
 - [OBS-013] 12% of $6B worldwide security market (#1 per IDC) `[ps=0]`
 - [OBS-015] Worldwide network security appliance and software revenue topped $3.7B in 2004; +30% from 2003 `[ps=0]`
+- [OBS-007] Multi-dimensional: solutions + geographies + channels + industries + channels-to-market `[ps=-1]`
+- [OBS-009] Suppliers must pursue international geographies `[ps=-1]`
+- [OBS-010] Suppliers must leverage multiple channels `[ps=-1]`
+- [OBS-011] Suppliers must target specific industry verticals `[ps=-1]`
+- [OBS-012] Suppliers must diversify go-to-market channels `[ps=-1]`
+- [OBS-014] Enterprise security division sold to Broadcom for $10.7B in 2019; consumer unit became NortonLifeLock `[ps=-1]`

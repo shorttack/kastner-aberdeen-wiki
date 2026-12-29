@@ -12,9 +12,9 @@ era: "1984-1995"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # DEC Ultrix
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Shift from Ultrix to OSF causes the same migration cost as moving to Sun, HP, or IBM — opens the door for competitors — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- Shift from Ultrix to OSF causes the same migration cost as moving to Sun, HP, or IBM — opens the door for competitors `[ps=4]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]

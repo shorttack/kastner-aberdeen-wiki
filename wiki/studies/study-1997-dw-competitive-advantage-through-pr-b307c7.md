@@ -16,11 +16,11 @@ source_file: "1997 dw Competitive Advantage Through Prism Metadata Scalability p
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.55
+prescience_mean: 4.56
 prescience_obs_count: 30
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-023] Prism stock crashed from $35 to $2; acquired by Ardent for $42M (fire sale) in Jan 1999 `[ps=5]`
+- [OBS-002] Scalability requires managing metadata changes not just database size growth `[ps=5]`
+- [OBS-004] Data mart proliferation could choke enterprises relying on non-scalable warehousing techniques `[ps=5]`
+- [OBS-005] Robust metadata and tool-driven proficiency is the key to managing new architectures `[ps=5]`
+- [OBS-006] Common GUI across all Prism applications; integrates design construction maintenance `[ps=5]`
 - [OBS-024] More enterprises will demand systematic DW approach as warehouses scale in importance `[ps=5]`
-- [OBS-025] Confirmed: DW became universal enterprise infrastructure; cloud DW (Snowflake Redshift BigQuery) emerged 2010s `[ps=5]`
 - [OBS-028] Developers ought to leverage content and labor used to create one data mart in others `[ps=5]`
-- [OBS-002] Scalability requires managing metadata changes not just database size growth `[ps=4]`
-- [OBS-003] Business-driven demand: modify business rules alter data sources add technologies `[ps=4]`
-- [OBS-004] Data mart proliferation could choke enterprises relying on non-scalable warehousing techniques `[ps=4]`
-- [OBS-005] Robust metadata and tool-driven proficiency is the key to managing new architectures `[ps=4]`
-- [OBS-009] Business users build their own web-based views of desired data independently of IS `[ps=4]`
-- [OBS-010] Developers reuse particular mappings tables and user exits within mappings `[ps=4]`
-- [OBS-020] Metadata management will become critical infrastructure for all enterprise DW `[ps=4]`
-- [OBS-021] Confirmed: data catalogs (Collibra Alation) became multi-billion dollar market; metadata governance foundational `[ps=4]`
-- [OBS-029] Short iterative steps to create and continuously fine-tune DW information architectures `[ps=4]`
-- [OBS-006] Common GUI across all Prism applications; integrates design construction maintenance `[ps=3]`
-- [OBS-007] Metadata facility for both business and technical users; CDIF exchange with CASE tools `[ps=3]`
-- [OBS-019] CORBA superseded by web services; Prism absorbed before CORBA integration matured `[ps=3]`
-- [OBS-027] Unix/NT data marts; Unix-based departmental marts/warehouses; full enterprise warehouses `[ps=3]`
-- [OBS-001] Leading supplier to forward-thinking data warehouse users `[ps=2]`
-- [OBS-015] HP Intelligent Warehouse exchanges metadata with Prism via CDIF standard `[ps=2]`
-- [OBS-016] PLATINUM PR/MVS and R&O Rochade repositories exchange metadata via CDIF `[ps=2]`
-- [OBS-018] Prism will integrate with CORBA to distribute and synchronize metadata `[ps=2]`
-- [OBS-022] Prism positioned as competitive advantage toolset with strong customer base `[ps=2]`
+- [OBS-029] Short iterative steps to create and continuously fine-tune DW information architectures `[ps=5]`
+- [OBS-001] Leading supplier to forward-thinking data warehouse users `[ps=3]`
+- [OBS-022] Prism positioned as competitive advantage toolset with strong customer base `[ps=3]`
 - [OBS-008] Java and HTML views of metadata for browser users; $2500 for 5 concurrent seats `[ps=0]`
 - [OBS-011] 400 customers for data migration technology and consulting services `[ps=0]`
 - [OBS-012] 250 data warehouse implementation and consulting engagements inform Iterations methodology `[ps=0]`
+- [OBS-013] DB2/MVS, DB2/400, Enscribe, IDMS, IMS, Informix, NonStop SQL, Sybase, Teradata, Oracle (Rdb), Digital RMS, VSAM `[ps=0]`
+- [OBS-014] DB2 Parallel Edition, Informix, Microsoft SQL Server, NonStop SQL, Oracle (Rdb), Red Brick Warehouse, Sybase/SQL Server, Teradata `[ps=0]`
+- [OBS-017] Logic Works ERwin exports metadata to Prism Warehouse Directory `[ps=0]`
+- [OBS-026] Five tracks (analysis design construction testing iteration/maintenance) with ~30 modules `[ps=0]`
+- [OBS-030] $55M projected 1998 revenue with 290 employees `[ps=0]`
+- [OBS-003] Business-driven demand: modify business rules alter data sources add technologies `[ps=-1]`
+- [OBS-007] Metadata facility for both business and technical users; CDIF exchange with CASE tools `[ps=-1]`
+- [OBS-009] Business users build their own web-based views of desired data independently of IS `[ps=-1]`
+- [OBS-010] Developers reuse particular mappings tables and user exits within mappings `[ps=-1]`
+- [OBS-015] HP Intelligent Warehouse exchanges metadata with Prism via CDIF standard `[ps=-1]`
+- [OBS-016] PLATINUM PR/MVS and R&O Rochade repositories exchange metadata via CDIF `[ps=-1]`
+- [OBS-018] Prism will integrate with CORBA to distribute and synchronize metadata `[ps=-1]`
+- [OBS-019] CORBA superseded by web services; Prism absorbed before CORBA integration matured `[ps=-1]`

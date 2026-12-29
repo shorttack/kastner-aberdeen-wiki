@@ -19,7 +19,7 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
+prescience_max: 2.0
 prescience_mean: null
 prescience_obs_count: 10
 ---
@@ -55,13 +55,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Stratus's hardware fault-tolerant architecture shipped continuously from early 1980s into modern ftServer line and ztC Edge — among the longest-lived commercial fault-tolerant designs `[ps=5]`
-- [OBS-006] 98.5% reliability standard means computer goes down once every two weeks on statistical average — 'unthinkable for modern manufacturing' `[ps=4]`
-- [OBS-007] 'Designed not to fail; not once every two weeks, or once every 200 weeks, or once every 2,000 weeks' `[ps=3]`
-- [OBS-009] Stratus claim: hardware-based fault tolerance from chip-level redundancy adds 'a mere fraction to our cost, and absolutely nothing to your purchase price' `[ps=1]`
+- [OBS-009] Stratus claim: hardware-based fault tolerance from chip-level redundancy adds 'a mere fraction to our cost, and absolutely nothing to your purchase price' `[ps=2]`
 - [OBS-001] $446,350 — comparably configured (memory, disk, comm lines) plus fault tolerance INCLUDED `[ps=0]`
 - [OBS-002] $707,897 — same comparable config; $/TPS $7,079 (highest in comparison) `[ps=0]`
 - [OBS-003] $437,754 — same comparable config; $/TPS $6,840 `[ps=0]`
 - [OBS-004] $656,889 — same comparable config; $/TPS $5,999 `[ps=0]`
 - [OBS-005] $3,571 per transaction-per-second — best in 4-vendor comparison; less than half of IBM/HP `[ps=0]`
+- [OBS-006] 98.5% reliability standard means computer goes down once every two weeks on statistical average — 'unthinkable for modern manufacturing' `[ps=0]`
 - [OBS-008] Ad copy reads: 'For information contact your local Stratus sales office, or call Peter Kastner in Massachusetts at (617) 460-2192 or toll-free at 1-800-752-4826' `[ps=0]`
+- [OBS-007] 'Designed not to fail; not once every two weeks, or once every 200 weeks, or once every 2,000 weeks' `[ps=-1]`
+- [OBS-010] Stratus's hardware fault-tolerant architecture shipped continuously from early 1980s into modern ftServer line and ztC Edge — among the longest-lived commercial fault-tolerant designs `[ps=-1]`

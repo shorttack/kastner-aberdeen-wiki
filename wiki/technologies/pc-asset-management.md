@@ -12,7 +12,7 @@ era: "1995-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "current"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- consolidating client management tools reduces support costs 30%+ `[ps=4]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
-- many Forum participants said they did not maintain reliable PC inventory, preventing adequate TCO analysis `[ps=3]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
+- consolidating client management tools reduces support costs 30%+ `[ps=-1]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
+- many Forum participants said they did not maintain reliable PC inventory, preventing adequate TCO analysis `[ps=-1]` — [[study-topic-iia-pc-management-best-practices-2003-10]]

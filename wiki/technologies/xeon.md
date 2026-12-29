@@ -12,7 +12,7 @@ era: "1998-present"
 lifecycle_at_study: "emerging-to-mature"
 lifecycle_current: "active"
 occurrence_count: 5
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- x86-64 won server market `[ps=5]` — [[study-intelitaniummfewp1[1]-773ea2]]
+- x86-64 won server market `[ps=-1]` — [[study-intelitaniummfewp1[1]-773ea2]]

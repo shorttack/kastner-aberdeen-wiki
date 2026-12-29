@@ -12,7 +12,7 @@ status: "operating"
 successor: ""
 years_active: "1963-present"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- dozen wind/temp/precip metrics with PC long-term storage `[ps=4]` — [[study-dct-kastner-wish-list-2002-12]]
+- dozen wind/temp/precip metrics with PC long-term storage `[ps=-1]` — [[study-dct-kastner-wish-list-2002-12]]

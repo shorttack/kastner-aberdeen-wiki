@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1978-present"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- WorldMark enables customers to gracefully scale data warehouses from SMP to clusters to MPP `[ps=4]` — [[study-att-worldmark-wsj-ad-aberdeen-quote-1995-ec56fb]]
+- WorldMark enables customers to gracefully scale data warehouses from SMP to clusters to MPP `[ps=5]` — [[study-att-worldmark-wsj-ad-aberdeen-quote-1995-ec56fb]]

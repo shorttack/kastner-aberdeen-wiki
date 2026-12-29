@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.83
+prescience_mean: 3.33
 prescience_obs_count: 8
 ---
 
@@ -53,11 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] No catastrophic Y2K failures on 1/1/2000 attributable to major enterprises that followed the recommended remediation timeline; enterprises that started late (post-1998) reported higher cost overruns and near-misses. `[ps=5]`
-- [OBS-001] To be Y2K-safe by 1/1/2000: Y2K-safe applications in place by 9/30/98 for 5 quarters of testing/cutover; 12-month renovation/replacement program started by 9/30/97. `[ps=4]`
-- [OBS-003] Must audit Y2K progress of customers and suppliers and test EDI links through 1999. `[ps=4]`
-- [OBS-004] Renovate / Replace / Outsource / Retire — four options for each Y2K-affected application. `[ps=4]`
-- [OBS-005] Majority of US enterprises are acting as though they have 2-3 years to fix Y2K, but true deadline is 15 months earlier; 'if you are not working on the problem today, you may have already failed'. `[ps=4]`
+- [OBS-003] Must audit Y2K progress of customers and suppliers and test EDI links through 1999. `[ps=5]`
+- [OBS-005] Majority of US enterprises are acting as though they have 2-3 years to fix Y2K, but true deadline is 15 months earlier; 'if you are not working on the problem today, you may have already failed'. `[ps=3]`
 - [OBS-002] Customers, suppliers, and competitors may be in trouble; existing value chains have every probability of experiencing broken links; opportunity to move into competitors' territory if they fail. `[ps=2]`
 - [OBS-007] EDI links were a frequent source of Y2K remediation scope creep in 1999; Kastner's early-audit recommendation was widely adopted through 1998-1999. `[ps=0]`
 - [OBS-008] Kastner regularly spoke at CA executive events through the late 1990s (Acapulco CIO Conference May 1997; CFO Executive Exchange December 1997) — evidence of deep analyst-client relationship with CA. `[ps=0]`
+- [OBS-001] To be Y2K-safe by 1/1/2000: Y2K-safe applications in place by 9/30/98 for 5 quarters of testing/cutover; 12-month renovation/replacement program started by 9/30/97. `[ps=-1]`
+- [OBS-004] Renovate / Replace / Outsource / Retire — four options for each Y2K-affected application. `[ps=-1]`
+- [OBS-006] No catastrophic Y2K failures on 1/1/2000 attributable to major enterprises that followed the recommended remediation timeline; enterprises that started late (post-1998) reported higher cost overruns and near-misses. `[ps=-1]`

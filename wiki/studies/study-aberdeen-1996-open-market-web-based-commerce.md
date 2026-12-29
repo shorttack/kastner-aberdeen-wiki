@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.19
+prescience_mean: 3.83
 prescience_obs_count: 28
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-020] Acquired by Divine Inc. for approximately $59 million in 2001 `[ps=5]`
-- [OBS-021] Divine filed for bankruptcy early 2003; Open Market assets split between Soverain and FatWire `[ps=5]`
-- [OBS-022] Did not sustain leadership; acquired below IPO valuation and acquirer went bankrupt `[ps=5]`
-- [OBS-026] Open standard HTTP enables geographic and organizational dispersion of commerce components `[ps=5]`
-- [OBS-001] Many-to-many web commerce infrastructure for Commerce Service Providers (CSPs) `[ps=4]`
-- [OBS-002] Modular plug-in, database-centric, geographically dispersed; Oracle or Sybase backend `[ps=4]`
+- [OBS-001] Many-to-many web commerce infrastructure for Commerce Service Providers (CSPs) `[ps=5]`
+- [OBS-011] Revenue growth rate may increase significantly given CSP customer endorsements `[ps=5]`
+- [OBS-019] Enterprise IS executives would be highly remiss not to fully evaluate Open Market `[ps=5]`
 - [OBS-009] Commodity HTTP server focus; not a comprehensive e-commerce infrastructure `[ps=4]`
-- [OBS-016] Authentication, payment processing, order management, shipping/tax calculation, digital goods fulfillment `[ps=4]`
-- [OBS-023] Central access management across HTTP layer and individual database layer `[ps=4]`
-- [OBS-025] In-house custom programming is Open Market's chief competitor `[ps=4]`
 - [OBS-027] Microsoft/Netscape PR battle dominates executive attention; Open Market must cut through noise `[ps=4]`
-- [OBS-003] MD5 hash + SSL + ticketing; HTTP-standard compliant `[ps=3]`
-- [OBS-014] Corporations using Open Market to provide Web capabilities for multiple divisions `[ps=3]`
+- [OBS-028] Building mindshare, credibility, and profitability are same core challenge `[ps=3.5]`
+- [OBS-007] Cyber-mall approach: all transaction applications hosted on one central site `[ps=3]`
+- [OBS-012] Should be leading infrastructure for enterprise web commerce if mindshare achieved `[ps=3]`
 - [OBS-008] IBM products lack advanced functionality; focus on IBM CSP services, not enterprise B2B `[ps=2]`
-- [OBS-010] Commodity HTTP server (IIS); not addressing enterprise back-office commerce `[ps=2]`
-- [OBS-011] Revenue growth rate may increase significantly given CSP customer endorsements `[ps=2]`
-- [OBS-013] AT&T named as industry-leading CSP using Open Market products `[ps=2]`
-- [OBS-019] Enterprise IS executives would be highly remiss not to fully evaluate Open Market `[ps=2]`
-- [OBS-012] Should be leading infrastructure for enterprise web commerce if mindshare achieved `[ps=1]`
-- [OBS-015] Banks, telcos, internet access providers extending offerings via Open Market `[ps=1]`
-- [OBS-028] Building mindshare, credibility, and profitability are same core challenge `[ps=1]`
 - [OBS-004] Over $80 million raised in IPO `[ps=0]`
 - [OBS-005] $50 million `[ps=0]`
 - [OBS-006] $27 million `[ps=0]`
-- [OBS-007] Cyber-mall approach: all transaction applications hosted on one central site `[ps=0]`
+- [OBS-017] 13 ISV partners for front-office web development (including Informix, Powersoft, SoftQuad) `[ps=0]`
+- [OBS-018] Sales force automation integration with Open Market back-office `[ps=0]`
+- [OBS-024] Literally hundreds of suppliers claiming to offer web-based transaction tools `[ps=0]`
+- [OBS-002] Modular plug-in, database-centric, geographically dispersed; Oracle or Sybase backend `[ps=-1]`
+- [OBS-003] MD5 hash + SSL + ticketing; HTTP-standard compliant `[ps=-1]`
+- [OBS-010] Commodity HTTP server (IIS); not addressing enterprise back-office commerce `[ps=-1]`
+- [OBS-013] AT&T named as industry-leading CSP using Open Market products `[ps=-1]`
+- [OBS-014] Corporations using Open Market to provide Web capabilities for multiple divisions `[ps=-1]`
+- [OBS-015] Banks, telcos, internet access providers extending offerings via Open Market `[ps=-1]`
+- [OBS-016] Authentication, payment processing, order management, shipping/tax calculation, digital goods fulfillment `[ps=-1]`
+- [OBS-020] Acquired by Divine Inc. for approximately $59 million in 2001 `[ps=-1]`
+- [OBS-021] Divine filed for bankruptcy early 2003; Open Market assets split between Soverain and FatWire `[ps=-1]`
+- [OBS-022] Did not sustain leadership; acquired below IPO valuation and acquirer went bankrupt `[ps=-1]`

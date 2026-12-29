@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Microsoft Plato acquisition from Panorama will increase consolidation trend; many suppliers embracing Plato and planning partnerships despite uncertainty about what Plato actually is `[ps=4]` — [[study-dssune~1-cbf6e3]]
-- SQL Server 7.0 OLAP Services (1999) did indeed catalyze market consolidation; several pure-play OLAP vendors declined or were acquired `[ps=4]` — [[study-dssune~1-cbf6e3]]
+- SQL Server 7.0 OLAP Services (1999) did indeed catalyze market consolidation; several pure-play OLAP vendors declined or were acquired `[ps=-1]` — [[study-dssune~1-cbf6e3]]

@@ -16,11 +16,11 @@ source_file: "Washington-Times-KELLNER-Google-to-launch-Chrome-OS-in-09.webarchi
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.33
 prescience_obs_count: 5
 ---
 
@@ -51,8 +51,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Most of the time, Web applications hosted in the cloud work OK; the limiter is network bandwidth, which affects speed and reliability (e.g., data lost in flight). Plus you have to trust your online cloud service to backup and secure your data. `[ps=4]`
-- [OBS-003] Many people are using redundant vendors, putting critical family photos on both Google Picassa and HP Snapfish on the assumption that both firms won't crash or go out of business `[ps=3]`
+- [OBS-001] Most of the time, Web applications hosted in the cloud work OK; the limiter is network bandwidth, which affects speed and reliability (e.g., data lost in flight). Plus you have to trust your online cloud service to backup and secure your data. `[ps=5]`
+- [OBS-002] Google has a challenging task `[ps=5]`
 - [OBS-004] Potential flaw in the model: always-on Internet in emerging markets — if there's no Internet connection available, there's no useful netbook functionality besides local games `[ps=3]`
-- [OBS-002] Google has a challenging task `[ps=0]`
 - [OBS-005] Peter S. Kastner, chief research officer at Scott-Page, a Westport, Mass., technology research firm; 40-year veteran of the technology industry and co-founder of the noted Aberdeen Group `[ps=0]`
+- [OBS-003] Many people are using redundant vendors, putting critical family photos on both Google Picassa and HP Snapfish on the assumption that both firms won't crash or go out of business `[ps=-1]`

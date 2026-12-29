@@ -12,7 +12,7 @@ status: "acquired"
 successor: "GXS (2000) -> Francisco Partners (2002) -> OpenText (2014)"
 years_active: "1966-2000"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Web-forms via Internet extended from EDI server; Internet-enabled EDI server software at partner sites `[ps=4]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
 - GEIS rebranded as GXS in 2000; sold by GE to Francisco Partners 2002; eventually acquired by OpenText 2014 `[ps=0]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
+- Web-forms via Internet extended from EDI server; Internet-enabled EDI server software at partner sites `[ps=-1]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]

@@ -16,11 +16,11 @@ source_file: "2002 802.11a,b Wireless Comes of Age.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.11
+prescience_mean: 4.5
 prescience_obs_count: 12
 ---
 
@@ -51,15 +51,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Acquired by Qualcomm for $3.1B `[ps=5]`
-- [OBS-009] Launched Centrino platform integrating 802.11b/g; major market success `[ps=5]`
+- [OBS-003] High-performance at attractive prices `[ps=5]`
+- [OBS-004] Many vendors will not remain in market within 1 year `[ps=5]`
+- [OBS-011] Dominant standard at publication date; mature `[ps=5]`
+- [OBS-001] Market leader / vendor to beat `[ps=4]`
 - [OBS-002] Coming of age / mainstream adoption `[ps=4]`
-- [OBS-003] High-performance at attractive prices `[ps=4]`
-- [OBS-006] Front-runner; implied survivor of shakeout `[ps=4]`
 - [OBS-010] Emerging; dual-band chipsets enabling broader uptake `[ps=4]`
-- [OBS-011] Dominant standard at publication date; mature `[ps=4]`
-- [OBS-012] Myriad competitors lining up to challenge Atheros `[ps=4]`
-- [OBS-004] Many vendors will not remain in market within 1 year `[ps=3]`
-- [OBS-001] Market leader / vendor to beat `[ps=0]`
 - [OBS-005] Sold WLAN unit to GlobespanVirata for $365M `[ps=0]`
 - [OBS-008] Major competitor lining up to challenge Atheros `[ps=0]`
+- [OBS-006] Front-runner; implied survivor of shakeout `[ps=-1]`
+- [OBS-007] Acquired by Qualcomm for $3.1B `[ps=-1]`
+- [OBS-009] Launched Centrino platform integrating 802.11b/g; major market success `[ps=-1]`
+- [OBS-012] Myriad competitors lining up to challenge Atheros `[ps=-1]`

@@ -16,11 +16,11 @@ source_file: "Whatever-Happened-to-Interactive-TV.webarchive"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 5.0
-prescience_mean: null
+prescience_max: 4.5
+prescience_mean: 4.17
 prescience_obs_count: 4
 ---
 
@@ -45,7 +45,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Consumers' time and dollars have become invested in technologies like high-speed broadband Internet `[ps=5]`
-- [OBS-004] Right now, people are not going to alter their TVs to fit them for interactive TV functions `[ps=5]`
+- [OBS-004] Right now, people are not going to alter their TVs to fit them for interactive TV functions `[ps=4.5]`
 - [OBS-002] Companies like Microsoft and Sony are rolling out interactive gaming technologies that will not require a TV set `[ps=4]`
-- [OBS-003] ITV capabilities will have to be included with future television sets, since many consumers will be unwilling to spend extra dollars on new hardware for existing sets `[ps=2]`
+- [OBS-003] ITV capabilities will have to be included with future television sets, since many consumers will be unwilling to spend extra dollars on new hardware for existing sets `[ps=4]`
+- [OBS-001] Consumers' time and dollars have become invested in technologies like high-speed broadband Internet `[ps=-1]`

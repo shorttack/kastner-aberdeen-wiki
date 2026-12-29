@@ -19,9 +19,9 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # PC Deals Weekly Update: December 1, 2002
@@ -34,6 +34,8 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
+- [OBS-010] We expect the Pentium 4 2.0 GHz, which was introduced just a little over a year ago, at the $750 level very soon competing with AMD Athlon's. `[ps=4]`
+- [OBS-008] f you're looking for a machine that costs over $1,000: Circuit City will send a $100 gift card after receiving your mail-in rebate forms. Expect more incentives to `[ps=0]`
 - [OBS-001] Amidst the weekend of turkey, stuffing, and crazed holiday shopping, the deals to pounce on arrived. In fact, the weekly offers arrived Thanksgiving Day amidst the department store flyers and announcements of holiday savings.
 - [OBS-002] s $50 more than Dell Online's prices). Amazon.com sells HP's Pavilion 513n for $879, which is way over the prices of PC merchants like Best Buy and Circuit City, an
 - [OBS-003] e Pentium 4 2.0 GHz, which was introduced just a little over a year ago, at the $750 level very soon competing with AMD Athlon's. This Week's Buying Tips Radio
@@ -41,9 +43,7 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 - [OBS-005] als on eMachine's T1742 and T1840 are back. Best Buy bundles these machines at $400 and $500, respectively. Look for more eMachine's models this week, including t
 - [OBS-006] achine's T1742 and T1840 are back. Best Buy bundles these machines at $400 and $500, respectively. Look for more eMachine's models this week, including the T4060 w
 - [OBS-007] Circuit City Online has an edge if you're looking for a machine that costs over $1,000: Circuit City will send a $100 gift card after receiving your mail-in rebate fo
-- [OBS-008] f you're looking for a machine that costs over $1,000: Circuit City will send a $100 gift card after receiving your mail-in rebate forms. Expect more incentives to
 - [OBS-009] sors, etc. are not available. You can now customize a Sony Viao PC starting at $699. And Sony offers $100 off all models as well as one cent shipping on all produ
-- [OBS-010] We expect the Pentium 4 2.0 GHz, which was introduced just a little over a year ago, at the $750 level very soon competing with AMD Athlon's.
 - [OBS-011] Sony Online offers a free Epson C42UX printer with any Viao desktop purchase through December 31st, making a bundled deal direct from Sony more reasonable.
 - [OBS-012] Faster DDR memory and a new chipset replace the SDRAM in the now-obsolescent 2300.
 - [OBS-013] Additional commentary points for week of 2002-12-01; see original_text.md

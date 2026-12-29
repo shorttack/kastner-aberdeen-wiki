@@ -13,7 +13,7 @@ successor: "Adaptec (acquired July 2004; Adaptec then divested the systems busin
 years_active: "1994-2005"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 2.89
+prescience_mean: null
 prescience_obs_count: 20
 ---
 
@@ -25,14 +25,9 @@ prescience_obs_count: 20
 ## Top observations
 
 - Adaptec sold its Snap Server and GuardianOS product line to Overland Storage in June 2008 for $3.6M, ending Adaptec's 2004-2008 ownership and effectively closing Adaptec's entry into NAS/storage-systems. `[ps=5]` — [[study-snap-appliance-launches-new-release-of-i-373ab7]]
-- Acquired by Overland Storage in 2008; Overland later merged with Sphere 3D in 2014. Company did not survive as independent entity. `[ps=5]` — [[study-snap-appliance-snapshot-2003]]
+- Number one, volume leading provider of NAS solutions from workgroup to enterprise `[ps=4]` — [[study-snap-appliance-snapshot-2003]]
 - Together with GuardianOS v3.1, Snap has a solid software offering for its departmental and enterprise servers that can continue to scale as the company expands its hardware product line. `[ps=3]` — [[study-snap-appliance-launches-new-release-of-i-373ab7]]
-- First Snap Servers launched by Meridian Data in 1998; Quantum acquired company in 2000 `[ps=3]` — [[study-snap-appliance-snapshot-2003]]
-- Spun out of Quantum in 2002 as private company; original IPO plans shelved `[ps=3]` — [[study-snap-appliance-snapshot-2003]]
-- Private company with strong product line and 130k+ installed base; positioned for growth in NAS market `[ps=3]` — [[study-snap-appliance-snapshot-2003]]
 - Snap Appliance's S2S v2 is a full-featured replication-for-the-masses solution that will give enterprises the opportunity to protect and easily move data without the significant investment or complexity that was required in the past. `[ps=2]` — [[study-snap-appliance-launches-new-release-of-i-373ab7]]
-- Number one, volume leading provider of NAS solutions from workgroup to enterprise `[ps=1]` — [[study-snap-appliance-snapshot-2003]]
-- Founded 1994 per company facts sidebar `[ps=1]` — [[study-snap-appliance-snapshot-2003]]
 - GuardianOS v3.1 delivers a 50%+ performance improvement for iSCSI over GuardianOS v3.0, bringing iSCSI throughput more in line with file-sharing NAS throughput on Snap Servers. `[ps=0]` — [[study-snap-appliance-launches-new-release-of-i-373ab7]]
 - GuardianOS v3.1 powers all Snap Appliance departmental and enterprise Snap Servers ranging from 320 GB to 30 TB of storage capacity. `[ps=0]` — [[study-snap-appliance-launches-new-release-of-i-373ab7]]
 - New support for Network Data Management Protocol (NDMP), an open protocol for enterprise-wide backup and disaster recovery of heterogeneous networked file servers, is included in v3.1. `[ps=0]` — [[study-snap-appliance-launches-new-release-of-i-373ab7]]
@@ -44,3 +39,8 @@ prescience_obs_count: 20
 - Server-to-Server Sync available `[ps=0]` — [[study-snap-appliance-snapshot-2003]]
 - exclusively through manufacturers, distributors and resellers `[ps=0]` — [[study-snap-appliance-snapshot-2003]]
 - unknown [REVIEW] `[ps=0]` — [[study-snap-appliance-snapshot-2003]]
+- First Snap Servers launched by Meridian Data in 1998; Quantum acquired company in 2000 `[ps=-1]` — [[study-snap-appliance-snapshot-2003]]
+- Spun out of Quantum in 2002 as private company; original IPO plans shelved `[ps=-1]` — [[study-snap-appliance-snapshot-2003]]
+- Private company with strong product line and 130k+ installed base; positioned for growth in NAS market `[ps=-1]` — [[study-snap-appliance-snapshot-2003]]
+- Acquired by Overland Storage in 2008; Overland later merged with Sphere 3D in 2014. Company did not survive as independent entity. `[ps=-1]` — [[study-snap-appliance-snapshot-2003]]
+- Founded 1994 per company facts sidebar `[ps=-1]` — [[study-snap-appliance-snapshot-2003]]

@@ -13,7 +13,7 @@ successor: "Oracle Corporation (acquired 2006 for $5.8B)"
 years_active: "1993-2006"
 occurrence_count: 21
 prescience_max: 5.0
-prescience_mean: 3.59
+prescience_mean: 3.58
 prescience_obs_count: 43
 ---
 
@@ -43,23 +43,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Siebel peaked at ~45% CRM market share in 2002; acquired by Oracle for $5.8B in 2005; Oracle Siebel persists as legacy on-premises CRM `[ps=5]` — [[study-1997-cis-report-ba825e]]
 - Aberdeen expects 1997 will be another successful year for Siebel; company positioned as major and rapidly growing force in CIS market `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Oracle acquired Siebel Systems January 2006 for $5.85 billion; Siebel achieved peak CRM market share of 45% circa 2002 `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Siebel anticipated need for pen-based computing as example of GUI advantage and field sales use case `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - Siebel's solutions appropriate for firms selling directly or through indirect channels; ideal for large multi-national firms with multiple distribution channels `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel-Microsoft relationship remained important through late 1990s; but Microsoft eventually developed its own CRM (Microsoft Dynamics CRM in 2003); relationship became competitive `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel's SFA competitors named as Vantive Corp., Aurum Corp. (Baan subsidiary), and Clarify Corp. `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel acquired by Oracle for $5.85B in 2006 `[ps=5]` — [[study-1998-cis-report-customer-interaction-software-631068]]
+- Aberdeen expects Siebel to capitalize on ability to help forward-looking organizations increase revenues while driving down costs in growing CIS market `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - Siebel will face serious challenge from web-native startups but retains near-term dominance `[ps=5]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
-- Acquired by Oracle Corporation for $5.8 billion (Sept 2005) `[ps=5]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
-- Siebel acquired by Oracle 2006 for ~$5.85B after losing market share to SAP and Salesforce.com `[ps=5]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
-- Siebel Systems became dominant CRM vendor with ~$1.5B revenue before Oracle acquisition for $5.8B (2006); SAP CRM and Salesforce.com (2000) also emerged; hundreds of small vendors were consolidated or disappeared `[ps=5]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
 - Three elements driving rapid growth: robust N-tiered architecture; partner-leveraged business model; rapid application development methodology `[ps=4]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Pen computing prediction proved prescient: mobile CRM on smartphones and tablets became standard by 2010s; Siebel Mobile was released but Salesforce.com led cloud/mobile CRM `[ps=4]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel Tools allows graphical configuration of application to unique requirements without altering source code; modular N-tiered architecture using configurable business objects (BusObjects) `[ps=4]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Aberdeen expects Siebel to capitalize on ability to help forward-looking organizations increase revenues while driving down costs in growing CIS market `[ps=4]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Aberdeen expects Siebel-Microsoft relationship will increase in value for both companies throughout 1997 `[ps=4]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - Enterprise-grade sales force automation and customer service/support `[ps=4]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
-- Siebel 7.5 exposes business processes as Web services; methodology-driven CRM `[ps=4]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
-- Profiled CIS supplier; founded 1993 by Tom Siebel; focused on enterprise sales force automation; early-stage high-growth vendor `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
-- Siebel positioned as top-tier CIS vendor; expected to remain dominant SFA supplier `[ps=3]` — [[study-1997-cis-report-ba825e]]
-- Siebel's N-tiered architecture allows flexible deployment: personal computing (client-centric); client-server; or virtual computing (network/server-centric) using Internet-based technologies `[ps=3]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Dominant single supplier at enterprise tier `[ps=3]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
+- 45% CRM market share at peak `[ps=1]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
+- #1 CRM vendor globally `[ps=1]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
+- Acquired by Oracle September 2005 for $5.85B `[ps=1]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
+- Leading SFA vendor; profiled as dominant supplier of sales force automation software `[ps=0]` — [[study-1997-cis-report-ba825e]]
+- Siebel Systems has over 214 employees `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Siebel 1997 revenue rose to $120 million `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Siebel 1998 revenue rose 89% to $391.5 million; net income rose 135% to $55.7 million `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Siebel revenue surpassed $1 billion mark in 2000; named fastest-growing US company by Fortune magazine in 1999 `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Siebel Enterprise Applications built on N-tiered client-server architecture; supports Windows and Windows NT clients; Unix and Windows NT servers; Oracle, Sybase, Informix and MS SQL Server databases `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Siebel Enterprise Applications written in Microsoft Visual C++ and MFC; object-oriented design `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Siebel announced Version 3.0 in January 1997 with enhanced customization via Siebel Tools; remote software distribution; Application Upgrader; CTI integration `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]

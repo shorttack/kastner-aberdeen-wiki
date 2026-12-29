@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.0
+prescience_max: 4.0
+prescience_mean: 3.64
 prescience_obs_count: 28
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-017] ibm_will_support_javabeans_and_corba `[ps=5]`
-- [OBS-019] compaq_acquired_dec_june_1998 `[ps=5]`
-- [OBS-024] renamed_tru64_final_support_ended_2012 `[ps=5]`
-- [OBS-010] enterprise_deployment_experience_barrier `[ps=4]`
-- [OBS-012] extroverted_apps_higher_roi_than_internal `[ps=4]`
-- [OBS-020] web_services_soap_rest_replaced_corba `[ps=4]`
-- [OBS-022] java_dominant_enterprise_language `[ps=4]`
-- [OBS-027] legacy_programmers_can_transition_to_oo `[ps=4]`
-- [OBS-025] rapid_application_development_lower_tco `[ps=3]`
-- [OBS-009] ole_automation_integrated `[ps=2]`
-- [OBS-023] discontinued_2008_firefox_is_successor `[ps=2]`
-- [OBS-026] once_integrated_linkworks_apps_leverageable `[ps=2]`
-- [OBS-002] Fortune_1000_widespread `[ps=1]`
-- [OBS-008] 3yr_head_start_over_sun_netscape_ibm_microsoft `[ps=1]`
-- [OBS-016] will_dominate_internet_enterprise_integration `[ps=1]`
-- [OBS-018] linkworks_will_leverage_dcom_as_microsoft_delivers `[ps=1]`
+- [OBS-008] 3yr_head_start_over_sun_netscape_ibm_microsoft `[ps=4]`
+- [OBS-014] 6_to_12_months `[ps=4]`
+- [OBS-025] rapid_application_development_lower_tco `[ps=4]`
+- [OBS-026] once_integrated_linkworks_apps_leverageable `[ps=4]`
+- [OBS-027] legacy_programmers_can_transition_to_oo `[ps=3.5]`
+- [OBS-016] will_dominate_internet_enterprise_integration `[ps=3]`
+- [OBS-028] aberdeen_urges_companies_to_evaluate `[ps=3]`
 - [OBS-001] 3 `[ps=0]`
 - [OBS-003] any_web_browser `[ps=0]`
 - [OBS-004] less_than_50pct_browsers_support_java `[ps=0]`
 - [OBS-005] digital_unix_hp_ux_openvms_aix_nt `[ps=0]`
 - [OBS-006] win95_nt_motif_mac_webworker `[ps=0]`
 - [OBS-007] oracle_mssql_ingres_informix `[ps=0]`
+- [OBS-010] enterprise_deployment_experience_barrier `[ps=0]`
 - [OBS-011] in_progress `[ps=0]`
+- [OBS-012] extroverted_apps_higher_roi_than_internal `[ps=0]`
 - [OBS-013] sun_netscape_ibm_microsoft_all_committed `[ps=0]`
-- [OBS-014] 6_to_12_months `[ps=0]`
+- [OBS-015] linkworks_can_choose_several_implementations `[ps=0]`
+- [OBS-018] linkworks_will_leverage_dcom_as_microsoft_delivers `[ps=0]`
+- [OBS-021] evolved_to_dotnet_then_deprecated `[ps=0]`
+- [OBS-002] Fortune_1000_widespread `[ps=-1]`
+- [OBS-009] ole_automation_integrated `[ps=-1]`
+- [OBS-017] ibm_will_support_javabeans_and_corba `[ps=-1]`
+- [OBS-019] compaq_acquired_dec_june_1998 `[ps=-1]`
+- [OBS-020] web_services_soap_rest_replaced_corba `[ps=-1]`

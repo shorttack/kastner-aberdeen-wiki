@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: 4.0
 prescience_obs_count: 51
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-045] 32MB is now too little `[ps=5]`
-- [OBS-049] Avoid Celeron-class or 233 MHz Pentium II inventory close-outs `[ps=4]`
-- [OBS-050] Intranet/Internet/Extranet updates (push); e-mail tidal wave; shared workgroup access; systems mgmt SNMP `[ps=4]`
-- [OBS-044] Windows 95 OSR2 or 98; TCP/IP+NetBEUI; Office 97; IE 4.0; Outlook 98; SNMP agent; antivirus; workflow apps `[ps=3]`
-- [OBS-028] not-recommended `[ps=2]`
+- [OBS-003] true `[ps=5]`
+- [OBS-007] acceptable `[ps=5]`
+- [OBS-034] increasing `[ps=5]`
+- [OBS-039] unusable `[ps=5]`
+- [OBS-048] Recommended config will support Office 2000 and IE 5.0 in 1999 `[ps=5]`
+- [OBS-010] 64 `[ps=4]`
+- [OBS-015] 400 `[ps=4]`
+- [OBS-037] recommended `[ps=4]`
+- [OBS-008] just-adequate `[ps=3]`
+- [OBS-012] 2000 `[ps=3]`
+- [OBS-019] decreasing `[ps=3]`
+- [OBS-028] not-recommended `[ps=3]`
+- [OBS-047] 400 MHz Pentium II, 128 MB memory, 17" monitor at $1,800-$2,000 `[ps=3]`
 - [OBS-001] 450 `[ps=0]`
 - [OBS-002] increasing `[ps=0]`
-- [OBS-003] true `[ps=0]`
 - [OBS-004] 150 `[ps=0]`
 - [OBS-005] 32 `[ps=0]`
 - [OBS-006] 2000 `[ps=0]`
-- [OBS-007] acceptable `[ps=0]`
-- [OBS-008] just-adequate `[ps=0]`
 - [OBS-009] 60 `[ps=0]`
-- [OBS-010] 64 `[ps=0]`
 - [OBS-011] 3-5 `[ps=0]`
-- [OBS-012] 2000 `[ps=0]`
 - [OBS-013] 1999 `[ps=0]`
 - [OBS-014] 1999 `[ps=0]`
-- [OBS-015] 400 `[ps=0]`
 - [OBS-016] 128 `[ps=0]`
 - [OBS-017] 17 `[ps=0]`
 - [OBS-018] 1800-2000 `[ps=0]`
-- [OBS-019] decreasing `[ps=0]`
-- [OBS-020] 300 `[ps=0]`

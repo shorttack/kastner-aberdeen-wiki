@@ -16,11 +16,11 @@ source_file: "Sony-Personal-Electronic-Technology-Vision4-30V2-4.doc"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.7
+prescience_mean: 4.29
 prescience_obs_count: 19
 ---
 
@@ -53,22 +53,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] BT + WiFi-x + Cellular + GPS/Maps + Audio `[ps=5]`
+- [OBS-005] Upgradability (need and benefit) `[ps=5]`
+- [OBS-007] Display/play audio/video anywhere in house on demand from central repository `[ps=5]`
 - [OBS-013] Internet access + location-based services `[ps=5]`
 - [OBS-004] Plug and Play Imperative `[ps=4]`
-- [OBS-007] Display/play audio/video anywhere in house on demand from central repository `[ps=4]`
-- [OBS-014] Good UX + value-added systems + seamless P&P + superb support + field upgrades `[ps=4]`
-- [OBS-019] Same form factor across home/work/play `[ps=4]`
-- [OBS-003] End-user requirements -> vendor hypotheses -> test/refine `[ps=3]`
-- [OBS-009] High (PCs/printers/phones) + Low (appliance/security) `[ps=3]`
-- [OBS-015] High-end CE (Tweeter/home theater) for demos/missionary sales + kiosks/canned demos in traditional channels `[ps=3]`
-- [OBS-018] Base + answering machine + VOIP phones `[ps=2]`
+- [OBS-015] High-end CE (Tweeter/home theater) for demos/missionary sales + kiosks/canned demos in traditional channels `[ps=4]`
+- [OBS-016] Category confusion around system components; need system shelf space `[ps=4]`
+- [OBS-014] Good UX + value-added systems + seamless P&P + superb support + field upgrades `[ps=3]`
 - [OBS-001] This fall to 3+ years out `[ps=0]`
 - [OBS-002] Home, in transit, and at work `[ps=0]`
-- [OBS-005] Upgradability (need and benefit) `[ps=0]`
 - [OBS-006] Customer support model `[ps=0]`
 - [OBS-008] Cable+xDSL+satellite+STB+HDTV tuner+router+firewall+Ethernet+WLAN+comm controller `[ps=0]`
 - [OBS-010] Audio + video storage + DVD + CDRW + VCR input `[ps=0]`
 - [OBS-011] Listed in Sony home product vision `[ps=0]`
-- [OBS-016] Category confusion around system components; need system shelf space `[ps=0]`
 - [OBS-017] Financing system sales; installed-base marketing `[ps=0]`
+- [OBS-003] End-user requirements -> vendor hypotheses -> test/refine `[ps=-1]`
+- [OBS-009] High (PCs/printers/phones) + Low (appliance/security) `[ps=-1]`
+- [OBS-012] BT + WiFi-x + Cellular + GPS/Maps + Audio `[ps=-1]`
+- [OBS-018] Base + answering machine + VOIP phones `[ps=-1]`
+- [OBS-019] Same form factor across home/work/play `[ps=-1]`

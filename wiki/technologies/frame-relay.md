@@ -13,7 +13,7 @@ lifecycle_at_study: "declining"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Frame Relay is discontinued. Known answer applied.', 'source': 'known'}"
 occurrence_count: 9
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: null
 prescience_obs_count: 11
 ---
 
@@ -37,14 +37,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Frame relay evolved from X.25 digital packet switching; eliminated X.25 error correction/flow overhead in network layer; error correction delegated to end-user device (FRAD/router) `[ps=5]` — [[study-aberdeen-1996-frame-relay-access-devices]]
-- Planning, Design, Implementation, Management — foundational service framework `[ps=4]` — [[study-1998-network-integration-services-report-f75108]]
-- Network Integration Services market expected to grow as enterprises adopt more public packet services and complexity increases `[ps=4]` — [[study-1998-network-integration-services-report-f75108]]
-- Frame Relay replaced by MPLS and broadband in enterprise WANs by mid-2000s; largely obsolete by 2010 `[ps=4]` — [[study-1998-network-integration-services-report-f75108]]
-- Rapidly growing service since 1991 offerings; IXCs dominate segment; RBOCs gaining foothold; frame relay eroding portion of leased-lines market `[ps=4]` — [[study-aberdeen-1996-frame-relay-access-devices]]
-- Aberdeen predicts ATM will appear first as backbone transmission fed by frame relay 'edge network'; frame relay will NOT be displaced by ATM `[ps=4]` — [[study-aberdeen-1996-frame-relay-access-devices]]
-- 30% faster than conventional packet switched data; more cost effective `[ps=4]` — [[study-aberdeen-1996-vpns-business-mfs-success-strategy]]
-- Hundreds of dollars per site per month when replaced with DSL or cable `[ps=4]` — [[study-goremote-profile-5-2a-8fa814]]
-- Addition of Frame Relay and ATM combined voice and data networks onto single public network connection `[ps=3]` — [[study-1998-network-integration-services-report-f75108]]
+- Network Integration Services market expected to grow as enterprises adopt more public packet services and complexity increases `[ps=5]` — [[study-1998-network-integration-services-report-f75108]]
+- Rapidly growing service since 1991 offerings; IXCs dominate segment; RBOCs gaining foothold; frame relay eroding portion of leased-lines market `[ps=5]` — [[study-aberdeen-1996-frame-relay-access-devices]]
+- Aberdeen predicts ATM will appear first as backbone transmission fed by frame relay 'edge network'; frame relay will NOT be displaced by ATM `[ps=5]` — [[study-aberdeen-1996-frame-relay-access-devices]]
+- Hundreds of dollars per site per month when replaced with DSL or cable `[ps=5]` — [[study-goremote-profile-5-2a-8fa814]]
 - 10:1 (access to backbone) `[ps=0]` — [[study-manage~1-b299e4]]
 - $2.5 billion `[ps=0]` — [[study-teleco~1-c01702]]
+- Addition of Frame Relay and ATM combined voice and data networks onto single public network connection `[ps=-1]` — [[study-1998-network-integration-services-report-f75108]]
+- Planning, Design, Implementation, Management — foundational service framework `[ps=-1]` — [[study-1998-network-integration-services-report-f75108]]
+- Frame Relay replaced by MPLS and broadband in enterprise WANs by mid-2000s; largely obsolete by 2010 `[ps=-1]` — [[study-1998-network-integration-services-report-f75108]]
+- Frame relay evolved from X.25 digital packet switching; eliminated X.25 error correction/flow overhead in network layer; error correction delegated to end-user device (FRAD/router) `[ps=-1]` — [[study-aberdeen-1996-frame-relay-access-devices]]
+- 30% faster than conventional packet switched data; more cost effective `[ps=-1]` — [[study-aberdeen-1996-vpns-business-mfs-success-strategy]]

@@ -16,11 +16,11 @@ source_file: "2002 Undercutting and Upselling_ Dell_s Foray into the Handheld Ma
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.81
+prescience_mean: 4.29
 prescience_obs_count: 17
 ---
 
@@ -54,19 +54,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-001] Dell poised to enter PDA market with Pocket PC device `[ps=5]`
-- [OBS-010] Handspring acquired by Palm in 2003 for $169M `[ps=5]`
+- [OBS-007] Market leader in PDA OS at risk from Pocket PC momentum `[ps=5]`
+- [OBS-009] Handspring at risk as Dell enters market; weaker position `[ps=5]`
+- [OBS-011] Microsoft Pocket PC gaining enterprise adoption vs Palm OS `[ps=5]`
 - [OBS-012] Sony competing on premium features and design vs Dell price play `[ps=5]`
-- [OBS-013] Sony exited US PDA market in 2004 `[ps=5]`
-- [OBS-015] Dell discontinued entire Axim PDA line in April 2007 `[ps=5]`
-- [OBS-017] Smartphone category (iPhone 2007) displaced PDA market entirely `[ps=5]`
-- [OBS-007] Market leader in PDA OS at risk from Pocket PC momentum `[ps=4]`
-- [OBS-008] Acquired by HP for $1.2 billion in 2010; webOS discontinued `[ps=4]`
-- [OBS-009] Handspring at risk as Dell enters market; weaker position `[ps=4]`
-- [OBS-011] Microsoft Pocket PC gaining enterprise adoption vs Palm OS `[ps=4]`
-- [OBS-002] Dell launched Axim X5 Pocket PC at $299 in October 2002 `[ps=3]`
-- [OBS-003] Low-price direct-sales undercutting of incumbent PDA vendors `[ps=3]`
-- [OBS-014] Dell's direct model applied to handheld market as price disruptor `[ps=3]`
-- [OBS-004] Underdeveloped enterprise PDA market ripe for price catalyst `[ps=2]`
-- [OBS-005] Low-priced Pocket PC device with adequate features `[ps=2]`
-- [OBS-016] Enterprise PDA adoption expected to accelerate with lower price points `[ps=2]`
+- [OBS-004] Underdeveloped enterprise PDA market ripe for price catalyst `[ps=3]`
+- [OBS-003] Low-price direct-sales undercutting of incumbent PDA vendors `[ps=2]`
 - [OBS-006] $279-$299 base price `[ps=0]`
+- [OBS-002] Dell launched Axim X5 Pocket PC at $299 in October 2002 `[ps=-1]`
+- [OBS-005] Low-priced Pocket PC device with adequate features `[ps=-1]`
+- [OBS-008] Acquired by HP for $1.2 billion in 2010; webOS discontinued `[ps=-1]`
+- [OBS-010] Handspring acquired by Palm in 2003 for $169M `[ps=-1]`
+- [OBS-013] Sony exited US PDA market in 2004 `[ps=-1]`
+- [OBS-014] Dell's direct model applied to handheld market as price disruptor `[ps=-1]`
+- [OBS-015] Dell discontinued entire Axim PDA line in April 2007 `[ps=-1]`
+- [OBS-016] Enterprise PDA adoption expected to accelerate with lower price points `[ps=-1]`
+- [OBS-017] Smartphone category (iPhone 2007) displaced PDA market entirely `[ps=-1]`

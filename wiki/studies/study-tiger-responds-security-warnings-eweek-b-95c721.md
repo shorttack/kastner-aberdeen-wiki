@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 3.62
 prescience_obs_count: 8
 ---
 
@@ -53,11 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Yes — 2012 Flashback Trojan (~600K Macs), 2016 KeRanger ransomware, 2020s XCSSET, Silver Sparrow, ongoing enterprise-credential theft campaigns. Apple-enterprise severity per incident generally remained lower than Windows ransomware events. `[ps=5]`
-- [OBS-002] 'While the ratio of new Apple vulnerabilities to total new vulnerabilities approximates Apples market share, the severity and impact on organizations can only be categorized as much lower than with Microsoft operating systems.' `[ps=4]`
-- [OBS-003] 'I agree with Symantec that Apples growing success will bring more attacks, but so far Apple has been able to keep up with — if not a step ahead of — the bad guys.' — Kastner `[ps=4]`
-- [OBS-005] 'Microsoft, with nearly 97 percent of the market, is a much more appealing target' — Connell `[ps=4]`
-- [OBS-007] Kerberos VPN, stealth-mode firewall, Safe Downloads, secure virtual memory `[ps=4]`
-- [OBS-006] Morgan Stanley predicted Apple could see its market share double by end of 2005 `[ps=3]`
+- [OBS-003] 'I agree with Symantec that Apples growing success will bring more attacks, but so far Apple has been able to keep up with — if not a step ahead of — the bad guys.' — Kastner `[ps=5]`
+- [OBS-005] 'Microsoft, with nearly 97 percent of the market, is a much more appealing target' — Connell `[ps=5]`
+- [OBS-002] 'While the ratio of new Apple vulnerabilities to total new vulnerabilities approximates Apples market share, the severity and impact on organizations can only be categorized as much lower than with Microsoft operating systems.' `[ps=3]`
+- [OBS-006] Morgan Stanley predicted Apple could see its market share double by end of 2005 `[ps=1.5]`
 - [OBS-001] 37 of 1,403 new vulnerabilities involving Apple for six months ended Dec 31 2004 `[ps=0]`
 - [OBS-008] Opener / Renepo discovered by Sophos — script to harvest passwords, copied itself to mounted volumes but lacked effective propagation `[ps=0]`
+- [OBS-004] Yes — 2012 Flashback Trojan (~600K Macs), 2016 KeRanger ransomware, 2020s XCSSET, Silver Sparrow, ongoing enterprise-credential theft campaigns. Apple-enterprise severity per incident generally remained lower than Windows ransomware events. `[ps=-1]`
+- [OBS-007] Kerberos VPN, stealth-mode firewall, Safe Downloads, secure virtual memory `[ps=-1]`

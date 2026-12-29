@@ -16,11 +16,11 @@ source_file: "2002 Cable and Telco Companies Battle for Home Internet Gateway an
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.85
+prescience_mean: 4.5
 prescience_obs_count: 14
 ---
 
@@ -51,17 +51,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Shared gateway services enabling multiple home/SOHO points to share broadband `[ps=5]`
-- [OBS-011] Streaming services (Netflix Hulu Amazon Prime) converged video onto broadband infrastructure `[ps=5]`
-- [OBS-012] Home WiFi router/gateway became universal household infrastructure `[ps=5]`
-- [OBS-013] Most small home gateway/networking startups were acquired or failed; market consolidated `[ps=5]`
-- [OBS-005] Cable facing challenge from telcos offering similar shared gateway services `[ps=4]`
-- [OBS-006] Battle over broadband + home networking + personal computing + consumer electronics + video `[ps=4]`
-- [OBS-007] Cable will dominate residential broadband delivery `[ps=4]`
-- [OBS-009] Challenging environment for young suppliers trying to succeed in this market `[ps=4]`
-- [OBS-010] Cable emerged as dominant residential broadband provider; telcos shifted to fiber and 5G `[ps=4]`
-- [OBS-002] Rapidly rolling out high-margin home networking services to complement broadband `[ps=3]`
-- [OBS-003] High-margin home networking products to boost revenues beyond broadband `[ps=3]`
-- [OBS-008] Leading hardware vendors enabling new shared gateway services to take shape `[ps=3]`
-- [OBS-014] VoIP (cable phone / Vonage / Skype) replaced landlines in most US households `[ps=1]`
-- [OBS-001] Recovering huge capital investments from subscribers one month at a time `[ps=0]`
+- [OBS-005] Cable facing challenge from telcos offering similar shared gateway services `[ps=5]`
+- [OBS-006] Battle over broadband + home networking + personal computing + consumer electronics + video `[ps=5]`
+- [OBS-007] Cable will dominate residential broadband delivery `[ps=5]`
+- [OBS-001] Recovering huge capital investments from subscribers one month at a time `[ps=3]`
+- [OBS-009] Challenging environment for young suppliers trying to succeed in this market `[ps=0]`
+- [OBS-002] Rapidly rolling out high-margin home networking services to complement broadband `[ps=-1]`
+- [OBS-003] High-margin home networking products to boost revenues beyond broadband `[ps=-1]`
+- [OBS-004] Shared gateway services enabling multiple home/SOHO points to share broadband `[ps=-1]`
+- [OBS-008] Leading hardware vendors enabling new shared gateway services to take shape `[ps=-1]`
+- [OBS-010] Cable emerged as dominant residential broadband provider; telcos shifted to fiber and 5G `[ps=-1]`
+- [OBS-011] Streaming services (Netflix Hulu Amazon Prime) converged video onto broadband infrastructure `[ps=-1]`
+- [OBS-012] Home WiFi router/gateway became universal household infrastructure `[ps=-1]`
+- [OBS-013] Most small home gateway/networking startups were acquired or failed; market consolidated `[ps=-1]`
+- [OBS-014] VoIP (cable phone / Vonage / Skype) replaced landlines in most US households `[ps=-1]`

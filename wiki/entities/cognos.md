@@ -13,7 +13,7 @@ successor: "IBM (acquired 2008 for $5B)"
 years_active: "1969-present"
 occurrence_count: 15
 prescience_max: 5.0
-prescience_mean: 3.71
+prescience_mean: null
 prescience_obs_count: 12
 ---
 
@@ -45,16 +45,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- IBM acquired Cognos for ~$5B (closed Jan 2008) `[ps=5]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
-- Cognos Impromptu cited as leading query/reporting competitor `[ps=4]` — [[study-1997-oracle-data-mart-suite-for-nt-926845]]
-- Top-notch frame-based reporter; can give multiple views of a query within single report but lacks three-tier architecture `[ps=4]` — [[study-aberdeen-1996-iq-software-www-reporting]]
-- Successfully competing with frame-based Impromptu and Powerplay against IQ Software; has not yet delivered three-tier WWW architecture `[ps=4]` — [[study-aberdeen-1996-iq-software-www-reporting]]
-- Cognos listed as Longview strategic partner; leader in query and reporting market `[ps=4]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
-- Aberdeen maintains that Cognos Impromptu, in its present mature release, has stronger features for allowing administrators to disseminate metadata changes throughout the enterprise compared to the Virtual Data Warehouse. `[ps=3]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
-- Traditional strength in DEC and HP installed base `[ps=2]` — [[study-nti-5-development-toolsets-0e71c5]]
+- Cognos Impromptu cited as leading query/reporting competitor `[ps=5]` — [[study-1997-oracle-data-mart-suite-for-nt-926845]]
 - third-party basic querying tool for IDS `[ps=0]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
 - high-end report writer `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- Aberdeen maintains that Cognos Impromptu, in its present mature release, has stronger features for allowing administrators to disseminate metadata changes throughout the enterprise compared to the Virtual Data Warehouse. `[ps=0]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
 - Cognos is retooling Impromptu and its Powerplay desktop multidimensional database into a single tool and must undergo the usual stress testing of a first release. `[ps=0]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
+- Top-notch frame-based reporter; can give multiple views of a query within single report but lacks three-tier architecture `[ps=0]` — [[study-aberdeen-1996-iq-software-www-reporting]]
 - Revenue $301M (FY1999); Q3 revenue $83.7M; 50% of new BI licenses for e-business `[ps=0]` — [[study-data-know-69ab04]]
 - Cognos has installed more than 700000 seats of Impromptu and PowerPlay; tight resource-sharing linkage between client-server and web versions `[ps=0]` — [[study-dssune~1-cbf6e3]]
+- IBM acquired Cognos for ~$5B (closed Jan 2008) `[ps=-1]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
+- Successfully competing with frame-based Impromptu and Powerplay against IQ Software; has not yet delivered three-tier WWW architecture `[ps=-1]` — [[study-aberdeen-1996-iq-software-www-reporting]]
+- Cognos listed as Longview strategic partner; leader in query and reporting market `[ps=-1]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
+- Traditional strength in DEC and HP installed base `[ps=-1]` — [[study-nti-5-development-toolsets-0e71c5]]
 - Effective June 23, Cognos CEO Ron Zambonini will retire and become chairman of the board, with Rob Ashe becoming CEO. — [[study-compliance-and-interoperability-spark-ne-5f4d1a]]

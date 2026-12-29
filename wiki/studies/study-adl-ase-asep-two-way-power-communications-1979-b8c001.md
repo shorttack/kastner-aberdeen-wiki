@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.88
+prescience_max: 4.0
+prescience_mean: 3.33
 prescience_obs_count: 11
 ---
 
@@ -53,14 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Abbott (AS&E VP): 'If electrical usage reaches dangerous levels, the system is capable of turning off blocks of non-essential electrical loads' to avert major problems `[ps=5]`
-- [OBS-010] Time-of-day rates intended to enable consumers to save by shifting washing-machine, dryer, and water-heater use to evenings or weekends `[ps=5]`
-- [OBS-003] Florida Power Corp will soon begin testing a dynamic rate system charging customers peak rates only when peak levels actually reached, polling meters as often as every 30 minutes `[ps=4]`
-- [OBS-004] Wisconsin Electric used ASEP to control water heaters in 154,000 homes plus remotely meter customers `[ps=4]`
-- [OBS-005] Florida Power & Light planned ASEP for residential AC/heating system and electrical-water-heater control `[ps=4]`
-- [OBS-008] Annis (AS&E president): time-of-day rating supports the national goal of energy conservation `[ps=4]`
-- [OBS-011] Two-way ASEP system prevents electrical brownouts and blackouts by operating over existing power lines, an already-in-place communications medium `[ps=3]`
-- [OBS-006] DoE estimated most US states would use time-of-day rates within five or six years `[ps=2]`
+- [OBS-006] DoE estimated most US states would use time-of-day rates within five or six years `[ps=4]`
+- [OBS-008] Annis (AS&E president): time-of-day rating supports the national goal of energy conservation `[ps=3]`
+- [OBS-010] Time-of-day rates intended to enable consumers to save by shifting washing-machine, dryer, and water-heater use to evenings or weekends `[ps=3]`
 - [OBS-001] ASEP was a two-way power-line communications system controlled by a Data General Eclipse S-230 minicomputer with 256K core memory `[ps=0]`
 - [OBS-002] Data General Eclipse S-230 with 256K core memory served as ASEP system controller `[ps=0]`
 - [OBS-009] Utilities in Missouri, New Jersey, Minnesota, and California also implemented ASEP; ~12 states using such systems experimentally `[ps=0]`
+- [OBS-011] Two-way ASEP system prevents electrical brownouts and blackouts by operating over existing power lines, an already-in-place communications medium `[ps=0]`
+- [OBS-003] Florida Power Corp will soon begin testing a dynamic rate system charging customers peak rates only when peak levels actually reached, polling meters as often as every 30 minutes `[ps=-1]`
+- [OBS-004] Wisconsin Electric used ASEP to control water heaters in 154,000 homes plus remotely meter customers `[ps=-1]`
+- [OBS-005] Florida Power & Light planned ASEP for residential AC/heating system and electrical-water-heater control `[ps=-1]`
+- [OBS-007] Abbott (AS&E VP): 'If electrical usage reaches dangerous levels, the system is capable of turning off blocks of non-essential electrical loads' to avert major problems `[ps=-1]`

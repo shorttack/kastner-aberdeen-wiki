@@ -16,11 +16,11 @@ source_file: "IDC-Tech-Bucks-Hack-Threats-Up-3.webarchive"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.8
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 5
 ---
 
@@ -51,8 +51,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Wireless networking among IDC top 10 enterprise tech trends `[ps=5]`
-- [OBS-003] IDC named IT security among the top 10 enterprise tech trends for 2003 `[ps=4]`
-- [OBS-005] Utility/on-demand computing among IDC top 10 enterprise tech trends `[ps=4]`
-- [OBS-001] IDC projects worldwide IT spending growth of 6% in 2003 `[ps=3]`
-- [OBS-002] 6% growth would be totally unsustainable in this economy. Aberdeen places IT spending growth at 3%. `[ps=3]`
+- [OBS-002] 6% growth would be totally unsustainable in this economy. Aberdeen places IT spending growth at 3%. `[ps=4]`
+- [OBS-001] IDC projects worldwide IT spending growth of 6% in 2003 `[ps=1]`
+- [OBS-003] IDC named IT security among the top 10 enterprise tech trends for 2003 `[ps=-1]`
+- [OBS-004] Wireless networking among IDC top 10 enterprise tech trends `[ps=-1]`
+- [OBS-005] Utility/on-demand computing among IDC top 10 enterprise tech trends `[ps=-1]`

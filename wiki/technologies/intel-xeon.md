@@ -37,6 +37,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - Xeon-based systems likely will bring in more revenue for at least the next five years `[ps=5]` — [[study-cnet-shankland-ibm-itanium-x450-2003-c91608]]
 - Xeon for workstations, servers, storage, communications `[ps=5]` — [[study-intel-pulse-check-ia-continuum-2013-3a693f]]
-- Intel's Xeon processor is taking a toll on all competitors; the large server market where Sun has historically played well is suffering from the increasing share of lower-cost servers `[ps=4]` — [[study-technology-news-hardware-sun-unveils-ult-4a76bb]]
-- Intel's Richard Dracott: In the next few years, system manufacturers will be able to design an Itanium 2 processor and Intel Xeon processor-based system using the same low-cost components. Every product and technology we roll out moves us one step closer to a common system with common infrastructure costs. `[ps=1]` — [[study-technology-news-hardware-intel-updates-i-a018d7]]
+- Intel's Xeon processor is taking a toll on all competitors; the large server market where Sun has historically played well is suffering from the increasing share of lower-cost servers `[ps=5]` — [[study-technology-news-hardware-sun-unveils-ult-4a76bb]]
+- Intel's Richard Dracott: In the next few years, system manufacturers will be able to design an Itanium 2 processor and Intel Xeon processor-based system using the same low-cost components. Every product and technology we roll out moves us one step closer to a common system with common infrastructure costs. `[ps=-1]` — [[study-technology-news-hardware-intel-updates-i-a018d7]]
 -  — [[study-intel-dss99-42b2bc]]

@@ -13,8 +13,8 @@ lifecycle_at_study: "active-growth"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'Traditional on-premises data warehousing has evolved into cloud data warehousing (Snowflake, BigQuery, Redshift). The concept is active and growing but has fundamentally evolved in architecture.', 'source': 'General knowledge / industry consensus'}"
 occurrence_count: 16
 prescience_max: 5.0
-prescience_mean: 3.88
-prescience_obs_count: 13
+prescience_mean: 4.29
+prescience_obs_count: 16
 ---
 
 # Data Warehousing / Business Intelligence
@@ -37,22 +37,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- IS-driven to knowledge-worker-driven shift `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- evaluate_for_project_and_persistent_enterprise_value `[ps=5]` — [[study-1997-data-integration-management-in-hete-de2429]]
 - Internet browsers will explode 3-Tier information access with additional functionality, ease of use, and network throughput `[ps=5]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
-- became_mainstream_cloud_dw_dominant `[ps=4]` — [[study-1997-data-integration-management-in-hete-de2429]]
-- terabyte-size warehouses emerging `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- Kastner: data warehousing is fundamentally systems integration `[ps=5]` — [[study-oracle-data-warehousing-launch-multimedia-spatial-d63644]]
+- IS-driven to knowledge-worker-driven shift `[ps=4]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- Implicit prediction: workload-specialized DB portfolios (OLTP, DW, edge, replicated) will continue to be the right architecture `[ps=4]` — [[study-sybase-xi-launch-boats-analogy-multiple-databases-79c9ee]]
 - Every significant enterprise eventually built data warehouses. Technologies evolved Teradata → columnar stores → cloud warehouses, but architectural pattern persisted. `[ps=4]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
-- data_warehousing_y2k_erp_implementation_acquisitions `[ps=3]` — [[study-1997-data-integration-management-in-hete-de2429]]
-- evaluate_for_project_and_persistent_enterprise_value `[ps=3]` — [[study-1997-data-integration-management-in-hete-de2429]]
-- 6-7 times growth in database size over 18 months in many data warehouse cases; requires next-gen CADE scalability `[ps=3]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
+- Cleansing data for the warehouse forces operational systems to clean up their own data `[ps=3]` — [[study-oracle-data-warehousing-launch-multimedia-spatial-d63644]]
 - Decision support / data warehousing `[ps=0]` — [[study-1996-electronic-commerce-25d31b]]
 - 6-7x in 18 months `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]
 - Very strong unit sales and revenues; one of hottest DBMS sub-segments `[ps=0]` — [[study-dbmspr~1-7c854e]]
 - Query-intensive (primarily sequential reads) `[ps=0]` — [[study-maxtor-ramp-interview-guide-first-draft-c68ebd]]
 - shifting from optional to necessity `[ps=0]` — [[study-retail~1-d5de79]]
+- data_warehousing_y2k_erp_implementation_acquisitions `[ps=-1]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- became_mainstream_cloud_dw_dominant `[ps=-1]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- terabyte-size warehouses emerging `[ps=-1]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- 6-7 times growth in database size over 18 months in many data warehouse cases; requires next-gen CADE scalability `[ps=-1]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
 - Walmart running terabyte-class RDBMS workloads (>100GB common; terabyte at Walmart) — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
 - Adds multimedia, spatial, and text data types to the warehouse — [[study-oracle-data-warehousing-launch-multimedia-spatial-d63644]]
-- Kastner: data warehousing is fundamentally systems integration — [[study-oracle-data-warehousing-launch-multimedia-spatial-d63644]]
-- Cleansing data for the warehouse forces operational systems to clean up their own data — [[study-oracle-data-warehousing-launch-multimedia-spatial-d63644]]
-- Implicit prediction: workload-specialized DB portfolios (OLTP, DW, edge, replicated) will continue to be the right architecture — [[study-sybase-xi-launch-boats-analogy-multiple-databases-79c9ee]]
 - [DEFERRED] — [[study-sybase-xi-launch-boats-analogy-multiple-databases-79c9ee]]

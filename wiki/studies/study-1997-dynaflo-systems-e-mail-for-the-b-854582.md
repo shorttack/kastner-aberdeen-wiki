@@ -16,11 +16,11 @@ source_file: "1997 DynaFlo Systems -- E-Mail For The Business Masses pr.pdf"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.4
+prescience_mean: 4.25
 prescience_obs_count: 16
 ---
 
@@ -53,19 +53,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Confirmed: massive ISP consolidation occurred by 2000 `[ps=5]`
-- [OBS-016] Dial-up superseded by broadband from early 2000s `[ps=5]`
-- [OBS-001] 1 in 10 businesses connected; 9 in 10 not yet connected `[ps=4]`
-- [OBS-004] Strong investment value and ROI `[ps=4]`
-- [OBS-009] ISPs must address broader market beyond early adopters to survive `[ps=4]`
-- [OBS-011] Competition from larger players will intensify `[ps=4]`
+- [OBS-003] Growing sales while losing money `[ps=5]`
+- [OBS-009] ISPs must address broader market beyond early adopters to survive `[ps=5]`
 - [OBS-015] ISPs will continue building out dial-up networks `[ps=4]`
-- [OBS-012] Confirmed: telcos and portals dominated by 2000 `[ps=2]`
-- [OBS-006] Best price/performance for any Internet email solution `[ps=1]`
-- [OBS-008] High-margin way to sell Internet to wider audience `[ps=1]`
+- [OBS-008] High-margin way to sell Internet to wider audience `[ps=3]`
 - [OBS-002] Growing at rapid pace with difficulty filling orders `[ps=0]`
-- [OBS-003] Growing sales while losing money `[ps=0]`
 - [OBS-005] Customer value `[ps=0]`
+- [OBS-006] Best price/performance for any Internet email solution `[ps=0]`
 - [OBS-007] Increases operational efficiency of dial-up network `[ps=0]`
+- [OBS-011] Competition from larger players will intensify `[ps=0]`
 - [OBS-013] Good investment for Service Providers `[ps=0]`
 - [OBS-014] DynaFlo did not survive; product defunct `[ps=0]`
+- [OBS-001] 1 in 10 businesses connected; 9 in 10 not yet connected `[ps=-1]`
+- [OBS-004] Strong investment value and ROI `[ps=-1]`
+- [OBS-010] Confirmed: massive ISP consolidation occurred by 2000 `[ps=-1]`
+- [OBS-012] Confirmed: telcos and portals dominated by 2000 `[ps=-1]`
+- [OBS-016] Dial-up superseded by broadband from early 2000s `[ps=-1]`

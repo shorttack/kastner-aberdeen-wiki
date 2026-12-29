@@ -16,11 +16,11 @@ source_file: "Archive-2/Intel Centrino PK.doc"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.45
+prescience_mean: null
 prescience_obs_count: 23
 ---
 
@@ -53,26 +53,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-019] Senior executives, sales/support adopting public wireless before corporate policy exists `[ps=5]`
-- [OBS-004] Better performance than Pentium 3 and Pentium 4 mobile `[ps=4]`
-- [OBS-005] All major notebook companies rolling out Centrino products `[ps=4]`
-- [OBS-016] Centrino/wireless will become standard IT building block `[ps=4]`
+- [OBS-016] Centrino/wireless will become standard IT building block `[ps=5]`
 - [OBS-018] Dominant microprocessor supplier using marketing and infrastructure spending to drive platform adoption `[ps=4]`
-- [OBS-022] And any employee can walk down to CompUSA on Saturday and come back with a $90 wireless access point (AP) that connects their notebook to the corporate wired network. `[ps=4]`
-- [OBS-007] ~25% or more of PC units sold to enterprises are notebooks `[ps=3]`
-- [OBS-014] 30 minutes per day extra productivity `[ps=3]`
-- [OBS-020] Embrace wireless with LEAP/WS2003 hardening; do not ban `[ps=3]`
-- [OBS-023] All they have to do is plug the AP into a ubiquitous RJ45 wired LAN receptacle using a $3 CAT-5 cable. `[ps=3]`
-- [OBS-010] More than a quarter of business Centrinos expected to ship with wireless mini-card removed `[ps=1]`
 - [OBS-001] March 12, 2003 `[ps=0]`
 - [OBS-002] ~$300 million `[ps=0]`
 - [OBS-003] Over 5 hours `[ps=0]`
 - [OBS-006] Tens of millions of dollars `[ps=0]`
 - [OBS-008] ~$90 from CompUSA `[ps=0]`
 - [OBS-009] ~150 feet `[ps=0]`
+- [OBS-010] More than a quarter of business Centrinos expected to ship with wireless mini-card removed `[ps=0]`
 - [OBS-011] Opening to industry; Centrino LEAP-aware `[ps=0]`
 - [OBS-012] Proven on Microsoft campus `[ps=0]`
 - [OBS-013] 6 months or less `[ps=0]`
 - [OBS-015] 1 hour per day in conjunction with digital record-keeping `[ps=0]`
 - [OBS-017] [UNVERIFIED] `[ps=0]`
+- [OBS-020] Embrace wireless with LEAP/WS2003 hardening; do not ban `[ps=0]`
 - [OBS-021] Hey, we went on vacation last month so we can understand that you might have missed the opening salvo in Intel’s $300 marketing launch of Centrino. `[ps=0]`
+- [OBS-004] Better performance than Pentium 3 and Pentium 4 mobile `[ps=-1]`
+- [OBS-005] All major notebook companies rolling out Centrino products `[ps=-1]`
+- [OBS-007] ~25% or more of PC units sold to enterprises are notebooks `[ps=-1]`
+- [OBS-014] 30 minutes per day extra productivity `[ps=-1]`
+- [OBS-019] Senior executives, sales/support adopting public wireless before corporate policy exists `[ps=-1]`
+- [OBS-022] And any employee can walk down to CompUSA on Saturday and come back with a $90 wireless access point (AP) that connects their notebook to the corporate wired network. `[ps=-1]`
+- [OBS-023] All they have to do is plug the AP into a ubiquitous RJ45 wired LAN receptacle using a $3 CAT-5 cable. `[ps=-1]`

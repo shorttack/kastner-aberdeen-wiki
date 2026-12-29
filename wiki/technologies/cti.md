@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
 occurrence_count: 10
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.33
 prescience_obs_count: 19
 ---
 
@@ -51,22 +51,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Critical enabling technology; integrates phone systems with CIS to pass caller data to agent screens `[ps=5]` — [[study-1997-cis-report-ba825e]]
-- Use data network information to control routing and handling of telephone network messaging events `[ps=5]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- Computer-Telephony Integration identified as important related technology for CIS; links customer phone interactions with data systems `[ps=5]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
+- too complex for most user organizations to implement alone `[ps=5]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- not forte of most software suppliers `[ps=5]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - IT view of the world is and will continue to be the de facto communications model; voice must integrate into IT `[ps=5]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - True convergence of voice, data, and video in single IT-centric infrastructure will occur `[ps=5]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
-- CTI evolved into unified communications and contact-center-as-a-service (CCaaS); replaced by cloud-based contact center platforms (Genesys, NICE, Avaya, Twilio Flex) `[ps=4]` — [[study-1997-cis-report-ba825e]]
-- Traditionally call-center only; now beginning enterprise-wide deployment `[ps=4]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- Use information embedded in telephony event to trigger activities in data network `[ps=4]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- Deliver data in multiple formats (text/voice/video/images) combined with multiple messaging event types `[ps=4]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- Strategic management of customers identified as primary driver of CTI adoption `[ps=4]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- Computer telephony integration middleware key to call center CRM deployments `[ps=4]` — [[study-1999-crm-professional-services-rpt-96bf13]]
-- CTI critical success factor for telemarketing/telesales applications `[ps=4]` — [[study-cispra~1-23a333]]
+- Computer Telephony Integration as Nortel competitive advantage vs. routing-only vendors `[ps=3]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - VidModem enables CTVI — Computer Telephony Video Integration — seamless segue from phone call to videoconference to document sharing `[ps=3]` — [[study-1997-objective-communications--vidmodem--f3351f]]
-- too complex for most user organizations to implement alone `[ps=3]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- VERIFIED — VoIP (SIP/H.323) fully replaced PBX by ~2010; UCaaS (Teams, Zoom, Webex) fulfills unified multimedia vision `[ps=3]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
-- Computer Telephony Integration as Nortel competitive advantage vs. routing-only vendors `[ps=2]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - Siebel 3.0 integrates with CTI middleware from Prospect and Genesys; supports automatic call distributors from Aspect, AT&T and Nortel `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- not forte of most software suppliers `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - Data and telecom systems still separate in most organizations `[ps=0]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
+- CTI critical success factor for telemarketing/telesales applications `[ps=0]` — [[study-cispra~1-23a333]]
+- Critical enabling technology; integrates phone systems with CIS to pass caller data to agent screens `[ps=-1]` — [[study-1997-cis-report-ba825e]]
+- CTI evolved into unified communications and contact-center-as-a-service (CCaaS); replaced by cloud-based contact center platforms (Genesys, NICE, Avaya, Twilio Flex) `[ps=-1]` — [[study-1997-cis-report-ba825e]]
+- Traditionally call-center only; now beginning enterprise-wide deployment `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Use data network information to control routing and handling of telephone network messaging events `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Use information embedded in telephony event to trigger activities in data network `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Deliver data in multiple formats (text/voice/video/images) combined with multiple messaging event types `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Strategic management of customers identified as primary driver of CTI adoption `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- Computer telephony integration middleware key to call center CRM deployments `[ps=-1]` — [[study-1999-crm-professional-services-rpt-96bf13]]
+- Computer-Telephony Integration identified as important related technology for CIS; links customer phone interactions with data systems `[ps=-1]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
+- VERIFIED — VoIP (SIP/H.323) fully replaced PBX by ~2010; UCaaS (Teams, Zoom, Webex) fulfills unified multimedia vision `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]

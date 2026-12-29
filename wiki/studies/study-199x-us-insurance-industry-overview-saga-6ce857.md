@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.47
+prescience_mean: 3.41
 prescience_obs_count: 40
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Multi-tier selling and service schemes remain standard `[ps=5]`
-- [OBS-011] Electronic commerce will proliferate across supplier-to-consumer, business-to-business, and supplier-to-intermediary channels `[ps=5]`
+- [OBS-010] Managed care will face more regulation, nationalization is unlikely, and insurers should expect rapid systems change `[ps=5]`
+- [OBS-028] Insurers understand RAS, scalability, interoperability, and security, and they face difficult data-management and process-complexity problems `[ps=5]`
 - [OBS-004] Customer service is both a major cost-savings target and a differentiation tool `[ps=4]`
-- [OBS-005] State and federal regulation make market entry costly `[ps=4]`
-- [OBS-012] Mainframes remain the tradition for OLTP and batch workloads `[ps=4]`
-- [OBS-013] Agency systems are moving toward Windows NT `[ps=4]`
-- [OBS-014] Multi-tier, geographically distributed systems are the insurance norm `[ps=4]`
+- [OBS-011] Electronic commerce will proliferate across supplier-to-consumer, business-to-business, and supplier-to-intermediary channels `[ps=4]`
 - [OBS-015] Insurance demands large underwriting, actuarial, claims, and regulatory data stores, making data warehousing a natural fast-growing capability `[ps=4]`
 - [OBS-016] Large transaction volumes favor mature software `[ps=4]`
-- [OBS-018] Complex-data platforms such as ORDBMS are slow to take off in insurance `[ps=4]`
-- [OBS-019] Imaging adoption has been slow because of cost, but cheaper digital cameras and printers are improving the economics `[ps=4]`
-- [OBS-020] Example insurer has heavy mainframe investment and slow information turnaround because of batch orientation and no data warehouse `[ps=4]`
 - [OBS-027] An electronic insurance supply chain is inevitable but gradual, and software linking insurers, agencies, and reinsurers should be high value `[ps=4]`
-- [OBS-028] Insurers understand RAS, scalability, interoperability, and security, and they face difficult data-management and process-complexity problems `[ps=4]`
-- [OBS-030] SAG lacks new mainframe database managers, weakening its fit against incumbent data-management choices `[ps=4]`
-- [OBS-035] Insurers will reject the idea that SOM can be plug-and-play with legacy applications `[ps=4]`
-- [OBS-037] Insurers often restrict themselves to a small set of strategic suppliers and may exclude SAGA `[ps=4]`
-- [OBS-038] Insurers will question whether SAGA can out-middleware IBM and Microsoft `[ps=4]`
+- [OBS-025] The target workload exceeds traditional SMP and many clusters, and the platform must absorb 15%-20% annual business-volume growth `[ps=3.5]`
+- [OBS-035] Insurers will reject the idea that SOM can be plug-and-play with legacy applications `[ps=3.5]`
 - [OBS-003] Competition, weak actuarial bets, and product commoditization are eroding profitability `[ps=3]`
-- [OBS-008] Citibank/Travelers merger is evidence that convergence is structural, not an aberration `[ps=3]`
-- [OBS-017] Local offices need client-server systems for speed and may keep a local database `[ps=3]`
-- [OBS-021] Casualty claims should be resolved in walk-up fashion across 500 local offices, with any office able to support and update a claim `[ps=3]`
-- [OBS-024] Each office keeps a complete active claims copy while transactions are pulled to an enterprise superserver database of record, pushed back to offices, and transformed into a data warehouse `[ps=3]`
-- [OBS-025] The target workload exceeds traditional SMP and many clusters, and the platform must absorb 15%-20% annual business-volume growth `[ps=3]`
+- [OBS-009] Year 2000 remediation creates supply-chain opportunities because agencies may fail even if headquarters is safe `[ps=3]`
+- [OBS-019] Imaging adoption has been slow because of cost, but cheaper digital cameras and printers are improving the economics `[ps=3]`
 - [OBS-026] Insurance is a major software market with strong vendor attention from IBM, HP, Sun, SAP, and Microsoft plus a large identifiable U.S. prospect base `[ps=3]`
+- [OBS-031] SOM would have to fight SQL Server and DCOM head-on `[ps=3]`
+- [OBS-007] Insurance distribution is moving toward banks and internet-based low-cost channels `[ps=1.5]`
+- [OBS-008] Citibank/Travelers merger is evidence that convergence is structural, not an aberration `[ps=1]`
+- [OBS-001] $260B `[ps=0]`
+- [OBS-002] $330B `[ps=0]`
+- [OBS-017] Local offices need client-server systems for speed and may keep a local database `[ps=0]`
+- [OBS-018] Complex-data platforms such as ORDBMS are slow to take off in insurance `[ps=0]`
+- [OBS-021] Casualty claims should be resolved in walk-up fashion across 500 local offices, with any office able to support and update a claim `[ps=0]`
+- [OBS-022] 3-tier claims architecture targets 8,000 users across 500 offices and headquarters `[ps=0]`
+- [OBS-023] Headquarters server is expected to support 3,500 HQ users plus systems management and batch `[ps=0]`
+- [OBS-030] SAG lacks new mainframe database managers, weakening its fit against incumbent data-management choices `[ps=0]`
+- [OBS-033] Standards-based middleware remains immature and requires ISV support to succeed in insurance `[ps=0]`

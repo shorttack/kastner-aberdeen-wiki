@@ -16,11 +16,11 @@ source_file: "Analysis-Asian-virus-casts-shadow-over-supply-chain-2.webarchive"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 2.7
 prescience_obs_count: 20
 ---
 
@@ -53,16 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-014] Disruption of airplane flights carrying high-value/rush electronics `[ps=5]`
-- [OBS-004] All moving to PRC `[ps=4]`
-- [OBS-008] Barred employee travel to PRC and HK until epidemic controlled `[ps=4]`
-- [OBS-012] Single-source dependence: laptop assembly cannot ship without PRC power supply `[ps=4]`
-- [OBS-015] Ships not significantly delayed once at sea; <10-day incubation `[ps=4]`
-- [OBS-019] PPE, semi, consumer electronics shortages 2020-2022 confirmed Kastner-Craig no-second-source thesis `[ps=4]`
-- [OBS-020] The deceit of the PRC government in hiding what has become a serious global health threat will not be quickly forgotten. `[ps=4]`
+- [OBS-015] Ships not significantly delayed once at sea; <10-day incubation `[ps=5]`
 - [OBS-018] Dependable supply is an 'oft-overlooked rule' of the electronics industry; SARS may break it `[ps=3]`
-- [OBS-016] Years to dispel new level of suspicion by investors of government's ability to protect investments `[ps=2]`
-- [OBS-013] Literally months of 24-7 work; 'nuclear winter' for semi/electronics `[ps=1]`
+- [OBS-016] Years to dispel new level of suspicion by investors of government's ability to protect investments `[ps=2.5]`
+- [OBS-012] Single-source dependence: laptop assembly cannot ship without PRC power supply `[ps=2]`
+- [OBS-017] Japanese/Korean firms will slow their rush to PRC; Western firms face disrupted chains now `[ps=1]`
 - [OBS-001] 37% / $52 billion `[ps=0]`
 - [OBS-002] 38% / $65 billion; PRC alone 11% `[ps=0]`
 - [OBS-003] 85%+ `[ps=0]`
@@ -72,4 +67,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-009] Postponed due to SARS (K.Y. Ho) `[ps=0]`
 - [OBS-010] 1,000+ people; schools closed `[ps=0]`
 - [OBS-011] ~100 new cases per day `[ps=0]`
-- [OBS-017] Japanese/Korean firms will slow their rush to PRC; Western firms face disrupted chains now `[ps=-1]`
+- [OBS-013] Literally months of 24-7 work; 'nuclear winter' for semi/electronics `[ps=0]`
+- [OBS-020] The deceit of the PRC government in hiding what has become a serious global health threat will not be quickly forgotten. `[ps=0]`
+- [OBS-004] All moving to PRC `[ps=-1]`
+- [OBS-008] Barred employee travel to PRC and HK until epidemic controlled `[ps=-1]`
+- [OBS-014] Disruption of airplane flights carrying high-value/rush electronics `[ps=-1]`
+- [OBS-019] PPE, semi, consumer electronics shortages 2020-2022 confirmed Kastner-Craig no-second-source thesis `[ps=-1]`

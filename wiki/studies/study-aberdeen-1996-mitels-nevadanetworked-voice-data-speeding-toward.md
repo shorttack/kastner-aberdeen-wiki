@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.41
+prescience_mean: 4.0
 prescience_obs_count: 22
 ---
 
@@ -53,25 +53,25 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Evolution: proprietary PBX → modular distributed nodes → open-standards call server on broadband backbone `[ps=5]`
-- [OBS-012] Enables CTI multimedia applications at desktop cost-effectively via single IT-centric infrastructure `[ps=5]`
 - [OBS-016] IT view of the world is and will continue to be the de facto communications model; voice must integrate into IT `[ps=5]`
 - [OBS-018] True convergence of voice, data, and video in single IT-centric infrastructure will occur `[ps=5]`
-- [OBS-013] Initial distrust of telecom vendors in IT community; perception of lacking integration/software skills `[ps=4]`
+- [OBS-014] Must secure ATM technology to meet proposed ATM-enabled upgrade in timely fashion `[ps=4]`
 - [OBS-015] CTI arena becoming increasingly competitive; must implement vision quickly and effectively `[ps=4]`
 - [OBS-017] Logical and required step; as migration-path strategy makes good common sense; first major PBX manufacturer for full enterprise CTI `[ps=4]`
-- [OBS-004] OC-3 fiber optic (155 Mbps) backbone integrating voice and LAN packet data; ATM cells for voice+data multiplexing `[ps=3]`
-- [OBS-006] Ethernet, Token Ring, FDDI, and 100 Base-T in switched or shared media modes `[ps=3]`
-- [OBS-007] Managed from UNIX workstation running HP OpenView; unified management interface for end-to-end control `[ps=3]`
+- [OBS-019] Mitel can achieve CTI market leadership if it implements vision quickly and secures ATM technology `[ps=4]`
 - [OBS-009] Open standards + Token Ring + Ethernet support + strategic IT partnerships (DEC, Intel, Microsoft, Madge) `[ps=3]`
-- [OBS-010] Eliminates wiring redundancies by combining voice and data on single OC-3 backbone `[ps=3]`
-- [OBS-011] Adding ports does not affect existing ones (Madge Networks LAN switching characteristic) `[ps=3]`
-- [OBS-020] VERIFIED — VoIP (SIP/H.323) fully replaced PBX by ~2010; UCaaS (Teams, Zoom, Webex) fulfills unified multimedia vision `[ps=3]`
-- [OBS-002] Enterprise users investigating migration to ATM and SONET for high-speed on-demand multimedia LAN/WAN `[ps=2]`
-- [OBS-014] Must secure ATM technology to meet proposed ATM-enabled upgrade in timely fashion `[ps=2]`
-- [OBS-019] Mitel can achieve CTI market leadership if it implements vision quickly and secures ATM technology `[ps=1]`
+- [OBS-012] Enables CTI multimedia applications at desktop cost-effectively via single IT-centric infrastructure `[ps=3]`
 - [OBS-001] Data and telecom systems still separate in most organizations `[ps=0]`
 - [OBS-003] Up to 192 voice ports per peripheral node `[ps=0]`
 - [OBS-005] T1/E1 DSU links and PRI gateways via SX-2000 LIGHT DSU nodes `[ps=0]`
 - [OBS-022] Filed bankruptcy April 2003; operational business acquired by Network Technology/Ringdale 2006 `[ps=0]`
+- [OBS-002] Enterprise users investigating migration to ATM and SONET for high-speed on-demand multimedia LAN/WAN `[ps=-1]`
+- [OBS-004] OC-3 fiber optic (155 Mbps) backbone integrating voice and LAN packet data; ATM cells for voice+data multiplexing `[ps=-1]`
+- [OBS-006] Ethernet, Token Ring, FDDI, and 100 Base-T in switched or shared media modes `[ps=-1]`
+- [OBS-007] Managed from UNIX workstation running HP OpenView; unified management interface for end-to-end control `[ps=-1]`
+- [OBS-008] Evolution: proprietary PBX → modular distributed nodes → open-standards call server on broadband backbone `[ps=-1]`
+- [OBS-010] Eliminates wiring redundancies by combining voice and data on single OC-3 backbone `[ps=-1]`
+- [OBS-011] Adding ports does not affect existing ones (Madge Networks LAN switching characteristic) `[ps=-1]`
+- [OBS-013] Initial distrust of telecom vendors in IT community; perception of lacking integration/software skills `[ps=-1]`
+- [OBS-020] VERIFIED — VoIP (SIP/H.323) fully replaced PBX by ~2010; UCaaS (Teams, Zoom, Webex) fulfills unified multimedia vision `[ps=-1]`
 - [OBS-021] Survived via multiple restructurings; became significant UC vendor; acquired Aastra (2013), ShoreTel (2017); filed Ch.11 Mar 2025, exited Jun 2025 `[ps=-1]`

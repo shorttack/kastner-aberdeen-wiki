@@ -12,9 +12,9 @@ status: "active"
 successor: ""
 years_active: "n/a"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Pat Sochi
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Hardware vendors must show how technology helps the business complete its mission faster, better, cheaper than competitors — a new computer is just a commodity — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- Hardware vendors must show how technology helps the business complete its mission faster, better, cheaper than competitors — a new computer is just a commodity `[ps=5]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]

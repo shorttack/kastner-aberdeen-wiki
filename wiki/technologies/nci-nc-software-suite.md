@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Most comprehensive NC software suite in industry `[ps=2]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]
+- Most comprehensive NC software suite in industry `[ps=0]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]
 - Less than 500K `[ps=0]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]

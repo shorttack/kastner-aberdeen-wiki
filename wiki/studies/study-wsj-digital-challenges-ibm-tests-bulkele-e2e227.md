@@ -19,7 +19,7 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 11
 ---
@@ -53,14 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] competitive-truth-squads-to-analysts-and-reporters `[ps=4]`
-- [OBS-008] indicates-degree-of-desperation-in-this-marketplace `[ps=3]`
-- [OBS-009] refused-RAMP-C-source-and-independent-audit `[ps=3]`
 - [OBS-001] one-of-the-cheapest-tricks-IBM-could-have-pulled `[ps=0]`
 - [OBS-002] widely-circulated-and-duplicated-and-verified `[ps=0]`
 - [OBS-003] 1988-06-17 `[ps=0]`
 - [OBS-004] 29.8 `[ps=0]`
 - [OBS-006] 1 `[ps=0]`
 - [OBS-007] 10x `[ps=0]`
+- [OBS-008] indicates-degree-of-desperation-in-this-marketplace `[ps=0]`
 - [OBS-010] anonymous-analyst-said-questionable-aspects `[ps=0]`
 - [OBS-011] 2 `[ps=0]`
+- [OBS-005] competitive-truth-squads-to-analysts-and-reporters `[ps=-1]`
+- [OBS-009] refused-RAMP-C-source-and-independent-audit `[ps=-1]`

@@ -12,7 +12,7 @@ era: "2004-2012"
 lifecycle_at_study: "new"
 lifecycle_current: "legacy-supplanted"
 occurrence_count: 2
-prescience_max: 3.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
+- SOA 'light': based on open-source programs and industry standards; best suited to small companies, lightweight integration, and simple web services such as employee self-service. `[ps=4]` — [[study-soa-adoption-eats-up-40-per-cent-of-it-r-d0cf12]]
 - SOA 'light' — based on open-source programs and industry standards, best suited for small companies, lightweight integration, and simple web services such as employee self-service. `[ps=3]` — [[study-soa-adoption-at-90-percent-c9c4ec]]
-- SOA 'light': based on open-source programs and industry standards; best suited to small companies, lightweight integration, and simple web services such as employee self-service. `[ps=2]` — [[study-soa-adoption-eats-up-40-per-cent-of-it-r-d0cf12]]

@@ -12,7 +12,7 @@ era: "1996-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- ERP will fit into Electronic Commerce as a convergence point `[ps=4]` — [[study-decision-maker-erp-services-805ce8]]
+- ERP will fit into Electronic Commerce as a convergence point `[ps=5]` — [[study-decision-maker-erp-services-805ce8]]

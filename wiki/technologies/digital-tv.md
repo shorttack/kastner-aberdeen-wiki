@@ -12,7 +12,7 @@ era: "2000-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -22,5 +22,5 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Drive new waves of consumer buying; existing brands don't have assured share `[ps=4]` — [[study-dct-personal-it-practice-launch-2001]]
+- Drive new waves of consumer buying; existing brands don't have assured share `[ps=0]` — [[study-dct-personal-it-practice-launch-2001]]
 - $400 digital/analog — [[study-dct-video-market-segmentation-2002]]

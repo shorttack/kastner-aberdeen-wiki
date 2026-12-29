@@ -13,7 +13,7 @@ lifecycle_at_study: "production"
 lifecycle_current: "legacy-end-of-life"
 occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 4.62
+prescience_mean: 4.2
 prescience_obs_count: 25
 ---
 
@@ -28,14 +28,11 @@ prescience_obs_count: 25
 
 ## Top observations
 
-- Imprecise specs led to benchmarketing chaos `[ps=5]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- Continuing buyer benefit at least through 1993 `[ps=5]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - TPC-A represents limited class of applications; additional benchmarks representing broader range of commercial applications expected to be standardized by TPC in coming years `[ps=5]` — [[study-dtj-v03-01-tp-and-fault-tolerant-1991-cf078c]]
-- DEC acquired by Compaq in 1998; did not achieve stated goal of TP market leadership; Oracle, IBM, and Tandem/HP dominated TP markets through 1990s; actual-outcome for OBS-033 `[ps=5]` — [[study-dtj-v03-01-tp-and-fault-tolerant-1991-cf078c]]
 - Transaction Processing Performance Council formed 1988; TPC-A standardized DebitCredit-style benchmark published 1989 `[ps=5]` — [[study-tandem-tr-85-2-debitcredit-1985-ca207a]]
 - TPC required full system pricing (hardware + software + maintenance), independent certified audit, and full public disclosure of configuration and methodology. `[ps=5]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
-- Continuing buyer benefit at least through 1993 `[ps=4]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
-- 5-year lifecycle costs: hardware + software + maintenance + terminals + comms `[ps=4]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
-- Independent auditor recommended; TPC rejected several non-compliant submittals `[ps=4]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- ~$6.5K/TPS-A `[ps=1]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - 36.5 K$/TPS-A `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - 7.7 K$/TPS-A `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - 79% `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
@@ -43,8 +40,11 @@ prescience_obs_count: 25
 - 5x (fivefold) `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - 35% `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - ~$7.5K/TPS-A `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
-- ~$6.5K/TPS-A `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - 28 TPS-A at $214K total `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - Led with DPX/2 `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - Led with Sparcserver `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - Failed to crack $10K barrier `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- >40 member companies `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- $2.5K per TPS-A minimum from terminals at $250 each `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- Independent auditor recommended; TPC rejected several non-compliant submittals `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- HP 890-400 has more throughput capability than Hercules' current IBM 3090-200 mainframe `[ps=0]` — [[study-1993-hercules-sap-28344a]]

@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "[none]"
 years_active: "1976-2000"
 occurrence_count: 5
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -35,4 +35,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- MicroAge filed for bankruptcy on April 13, 2000 — another mid-tier PC distributor eliminated by consolidation `[ps=4]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
+- MicroAge filed for bankruptcy on April 13, 2000 — another mid-tier PC distributor eliminated by consolidation `[ps=-1]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]

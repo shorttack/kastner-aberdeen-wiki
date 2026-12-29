@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.0
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 13
 ---
 
@@ -53,16 +53,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] HP likely to face challenges in business PC market post-merger `[ps=4]`
-- [OBS-005] Dell positioned to gain market share from merged HP-Compaq entity `[ps=4]`
-- [OBS-007] Compaq was major PC vendor contributing volume to the merged entity `[ps=4]`
-- [OBS-013] Intel cited as key component vendor shaping consumer PC market dynamics `[ps=4]`
-- [OBS-001] Combined company will have better PC margins through buying power of greater volume `[ps=2]`
-- [OBS-002] Post-merger HP unit volumes will be less than sum of current Compaq and HP levels `[ps=2]`
-- [OBS-003] HP consumer PC business will shrink post-merger `[ps=1]`
+- [OBS-002] Post-merger HP unit volumes will be less than sum of current Compaq and HP levels `[ps=5]`
+- [OBS-005] Dell positioned to gain market share from merged HP-Compaq entity `[ps=5]`
+- [OBS-003] HP consumer PC business will shrink post-merger `[ps=2]`
 - [OBS-006] Many assumed combined company volume would exceed sum of parts `[ps=0]`
 - [OBS-009] HP reported $2.03B net loss in first combined results following Compaq acquisition `[ps=0]`
 - [OBS-011] HP explored options for its $40B Personal Systems Group in 2011 `[ps=0]`
 - [OBS-012] Merger requires integration across PC business and retail/consumer and enterprise channels `[ps=0]`
+- [OBS-001] Combined company will have better PC margins through buying power of greater volume `[ps=-1]`
+- [OBS-004] HP likely to face challenges in business PC market post-merger `[ps=-1]`
+- [OBS-007] Compaq was major PC vendor contributing volume to the merged entity `[ps=-1]`
 - [OBS-008] Dell unseated HP as PC market leader in Q1 2003 `[ps=-1]`
 - [OBS-010] HP annual PC market share 16.4% in 2003 (up from 16% in 2002) — back on top `[ps=-1]`
+- [OBS-013] Intel cited as key component vendor shaping consumer PC market dynamics `[ps=-1]`

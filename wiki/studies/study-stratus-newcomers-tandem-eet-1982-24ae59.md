@@ -16,11 +16,11 @@ source_file: "FT-newcomers-EET-1982-05-02-2.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 2.89
+prescience_mean: 3.25
 prescience_obs_count: 10
 ---
 
@@ -51,13 +51,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] $208M; ~total domination of fault-tolerant market `[ps=4]`
 - [OBS-004] $2.6B annual sales by 1988 per Strategic Business Services `[ps=4]`
 - [OBS-007] Four systems per month — below Tandem's pace, but Kastner argues design features and price will make Stratus a heavyweight `[ps=4]`
-- [OBS-003] ~106% revenue growth annually for past three years; targets $1B by 1985 (~20% market share) `[ps=3]`
-- [OBS-006] Stratus has already taken away some orders from Tandem — sold to a dairy company and a shoe-store chain `[ps=3]`
-- [OBS-001] ~$100M industry sales (CPU hardware + peripherals specifically packaged with FT systems) per Strategic Business Services Nov 1981 survey 'Survivable Systems: Pitfalls and Opportunities' `[ps=2]`
+- [OBS-010] Stratus has faster computational ability and bigger memory system thanks to 32-bit capability vs Tandem's 16-bit internal data paths `[ps=3]`
 - [OBS-005] $5B annual volume by 1985 (including software) per Dataquest `[ps=2]`
-- [OBS-009] Every component is self-checking during each operating cycle; absolutely no user-software is involved in making existing applications fault-tolerant `[ps=2]`
-- [OBS-010] Stratus has faster computational ability and bigger memory system thanks to 32-bit capability vs Tandem's 16-bit internal data paths `[ps=2]`
 - [OBS-008] Minimum-configuration Stratus is ~$110,000 below the $260,000 equivalent Tandem package `[ps=0]`
+- [OBS-001] ~$100M industry sales (CPU hardware + peripherals specifically packaged with FT systems) per Strategic Business Services Nov 1981 survey 'Survivable Systems: Pitfalls and Opportunities' `[ps=-1]`
+- [OBS-002] $208M; ~total domination of fault-tolerant market `[ps=-1]`
+- [OBS-003] ~106% revenue growth annually for past three years; targets $1B by 1985 (~20% market share) `[ps=-1]`
+- [OBS-006] Stratus has already taken away some orders from Tandem — sold to a dairy company and a shoe-store chain `[ps=-1]`
+- [OBS-009] Every component is self-checking during each operating cycle; absolutely no user-software is involved in making existing applications fault-tolerant `[ps=-1]`

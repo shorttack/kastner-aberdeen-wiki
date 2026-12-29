@@ -26,8 +26,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Mature category; in-store transaction systems well-established but not integrated with back-office `[ps=4]` — [[study-1998-information-technology-in-the-retail-sector-the-in-33dc54]]
 - Restaurant bookkeeping department that required three people through a summer season to reconcile 10,000 pieces of paper can now be automated by a POS system on a tablet in a hostess stand. `[ps=4]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
 - 2.3 trillion USD `[ps=0]` — [[study-retail~1-d5de79]]
 - 11 billion USD `[ps=0]` — [[study-retail~1-d5de79]]
 - scalability, functionality, extensibility, vendor viability, security, price `[ps=0]` — [[study-retail~1-d5de79]]
+- Mature category; in-store transaction systems well-established but not integrated with back-office `[ps=-1]` — [[study-1998-information-technology-in-the-retail-sector-the-in-33dc54]]

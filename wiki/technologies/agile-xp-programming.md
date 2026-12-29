@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Roughly 30% succeed as defined; 50% succeed partially; 20% fail completely. Rates have improved modestly with agile, cloud, SaaS but persist over 30 years. `[ps=5]` — [[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015]]
-- Agile and Extreme Programming promote development reengineering rather than just control `[ps=4]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
+- Agile and Extreme Programming promote development reengineering rather than just control `[ps=0]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]

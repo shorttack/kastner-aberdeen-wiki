@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.52
+prescience_mean: 4.0
 prescience_obs_count: 25
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Interdependence of supply chain partners to reduce WIP inventory and cycle time pressure `[ps=5]`
-- [OBS-021] BPR exercises proved operations are cross-functional; applications must match `[ps=5]`
-- [OBS-002] Partially realized as cloud ERP/SaaS `[ps=4]`
-- [OBS-004] Confirmed: J2EE/web services became dominant enterprise OO platform by 2000-2005 `[ps=4]`
-- [OBS-005] Ready for enterprise deployment via Internet context `[ps=4]`
-- [OBS-008] Reaching market; enabling on-the-fly distributed component apps `[ps=4]`
-- [OBS-009] Geographic dispersion and multi-pronged supply chain complexity is primary driver `[ps=4]`
+- [OBS-007] Reaching market alongside Java `[ps=5]`
+- [OBS-009] Geographic dispersion and multi-pronged supply chain complexity is primary driver `[ps=5]`
+- [OBS-016] IRP makes virtual/networked corporation technically and operationally feasible `[ps=5]`
+- [OBS-020] High-value lesson from BPR: enterprise apps must be cross-functional not stovepiped `[ps=5]`
+- [OBS-001] Inevitable adoption predicted `[ps=4]`
+- [OBS-006] Reaching market; enabling distributed component apps `[ps=4]`
 - [OBS-011] Best-of-breed definition shifting from vertical function to horizontal process `[ps=4]`
-- [OBS-014] Real-time demand-side orders and near-immediate supply-side materials access achievable `[ps=4]`
-- [OBS-016] IRP makes virtual/networked corporation technically and operationally feasible `[ps=4]`
-- [OBS-017] Largely realized through SaaS platforms; Alibaba/Amazon supply networks exemplify virtual corporation `[ps=4]`
-- [OBS-019] Browser-based SaaS fulfilled thin client vision; traditional thin client (Citrix/NC) failed `[ps=4]`
-- [OBS-020] High-value lesson from BPR: enterprise apps must be cross-functional not stovepiped `[ps=4]`
-- [OBS-022] IRP enables B2B e-commerce foundation for virtual corporation operations `[ps=4]`
+- [OBS-012] All enterprise app suppliers will remake products with IRP architecture `[ps=4]`
+- [OBS-025] Enterprises are on the cusp of watershed technology convergence event `[ps=4]`
 - [OBS-003] Internet will be first business context for OO line-of-business adoption `[ps=3]`
-- [OBS-013] Confirmed: SAP NetWeaver/ESA (2003) and Salesforce (1999) represented architectural remake of EBA `[ps=3]`
+- [OBS-014] Real-time demand-side orders and near-immediate supply-side materials access achievable `[ps=3]`
 - [OBS-018] IRP enables no-maintenance thin clients hiding existing system complexity `[ps=3]`
-- [OBS-023] Confirmed: EDI evolved to XML/web services B2B; Ariba/Commerce One built on these concepts 1999-2002 `[ps=3]`
-- [OBS-025] Enterprises are on the cusp of watershed technology convergence event `[ps=3]`
-- [OBS-001] Inevitable adoption predicted `[ps=2]`
-- [OBS-012] All enterprise app suppliers will remake products with IRP architecture `[ps=2]`
-- [OBS-015] Substantially realized through SAP APO/i2 Technologies/JDA by 2005-2010 `[ps=2]`
-- [OBS-024] Leading enterprises will fundamentally alter best practices to adopt IRP `[ps=2]`
-- [OBS-006] Reaching market; enabling distributed component apps `[ps=0]`
-- [OBS-007] Reaching market alongside Java `[ps=0]`
+- [OBS-024] Leading enterprises will fundamentally alter best practices to adopt IRP `[ps=3]`
+- [OBS-002] Partially realized as cloud ERP/SaaS `[ps=-1]`
+- [OBS-004] Confirmed: J2EE/web services became dominant enterprise OO platform by 2000-2005 `[ps=-1]`
+- [OBS-005] Ready for enterprise deployment via Internet context `[ps=-1]`
+- [OBS-008] Reaching market; enabling on-the-fly distributed component apps `[ps=-1]`
+- [OBS-010] Interdependence of supply chain partners to reduce WIP inventory and cycle time pressure `[ps=-1]`
+- [OBS-013] Confirmed: SAP NetWeaver/ESA (2003) and Salesforce (1999) represented architectural remake of EBA `[ps=-1]`
+- [OBS-015] Substantially realized through SAP APO/i2 Technologies/JDA by 2005-2010 `[ps=-1]`
+- [OBS-017] Largely realized through SaaS platforms; Alibaba/Amazon supply networks exemplify virtual corporation `[ps=-1]`
+- [OBS-019] Browser-based SaaS fulfilled thin client vision; traditional thin client (Citrix/NC) failed `[ps=-1]`
+- [OBS-021] BPR exercises proved operations are cross-functional; applications must match `[ps=-1]`
+- [OBS-022] IRP enables B2B e-commerce foundation for virtual corporation operations `[ps=-1]`
+- [OBS-023] Confirmed: EDI evolved to XML/web services B2B; Ariba/Commerce One built on these concepts 1999-2002 `[ps=-1]`

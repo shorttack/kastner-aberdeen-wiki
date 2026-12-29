@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Rapidly emerging trend; enabling 360-degree customer view by connecting front-office to back-office data `[ps=5]` — [[study-1997-cis-report-ba825e]]
-- CIS-ERP integration became a major enterprise software battleground; SAP mySAP CRM and Oracle's E-Business Suite CRM were built on this premise; integration is now table stakes for all enterprise CRM `[ps=4]` — [[study-1997-cis-report-ba825e]]
+- CIS-ERP integration became a major enterprise software battleground; SAP mySAP CRM and Oracle's E-Business Suite CRM were built on this premise; integration is now table stakes for all enterprise CRM `[ps=-1]` — [[study-1997-cis-report-ba825e]]

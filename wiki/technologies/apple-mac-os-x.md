@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Apple says Macintosh sales lifted by Windows security concerns `[ps=4]` — [[study-usatoday-maney-mac-or-pc-windows-securit-b45d45]]
 - Individuals might be tempted to switch to Mac for reasons that didn't exist a couple years ago `[ps=4]` — [[study-usatoday-maney-mac-or-pc-windows-securit-b45d45]]
-- No one has lost their job for keeping Windows `[ps=3]` — [[study-usatoday-maney-mac-or-pc-windows-securit-b45d45]]
+- No one has lost their job for keeping Windows `[ps=0]` — [[study-usatoday-maney-mac-or-pc-windows-securit-b45d45]]
+- Apple says Macintosh sales lifted by Windows security concerns `[ps=-1]` — [[study-usatoday-maney-mac-or-pc-windows-securit-b45d45]]

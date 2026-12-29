@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Enterprises facing proliferating data archipelagoes requiring ever-faster merging of larger data streams `[ps=5]` — [[study-1997-ibm-information-integration-family--29351c]]
+- Targets enterprises with multiple-supplier databases; positions reuse as competitive differentiator `[ps=5]` — [[study-1997-ibm-information-integration-family--29351c]]
 - Full enterprise data integration is 'difficult if not impossible'; focused data marts achieve competitive advantage `[ps=4]` — [[study-1997-ibm-information-integration-family--29351c]]
-- Targets enterprises with multiple-supplier databases; positions reuse as competitive differentiator `[ps=4]` — [[study-1997-ibm-information-integration-family--29351c]]
+- Enterprises facing proliferating data archipelagoes requiring ever-faster merging of larger data streams `[ps=3.5]` — [[study-1997-ibm-information-integration-family--29351c]]

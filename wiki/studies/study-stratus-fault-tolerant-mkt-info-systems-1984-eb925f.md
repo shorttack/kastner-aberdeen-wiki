@@ -19,7 +19,7 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 8
 ---
@@ -51,11 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] Hardware faults are far more infrequent than software faults `[ps=5]`
-- [OBS-007] Mounting evidence that 'operator errors' and remote-communications-line problems are far more significant downtime factors than processor failures and disk crashes — neither problem effectively addressed in any current FT systems `[ps=5]`
-- [OBS-003] Hardware redundancy controlled by hardware, rather than by software `[ps=2]`
-- [OBS-004] Chips amount to only 2 percent of the selling price of a typical system; cost disadvantage of redundant hardware is overstated `[ps=2]`
+- [OBS-004] Chips amount to only 2 percent of the selling price of a typical system; cost disadvantage of redundant hardware is overstated `[ps=3]`
+- [OBS-007] Mounting evidence that 'operator errors' and remote-communications-line problems are far more significant downtime factors than processor failures and disk crashes — neither problem effectively addressed in any current FT systems `[ps=3]`
 - [OBS-001] $22.5B total: IBM $17.5B (77.8%); BUNCH/Amdahl/NAS $3B (13.3%); DEC/DG/HP/Prime/superminis $1B (4.4%); Fault-Tolerant suppliers $712M (3.2%) `[ps=0]`
 - [OBS-002] Tandem $585M/82%; Computer Consoles $67M/9.4%; Stratus $40M/5.6%; Synapse/Auragen/Tolerant/Sequoia et al $20M/2.8% — total $712M `[ps=0]`
 - [OBS-008] New York investment firm tested by pulling printed-circuit boards at random; only way to stop the system was to pull enough CPU boards to make it non-functional, and once replaced it was off and running again `[ps=0]`
+- [OBS-003] Hardware redundancy controlled by hardware, rather than by software `[ps=-1]`
+- [OBS-005] Hardware faults are far more infrequent than software faults `[ps=-1]`
 - [OBS-006] Of ~24 FT/OLTP entrants 1980-1983, only Tandem and Stratus had completed transition from development to full production by 1984; many had product delays and capital-raising difficulties `[ps=-1]`

@@ -39,8 +39,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- 8-way and beyond NT systems: high-margin, low-volume; primarily for decision support, data warehousing, and consolidation servers `[ps=4]` — [[study-aberdeen-1996-digital-debunks-ntsmp-scalability-myth]]
-- NT 8-way servers that scale well are imminent; probably by early 1997 `[ps=3]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
+- NT 8-way servers that scale well are imminent; probably by early 1997 `[ps=4]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
+- 8-way and beyond NT systems: high-margin, low-volume; primarily for decision support, data warehousing, and consolidation servers `[ps=3]` — [[study-aberdeen-1996-digital-debunks-ntsmp-scalability-myth]]
 - version_1_watch_and_monitor `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - 1999 `[ps=0]` — [[study-1997-hewlett-packard-v-class--providing--897f7a]]
 - Sequent scaled NT to 28 processors; sold multiple 14-processor NT/SMP systems `[ps=0]` — [[study-aberdeen-1996-digital-debunks-ntsmp-scalability-myth]]

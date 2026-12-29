@@ -19,9 +19,9 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # PC Deals Weekly Update: December 22, 2002
@@ -34,7 +34,9 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- [OBS-001] Good news and bad news this week, PC shoppers. The good news is that Dell has partially reduced its recent price hikes, although we're far from returning to Dell's best deals before Thanksgiving; the bad news is that there are a pitiful number of retail deals.
+- [OBS-012] we expect excellent bargains for those who wait until the 26th. `[ps=4]`
+- [OBS-010] We expect the best opportunities to score will be Thursday through Saturday. `[ps=3]`
+- [OBS-001] Good news and bad news this week, PC shoppers. The good news is that Dell has partially reduced its recent price hikes, although we're far from returning to Dell's best deals before Thanksgiving; the bad news is that there are a pitiful number of retail deals. `[ps=0]`
 - [OBS-002] ct excellent bargains for those who wait until the 26th. Circuit City offers a $100 gift card on AMD desktops and notebooks while Best Buy has no interest until 20
 - [OBS-003] card on AMD desktops and notebooks while Best Buy has no interest until 2004 on $299 purchases and up. Other BestBuy incentives include $200 savings when you buy a
 - [OBS-004] interest until 2004 on $299 purchases and up. Other BestBuy incentives include $200 savings when you buy any Pentium 4 or AMD Athlon computer and a digital camera,
@@ -43,9 +45,7 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 - [OBS-007] an last week. For example, the Dell Dimension 4550 with a 2.4 GHz Pentium 4 is $149 less expensive than last week, coming in just under $1,200. Staples will let y
 - [OBS-008] a 2.4 GHz Pentium 4 is $149 less expensive than last week, coming in just under $1,200. Staples will let you upgrade a PC purchase to Windows XP Pro for $25. Office
 - [OBS-009] indows XP Pro for $25. OfficeMax has the Verbatim DVD+RW/R and CD-RW drive for $200, about $100 less than the going price for DVD writers. CircuitCity, unfortunate
-- [OBS-010] We expect the best opportunities to score will be Thursday through Saturday.
 - [OBS-011] Post-Christmas clearance pattern (Dec 26-31) is a structural retail phenomenon; confirmed by PC Deals corpus Dec 30 2002 and Jan 5 2003 weeklies showing the expected clearance-deal inventory.
-- [OBS-012] we expect excellent bargains for those who wait until the 26th.
 - [OBS-013] Post-Christmas clearance pattern (Dec 26-31) is a structural retail phenomenon; confirmed by PC Deals corpus Dec 30 2002 and Jan 5 2003 weeklies showing the expected clearance-deal inventory.
 - [OBS-014] Circuit City offers a $100 gift card on AMD desktops and notebooks while Best Buy has no interest until 2004 on $299 purchases and up.
 - [OBS-015] Circuit City offers a $100 gift card on AMD desktops and notebooks while Best Buy has no interest until 2004 on $299 purchases and up.

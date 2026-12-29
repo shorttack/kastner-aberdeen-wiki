@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: 3.67
 prescience_obs_count: 7
 ---
 
@@ -51,10 +51,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Nexaweb ceased operating by 2012; Apache XAP retired to the Apache Attic in 2011; the enterprise Ajax RIA category was displaced by HTML5, SPAs (Angular/React), and mobile apps. `[ps=5]`
-- [OBS-002] Chief recommendations: proper planning, starting small on a project or departmental basis, investing in development tools for the long term. `[ps=4]`
-- [OBS-006] Analyst framing implies Ajax/Enterprise Web 2.0 will become the default enterprise client paradigm for composite business apps. `[ps=4]`
+- [OBS-002] Chief recommendations: proper planning, starting small on a project or departmental basis, investing in development tools for the long term. `[ps=5]`
 - [OBS-001] Enterprise Web 2.0 and Rich Internet Applications are quickly becoming the tool of choice because they deliver on IT business drivers such as faster implementation, business process transformation agility, and lower integration complexity and risk. `[ps=3]`
-- [OBS-004] Positioned as an incremental, inexpensive on-ramp to Ajax and Enterprise Web 2.0 for enterprise developers building composite and mashup applications. `[ps=2]`
+- [OBS-004] Positioned as an incremental, inexpensive on-ramp to Ajax and Enterprise Web 2.0 for enterprise developers building composite and mashup applications. `[ps=3]`
 - [OBS-003] Nexaweb Enterprise Web 2.0 Starter Kit launched at $17,500 including the EW2.0 Platform, Eclipse-based IDE, and unlimited deployment via Apache XAP. `[ps=0]`
 - [OBS-005] Starter Kit uses Apache XAP framework as the open-source Ajax platform under the commercial EW2.0 stack. `[ps=0]`
+- [OBS-006] Analyst framing implies Ajax/Enterprise Web 2.0 will become the default enterprise client paradigm for composite business apps. `[ps=-1]`
+- [OBS-007] Nexaweb ceased operating by 2012; Apache XAP retired to the Apache Attic in 2011; the enterprise Ajax RIA category was displaced by HTML5, SPAs (Angular/React), and mobile apps. `[ps=-1]`

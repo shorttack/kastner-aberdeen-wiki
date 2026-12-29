@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.09
+prescience_mean: 3.36
 prescience_obs_count: 24
 ---
 
@@ -53,17 +53,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-018] larger suppliers with capital acquiring innovative smaller suppliers `[ps=5]`
-- [OBS-020] few will emerge before 2000 enabling integrated I&A and IAC `[ps=5]`
-- [OBS-008] commoditizing; fragmenting to high-end and low-end; embedding into routers `[ps=4]`
-- [OBS-009] Prediction proved accurate; Check Point maintained high-end while low-end commoditized. `[ps=4]`
+- [OBS-015] want consolidation; no single supplier dense enough yet `[ps=5]`
 - [OBS-010] replacing expensive leased lines; ROI in 1-3 months `[ps=4]`
-- [OBS-015] want consolidation; no single supplier dense enough yet `[ps=4]`
-- [OBS-016] key business executives commonly involved alongside IS executive `[ps=4]`
 - [OBS-017] Web computing requires security unlike client-server `[ps=4]`
 - [OBS-019] IS will spend more on professional services for security `[ps=4]`
 - [OBS-024] web-based I&A will drive spending through 2000 as enterprise integrates customers and partners `[ps=4]`
+- [OBS-008] commoditizing; fragmenting to high-end and low-end; embedding into routers `[ps=3]`
+- [OBS-011] will go mainstream by 1999 with automated rules-engines `[ps=3]`
+- [OBS-012] declining rate; moving to gateway; unit volumes shrinking `[ps=3]`
+- [OBS-020] few will emerge before 2000 enabling integrated I&A and IAC `[ps=3]`
 - [OBS-021] financial services and telecom bypassing Big 5 consulting for in-house and specialist contractors `[ps=3]`
+- [OBS-014] IS decision makers do NOT expect Microsoft `[ps=1]`
 - [OBS-001] $4,285 million `[ps=0]`
 - [OBS-002] 24% compound annual growth rate `[ps=0]`
 - [OBS-003] $10,005 million `[ps=0]`
@@ -71,9 +71,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-005] Anti-virus and applet controls — $890 million `[ps=0]`
 - [OBS-006] Firewall and network access controls — $429 million `[ps=0]`
 - [OBS-007] Information access controls — $343 million `[ps=0]`
-- [OBS-011] will go mainstream by 1999 with automated rules-engines `[ps=0]`
-- [OBS-012] declining rate; moving to gateway; unit volumes shrinking `[ps=0]`
 - [OBS-013] access-control solutions vs. risk-management solutions `[ps=0]`
-- [OBS-014] IS decision makers do NOT expect Microsoft `[ps=0]`
 - [OBS-022] leading firewall and VPN vendor `[ps=0]`
 - [OBS-023] leading PKI and digital certificate services provider `[ps=0]`
+- [OBS-009] Prediction proved accurate; Check Point maintained high-end while low-end commoditized. `[ps=-1]`
+- [OBS-016] key business executives commonly involved alongside IS executive `[ps=-1]`
+- [OBS-018] larger suppliers with capital acquiring innovative smaller suppliers `[ps=-1]`

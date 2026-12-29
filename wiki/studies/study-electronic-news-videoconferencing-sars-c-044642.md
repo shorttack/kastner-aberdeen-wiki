@@ -16,11 +16,11 @@ source_file: "Videoconferencing-Booms-on-SARS-Fears-5-14-2003-Electronic-News.we
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: null
+prescience_mean: 4.12
 prescience_obs_count: 5
 ---
 
@@ -53,8 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-002] The dependable supply of key component building blocks is threatened by SARS, not just the assembly plants in China `[ps=5]`
 - [OBS-003] Our assumption is that the disease can and will be halted by aggressive public health actions going forward `[ps=5]`
-- [OBS-002] The dependable supply of key component building blocks is threatened by SARS, not just the assembly plants in China `[ps=4]`
 - [OBS-005] Companies cancel travel plans; airlines cut routes; videoconferencing booms `[ps=4]`
-- [OBS-001] The entire electronics assembly industry has a critical, no-second-source dependence — for the moment — on components made in China `[ps=3]`
+- [OBS-001] The entire electronics assembly industry has a critical, no-second-source dependence — for the moment — on components made in China `[ps=2.5]`
 - [OBS-004] If not, then the electronics industry will be a tiny part of humanity's problem `[ps=0]`

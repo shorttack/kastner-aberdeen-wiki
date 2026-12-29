@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - SARS is a very real problem, but at the moment it seems unlikely to untrack either the global electronics industry, or the U.S. economy `[ps=5]` — [[study-internetnews-will-sars-infect-high-tech--8569ea]]
-- A month ago Aberdeen was warning high-tech firms about transportation breakdown disrupting electronic-parts supply chain — many shipments are carried on passenger jets and Singapore Air, JAL, Cathay, Korean and US/EU carriers have all cut flights `[ps=4]` — [[study-internetnews-will-sars-infect-high-tech--8569ea]]
-- The likelihood of some sort of a transportation breakdown has been reduced `[ps=1]` — [[study-internetnews-will-sars-infect-high-tech--8569ea]]
+- The likelihood of some sort of a transportation breakdown has been reduced `[ps=5]` — [[study-internetnews-will-sars-infect-high-tech--8569ea]]
+- A month ago Aberdeen was warning high-tech firms about transportation breakdown disrupting electronic-parts supply chain — many shipments are carried on passenger jets and Singapore Air, JAL, Cathay, Korean and US/EU carriers have all cut flights `[ps=-1]` — [[study-internetnews-will-sars-infect-high-tech--8569ea]]

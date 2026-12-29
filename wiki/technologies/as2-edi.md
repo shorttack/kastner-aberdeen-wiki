@@ -12,7 +12,7 @@ era: "2002-present"
 lifecycle_at_study: "obsolete"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- RFC 4130 AS2 standard adopted 2005; fulfilled EC Company's internet-native EDI vision `[ps=4]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
+- RFC 4130 AS2 standard adopted 2005; fulfilled EC Company's internet-native EDI vision `[ps=-1]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]

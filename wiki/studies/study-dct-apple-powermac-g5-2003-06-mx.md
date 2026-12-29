@@ -16,11 +16,11 @@ source_file: "Apple-Mac-G5-hot-topic-5.doc"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: 3.14
+prescience_max: 5.0
+prescience_mean: 4.38
 prescience_obs_count: 16
 ---
 
@@ -45,13 +45,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-013] G5 renovates Apple base rather than serving as attack product against PC world `[ps=4]`
-- [OBS-014] Enterprise Mac users should benchmark G5 with work-related files; productivity improvement expected even without 64-bit-tuned apps `[ps=4]`
-- [OBS-016] G5 will renovate existing Apple enterprise customer base; not a mass-market PC attack vehicle `[ps=4]`
-- [OBS-004] Dual 2.0 GHz G5 beats Intel Xeon and Pentium 4 in both integer and floating point calculations `[ps=3]`
-- [OBS-012] G5 is legitimate competitor to 32-bit workstations; Intel will close gap by turning up GHz crank `[ps=3]`
-- [OBS-015] G5 '64-bit personal computer' claim is a stretch; Alpha, HP PA-RISC, IBM PowerPC, Sun, and Intel Itanium 2 workstations all preceded it with 64-bit; HP Itanium 2 workstations on street for months `[ps=3]`
-- [OBS-001] Single-processor Power Mac G5 models began shipping week of 2003-06-16; dual-processor version weeks behind `[ps=1]`
+- [OBS-012] G5 is legitimate competitor to 32-bit workstations; Intel will close gap by turning up GHz crank `[ps=5]`
+- [OBS-014] Enterprise Mac users should benchmark G5 with work-related files; productivity improvement expected even without 64-bit-tuned apps `[ps=5]`
+- [OBS-015] G5 '64-bit personal computer' claim is a stretch; Alpha, HP PA-RISC, IBM PowerPC, Sun, and Intel Itanium 2 workstations all preceded it with 64-bit; HP Itanium 2 workstations on street for months `[ps=4]`
+- [OBS-013] G5 renovates Apple base rather than serving as attack product against PC world `[ps=3.5]`
 - [OBS-002] 2.0 GHz PowerPC G5 beats Intel Xeon and Pentium 4 in SPEC CPU 2000 floating point calculations `[ps=0]`
 - [OBS-005] 3998 `[ps=0]`
 - [OBS-006] 1999 `[ps=0]`
@@ -60,4 +57,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-009] 1 `[ps=0]`
 - [OBS-010] 3 PCI-X slots; 8x AGP graphics `[ps=0]`
 - [OBS-011] 5 USB ports; FireWire 800; gigabit Ethernet; optical digital and analog audio `[ps=0]`
+- [OBS-001] Single-processor Power Mac G5 models began shipping week of 2003-06-16; dual-processor version weeks behind `[ps=-1]`
 - [OBS-003] 2.0 GHz PowerPC G5 loses to Intel Xeon and Pentium 4 in SPEC CPU 2000 integer calculations `[ps=-1]`
+- [OBS-004] Dual 2.0 GHz G5 beats Intel Xeon and Pentium 4 in both integer and floating point calculations `[ps=-1]`
+- [OBS-016] G5 will renovate existing Apple enterprise customer base; not a mass-market PC attack vehicle `[ps=-1]`

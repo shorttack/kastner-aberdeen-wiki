@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.3
+prescience_mean: 3.8
 prescience_obs_count: 27
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Chemicals and Pharmaceuticals — cited as SAP power verticals `[ps=5]`
-- [OBS-016] Baan suffered seven consecutive quarterly losses 1998-2000; sold to Invensys for $700M in June 2000; Invensys sold to SSA Global for $135M in June 2003. Baan did not remain a market leader. `[ps=5]`
-- [OBS-017] SAP became dominant global ERP vendor post-2000; maintained and extended leadership a decade after study. SAP's R/3 evolved to mySAP then SAP ECC and S/4HANA. `[ps=5]`
-- [OBS-018] Oracle acquired PeopleSoft ($10.3B 2005) and became second-largest ERP vendor; ERP cloud strategy (Fusion) emerged 2006-2011. Oracle retained major market presence despite weakest 1997 modeling capability. `[ps=5]`
+- [OBS-006] Baan ahead in delivering flexible accessible near-realtime continuous improvement environment for vertical industry innovation `[ps=5]`
+- [OBS-001] Technology-led vertical innovator; process-architected application basis; Orgware differentiates `[ps=4]`
+- [OBS-007] ~5% — concentrated in Fortune 500; widely expected to grow substantially `[ps=4]`
 - [OBS-008] Full OO/Internet-enabled next-generation ERP estimated 2.5-5 years away (i.e. `[ps=4]`
-- [OBS-010] Energy and Telecommunications — cited as Oracle power verticals `[ps=4]`
-- [OBS-019] PeopleSoft (excluded from study as nascent ERP player) was acquired by Oracle in hostile takeover for $10.3B in 2005 — becoming an important ERP asset despite Aberdeen's 1997 dismissal `[ps=4]`
 - [OBS-020] OO component / internet-enabled ERP estimated as the future within 2.5-5 years `[ps=4]`
-- [OBS-021] SAP NetWeaver (2004) and Oracle E-Business Suite 11i (2000) delivered internet-enabled ERP; timing broadly correct but Baan did not participate meaningfully `[ps=4]`
+- [OBS-022] Orgware can create hundreds of customer-specific production-ready BAAN IV business objects; functions and workflows from process models — shorter implementation times; reduced costs `[ps=4]`
 - [OBS-025] All three vendors provide competitive general discrete manufacturing functionality as baseline; differentiation occurs at Integration and Innovation levels `[ps=4]`
-- [OBS-027] Baan counts Aerospace and Defense as a leading vertical with demonstrable installed base of production customers `[ps=4]`
 - [OBS-002] Database-centric ERP architecture; strong in Energy and Telecommunications verticals; weakest in business process modeling `[ps=3]`
-- [OBS-009] Aerospace and Defense; Automotive — cited as Baan power verticals `[ps=3]`
-- [OBS-012] Process-architected application basis; portable across RDBMS platforms; Orgware models directly generate executable system `[ps=3]`
-- [OBS-013] Process-architected; application-centric like Baan; Business Engineer produces Implementation Guide `[ps=3]`
-- [OBS-014] Database-centric; cross-functional navigation via database events; weakest in process modeling vs. Baan/SAP `[ps=3]`
-- [OBS-022] Orgware can create hundreds of customer-specific production-ready BAAN IV business objects; functions and workflows from process models — shorter implementation times; reduced costs `[ps=3]`
-- [OBS-001] Technology-led vertical innovator; process-architected application basis; Orgware differentiates `[ps=2]`
-- [OBS-003] Application-centric ERP; largest array of general business best practices; strong in Chemicals and Pharmaceuticals `[ps=2]`
-- [OBS-006] Baan ahead in delivering flexible accessible near-realtime continuous improvement environment for vertical industry innovation `[ps=2]`
-- [OBS-023] BE models not all integrated; new processes cannot be created outside R/3; modification of supplied processes not supported; external processes not includable in enterprise model `[ps=2]`
-- [OBS-015] If Baan continues technology-led strategy it will remain among ERP market leaders a decade hence (c. 2007) `[ps=1]`
-- [OBS-026] Not only maintained but extended technology and market position; Orgware 12-24 month lead `[ps=1]`
+- [OBS-024] Least robust of the three; processes embedded in applications; intensive capture effort underway; graphical representation available for CPG `[ps=3]`
+- [OBS-026] Not only maintained but extended technology and market position; Orgware 12-24 month lead `[ps=3]`
+- [OBS-003] Application-centric ERP; largest array of general business best practices; strong in Chemicals and Pharmaceuticals `[ps=0]`
 - [OBS-004] 12 to 18 months ahead `[ps=0]`
 - [OBS-005] 18 to 24 months ahead `[ps=0]`
+- [OBS-015] If Baan continues technology-led strategy it will remain among ERP market leaders a decade hence (c. 2007) `[ps=0]`
+- [OBS-023] BE models not all integrated; new processes cannot be created outside R/3; modification of supplied processes not supported; external processes not includable in enterprise model `[ps=0]`
+- [OBS-009] Aerospace and Defense; Automotive — cited as Baan power verticals `[ps=-1]`
+- [OBS-010] Energy and Telecommunications — cited as Oracle power verticals `[ps=-1]`
+- [OBS-011] Chemicals and Pharmaceuticals — cited as SAP power verticals `[ps=-1]`
+- [OBS-012] Process-architected application basis; portable across RDBMS platforms; Orgware models directly generate executable system `[ps=-1]`
+- [OBS-013] Process-architected; application-centric like Baan; Business Engineer produces Implementation Guide `[ps=-1]`
+- [OBS-014] Database-centric; cross-functional navigation via database events; weakest in process modeling vs. Baan/SAP `[ps=-1]`
+- [OBS-016] Baan suffered seven consecutive quarterly losses 1998-2000; sold to Invensys for $700M in June 2000; Invensys sold to SSA Global for $135M in June 2003. Baan did not remain a market leader. `[ps=-1]`
+- [OBS-017] SAP became dominant global ERP vendor post-2000; maintained and extended leadership a decade after study. SAP's R/3 evolved to mySAP then SAP ECC and S/4HANA. `[ps=-1]`
+- [OBS-018] Oracle acquired PeopleSoft ($10.3B 2005) and became second-largest ERP vendor; ERP cloud strategy (Fusion) emerged 2006-2011. Oracle retained major market presence despite weakest 1997 modeling capability. `[ps=-1]`
+- [OBS-019] PeopleSoft (excluded from study as nascent ERP player) was acquired by Oracle in hostile takeover for $10.3B in 2005 — becoming an important ERP asset despite Aberdeen's 1997 dismissal `[ps=-1]`

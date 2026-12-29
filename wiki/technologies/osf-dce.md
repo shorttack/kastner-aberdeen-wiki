@@ -12,7 +12,7 @@ era: "1990-late-1990s"
 lifecycle_at_study: "active-product"
 lifecycle_current: "discontinued-conceptually-superseded-by-grpc-rest"
 occurrence_count: 4
-prescience_max: 2.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- IBM-endorsement-of-DCE `[ps=2]` — [[study-aberdeen-dops-distributed-open-prod-syst-cbae77]]
-- Midrange servers will move from TCP/IP to OSF DCE within next several years `[ps=1]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
+- Midrange servers will move from TCP/IP to OSF DCE within next several years `[ps=3]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
 - OSF DCE compliance claimed `[ps=0]` — [[study-ncr-topend-tp-monitor-brochure-1992-eeea31]]
 - [UNVERIFIED] `[ps=0]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
+- IBM-endorsement-of-DCE `[ps=-1]` — [[study-aberdeen-dops-distributed-open-prod-syst-cbae77]]

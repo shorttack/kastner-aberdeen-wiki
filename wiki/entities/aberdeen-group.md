@@ -13,8 +13,8 @@ successor: "Harte-Hanks (Sep 2006) -> Halyard Capital (Apr 2015) -> Spiceworks Z
 years_active: "1988-2001 (original); rebranded multiple times"
 occurrence_count: 801
 prescience_max: 5.0
-prescience_mean: 3.56
-prescience_obs_count: 2100
+prescience_mean: 3.85
+prescience_obs_count: 2157
 ---
 
 # Aberdeen Group / Aberdeen Laboratories
@@ -103,23 +103,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- We cannot control a category; we will fail if we try to 'own' the IP as no one else will want to play; encourage influencers to create modify rename our ideas `[ps=5]` — [[study-12-steps-to-category-creation-0abd5a]]
+- Aberdeen predicts that manufacturing executives will demand CPC tools to enable their organizations to respond to commercial market pressures. `[ps=5]` — [[study-10991290-4e6131]]
+- Full-service professional services firms that combine their expertise in both product management planning and the relatively new areas of designing and implementing extranets and enterprise portals will be in an excellent position to transfer these skills to the CPC market. `[ps=5]` — [[study-10991290-4e6131]]
+- Why won't existing categories evolve to fill the supposed role of the new category? (SCSI capacity increases and good enough ATA filling middle must be addressed) `[ps=5]` — [[study-12-steps-to-category-creation-0abd5a]]
 - Under public review; expected approval summer 1992 `[ps=5]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
-- Confirmed: Arbor Software (Essbase MDB) merged with Hyperion 1998; MOLAP persisted but ROLAP/hybrid models dominated enterprise DW. Oracle acquired Hyperion 2007. `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
-- Confirmed: All major RDBMS vendors (Oracle, SQL Server, DB2) added OLAP/CUBE extensions by 2000; Microsoft SQL Server Analysis Services (1998); Oracle OLAP option; SAP BW (1997) `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- Mandate TPC-A results in RFPs; use independent auditor for large acquisitions `[ps=5]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
+- New and distinct market in early stages of formation `[ps=5]` — [[study-1998-enterprise-application-integration-advanced-techno-71496c]]
+- $1 billion `[ps=5]` — [[study-1998-enterprise-application-integration-advanced-techno-71496c]]
+- combines-cost-savings-with-customer-focus `[ps=5]` — [[study-2006-unisyswipro-rs-3747-a7e31e]]
+- high-potential `[ps=5]` — [[study-2006-unisyswipro-rs-3747-a7e31e]]
+- Analysts must understand the role of the supplier's PR representative before the briefing `[ps=5]` — [[study-aas-operational-playbooks-aug-2001-b5a001]]
+- Aberdeen predicts RDBMS vendors will incorporate OLAP capabilities, leading to convergence of relational and multidimensional analysis `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- simple_data_viewing_printing_email `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- not_suited_for_complex_transactions `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- moving_to_app_server_partitioning `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- predefined_db_queries_hr `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- 1990s_client_for_the_masses `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - net_development_seeming_important `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - internet_info_services_becoming_imperative `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
-- replacing_working_systems_rare `[ps=5]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]
-- programmers_hardcoded_19_in_year_dates `[ps=5]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]
-- different_applications_use_different_date_coding `[ps=5]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]
-- Programmers 1960s-1970s used 2-digit years to save memory; practice persisted into 1980s-1990s for backward compatibility `[ps=5]` — [[study-aberdeen-1996-enterprise-executives-year-2000-solution]]
-- Start now; establish urgency; get external help; ensure business continuity during remediation `[ps=5]` — [[study-aberdeen-1996-enterprise-executives-year-2000-solution]]
-- E-mail, groupware, data warehousing; disruptive but not catastrophic if they fail `[ps=5]` — [[study-aberdeen-1996-year-2000-transition-opportunity-reconstruction]]
-- The Internet will provide the first business context for widespread adoption of object-oriented line-of-business solutions `[ps=5]` — [[study-aberdeen-1997-lawson-insight-process-orientation-business-management]]
-- Y2K tool market collapsed after 2000; many vendors went out of business or pivoted; Aberdeen's skepticism about tool vendor claims proved warranted — effectiveness varied widely `[ps=5]` — [[study-aberdeen-1997-picks-right-tools-year-2000]]
-- Transition from call tracking to problem resolution and service delivery `[ps=5]` — [[study-aberdeen-1997-silknet-software]]
-- Customer self-service gains prominence — bypassing call center, 24x7 access, reduced wait times `[ps=5]` — [[study-aberdeen-1997-silknet-software]]
-- Integration with complementary enterprise-class applications (SFA, field service, manufacturing, logistics, billing) `[ps=5]` — [[study-aberdeen-1997-silknet-software]]
-- Increasing use of multimedia — images, schematics, video, remote session control to enhance support interactions `[ps=5]` — [[study-aberdeen-1997-silknet-software]]
-- Internet-based CIS self-service is only scratching the surface; virtual call centers, peer forums, universal access are the real value `[ps=5]` — [[study-aberdeen-1997-silknet-software]]
-- Successful internet CIS ISVs must excel at: 1) Ease-of-Use, 2) Solution/Information Access, 3) Customer Communication `[ps=5]` — [[study-aberdeen-1997-silknet-software]]
+- ideal_for_catalogs_product_literature `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- look_anew_at_best_cs_tool_suppliers `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]

@@ -13,8 +13,8 @@ successor: "HP Inc. (consumer/PC) and Hewlett Packard Enterprise (enterprise), s
 years_active: "1939-present"
 occurrence_count: 327
 prescience_max: 5.0
-prescience_mean: 3.26
-prescience_obs_count: 529
+prescience_mean: 3.66
+prescience_obs_count: 574
 ---
 
 # Hewlett-Packard Company
@@ -73,23 +73,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- HP-UX standard support ended December 31, 2025; limited support, without further engineering, runs to at least December 31, 2028 `[ps=5]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
-- HP merged with Compaq in 2002 for $25 billion; Vectra line discontinued; replaced by HP Evo (based on Compaq platform); DMI competition moot `[ps=5]` — [[study-1997-desktop-and-systems-management-the--169a9b]]
-- HP OpenView rebranded as HP Software Division products in 2007 after acquisitions of Mercury Interactive and Peregrine Systems; eventually sold to MicroFocus; now part of OpenText `[ps=5]` — [[study-1997-desktop-and-systems-management-the--169a9b]]
+- The new HP is positioned to be a significant competitor to IBM in the Linux market and has the potential to become the revenue leader. `[ps=5]` — [[study-09010004-25b35c]]
+- Aberdeen's findings indicate that HP management is low-balling Wall Street on the merger savings that could be attained. `[ps=5]` — [[study-09010005-d36601]]
+- Aberdeen Group states that HP has good midrange products but Compaq's StorageWorks line is stronger. `[ps=5]` — [[study-09010006-f43488]]
+- Aberdeen Group states that HP has good storage management software including OpenView and Omniback among others. `[ps=5]` — [[study-09010006-f43488]]
+- The market share battle with Dell over the next two to three years will be fought with IA32 servers. `[ps=5]` — [[study-09010007-2a8be4]]
+- The new HP should adopt Compaq's Wintel strategy to help the new company dominate Dell. `[ps=5]` — [[study-09010007-2a8be4]]
+- There is no doubt that HP's Multi-OS strategy should remain intact. `[ps=5]` — [[study-09010007-2a8be4]]
 - HP took its last orders for the PA-RISC HP 9000 on December 31, 2008 `[ps=5]` — [[study-1997-hewlett-packard-v-class--providing--897f7a]]
-- HP acquired Compaq for ~$25B (completed May 2002) `[ps=5]` — [[study-1997-hewlett-packard’s-strategy-to-surpa-905013]]
-- HP did not achieve independent NT leadership; merged with Compaq instead `[ps=5]` — [[study-1997-hewlett-packard’s-strategy-to-surpa-905013]]
-- consumers need simpler instructions than IT professionals and have higher support expectations and lower pain tolerance `[ps=5]` — [[study-2001-hp-camera-lab-journal-prod-d90f3f]]
+- credible `[ps=5]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
+- HP has a lot of work ahead to achieve world-class leadership in consumer IT `[ps=5]` — [[study-2001-hp-camera-lab-journal-prod-d90f3f]]
+- Simplify the complex — easy to say, hard to do `[ps=5]` — [[study-2001-hp-camera-lab-journal-prod-d90f3f]]
+- Significant upside potential for synergy in many areas; primary focus must be clarity of message and execution excellence `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
+- Success must stem from the PC business — Compaq's Wintel strategy should be adopted by new HP `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
 - New HP must create order in high-end Unix platform strategy — HP-UX and Tru64 require rationalization `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
-- HP discontinued Tru64 advanced features Dec 2004; migrated to HP-UX on Itanium; many Tru64 developers laid off `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
-- HP planned to migrate Unix customer base from RISC (Alpha/PA-RISC) to HP-UX on Itanium `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
-- Intel discontinued Itanium in 2021; HP's Itanium-based Unix strategy failed to achieve dominance `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
-- HP split into HP Inc. (consumer/printing) and Hewlett Packard Enterprise (servers/services) in November 2015 `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
+- Numerous naysayers exist but Aberdeen sees significant upside potential that should not be ignored `[ps=5]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
+- Post-merger HP unit volumes will be less than sum of current Compaq and HP levels `[ps=5]` — [[study-2002-hp-s-consumer-pc-business-will-shrink-psk-ef3cd5]]
+- Itanium identified as key strategic pillar for HP enterprise server differentiation `[ps=5]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]
+- OpenView identified as HP enterprise management platform strength `[ps=5]` — [[study-2002-the-new-hp-stands-up-to-be-counted-psk-35453a]]
 - HP completed the acquisition of Compaq in 2002 for about $25 billion. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
-- open APIs enabling wide range of applications and phone systems `[ps=5]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- Partially correct near-term; HP did execute Smart ContAct partnerships but CRM market consolidated around Siebel Systems (dominant 1997-2004) and Salesforce.com (founded 1999). HP exited CIS as distinct business. `[ps=5]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- HP did ship ORB+ and CORBA tools for HP-UX in 1996; however HP-UX and SoftBench ecosystem declined through late 1990s as Java and web-based development supplanted C++ toolchain; SoftBench eventually discontinued `[ps=5]` — [[study-aberdeen-1995-hp-softbench]]
-- Aberdeen firmly believed distributed computing would become increasingly critical to daily business operations `[ps=5]` — [[study-aberdeen-1995-hp-softbench]]
-- Stated NT leadership commitment but protecting HP/UX Unix base; no plans for NT on PA-RISC; will await HP/Intel combined chip for enterprise NT `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
-- HP announced end-of-life November 2001; support extended to December 31 2010 `[ps=5]` — [[study-aberdeen-1996-hp-3000-increasing-customers-successes]]
-- MPE/iX was never ported to Itanium/Merced; HP 3000 EOL announced instead `[ps=5]` — [[study-aberdeen-1996-hp-3000-increasing-customers-successes]]
+- leading supplier `[ps=5]` — [[study-aberdeen-1995-hp-customer-interaction-software]]

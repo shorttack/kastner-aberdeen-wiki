@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.87
+prescience_mean: 3.89
 prescience_obs_count: 38
 ---
 
@@ -56,27 +56,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-005] Linux will join IBM z/OS and Windows as primary server OSs before end of decade `[ps=5]`
-- [OBS-009] 3G rollout delays signal global emerging trend, not just hype `[ps=5]`
-- [OBS-014] Nextel merged with Sprint 2005; Boost Mobile became successful prepaid brand `[ps=5]`
-- [OBS-022] Siebel acquired by Oracle 2006 for ~$5.85B after losing market share to SAP and Salesforce.com `[ps=5]`
-- [OBS-024] .NET became well-established enterprise framework by 2004-2005; identity question resolved by mainstream adoption `[ps=5]`
-- [OBS-037] SAP remains largest enterprise application vendor as of 2026; hegemony prediction proved correct `[ps=5]`
-- [OBS-006] Linux became dominant server OS by mid-2000s; now runs majority of cloud infrastructure `[ps=4]`
+- [OBS-011] Pocket PC will eclipse Palm OS as leading handheld platform by 2005 `[ps=5]`
+- [OBS-013] Nextel Boost subsidiary expected to help company be a key player in mobile youth market `[ps=5]`
+- [OBS-031] Corporate spending on PLM technology will grow during flat economy `[ps=5]`
+- [OBS-036] SAP story compelling at SAPPHIRE; Aberdeen believes this lion is not ready to cede its hegemony `[ps=5]`
 - [OBS-007] Shakeout in wireless LAN market started; many vendors will not remain in market a year from now `[ps=4]`
-- [OBS-008] WiFi market consolidated; Broadcom, Atheros, Intel emerged dominant; many early vendors exited `[ps=4]`
-- [OBS-010] Global 3G rollout significantly delayed from 2001 projections; mass-market 3G emerged ~2007-2009 `[ps=4]`
-- [OBS-011] Pocket PC will eclipse Palm OS as leading handheld platform by 2005 `[ps=4]`
-- [OBS-012] Neither won; smartphone revolution (iPhone 2007) rendered both obsolete; prediction was incorrect `[ps=4]`
-- [OBS-013] Nextel Boost subsidiary expected to help company be a key player in mobile youth market `[ps=4]`
-- [OBS-017] Baan sold by Invensys to SSA Global 2003; eventually acquired by Infor; viability prediction broadly correct short-term `[ps=4]`
-- [OBS-018] Agile and Extreme Programming promote development reengineering rather than just control `[ps=4]`
-- [OBS-020] Enterprise IT planners should maintain open mind toward using IP for storage networking `[ps=4]`
-- [OBS-021] Siebel 7.5 exposes business processes as Web services; methodology-driven CRM `[ps=4]`
-- [OBS-030] Overall economics, top-line revenues, and profitability must improve before IT purchasing resumes `[ps=4]`
-- [OBS-031] Corporate spending on PLM technology will grow during flat economy `[ps=4]`
-- [OBS-033] Aberdeen optimistic about U.S. telecom market in 2003 but requires serious clean-up effort `[ps=4]`
-- [OBS-034] Formerly over-hyped personalization market gave personalization a bad reputation; reset underway `[ps=4]`
-- [OBS-036] SAP story compelling at SAPPHIRE; Aberdeen believes this lion is not ready to cede its hegemony `[ps=4]`
-- [OBS-038] Aberdeen field experience at odds with NY Times negative view of Computer Associates viability `[ps=4]`
-- [OBS-015] Exodus filed bankruptcy Sept 2001; C&W acquired assets for $850M `[ps=3]`
-- [OBS-019] Growing number of IT buyers will divert resources from broad CRM suites to e-mail-centric customer lifecycle messaging `[ps=3]`
+- [OBS-033] Aberdeen optimistic about U.S. telecom market in 2003 but requires serious clean-up effort `[ps=3]`
+- [OBS-030] Overall economics, top-line revenues, and profitability must improve before IT purchasing resumes `[ps=2]`
+- [OBS-016] Baan appears on sound financial footing after turnaround under Invensys `[ps=1]`
+- [OBS-001] ~100 InSight briefs published Feb 2001 – Feb 2003 `[ps=0]`
+- [OBS-002] ~15 InSights on CRM topics spanning 2001-2003 `[ps=0]`
+- [OBS-003] ~10 InSights on storage management and SAN/NAS `[ps=0]`
+- [OBS-004] ~12 InSights on WiFi, Bluetooth, 3G, semiconductors 2001-2003 `[ps=0]`
+- [OBS-018] Agile and Extreme Programming promote development reengineering rather than just control `[ps=0]`
+- [OBS-019] Growing number of IT buyers will divert resources from broad CRM suites to e-mail-centric customer lifecycle messaging `[ps=0]`
+- [OBS-020] Enterprise IT planners should maintain open mind toward using IP for storage networking `[ps=0]`
+- [OBS-023] Microsoft has significant .NET technical progress but still cannot answer IT's fundamental question: 'What is it?' `[ps=0]`
+- [OBS-025] WorldCom filed bankruptcy July 2002; Michael Cappellas joined as CEO; emerged as MCI in 2004; acquired by Verizon 2006 `[ps=0]`
+- [OBS-026] Post-Cappellas exit, HP announced top- and bottom-line growth surprising Wall Street; stock jumped 20% `[ps=0]`
+- [OBS-027] Standards are the only true path to the Holy Grail of an IT utility `[ps=0]`
+- [OBS-029] Aberdeen TFC members surveyed on 2002 IT budget intentions for Q3/Q4 relative to Q1/Q2 `[ps=0]`
+- [OBS-032] Q4 2001 technology spending assessed for impact of September 11 events on the global IT economy `[ps=0]`
+- [OBS-034] Formerly over-hyped personalization market gave personalization a bad reputation; reset underway `[ps=0]`
+- [OBS-035] Only legacy application web enablement and web servicizing by upgrade-in-place will cost-effectively allow access to key enterprise information `[ps=0]`
+- [OBS-038] Aberdeen field experience at odds with NY Times negative view of Computer Associates viability `[ps=0]`

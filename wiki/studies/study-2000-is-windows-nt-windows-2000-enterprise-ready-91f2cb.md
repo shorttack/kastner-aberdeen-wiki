@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.53
+prescience_mean: 4.2
 prescience_obs_count: 19
 ---
 
@@ -53,22 +53,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Partially met — Kerberos adoption positive; IIS vulnerabilities remain concern `[ps=5]`
-- [OBS-005] Met — Active Directory provides scalable LDAP-compliant directory `[ps=5]`
-- [OBS-008] Qualified yes — suitable for most enterprise applications with exceptions for highest-scale/availability needs `[ps=5]`
-- [OBS-010] Active Directory positioned as credible NDS replacement for new deployments `[ps=5]`
-- [OBS-011] Will achieve broad enterprise adoption across vertical industries within 3-5 years `[ps=5]`
 - [OBS-012] Active Directory will displace NDS as dominant enterprise directory over 5 years `[ps=5]`
-- [OBS-013] Security architecture gaps will require significant patching investment before suitable for highest-sensitivity deployments `[ps=5]`
-- [OBS-014] Achieved dominant enterprise position; Windows Server 2003 became most deployed enterprise OS by 2004-2005 `[ps=5]`
-- [OBS-015] Novell acquired by Attachmate 2011; Active Directory became dominant directory service as predicted `[ps=5]`
-- [OBS-001] Partially met — Windows 2000 Datacenter supports 32-way SMP; trails Unix at 64-way+ `[ps=4]`
-- [OBS-002] Partially met — improved clustering and failover; still below Unix five-nines `[ps=4]`
-- [OBS-006] Partially met — improved Unix/mainframe interop but proprietary protocols remain `[ps=4]`
-- [OBS-007] Met — large MCSE-certified workforce available `[ps=4]`
-- [OBS-016] Blaster worm (Aug 2003) and Sasser (2004) caused billions in damages; security prediction validated `[ps=4]`
-- [OBS-003] Met — MMC and WMI provide unified management console `[ps=3]`
+- [OBS-008] Qualified yes — suitable for most enterprise applications with exceptions for highest-scale/availability needs `[ps=4]`
+- [OBS-010] Active Directory positioned as credible NDS replacement for new deployments `[ps=4]`
+- [OBS-011] Will achieve broad enterprise adoption across vertical industries within 3-5 years `[ps=4]`
+- [OBS-013] Security architecture gaps will require significant patching investment before suitable for highest-sensitivity deployments `[ps=4]`
 - [OBS-017] $895 per copy `[ps=0]`
 - [OBS-018] 85 pages `[ps=0]`
 - [OBS-019] Banking, finance, transportation/logistics, electronics manufacturing, travel `[ps=0]`
+- [OBS-001] Partially met — Windows 2000 Datacenter supports 32-way SMP; trails Unix at 64-way+ `[ps=-1]`
+- [OBS-002] Partially met — improved clustering and failover; still below Unix five-nines `[ps=-1]`
+- [OBS-003] Met — MMC and WMI provide unified management console `[ps=-1]`
+- [OBS-004] Partially met — Kerberos adoption positive; IIS vulnerabilities remain concern `[ps=-1]`
+- [OBS-005] Met — Active Directory provides scalable LDAP-compliant directory `[ps=-1]`
+- [OBS-006] Partially met — improved Unix/mainframe interop but proprietary protocols remain `[ps=-1]`
+- [OBS-007] Met — large MCSE-certified workforce available `[ps=-1]`
 - [OBS-009] Widely deployed in mission-critical environments including banking, finance, logistics `[ps=-1]`
+- [OBS-014] Achieved dominant enterprise position; Windows Server 2003 became most deployed enterprise OS by 2004-2005 `[ps=-1]`
+- [OBS-015] Novell acquired by Attachmate 2011; Active Directory became dominant directory service as predicted `[ps=-1]`
+- [OBS-016] Blaster worm (Aug 2003) and Sasser (2004) caused billions in damages; security prediction validated `[ps=-1]`

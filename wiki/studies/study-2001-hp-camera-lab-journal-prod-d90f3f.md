@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 3.91
 prescience_obs_count: 25
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-016] consumer digital cameras largely replaced by smartphone cameras by approximately 2015 `[ps=5]`
-- [OBS-020] consumers need simpler instructions than IT professionals and have higher support expectations and lower pain tolerance `[ps=5]`
-- [OBS-010] cannot afford many support calls on mass-market products and remain profitable `[ps=4]`
-- [OBS-011] HP has a lot of work ahead to achieve world-class leadership in consumer IT `[ps=4]`
-- [OBS-012] programs and devices that worked with prior Windows may not work with XP `[ps=4]`
-- [OBS-014] HP became major consumer IT player then split into HP Inc. and Hewlett Packard Enterprise in November 2015 `[ps=4]`
-- [OBS-001] lead consumer IT market including access PCs imaging products and new consumer electronics `[ps=3]`
-- [OBS-013] dissatisfied consumers will go elsewhere guaranteeing HP loses race for consumer mind and market share `[ps=3]`
+- [OBS-011] HP has a lot of work ahead to achieve world-class leadership in consumer IT `[ps=5]`
+- [OBS-012] programs and devices that worked with prior Windows may not work with XP `[ps=5]`
+- [OBS-024] Simplify the complex — easy to say, hard to do `[ps=5]`
+- [OBS-017] consistently high quality photographs `[ps=4]`
+- [OBS-020] consumers need simpler instructions than IT professionals and have higher support expectations and lower pain tolerance `[ps=4]`
+- [OBS-023] Fix internal process that facilitated lack-of-instructions fiasco `[ps=4]`
+- [OBS-025] HP photography web site offers free photo publishing but is hard to find `[ps=4]`
+- [OBS-010] cannot afford many support calls on mass-market products and remain profitable `[ps=3.5]`
+- [OBS-005] website claim of native XP support technically correct but misleading `[ps=3]`
+- [OBS-022] Workaround (do not install bundled HP photo transfer software) not documented on HP support site `[ps=3]`
+- [OBS-013] dissatisfied consumers will go elsewhere guaranteeing HP loses race for consumer mind and market share `[ps=2.5]`
 - [OBS-002] worked well for 6 months `[ps=0]`
 - [OBS-003] missing .dll file prevented use as primary image-handling program `[ps=0]`
 - [OBS-004] major incompatibility after in-place upgrade to Windows XP `[ps=0]`
-- [OBS-005] website claim of native XP support technically correct but misleading `[ps=0]`
 - [OBS-006] HP photo transfer software incompatible with Windows XP `[ps=0]`
 - [OBS-007] single tech support call cost HP more than retail price of camera `[ps=0]`
 - [OBS-008] 45 minutes `[ps=0]`
 - [OBS-009] HP documentation failed entirely to address XP compatibility for in-place upgrade users `[ps=0]`
 - [OBS-015] Windows XP became most successful Windows version; reached end-of-life April 2014 after 12+ years `[ps=0]`
-- [OBS-017] consistently high quality photographs `[ps=0]`
 - [OBS-018] ROM upgrade failed due to XP disk formatting process corrupting camera digital media `[ps=0]`
 - [OBS-019] many unhappy HP camera owners who upgrade to Windows XP plus bundled PC+camera purchasers at risk `[ps=0]`
 - [OBS-021] 45 minutes to resolve immediate problem; native XP support still not functioning afterward `[ps=0]`
-- [OBS-022] Workaround (do not install bundled HP photo transfer software) not documented on HP support site `[ps=0]`
-- [OBS-023] Fix internal process that facilitated lack-of-instructions fiasco `[ps=0]`
-- [OBS-024] Simplify the complex — easy to say, hard to do `[ps=0]`
-- [OBS-025] HP photography web site offers free photo publishing but is hard to find `[ps=0]`
+- [OBS-001] lead consumer IT market including access PCs imaging products and new consumer electronics `[ps=-1]`
+- [OBS-014] HP became major consumer IT player then split into HP Inc. and Hewlett Packard Enterprise in November 2015 `[ps=-1]`
+- [OBS-016] consumer digital cameras largely replaced by smartphone cameras by approximately 2015 `[ps=-1]`

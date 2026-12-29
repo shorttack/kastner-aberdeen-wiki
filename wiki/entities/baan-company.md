@@ -13,8 +13,8 @@ successor: "Invensys (2000) -> SSA Global (2003) -> Infor Global Solutions (2006
 years_active: "1978-2000"
 occurrence_count: 26
 prescience_max: 5.0
-prescience_mean: 3.19
-prescience_obs_count: 40
+prescience_mean: 3.54
+prescience_obs_count: 41
 ---
 
 # The Baan Company N.V.
@@ -43,23 +43,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Baan acquired by Invensys 2000; later became part of Infor via SSA GT `[ps=5]` — [[study-1997-industry-matematik-international-co-c398bc]]
-- Baan suffered seven consecutive quarterly losses 1998-2000; sold to Invensys for $700M in June 2000; Invensys sold to SSA Global for $135M in June 2003. Baan did not remain a market leader. `[ps=5]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
-- Baan's lead evaporated by 1998: revenue manipulation scandal, share price dropped 95% from peak, customers (Siemens, Carrier) switched to SAP `[ps=5]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
-- Baan sold to Invensys for $700M in 2000 (peak market cap was ~$7B); then sold to SSA Global for $135M in 2003; absorbed into Infor LN by 2006 `[ps=5]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
-- Three failure modes: elongated config/implementation times, rigidly imposed predefined practices, plethora of configuration parameters `[ps=5]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
-- Packaged applications (SAP/Baan/PeopleSoft/Oracle) increasingly drive DBMS purchasing `[ps=5]` — [[study-dbmspr~1-7c854e]]
-- Baan collapsed after 1998 revenue manipulation scandal; sold to Invensys for $700M in 2000 `[ps=5]` — [[study-decision-maker-erp-services-805ce8]]
-- Baan counts Aerospace and Defense as a leading vertical with demonstrable installed base of production customers `[ps=4]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
-- Baan sold by Invensys to SSA Global 2003; eventually acquired by Infor; viability prediction broadly correct short-term `[ps=4]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
-- Three key criteria: process-oriented, best-practices-based, supports continuous business improvement `[ps=4]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
-- True Dynamic-ERP must encompass a continually changing business model (new, reconfigured or time-phased) `[ps=4]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
+- Baan ahead in delivering flexible accessible near-realtime continuous improvement environment for vertical industry innovation `[ps=5]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
+- World-class financial management extends value of distributed ERP `[ps=5]` — [[study-aberdeen-1997-aberdeen-group-impacts]]
+- Technology-led vertical innovator; process-architected application basis; Orgware differentiates `[ps=4]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
+- Orgware can create hundreds of customer-specific production-ready BAAN IV business objects; functions and workflows from process models — shorter implementation times; reduced costs `[ps=4]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
 - Static ERP customers invest in upfront modeling that does not carry through to implemented system due to serial, disconnected process `[ps=4]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
-- Aberdeen asserts Static-ERP must give way to Dynamic-ERP with internet enablement capabilities `[ps=4]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
-- Previously integrated ERP vendors decoupling for easier implementation `[ps=4]` — [[study-erpv2p~1-b15573]]
-- Aerospace and Defense; Automotive — cited as Baan power verticals `[ps=3]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
-- Process-architected application basis; portable across RDBMS platforms; Orgware models directly generate executable system `[ps=3]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
-- Orgware can create hundreds of customer-specific production-ready BAAN IV business objects; functions and workflows from process models — shorter implementation times; reduced costs `[ps=3]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
+- Aberdeen recommends Baan be on every serious ERP evaluation shortlist `[ps=4]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
+- Three failure modes: elongated config/implementation times, rigidly imposed predefined practices, plethora of configuration parameters `[ps=4]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
+- Not only maintained but extended technology and market position; Orgware 12-24 month lead `[ps=3]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
+- BAAN IV classified as 'Dynamic-ERP'; competitors classified as 'Static-ERP' `[ps=3]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
+- Aberdeen believes Baan enjoys at least a 12-month advantage over major ERP competitors `[ps=3]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
 - Aberdeen concludes that inherently dynamic BPM capability is 'the key value-added technology' for next-century manufacturing ERP `[ps=3]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
-- Two model types: Reference Model (industry best practices) and Project Model (company-specific) `[ps=3]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
-- Strong US growth driven by manufacturing support and reasonable implementation times `[ps=3]` — [[study-erpv2p~1-b15573]]
+- Aberdeen asserts Static-ERP must give way to Dynamic-ERP with internet enablement capabilities `[ps=3]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
+- Baan appears on sound financial footing after turnaround under Invensys `[ps=1]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
+- 12 to 18 months ahead `[ps=0]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
+- 18 to 24 months ahead `[ps=0]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
+- If Baan continues technology-led strategy it will remain among ERP market leaders a decade hence (c. 2007) `[ps=0]` — [[study-1997-vertical-industry-solutions-baan-leads-in-innovati-f12724]]
+- Three key criteria: process-oriented, best-practices-based, supports continuous business improvement `[ps=0]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
+- Orgware is an important decision factor for companies choosing Baan solutions `[ps=0]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
+- Up to 450 customer-specific production-ready business objects, functions and workflows `[ps=0]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
+- Four components: Business Function Model, Business Process Model, Business Organization Model, BAAN IV Configurator `[ps=0]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]

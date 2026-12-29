@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1782-present"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Committing a sizable portion of next-generation client/server applications to NetDynamics and Java `[ps=3]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
+- Committing a sizable portion of next-generation client/server applications to NetDynamics and Java `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]

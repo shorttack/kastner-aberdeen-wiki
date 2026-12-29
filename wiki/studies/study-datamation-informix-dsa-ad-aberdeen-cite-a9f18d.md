@@ -16,11 +16,11 @@ source_file: "Informix-ad-psk-quote-1994-03.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 3.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.25
 prescience_obs_count: 8
 ---
 
@@ -40,11 +40,11 @@ _Published 1994, author **Informix Software (full-page advertisement, Datamation
 
 ## Top observations
 
-- [OBS-007] challenging Oracle and Sybase `[ps=3]`
-- [OBS-001] may vault Informix past competitors `[ps=2]`
-- [OBS-002] ahead of Oracle and Sybase in MP support `[ps=2]`
-- [OBS-003] high `[ps=0]`
+- [OBS-001] may vault Informix past competitors `[ps=5]`
+- [OBS-005] expects impressive performance gains `[ps=5]`
+- [OBS-003] high `[ps=4]`
+- [OBS-002] ahead of Oracle and Sybase in MP support `[ps=3]`
 - [OBS-004] Hyatt deploying SMP across organization `[ps=0]`
-- [OBS-005] expects impressive performance gains `[ps=0]`
 - [OBS-006] 1-800-688-IFMX ext 18 `[ps=0]`
 - [OBS-008] Datamation 1-Mar-1994 page 32 `[ps=0]`
+- [OBS-007] challenging Oracle and Sybase `[ps=-1]`

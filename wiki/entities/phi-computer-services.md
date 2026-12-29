@@ -14,7 +14,7 @@ years_active: "1960s-1970s"
 occurrence_count: 15
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 19
+prescience_obs_count: 21
 ---
 
 # PHI Computer Services, Inc.
@@ -41,6 +41,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - At PHI he learned from guru-level programmers who could produce more working, debugged software in a week than a room of average developers in a month. `[ps=4]` — [[study-2026-kastner-appdev-tools-gui-cade]]
 - Cosmos allowed PHI to deploy systems at a scale and speed impossible with conventional programming teams; a force multiplier. `[ps=4]` — [[study-volume-1-ch02-physics-of-the-machine-1969-1972]]
 - He began his career as a junior programmer at PHI Computer Services (1969-1972), working literally with rocket scientists. `[ps=0]` — [[study-2026-kastner-appdev-tools-gui-cade]]
+- Among Cambridge-area software pioneers, 'Philip Hankins, Inc., was one of the best' `[ps=0]` — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]
+- Bob Plachta: 'PHI was probably the most fantastic business atmosphere I had ever seen. It was almost like magic.' `[ps=0]` — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]
 - $360/hour CPU time billed at PHI service bureau. `[ps=0]` — [[study-volume-1-appendix-career-timeline]]
 - Kastner served as applications programmer at PHI, Arlington MA, 1969-1973. `[ps=0]` — [[study-volume-1-appendix-career-timeline]]
 - Kastner involved in Cosmos/CAS code generator development at PHI, 1969-1973. `[ps=0]` — [[study-volume-1-appendix-career-timeline]]
@@ -55,5 +57,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - At PHI, sloppy code was not merely an error—it was a moral failing. Apollo-derived DNA ran through everything they built. `[ps=0]` — [[study-volume-1-ch02-physics-of-the-machine-1969-1972]]
 - PHI operated IBM 360/65 as a service bureau, selling CPU time at $360/hour to client companies. `[ps=0]` — [[study-volume-1-ch02-physics-of-the-machine-1969-1972]]
 - At PHI, staff lived inside the machine—core dumps, disk-arm rotations, microsecond counts. Machine was the universe with rules. `[ps=0]` — [[study-volume-1-ch03-physics-of-consulting-1972-1979]]
-- Kastner knew John Cullinane from his earlier PHI Computer Services days; illustrated the tight Route 128 professional network. `[ps=0]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
-- Rung 1: Operations / paper slips — [[study-kastner-technology-breadth-memoir-2026]]

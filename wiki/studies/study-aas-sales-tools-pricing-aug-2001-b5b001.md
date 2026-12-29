@@ -19,7 +19,7 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 29
 ---
@@ -55,21 +55,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-013] Retainer clients receive discount on publication projects to reflect accumulated client knowledge and as relationship incentive `[ps=4]`
-- [OBS-029] Validates one of six standard goals: target markets; demand; market awareness; user requirements; go-to-market strategy; licensing opportunities `[ps=4]`
-- [OBS-003] Rationalize current price list with eye on simplifying services and add-ons `[ps=3]`
-- [OBS-023] Last updated August 1, 2000; captures: Organizational Structure; value proposition; 'what company says vs actually does'; products/services; target markets; key competitive facts; key differentiators (positive & negative); positioning analysis; financial highlights (Public/Private, revenue, growth %, profits) `[ps=3]`
+- [OBS-007] Existing retainer clients should be renewed at current rates (grandfathered) `[ps=3]`
 - [OBS-001] Memo dated August 11, 2001; from Pete Kastner; to: Sales and Research `[ps=0]`
 - [OBS-002] New Master Price List `[ps=0]`
+- [OBS-003] Rationalize current price list with eye on simplifying services and add-ons `[ps=0]`
 - [OBS-004] One-time-only; 6-month duration; $6,000; includes half-day of consulting `[ps=0]`
 - [OBS-005] Base days only; base plus collateral project; Alschuler e-Business@Aberdeen; Hurley security service; PES `[ps=0]`
 - [OBS-006] $7,000 annual base access + per diems × days; example: 2-day VP retainer = $6,000 × 2 + $7,000 `[ps=0]`
-- [OBS-007] Existing retainer clients should be renewed at current rates (grandfathered) `[ps=0]`
 - [OBS-008] ETI content/pubs; additional analyst days; e-Business and security retainers can add more surveys `[ps=0]`
 - [OBS-009] ~15% discount on initial base-day and publication add-ons when purchasing introductory AAS `[ps=0]`
 - [OBS-010] Eliminates the previously separate emerging-companies pricing schedule `[ps=0]`
 - [OBS-011] List price (non-retainer clients); AAS Rate (retainer clients); Days 3-N (projects > 2 days) `[ps=0]`
 - [OBS-012] Aimed at improving billability with reasonable prices `[ps=0]`
+- [OBS-013] Retainer clients receive discount on publication projects to reflect accumulated client knowledge and as relationship incentive `[ps=0]`
 - [OBS-014] Senior Exec: 2; VP: 7; Director: 25; Senior Analyst: 8; Analyst: 4; Total: 46 `[ps=0]`
 - [OBS-015] Senior Exec: $199,205; VP: $157,143; Director: $125,067; Sr Analyst: $102,765; Analyst: $92,955 `[ps=0]`
 - [OBS-016] Senior Exec: $766.17; VP: $604.40; Director: $481.03; Sr Analyst: $395.25; Analyst: $357.52 `[ps=0]`
@@ -80,3 +78,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-021] $1,335,000 `[ps=0]`
 - [OBS-022] $933,714.18 `[ps=0]`
 - [OBS-024] 2-page document on Aberdeen Impact paper stock plus HTML/PDF versions `[ps=0]`
+- [OBS-025] Based on single 2-4 hour Research Meeting briefing plus supporting materials; client receives one round of review and comments before sign-off `[ps=0]`
+- [OBS-026] Non-exclusive 1-year license to post on client intranet and/or public WWW site `[ps=0]`

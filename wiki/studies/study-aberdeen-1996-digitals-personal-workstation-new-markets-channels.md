@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.25
+prescience_max: 4.0
+prescience_mean: 3.33
 prescience_obs_count: 26
 ---
 
@@ -55,18 +55,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-022] Unix workstation market share collapsed through late 1990s-2000s as Windows NT workstations captured low-end and mid-range; SGI revenue declined from $2.5B in 1997 to bankruptcy filings in 2006 and 2009 `[ps=5]`
-- [OBS-024] Digital acquired by Compaq January 1998; Personal Workstation product line absorbed; Alpha workstation line continued under Compaq/HP briefly; program did not achieve independent market leadership `[ps=5]`
-- [OBS-025] Personal Workstations should halve the cost of current low-end Unix workstations while providing superior price/performance; Unix workstation suppliers must cut costs or increase functionality `[ps=5]`
-- [OBS-016] Target low-end and mid-range of Unix workstation market with equivalent/superior performance at half the cost; use NT's growing ISV ecosystem as leverage `[ps=4]`
-- [OBS-017] 1) Low-cost Unix workstation alternative; 2) Powerful NT-based commercial desktop; runs both PC apps and formerly Unix-only technical apps `[ps=4]`
-- [OBS-019] Markets requiring 64-bit processing (GIS data warehousing, complex 3D EDA) will continue on Unix workstations; NT will not challenge 64-bit architectures for several years `[ps=4]`
-- [OBS-011] Digital Content and Creation (DCC): Adobe, Softimage, AutoDesk 3D Studio Max, Saros, Looking Glass — high-end publishing, web creation, animation `[ps=3]`
-- [OBS-020] NT ISVs port to Intel first, then to platform with largest business opportunity; Digital secured second-key-platform porting status for Alpha ahead of PowerPC and MIPS `[ps=3]`
-- [OBS-015] Single base chassis with three microprocessor families (Pentium, Pentium Pro, Alpha); economies of scale in manufacturing; field-upgradeable via daughter card `[ps=2]`
-- [OBS-023] Digital's VAR program will succeed as real differentiator: common base platform reduces VAR inventory/training costs; promotional margin programs incent VAR adoption `[ps=2]`
-- [OBS-014] Drive sales exclusively through VARs; internal sales force does NOT sell Personal Workstation but earns compensation for VAR referrals; no channel conflict `[ps=1]`
-- [OBS-021] Digital Personal Workstation is positioned to explode into the low-end and mid-range of the Unix workstation marketplace; HP and Sun face significant market share loss at low-end `[ps=1]`
+- [OBS-025] Personal Workstations should halve the cost of current low-end Unix workstations while providing superior price/performance; Unix workstation suppliers must cut costs or increase functionality `[ps=4]`
+- [OBS-019] Markets requiring 64-bit processing (GIS data warehousing, complex 3D EDA) will continue on Unix workstations; NT will not challenge 64-bit architectures for several years `[ps=3]`
+- [OBS-021] Digital Personal Workstation is positioned to explode into the low-end and mid-range of the Unix workstation marketplace; HP and Sun face significant market share loss at low-end `[ps=3]`
 - [OBS-001] Alpha XL 366 MHz outperforms SGI Indigo 2 R440 (250 MHz) by 69% in Pro/Engineer benchmark `[ps=0]`
 - [OBS-002] Alpha XL 366 MHz outperforms HP C110 Unix workstation by 81% in Pro/Engineer benchmark `[ps=0]`
 - [OBS-003] Digital Personal Workstation outperforms HP 712/100 Unix workstation by 27% in CADalyst benchmark `[ps=0]`
@@ -80,3 +71,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] Financial applications requiring powerful number-crunching or highly graphical display capabilities `[ps=0]`
 - [OBS-013] Software Development: compilers, GUI Builders, 4GL, CASE, Client/Server Application Development, OO tools — including ParcPlace Visual Works, Nutcracker, Informix SE `[ps=0]`
 - [OBS-018] 3Space Viewer allows 3D technical designs to be imported into Microsoft Word/PowerPoint via OLE 2.0; images remain manipulable within Office documents `[ps=0]`
+- [OBS-023] Digital's VAR program will succeed as real differentiator: common base platform reduces VAR inventory/training costs; promotional margin programs incent VAR adoption `[ps=0]`
+- [OBS-026] Celebris XL Pentium: single/dual 100/133/150/166 MHz; Celebris XL Pentium Pro: single 150/180/200 MHz; shipped pre-configured with Windows NT `[ps=0]`
+- [OBS-011] Digital Content and Creation (DCC): Adobe, Softimage, AutoDesk 3D Studio Max, Saros, Looking Glass — high-end publishing, web creation, animation `[ps=-1]`
+- [OBS-014] Drive sales exclusively through VARs; internal sales force does NOT sell Personal Workstation but earns compensation for VAR referrals; no channel conflict `[ps=-1]`
+- [OBS-015] Single base chassis with three microprocessor families (Pentium, Pentium Pro, Alpha); economies of scale in manufacturing; field-upgradeable via daughter card `[ps=-1]`
+- [OBS-016] Target low-end and mid-range of Unix workstation market with equivalent/superior performance at half the cost; use NT's growing ISV ecosystem as leverage `[ps=-1]`
+- [OBS-017] 1) Low-cost Unix workstation alternative; 2) Powerful NT-based commercial desktop; runs both PC apps and formerly Unix-only technical apps `[ps=-1]`
+- [OBS-020] NT ISVs port to Intel first, then to platform with largest business opportunity; Digital secured second-key-platform porting status for Alpha ahead of PowerPC and MIPS `[ps=-1]`
+- [OBS-022] Unix workstation market share collapsed through late 1990s-2000s as Windows NT workstations captured low-end and mid-range; SGI revenue declined from $2.5B in 1997 to bankruptcy filings in 2006 and 2009 `[ps=-1]`

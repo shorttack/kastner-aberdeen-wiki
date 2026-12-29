@@ -12,7 +12,7 @@ era: "1990s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'VPN technology remains active. Known answer applied.', 'source': 'known'}"
 occurrence_count: 9
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -39,6 +39,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- VPNs using tunneling/security protocols turn public Internet into private WAN at fraction of private line costs `[ps=5]` — [[study-networ~1-96462b]]
+- VPN is one of three essential capabilities for WLAN security `[ps=4]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]
 - replacing expensive leased lines; ROI in 1-3 months `[ps=4]` — [[study-securi~1-3e7ced]]
-- VPN is one of three essential capabilities for WLAN security `[ps=3]` — [[study-2002-wireless-lan-security-an-adolescent-market-88de03]]
+- VPNs using tunneling/security protocols turn public Internet into private WAN at fraction of private line costs `[ps=-1]` — [[study-networ~1-96462b]]

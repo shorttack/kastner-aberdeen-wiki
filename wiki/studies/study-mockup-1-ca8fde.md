@@ -16,11 +16,11 @@ source_file: "MOCKUP~1.DOC"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.71
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] IS managers reviewing plans for Banyan VINES and Digital PathWorks migrations `[ps=5]`
-- [OBS-001] Is Novell still a viable company and is NetWare still a viable product? `[ps=4]`
-- [OBS-004] Most mid- and large-sized organizations have multi-tier hardware and software with one or more NOSes installed `[ps=4]`
 - [OBS-005] NT Server's growing role in enterprise and decline of other suppliers making IS decisions urgent `[ps=4]`
 - [OBS-009] Issue is not which NOS to install but how to get pieces to interoperate and whether to pursue NOS unification `[ps=4]`
-- [OBS-006] With advent of Internet and intranets what is the role of the NOS? Is the NOS dead? `[ps=3]`
-- [OBS-010] Core of most Fortune 1000 networks is a welter of LANs each with its own NOS `[ps=2]`
 - [OBS-002] Is IBM going to abandon OS/2 Warp Server? `[ps=0]`
 - [OBS-003] Is NT Server going to rule the world near term and long term? `[ps=0]`
 - [OBS-007] File and Print Services, Directory Services, Network and Systems Management, Security `[ps=0]`
+- [OBS-001] Is Novell still a viable company and is NetWare still a viable product? `[ps=-1]`
+- [OBS-004] Most mid- and large-sized organizations have multi-tier hardware and software with one or more NOSes installed `[ps=-1]`
+- [OBS-006] With advent of Internet and intranets what is the role of the NOS? Is the NOS dead? `[ps=-1]`
+- [OBS-008] IS managers reviewing plans for Banyan VINES and Digital PathWorks migrations `[ps=-1]`
+- [OBS-010] Core of most Fortune 1000 networks is a welter of LANs each with its own NOS `[ps=-1]`

@@ -12,7 +12,7 @@ era: "1972-2010"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Computer Corporation of America acquired by Rocket Software in March 2010; Model 204 rebranded as Rocket M204 `[ps=5]` — [[study-sirius-web-enablement-b81ea8]]
+- Computer Corporation of America acquired by Rocket Software in March 2010; Model 204 rebranded as Rocket M204 `[ps=-1]` — [[study-sirius-web-enablement-b81ea8]]

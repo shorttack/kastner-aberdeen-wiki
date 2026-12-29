@@ -16,11 +16,11 @@ source_file: "Microsoft-s-Future-Paths-6.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.89
+prescience_mean: null
 prescience_obs_count: 12
 ---
 
@@ -53,15 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Longhorn shipped January 2007 as Windows Vista; delayed from original 2004/2005 target and with reduced feature set (WinFS/unified storage cut). `[ps=5]`
-- [OBS-011] Blackcomb as a distinct release never shipped; features were split between Vista (2007) and Windows 7 (2009). `[ps=5]`
-- [OBS-012] MiPad remained a Microsoft Research prototype; never shipped commercially. Speech technology ambitions were partly realized later via Cortana, Azure Speech. `[ps=5]`
-- [OBS-003] Microsoft Tablet PC initiative discussed as a strategic platform bet by Microsoft to extend Windows into pen-centric form factors. `[ps=4]`
-- [OBS-006] Kastner covers where Microsoft is heading in knowledge/document management — integration into OS and apps rather than standalone KM products. `[ps=4]`
-- [OBS-009] Microsoft product manager Shaw describes how .NET shifts Microsoft's business model toward services and platform monetization. `[ps=4]`
-- [OBS-001] Longhorn represents an incremental step past XP; Blackcomb is positioned as the longer-term architectural next generation. Transition spans multiple Windows releases. `[ps=3]`
-- [OBS-004] Program compares Microsoft's Pocket PC to Palm Pilot; Microsoft pursuing a two-pronged approach and targeted markets distinct from Palm's. `[ps=3]`
-- [OBS-007] Kastner explains how unified storage (the WinFS relational-storage vision) fits into Microsoft's Blackcomb plans. `[ps=2]`
+- [OBS-005] Implications of Microsoft's MiPad and 'Dr. Who' speech research initiatives; current technology limitations discussed. `[ps=5]`
+- [OBS-004] Program compares Microsoft's Pocket PC to Palm Pilot; Microsoft pursuing a two-pronged approach and targeted markets distinct from Palm's. `[ps=3.5]`
+- [OBS-001] Longhorn represents an incremental step past XP; Blackcomb is positioned as the longer-term architectural next generation. Transition spans multiple Windows releases. `[ps=0]`
 - [OBS-002] Provides Kastner's guidance on how enterprise buyers should approach Windows upgrades for 2002 and beyond given Longhorn/Blackcomb horizon. `[ps=0]`
-- [OBS-005] Implications of Microsoft's MiPad and 'Dr. Who' speech research initiatives; current technology limitations discussed. `[ps=0]`
 - [OBS-008] Kastner introduces Aberdeen's ACTR (Adopt / Contain / Train / Retire) technology-decision model for enterprise planning. `[ps=0]`
+- [OBS-003] Microsoft Tablet PC initiative discussed as a strategic platform bet by Microsoft to extend Windows into pen-centric form factors. `[ps=-1]`
+- [OBS-006] Kastner covers where Microsoft is heading in knowledge/document management — integration into OS and apps rather than standalone KM products. `[ps=-1]`
+- [OBS-007] Kastner explains how unified storage (the WinFS relational-storage vision) fits into Microsoft's Blackcomb plans. `[ps=-1]`
+- [OBS-009] Microsoft product manager Shaw describes how .NET shifts Microsoft's business model toward services and platform monetization. `[ps=-1]`
+- [OBS-010] Longhorn shipped January 2007 as Windows Vista; delayed from original 2004/2005 target and with reduced feature set (WinFS/unified storage cut). `[ps=-1]`
+- [OBS-011] Blackcomb as a distinct release never shipped; features were split between Vista (2007) and Windows 7 (2009). `[ps=-1]`
+- [OBS-012] MiPad remained a Microsoft Research prototype; never shipped commercially. Speech technology ambitions were partly realized later via Cortana, Azure Speech. `[ps=-1]`

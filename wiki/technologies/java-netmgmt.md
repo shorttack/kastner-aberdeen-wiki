@@ -12,7 +12,7 @@ era: "1995-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 4
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Reaching market; enabling on-the-fly distributed component apps `[ps=4]` — [[study-1997-infinite-resource-planning-wp-893815]]
+- Reaching market; enabling on-the-fly distributed component apps `[ps=-1]` — [[study-1997-infinite-resource-planning-wp-893815]]

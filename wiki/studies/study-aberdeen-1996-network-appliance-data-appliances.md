@@ -16,11 +16,11 @@ source_file: "1996 Network Appliance_ Data Appliances for Commercial Network Com
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.33
 prescience_obs_count: 22
 ---
 
@@ -53,25 +53,25 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-001] Dedicated single-purpose NAS appliance: no user applications on data server; multiprotocol NFS/CIFS/HTTP `[ps=5]`
 - [OBS-005] FY1997 run-rate indicates fast approach to $100 million revenue mark `[ps=5]`
-- [OBS-012] NDMP became established industry standard for NAS backup; widely supported by backup vendors including Veritas, Legato, IBM `[ps=5]`
-- [OBS-017] NetApp became leading NAS/hybrid cloud storage vendor; NASDAQ: NTAP; $6.27B FY2024 revenue; industry leader for 30 years `[ps=5]`
-- [OBS-021] NetApp plans HTML/Java-based administrative front-end across multiple workstations for lower operational costs `[ps=5]`
-- [OBS-022] NetApp delivered web-based management interfaces for ONTAP by late 1990s; became standard feature of NAS management `[ps=5]`
-- [OBS-001] Dedicated single-purpose NAS appliance: no user applications on data server; multiprotocol NFS/CIFS/HTTP `[ps=4]`
-- [OBS-009] Up to 20 simultaneous on-line read-only snapshots; enables online backup while applications are active `[ps=4]`
-- [OBS-011] NetApp leading NDMP standardization effort will result in greater centralized control and interoperable NAS backup ecosystem `[ps=4]`
-- [OBS-015] Auspex Systems ceased operations ~2000-2001; failed to compete with NetApp's multiprotocol approach `[ps=4]`
-- [OBS-016] NetApp's focus on advanced OS software features (vs. hardware) will keep it in the lead against competitors `[ps=4]`
-- [OBS-018] Application response time degrades as more users share networked data; IS forced to upgrade application servers repeatedly `[ps=4]`
-- [OBS-019] Data scattered across workstations and servers; expensive to maintain availability and backup `[ps=4]`
-- [OBS-020] IS decision makers responsible for networked computing 'ought to look at and closely evaluate NetApp — for an already proven solution' `[ps=4]`
-- [OBS-008] Data availability in excess of 99.99% via integrated RAID 4 and hot-spare drive reconstruction `[ps=3]`
-- [OBS-010] Only vendor providing seamless access to NFS, CIFS, and HTTP simultaneously on one filer `[ps=3]`
-- [OBS-014] Single-function NAS competitor lacking CIFS/HTTP multiprotocol support `[ps=3]`
-- [OBS-007] WAFL provides faster reads and writes over network than local storage attached to general-purpose servers `[ps=2]`
+- [OBS-011] NetApp leading NDMP standardization effort will result in greater centralized control and interoperable NAS backup ecosystem `[ps=5]`
+- [OBS-020] IS decision makers responsible for networked computing 'ought to look at and closely evaluate NetApp — for an already proven solution' `[ps=5]`
+- [OBS-007] WAFL provides faster reads and writes over network than local storage attached to general-purpose servers `[ps=3]`
+- [OBS-016] NetApp's focus on advanced OS software features (vs. hardware) will keep it in the lead against competitors `[ps=3]`
 - [OBS-002] $2 million `[ps=0]`
 - [OBS-003] $14.5 million `[ps=0]`
 - [OBS-004] $47 million `[ps=0]`
 - [OBS-006] NetApp actual FY1997 revenue approximately $166 million; exceeded $100M target `[ps=0]`
 - [OBS-013] Revenue approximately evenly split between commercial and technical (CAD/CASE) application environments by 1996 `[ps=0]`
+- [OBS-008] Data availability in excess of 99.99% via integrated RAID 4 and hot-spare drive reconstruction `[ps=-1]`
+- [OBS-009] Up to 20 simultaneous on-line read-only snapshots; enables online backup while applications are active `[ps=-1]`
+- [OBS-010] Only vendor providing seamless access to NFS, CIFS, and HTTP simultaneously on one filer `[ps=-1]`
+- [OBS-012] NDMP became established industry standard for NAS backup; widely supported by backup vendors including Veritas, Legato, IBM `[ps=-1]`
+- [OBS-014] Single-function NAS competitor lacking CIFS/HTTP multiprotocol support `[ps=-1]`
+- [OBS-015] Auspex Systems ceased operations ~2000-2001; failed to compete with NetApp's multiprotocol approach `[ps=-1]`
+- [OBS-017] NetApp became leading NAS/hybrid cloud storage vendor; NASDAQ: NTAP; $6.27B FY2024 revenue; industry leader for 30 years `[ps=-1]`
+- [OBS-018] Application response time degrades as more users share networked data; IS forced to upgrade application servers repeatedly `[ps=-1]`
+- [OBS-019] Data scattered across workstations and servers; expensive to maintain availability and backup `[ps=-1]`
+- [OBS-021] NetApp plans HTML/Java-based administrative front-end across multiple workstations for lower operational costs `[ps=-1]`
+- [OBS-022] NetApp delivered web-based management interfaces for ONTAP by late 1990s; became standard feature of NAS management `[ps=-1]`

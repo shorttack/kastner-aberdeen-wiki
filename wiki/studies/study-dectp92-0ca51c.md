@@ -16,11 +16,11 @@ source_file: "DECtp92.docx"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "low"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: -1.0
-prescience_mean: null
+prescience_max: 4.0
+prescience_mean: 3.0
 prescience_obs_count: 15
 ---
 
@@ -40,6 +40,10 @@ _Published 1992, author **Peter S. Kastner**, type **market-study**._
 
 ## Top observations
 
+- [OBS-009]  `[ps=4]`
+- [OBS-008]  `[ps=3]`
+- [OBS-015]  `[ps=3]`
+- [OBS-012]  `[ps=2]`
 - [OBS-001]  `[ps=-1]`
 - [OBS-002]  `[ps=-1]`
 - [OBS-003]  `[ps=-1]`
@@ -47,11 +51,7 @@ _Published 1992, author **Peter S. Kastner**, type **market-study**._
 - [OBS-005]  `[ps=-1]`
 - [OBS-006]  `[ps=-1]`
 - [OBS-007]  `[ps=-1]`
-- [OBS-008]  `[ps=-1]`
-- [OBS-009]  `[ps=-1]`
 - [OBS-010]  `[ps=-1]`
 - [OBS-011]  `[ps=-1]`
-- [OBS-012]  `[ps=-1]`
 - [OBS-013]  `[ps=-1]`
 - [OBS-014]  `[ps=-1]`
-- [OBS-015]  `[ps=-1]`

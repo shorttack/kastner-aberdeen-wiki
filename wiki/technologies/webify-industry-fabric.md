@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- IBM Software Group acquires Webify Solutions to add vertical-market SOA application building blocks to WebSphere and Rational portfolios `[ps=3]` — [[study-ma-ibm-webify-5e0d4b]]
-- Webify provides pre-built customizable SOA parts, models, and business policies for insurance, healthcare, banking, and telecom markets `[ps=3]` — [[study-ma-ibm-webify-5e0d4b]]
 - IBM with Webify is in a class of its own — vertical-market application components represent a viable adjunct to ERP systems from SAP/Oracle/Infor/Lawson `[ps=3]` — [[study-ma-ibm-webify-5e0d4b]]
 - 120 employees `[ps=0]` — [[study-ma-ibm-webify-5e0d4b]]
+- IBM Software Group acquires Webify Solutions to add vertical-market SOA application building blocks to WebSphere and Rational portfolios `[ps=-1]` — [[study-ma-ibm-webify-5e0d4b]]
+- Webify provides pre-built customizable SOA parts, models, and business policies for insurance, healthcare, banking, and telecom markets `[ps=-1]` — [[study-ma-ibm-webify-5e0d4b]]

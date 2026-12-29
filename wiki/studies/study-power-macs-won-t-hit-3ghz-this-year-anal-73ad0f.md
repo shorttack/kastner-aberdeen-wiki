@@ -16,11 +16,11 @@ source_file: "Power-Macs-won-t-hit-3GHz-this-year-analysts-Mac-Macworld-UK.webar
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.88
+prescience_mean: 5.0
 prescience_obs_count: 9
 ---
 
@@ -53,12 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-004] Kastner doesn't expect the industry to reach the 3GHz target for another year. `[ps=5]`
+- [OBS-006] That's always the danger in making technology claims like that. You just have to hope that the laws of the universe can keep up with your claims. `[ps=5]`
 - [OBS-007] I question IBM's ability to meet Apple's increased G5 processor demand moving forward given the company's availability challenges to date. `[ps=5]`
-- [OBS-008] WWDC June 2005: Steve Jobs announces Apple's two-year transition from PowerPC to Intel x86; first Intel Macs shipped January 2006. G5 never reached 3GHz in shipping product. `[ps=5]`
-- [OBS-009] Intel cancelled the 4GHz Pentium 4 roadmap and pivoted to the Core microarchitecture (Yonah 2006, Conroe 2006), confirming Kastner's diagnosis that the clock-speed race had hit a wall. `[ps=5]`
-- [OBS-001] In switching to 90 nanometers, the industry has had more problems raising the clock speed than anyone anticipated a year ago. `[ps=4]`
-- [OBS-005] Apple missed its own 11 June 2004 deadline to ship a 3GHz G5; top speed as of article was 2.5GHz. `[ps=4]`
-- [OBS-004] Kastner doesn't expect the industry to reach the 3GHz target for another year. `[ps=3]`
-- [OBS-006] That's always the danger in making technology claims like that. You just have to hope that the laws of the universe can keep up with your claims. `[ps=3]`
-- [OBS-003] IBM gets an 'A' for the second quarter for being able to crank the chip up from 2GHz to 2.5GHz — that's a 25 per cent increase. `[ps=2]`
 - [OBS-002] Intel cranked up only a couple of hundred megahertz from 3.2GHz to 3.4GHz. `[ps=0]`
+- [OBS-001] In switching to 90 nanometers, the industry has had more problems raising the clock speed than anyone anticipated a year ago. `[ps=-1]`
+- [OBS-003] IBM gets an 'A' for the second quarter for being able to crank the chip up from 2GHz to 2.5GHz — that's a 25 per cent increase. `[ps=-1]`
+- [OBS-005] Apple missed its own 11 June 2004 deadline to ship a 3GHz G5; top speed as of article was 2.5GHz. `[ps=-1]`
+- [OBS-008] WWDC June 2005: Steve Jobs announces Apple's two-year transition from PowerPC to Intel x86; first Intel Macs shipped January 2006. G5 never reached 3GHz in shipping product. `[ps=-1]`
+- [OBS-009] Intel cancelled the 4GHz Pentium 4 roadmap and pivoted to the Core microarchitecture (Yonah 2006, Conroe 2006), confirming Kastner's diagnosis that the clock-speed race had hit a wall. `[ps=-1]`

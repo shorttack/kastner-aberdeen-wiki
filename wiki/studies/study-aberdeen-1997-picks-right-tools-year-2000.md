@@ -16,11 +16,11 @@ source_file: "1997 Aberdeen Picks The Right Tools for Year 2000 tvp.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.25
 prescience_obs_count: 10
 ---
 
@@ -53,13 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Large and pervasive (100B LOC); hard to detect (multiple languages, missing documentation/source code); time-consuming to fix; interdependence makes parallel fixing difficult `[ps=5]`
 - [OBS-007] Y2K is hard to detect due to many programming styles, languages, and environments that often lack key information such as documentation or source code `[ps=5]`
-- [OBS-010] Y2K tool market collapsed after 2000; many vendors went out of business or pivoted; Aberdeen's skepticism about tool vendor claims proved warranted — effectiveness varied widely `[ps=5]`
-- [OBS-001] Minimum 100 billion lines of code to check worldwide `[ps=4]`
-- [OBS-002] Over 1,000 person-years to manually check the 200 million lines of code in a typical large enterprise `[ps=4]`
-- [OBS-006] Aberdeen establishing criteria-based evaluation of Y2K tool vendors to cut through hype and identify credible solutions with measurable effectiveness `[ps=4]`
+- [OBS-003] IS buyers have a right to be skeptical about Y2K solutions; hard to understand why a two-digit date causes massive problems; fog of supplier hype and expert alarmism `[ps=4]`
+- [OBS-005] Irresponsible not to fix: bottom-line negative impact on company, suppliers, and customers; system can 'lose' transactions or data; legal liability `[ps=4]`
 - [OBS-008] Y2K represents a once-in-generation technology crisis requiring massive sustained effort; tool selection critical to outcome `[ps=4]`
-- [OBS-003] IS buyers have a right to be skeptical about Y2K solutions; hard to understand why a two-digit date causes massive problems; fog of supplier hype and expert alarmism `[ps=3]`
-- [OBS-005] Irresponsible not to fix: bottom-line negative impact on company, suppliers, and customers; system can 'lose' transactions or data; legal liability `[ps=3]`
-- [OBS-009] Worldwide Y2K spending totaled approximately $100 billion ($365 per US resident); spending peaked 1998-1999; transition on 1/1/2000 passed without major systemic failures; Aberdeen's scale estimates proved directionally accurate `[ps=3]`
+- [OBS-001] Minimum 100 billion lines of code to check worldwide `[ps=-1]`
+- [OBS-002] Over 1,000 person-years to manually check the 200 million lines of code in a typical large enterprise `[ps=-1]`
+- [OBS-004] Large and pervasive (100B LOC); hard to detect (multiple languages, missing documentation/source code); time-consuming to fix; interdependence makes parallel fixing difficult `[ps=-1]`
+- [OBS-006] Aberdeen establishing criteria-based evaluation of Y2K tool vendors to cut through hype and identify credible solutions with measurable effectiveness `[ps=-1]`
+- [OBS-009] Worldwide Y2K spending totaled approximately $100 billion ($365 per US resident); spending peaked 1998-1999; transition on 1/1/2000 passed without major systemic failures; Aberdeen's scale estimates proved directionally accurate `[ps=-1]`
+- [OBS-010] Y2K tool market collapsed after 2000; many vendors went out of business or pivoted; Aberdeen's skepticism about tool vendor claims proved warranted — effectiveness varied widely `[ps=-1]`

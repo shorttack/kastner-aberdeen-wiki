@@ -12,7 +12,7 @@ era: "1996-2000"
 lifecycle_at_study: "planned"
 lifecycle_current: "superseded"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Active Directory shipped in Windows 2000; became dominant enterprise directory service `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
-- Microsoft OLE Directory Services will succeed because OLE-enabled applications drag it into enterprise `[ps=1]` — [[study-aberdeen-1995-novell-predicament]]
+- Microsoft OLE Directory Services will succeed because OLE-enabled applications drag it into enterprise `[ps=0]` — [[study-aberdeen-1995-novell-predicament]]
+- Active Directory shipped in Windows 2000; became dominant enterprise directory service `[ps=-1]` — [[study-aberdeen-1995-novell-predicament]]

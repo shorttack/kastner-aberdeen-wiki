@@ -19,7 +19,7 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 7
 ---
@@ -53,10 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] As the costs come down, this technology will be fundamental to communications in the 21st century `[ps=5]`
-- [OBS-001] PC technology and filtering software compress video, send over low-speed line, decompress at other end — creating less jerky video presentation `[ps=4]`
-- [OBS-007] By relying on standard PC technology, Intel is able to price TeamStation below proprietary room systems `[ps=4]`
-- [OBS-006] People have had this wonderful suite of applications at their desktop, then you walk into a conference room and you're faced with 1950s technology `[ps=3]`
+- [OBS-002] As the costs come down, this technology will be fundamental to communications in the 21st century `[ps=3]`
 - [OBS-003] $9,999 base; $11,999 including monitor; vs $20,000 for proprietary room systems `[ps=0]`
 - [OBS-004] Six North American cities, five European cities, and Singapore `[ps=0]`
 - [OBS-005] Caterpillar projects 1,000 videoconferencing users by mid-1999 `[ps=0]`
+- [OBS-006] People have had this wonderful suite of applications at their desktop, then you walk into a conference room and you're faced with 1950s technology `[ps=0]`
+- [OBS-001] PC technology and filtering software compress video, send over low-speed line, decompress at other end — creating less jerky video presentation `[ps=-1]`
+- [OBS-007] By relying on standard PC technology, Intel is able to price TeamStation below proprietary room systems `[ps=-1]`

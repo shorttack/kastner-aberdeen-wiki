@@ -26,8 +26,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- $2,000 (low-end) to ~$20,000; median $5,000-$7,500 `[ps=4]` — [[study-workst~1-d22401]]
-- NT 4.0 Workstation compliant with minor issues; made fully compliant via Service Pack 3 and free QFE fixes `[ps=4]` — [[study-workst~1-d22401]]
-- 2-3 reboots per day minimum (most stable workstations) `[ps=1]` — [[study-1997-nt-case-41-56aa2e]]
-- Greater than 30% growth rate; continuing at ~30% well into next millennium `[ps=1]` — [[study-workst~1-d22401]]
-- #1 NT workstation market by edging out Compaq; VISUALIZE rendering on Kayak differentiator `[ps=0]` — [[study-workst~1-d22401]]
+- #1 NT workstation market by edging out Compaq; VISUALIZE rendering on Kayak differentiator `[ps=4]` — [[study-workst~1-d22401]]
+- Greater than 30% growth rate; continuing at ~30% well into next millennium `[ps=3]` — [[study-workst~1-d22401]]
+- 2-3 reboots per day minimum (most stable workstations) `[ps=-1]` — [[study-1997-nt-case-41-56aa2e]]
+- $2,000 (low-end) to ~$20,000; median $5,000-$7,500 `[ps=-1]` — [[study-workst~1-d22401]]
+- NT 4.0 Workstation compliant with minor issues; made fully compliant via Service Pack 3 and free QFE fixes `[ps=-1]` — [[study-workst~1-d22401]]

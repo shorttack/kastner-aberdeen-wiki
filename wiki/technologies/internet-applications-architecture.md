@@ -12,7 +12,7 @@ era: "1997-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Emerging; web startups have architecture advantage but lack enterprise process knowledge `[ps=4]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
+- Emerging; web startups have architecture advantage but lack enterprise process knowledge `[ps=0]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]

@@ -16,11 +16,11 @@ source_file: "Launch-BW-11-16-1981-5.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: null
+prescience_mean: 3.0
 prescience_obs_count: 12
 ---
 
@@ -52,14 +52,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-010] alternative to Tandem `[ps=5]`
+- [OBS-009] up to 21% faster `[ps=3]`
+- [OBS-003] $5 billion `[ps=1]`
 - [OBS-001] $109 million `[ps=0]`
 - [OBS-002] 142% `[ps=0]`
-- [OBS-003] $5 billion `[ps=0]`
 - [OBS-004] $148,000 `[ps=0]`
 - [OBS-005] ~$264,000 `[ps=0]`
 - [OBS-006] >$12,000 `[ps=0]`
 - [OBS-007] $6.7 million `[ps=0]`
 - [OBS-008] $1.7 million `[ps=0]`
-- [OBS-009] up to 21% faster `[ps=0]`
 - [OBS-011] ~$10 million expected, profitable `[ps=0]`
 - [OBS-012] ~$100 million `[ps=0]`

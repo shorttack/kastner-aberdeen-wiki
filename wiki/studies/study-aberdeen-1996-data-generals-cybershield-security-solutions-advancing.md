@@ -19,7 +19,7 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: 3.25
 prescience_obs_count: 22
 ---
@@ -53,25 +53,25 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-018] Discontinued after EMC acquisition of DG in Oct 1999; DG/UX and Cybershield not carried forward `[ps=5]`
-- [OBS-020] OS-level and role-based security became industry standard; RBAC, OAuth2/OIDC, and zero-trust all validate 1996 thesis `[ps=5]`
 - [OBS-001] More worried than ever about lack of control over networked information assets `[ps=4]`
-- [OBS-005] Three-region compartmentalization: network, admin, application/data; mandatory access controls; role-based access `[ps=4]`
-- [OBS-008] Integrated platform strategy: one-stop-shopping for intranet/e-commerce security vs. component assembly `[ps=4]`
-- [OBS-010] Encryption and strong authentication in-plan for all new net-based projects `[ps=4]`
-- [OBS-013] Prevents administrators from acquiring access to production applications and data `[ps=4]`
-- [OBS-016] Integrated platforms will outperform component point-solutions for enterprise internet security `[ps=4]`
+- [OBS-003] Integrated off-the-shelf security solutions are nowhere to be found `[ps=4]`
+- [OBS-015] IS executives would be well-served to evaluate DG Cybershield for protecting enterprise Intranets `[ps=4]`
 - [OBS-002] Firewalls not designed for: complex web-enabled apps, limiting intranet access, segregating parties, or blocking admin access `[ps=3]`
-- [OBS-004] Single platform consolidating: app-level firewall, auth server, anti-virus, encryption, web server, mail, news `[ps=3]`
-- [OBS-006] Negligible performance degradation reported by IS managers; users unaware security controls operating `[ps=3]`
-- [OBS-009] IS executives deploying Intranet and electronic commerce applications requiring OS-level security `[ps=3]`
-- [OBS-012] Isolates network traffic; prevents unauthorized access from external networks `[ps=3]`
-- [OBS-014] Protects applications and data; isolates viruses from production systems `[ps=3]`
-- [OBS-019] Industry validated: unified security platforms (Checkpoint, Cisco PIX, Palo Alto NGFW) dominated; point-solution assembly declined `[ps=3]`
-- [OBS-003] Integrated off-the-shelf security solutions are nowhere to be found `[ps=2]`
-- [OBS-011] IS managers cannot cost-effectively improve security of Wintel clients; focusing on auth alternatives `[ps=2]`
-- [OBS-015] IS executives would be well-served to evaluate DG Cybershield for protecting enterprise Intranets `[ps=2]`
-- [OBS-017] E-commerce will require OS-level security controls and role-based compartmentalization to be viable `[ps=2]`
-- [OBS-022] ISV libraries identical on B2SO and standard Unix; no application changes required `[ps=2]`
+- [OBS-008] Integrated platform strategy: one-stop-shopping for intranet/e-commerce security vs. component assembly `[ps=3]`
+- [OBS-011] IS managers cannot cost-effectively improve security of Wintel clients; focusing on auth alternatives `[ps=3]`
+- [OBS-017] E-commerce will require OS-level security controls and role-based compartmentalization to be viable `[ps=3]`
+- [OBS-016] Integrated platforms will outperform component point-solutions for enterprise internet security `[ps=2]`
 - [OBS-007] Existing applications can be reused on Cybershield without modification; ISV libraries identical to standard Unix `[ps=0]`
 - [OBS-021] IS managers confirm consolidated firewall and secure application servers with WAN connections onto single Cybershield `[ps=0]`
+- [OBS-004] Single platform consolidating: app-level firewall, auth server, anti-virus, encryption, web server, mail, news `[ps=-1]`
+- [OBS-005] Three-region compartmentalization: network, admin, application/data; mandatory access controls; role-based access `[ps=-1]`
+- [OBS-006] Negligible performance degradation reported by IS managers; users unaware security controls operating `[ps=-1]`
+- [OBS-009] IS executives deploying Intranet and electronic commerce applications requiring OS-level security `[ps=-1]`
+- [OBS-010] Encryption and strong authentication in-plan for all new net-based projects `[ps=-1]`
+- [OBS-012] Isolates network traffic; prevents unauthorized access from external networks `[ps=-1]`
+- [OBS-013] Prevents administrators from acquiring access to production applications and data `[ps=-1]`
+- [OBS-014] Protects applications and data; isolates viruses from production systems `[ps=-1]`
+- [OBS-018] Discontinued after EMC acquisition of DG in Oct 1999; DG/UX and Cybershield not carried forward `[ps=-1]`
+- [OBS-019] Industry validated: unified security platforms (Checkpoint, Cisco PIX, Palo Alto NGFW) dominated; point-solution assembly declined `[ps=-1]`
+- [OBS-020] OS-level and role-based security became industry standard; RBAC, OAuth2/OIDC, and zero-trust all validate 1996 thesis `[ps=-1]`
+- [OBS-022] ISV libraries identical on B2SO and standard Unix; no application changes required `[ps=-1]`

@@ -40,12 +40,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Smith (Payne-Webber): 'the dinosaur mainframe approach is being challenged' by VAX-class distributed TP `[ps=4]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- Rick Case (DEC): IBM SAA conversion requires ~50,000 pages of documentation; 3-7 year customer conversion timeline `[ps=4]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
-- IBM CICS/IMS mainframe TP loses share to VAX-class distributed TP through early 1990s `[ps=2]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - CICS TS 6.3 released September 2025; 56-year-old product `[ps=0]` — [[study-2026-kastner-ibm-longitudinal]]
 - [DEFERRED] `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - cited as hard port `[ps=0]` — [[study-intelitaniummfewp1[1]-773ea2]]
 - CICS TS 6.3 released September 2025; among oldest continuously-shipped enterprise software `[ps=-1]` — [[study-2026-kastner-ibm-longitudinal]]
+- IBM CICS/IMS mainframe TP loses share to VAX-class distributed TP through early 1990s `[ps=-1]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+- Rick Case (DEC): IBM SAA conversion requires ~50,000 pages of documentation; 3-7 year customer conversion timeline `[ps=-1]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Kastner led ADL design of mainframe-based 911 dispatch on city's IBM 370/135 with CICS upgrade — [[study-adl-public-safety-911-cad-systems-1973-1979-b8a001]]
 - ADL recommended migration of Hampton Roads VA dispatch system to St. Petersburg under CICS, with modifications — [[study-adl-public-safety-911-cad-systems-1973-1979-b8a001]]
 - Distributed architecture vs IBM centralized; lower-cost VAX vs mainframe; open standards vs proprietary — [[study-dectp-genspark-research2-4-a09a82]]

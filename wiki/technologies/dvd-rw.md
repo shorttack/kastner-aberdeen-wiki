@@ -12,9 +12,9 @@ era: "2001-2010"
 lifecycle_at_study: "emerging"
 lifecycle_current: "unknown [REVIEW]"
 occurrence_count: 10
-prescience_max: null
+prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # DVD+RW/+R
@@ -35,9 +35,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- The PCV-RS100 has disappeared, but for less than $100 more, the new PCV-RS220 offers a much faster processor and DVD+RW/+R capabilities. `[ps=3]` — [[study-dct-weekly-2003-04-06]]
 - OfficeMax has the Verbatim DVD+RW/R and CD-RW drive for $200, about $100 less than the going price for DVD writers. — [[study-dct-weekly-2002-12-22]]
 - Starting at $1,700, the Pavilion 864n comes with a 2.66 GHz Pentium 4, 512 MB DDR memory, a 160 GB hard drive, DVD+RW/CD-RW combo, Creative labs Audigy sound, personal video recorder software, and an nVidia GeForce 4 MX440 graphics card. — [[study-dct-weekly-2003-03-23]]
-- The PCV-RS100 has disappeared, but for less than $100 more, the new PCV-RS220 offers a much faster processor and DVD+RW/+R capabilities. — [[study-dct-weekly-2003-04-06]]
 - Otherwise, enjoy free shipping, memory upgrades, and new free upgrades in all but the 2350 of a DVD+RW/+R in the second CD bay. — [[study-dct-weekly-2003-04-20]]
 - This means that in most models you can get a free DVD+RW/+R drive in the second bay. — [[study-dct-weekly-2003-06-08]]
 - The media center line-up is meant to be the high-end of HP's desktops with DVD+RWs and media software standard. — [[study-dct-weekly-2003-08-03]]

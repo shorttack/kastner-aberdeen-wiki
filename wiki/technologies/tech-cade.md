@@ -12,7 +12,7 @@ era: "1990-2000"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- category collapsed; displaced by Java, .NET, and later web frameworks `[ps=5]` — [[study-aberdeen-1995-progress-software-profile]]
-- database-independent, multi-platform CADE targeting complex applications `[ps=3]` — [[study-aberdeen-1995-progress-software-profile]]
 - first-generation limitations becoming visible `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
 - scalability, database-independence, lifecycle support, legacy migration `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
+- database-independent, multi-platform CADE targeting complex applications `[ps=-1]` — [[study-aberdeen-1995-progress-software-profile]]
+- category collapsed; displaced by Java, .NET, and later web frameworks `[ps=-1]` — [[study-aberdeen-1995-progress-software-profile]]

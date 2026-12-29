@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
 occurrence_count: 25
 prescience_max: 5.0
-prescience_mean: 3.53
+prescience_mean: 3.14
 prescience_obs_count: 36
 ---
 
@@ -45,23 +45,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- CORBA declined to niche status by mid-2000s `[ps=5]` — [[study-1997-distributed-object-technology--dead-3cf2d1]]
-- CORBA failed to dominate; displaced by XML Web Services (SOAP), then REST APIs `[ps=5]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
-- Both largely superseded by web services (SOAP/REST) and later microservices; neither CORBA nor DCOM won `[ps=5]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
-- CORBA became largely obsolete; never provided mainstream Commercial Messaging `[ps=5]` — [[study-aberdeen-1995-commercial-messaging]]
-- HP did ship ORB+ and CORBA tools for HP-UX in 1996; however HP-UX and SoftBench ecosystem declined through late 1990s as Java and web-based development supplanted C++ toolchain; SoftBench eventually discontinued `[ps=5]` — [[study-aberdeen-1995-hp-softbench]]
-- CORBA and DCOM both largely obsolete by 2005; replaced by XML/SOAP web services and later REST/JSON APIs; the abstraction layer approach InterWorld championed proved correct but manifested differently than 1997 technology battle suggested `[ps=4]` — [[study-1997-commerce-exchange-pvp-250db8]]
-- Mixed: CORBA adoption peaked ~1998-2002 in enterprise (telecom, finance) but web services (SOAP 1998, REST 2000) emerged as dominant integration paradigm; CORBA largely replaced by SOA/REST/microservices by 2010 `[ps=4]` — [[study-aberdeen-1995-digital-objectbroker]]
-- CORBA declined rapidly by 2000s; superseded by XML web services and REST; Oracle shifted accordingly `[ps=4]` — [[study-aberdeen-1996-oracle-network-computing-architecture]]
-- Major ORBs do not communicate with each other; CORBA and DCOM cannot interoperate `[ps=4]` — [[study-middle~1-a64fa0]]
-- Standardizing types of service requests objects universally provide; object behavior in distributed systems `[ps=4]` — [[study-nti-5-development-toolsets-0e71c5]]
-- 'Object-oriented and Internet-based technology will help to bring down IT ownership costs in the short term, but costs will initially rise... No single request-broker architecture will dominate the industry.' — Kastner `[ps=4]` — [[study-tool-vendors-neglect-intranet-computing--97bde3]]
-- The late 1990s will be dominated by object-oriented software issues. `[ps=3]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
-- Oracle, BroadVision promoting CORBA; Microsoft pushing DCOM; typical middleware translation gateways create performance hit; Oasis avoids this with neutral abstraction layer `[ps=3]` — [[study-1997-commerce-exchange-pvp-250db8]]
-- CORBA-based system scales by replacing or adding servers; communicates with existing apps via screen scraping or other CORBA systems `[ps=2]` — [[study-1997-broadvision-dynamic-web-application-5f10bb]]
-- CORBA implied as viable standard path `[ps=2]` — [[study-1997-distributed-object-technology--dead-3cf2d1]]
-- IBM endorsing CORBA + Java Beans for distributed object architecture `[ps=2]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
-- Emerging enterprise middleware; VISION should integrate with CORBA for object distribution `[ps=2]` — [[study-1997-unify-vision-8fcfc3]]
-- Location-independent component invocation across platforms; bridges Oracle NCA to Microsoft COM `[ps=2]` — [[study-aberdeen-1996-oracle-network-computing-architecture]]
-- CORBA extends Java capabilities to legacy and disparate platforms; Aberdeen predicts CORBA will become lingua franca between different Java environments `[ps=2]` — [[study-intern~1-45df51]]
+- Reaching market alongside Java `[ps=5]` — [[study-1997-infinite-resource-planning-wp-893815]]
+- Not until turn of the century (year 2000) `[ps=5]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
+- The late 1990s will be dominated by object-oriented software issues. `[ps=4]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
+- Limited/Contested `[ps=4]` — [[study-1997-distributed-object-technology--dead-3cf2d1]]
+- Emerging enterprise middleware; VISION should integrate with CORBA for object distribution `[ps=4]` — [[study-1997-unify-vision-8fcfc3]]
+- 'Object-oriented and Internet-based technology will help to bring down IT ownership costs in the short term, but costs will initially rise... No single request-broker architecture will dominate the industry.' — Kastner `[ps=3.5]` — [[study-tool-vendors-neglect-intranet-computing--97bde3]]
+- CORBA implied as viable standard path `[ps=3]` — [[study-1997-distributed-object-technology--dead-3cf2d1]]
+- Dual-standard bridging architecture `[ps=3]` — [[study-aberdeen-1995-digital-objectbroker]]
+- will not provide Commercial Messaging capabilities in near future `[ps=1]` — [[study-aberdeen-1995-commercial-messaging]]
+- will not provide Commercial Messaging capabilities in near future `[ps=1]` — [[study-aberdeen-1995-commercial-messaging]]
+- CORBA extends Java capabilities to legacy and disparate platforms; Aberdeen predicts CORBA will become lingua franca between different Java environments `[ps=1]` — [[study-intern~1-45df51]]
 - [DEFERRED] `[ps=0]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
+- less_than_50pct_browsers_support_java `[ps=0]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
+- linkworks_can_choose_several_implementations `[ps=0]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
+- Crucial to ISV strategies; outcome undetermined in 1999 `[ps=0]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
+- <$10 million `[ps=0]` — [[study-aberdeen-1995-commercial-messaging]]
+- CORBA 1.2 `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
+- Planned for ObjectBroker 2.6 `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
+- 450+ companies supporting CORBA `[ps=0]` — [[study-aberdeen-1995-digital-objectbroker]]
+- HP Distributed Smalltalk (DST) allows building CORBA-compliant Smalltalk systems conforming to OMG CORBA specification using an object request broker `[ps=0]` — [[study-aberdeen-1995-hp-softbench]]

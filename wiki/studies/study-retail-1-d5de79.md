@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.5
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 25
 ---
 
@@ -53,12 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] client-server dominant `[ps=4]`
-- [OBS-007] NT gaining over Unix `[ps=4]`
-- [OBS-017] large retailers ahead; smaller lagging `[ps=4]`
-- [OBS-024] integration of disparate systems and business processes `[ps=4]`
-- [OBS-025] packaged apps will dominate `[ps=4]`
-- [OBS-011] Prediction proved accurate; e-commerce became dominant channel within 5 years. `[ps=1]`
+- [OBS-013] still fairly generic; room for tailoring `[ps=5]`
+- [OBS-018] major IT trend for retail `[ps=5]`
+- [OBS-024] integration of disparate systems and business processes `[ps=5]`
+- [OBS-010] critical mandatory channel `[ps=4]`
+- [OBS-014] improve merchandising reduce inventory increase sales `[ps=3]`
+- [OBS-022] Windows NT platform and application integration `[ps=3]`
+- [OBS-025] packaged apps will dominate `[ps=3]`
 - [OBS-001] 2.3 trillion USD `[ps=0]`
 - [OBS-002] 11 billion USD `[ps=0]`
 - [OBS-003] >70% `[ps=0]`
@@ -66,15 +67,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-005] >1 million `[ps=0]`
 - [OBS-008] being maintained not replaced `[ps=0]`
 - [OBS-009] shifting from optional to necessity `[ps=0]`
-- [OBS-010] critical mandatory channel `[ps=0]`
 - [OBS-012] growing importance `[ps=0]`
-- [OBS-013] still fairly generic; room for tailoring `[ps=0]`
-- [OBS-014] improve merchandising reduce inventory increase sales `[ps=0]`
 - [OBS-015] quasi-independent locally staffed corporations `[ps=0]`
 - [OBS-016] new market entrants advantaged `[ps=0]`
-- [OBS-018] major IT trend for retail `[ps=0]`
 - [OBS-019] systems integrator for large retail implementations `[ps=0]`
 - [OBS-020] POS systems and enterprise retail solutions `[ps=0]`
 - [OBS-021] ERP with retail module; vertical integration `[ps=0]`
-- [OBS-022] Windows NT platform and application integration `[ps=0]`
 - [OBS-023] scalability, functionality, extensibility, vendor viability, security, price `[ps=0]`
+- [OBS-006] client-server dominant `[ps=-1]`
+- [OBS-007] NT gaining over Unix `[ps=-1]`
+- [OBS-011] Prediction proved accurate; e-commerce became dominant channel within 5 years. `[ps=-1]`
+- [OBS-017] large retailers ahead; smaller lagging `[ps=-1]`

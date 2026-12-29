@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: 3.55
+prescience_max: 5.0
+prescience_mean: 3.92
 prescience_obs_count: 44
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] In fact, when respondents were asked to list their top three pressures, a majority cited reducing operating costs and improving visibility into spending (Figure 1). `[ps=4]`
-- [OBS-004] Our survey uncovered several challenges companies face in bringing new suppliers aboard, chief among them being that many suppliers lack the budget, infrastructure, or resources to support and sustain electronic enablement initiatives (Figure 2). `[ps=4]`
-- [OBS-014] • Most Best in Class enterprises mandate that suppliers adopt the buying company’s pre- `[ps=4]`
-- [OBS-015] Most Best in Class enterprises mandate that suppliers adopt the buying company’s prescribed electronic collaboration and communication methods. `[ps=4]`
-- [OBS-018] Most, in fact, continue to rely on a mix of the three predominant supplier enablement methods, even more so than in 2004 (Figure 4): `[ps=4]`
-- [OBS-020] To find which companies are leading the way in supplier enablement (i.e., the Best in Class), we asked respondents for the percentage of all transactions received or issued electronically. `[ps=4]`
-- [OBS-024] They share more information electronically with suppliers than Industry Average and Laggard firms share, especially critical transaction information such as purchase orders and payment status (Figure 5). `[ps=4]`
-- [OBS-027] Best in Class companies are also ahead of the curve on technology adoption for supplier enablement, especially in their use of catalog management tools, and EDI to support messaging, transactions, and collaboration. `[ps=4]`
+- [OBS-038] This reinforces our view that enterprises should use more carrots instead of sticks when it comes to electronic supplier enablement (Figure 8). `[ps=5]`
+- [OBS-041] As our Best in Class companies have pointed out, having a successful supplier enablement program requires more than merely the tools; it needs these key ingredients: `[ps=5]`
+- [OBS-022] Organizing a supplier enablement strategy goes hand in glove with process among Best in Class companies, which take a more collaborative approach. `[ps=4]`
 - [OBS-032] Phone, fax, and e-mail may be easiest to use, but among Industry Average and Best in Class companies, Internet-based methods of communicating and doing business with suppliers are taking hold, especially Internet-based messaging, which includes electronic data interchange (EDI-INT AS1 or AS2 protocols), EDI over secure FTP, and XML or Web services. `[ps=4]`
-- [OBS-035] While only 43% of companies in our survey (50% among Best in Class) are using Web-based supplier portals, only 18% have no plans to use them within the next two years. `[ps=4]`
-- [OBS-036] Large companies (at least $1 billion in annual revenue) are the widest users of traditional EDI, accounting for 19% of their communications with suppliers. `[ps=4]`
-- [OBS-010] In this survey, Aberdeen determined Best in Class companies by the percentage of all transactions that are issued and received electronically. `[ps=3]`
-- [OBS-011] Best in Class companies have 65% to 100% issued and received electronically; Industry Average enterprises, 6% to 44%, and Laggards, 5% or fewer. `[ps=3]`
-- [OBS-021] Companies landing in the Best in Class category (the top 20% of our respondent pool) have at least 65% of their transactions transmitted electronically, while Laggard companies (the bottom 20%) have no more than 5%. `[ps=3]`
-- [OBS-022] Organizing a supplier enablement strategy goes hand in glove with process among Best in Class companies, which take a more collaborative approach. `[ps=3]`
-- [OBS-023] Although most communication and transactions with suppliers are conducted via the offline methods ─ phone, fax, and e-mail ─ Best in Class companies lead the way in the percentage of transactions received electronically. `[ps=3]`
-- [OBS-025] In addition, some, but not most, of the Best in Class are more willing to share even some of their more sensitive information, such as manufacturing plans and release schedules (Figure 6). `[ps=3]`
-- [OBS-031] Laggards rely most heavily on phones, fax communications, and e-mail (Figure 7). `[ps=3]`
-- [OBS-038] This reinforces our view that enterprises should use more carrots instead of sticks when it comes to electronic supplier enablement (Figure 8). `[ps=3]`
-- [OBS-039] Nearly 20% of respondents say they outsource some aspect of supplier enablement, and that is expected to double within two years. `[ps=3]`
+- [OBS-027] Best in Class companies are also ahead of the curve on technology adoption for supplier enablement, especially in their use of catalog management tools, and EDI to support messaging, transactions, and collaboration. `[ps=3.5]`
+- [OBS-039] Nearly 20% of respondents say they outsource some aspect of supplier enablement, and that is expected to double within two years. `[ps=2]`
 - [OBS-001] Here are some key findings: `[ps=0]`
 - [OBS-002] All the Best in Class enterprises described in this report have had supplier enablement programs in place for at least 12 months. `[ps=0]`
 - [OBS-005] This was cited by 48% of our survey base, and by an alarming 62% from industries focusing on supply risk management. `[ps=0]`
 - [OBS-008] ## **Learning from `Best in Class’ Companies** `[ps=0]`
 - [OBS-009] In each benchmark survey, Aberdeen examines how leading, or Best in Class, enterprises are responding to the pressures they face. `[ps=0]`
+- [OBS-012] The Best in Class in this report share these characteristics: `[ps=0]`
+- [OBS-013] They’re quicker in “on-boarding” a supplier (average of 15 days vs. 37 days for all respondents). `[ps=0]`
+- [OBS-016] About two-thirds of enterprises responding to our survey have had supplier enablement programs in place for more than a year, and all but 13% have such programs or are planning to start one within a year (Figure 3). `[ps=0]`
+- [OBS-029] However, Best in Class companies tell a different story. `[ps=0]`
+- [OBS-030] Their most used medium is Internet-based messaging (40% of all transactions and messages), followed by e-mail (30%) and phone/fax and traditional EDI (26% each). `[ps=0]`
+- [OBS-037] Still, 23% of small companies aren’t planning enablement initiatives. `[ps=0]`
+- [OBS-042] ## **Best in Class Steps to Success** `[ps=0]`
+- [OBS-043] _Industry:_ The research sample included respondents from the following industries: Discrete and process manufacturers represented 29% of the sample, followed by miscellaneous services (education, construction/architecture/engineering, finance/banking/accounting, insurance/real estate/legal services) at 17%, high tech, which accounted for 15% of respondents, then consumer-based manufacturers (CPG, `[ps=0]`
+- [OBS-044] _Company size:_ Close to half ─ 48% ─ of respondents were from large enterprises (annual revenues above US$1 billion); 28% were from midsize enterprises (annual revenues between $50 million and $1 billion); and 24% of respondents were from small businesses (annual revenues of $50 million or less). `[ps=0]`
+- [OBS-003] In fact, when respondents were asked to list their top three pressures, a majority cited reducing operating costs and improving visibility into spending (Figure 1). `[ps=-1]`
+- [OBS-004] Our survey uncovered several challenges companies face in bringing new suppliers aboard, chief among them being that many suppliers lack the budget, infrastructure, or resources to support and sustain electronic enablement initiatives (Figure 2). `[ps=-1]`
+- [OBS-006] **Figure 1: Pressures of Supplier Enablement** `[ps=-1]`
+- [OBS-007] **Figure 2: Challenges to Supplier Enablement** `[ps=-1]`
+- [OBS-010] In this survey, Aberdeen determined Best in Class companies by the percentage of all transactions that are issued and received electronically. `[ps=-1]`

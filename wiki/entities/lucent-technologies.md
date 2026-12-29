@@ -13,7 +13,7 @@ successor: "Alcatel-Lucent (2006) -> Nokia Bell Labs (2016)"
 years_active: "1996-2006"
 occurrence_count: 12
 prescience_max: 5.0
-prescience_mean: 3.7
+prescience_mean: 3.2
 prescience_obs_count: 11
 ---
 
@@ -43,15 +43,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Lucent merged with Alcatel in 2006 before achieving predicted VoIP dominance; Cisco VOIP infrastructure and Sonus softswitch became more influential in carrier VoIP buildout; Lucent's specific product line was superseded `[ps=5]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
-- Lucent merged with Alcatel in 2006 (Alcatel-Lucent); Nokia acquired Alcatel-Lucent in 2016 for approximately $16.6B; Lucent brand retired `[ps=5]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
-- Lucent Technologies merged with Alcatel in 2006; Nokia acquired Alcatel-Lucent in 2016; Xedia's Access Point technology was absorbed and eventually superseded by Cisco/Juniper QoS implementations `[ps=5]` — [[study-1997-managing-corporate-internet-access--ae26d9]]
-- Lucent Technologies merged with Alcatel Dec 1 2006 forming Alcatel-Lucent — Nokia acquired the combined entity in 2016 for €15.6B. `[ps=5]` — [[study-tech-s-best-hope-pockets-of-prosperity-2-17d6cf]]
-- At crossroads; CO software upgrade revenue model threatened by IP/open platforms `[ps=4]` — [[study-teleco~1-c01702]]
-- Lucent developed first scaleable carrier-grade turnkey gateway platform for internet telephony `[ps=3]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- Lucent targets all service provider types (ISPs cable TV MSOs utilities RBOCs CAPs CLECs IXCs) with turnkey internet telephony backed by 24x7 international support `[ps=5]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
 - System falls back to another data network or PSTN when data network goes down; near toll-grade sound quality `[ps=3]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
-- Lucent targets all service provider types (ISPs cable TV MSOs utilities RBOCs CAPs CLECs IXCs) with turnkey internet telephony backed by 24x7 international support `[ps=3]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
-- Lucent is first supplier capable of wide-scale implementation required for internet telephony and fax to reach mass-markets `[ps=2]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- Lucent is first supplier capable of wide-scale implementation required for internet telephony and fax to reach mass-markets `[ps=3]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- At crossroads; CO software upgrade revenue model threatened by IP/open platforms `[ps=3]` — [[study-teleco~1-c01702]]
 - Provides Inferno OS for set-top boxes and PCs; co-marketing agreement; negotiating synergistic business ventures `[ps=2]` — [[study-omnibox97-53bcfe]]
 - Scaleable from 24 ports upward with real-time alternate routing and flexible call routing `[ps=0]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- Lucent developed first scaleable carrier-grade turnkey gateway platform for internet telephony `[ps=-1]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- Lucent merged with Alcatel in 2006 before achieving predicted VoIP dominance; Cisco VOIP infrastructure and Sonus softswitch became more influential in carrier VoIP buildout; Lucent's specific product line was superseded `[ps=-1]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- Lucent merged with Alcatel in 2006 (Alcatel-Lucent); Nokia acquired Alcatel-Lucent in 2016 for approximately $16.6B; Lucent brand retired `[ps=-1]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- Lucent Technologies merged with Alcatel in 2006; Nokia acquired Alcatel-Lucent in 2016; Xedia's Access Point technology was absorbed and eventually superseded by Cisco/Juniper QoS implementations `[ps=-1]` — [[study-1997-managing-corporate-internet-access--ae26d9]]
+- Lucent Technologies merged with Alcatel Dec 1 2006 forming Alcatel-Lucent — Nokia acquired the combined entity in 2016 for €15.6B. `[ps=-1]` — [[study-tech-s-best-hope-pockets-of-prosperity-2-17d6cf]]
 - Aberdeen Impact briefing published for Lucent in 03/97 context — [[study-aberdeen-1997-aberdeen-group-impacts]]

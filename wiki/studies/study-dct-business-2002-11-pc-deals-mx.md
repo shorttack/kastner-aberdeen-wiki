@@ -16,12 +16,12 @@ source_file: "Business PC Deals 11-02.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 4.0
+prescience_obs_count: 6
 ---
 
 # Business PC Deals: November 2002
@@ -34,6 +34,12 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
+- [OBS-012] 7200 RPM; 40 GB priced for consistency; 20 GB adequate for most users `[ps=5]`
+- [OBS-016] Apple Mac OS X viable but PC Deals follows mainstream PCs; Linux not ready for mass corporate fat-client deployment `[ps=5]`
+- [OBS-009] A few dollars can be saved with Celeron but not recommended over 2.0 GHz P4 for business `[ps=4]`
+- [OBS-010] Small desktop form factor recommended; days of big-box tower are over; SFF saves desk space `[ps=4]`
+- [OBS-008] Windows XP Professional is the only reasonable long-term choice; Win2K halfway through service life `[ps=3]`
+- [OBS-015] 17in CRT best real estate per dollar; 15in LCD equivalent to 16in CRT; flat panel more restful on eyes `[ps=3]`
 - [OBS-001] 1141
 - [OBS-002] 1184
 - [OBS-003] 977
@@ -41,12 +47,6 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 - [OBS-005] 875
 - [OBS-006] 964
 - [OBS-007] 2.0 GHz Pentium 4 minimum; AMD Athlon 2000+ considered functionally equivalent
-- [OBS-008] Windows XP Professional is the only reasonable long-term choice; Win2K halfway through service life
-- [OBS-009] A few dollars can be saved with Celeron but not recommended over 2.0 GHz P4 for business
-- [OBS-010] Small desktop form factor recommended; days of big-box tower are over; SFF saves desk space
 - [OBS-011] 256 MB DDR minimum for Windows XP Pro; at least 10% throughput improvement vs 128 MB
-- [OBS-012] 7200 RPM; 40 GB priced for consistency; 20 GB adequate for most users
 - [OBS-013] Dell including gigabit Ethernet on desktops and servers, betting on GigE changeover over next several years
 - [OBS-014] $234 (Office XP Standard upgrade) to $465 (new license); XP Pro ~$100 more per seat
-- [OBS-015] 17in CRT best real estate per dollar; 15in LCD equivalent to 16in CRT; flat panel more restful on eyes
-- [OBS-016] Apple Mac OS X viable but PC Deals follows mainstream PCs; Linux not ready for mass corporate fat-client deployment

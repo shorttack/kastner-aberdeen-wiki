@@ -16,12 +16,12 @@ source_file: "April 6 Update.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 3.67
+prescience_obs_count: 3
 ---
 
 # PC Deals Weekly Update: April 6, 2003
@@ -34,7 +34,9 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
-- [OBS-001] Feeling like your wallet is lighter than it used to be? Don't rule out being able to afford a new PC.
+- [OBS-001] Feeling like your wallet is lighter than it used to be? Don't rule out being able to afford a new PC. `[ps=5]`
+- [OBS-022] Intel Pentium 4 2.4GHz and even a 2.53 GHz machine from Compaq rule the $900 range, but AMD Athlon machines are the real deals in these lower price points. `[ps=3]`
+- [OBS-025] The PCV-RS100 has disappeared, but for less than $100 more, the new PCV-RS220 offers a much faster processor and DVD+RW/+R capabilities. `[ps=3]`
 - [OBS-002] BestBuy.com still offers free shipping. This week solidified a pattern we've noticed that Best Buy almost consistently offers the lowest prices on Sony PCs.
 - [OBS-003] This week, save $100-$210 on all desktops and laptops, and pay no interest for 12 months when buying with your Circuit City charge card. Circuitcity.com has reintroduced free shipping for a limited time on all its online items.
 - [OBS-004] CompUSA is featuring the new Compaq s3200nx and s3300nx machines in bundles at $750 and $950 respectively. The s3200nx is also available this week without a monitor at Circuitcity.com and other online locations.
@@ -55,7 +57,5 @@ _Published 2003, author **Peter S. Kastner**, type **dct**._
 - [OBS-019] EMachines, HP, and Compaq have the $900 and lower price categories stocked - and not just with Intel Celeron machines, as would have been the case 6 months ago.
 - [OBS-020] EMachines, HP, and Compaq have the $900 and lower price categories stocked - and not just with Intel Celeron machines, as would have been the case 6 months ago.
 - [OBS-021] EMachines, HP, and Compaq have the $900 and lower price categories stocked - and not just with Intel Celeron machines, as would have been the case 6 months ago.
-- [OBS-022] Intel Pentium 4 2.4GHz and even a 2.53 GHz machine from Compaq rule the $900 range, but AMD Athlon machines are the real deals in these lower price points.
 - [OBS-023] Intel Pentium 4 2.4GHz and even a 2.53 GHz machine from Compaq rule the $900 range, but AMD Athlon machines are the real deals in these lower price points.
 - [OBS-024] This week, PC Deals displays 20 desktops that are all under $900, and 9 of these come in at under $600.
-- [OBS-025] The PCV-RS100 has disappeared, but for less than $100 more, the new PCV-RS220 offers a much faster processor and DVD+RW/+R capabilities.

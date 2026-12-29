@@ -16,11 +16,11 @@ source_file: "1997 Digital Equipment Corporation pr.pdf"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 4.5
 prescience_obs_count: 28
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-021] Compaq acquired DEC for $9.6 billion in June 1998, confirmed across multiple study records. `[ps=5]`
-- [OBS-023] Nokia acquired Vienna Systems for approximately $90 million in December 1998, entering the IP telephony gateway market as predicted. `[ps=5]`
-- [OBS-024] CMG and Logica merged in 2002 to form LogicaCMG, creating a ~$3 billion revenue IT services firm. LogicaCMG was later acquired by CGI Group in 2012. `[ps=5]`
-- [OBS-025] Compaq announced Alpha processor phase-out in 2001 and sold Alpha IP to Intel. HP continued limited Alpha sales until the last system sold in April 2007. `[ps=5]`
-- [OBS-026] Nortel filed for Chapter 11 bankruptcy in January 2009. Nortel's patent portfolio was sold for $4.5 billion in 2011. `[ps=5]`
-- [OBS-002] 7x24 worldwide; 2-hour response time `[ps=4]`
-- [OBS-005] Proactive fault detection before customer visibility `[ps=4]`
-- [OBS-008] Unified multi-service billing from single mechanism `[ps=4]`
-- [OBS-013] Computing, communications, new media convergence `[ps=4]`
-- [OBS-015] Increasing use in wireless/cellular for roaming and phone personality `[ps=4]`
-- [OBS-007] Software supports multiple gateways; open APIs; TAPI `[ps=3]`
-- [OBS-009] Partner-led ecosystem; systems integration focus `[ps=3]`
-- [OBS-010] Intelligent Network, TMN, CC&B, Broadband Services `[ps=3]`
-- [OBS-022] Lucent acquired Kenan Systems for approximately $1.48 billion in stock in 1999. Kenan was later transferred to Amdocs. The acquisition validated Aberdeen's view of Kenan as premium telecom billing software. `[ps=3]`
-- [OBS-006] European market leader for messaging `[ps=2]`
-- [OBS-020] Alpha will differentiate DIGITAL from 32-bit competitors `[ps=2]`
-- [OBS-004] Billing rate processing not possible with 32-bit Intel `[ps=1]`
-- [OBS-017] Will expand presence in key telco segments `[ps=1]`
+- [OBS-013] Computing, communications, new media convergence `[ps=5]`
+- [OBS-015] Increasing use in wireless/cellular for roaming and phone personality `[ps=5]`
+- [OBS-016] Well-positioned with best-in-class partners `[ps=4]`
+- [OBS-020] Alpha will differentiate DIGITAL from 32-bit competitors `[ps=4]`
 - [OBS-001] 2,000,000+ `[ps=0]`
 - [OBS-003] 50% faster on Alpha `[ps=0]`
+- [OBS-004] Billing rate processing not possible with 32-bit Intel `[ps=0]`
 - [OBS-011] Start-up; relied on DIGITAL brand for credibility `[ps=0]`
 - [OBS-012] Supporting US customers; expanding via partnerships; Ericsson network certification `[ps=0]`
 - [OBS-014] Slow due to legacy analog incompatibility `[ps=0]`
-- [OBS-016] Well-positioned with best-in-class partners `[ps=0]`
 - [OBS-018] Vienna products to ship to DIGITAL customers Spring 1997 `[ps=0]`
+- [OBS-019] CMG service platform soon to be certified by Ericsson `[ps=0]`
+- [OBS-027] Multiple best-in-breed ISV partnerships; CGI, CMG, Dialogic, Kenan, Vienna `[ps=0]`
+- [OBS-028] 1968 `[ps=0]`
+- [OBS-002] 7x24 worldwide; 2-hour response time `[ps=-1]`
+- [OBS-005] Proactive fault detection before customer visibility `[ps=-1]`
+- [OBS-006] European market leader for messaging `[ps=-1]`
+- [OBS-007] Software supports multiple gateways; open APIs; TAPI `[ps=-1]`
+- [OBS-008] Unified multi-service billing from single mechanism `[ps=-1]`
+- [OBS-009] Partner-led ecosystem; systems integration focus `[ps=-1]`
+- [OBS-010] Intelligent Network, TMN, CC&B, Broadband Services `[ps=-1]`
+- [OBS-017] Will expand presence in key telco segments `[ps=-1]`
+- [OBS-021] Compaq acquired DEC for $9.6 billion in June 1998, confirmed across multiple study records. `[ps=-1]`
+- [OBS-022] Lucent acquired Kenan Systems for approximately $1.48 billion in stock in 1999. Kenan was later transferred to Amdocs. The acquisition validated Aberdeen's view of Kenan as premium telecom billing software. `[ps=-1]`
+- [OBS-023] Nokia acquired Vienna Systems for approximately $90 million in December 1998, entering the IP telephony gateway market as predicted. `[ps=-1]`

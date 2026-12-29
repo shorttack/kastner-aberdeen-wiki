@@ -12,7 +12,7 @@ era: "1994-2000"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- 28.8 kbps; most remote connections run at this speed `[ps=2]` — [[study-when-does-remote-control-benefit-9bd6e4]]
+- 28.8 kbps; most remote connections run at this speed `[ps=-1]` — [[study-when-does-remote-control-benefit-9bd6e4]]

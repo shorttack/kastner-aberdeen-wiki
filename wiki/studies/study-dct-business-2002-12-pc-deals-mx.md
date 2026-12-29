@@ -16,12 +16,12 @@ source_file: "Business PC Deals 12-02.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 4.0
+prescience_mean: 3.67
+prescience_obs_count: 5
 ---
 
 # Business PC Deals: December 2002
@@ -34,17 +34,17 @@ _Published 2002, author **Peter S. Kastner**, type **dct**._
 
 ## Top observations
 
+- [OBS-009] Windows XP Pro only reasonable long-term choice; Win2K halfway through service life per Microsoft `[ps=4]`
+- [OBS-013] 17in CRT has best real estate per dollar; 15in LCD equivalent to 16in CRT; flat panel more restful on eyes `[ps=3.5]`
+- [OBS-014] After tracking 4 months: no pattern to individual supplier pricing; Dec pricing lower than prior two months `[ps=3.5]`
+- [OBS-007] New HP site makes it almost impossible to find SMB sub-site for managed desktop with Office SBE; had to take 15in LCD with D510; try smb.compaq.com `[ps=0]`
+- [OBS-008] 2.0 GHz P4 minimum; AMD Athlon 2000+ functionally equivalent for business `[ps=0]`
 - [OBS-001] 1079
 - [OBS-002] 1004
 - [OBS-003] 1193
 - [OBS-004] 1124
 - [OBS-005] 875
 - [OBS-006] 964
-- [OBS-007] New HP site makes it almost impossible to find SMB sub-site for managed desktop with Office SBE; had to take 15in LCD with D510; try smb.compaq.com
-- [OBS-008] 2.0 GHz P4 minimum; AMD Athlon 2000+ functionally equivalent for business
-- [OBS-009] Windows XP Pro only reasonable long-term choice; Win2K halfway through service life per Microsoft
 - [OBS-010] At least 10% improvement in XP throughput with 256 MB vs 128 MB
 - [OBS-011] Dell including gigabit Ethernet on desktops and servers; betting on GigE changeover
 - [OBS-012] $234 (Standard upgrade) to $465 (new license); XP Pro ~$100 more
-- [OBS-013] 17in CRT has best real estate per dollar; 15in LCD equivalent to 16in CRT; flat panel more restful on eyes
-- [OBS-014] After tracking 4 months: no pattern to individual supplier pricing; Dec pricing lower than prior two months

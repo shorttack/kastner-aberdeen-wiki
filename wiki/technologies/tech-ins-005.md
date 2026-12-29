@@ -12,7 +12,7 @@ era: "1995-present"
 lifecycle_at_study: "Emerging"
 lifecycle_current: "Dominant"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- New applications must adapt to Internet requirements and promote higher-level programming `[ps=4]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]
+- New applications must adapt to Internet requirements and promote higher-level programming `[ps=5]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]

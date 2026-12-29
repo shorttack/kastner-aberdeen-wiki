@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.77
+prescience_mean: 4.0
 prescience_obs_count: 23
 ---
 
@@ -53,26 +53,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Number of fabless semi companies will increase `[ps=5]`
-- [OBS-004] Specialized designs (low-power portable, fast-cycle graphics/router) `[ps=5]`
-- [OBS-001] $132B (-32% YoY) `[ps=4]`
-- [OBS-002] Only Intel, Samsung, TSMC `[ps=4]`
-- [OBS-006] GaAs vs SiGe vs bulk CMOS continue to compete `[ps=4]`
-- [OBS-007] Fine jets writing circuits with conductive plastic inks `[ps=4]`
-- [OBS-010] Many acquired or disappearing post-2001; more capable firms designing full subsystems `[ps=4]`
-- [OBS-011] Over 70% of design cycle time; 2-3x more verification than design engineers `[ps=4]`
-- [OBS-015] Single probe/socket for digital+analog+RF+mixed `[ps=4]`
-- [OBS-020] 8 (analog/DSP, imaging, embedded, networking, non-commodity memory, microprocessors, sensors, wireless) `[ps=4]`
-- [OBS-023] Excess inventory finally disappearing; utilization improving for wireless+consumer `[ps=3]`
-- [OBS-013] Future transition beyond 300mm `[ps=2]`
-- [OBS-018] Difficult below 90nm; compounds yield ramp `[ps=2]`
+- [OBS-006] GaAs vs SiGe vs bulk CMOS continue to compete `[ps=5]`
+- [OBS-015] Single probe/socket for digital+analog+RF+mixed `[ps=5]`
+- [OBS-017] Need to be invented `[ps=5]`
+- [OBS-003] Number of fabless semi companies will increase `[ps=4]`
+- [OBS-014] Finally becoming mainstream + integrated in design tools `[ps=4]`
+- [OBS-013] Future transition beyond 300mm `[ps=2.5]`
+- [OBS-023] Excess inventory finally disappearing; utilization improving for wireless+consumer `[ps=2.5]`
 - [OBS-005] Finally acknowledged future need `[ps=0]`
 - [OBS-008] HP, IBM, universities demonstrated in labs `[ps=0]`
 - [OBS-009] $10M+ per device `[ps=0]`
 - [OBS-012] $2.7B+ `[ps=0]`
-- [OBS-014] Finally becoming mainstream + integrated in design tools `[ps=0]`
 - [OBS-016] No production-ready means exists `[ps=0]`
-- [OBS-017] Need to be invented `[ps=0]`
 - [OBS-019] Communications, computers, consumer, telematics `[ps=0]`
 - [OBS-021] Fabless + Merchant IDMs `[ps=0]`
 - [OBS-022] 36 named firms `[ps=0]`
+- [OBS-001] $132B (-32% YoY) `[ps=-1]`
+- [OBS-002] Only Intel, Samsung, TSMC `[ps=-1]`
+- [OBS-004] Specialized designs (low-power portable, fast-cycle graphics/router) `[ps=-1]`
+- [OBS-007] Fine jets writing circuits with conductive plastic inks `[ps=-1]`
+- [OBS-010] Many acquired or disappearing post-2001; more capable firms designing full subsystems `[ps=-1]`
+- [OBS-011] Over 70% of design cycle time; 2-3x more verification than design engineers `[ps=-1]`
+- [OBS-018] Difficult below 90nm; compounds yield ramp `[ps=-1]`
+- [OBS-020] 8 (analog/DSP, imaging, embedded, networking, non-commodity memory, microprocessors, sensors, wireless) `[ps=-1]`

@@ -12,9 +12,9 @@ era: "2002-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "unknown [REVIEW]"
 occurrence_count: 19
-prescience_max: 4.0
+prescience_max: 4.5
 prescience_mean: null
-prescience_obs_count: 2
+prescience_obs_count: 5
 ---
 
 # Intel Hyper-Threading Technology
@@ -39,13 +39,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- HT processors will NOT eliminate middle 533 MHz P4s like 2.53 GHz anytime soon `[ps=4]` — [[study-dct-intel-processor-prices-2003-01]]
-- Transition to multi-core raises few software-visible issues. All major x86 OSes (Windows, Linux, UNIX) already support multiprocessor configurations; HyperThreading investments apply directly to dual-core. `[ps=3]` — [[study-intel-longlivedualcore-revised-5-fa8298]]
+- HT processors will NOT eliminate middle 533 MHz P4s like 2.53 GHz anytime soon `[ps=4.5]` — [[study-dct-intel-processor-prices-2003-01]]
+- This Week's Analysis of PC Deals PC Deals Trends and Commentary As we stated last week in this column, prices on PCs with Intel Pentium 4 Hyper-Threading technology have been falling into quite affordable price points. `[ps=4.5]` — [[study-dct-weekly-2003-05-18]]
+- On the other hand, if you are not yet quite at the buying point with Dell or any other PC supplier, a time out for a week might reveal a whole new spring lineup of Intel microprocessors and chipsets - and wholesale price cuts on today's chips. `[ps=4]` — [[study-dct-weekly-2003-04-13]]
+- Transition to multi-core raises few software-visible issues. All major x86 OSes (Windows, Linux, UNIX) already support multiprocessor configurations; HyperThreading investments apply directly to dual-core. `[ps=4]` — [[study-intel-longlivedualcore-revised-5-fa8298]]
+- This Week's Analysis of PC Deals PC Deals Trends and Commentary Been waiting for the high-end Intel Pentium 4 processors to drop to more accessible price points? `[ps=0]` — [[study-dct-weekly-2003-05-11]]
 - Pentium 4 with Hyper-Threading Arrives Intel's Pentium 4 at 3.06 GHz with Hyper-Threading (HT) technology arrived November 14th. — [[study-dct-weekly-2002-11-14-p4-ht]]
 - This Week's Analysis of PC Deals Pentium 4 with Hyper-Threading Arrives Intel's Pentium 4 at 3.06 GHz with Hyper-Threading (HT) technology arrived November 14th. — [[study-dct-weekly-2002-11-17]]
-- On the other hand, if you are not yet quite at the buying point with Dell or any other PC supplier, a time out for a week might reveal a whole new spring lineup of Intel microprocessors and chipsets - and wholesale price cuts on today's chips. — [[study-dct-weekly-2003-04-13]]
 - [Insert Jeff Buddle rebate story here] This Week's Buying Tips BestBuy At Best Buy stores this week, save $100 with a rebate on all Intel packages. — [[study-dct-weekly-2003-04-20]]
-- This Week's Analysis of PC Deals PC Deals Trends and Commentary Been waiting for the high-end Intel Pentium 4 processors to drop to more accessible price points? — [[study-dct-weekly-2003-05-11]]
-- This Week's Analysis of PC Deals PC Deals Trends and Commentary As we stated last week in this column, prices on PCs with Intel Pentium 4 Hyper-Threading technology have been falling into quite affordable price points. — [[study-dct-weekly-2003-05-18]]
 - Customize a high-end PC with the latest Hyper-Threading Intel processor with 3.2 GHz continues to yield high prices, especially in contrast with HP's winning machine in our $1600+ category so we have not included any Dell PCs with this technology yet. — [[study-dct-weekly-2003-07-06]]
 - Customize a high-end PC with the latest Hyper-Threading Intel processor with 3.2 GHz continues to yield high prices, especially in contrast with HP's winning machine in our $1600+ category so we have not included any Dell PCs with this technology yet. — [[study-dct-weekly-2003-07-13]]

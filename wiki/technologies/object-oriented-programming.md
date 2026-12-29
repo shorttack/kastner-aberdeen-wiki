@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- OOP became dominant paradigm for enterprise application development by 2000; Java/.NET/C++ standard; prediction fully confirmed `[ps=5]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
-- Object technology and application partitioning will be the method for maintaining/modifying modular development environments with fewest resources `[ps=4]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
-- Object-oriented programming techniques are critical to 3-Tier: enable application partitioning and deployment across tiers `[ps=3]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
+- Object technology and application partitioning will be the method for maintaining/modifying modular development environments with fewest resources `[ps=5]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
+- Object-oriented programming techniques are critical to 3-Tier: enable application partitioning and deployment across tiers `[ps=4]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
+- OOP became dominant paradigm for enterprise application development by 2000; Java/.NET/C++ standard; prediction fully confirmed `[ps=-1]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]

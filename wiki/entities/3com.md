@@ -13,7 +13,7 @@ successor: "Hewlett-Packard (2010) -> HPE Aruba Networks"
 years_active: "1979-2010"
 occurrence_count: 9
 prescience_max: 5.0
-prescience_mean: 3.21
+prescience_mean: 3.71
 prescience_obs_count: 47
 ---
 
@@ -41,23 +41,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- ASIC front-end 'fast path' + dual RISC processors; repetitive packet processing in ASIC, intelligent functions in RISC `[ps=5]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- Collapsed backbone with server farm consolidation in data center; complex functions centralized in router `[ps=5]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- 3Com shipped Fast Ethernet (100BaseTX) uplink cards for LANplex in 1996 as predicted; Fast Ethernet became dominant LAN technology by 1998 `[ps=5]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- ATM uplinks shipped but ATM failed to achieve predicted workgroup dominance; Gigabit Ethernet emerged as alternative by 1997-1998 `[ps=5]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- Competitive lead eroded quickly: Cisco and Bay Networks closed gap by 1997; 3Com acquired by HP in 2010 after struggles in enterprise networking `[ps=5]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- acquired_by_hp_2_7b `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
-- Guaranteed minimum buffers per port with dynamic expansion; reduces packet drops under port contention `[ps=4]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- Billion-dollar-plus market `[ps=4]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
-- 30-35% of cost of ownership is line costs; 40-45% is support requirements `[ps=4]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
-- Channel strength proved durable for SOHO segment but insufficient for enterprise/carrier; 3Com's Enterprise segment discontinuation in 2000 confirmed Aberdeen's enterprise-challenge prediction `[ps=4]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
-- Distributed LAN switches in wiring closets; FDDI and Fast Ethernet high-speed links to servers and desktops `[ps=3]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- 3Com: IP routing available; Cisco: IP/IPX routing with AT in Q3'95; Bay: will have key routing protocols like ALANTEC `[ps=3]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- 3Com: redundant power and hot-swap modules; Cisco and 3Com appear stronger on reliability `[ps=3]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- Any port can be designated a roving RMON port; unlimited roving ports per switch; works across multiple switches `[ps=3]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Coherent framework for scaling performance, growth management, and network reach from core to remote; 3Com's consistent management philosophy `[ps=5]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
+- Feature-rich and aggressively priced; most capable offering vs. Cisco and ALANTEC `[ps=4]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- 3Com must deliver Fast Ethernet and ATM uplink promise to maintain leadership; density improvements also expected `[ps=4]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- 3Com's channels are its most valued asset and most important element in its remote access strategy `[ps=4]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
 - Technology leadership through proprietary ASIC development; fewer components, higher reliability, better price/performance `[ps=3]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- 3Com must deliver Fast Ethernet and ATM uplink promise to maintain leadership; density improvements also expected `[ps=3]` — [[study-aberdeen-1995-3com-lanplex-2500]]
-- Data-centric mainframe roots; needs lower TCO, legacy support, security, investment protection; 3Com targets with AccessBuilder high-performance servers `[ps=3]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
-- New segment requiring robustness, reliability, scalability; 3Com targeting with AccessBuilder 5000 and 8000 `[ps=3]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
-- 3Com gained dominance in SOHO/consumer modems via USRobotics merger; failed to establish enterprise/ISP leadership; exited enterprise networking entirely in 2000; acquired by HP 2010 for $2.7B `[ps=3]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
-- 3Com's channels are its most valued asset and most important element in its remote access strategy `[ps=3]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
+- LANplex 2500 has met and fully exceeded its promise as excellent workgroup solution and flagship revenue performer for 3Com Switching Division `[ps=3]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Aberdeen expects 3Com to continue enjoying increasing success in remote access, especially SOHO; enterprise/ISP segments will be harder to crack `[ps=3]` — [[study-aberdeen-1997-3com-accelerates-remote-access-market]]
+- 565,000 pps (packets per second) `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- 6 to 9 months ahead on performance and features `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Introduced first in LANplex 2500; next to be added to LANplex 6000 `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Q1 1996 `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Early 1996 (Q1) `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Ethernet, FDDI, 565K pps (3Com) vs. IP/IPX routing with AT in Q3'95 (Cisco) vs. superior but not as complete as Cisco (Bay/ALANTEC) `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- 3Com: FDDI today + Fast Ethernet and ATM; Cisco: ambitious timeframe; Bay/ALANTEC: all players have indicated support `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- 3Com: redundant power and hot-swap modules; Cisco and 3Com appear stronger on reliability `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Up to 16 switched 10 Mbps Ethernet ports and 2 switched FDDI ports `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Breaks FDDI packets (max 4500 bytes) into Ethernet frames (max 1500 bytes) for FDDI-to-Ethernet translation `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Q4 1995 `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- LANplex technology repackaged in SuperStack form factor for SMB/stackable segment `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Large number of early 2500 customers had existing LANplex 6000 installations or were evaluating 6000 `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]

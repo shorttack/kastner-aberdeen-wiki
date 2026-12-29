@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Microsoft Dynamics NAV / Business Central"
 years_active: "1984-2002"
 occurrence_count: 3
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- became Dynamics NAV then Dynamics 365 Business Central; actively sold `[ps=5]` — [[study-2002-microsoft-business-solutions-the-new-wave-at-stamp-532ae4]]
 - $1.33 billion `[ps=0]` — [[study-2002-microsoft-business-solutions-the-new-wave-at-stamp-532ae4]]
+- became Dynamics NAV then Dynamics 365 Business Central; actively sold `[ps=-1]` — [[study-2002-microsoft-business-solutions-the-new-wave-at-stamp-532ae4]]

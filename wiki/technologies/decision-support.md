@@ -12,7 +12,7 @@ era: "1985-present"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'Decision Support Systems (DSS) evolved into Business Intelligence (BI) and advanced analytics. Absorbed into modern BI tools (Tableau, Power BI) and AI-driven analytics.', 'source': 'pre-verified'}"
 occurrence_count: 10
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -35,8 +35,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- <$2 billion (pure decision support) `[ps=4]` — [[study-jungle-1-5-675c58]]
 - Correct decision on 1000 red summer dresses drops directly to bottom line `[ps=0]` — [[study-informdsa-9f8bcf]]
+- <$2 billion (pure decision support) `[ps=-1]` — [[study-jungle-1-5-675c58]]
 -  — [[study-intel-dss99-42b2bc]]
 -  — [[study-intel-dss99-42b2bc]]
 -  — [[study-intel-dss99-42b2bc]]

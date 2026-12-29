@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "Sun Microsystems"
 years_active: "1990-1999"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- NDS single sign-on spanning multiple servers and applications with unified object-based user profile `[ps=5]` — [[study-1997-novell-directory-to-the-network-str-048b05]]
-- Java Workshop and Java language ownership gives immense market credibility; needs Windows marketplace partnerships; database vendors announcing Java VM inclusion signals Java's growing enterprise importance `[ps=4]` — [[study-develo~1-d25652]]
+- Java Workshop and Java language ownership gives immense market credibility; needs Windows marketplace partnerships; database vendors announcing Java VM inclusion signals Java's growing enterprise importance `[ps=3]` — [[study-develo~1-d25652]]
+- NDS single sign-on spanning multiple servers and applications with unified object-based user profile `[ps=-1]` — [[study-1997-novell-directory-to-the-network-str-048b05]]

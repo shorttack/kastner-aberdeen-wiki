@@ -12,7 +12,7 @@ era: "1998-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 2
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Standards are the only true path to the Holy Grail of an IT utility `[ps=3]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
 - ~10 InSights on storage management and SAN/NAS `[ps=0]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
+- Standards are the only true path to the Holy Grail of an IT utility `[ps=0]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]

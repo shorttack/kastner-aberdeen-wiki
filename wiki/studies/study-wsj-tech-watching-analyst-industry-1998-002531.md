@@ -16,11 +16,11 @@ source_file: "Analyst-market-1998-03-WSJ-9.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.3
+prescience_max: 5.0
+prescience_mean: 4.25
 prescience_obs_count: 19
 ---
 
@@ -53,22 +53,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] 80% recurring revenue; 15-20% pretax operating margins — 'very attractive business model' `[ps=4]`
-- [OBS-013] HP computer division $4M/year analyst subscriptions; salespeople pressure vendors ('pay your basic ransom') `[ps=4]`
-- [OBS-015] You're buying expertise that it doesn't make sense to have full time on staff `[ps=4]`
-- [OBS-017] In 1986 a Gartner analyst predicted 4 companies (IBM, AT&T, Fujitsu, Hitachi) would dominate the computer universe by 1996 — only IBM remains a player `[ps=4]`
-- [OBS-006] 135 analysts; 'Best market numbers, building consulting'; main buyer = computer makers, Wall St. `[ps=3]`
-- [OBS-007] 75 analysts; 'Internet delivery, sharp analysis'; main buyer = CIOs and below `[ps=3]`
-- [OBS-010] The giant; tries to cover all IT issues; main buyer = everyone in IT `[ps=3]`
-- [OBS-012] Traditional consultants like McKinsey 'are only selling their time — they're like dentists'; Forrester boosts profit via publishing/conference leverage `[ps=3]`
-- [OBS-014] If Hewitt had followed Meta/Gartner advice to replace IBM mainframes with distributed Unix 5 years ago, we couldn't do what we're doing today `[ps=3]`
-- [OBS-016] Cut $60,000/year Gartner subscription; gathers equivalent content from the Internet `[ps=2]`
-- [OBS-001] U.S. computer-industry research firms' revenue to rise ~28% in 1998 to $3 billion `[ps=0]`
+- [OBS-012] Traditional consultants like McKinsey 'are only selling their time — they're like dentists'; Forrester boosts profit via publishing/conference leverage `[ps=5]`
+- [OBS-019] Worldwide sales of IT computers/software to reach $835 billion in 1998, +10% `[ps=5]`
+- [OBS-001] U.S. computer-industry research firms' revenue to rise ~28% in 1998 to $3 billion `[ps=4]`
+- [OBS-011] 80% recurring revenue; 15-20% pretax operating margins — 'very attractive business model' `[ps=3]`
 - [OBS-002] $511.2M 1997 revenue, +30% YoY; 550 analysts; Stamford CT `[ps=0]`
 - [OBS-003] $51.2M 1997 revenue, +38% YoY; 111 analysts; Stamford CT `[ps=0]`
 - [OBS-004] $40.4M 1997 revenue, +62% YoY; 75 analysts; Cambridge MA `[ps=0]`
 - [OBS-005] 35 analysts/researchers; positioned as 'marketing consulting, training'; main buyer = computer makers `[ps=0]`
 - [OBS-008] 100 analysts; 'Opinionated telecom experts'; main buyer = telecom/network buyers `[ps=0]`
 - [OBS-009] 75 analysts; 'Trend-spotting'; main buyer = CIOs, marketers `[ps=0]`
+- [OBS-015] You're buying expertise that it doesn't make sense to have full time on staff `[ps=0]`
 - [OBS-018] Gideon Gartner left and set up Giga Group in 1995; competes with his former firm `[ps=0]`
-- [OBS-019] Worldwide sales of IT computers/software to reach $835 billion in 1998, +10% `[ps=0]`
+- [OBS-006] 135 analysts; 'Best market numbers, building consulting'; main buyer = computer makers, Wall St. `[ps=-1]`
+- [OBS-007] 75 analysts; 'Internet delivery, sharp analysis'; main buyer = CIOs and below `[ps=-1]`
+- [OBS-010] The giant; tries to cover all IT issues; main buyer = everyone in IT `[ps=-1]`
+- [OBS-013] HP computer division $4M/year analyst subscriptions; salespeople pressure vendors ('pay your basic ransom') `[ps=-1]`
+- [OBS-014] If Hewitt had followed Meta/Gartner advice to replace IBM mainframes with distributed Unix 5 years ago, we couldn't do what we're doing today `[ps=-1]`
+- [OBS-016] Cut $60,000/year Gartner subscription; gathers equivalent content from the Internet `[ps=-1]`
+- [OBS-017] In 1986 a Gartner analyst predicted 4 companies (IBM, AT&T, Fujitsu, Hitachi) would dominate the computer universe by 1996 — only IBM remains a player `[ps=-1]`

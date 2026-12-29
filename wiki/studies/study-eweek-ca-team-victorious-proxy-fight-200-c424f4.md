@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.57
+prescience_max: 4.0
+prescience_mean: 3.5
 prescience_obs_count: 11
 ---
 
@@ -53,14 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Sanjay Kumar pleaded guilty 2006 to obstruction of justice and securities fraud charges relating to CA accounting practices; sentenced to 12 years prison (2006) `[ps=5]`
-- [OBS-011] CA Technologies (renamed 2010) acquired by Broadcom 2018 for $18.9B — ending CA's independent existence after the 2001 governance reform package failed to prevent further upheaval `[ps=5]`
-- [OBS-002] CA stock underperforming; Wang/Kumar enriched themselves; CA employees alienated; CA customers disaffected `[ps=4]`
-- [OBS-007] New plan lets customers sign long-term contracts but add or subtract specific packages — subscription-flexibility ahead of its time `[ps=4]`
-- [OBS-006] 'CA's management has changed because the imbroglio gave institutional investors the chance to ask CA, what is going on here?' `[ps=3]`
-- [OBS-005] 'We want to be good governance people. We should have governance folks come to the board meeting.' `[ps=2]`
-- [OBS-008] Customer Lane: 'I've seen they're a little more willing to negotiate contracts. And I've got no complaints about CA support.' `[ps=2]`
+- [OBS-006] 'CA's management has changed because the imbroglio gave institutional investors the chance to ask CA, what is going on here?' `[ps=4]`
+- [OBS-008] Customer Lane: 'I've seen they're a little more willing to negotiate contracts. And I've got no complaints about CA support.' `[ps=4]`
+- [OBS-002] CA stock underperforming; Wang/Kumar enriched themselves; CA employees alienated; CA customers disaffected `[ps=3]`
+- [OBS-005] 'We want to be good governance people. We should have governance folks come to the board meeting.' `[ps=3]`
 - [OBS-001] 75% of votes cast (preliminary) supported Wang, Kumar, and board nominees `[ps=0]`
 - [OBS-003] Initially proposed ousting entire board of 10 directors including Wang and Kumar in favor of new slate `[ps=0]`
 - [OBS-004] Hired outside consultants to monitor governance and employee-relations practices; seeking additional outside board members `[ps=0]`
 - [OBS-009] Kastner's eWeek quote part of Aberdeen's 2001 enterprise-software analyst coverage; aligns with broader Aberdeen governance/practices research portfolio `[ps=0]`
+- [OBS-007] New plan lets customers sign long-term contracts but add or subtract specific packages — subscription-flexibility ahead of its time `[ps=-1]`
+- [OBS-010] Sanjay Kumar pleaded guilty 2006 to obstruction of justice and securities fraud charges relating to CA accounting practices; sentenced to 12 years prison (2006) `[ps=-1]`
+- [OBS-011] CA Technologies (renamed 2010) acquired by Broadcom 2018 for $18.9B — ending CA's independent existence after the 2001 governance reform package failed to prevent further upheaval `[ps=-1]`

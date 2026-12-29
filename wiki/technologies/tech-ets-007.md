@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Migration path for IBM mainframe shops to network computing `[ps=4]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
-- CICS Gateway for Java; Web and Lotus Notes integration `[ps=4]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
-- ETS deserves IS buyers' closest attention; highly attractive network-computing family `[ps=3]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
+- ETS deserves IS buyers' closest attention; highly attractive network-computing family `[ps=4]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
+- CICS Gateway for Java; Web and Lotus Notes integration `[ps=-1]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]

@@ -24,8 +24,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Cache management, referential integrity, replication, messaging, log management, SQL debugging tools all viewed as inadequate `[ps=4]` — [[study-1997-nt-case-41-56aa2e]]
-- Concern over Year 2000 (Y2K) compliance of SQL Server `[ps=4]` — [[study-1997-nt-case-41-56aa2e]]
-- Frequent database crashes requiring hours or days to rebuild `[ps=2]` — [[study-1997-nt-case-41-56aa2e]]
-- More frequent than desired or expected; time-consuming recovery `[ps=0]` — [[study-1997-nt-case-41-56aa2e]]
-- Poor; known bugs unfixed across three micro-revisions `[ps=0]` — [[study-1997-nt-case-41-56aa2e]]
+- More frequent than desired or expected; time-consuming recovery `[ps=4]` — [[study-1997-nt-case-41-56aa2e]]
+- Poor; known bugs unfixed across three micro-revisions `[ps=3]` — [[study-1997-nt-case-41-56aa2e]]
+- Cache management, referential integrity, replication, messaging, log management, SQL debugging tools all viewed as inadequate `[ps=3]` — [[study-1997-nt-case-41-56aa2e]]
+- Frequent database crashes requiring hours or days to rebuild `[ps=-1]` — [[study-1997-nt-case-41-56aa2e]]
+- Concern over Year 2000 (Y2K) compliance of SQL Server `[ps=-1]` — [[study-1997-nt-case-41-56aa2e]]

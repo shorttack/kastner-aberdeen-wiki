@@ -12,7 +12,7 @@ era: "2000-2004"
 lifecycle_at_study: "enterprise-standard"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'IBM zSeries mainframe (z/Architecture) is actively developed and sold. The z900/z990 generation is long retired, but the z/Architecture platform continues with z16/z17. IBM invested $150B in US including mainframe manufacturing.', 'source': 'https://www.networkworld.com/article/3972719/ibm-aims-for-autonomous-security-operations.html'}"
 occurrence_count: 8
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 31
 ---
@@ -37,15 +37,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- IBM mainframes missing in action; IBM said 'not appropriate' but Unisys ran one; TPC forbids estimation; IBM has enough problems selling S/390s `[ps=4]` — [[study-tpcbench92-139998]]
+-  `[ps=5]` — [[study-10ibmiss-f66945]]
+- IBM mainframes missing in action; IBM said 'not appropriate' but Unisys ran one; TPC forbids estimation; IBM has enough problems selling S/390s `[ps=3]` — [[study-tpcbench92-139998]]
+-  `[ps=0]` — [[study-10ibmiss-f66945]]
 - Plaintiff expert witness on design and performance of distributed IBM mainframe computer systems `[ps=0]` — [[study-psk-litigate98-72601c]]
 - $110 million contract for complex distributed human resources computer system for State of Florida `[ps=0]` — [[study-psk-litigate98-72601c]]
 - Plaintiff (Unisys) not sustained in formal protest `[ps=0]` — [[study-psk-litigate98-72601c]]
 - EDS proposal technically inadequate in areas of distributed IBM mainframe system design and performance `[ps=0]` — [[study-psk-litigate98-72601c]]
 - Florida cancelled EDS contract after spending $110 million for non-performance on precisely the technical areas Kastner had predicted were inadequate `[ps=0]` — [[study-psk-litigate98-72601c]]
 - Unisys ran a mainframe-class system on TPC despite IBM's 'not appropriate' stance `[ps=0]` — [[study-tpcbench92-139998]]
--  `[ps=-1]` — [[study-10ibmiss-f66945]]
--  `[ps=-1]` — [[study-10ibmiss-f66945]]
 -  `[ps=-1]` — [[study-10ibmiss-f66945]]
 -  `[ps=-1]` — [[study-10ibmiss-f66945]]
 -  `[ps=-1]` — [[study-10ibmiss-f66945]]

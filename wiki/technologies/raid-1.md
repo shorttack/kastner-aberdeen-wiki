@@ -12,7 +12,7 @@ era: "1990s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'RAID 1 (mirroring) remains widely used. As of 2025 RAID 1 represents 28% of Linux server RAID deployments. Standard data protection technique in servers, NAS, and storage arrays.', 'source': 'https://commandlinux.com/statistics/raid-configuration-usage-statistics-on-linux-servers/'}"
 occurrence_count: 4
-prescience_max: 1.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- MaXLine MTBF at system level beats plain ATA in mirrored config `[ps=1]` — [[study-maxtor-survey-report-5-20c-0f458e]]
+- MaXLine MTBF at system level beats plain ATA in mirrored config `[ps=0]` — [[study-maxtor-survey-report-5-20c-0f458e]]

@@ -12,7 +12,7 @@ era: "1998-2002"
 lifecycle_at_study: "pre-release"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 1.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- NetWare 5 launch on track; beta testing on schedule; customer feedback favorable; good chance to recapture mindshare `[ps=1]` — [[study-nospra~1-bd7d6a]]
+- NetWare 5 launch on track; beta testing on schedule; customer feedback favorable; good chance to recapture mindshare `[ps=3]` — [[study-nospra~1-bd7d6a]]
 - Verify NetWare 5 reception and market impact. `[ps=0]` — [[study-nospra~1-bd7d6a]]

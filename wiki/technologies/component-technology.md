@@ -12,7 +12,7 @@ era: "1995-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-superseded"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Component technology driving EBA architecture evolution `[ps=3]` — [[study-process-of-process-eba-335083]]
+- Component technology driving EBA architecture evolution `[ps=-1]` — [[study-process-of-process-eba-335083]]

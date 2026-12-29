@@ -24,10 +24,10 @@ prescience_obs_count: 12
 
 ## Top observations
 
-- VAX fire sale / Alpha transition `[ps=4]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - Responsiveness: shorter application cycles, tighter integration; mid-sized regional bank could look like national institution on modest minicomputer footprint. `[ps=4]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
 - Against DEC’s VAX ecosystem, Prime’s argument was responsiveness: shorter application cycles, tighter integration, modest minicomputer footprint for mid-sized organizations. `[ps=4]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
-- DEC deliberately chose not to compete in personal computers for the home; positioned this as a strategic strength not weakness `[ps=1]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
+- VAX fire sale / Alpha transition `[ps=3.5]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- DEC deliberately chose not to compete in personal computers for the home; positioned this as a strategic strength not weakness `[ps=1.5]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
 - >200 TPS-A `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - 27 TPS `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - 7x improvement `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]

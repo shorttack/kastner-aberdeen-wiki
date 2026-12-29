@@ -12,7 +12,7 @@ status: "fictional"
 successor: ""
 years_active: "1983"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 16
 ---
@@ -24,9 +24,6 @@ prescience_obs_count: 16
 
 ## Top observations
 
-- Heavy weighting of final two weeks of quarterly shipments artificially inflates quarter-end DSO `[ps=5]` — [[study-casale-evp-5-aa8f2a]]
-- Inventory = 40 cents/dollar (cost); Receivables = $1.00/dollar (revenue); three inventory categories vs one receivables category; 10-Q required for detail `[ps=3]` — [[study-casale-evp-5-aa8f2a]]
-- Continued receivables/balance sheet deterioration expected if Cost Push mode persists `[ps=3]` — [[study-casale-evp-5-aa8f2a]]
 - Actual revenue $478M vs plan $460M; +4% above plan; 56% YoY growth `[ps=0]` — [[study-casale-evp-5-aa8f2a]]
 - EPS $2.75 actual vs $2.75 plan; zero variance `[ps=0]` — [[study-casale-evp-5-aa8f2a]]
 - Actual receivables $190M vs plan $146M; +30% above plan `[ps=0]` — [[study-casale-evp-5-aa8f2a]]
@@ -40,3 +37,6 @@ prescience_obs_count: 16
 - Symptom of poor operational cost control (Cost Push mode), not credit deterioration `[ps=0]` — [[study-casale-evp-5-aa8f2a]]
 - Receivables quality unchanged; stated increase is presentation artifact `[ps=0]` — [[study-casale-evp-5-aa8f2a]]
 - [UNVERIFIED] `[ps=0]` — [[study-casale-evp-5-aa8f2a]]
+- Heavy weighting of final two weeks of quarterly shipments artificially inflates quarter-end DSO `[ps=-1]` — [[study-casale-evp-5-aa8f2a]]
+- Inventory = 40 cents/dollar (cost); Receivables = $1.00/dollar (revenue); three inventory categories vs one receivables category; 10-Q required for detail `[ps=-1]` — [[study-casale-evp-5-aa8f2a]]
+- Continued receivables/balance sheet deterioration expected if Cost Push mode persists `[ps=-1]` — [[study-casale-evp-5-aa8f2a]]

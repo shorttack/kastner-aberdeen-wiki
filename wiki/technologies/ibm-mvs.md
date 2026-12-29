@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- IBM OS/2 Warp: Little ISV support or commitment `[ps=5]` — [[study-itthar-1-4-32f824]]
-- Business as usual; lion's share IBM MVS `[ps=2]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
+- Business as usual; lion's share IBM MVS `[ps=5]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
+- IBM OS/2 Warp: Little ISV support or commitment `[ps=-1]` — [[study-itthar-1-4-32f824]]

@@ -12,7 +12,7 @@ era: "1998-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "current"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- approximately 90% of digital attacks target known vulnerabilities `[ps=4]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
+- approximately 90% of digital attacks target known vulnerabilities `[ps=-1]` — [[study-topic-iia-pc-management-best-practices-2003-10]]

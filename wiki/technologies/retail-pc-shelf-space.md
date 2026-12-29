@@ -12,7 +12,7 @@ era: "1990s-2010s"
 lifecycle_at_study: "contested-2002"
 lifecycle_current: "displaced-by-online-direct"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Retailers won't let H-P keep all that valuable shelf space `[ps=4]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
-- Best Buy and Dell are Gateway's two biggest competitors today `[ps=3]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
-- IBM, Acer, Packard Bell, Zenith all dropped out of cutthroat retail PC business in recent years `[ps=3]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
+- Retailers won't let H-P keep all that valuable shelf space `[ps=5]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
+- Best Buy and Dell are Gateway's two biggest competitors today `[ps=-1]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
+- IBM, Acer, Packard Bell, Zenith all dropped out of cutthroat retail PC business in recent years `[ps=-1]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]

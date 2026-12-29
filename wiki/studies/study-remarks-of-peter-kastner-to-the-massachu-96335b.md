@@ -16,11 +16,11 @@ source_file: "Remarks-of-Peter-Kastner-to-the-Massachusetts-Chamber-of-Commerce.
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.75
+prescience_mean: 4.5
 prescience_obs_count: 14
 ---
 
@@ -54,16 +54,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-002] Based on the duration, breadth and severity of this recession, there will be no 90 day turnaround that gets us back to what we had been two or three years ago. `[ps=5]`
-- [OBS-008] Precise Software was purchased by Veritas. `[ps=5]`
-- [OBS-011] Global IT spending grew roughly 3-4% in 2003 (Gartner reported ~4%; IDC ~3%), matching Aberdeen/Kastner forecast. `[ps=5]`
+- [OBS-010] All in all, 2002 was like a root canal — best forgotten as soon as possible. Yet in spite of these difficult changes to the Massachusetts high-tech situation, all is not doom and gloom. `[ps=5]`
 - [OBS-003] Aberdeen Group is predicting a global expansion in information technology spending in the 3%-4% range — back-end loaded in 2003 due to Q1 concerns about the economy and war. `[ps=4]`
-- [OBS-012] 2004 did see elevated MA startup formation — especially in biotech (life sciences cluster), Web 2.0 (early social / consumer internet), and infrastructure software — validating the forecast. `[ps=4]`
-- [OBS-013] Intel sold the XScale ARM processor business to Marvell Technology in June 2006 for $600M, abandoning the ARM strategy Kastner had highlighted. Intel remained committed to x86; Hudson fab continued x86 production. `[ps=4]`
-- [OBS-005] The funding for these new companies will come from angels, friends, and family, since the traditional VC sources of funds is largely closed out for new ventures at this time. `[ps=2]`
-- [OBS-009] Intel is building a whole new multi-billion dollar xScale business around the ARM-architecture microprocessors manufactured in the old Digital Equipment plant in Hudson. `[ps=1]`
+- [OBS-005] The funding for these new companies will come from angels, friends, and family, since the traditional VC sources of funds is largely closed out for new ventures at this time. `[ps=4]`
 - [OBS-001] 15,000 jobs lost in Massachusetts high-tech in 2002 — 5.7% of the high-tech job base — with many at the high-income white collar, middle manager, and executive level. `[ps=0]`
 - [OBS-004] I expect 2004 to be a banner year for new and innovative products from companies now building ideas and prototypes in Massachusetts garages. Preferably, heated garages. `[ps=0]`
 - [OBS-006] IBM acquisition of Rational Software resulting in cash payouts of $2.1 billion. `[ps=0]`
 - [OBS-007] Genuity of Woburn was acquired by Level 3 Communications with the loss of 800 jobs. `[ps=0]`
-- [OBS-010] All in all, 2002 was like a root canal — best forgotten as soon as possible. Yet in spite of these difficult changes to the Massachusetts high-tech situation, all is not doom and gloom. `[ps=0]`
 - [OBS-014] IBM-Rational acquisition closed February 21, 2003 for $2.1B in cash — consistent with Kastner remarks. `[ps=0]`
+- [OBS-008] Precise Software was purchased by Veritas. `[ps=-1]`
+- [OBS-009] Intel is building a whole new multi-billion dollar xScale business around the ARM-architecture microprocessors manufactured in the old Digital Equipment plant in Hudson. `[ps=-1]`
+- [OBS-011] Global IT spending grew roughly 3-4% in 2003 (Gartner reported ~4%; IDC ~3%), matching Aberdeen/Kastner forecast. `[ps=-1]`
+- [OBS-012] 2004 did see elevated MA startup formation — especially in biotech (life sciences cluster), Web 2.0 (early social / consumer internet), and infrastructure software — validating the forecast. `[ps=-1]`
+- [OBS-013] Intel sold the XScale ARM processor business to Marvell Technology in June 2006 for $600M, abandoning the ARM strategy Kastner had highlighted. Intel remained committed to x86; Hudson fab continued x86 production. `[ps=-1]`

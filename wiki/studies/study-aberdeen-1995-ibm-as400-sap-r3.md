@@ -16,11 +16,11 @@ source_file: "1995-IBM_s-AS_400-and-SAP_s-R_3-pr-7.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: null
+prescience_max: 4.5
+prescience_mean: 3.38
 prescience_obs_count: 112
 ---
 
@@ -53,10 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-111] SAP America near-100% YoY growth; R/3 at 85% of North American revenues; first vendor to $1B; high R&D spend signals continued innovation `[ps=5]`
-- [OBS-112] SAP became the global ERP leader, dominating the market through 2000s. R/3 evolved to SAP ECC, then S/4HANA (2015). IBM became SAP's largest customer in 1994 and partnership deepened. SAP SE had revenues of ~$35B by 2023. `[ps=5]`
-- [OBS-109] Study positioned AS/400 Advanced Series as a long-term enterprise platform due to simplicity, integration, and 64-bit RISC advantages `[ps=4]`
-- [OBS-110] AS/400 evolved through iSeries (2000), System i (2006), IBM Power Systems/IBM i (2008-present). As of 2025, 32.1% of install base still on IBM i 7.1+. Platform remained commercially successful for 30+ years confirming Aberdeen's thesis. `[ps=3]`
+- [OBS-104] include_in_r3_evaluation `[ps=4.5]`
+- [OBS-111] SAP America near-100% YoY growth; R/3 at 85% of North American revenues; first vendor to $1B; high R&D spend signals continued innovation `[ps=4]`
+- [OBS-109] Study positioned AS/400 Advanced Series as a long-term enterprise platform due to simplicity, integration, and 64-bit RISC advantages `[ps=3]`
+- [OBS-101] 50 million USD `[ps=2]`
 - [OBS-001] 13 billion USD `[ps=0]`
 - [OBS-002] 35 percent of IBM total `[ps=0]`
 - [OBS-003] 325000 units `[ps=0]`

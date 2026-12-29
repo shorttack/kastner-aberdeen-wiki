@@ -24,8 +24,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Safeway was building an Operational Data Store (Class 3 applications) for real-time retail data — most advanced tier of DW deployment `[ps=4]` — [[study-safeway-damages-report-draft-b502f4]]
+- qualitative `[ps=4]` — [[study-ra-bpm-2006-f5a558]]
 - 24% `[ps=0]` — [[study-ra-bpm-2006-f5a558]]
 - 63% `[ps=0]` — [[study-ra-bpm-2006-f5a558]]
 - 14% `[ps=0]` — [[study-ra-bpm-2006-f5a558]]
-- qualitative `[ps=0]` — [[study-ra-bpm-2006-f5a558]]
+- Safeway was building an Operational Data Store (Class 3 applications) for real-time retail data — most advanced tier of DW deployment `[ps=-1]` — [[study-safeway-damages-report-draft-b502f4]]

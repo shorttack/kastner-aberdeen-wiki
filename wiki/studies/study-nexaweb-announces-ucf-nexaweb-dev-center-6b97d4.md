@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.5
+prescience_max: 4.0
+prescience_mean: 3.33
 prescience_obs_count: 6
 ---
 
@@ -51,9 +51,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] There is a monumental application development and modernization movement happening across the global IT community; users demand richer experience and businesses face intense pressure to extend legacy apps by migrating to Web infrastructure. `[ps=5]`
-- [OBS-004] Two drivers: (1) user demand for richer experience; (2) enterprise pressure to extend legacy life through Web migration. `[ps=5]`
-- [OBS-006] UCF and similar multi-runtime frameworks lost relevance as HTML5/JavaScript SPAs unified the client, and Java applets/WebStart deprecated; Nexaweb ceased 2012. `[ps=5]`
-- [OBS-002] Nexaweb launched the industry-first Universal Client Framework — zero-install, lets developers use Ajax or Java technology to deploy enterprise-class composite apps over the Web. `[ps=2]`
-- [OBS-003] UCF allows enterprise developers to deploy using an Ajax- or Java-client based on business objectives; both clients download in seconds to a standard browser and cache on-demand. `[ps=2]`
+- [OBS-001] There is a monumental application development and modernization movement happening across the global IT community; users demand richer experience and businesses face intense pressure to extend legacy apps by migrating to Web infrastructure. `[ps=4]`
+- [OBS-004] Two drivers: (1) user demand for richer experience; (2) enterprise pressure to extend legacy life through Web migration. `[ps=4]`
 - [OBS-005] Implicit in Kastner endorsement: universal-client frameworks (write-once-deploy-many-runtimes) will be a durable enterprise-RIA strategy. `[ps=2]`
+- [OBS-002] Nexaweb launched the industry-first Universal Client Framework — zero-install, lets developers use Ajax or Java technology to deploy enterprise-class composite apps over the Web. `[ps=-1]`
+- [OBS-003] UCF allows enterprise developers to deploy using an Ajax- or Java-client based on business objectives; both clients download in seconds to a standard browser and cache on-demand. `[ps=-1]`
+- [OBS-006] UCF and similar multi-runtime frameworks lost relevance as HTML5/JavaScript SPAs unified the client, and Java applets/WebStart deprecated; Nexaweb ceased 2012. `[ps=-1]`

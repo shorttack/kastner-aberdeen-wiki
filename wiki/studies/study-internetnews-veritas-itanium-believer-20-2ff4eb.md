@@ -19,7 +19,7 @@ relevance: "low"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 7
 ---
@@ -51,10 +51,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] HP has been an eternal supporter of Itanium `[ps=4]`
-- [OBS-006] Intel trying to get more support for Itanium to compete with AMD's Opteron architecture `[ps=2]`
-- [OBS-003] Itanium-based servers shipped with Linux forecasted to grow to $2 billion by 2008 `[ps=1]`
+- [OBS-006] Intel trying to get more support for Itanium to compete with AMD's Opteron architecture `[ps=3]`
 - [OBS-004] Running Linux on Intel Itanium platform will become wildly successful `[ps=1]`
 - [OBS-001] Some 400 applications have been certified on the architecture `[ps=0]`
 - [OBS-002] VERITAS extended support for Intel Itanium 2 platform on Red Hat Linux 3.0 `[ps=0]`
+- [OBS-003] Itanium-based servers shipped with Linux forecasted to grow to $2 billion by 2008 `[ps=0]`
 - [OBS-005] Dell announced PowerEdge 7250 high-end 4-way Itanium server `[ps=0]`
+- [OBS-007] HP has been an eternal supporter of Itanium `[ps=-1]`

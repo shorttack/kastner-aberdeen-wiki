@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Some SOA buyers believe they can upgrade to the SOA versions of their ERP applications and then use the result as their SOA toolset. We warn against that approach in our report — it is dangerous. `[ps=4]` — [[study-q-a-achieving-more-value-from-enterprise-d1d7dd]]
-- More than half of enterprises surveyed report they are unhappy with the ROI of the investment in enterprise applications. `[ps=3]` — [[study-q-a-achieving-more-value-from-enterprise-d1d7dd]]
+- More than half of enterprises surveyed report they are unhappy with the ROI of the investment in enterprise applications. `[ps=-1]` — [[study-q-a-achieving-more-value-from-enterprise-d1d7dd]]

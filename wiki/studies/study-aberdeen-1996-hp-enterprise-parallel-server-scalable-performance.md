@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.08
+prescience_max: 4.0
+prescience_mean: 3.38
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] HP EPS/PA-RISC platform did not become dominant datacenter standard; HP shifted to Itanium (Integrity servers) around 2001-2002; x86/Linux ultimately dominated high-end commercial computing; HP-UX market share declined steadily `[ps=5]`
-- [OBS-013] HP PA-8000 processor introduced as planned; HP EPS with PA-8000 nodes improved TPC-C results significantly in 1997; prediction proved accurate `[ps=5]`
-- [OBS-011] Fibre Channel became an industry standard for storage connectivity (FC-AL, FCAL SAN), though standardization occurred through ANSI/IEEE rather than Tachyon-specifically; HP Tachyon was a key enabler of FC storage area network adoption in late 1990s `[ps=4]`
-- [OBS-012] Aberdeen anticipates significant performance increase in 3Q96 as next-gen HP 9000 64-bit PA-8000 SMP nodes become available `[ps=4]`
-- [OBS-020] MC/System Environment tools: single-system view, single-point management, systems admin, config, performance monitoring, load balancing bundled with EPS clusters `[ps=4]`
-- [OBS-001] HPP (Highly Parallel Processing): SMP nodes connected via fibre channel switch; evolutionary extension of SMP/clustering; gradual upgrade path for existing K/T-Class systems `[ps=3]`
-- [OBS-015] Aberdeen: most IS decision makers interviewed do not know EPS exists; HP needs more aggressive sales/marketing campaign urgently `[ps=3]`
-- [OBS-016] EPS customers exceeded expectations for 'headroom' problems; smooth migration from HP SMP/cluster; workload balancing described as 'a real joy'; investment protection major business benefit `[ps=3]`
-- [OBS-010] Aberdeen predicts HP Tachyon fibre channel adapter has very high probability of becoming an open-systems industry standard; 50+ storage suppliers adopting it `[ps=2]`
-- [OBS-014] Single-processor nodes; PSSP/HACMP split management environment; geographically constrained to one site; IBM execs described SP as 'not-yet-ready-for-production' at conferences `[ps=2]`
-- [OBS-017] EPS inherent hardware redundancy + HP MC/ServiceGuard: users can achieve same or higher availability than state-of-art clustering while maintaining high performance `[ps=2]`
-- [OBS-019] Hub architecture allows direct node-to-node messaging without intermediate hops; key differentiator from pure MPP interconnects `[ps=2]`
-- [OBS-008] Aberdeen predicts EPS will become datacenter system-of-choice for very large application requirements as HP builds aggressive EPS sales/marketing campaign `[ps=1]`
+- [OBS-017] EPS inherent hardware redundancy + HP MC/ServiceGuard: users can achieve same or higher availability than state-of-art clustering while maintaining high performance `[ps=4]`
+- [OBS-012] Aberdeen anticipates significant performance increase in 3Q96 as next-gen HP 9000 64-bit PA-8000 SMP nodes become available `[ps=3.5]`
+- [OBS-010] Aberdeen predicts HP Tachyon fibre channel adapter has very high probability of becoming an open-systems industry standard; 50+ storage suppliers adopting it `[ps=3]`
+- [OBS-014] Single-processor nodes; PSSP/HACMP split management environment; geographically constrained to one site; IBM execs described SP as 'not-yet-ready-for-production' at conferences `[ps=3]`
 - [OBS-002] 17,826 tpmC at $396/tpmC (48 processors, T-Class SMP nodes, Oracle 7.3); second highest published result as of July 1996 `[ps=0]`
 - [OBS-003] 16 ports; 266 Mbit/s per port; 532 Mbit/s full duplex; hub architecture; nodes up to 2 km from switch; target: 32 ports at 1 Gbit/s by 3Q97 `[ps=0]`
 - [OBS-004] H2 1998: support for 768 processors (64 SMP nodes x 12 processors); interconnect target 10 km by 3Q97 `[ps=0]`
 - [OBS-005] Highest TPC-C performance ratings on record as of July 1996 `[ps=0]`
 - [OBS-006] Best TPC-D price/performance on record as of July 1996 `[ps=0]`
 - [OBS-007] Highest absolute TPC-D performance rating on record as of July 1996 `[ps=0]`
+- [OBS-008] Aberdeen predicts EPS will become datacenter system-of-choice for very large application requirements as HP builds aggressive EPS sales/marketing campaign `[ps=0]`
+- [OBS-015] Aberdeen: most IS decision makers interviewed do not know EPS exists; HP needs more aggressive sales/marketing campaign urgently `[ps=0]`
 - [OBS-018] Each K-Class or T-Class SMP node: multi-processor, high-performance compute unit; T-Class supports up to 14-way SMP `[ps=0]`
+- [OBS-001] HPP (Highly Parallel Processing): SMP nodes connected via fibre channel switch; evolutionary extension of SMP/clustering; gradual upgrade path for existing K/T-Class systems `[ps=-1]`
+- [OBS-009] HP EPS/PA-RISC platform did not become dominant datacenter standard; HP shifted to Itanium (Integrity servers) around 2001-2002; x86/Linux ultimately dominated high-end commercial computing; HP-UX market share declined steadily `[ps=-1]`
+- [OBS-011] Fibre Channel became an industry standard for storage connectivity (FC-AL, FCAL SAN), though standardization occurred through ANSI/IEEE rather than Tachyon-specifically; HP Tachyon was a key enabler of FC storage area network adoption in late 1990s `[ps=-1]`
+- [OBS-013] HP PA-8000 processor introduced as planned; HP EPS with PA-8000 nodes improved TPC-C results significantly in 1997; prediction proved accurate `[ps=-1]`
+- [OBS-016] EPS customers exceeded expectations for 'headroom' problems; smooth migration from HP SMP/cluster; workload balancing described as 'a real joy'; investment protection major business benefit `[ps=-1]`
+- [OBS-019] Hub architecture allows direct node-to-node messaging without intermediate hops; key differentiator from pure MPP interconnects `[ps=-1]`
+- [OBS-020] MC/System Environment tools: single-system view, single-point management, systems admin, config, performance monitoring, load balancing bundled with EPS clusters `[ps=-1]`

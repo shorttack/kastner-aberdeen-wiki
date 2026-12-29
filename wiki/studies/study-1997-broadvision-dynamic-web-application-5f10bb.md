@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.74
+prescience_mean: 3.67
 prescience_obs_count: 25
 ---
 
@@ -54,27 +54,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-001] CGI scripts; poor scaling with large users/transactions/databases; little flexibility or system integration `[ps=5]`
-- [OBS-014] BroadVision stock peaked at $26B market cap in 2000; crashed in dot-com bust; nearly delisted; Salesforce.com (founded 1999) captured CRM market; BroadVision became marginal player; acquired by ESW Capital (private equity) May 2020 `[ps=5]`
-- [OBS-018] PointCast declined and was sold to entrypoint.com in 1999 for approximately $7M after failing to achieve $400M expected IPO; push technology category disappeared by 2000 `[ps=5]`
-- [OBS-019] Consumer (end-user) data is the competitive advantage; serious internet businesses in financial services and computer sales already recognize this `[ps=5]`
-- [OBS-020] Customer data became the defining competitive advantage of the internet era; data-driven personalization (Netflix, Amazon, Google) confirmed Aberdeen's prediction; market for CRM and CDP reached $50B+ by 2020 `[ps=5]`
-- [OBS-025] Interaction manager maintains persistent connections; caches user profiles, content, categories; amortizes database cost over multiple sessions `[ps=5]`
+- [OBS-003] Object-oriented middleware foundation with TP-monitor technology; maximum scalability, performance, system integration `[ps=5]`
 - [OBS-002] ODBC/native drivers with SQL-like query; basic cross-sell/up-sell business rules; improved database access `[ps=4]`
-- [OBS-011] Web-based customer service costs an order of magnitude less than call center at $2 per call `[ps=4]`
-- [OBS-012] Cost of securing new customer is ten times as great as selling to existing customer `[ps=4]`
-- [OBS-016] Smart card (EMV chip) became universal by 2015 for payment security but did not bridge online/offline personalization as Aberdeen predicted; that role was filled by loyalty programs, cookies, and mobile apps `[ps=4]`
-- [OBS-021] Three differentiators: (1) integrated multi-tech system; (2) management/dev tools matching user skills; (3) industry-leading user profile management for custom interaction `[ps=4]`
+- [OBS-019] Consumer (end-user) data is the competitive advantage; serious internet businesses in financial services and computer sales already recognize this `[ps=4]`
 - [OBS-024] Aberdeen believes BroadVision is NOT too early for the market; serious internet businesses already recognize customer data as competitive advantage `[ps=4]`
 - [OBS-013] Aberdeen strongly recommends all Fortune-1000 corporate web site buyers evaluate BroadVision; predicts rest of industry will choose similar relationship management strategy `[ps=3]`
 - [OBS-017] Push technologies merely shift where information resides and do not significantly improve worker productivity or personalize end-user interaction `[ps=3]`
-- [OBS-023] Return on investment achievable in as little as six months with third-party solutions per large internet catalog vendors `[ps=3]`
-- [OBS-003] Object-oriented middleware foundation with TP-monitor technology; maximum scalability, performance, system integration `[ps=2]`
-- [OBS-010] 1-2% of total sales from new online customers in most large conventional catalog industries `[ps=2]`
+- [OBS-021] Three differentiators: (1) integrated multi-tech system; (2) management/dev tools matching user skills; (3) industry-leading user profile management for custom interaction `[ps=3]`
 - [OBS-015] Smart cards will allow financial institutions to bridge internet storefronts and brick-and-mortar stores; enable cross-pollination of promotions `[ps=2]`
-- [OBS-022] CORBA-based system scales by replacing or adding servers; communicates with existing apps via screen scraping or other CORBA systems `[ps=2]`
 - [OBS-004] 4,737 pages per hour (custom CGI on single-processor Sun UltraSPARC) `[ps=0]`
 - [OBS-005] 5,455 pages per hour (custom NSAPI on single-processor Sun UltraSPARC) `[ps=0]`
 - [OBS-006] 21,176 pages per hour (One-to-One with CGI on single-processor Sun UltraSPARC) `[ps=0]`
 - [OBS-007] 51,428 pages per hour (One-to-One with NSAPI on single-processor Sun UltraSPARC); ~9,990% improvement vs. Custom CGI `[ps=0]`
 - [OBS-008] Interfaces with approximately 30 mainframe systems, customer/job scheduling apps, inventory management, telephone and billing systems `[ps=0]`
 - [OBS-009] USWest bought 'at least six months of development time as well as linear scalability' vs. building in-house `[ps=0]`
+- [OBS-010] 1-2% of total sales from new online customers in most large conventional catalog industries `[ps=-1]`
+- [OBS-011] Web-based customer service costs an order of magnitude less than call center at $2 per call `[ps=-1]`
+- [OBS-012] Cost of securing new customer is ten times as great as selling to existing customer `[ps=-1]`
+- [OBS-014] BroadVision stock peaked at $26B market cap in 2000; crashed in dot-com bust; nearly delisted; Salesforce.com (founded 1999) captured CRM market; BroadVision became marginal player; acquired by ESW Capital (private equity) May 2020 `[ps=-1]`
+- [OBS-016] Smart card (EMV chip) became universal by 2015 for payment security but did not bridge online/offline personalization as Aberdeen predicted; that role was filled by loyalty programs, cookies, and mobile apps `[ps=-1]`
+- [OBS-018] PointCast declined and was sold to entrypoint.com in 1999 for approximately $7M after failing to achieve $400M expected IPO; push technology category disappeared by 2000 `[ps=-1]`
+- [OBS-020] Customer data became the defining competitive advantage of the internet era; data-driven personalization (Netflix, Amazon, Google) confirmed Aberdeen's prediction; market for CRM and CDP reached $50B+ by 2020 `[ps=-1]`
+- [OBS-022] CORBA-based system scales by replacing or adding servers; communicates with existing apps via screen scraping or other CORBA systems `[ps=-1]`
+- [OBS-023] Return on investment achievable in as little as six months with third-party solutions per large internet catalog vendors `[ps=-1]`
+- [OBS-025] Interaction manager maintains persistent connections; caches user profiles, content, categories; amortizes database cost over multiple sessions `[ps=-1]`

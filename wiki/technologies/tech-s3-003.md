@@ -12,7 +12,7 @@ era: "1993-present"
 lifecycle_at_study: "growth"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- IBM positions DB2 as 20+ year mature product vs relatively young SQL Server `[ps=3]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]
+- IBM positions DB2 as 20+ year mature product vs relatively young SQL Server `[ps=5]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]

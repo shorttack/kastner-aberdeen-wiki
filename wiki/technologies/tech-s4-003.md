@@ -12,7 +12,7 @@ era: "1993-2001"
 lifecycle_at_study: "growth"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- IBM endorsing Java server-to-client development with VisualAge; opposing ActiveX/Microsoft `[ps=4]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
+- IBM endorsing Java server-to-client development with VisualAge; opposing ActiveX/Microsoft `[ps=-1]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]

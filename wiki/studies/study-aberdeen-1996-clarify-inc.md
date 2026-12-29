@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: 3.8
 prescience_obs_count: 24
 ---
 
@@ -54,26 +54,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-002] Revenues increasing over 100% on annualized basis; 1H 1996 revenues exceeded $20.1M; Aberdeen expects more than double in 2H 1996 `[ps=5]`
-- [OBS-011] Metadata layer sits atop application logic; ClearCustomize toolset; new version deployments don't corrupt customizations; contrast with source-code modification vendors `[ps=5]`
-- [OBS-012] Presentation, application logic, database layers partitioned into separate modules dynamically deployed on different hardware `[ps=5]`
-- [OBS-001] CIS industry experiencing growth nearing 50% per year; leading firms exceeding this `[ps=4]`
-- [OBS-006] Response time paramount; rapid deployment; global scale for thousands of users `[ps=4]`
-- [OBS-007] Must adapt to company's unique policies/processes; end-user modifiable without IS staff; upgrades preserve customizations `[ps=4]`
-- [OBS-009] Three-level integration: (1) cross-CIS app data sharing, (2) enterprise back-office (SAP, Oracle), (3) cross-organizational boundaries `[ps=4]`
-- [OBS-010] Remote/mobile access, Internet availability, security, data replication and synchronization for mobile users and customers `[ps=4]`
-- [OBS-017] Nortel sold Clarify to Amdocs for $200M in 2001 — a fraction of the $2.1B paid; CRM market shifted toward Siebel and Salesforce `[ps=4]`
-- [OBS-018] ClearSupport CommCenter for telecom: simultaneous customer account + network infrastructure access; proactive customer notification; customers MCI, Sprint, TeleNordia `[ps=4]`
 - [OBS-019] Market quickly consolidating from hundreds of software suppliers to a few leaders with resources for Fortune 1000 requirements `[ps=4]`
-- [OBS-023] ClearTelesales expected mid-1997: closed-loop sales from marketing campaign management to lead generation, quotation, closure, and forecasting `[ps=4]`
-- [OBS-013] Clarify elected to acquire rather than build SFA; recognized that robust SFA requires deep sales methodology expertise and mobile computing — both from Metropolis `[ps=3]`
-- [OBS-014] Integrated best-of-breed CIS suite; refuse implementations unlikely to succeed; TAM assigned to every customer; linchpin account strategy in IT/telecom verticals `[ps=3]`
-- [OBS-020] CIS/CRM market consolidated rapidly: Siebel Systems dominated by 2000, followed by SAP CRM, Oracle Siebel, and eventually Salesforce.com (2000 IPO) `[ps=3]`
-- [OBS-022] Clarify's relationship with Microsoft is a 'tremendous resource for helpdesk excellence' — large percentage of helpdesk inquiries are Microsoft application-related `[ps=3]`
-- [OBS-024] Aberdeen believes Clarify's vision of connecting helpdesks across company boundaries is on-track with market realities; endorsed via CSC and DMTF participation `[ps=3]`
-- [OBS-015] Aberdeen expects Clarify will maintain its rapid growth, particularly in IT and telecommunications markets; 'Clarify is a CIS winner and will continue to be so in the future' `[ps=2]`
-- [OBS-016] Clarify acquired by Nortel Networks in 1999 for $2.1B in stock; validating Aberdeen's 'CIS winner' assessment `[ps=2]`
-- [OBS-021] Named linchpin accounts: Microsoft, Cisco, HP (IT), MCI, Sprint (telecom), Bay Networks (networking); these customers' partners naturally adopt Clarify `[ps=2]`
+- [OBS-022] Clarify's relationship with Microsoft is a 'tremendous resource for helpdesk excellence' — large percentage of helpdesk inquiries are Microsoft application-related `[ps=4]`
+- [OBS-015] Aberdeen expects Clarify will maintain its rapid growth, particularly in IT and telecommunications markets; 'Clarify is a CIS winner and will continue to be so in the future' `[ps=3]`
+- [OBS-021] Named linchpin accounts: Microsoft, Cisco, HP (IT), MCI, Sprint (telecom), Bay Networks (networking); these customers' partners naturally adopt Clarify `[ps=3]`
 - [OBS-003] Aberdeen research indicates Clarify has achieved 99% uptime with its customer base `[ps=0]`
 - [OBS-004] Over 200 customers; 43,000 individuals using Clarify solutions `[ps=0]`
 - [OBS-005] 20% of Clarify's revenues invested in R&D `[ps=0]`
+- [OBS-006] Response time paramount; rapid deployment; global scale for thousands of users `[ps=0]`
+- [OBS-007] Must adapt to company's unique policies/processes; end-user modifiable without IS staff; upgrades preserve customizations `[ps=0]`
 - [OBS-008] Supplier must understand best practices; each application must stand on its own right `[ps=0]`
+- [OBS-014] Integrated best-of-breed CIS suite; refuse implementations unlikely to succeed; TAM assigned to every customer; linchpin account strategy in IT/telecom verticals `[ps=0]`
+- [OBS-024] Aberdeen believes Clarify's vision of connecting helpdesks across company boundaries is on-track with market realities; endorsed via CSC and DMTF participation `[ps=0]`
+- [OBS-001] CIS industry experiencing growth nearing 50% per year; leading firms exceeding this `[ps=-1]`
+- [OBS-009] Three-level integration: (1) cross-CIS app data sharing, (2) enterprise back-office (SAP, Oracle), (3) cross-organizational boundaries `[ps=-1]`
+- [OBS-010] Remote/mobile access, Internet availability, security, data replication and synchronization for mobile users and customers `[ps=-1]`
+- [OBS-011] Metadata layer sits atop application logic; ClearCustomize toolset; new version deployments don't corrupt customizations; contrast with source-code modification vendors `[ps=-1]`
+- [OBS-012] Presentation, application logic, database layers partitioned into separate modules dynamically deployed on different hardware `[ps=-1]`
+- [OBS-013] Clarify elected to acquire rather than build SFA; recognized that robust SFA requires deep sales methodology expertise and mobile computing — both from Metropolis `[ps=-1]`
+- [OBS-016] Clarify acquired by Nortel Networks in 1999 for $2.1B in stock; validating Aberdeen's 'CIS winner' assessment `[ps=-1]`
+- [OBS-017] Nortel sold Clarify to Amdocs for $200M in 2001 — a fraction of the $2.1B paid; CRM market shifted toward Siebel and Salesforce `[ps=-1]`
+- [OBS-018] ClearSupport CommCenter for telecom: simultaneous customer account + network infrastructure access; proactive customer notification; customers MCI, Sprint, TeleNordia `[ps=-1]`
+- [OBS-020] CIS/CRM market consolidated rapidly: Siebel Systems dominated by 2000, followed by SAP CRM, Oracle Siebel, and eventually Salesforce.com (2000 IPO) `[ps=-1]`
+- [OBS-023] ClearTelesales expected mid-1997: closed-loop sales from marketing campaign management to lead generation, quotation, closure, and forecasting `[ps=-1]`

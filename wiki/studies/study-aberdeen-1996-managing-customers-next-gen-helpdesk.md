@@ -53,22 +53,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Issue tracking, escalation, knowledge base for internal IT and external customer support `[ps=5]`
-- [OBS-008] Computer-Telephony Integration identified as important related technology for CIS; links customer phone interactions with data systems `[ps=5]`
-- [OBS-013] Companies rushing to install CIS systems cannot afford to make mistakes. Market filled with hundreds of suppliers — only a few will be around over the long term `[ps=5]`
 - [OBS-016] Internet-enabled CIS will create unexpected implications; future CIS systems will leverage web technologies `[ps=5]`
-- [OBS-017] Siebel Systems became dominant CRM vendor with ~$1.5B revenue before Oracle acquisition for $5.8B (2006); SAP CRM and Salesforce.com (2000) also emerged; hundreds of small vendors were consolidated or disappeared `[ps=5]`
-- [OBS-018] Salesforce.com (founded 1999) pioneered SaaS/web-based CRM and reached $300M revenue by 2006; web-based CRM became standard; prediction proved highly accurate `[ps=5]`
-- [OBS-006] Contact management, opportunity tracking, forecasting, sales territory management `[ps=4]`
-- [OBS-007] Outbound/inbound calling campaigns, lead management, scripting `[ps=4]`
-- [OBS-009] Aberdeen explains 'unexpected implications' of Internet-enabled CIS; web-based customer interaction beginning to emerge `[ps=4]`
-- [OBS-010] Profiled CIS supplier; founded 1993 by Tom Siebel; focused on enterprise sales force automation; early-stage high-growth vendor `[ps=4]`
-- [OBS-011] Profiled CIS supplier; strong in IT helpdesk/service management; Action Request System product `[ps=4]`
-- [OBS-012] Profiled CIS supplier; focused on customer support and CRM; later acquired by Nortel for $2.1B in 1998 `[ps=4]`
+- [OBS-013] Companies rushing to install CIS systems cannot afford to make mistakes. Market filled with hundreds of suppliers — only a few will be around over the long term `[ps=4]`
 - [OBS-014] Growth and profit-oriented companies gaining market share through coordinated sales tactics and superior customer service via CIS `[ps=4]`
 - [OBS-015] Most of hundreds of CIS suppliers will not survive long-term; only a few will remain to support users; buyers must choose right the first time `[ps=4]`
-- [OBS-003] Three audiences: (1) business executives choosing CIS, (2) IS executives implementing CIS, (3) CIS suppliers analyzing market position `[ps=3]`
-- [OBS-005] Dispatch, scheduling, parts management, on-site service tracking `[ps=3]`
 - [OBS-001] Literally hundreds of CIS suppliers in the market in 1996; study profiles over 40 `[ps=0]`
 - [OBS-002] Second Aberdeen CIS report; first published May 1995; 1996 edition priced at US$695 `[ps=0]`
 - [OBS-019] Over 40 CIS software suppliers profiled; 5 systems integrators profiled; 3 hardware/platform suppliers profiled `[ps=0]`
+- [OBS-003] Three audiences: (1) business executives choosing CIS, (2) IS executives implementing CIS, (3) CIS suppliers analyzing market position `[ps=-1]`
+- [OBS-004] Issue tracking, escalation, knowledge base for internal IT and external customer support `[ps=-1]`
+- [OBS-005] Dispatch, scheduling, parts management, on-site service tracking `[ps=-1]`
+- [OBS-006] Contact management, opportunity tracking, forecasting, sales territory management `[ps=-1]`
+- [OBS-007] Outbound/inbound calling campaigns, lead management, scripting `[ps=-1]`
+- [OBS-008] Computer-Telephony Integration identified as important related technology for CIS; links customer phone interactions with data systems `[ps=-1]`
+- [OBS-009] Aberdeen explains 'unexpected implications' of Internet-enabled CIS; web-based customer interaction beginning to emerge `[ps=-1]`
+- [OBS-010] Profiled CIS supplier; founded 1993 by Tom Siebel; focused on enterprise sales force automation; early-stage high-growth vendor `[ps=-1]`
+- [OBS-011] Profiled CIS supplier; strong in IT helpdesk/service management; Action Request System product `[ps=-1]`
+- [OBS-012] Profiled CIS supplier; focused on customer support and CRM; later acquired by Nortel for $2.1B in 1998 `[ps=-1]`
+- [OBS-017] Siebel Systems became dominant CRM vendor with ~$1.5B revenue before Oracle acquisition for $5.8B (2006); SAP CRM and Salesforce.com (2000) also emerged; hundreds of small vendors were consolidated or disappeared `[ps=-1]`
+- [OBS-018] Salesforce.com (founded 1999) pioneered SaaS/web-based CRM and reached $300M revenue by 2006; web-based CRM became standard; prediction proved highly accurate `[ps=-1]`

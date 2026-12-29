@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.17
+prescience_mean: 3.33
 prescience_obs_count: 8
 ---
 
@@ -53,11 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] The question for corporations and higher education is not simply whether to build a warehouse, but when. `[ps=5]`
-- [OBS-006] By 2000, enterprise data warehouses were standard across Fortune 1000; Teradata, Oracle, IBM DB2, Sybase IQ, Red Brick all had large installed bases; warehouse industry revenue exceeded $5B annually by 1999 `[ps=4]`
-- [OBS-007] Snowflake IPO (2020) at $70B+; Google BigQuery, Amazon Redshift, Databricks lakehouse all multi-billion-dollar platforms by 2024; 'every company' runs data warehouses `[ps=4]`
+- [OBS-004] A data warehouse is often the first client/server application that institutions attempt. `[ps=5]`
+- [OBS-002] The question for corporations and higher education is not simply whether to build a warehouse, but when. `[ps=3]`
 - [OBS-001] All companies will build [a data warehouse] in the next five years. `[ps=2]`
-- [OBS-004] A data warehouse is often the first client/server application that institutions attempt. `[ps=2]`
-- [OBS-005] All companies will build [a data warehouse] in the next five years = universal adoption by 1999 `[ps=2]`
 - [OBS-003] Two years ago, ASU initiated a project that brought together student, financial and human resources data in an integrated data warehouse. `[ps=0]`
 - [OBS-008] CAUSE merged with Educom on 1998-07-01 to form EDUCAUSE; represents consolidation of higher-ed IT professional associations `[ps=0]`
+- [OBS-005] All companies will build [a data warehouse] in the next five years = universal adoption by 1999 `[ps=-1]`
+- [OBS-006] By 2000, enterprise data warehouses were standard across Fortune 1000; Teradata, Oracle, IBM DB2, Sybase IQ, Red Brick all had large installed bases; warehouse industry revenue exceeded $5B annually by 1999 `[ps=-1]`
+- [OBS-007] Snowflake IPO (2020) at $70B+; Google BigQuery, Amazon Redshift, Databricks lakehouse all multi-billion-dollar platforms by 2024; 'every company' runs data warehouses `[ps=-1]`

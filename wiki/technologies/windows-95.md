@@ -39,8 +39,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Confirmed — Windows 95 achieved massive adoption; became dominant consumer/business OS `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
-- Windows 95 will gain rapid acceptance by 1996 after a rocky start `[ps=4]` — [[study-software-market-safegu~1-ea7453]]
-- 40 million+ desktops running outdated operating systems `[ps=4]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
-- 400,000 beta users before completion `[ps=3]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
+- Windows 95 will gain rapid acceptance by 1996 after a rocky start `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
 - obsolete `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]
+- 400,000 beta users before completion `[ps=-1]` — [[study-aberdeen-1995-upgrading-isv-methodology-enterprise-application-development]]
+- Confirmed — Windows 95 achieved massive adoption; became dominant consumer/business OS `[ps=-1]` — [[study-software-market-safegu~1-ea7453]]
+- 40 million+ desktops running outdated operating systems `[ps=-1]` — [[study-topic-iia-pc-management-best-practices-2003-10]]

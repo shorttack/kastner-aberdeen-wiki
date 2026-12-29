@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: 3.33
 prescience_obs_count: 15
 ---
 
@@ -54,17 +54,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-013] Will grow as bandwidth constraints ease `[ps=5]`
-- [OBS-006] Low bandwidth and connectivity speeds limiting advertiser adoption `[ps=4]`
-- [OBS-014] Rich media became standard with broadband proliferation post-2002 `[ps=4]`
-- [OBS-007] Multiple formats emerging; banner dominant `[ps=3]`
-- [OBS-011] CTR measurement as primary effectiveness metric `[ps=2]`
+- [OBS-002] $5.1 billion `[ps=3]`
+- [OBS-004] 4.5% `[ps=2]`
 - [OBS-001] $1.92 billion `[ps=0]`
-- [OBS-002] $5.1 billion `[ps=0]`
 - [OBS-003] $8-10 billion run rate `[ps=0]`
-- [OBS-004] 4.5% `[ps=0]`
 - [OBS-005] ~3% (2000) `[ps=0]`
 - [OBS-008] In-house servers vs outsourced ad servers vs full-service advertising networks `[ps=0]`
 - [OBS-009] Five ways to buy advertising on the Web `[ps=0]`
 - [OBS-010] 17 technology providers profiled `[ps=0]`
 - [OBS-012] Ad buyers and ad sellers (publishers) `[ps=0]`
 - [OBS-015] $1295 `[ps=0]`
+- [OBS-006] Low bandwidth and connectivity speeds limiting advertiser adoption `[ps=-1]`
+- [OBS-007] Multiple formats emerging; banner dominant `[ps=-1]`
+- [OBS-011] CTR measurement as primary effectiveness metric `[ps=-1]`
+- [OBS-014] Rich media became standard with broadband proliferation post-2002 `[ps=-1]`

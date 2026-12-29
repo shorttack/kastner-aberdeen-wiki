@@ -12,9 +12,9 @@ era: "1996-2000s"
 lifecycle_at_study: "launch"
 lifecycle_current: "[DEFERRED]"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Oracle Warehouse Platform
@@ -24,5 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Oracle one-stop-shop story is a key competitive advantage in warehouse market `[ps=4]` — [[study-oracle-data-warehousing-launch-multimedia-spatial-d63644]]
 - Oracle presents complete-view warehouse: client tools, development, analysis, and population from production systems — [[study-oracle-data-warehousing-launch-multimedia-spatial-d63644]]
-- Oracle one-stop-shop story is a key competitive advantage in warehouse market — [[study-oracle-data-warehousing-launch-multimedia-spatial-d63644]]

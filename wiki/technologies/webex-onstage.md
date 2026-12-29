@@ -12,7 +12,7 @@ era: "2001-2007"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Large online events and web seminars service `[ps=4]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
+- Large online events and web seminars service `[ps=-1]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]

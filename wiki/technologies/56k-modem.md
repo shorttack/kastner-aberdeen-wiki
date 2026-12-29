@@ -24,8 +24,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Competing x2 (3Com) and K56flex (Rockwell) standards created compatibility challenges `[ps=5]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
 - Aberdeen implies 56K standard fragmentation would need resolution for market to mature `[ps=5]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
-- ITU ratified V.90 standard February 1998 (draft) and September 1998 (final); unified x2 and K56flex into single standard `[ps=5]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
-- High-density access scalability, support for 56K modem technologies, carrier-class reliability `[ps=3]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
 - 56Kb standard `[ps=0]` — [[study-dct-why-aberdeen-follows-pc-deals-2002]]
+- Competing x2 (3Com) and K56flex (Rockwell) standards created compatibility challenges `[ps=-1]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
+- ITU ratified V.90 standard February 1998 (draft) and September 1998 (final); unified x2 and K56flex into single standard `[ps=-1]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
+- High-density access scalability, support for 56K modem technologies, carrier-class reliability `[ps=-1]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]

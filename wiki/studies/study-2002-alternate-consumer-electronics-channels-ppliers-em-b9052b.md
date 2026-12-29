@@ -16,11 +16,11 @@ source_file: "2002 Alternate Consumer Electronics Channels...ppliers Emerge, Thr
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.78
+prescience_max: 5.0
+prescience_mean: 4.25
 prescience_obs_count: 12
 ---
 
@@ -55,15 +55,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Challenged by new S&C provider competition `[ps=4]`
-- [OBS-002] Challenged by new S&C provider competition `[ps=4]`
-- [OBS-003] Threatened by S&C provider hardware distribution `[ps=4]`
+- [OBS-001] Challenged by new S&C provider competition `[ps=5]`
 - [OBS-004] Provide complementary hardware to increase service consumption and customer lock-in `[ps=4]`
-- [OBS-005] Threatened; S&C providers have structural advantages over traditional CE channels `[ps=4]`
 - [OBS-008] Emerging alternative CE channel with subscriber lock-in hardware `[ps=4]`
 - [OBS-011] Emerging technologies will increase long-term impact on CE channels `[ps=4]`
-- [OBS-009] Emerging channel through DSL modem and set-top hardware bundling `[ps=3]`
-- [OBS-012] Roku, Amazon Fire TV, Apple TV displaced traditional CE channels for video hardware `[ps=3]`
 - [OBS-006] Filed Chapter 11 November 2008; liquidated all US stores March 2009 `[ps=0]`
 - [OBS-007] Active; transformed to omnichannel model; Q4 FY26 earnings reported March 2026 `[ps=0]`
 - [OBS-010] Multiple structural advantages cited `[ps=0]`
+- [OBS-002] Challenged by new S&C provider competition `[ps=-1]`
+- [OBS-003] Threatened by S&C provider hardware distribution `[ps=-1]`
+- [OBS-005] Threatened; S&C providers have structural advantages over traditional CE channels `[ps=-1]`
+- [OBS-009] Emerging channel through DSL modem and set-top hardware bundling `[ps=-1]`
+- [OBS-012] Roku, Amazon Fire TV, Apple TV displaced traditional CE channels for video hardware `[ps=-1]`

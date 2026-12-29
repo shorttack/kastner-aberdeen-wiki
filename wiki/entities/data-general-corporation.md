@@ -13,7 +13,7 @@ successor: "EMC Corporation"
 years_active: "1968-1999"
 occurrence_count: 39
 prescience_max: 5.0
-prescience_mean: 3.27
+prescience_mean: 3.4
 prescience_obs_count: 62
 ---
 
@@ -41,23 +41,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Data General acquired by EMC Corporation October 1999 for $1.1B `[ps=5]` — [[study-1998-nt-professional-services-buying-guide-1998-edition-14e452]]
-- Acquired by EMC for $1.1 billion (Oct 1999); AViiON discontinued; only CLARiiON continued `[ps=5]` — [[study-aberdeen-1996-data-general-corporation]]
-- Discontinued after EMC acquisition of DG in Oct 1999; DG/UX and Cybershield not carried forward `[ps=5]` — [[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing]]
-- Motorola 88K chipset identified as approaching end of life `[ps=5]` — [[study-sequent-592620]]
-- Confirmed — Motorola 88K officially EOL January 1998; Data General forced to transition to Intel; DG acquired by EMC 1999 `[ps=5]` — [[study-sequent-592620]]
 - Minicomputer revolution was gathering force; computing escaping the glass house; economic center of gravity shifting from system builders to designers and sellers. `[ps=5]` — [[study-volume-1-ch03-physics-of-consulting-1972-1979]]
 - Data General told same correct-short-run, wrong-long-run minicomputer story in its own dialect; ultimately also became an acquisition target. `[ps=5]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
-- Fault-tolerant high-availability storage for UNIX and NT `[ps=4]` — [[study-aberdeen-1996-data-general-corporation]]
-- CLARiiON integration provides great HA features `[ps=4]` — [[study-aberdeen-1996-data-general-corporation]]
-- Three-region compartmentalization: network, admin, application/data; mandatory access controls; role-based access `[ps=4]` — [[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing]]
-- Integrated platform strategy: one-stop-shopping for intranet/e-commerce security vs. component assembly `[ps=4]` — [[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing]]
-- Prevents administrators from acquiring access to production applications and data `[ps=4]` — [[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing]]
-- $1 billion (fiscal 1993) `[ps=4]` — [[study-sequent-592620]]
+- IS executives would be well-served to evaluate DG Cybershield for protecting enterprise Intranets `[ps=4]` — [[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing]]
 - Motorola 88K EOL creates serious platform continuity risk for DG `[ps=4]` — [[study-sequent-592620]]
-- Reported loss in 1Q94; financial problems cited as key customer concern `[ps=4]` — [[study-sequent-592620]]
-- 1 to 32 processors with near-linear scaling `[ps=3]` — [[study-aberdeen-1996-data-general-corporation]]
-- Demonstrated ability to support systems on a worldwide basis `[ps=3]` — [[study-aberdeen-1996-data-general-corporation]]
-- Single platform consolidating: app-level firewall, auth server, anti-virus, encryption, web server, mail, news `[ps=3]` — [[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing]]
-- Negligible performance degradation reported by IS managers; users unaware security controls operating `[ps=3]` — [[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing]]
-- IS executives deploying Intranet and electronic commerce applications requiring OS-level security `[ps=3]` — [[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing]]
+- Aggressive pricing/price-performance as primary differentiator `[ps=4]` — [[study-sequent-592620]]
+- Strong viability predicted based on ISV partnership depth and customer satisfaction `[ps=3]` — [[study-aberdeen-1996-data-general-corporation]]
+- Integrated platform strategy: one-stop-shopping for intranet/e-commerce security vs. component assembly `[ps=3]` — [[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing]]
+- return_with_ia64 `[ps=2]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
+- DG has found sustainable balance: small enough to respond flexibly, large enough for worldwide support `[ps=2]` — [[study-aberdeen-1996-data-general-corporation]]
+- DG engineers committed to high-end NT deployment; CLARiiON storage; 27% of $1.53B revenue from services `[ps=2]` — [[study-ntpspr~1-728dc3]]
+- Failed to crack $10K barrier `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- dead `[ps=0]` — [[study-199x-y2k-live-dead-wounded-platforms-835ea1]]
+- $1.0B to $1.2B `[ps=0]` — [[study-aberdeen-1996-data-general-corporation]]
+- >90% of product revenues `[ps=0]` — [[study-aberdeen-1996-data-general-corporation]]
+- >$620M `[ps=0]` — [[study-aberdeen-1996-data-general-corporation]]
+- Alternate-channel dominant: >50% revenues from VARs and distributors `[ps=0]` — [[study-aberdeen-1996-data-general-corporation]]
+- Level 3 (joint development + joint marketing + cross-trained support) `[ps=0]` — [[study-aberdeen-1996-data-general-corporation]]
+- Mid-market enterprises $50M to $1B revenue `[ps=0]` — [[study-aberdeen-1996-data-general-corporation]]
+- First vendor to offer R/3 in combined UNIX/Windows NT Server configuration `[ps=0]` — [[study-aberdeen-1996-data-general-corporation]]
+- 5,000 to 80,000 employees `[ps=0]` — [[study-aberdeen-1996-data-general-corporation]]

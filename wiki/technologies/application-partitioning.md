@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
+- advanced `[ps=4]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - OOP enables modular application development; partitioned components can be maintained/modified with fewest staff resources and shortest time `[ps=4]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
-- advanced `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]

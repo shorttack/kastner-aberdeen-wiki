@@ -16,11 +16,11 @@ source_file: "JUNGLE-1-5.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.8
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 40
 ---
 
@@ -53,21 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] <$2 billion (pure decision support) `[ps=4]`
-- [OBS-007] Unix-server DBMS revenue now greater than mainframe revenues `[ps=4]`
-- [OBS-014] Sybase needs System 11 now to fix performance problems `[ps=4]`
+- [OBS-014] Sybase needs System 11 now to fix performance problems `[ps=5]`
+- [OBS-027] On track for $3.6+ billion in revenues in fiscal 1996 `[ps=5]`
+- [OBS-013] Poor scalability beyond 4 processors; 1980s architecture running out of steam `[ps=4]`
 - [OBS-024] Leader in parallel-scalable (DSA) but lags in replication `[ps=4]`
-- [OBS-034] Replication; parallel processing for scale-up/speed-up; middleware/connectivity; higher-powered OO tools; enterprise administration; personal/workgroup databases `[ps=4]`
-- [OBS-006] 9 RDBMS licenses for every 10 commercial multiuser servers `[ps=3]`
-- [OBS-013] Poor scalability beyond 4 processors; 1980s architecture running out of steam `[ps=3]`
-- [OBS-030] New-found competitiveness in DB2: parallel/scalable PQS and SP2; triggers/stored procs; strong proprietary replication `[ps=3]`
-- [OBS-001] ~$20 billion worldwide `[ps=2]`
-- [OBS-004] 30-70% per year in revenue `[ps=2]`
-- [OBS-035] Informix is probably best-in-class in scalability with proven parallel performance and >100GB databases `[ps=2]`
-- [OBS-037] Sybase has best story for open access to distributed data; OmniSQL Gateway best multi-supplier distributed tech `[ps=2]`
-- [OBS-038] Informix best at high-productivity bread-and-butter commercial apps; NewEra modernizes; wave of the future `[ps=2]`
-- [OBS-040] Excellent 4GL tools; Workgroup/Dept/SME dominance; great scalability; price-performance leader; per-user pricing leader; easy to do business with `[ps=2]`
-- [OBS-036] CA-Ingres leads with best functionality in distributed/replication; peer-peer replication leader `[ps=1]`
+- [OBS-030] New-found competitiveness in DB2: parallel/scalable PQS and SP2; triggers/stored procs; strong proprietary replication `[ps=4]`
+- [OBS-035] Informix is probably best-in-class in scalability with proven parallel performance and >100GB databases `[ps=4]`
+- [OBS-037] Sybase has best story for open access to distributed data; OmniSQL Gateway best multi-supplier distributed tech `[ps=4]`
+- [OBS-038] Informix best at high-productivity bread-and-butter commercial apps; NewEra modernizes; wave of the future `[ps=3]`
+- [OBS-040] Excellent 4GL tools; Workgroup/Dept/SME dominance; great scalability; price-performance leader; per-user pricing leader; easy to do business with `[ps=3]`
 - [OBS-002] $5.5 billion (largest segment) `[ps=0]`
 - [OBS-005] 50%+ per year `[ps=0]`
 - [OBS-008] $826 million total 1994 corporate revenue; up 71% from 1993 `[ps=0]`
@@ -78,3 +72,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-015] unknown `[ps=0]`
 - [OBS-016] $2.74 billion; second largest software company behind Microsoft `[ps=0]`
 - [OBS-017] 22.2% net profit margin -- best in database industry `[ps=0]`
+- [OBS-018] Client-server now 30% of CA business; remainder mainframe `[ps=0]`
+- [OBS-019] $30,000,000 marketing campaign to revitalize Ingres `[ps=0]`
+- [OBS-020] $469 million total 1994 revenue; up 33% from 1993; trailing 12mo $568M `[ps=0]`
+- [OBS-021] $4.3 billion (up from $1.5B in 1994) `[ps=0]`
+- [OBS-022] 207% in last 52 weeks (as of 7/29/95) `[ps=0]`
+- [OBS-023] Third-largest RDBMS supplier `[ps=0]`

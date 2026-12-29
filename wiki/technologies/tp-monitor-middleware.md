@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Web browser/server become bottlenecks as demand grows; must use TP-monitor-like middleware to bypass `[ps=4]` — [[study-aberdeen-1996-computer-telephony-integration]]
-- Oracle WebSystem: replacement web browser/server with load balancing and RDBMS integration; best when Oracle already in architecture `[ps=4]` — [[study-aberdeen-1996-computer-telephony-integration]]
-- Of all Internet architectural components, middleware is the most critical to scalability `[ps=3]` — [[study-aberdeen-1996-computer-telephony-integration]]
+- Of all Internet architectural components, middleware is the most critical to scalability `[ps=4]` — [[study-aberdeen-1996-computer-telephony-integration]]
+- Oracle WebSystem: replacement web browser/server with load balancing and RDBMS integration; best when Oracle already in architecture `[ps=0]` — [[study-aberdeen-1996-computer-telephony-integration]]

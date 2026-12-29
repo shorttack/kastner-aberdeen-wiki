@@ -12,7 +12,7 @@ era: "1996-1999"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 2.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- ImagineCard did not achieve universal adoption; smart card adoption in enterprise remained limited until PKI/FIDO standards era; consumer smart card payments (EMV chip) achieved mainstream adoption but through Visa/Mastercard not HP framework `[ps=5]` — [[study-aberdeen-1996-hp-praesidium-family]]
 - ImagineCard may provide features needed for universal adoption as a multi-credential smart card for enterprise and consumer authentication `[ps=2]` — [[study-aberdeen-1996-hp-praesidium-family]]
+- ImagineCard did not achieve universal adoption; smart card adoption in enterprise remained limited until PKI/FIDO standards era; consumer smart card payments (EMV chip) achieved mainstream adoption but through Visa/Mastercard not HP framework `[ps=-1]` — [[study-aberdeen-1996-hp-praesidium-family]]

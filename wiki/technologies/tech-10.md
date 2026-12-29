@@ -12,7 +12,7 @@ era: "1990-present"
 lifecycle_at_study: "active-growth"
 lifecycle_current: "unknown [REVIEW]"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Best ORDBMS framework in DataBlades; same searchable data types as IBM `[ps=2]` — [[study-cab199-1-2-0cb163]]
+- Best ORDBMS framework in DataBlades; same searchable data types as IBM `[ps=3]` — [[study-cab199-1-2-0cb163]]

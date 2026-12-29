@@ -16,11 +16,11 @@ source_file: "SOA-adoption-eats-up-40-per-cent-of-IT-resources-Software-Breaking
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 4.11
+prescience_mean: 4.33
 prescience_obs_count: 9
 ---
 
@@ -48,11 +48,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-006] Enterprise SOA: a suite of middleware for mission-critical and complex installations; best suited for mid-to-large companies. `[ps=5]`
-- [OBS-008] silicon.com was shut down by CBS Interactive in July 2012; the brand and much of its archive was absorbed into TechRepublic and ZDNet UK. The Jul 14 2006 original SOA-40% article survives primarily via the preserved webarchive. `[ps=5]`
-- [OBS-009] Enterprise Service Bus and SOA adoption peaked 2010-2012 and began decline as microservices (2014+), API gateways, and iPaaS displaced monolithic SOA middleware; TIBCO taken private 2014, Software AG divested webMethods-style middleware 2022+. `[ps=5]`
 - [OBS-001] SOA is broadly seen as a real technology step forward, with the largest companies — who have the biggest integration problems — leading the way. `[ps=4]`
-- [OBS-002] Redesigning business processes, high IT integration costs, and customisation challenges are eating up 40 per cent of the IT budget in integration expenditures. `[ps=4]`
-- [OBS-003] Aberdeen survey of 120+ IT and business professionals found 90 per cent are adopting or have already adopted SOA technologies, especially in large enterprises with more than $1bn in annual revenues. `[ps=4]`
-- [OBS-004] Growing and widespread acceptance of SOA technology, especially in large enterprises with more than $1bn in annual revenues. `[ps=4]`
-- [OBS-007] SOA ERP: offers mid-size and some large companies an entry to SOA via extensions to enterprise-resource-planning application software. `[ps=4]`
-- [OBS-005] SOA 'light': based on open-source programs and industry standards; best suited to small companies, lightweight integration, and simple web services such as employee self-service. `[ps=2]`
+- [OBS-005] SOA 'light': based on open-source programs and industry standards; best suited to small companies, lightweight integration, and simple web services such as employee self-service. `[ps=4]`
+- [OBS-002] Redesigning business processes, high IT integration costs, and customisation challenges are eating up 40 per cent of the IT budget in integration expenditures. `[ps=-1]`
+- [OBS-003] Aberdeen survey of 120+ IT and business professionals found 90 per cent are adopting or have already adopted SOA technologies, especially in large enterprises with more than $1bn in annual revenues. `[ps=-1]`
+- [OBS-004] Growing and widespread acceptance of SOA technology, especially in large enterprises with more than $1bn in annual revenues. `[ps=-1]`
+- [OBS-007] SOA ERP: offers mid-size and some large companies an entry to SOA via extensions to enterprise-resource-planning application software. `[ps=-1]`
+- [OBS-008] silicon.com was shut down by CBS Interactive in July 2012; the brand and much of its archive was absorbed into TechRepublic and ZDNet UK. The Jul 14 2006 original SOA-40% article survives primarily via the preserved webarchive. `[ps=-1]`
+- [OBS-009] Enterprise Service Bus and SOA adoption peaked 2010-2012 and began decline as microservices (2014+), API gateways, and iPaaS displaced monolithic SOA middleware; TIBCO taken private 2014, Software AG divested webMethods-style middleware 2022+. `[ps=-1]`

@@ -12,7 +12,7 @@ era: "1960s-present"
 lifecycle_at_study: "early-growth"
 lifecycle_current: "dominant"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- HITECH Act 2009 mandated EHR meaningful use; Epic and Cerner dominated market `[ps=5]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
-- 3 factors: understaffed IS, ISV credibility gap, care-provider organizational transition `[ps=4]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
+- 3 factors: understaffed IS, ISV credibility gap, care-provider organizational transition `[ps=-1]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
+- HITECH Act 2009 mandated EHR meaningful use; Epic and Cerner dominated market `[ps=-1]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]

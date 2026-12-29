@@ -16,11 +16,11 @@ source_file: "1996 Digital Debunks the NT_SMP Scalability Myth 1996.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.33
+prescience_max: 4.0
+prescience_mean: 2.94
 prescience_obs_count: 26
 ---
 
@@ -53,21 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-022] Digital acquired by Compaq January 1998 for $9.6B; Digital's NT product line and expertise absorbed into Compaq; Digital did not achieve independent NT market leadership `[ps=5]`
-- [OBS-010] Over 90% of all server systems sold are 4-way-or-less `[ps=4]`
-- [OBS-011] Three-pronged: (1) maximize 4-way performance via CPU tuning; (2) continue limited SMP beyond 4-way; (3) pursue high-end via performance clustering (Wolfpack) `[ps=4]`
-- [OBS-012] Build highly-tuned 4-way NT servers and performance clusters to capture large midrange market segments; Microsoft-aligned `[ps=4]`
-- [OBS-016] Digital's $65/tpmC pricing driven by manufacturing economies of scale plus Internet-technology transaction handling that eliminates expensive Tuxedo front-end `[ps=4]`
 - [OBS-017] 4-way NT servers will at least double and perhaps triple in speed by year-end 1998, reaching 11,000-16,000 tpmC range `[ps=4]`
-- [OBS-018] By 1998, 4-way Pentium II/Xeon NT servers exceeded 15,000 tpmC; prediction substantially correct; however DEC was acquired by Compaq January 1998 before full realization `[ps=4]`
-- [OBS-023] 8-way and beyond NT systems: high-margin, low-volume; primarily for decision support, data warehousing, and consolidation servers `[ps=4]`
-- [OBS-015] Digital has clustering core expertise since VAX clusters (1980s); early NT cluster leader; high-availability clusters already at market debut `[ps=3]`
+- [OBS-009] 2,000 to 15,000 tpmC (midrange); below 2,500 tpmC (workgroup); above 15,000 tpmC (high-end/enterprise) `[ps=3]`
+- [OBS-011] Three-pronged: (1) maximize 4-way performance via CPU tuning; (2) continue limited SMP beyond 4-way; (3) pursue high-end via performance clustering (Wolfpack) `[ps=3]`
+- [OBS-012] Build highly-tuned 4-way NT servers and performance clusters to capture large midrange market segments; Microsoft-aligned `[ps=3]`
 - [OBS-019] More than 100,000 NT high-availability/performance clusters deployed by year-end 1999; NT performance clusters exceed 20,000 tpmC by early 1999 `[ps=3]`
-- [OBS-020] Microsoft Cluster Service (MSCS) shipped in Windows NT 4.0 Enterprise Edition 1997; Windows 2000 Advanced Server extended to 4-node clusters; HA clustering widely adopted by 1999 though performance clustering adoption was slower than 100,000 unit projection `[ps=3]`
-- [OBS-024] NT 8-way+ systems will remain low-volume as long as NT is 32-bit; 64-bit NT needed for full high-end capability `[ps=3]`
-- [OBS-013] Broadest NT product line; largest MS training org in world; 2,000+ Microsoft-certified specialists; tight Microsoft alliance `[ps=2]`
-- [OBS-014] NT scalability limits beyond 4-way are not engineering-based but are a deliberate market economics decision by Microsoft `[ps=2]`
-- [OBS-021] Making a Digital NT server decision should prove irresistible to many IT decision makers; Aberdeen expects Digital to lead NT midrange charge `[ps=1]`
+- [OBS-023] 8-way and beyond NT systems: high-margin, low-volume; primarily for decision support, data warehousing, and consolidation servers `[ps=3]`
+- [OBS-014] NT scalability limits beyond 4-way are not engineering-based but are a deliberate market economics decision by Microsoft `[ps=2.5]`
+- [OBS-016] Digital's $65/tpmC pricing driven by manufacturing economies of scale plus Internet-technology transaction handling that eliminates expensive Tuxedo front-end `[ps=2]`
 - [OBS-001] 6,712 tpmC at $65/tpmC (NT, 4-way Pentium Pro, Microsoft SQL Server) `[ps=0]`
 - [OBS-002] 6,671 tpmC at $90/tpmC (NT, 4-way, Microsoft SQL Server) `[ps=0]`
 - [OBS-003] 8,311 tpmC at $95/tpmC (UnixWare, 4-way, Sybase SQL Server with Tuxedo) `[ps=0]`
@@ -76,5 +69,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-006] 1,496 tpmC at $320/tpmC (OS/400, 1-CPU, DB2/400) `[ps=0]`
 - [OBS-007] Exceeds 30,000 tpmC (Unix-based AlphaServer clusters) `[ps=0]`
 - [OBS-008] 2,400 tpmC at $242/tpmC (Compaq ProLiant Intel-based) `[ps=0]`
-- [OBS-009] 2,000 to 15,000 tpmC (midrange); below 2,500 tpmC (workgroup); above 15,000 tpmC (high-end/enterprise) `[ps=0]`
+- [OBS-021] Making a Digital NT server decision should prove irresistible to many IT decision makers; Aberdeen expects Digital to lead NT midrange charge `[ps=0]`
+- [OBS-024] NT 8-way+ systems will remain low-volume as long as NT is 32-bit; 64-bit NT needed for full high-end capability `[ps=0]`
 - [OBS-025] NCR scaled NT on sixteen processors `[ps=0]`
+- [OBS-026] Sequent scaled NT to 28 processors; sold multiple 14-processor NT/SMP systems `[ps=0]`
+- [OBS-010] Over 90% of all server systems sold are 4-way-or-less `[ps=-1]`
+- [OBS-013] Broadest NT product line; largest MS training org in world; 2,000+ Microsoft-certified specialists; tight Microsoft alliance `[ps=-1]`
+- [OBS-015] Digital has clustering core expertise since VAX clusters (1980s); early NT cluster leader; high-availability clusters already at market debut `[ps=-1]`
+- [OBS-018] By 1998, 4-way Pentium II/Xeon NT servers exceeded 15,000 tpmC; prediction substantially correct; however DEC was acquired by Compaq January 1998 before full realization `[ps=-1]`
+- [OBS-020] Microsoft Cluster Service (MSCS) shipped in Windows NT 4.0 Enterprise Edition 1997; Windows 2000 Advanced Server extended to 4-node clusters; HA clustering widely adopted by 1999 though performance clustering adoption was slower than 100,000 unit projection `[ps=-1]`

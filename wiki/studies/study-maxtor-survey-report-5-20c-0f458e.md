@@ -16,11 +16,11 @@ source_file: "Maxtor Survey Report 5-20c.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.32
+prescience_mean: 4.21
 prescience_obs_count: 52
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-018] Overall revenue shortfall for hardware portion of storage industry foreseen; prices fall faster than growth `[ps=5]`
+- [OBS-020] Vendors will seek new uses for disk (e.g. ATA) to maintain unit shipments `[ps=5]`
+- [OBS-022] Progress continues but much storage remains DAS; IT moves slower than vendors want `[ps=5]`
+- [OBS-028] Careful planning needed to position ATA disk in IT manager's mind `[ps=5]`
 - [OBS-041] Strong opportunity; backup windows/restore time pain point affects majority of enterprises `[ps=5]`
+- [OBS-046] Must address 'availability' concern head-on; not dismiss it `[ps=5]`
+- [OBS-047] Position from ATA floor up; not SCSI ceiling down `[ps=5]`
 - [OBS-050] Copy-to-disk, copy reduction, and mid-tier online storage all identified as actionable opportunities `[ps=5]`
-- [OBS-010] All but 1 (99%) have Windows; 68.6% responsible for Windows storage `[ps=4]`
+- [OBS-049] 'Mid-line' is the term that best fits the technology `[ps=4.5]`
+- [OBS-008] Focus is not primarily on cost; purchase decisions considered in light of business purposes `[ps=4]`
 - [OBS-014] New ATA storage must come from new growth not from existing unused capacity `[ps=4]`
-- [OBS-020] Vendors will seek new uses for disk (e.g. ATA) to maintain unit shipments `[ps=4]`
-- [OBS-021] Solid majority across all OS platforms want 60%+ utilization `[ps=4]`
-- [OBS-022] Progress continues but much storage remains DAS; IT moves slower than vendors want `[ps=4]`
-- [OBS-027] IT managers cannot easily identify what information is effectively read-only `[ps=4]`
-- [OBS-047] Position from ATA floor up; not SCSI ceiling down `[ps=4]`
+- [OBS-044] Product must work in all storage topologies `[ps=4]`
+- [OBS-045] Point 5 Aberdeen-Maxtor agreement `[ps=4]`
 - [OBS-051] Copy/restore disk tier requires concerted work with software ISVs: policy management for migration; NTE today's backup/copy admin labor `[ps=4]`
-- [OBS-008] Focus is not primarily on cost; purchase decisions considered in light of business purposes `[ps=3]`
-- [OBS-040] Backup windows still major problem; 75% don't have backup job failures; ~50% split on restore guarantee and management burden; nearly 2/3 say restore time too long `[ps=3]`
-- [OBS-017] Only about half plan to increase storage; growth less than vendor predictions `[ps=2]`
-- [OBS-043] MaXLine growth comes from new demand, not displacing existing installs `[ps=2]`
-- [OBS-044] Product must work in all storage topologies `[ps=2]`
-- [OBS-049] 'Mid-line' is the term that best fits the technology `[ps=2]`
-- [OBS-031] Maxtor likely to succeed with complementary online storage; WD likely to have greater difficulty with substitute storage `[ps=1]`
-- [OBS-048] MaXLine MTBF at system level beats plain ATA in mirrored config `[ps=1]`
+- [OBS-017] Only about half plan to increase storage; growth less than vendor predictions `[ps=3]`
+- [OBS-018] Overall revenue shortfall for hardware portion of storage industry foreseen; prices fall faster than growth `[ps=3]`
+- [OBS-031] Maxtor likely to succeed with complementary online storage; WD likely to have greater difficulty with substitute storage `[ps=3]`
+- [OBS-043] MaXLine growth comes from new demand, not displacing existing installs `[ps=3]`
 - [OBS-001] 70 telephone respondents + 5 face-to-face interviews `[ps=0]`
 - [OBS-002] 2/3 from Banking/Financial/Insurance, Healthcare, and Manufacturing (Industrial) `[ps=0]`
 - [OBS-003] Half of 70 companies have revenues >$1B `[ps=0]`
 - [OBS-004] 25.7% (18/70) `[ps=0]`
 - [OBS-005] 22.8% (16/70) `[ps=0]`
 - [OBS-006] 48.6% (34/70) `[ps=0]`
+- [OBS-007] 58.6% report to President/CEO; 31.4% to CFO `[ps=0]`
+- [OBS-009] Nearly 2/3 (65%) have mainframe `[ps=0]`

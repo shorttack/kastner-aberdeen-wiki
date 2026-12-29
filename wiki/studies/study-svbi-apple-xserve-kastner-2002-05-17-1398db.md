@@ -16,11 +16,11 @@ source_file: "Apple-server-quote-2002-5-10.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: 5.0
 prescience_obs_count: 11
 ---
 
@@ -55,12 +55,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - [OBS-001] Likes the price and the technology, but isn't confident that Apple can dent the enterprise server market `[ps=5]`
 - [OBS-002] It's too late for Apple to get back into the bread-and-butter enterprise market for desktops and servers `[ps=5]`
-- [OBS-011] Xserve product line discontinued January 2011 — validated Kastner's 2002 prediction `[ps=4]`
-- [OBS-008] This new server makes it actually cheaper because you don't have to buy additional components; iMacs used as servers lack redundancy `[ps=3]`
-- [OBS-005] This is a historical moment for this incarnation of Apple; they're breaking away from their consumer desktop focus and encompassing products clearly targeting the enterprise `[ps=2]`
-- [OBS-010] Server market comprises education, creative media, video and film production, and bioinformatics `[ps=1]`
+- [OBS-005] This is a historical moment for this incarnation of Apple; they're breaking away from their consumer desktop focus and encompassing products clearly targeting the enterprise `[ps=5]`
+- [OBS-008] This new server makes it actually cheaper because you don't have to buy additional components; iMacs used as servers lack redundancy `[ps=5]`
 - [OBS-003] Entry: single-G4 $2,999; two-processor $3,999; released May 14 2002 `[ps=0]`
 - [OBS-004] We're approaching this very carefully, and we have a lot to learn `[ps=0]`
 - [OBS-006] 23 racks x 4 G4s each = 184 G4 computers in server room `[ps=0]`
 - [OBS-007] Could literally consolidate 23 racks of G4s into 4 racks of Xserves `[ps=0]`
 - [OBS-009] Purchased 1,000 new iMacs for staff; plans to use new Xserve for large gene-sequence computing `[ps=0]`
+- [OBS-010] Server market comprises education, creative media, video and film production, and bioinformatics `[ps=-1]`
+- [OBS-011] Xserve product line discontinued January 2011 — validated Kastner's 2002 prediction `[ps=-1]`

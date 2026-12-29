@@ -16,11 +16,11 @@ source_file: "1995 Sun Microsystems Computer Company pr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.88
+prescience_mean: 4.25
 prescience_obs_count: 25
 ---
 
@@ -53,23 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] on short list of preferred Unix suppliers in major corporations `[ps=5]`
-- [OBS-010] Sun will extend commercial market presence beyond technical compute base `[ps=5]`
-- [OBS-014] lost $2.4 billion in FY2003 after $1.85B net income in FY2000 `[ps=5]`
-- [OBS-016] largely migrated to Linux on x86; SPARC/Solaris confined to legacy and specialized workloads `[ps=5]`
 - [OBS-017] Solaris SMP extensions position Sun for mission-critical 7x24 Unix deployments `[ps=5]`
-- [OBS-008] leveraging technical installed base + new ISV/marketing programs for commercial apps and mainframe downsizing `[ps=4]`
-- [OBS-009] contributed to 12+ worldwide standards organizations; positioned as open systems leader `[ps=4]`
-- [OBS-011] "network is the computer" becomes de-facto enterprise standard `[ps=4]`
-- [OBS-018] considerable resources devoted to RDBMS performance optimization on SPARC/Solaris `[ps=4]`
-- [OBS-021] SAP and Oracle Applications referenced as key commercial application targets on Sun servers `[ps=4]`
-- [OBS-022] performance + scalability + availability + TCO: 4-factor universal framework `[ps=4]`
-- [OBS-025] SMP support will be key to growing mission-critical deployments `[ps=4]`
-- [OBS-004] workgroup (SPARCserver 4/5/20), departmental (1000E), enterprise (SPARCcenter 2000E) `[ps=3]`
-- [OBS-006] recent TPC benchmark results demonstrate competitive commercial DB performance `[ps=3]`
+- [OBS-025] SMP support will be key to growing mission-critical deployments `[ps=5]`
+- [OBS-024] Sun most credible open systems vendor; 12+ standards org contributions vs IBM and HP proprietary histories `[ps=4]`
 - [OBS-012] SPARC server line will remain competitive in commercial market `[ps=3]`
-- [OBS-024] Sun most credible open systems vendor; 12+ standards org contributions vs IBM and HP proprietary histories `[ps=3]`
-- [OBS-020] 1991 (first commercial server line) `[ps=1]`
 - [OBS-002] 1982 `[ps=0]`
 - [OBS-003] Unix V.4 with SMP extensions and high security levels `[ps=0]`
 - [OBS-005] SPARCcluster 1000/2000 PDB and SPARCcluster HA `[ps=0]`
@@ -78,3 +65,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-015] acquired by Oracle Corporation for $7.4B (net $5.6B); completed January 27, 2010 `[ps=0]`
 - [OBS-019] Netra s/i for Systems Management and Internet access; SPARCcluster for HA and PDB `[ps=0]`
 - [OBS-023] Mountain View, CA 94043; 415-960-1300 `[ps=0]`
+- [OBS-001] on short list of preferred Unix suppliers in major corporations `[ps=-1]`
+- [OBS-004] workgroup (SPARCserver 4/5/20), departmental (1000E), enterprise (SPARCcenter 2000E) `[ps=-1]`
+- [OBS-006] recent TPC benchmark results demonstrate competitive commercial DB performance `[ps=-1]`
+- [OBS-008] leveraging technical installed base + new ISV/marketing programs for commercial apps and mainframe downsizing `[ps=-1]`
+- [OBS-009] contributed to 12+ worldwide standards organizations; positioned as open systems leader `[ps=-1]`
+- [OBS-010] Sun will extend commercial market presence beyond technical compute base `[ps=-1]`
+- [OBS-011] "network is the computer" becomes de-facto enterprise standard `[ps=-1]`
+- [OBS-014] lost $2.4 billion in FY2003 after $1.85B net income in FY2000 `[ps=-1]`
+- [OBS-016] largely migrated to Linux on x86; SPARC/Solaris confined to legacy and specialized workloads `[ps=-1]`
+- [OBS-018] considerable resources devoted to RDBMS performance optimization on SPARC/Solaris `[ps=-1]`
+- [OBS-020] 1991 (first commercial server line) `[ps=-1]`
+- [OBS-021] SAP and Oracle Applications referenced as key commercial application targets on Sun servers `[ps=-1]`
+- [OBS-022] performance + scalability + availability + TCO: 4-factor universal framework `[ps=-1]`

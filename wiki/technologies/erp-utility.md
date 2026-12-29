@@ -12,7 +12,7 @@ era: "1995-present"
 lifecycle_at_study: "early-commercial"
 lifecycle_current: "active"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Utilities will gradually integrate existing specialized apps over networks using new infrastructures and ERP `[ps=4]` — [[study-utilit~1-0596b5]]
-- ERP adaptation for utilities in progress with supply chain management as key application `[ps=3]` — [[study-utilities-transformed-it-696ffb]]
+- Utilities will gradually integrate existing specialized apps over networks using new infrastructures and ERP `[ps=5]` — [[study-utilit~1-0596b5]]
+- ERP adaptation for utilities in progress with supply chain management as key application `[ps=-1]` — [[study-utilities-transformed-it-696ffb]]

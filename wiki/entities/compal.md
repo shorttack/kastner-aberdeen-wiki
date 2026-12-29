@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1984-"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -26,5 +26,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Barred employee travel to PRC and HK until epidemic controlled `[ps=4]` — [[study-2003-sars-electronics-supply-chain-ec0375]]
 - yes - barred employees `[ps=0]` — [[study-sars2-hot-topic-cf91d4]]
+- Barred employee travel to PRC and HK until epidemic controlled `[ps=-1]` — [[study-2003-sars-electronics-supply-chain-ec0375]]

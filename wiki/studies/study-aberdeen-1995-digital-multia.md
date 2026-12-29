@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.48
+prescience_max: 4.0
+prescience_mean: 3.14
 prescience_obs_count: 36
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-015] IS admins can remotely configure desktops, control application availability, enable/disable hardware (e.g., floppy), schedule software updates, distribute software `[ps=5]`
-- [OBS-024] Administrators can remotely manage downed desktops, obtain system configuration info, schedule software updates, and perform software distribution `[ps=5]`
-- [OBS-028] IS management challenge: compromised corporate data security from lax distributed computing data management `[ps=5]`
-- [OBS-029] Multia product line discontinued approximately 1997; Alpha processor line discontinued 2004 following HP acquisition of DEC via Compaq `[ps=5]`
-- [OBS-030] Digital Equipment Corporation acquired by Compaq in 1998 for approximately $9.6 billion; Multia and Alpha product lines eventually discontinued `[ps=5]`
-- [OBS-1997] Failed: Digital was acquired by Compaq for $9.6B in June 1998; Multia product line discontinued ~1997 before acquisition; DEC never achieved enterprise client market leadership `[ps=5]`
-- [OBS-1999] Failed: Alpha processor discontinued by Compaq/HP by 2004 (final Alpha chip: EV7z); Intel/AMD x86-64 dominated. DEC's Alpha never achieved desktop market penetration. `[ps=5]`
-- [OBS-009] Microsoft Windows NT Workstation 3.51; enables multitasking and stability `[ps=4]`
 - [OBS-016] IS management and support costs will decrease; fewer remote site administrators required `[ps=4]`
-- [OBS-017] End-user efficiency increases because systems are made more available through central IS management `[ps=4]`
-- [OBS-021] Single desktop device provides simultaneous access to mainframes, Unix servers, PC servers, and the World Wide Web via icon clicks `[ps=4]`
-- [OBS-023] IS administrators can remotely enable or disable floppy drive; important for government and financial security `[ps=4]`
-- [OBS-026] IS management challenge: hardware and software inventory redundancy `[ps=4]`
-- [OBS-027] IS management challenge: Tower-of-Babel inter-company communications from lack of standardization `[ps=4]`
-- [OBS-2000] Aberdeen predicts the universal client concept (single desktop accessing mainframe, Unix, NT, Web simultaneously) addresses an IS market need that will drive purchasing `[ps=4]`
-- [OBS-2001] Concept validated but implementation shifted: thin clients (Sun Ray, Wyse, Citrix/RDP) and eventually VDI/virtual desktops became the enterprise answer to universal access, not hardware-integrated desktops `[ps=4]`
-- [OBS-020] Organizations requiring turn-key access to multiple server types: multiple transports, diverse apps (Windows, Unix X, VT, 3270), and centralized IS configuration management `[ps=3]`
-- [OBS-1996] Unverifiable at product level: Multia discontinued ~1997; DEC acquired by Compaq 1998. Thin-client concept (which Multia anticipated) was validated by Oracle NC and Windows Terminal Server `[ps=3]`
-- [OBS-001] turn-key universal enterprise client desktop; NOT positioned as a personal computer `[ps=2]`
-- [OBS-005] ZIF socket design allows processor upgrades as new architectures become available `[ps=2]`
-- [OBS-022] DIY assembly of equivalent third-party emulators and protocols would be less stable and less robust than integrated Multia `[ps=2]`
-- [OBS-018] Digital is the only computer supplier that has listened to and acted on IS enterprise client requirements `[ps=1]`
-- [OBS-019] New market-oriented Digital Equipment Corporation has 'finally arrived' `[ps=1]`
-- [OBS-025] Multia enables IS and end-user organizations to stop working at cross purposes `[ps=1]`
-- [OBS-1998] Aberdeen positions Alpha 64-bit RISC as a long-term viable enterprise desktop architecture via chip-upgradeable ZIF socket design `[ps=1]`
+- [OBS-025] Multia enables IS and end-user organizations to stop working at cross purposes `[ps=4]`
+- [OBS-001] turn-key universal enterprise client desktop; NOT positioned as a personal computer `[ps=3]`
+- [OBS-017] End-user efficiency increases because systems are made more available through central IS management `[ps=3]`
+- [OBS-019] New market-oriented Digital Equipment Corporation has 'finally arrived' `[ps=3]`
+- [OBS-1998] Aberdeen positions Alpha 64-bit RISC as a long-term viable enterprise desktop architecture via chip-upgradeable ZIF socket design `[ps=3]`
+- [OBS-018] Digital is the only computer supplier that has listened to and acted on IS enterprise client requirements `[ps=2]`
+- [OBS-002] $500–$800 above comparable PC desktop (depending on options) `[ps=0]`
+- [OBS-003] approximately the size of a family photo album `[ps=0]`
+- [OBS-004] supports both Alpha 64-bit RISC and Intel Pentium 100 models `[ps=0]`
+- [OBS-006] 256 KB standard, upgradeable to 512 KB `[ps=0]`
+- [OBS-007] 16 MB standard, expandable to 128 MB `[ps=0]`
+- [OBS-008] 810 MB or 1 GB hard drive `[ps=0]`
+- [OBS-010] TCP/IP, IPX/SPX, DECnet, LAT, NetBEUI, X Serial Line Protocol; NFS in X Server option `[ps=0]`
+- [OBS-011] IBM 3270 terminal emulation pre-configured via Rumba (Wall Data) and Kea! (Attachmate) `[ps=0]`
+- [OBS-012] embedded VT 340/420 terminal emulation pre-configured for DEC/OpenVMS host access `[ps=0]`
+- [OBS-013] Netscape Navigator embedded pre-configured for World Wide Web access `[ps=0]`
+- [OBS-014] Digital-supplied X11.R6 X Server with predefined protocols, system connections, and workgroup customization `[ps=0]`
+- [OBS-022] DIY assembly of equivalent third-party emulators and protocols would be less stable and less robust than integrated Multia `[ps=0]`
+- [OBS-005] ZIF socket design allows processor upgrades as new architectures become available `[ps=-1]`
+- [OBS-009] Microsoft Windows NT Workstation 3.51; enables multitasking and stability `[ps=-1]`
+- [OBS-015] IS admins can remotely configure desktops, control application availability, enable/disable hardware (e.g., floppy), schedule software updates, distribute software `[ps=-1]`
+- [OBS-020] Organizations requiring turn-key access to multiple server types: multiple transports, diverse apps (Windows, Unix X, VT, 3270), and centralized IS configuration management `[ps=-1]`
+- [OBS-021] Single desktop device provides simultaneous access to mainframes, Unix servers, PC servers, and the World Wide Web via icon clicks `[ps=-1]`
+- [OBS-023] IS administrators can remotely enable or disable floppy drive; important for government and financial security `[ps=-1]`

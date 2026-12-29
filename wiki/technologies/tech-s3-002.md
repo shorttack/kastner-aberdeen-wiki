@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "Growth"
 lifecycle_current: "Legacy/Evolved"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Proactive fault detection before customer visibility `[ps=4]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]
+- Proactive fault detection before customer visibility `[ps=-1]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]

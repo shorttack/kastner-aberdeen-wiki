@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Internet-connected distributed data access identified as primary market trend `[ps=5]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
 - Internet/Intranet connectivity will become primary RDBMS requirement `[ps=5]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
-- All major RDBMS vendors added Internet connectivity and web-facing features by 2000; prediction fully confirmed `[ps=5]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
+- Internet-connected distributed data access identified as primary market trend `[ps=-1]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
+- All major RDBMS vendors added Internet connectivity and web-facing features by 2000; prediction fully confirmed `[ps=-1]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]

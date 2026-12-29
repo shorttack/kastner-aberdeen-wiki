@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - CTI will have large impact on traditional PBX telephony device market `[ps=4]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- CTI will redefine how user organizations architect and build on-premise telephony networks `[ps=3]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
+- CTI will redefine how user organizations architect and build on-premise telephony networks `[ps=4]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]

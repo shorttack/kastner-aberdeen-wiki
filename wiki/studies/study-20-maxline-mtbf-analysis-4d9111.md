@@ -16,11 +16,11 @@ source_file: "20-MaXLine-MTBF-Analysis.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.12
+prescience_max: 0.0
+prescience_mean: null
 prescience_obs_count: 25
 ---
 
@@ -53,14 +53,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-021] System-level MTBF per TB (not individual drive MTBF) is the appropriate metric for storage purchasing decisions `[ps=4]`
-- [OBS-019] MaXLine failure ratio vs FC ranges from 0.146 to 0.584 — MaXLine always fails less per TB `[ps=3]`
-- [OBS-007] 11.41 years (Failure Ratio vs FC: 0.3504) `[ps=2]`
-- [OBS-013] 22.815 years (Failure Ratio vs FC: 0.3504) `[ps=2]`
-- [OBS-015] MaXLine 13.69 years vs FC 3.997 years (Failure Ratio: 0.292) `[ps=2]`
-- [OBS-016] MaXLine 13.69 years vs FC 7.995 years (Failure Ratio: 0.584) `[ps=2]`
-- [OBS-003] 1200000 hours (136.89 years) `[ps=1]`
-- [OBS-017] MaXLine 5.476 years vs FC 0.799 years (Failure Ratio: 0.146) `[ps=1]`
 - [OBS-001] 8766 hours per year `[ps=0]`
 - [OBS-002] 1000000 hours (114.08 years) `[ps=0]`
 - [OBS-004] 250GB raw; 200GB at 80% loading; 5 drives per TB at 80% loading `[ps=0]`
@@ -72,9 +64,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-011] 7.605 years (Failure Ratio vs FC: 0.3504) `[ps=0]`
 - [OBS-012] 2.665 years `[ps=0]`
 - [OBS-014] 7.995 years `[ps=0]`
+- [OBS-018] In all cases, MaXLine has superior system-level MTBF per TB `[ps=0]`
 - [OBS-022] [UNVERIFIED] `[ps=0]`
 - [OBS-024] [UNVERIFIED] `[ps=0]`
 - [OBS-025] Doubling FC capacity to 146GB improves system MTBF 2x but MaXLine 300GB still wins `[ps=0]`
-- [OBS-018] In all cases, MaXLine has superior system-level MTBF per TB `[ps=-1]`
+- [OBS-003] 1200000 hours (136.89 years) `[ps=-1]`
+- [OBS-007] 11.41 years (Failure Ratio vs FC: 0.3504) `[ps=-1]`
+- [OBS-013] 22.815 years (Failure Ratio vs FC: 0.3504) `[ps=-1]`
+- [OBS-015] MaXLine 13.69 years vs FC 3.997 years (Failure Ratio: 0.292) `[ps=-1]`
+- [OBS-016] MaXLine 13.69 years vs FC 7.995 years (Failure Ratio: 0.584) `[ps=-1]`
+- [OBS-017] MaXLine 5.476 years vs FC 0.799 years (Failure Ratio: 0.146) `[ps=-1]`
+- [OBS-019] MaXLine failure ratio vs FC ranges from 0.146 to 0.584 — MaXLine always fails less per TB `[ps=-1]`
 - [OBS-020] MaXLine requires 3-7x fewer drives per TB than FC 73GB — this is the system MTBF advantage source `[ps=-1]`
+- [OBS-021] System-level MTBF per TB (not individual drive MTBF) is the appropriate metric for storage purchasing decisions `[ps=-1]`
 - [OBS-023] MaXLine will be credibly positioned as equal or superior to FC drives for midline workloads on system MTBF basis `[ps=-1]`

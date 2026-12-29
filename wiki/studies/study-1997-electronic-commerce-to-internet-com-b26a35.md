@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 4.5
+prescience_mean: 4.67
 prescience_obs_count: 14
 ---
 
@@ -47,17 +47,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Organizations on threshold of EC revolution `[ps=5]`
 - [OBS-002] Question is not will it grow but how fast `[ps=5]`
-- [OBS-004] EDI is EC predecessor being supplemented by Internet Commerce `[ps=5]`
-- [OBS-008] IC will grow explosively; real question is how fast `[ps=5]`
-- [OBS-009] Confirmed: global e-commerce exceeded $6.38T by 2024; grew from near-zero in 1997 `[ps=5]`
-- [OBS-012] Virtual channels will fundamentally alter competitive dynamics `[ps=5]`
-- [OBS-013] Confirmed: virtual channels disrupted retail (Amazon), travel (Expedia), media, financial services `[ps=5]`
-- [OBS-003] Rapid adoption of Internet technologies simultaneously creates opportunities and risks `[ps=4]`
-- [OBS-005] Understanding impact of virtual channels on business equilibrium `[ps=4]`
-- [OBS-011] Partially confirmed: EDI persists in legacy supply chains but internet-based B2B dominant `[ps=4]`
-- [OBS-014] EC creates impacts on both internal and external business processes `[ps=4]`
-- [OBS-010] EDI will be supplemented and eventually replaced by Internet-based EC `[ps=3]`
+- [OBS-003] Rapid adoption of Internet technologies simultaneously creates opportunities and risks `[ps=5]`
+- [OBS-001] Organizations on threshold of EC revolution `[ps=4]`
 - [OBS-006] Assess and evaluate EC and IC supplier technologies `[ps=0]`
 - [OBS-007] Map organizational requirements to supplier product functionality `[ps=0]`
+- [OBS-004] EDI is EC predecessor being supplemented by Internet Commerce `[ps=-1]`
+- [OBS-005] Understanding impact of virtual channels on business equilibrium `[ps=-1]`
+- [OBS-008] IC will grow explosively; real question is how fast `[ps=-1]`
+- [OBS-009] Confirmed: global e-commerce exceeded $6.38T by 2024; grew from near-zero in 1997 `[ps=-1]`
+- [OBS-010] EDI will be supplemented and eventually replaced by Internet-based EC `[ps=-1]`
+- [OBS-011] Partially confirmed: EDI persists in legacy supply chains but internet-based B2B dominant `[ps=-1]`
+- [OBS-012] Virtual channels will fundamentally alter competitive dynamics `[ps=-1]`
+- [OBS-013] Confirmed: virtual channels disrupted retail (Amazon), travel (Expedia), media, financial services `[ps=-1]`
+- [OBS-014] EC creates impacts on both internal and external business processes `[ps=-1]`

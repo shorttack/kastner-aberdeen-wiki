@@ -16,11 +16,11 @@ source_file: "Archive-1/DCT Oct. 4 hot topic.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.14
+prescience_max: 3.0
+prescience_mean: null
 prescience_obs_count: 20
 ---
 
@@ -53,13 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] Roku HD1000 runs Linux with third-party development environment; UI easy for non-technical users `[ps=4]`
-- [OBS-015] Dell and non-traditional CE companies intensify price competition; traditional CE categories becoming even greater bargain `[ps=4]`
-- [OBS-016] Live Art animated still scenes; converts blank HDTV screen into art gallery; intuitive UI `[ps=4]`
-- [OBS-006] Ethernet + WiFi; CF, SD, SmartMedia, XD, Memory Stick card slots `[ps=3]`
-- [OBS-007] Aberdeen expected Sony to announce pocket video player; Hand Held Entertainment (founded Feb 2003) announced first `[ps=3]`
-- [OBS-011] Fuel cells poised to be alternate power sources for all kinds of portable technology; fuel-cell cell phone rumored in Asia by end of 2003 `[ps=2]`
-- [OBS-017] Licensed audio and video programming on preprogrammed SD cards; proprietary compression `[ps=2]`
+- [OBS-015] Dell and non-traditional CE companies intensify price competition; traditional CE categories becoming even greater bargain `[ps=3]`
+- [OBS-011] Fuel cells poised to be alternate power sources for all kinds of portable technology; fuel-cell cell phone rumored in Asia by end of 2003 `[ps=1]`
 - [OBS-001] $99 including earphones and one SD card with one video title `[ps=0]`
 - [OBS-002] $1,359 (Clie $599 + 1GB Memory Stick Pro $500 + accessory $260) `[ps=0]`
 - [OBS-003] 256MB SD card holds 4 hours of video (two full-length movies) in proprietary MPEG-4 compression `[ps=0]`
@@ -73,3 +68,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-018] The truly startling thing is the price—$99 plus the SD memory card of choice. `[ps=0]`
 - [OBS-019] Video programming can be captured using an accessory priced at $260. `[ps=0]`
 - [OBS-020] pack at $69.99 each. `[ps=0]`
+- [OBS-006] Ethernet + WiFi; CF, SD, SmartMedia, XD, Memory Stick card slots `[ps=-1]`
+- [OBS-007] Aberdeen expected Sony to announce pocket video player; Hand Held Entertainment (founded Feb 2003) announced first `[ps=-1]`
+- [OBS-012] Roku HD1000 runs Linux with third-party development environment; UI easy for non-technical users `[ps=-1]`
+- [OBS-016] Live Art animated still scenes; converts blank HDTV screen into art gallery; intuitive UI `[ps=-1]`
+- [OBS-017] Licensed audio and video programming on preprogrammed SD cards; proprietary compression `[ps=-1]`

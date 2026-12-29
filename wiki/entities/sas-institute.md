@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1976-present"
 occurrence_count: 6
-prescience_max: 2.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -33,5 +33,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Recent arrival in financial arena; Longview's years of embedded accounting practices gives it edge over SAS `[ps=2]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
-- SAS Enterprise Miner has supplanted many third-party suppliers' data mining environments of choice in CRM systems; SEMMA methodology considered leading approach `[ps=2]` — [[study-dssune~1-cbf6e3]]
+- Recent arrival in financial arena; Longview's years of embedded accounting practices gives it edge over SAS `[ps=0]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
+- SAS Enterprise Miner has supplanted many third-party suppliers' data mining environments of choice in CRM systems; SEMMA methodology considered leading approach `[ps=0]` — [[study-dssune~1-cbf6e3]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 4.0
-prescience_mean: 3.3
+prescience_mean: 3.4
 prescience_obs_count: 18
 ---
 
@@ -51,21 +51,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Simplified, intuitive; quick-start; searchable web; published FAQs `[ps=4]`
+- [OBS-005] Difficult to recommend without strong caveats about installation and ease-of-use `[ps=4]`
 - [OBS-013] Do NOT install HP photo transfer software — use native XP support `[ps=4]`
-- [OBS-015] Can't afford many customer support phone calls and still make money on mass-market products `[ps=4]`
-- [OBS-016] Qualitatively test consumer experience with IT products; evaluate real products as consumers would `[ps=4]`
-- [OBS-017] Many sophisticated tech consumers are more afraid of and less patient with IT than suppliers expect `[ps=4]`
-- [OBS-018] HP exited the consumer digital camera market in 2008, selling the Photosmart camera line and licensing the HP brand; HP's consumer imaging strategy ultimately centered on printers rather than capture devices as the prediction's direction anticipated. `[ps=4]`
-- [OBS-010] Camera ROM upgrade failed because XP formatting had altered camera media `[ps=3]`
-- [OBS-001] Lead the market in consumer IT — access PCs, imaging, new consumer electronics `[ps=2]`
-- [OBS-007] Upgrade-in-place + bundled photo-transfer software = native-XP camera support broken `[ps=2]`
-- [OBS-014] Many unhappy HP camera owners will emerge on XP upgrade; new-PC + camera bundles also affected `[ps=2]`
+- [OBS-007] Upgrade-in-place + bundled photo-transfer software = native-XP camera support broken `[ps=3]`
+- [OBS-014] Many unhappy HP camera owners will emerge on XP upgrade; new-PC + camera bundles also affected `[ps=3]`
+- [OBS-015] Can't afford many customer support phone calls and still make money on mass-market products `[ps=3]`
 - [OBS-003] HP gave analysts C315 at May conference (amateur-photographer context) `[ps=0]`
 - [OBS-004] Photographs high quality; transfer straightforward; HP photo web site publishes free `[ps=0]`
-- [OBS-005] Difficult to recommend without strong caveats about installation and ease-of-use `[ps=0]`
 - [OBS-006] Minor hitch: ACD See missing .dll; installed alternative; off in <30 minutes `[ps=0]`
 - [OBS-008] HP photo transfer interferes with Windows XP native camera support `[ps=0]`
 - [OBS-009] Windows XP sees camera as removable disk; formatting fails with severe error `[ps=0]`
 - [OBS-011] HP support technician solved immediate problem in ~45 minutes — high marks to tech `[ps=0]`
 - [OBS-012] Single call cost HP more than the retail price of the camera `[ps=0]`
+- [OBS-017] Many sophisticated tech consumers are more afraid of and less patient with IT than suppliers expect `[ps=0]`
+- [OBS-001] Lead the market in consumer IT — access PCs, imaging, new consumer electronics `[ps=-1]`
+- [OBS-002] Simplified, intuitive; quick-start; searchable web; published FAQs `[ps=-1]`
+- [OBS-010] Camera ROM upgrade failed because XP formatting had altered camera media `[ps=-1]`
+- [OBS-016] Qualitatively test consumer experience with IT products; evaluate real products as consumers would `[ps=-1]`
+- [OBS-018] HP exited the consumer digital camera market in 2008, selling the Photosmart camera line and licensing the HP brand; HP's consumer imaging strategy ultimately centered on printers rather than capture devices as the prediction's direction anticipated. `[ps=-1]`

@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Speech recognition technologies will soon become more commonplace in healthcare `[ps=5]` — [[study-health~1-056358]]
-- Significant progress made by suppliers with discipline-specific continuous speech dictation; IBM MedSpeak for Radiology cited `[ps=4]` — [[study-health~1-056358]]
+- Significant progress made by suppliers with discipline-specific continuous speech dictation; IBM MedSpeak for Radiology cited `[ps=5]` — [[study-health~1-056358]]
+- Speech recognition technologies will soon become more commonplace in healthcare `[ps=4]` — [[study-health~1-056358]]

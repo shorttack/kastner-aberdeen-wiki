@@ -16,11 +16,11 @@ source_file: "04-Mid-Line-Storage-V2-WhitePaper.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.14
+prescience_mean: 4.47
 prescience_obs_count: 42
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] ATA disk up to 300 GB per disk vs 142/72/36 GB per FC/SCSI disk — 2x to 8x capacity advantage `[ps=5]`
-- [OBS-002] ATA disks cost approximately half the price per gigabyte compared to FC/SCSI disks `[ps=5]`
-- [OBS-003] At least 20% of enterprise data fits mid-line definition per survey respondents — Aberdeen believes more than half will eventually fall into mid-line `[ps=5]`
+- [OBS-013] Mid-line storage emerging in spite of storage buyer inertia with support of major disk drive manufacturers storage systems suppliers and early adopters `[ps=5]`
 - [OBS-017] IT organizations need to focus on information life cycle and how content progressively moves through storage tiers as a function of value and access requirements `[ps=5]`
 - [OBS-019] Value and use of content change as content ages (birth/youth/middle age/old age); access drops dramatically as data ages `[ps=5]`
+- [OBS-020] Content changes from dynamic to fixed as updates cease — becoming read-only and therefore fixed content `[ps=5]`
 - [OBS-021] As data amount increases frequency of access to particular piece drops; compliance with new regulations will further reinforce this tendency `[ps=5]`
-- [OBS-022] More copies being made of content to ensure faster access and better data protection `[ps=5]`
-- [OBS-026] Price of FC and SCSI drives has fallen dramatically but price elasticity curve economics still apply — mid-line is less costly and does backup/restore job as well `[ps=5]`
-- [OBS-034] Mid-line storage is a 'quiet' revolution — enterprises still learning best use of the new tier but widespread adoption predicted `[ps=5]`
-- [OBS-007] About half said operational management required for backup is a burden and management concern `[ps=4]`
-- [OBS-008] Close to half would not guarantee all critical data can be restored on a given day `[ps=4]`
+- [OBS-027] Most data is in 'middle age' where value is less — mid-line disk is most appropriate; data in middle age is typically frozen making lower performance adequate `[ps=5]`
+- [OBS-033] IT organizations must think about storage from a quality of service (QoS) perspective — not all applications require the same service levels `[ps=5]`
 - [OBS-010] 75% of storage buyers moderately or highly likely to buy mid-line storage in the coming year (40% highly likely; 33% moderately likely) `[ps=4]`
-- [OBS-013] Mid-line storage emerging in spite of storage buyer inertia with support of major disk drive manufacturers storage systems suppliers and early adopters `[ps=4]`
-- [OBS-015] SCSI-based 2TB disk backup appliance: $15000-$20000; ATA-based equivalent: $7000-$10000 — roughly half price `[ps=4]`
-- [OBS-020] Content changes from dynamic to fixed as updates cease — becoming read-only and therefore fixed content `[ps=4]`
+- [OBS-022] More copies being made of content to ensure faster access and better data protection `[ps=4]`
 - [OBS-023] Aberdeen believes more than half of enterprise data will eventually fall into mid-line tier `[ps=4]`
+- [OBS-026] Price of FC and SCSI drives has fallen dramatically but price elasticity curve economics still apply — mid-line is less costly and does backup/restore job as well `[ps=4]`
 - [OBS-028] Mid-line can be added to existing DAS SAN and NAS products eliminating concerns about radical change in conservative IT environment `[ps=4]`
-- [OBS-030] Mid-line storage may actually expand the market by making it more cost-effective to build a data warehouse/data mart or do data mining `[ps=4]`
 - [OBS-031] Continuous data protection (CDP) that quickly restores data to any point in time is an emerging concept enabled by mid-line disk `[ps=4]`
-- [OBS-032] [UNVERIFIED] `[ps=4]`
-- [OBS-033] IT organizations must think about storage from a quality of service (QoS) perspective — not all applications require the same service levels `[ps=4]`
-- [OBS-037] To examine the need for and the progress in implementing midline storage, Aberdeen conducted primary market research that included 75 face-to-face and telephone interviews with storage managers at Applications that are not companies with $1 billion or larger in revenue, write-performance bound, including several Fortune 50-size businesses in such as read-only, fixed the U.S. with financial service `[ps=4]`
+- [OBS-034] Mid-line storage is a 'quiet' revolution — enterprises still learning best use of the new tier but widespread adoption predicted `[ps=4]`
 - [OBS-040] Storage growth puts pressure on IT organizations to move content down the storage hierarchy stack as quickly as possible to reduce costs and simplify storage management (Figure 3). `[ps=4]`
-- [OBS-042] Where content resides depends on performance requirements (Figure 3). `[ps=4]`
-- [OBS-005] More than 80% said when offline backups are used they could have a problem with the length of the backup window `[ps=3]`
+- [OBS-004] More than 60% of respondents report data restorations performed more than once a year; 20% monthly or more frequently `[ps=0]`
+- [OBS-009] 60% of respondents reported having applications with very large non-changing/static data such as video images data warehouse detail data and old email `[ps=0]`
+- [OBS-011] 60% of respondents reported their current storage supplier had discussed low-cost storage options with them `[ps=0]`
+- [OBS-012] More than one quarter showed high willingness; nearly half showed moderate willingness; only one quarter showed little or no willingness `[ps=0]`
+- [OBS-014] [UNVERIFIED] `[ps=0]`
+- [OBS-018] [UNVERIFIED] `[ps=0]`
+- [OBS-024] [UNVERIFIED] `[ps=0]`
+- [OBS-025] 75 face-to-face and telephone interviews with storage managers at companies with $1B+ revenue including several Fortune 50-size businesses; financial services over-represented; US focus `[ps=0]`
+- [OBS-030] Mid-line storage may actually expand the market by making it more cost-effective to build a data warehouse/data mart or do data mining `[ps=0]`
+- [OBS-035] Enterprises are familiar with layers of the storage pyramid (aka storage hierarchy) — high-performance disks, midline disks, and sequential-access tape (Figure 1). (Optical storage also plays a role, but will be left out of this discussion.) From a pure storage perspective, enterprises typically have thought in terms of disk and tape. `[ps=0]`

@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Amazon Web Services launched March 2006 with per-hour EC2 and per-GB S3 metered billing, becoming the reference example of the real-time-billing thesis Kastner articulated 8 years earlier. `[ps=5]` — [[study-real-time-billing-for-internet-protocol--5ef746]]
-- We need to allow customers to turn on a dime, try new services right away. `[ps=4]` — [[study-real-time-billing-for-internet-protocol--5ef746]]
+- We need to allow customers to turn on a dime, try new services right away. `[ps=5]` — [[study-real-time-billing-for-internet-protocol--5ef746]]
+- Amazon Web Services launched March 2006 with per-hour EC2 and per-GB S3 metered billing, becoming the reference example of the real-time-billing thesis Kastner articulated 8 years earlier. `[ps=-1]` — [[study-real-time-billing-for-internet-protocol--5ef746]]

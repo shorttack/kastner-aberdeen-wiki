@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 5.0
-prescience_mean: 3.57
+prescience_max: 4.0
+prescience_mean: 3.0
 prescience_obs_count: 17
 ---
 
@@ -47,13 +47,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Centrino = Intel Pentium M mobile processor + chipset + 802.11 wireless Ethernet adapter and radio; built from ground up for 5+ hour battery life and better performance than P3/P4 mobile `[ps=5]`
+- [OBS-009] Over next quarter Aberdeen expects prices to decline due to flow-through of lower Intel microprocessor prices `[ps=4]`
 - [OBS-012] Most important Intel introduction of 2003; Intel spending tens of millions to build worldwide wireless hotspot network `[ps=4]`
-- [OBS-015] LCD flat panels overtaking CRTs in 2003; 17in and 19in now economically attractive `[ps=4]`
-- [OBS-016] Cap Gemini Ernst & Young: additional costs of wireless notebooks achieve ROI in 6 months or less; Aberdeen research: campus meeting-attendee gains 30 min/day productivity; physicians 1 hr/day `[ps=4]`
-- [OBS-009] Over next quarter Aberdeen expects prices to decline due to flow-through of lower Intel microprocessor prices `[ps=3]`
 - [OBS-013] Perfect notebook: Centrino Dothan + convertible form factor + Tablet PC + MS Office 11/OneNote; under $2,500 including Office by autumn 2003; under 5 lbs; 4+ hr battery `[ps=3]`
-- [OBS-014] Centrino+Tablet+OneNote platform will represent more than 10% of corporate clients in 2004, including all desktops `[ps=2]`
+- [OBS-014] Centrino+Tablet+OneNote platform will represent more than 10% of corporate clients in 2004, including all desktops `[ps=1]`
 - [OBS-001] 1167 `[ps=0]`
 - [OBS-002] 1359 `[ps=0]`
 - [OBS-003] 1310 `[ps=0]`
@@ -64,3 +61,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-008] After 8 months of tracking: pricing generally higher last 3 months; Q4 2002 saw brutal price-war declines `[ps=0]`
 - [OBS-010] March 12 2003 `[ps=0]`
 - [OBS-017] $300-$320 range for Office XP Pro volume license `[ps=0]`
+- [OBS-011] Centrino = Intel Pentium M mobile processor + chipset + 802.11 wireless Ethernet adapter and radio; built from ground up for 5+ hour battery life and better performance than P3/P4 mobile `[ps=-1]`
+- [OBS-015] LCD flat panels overtaking CRTs in 2003; 17in and 19in now economically attractive `[ps=-1]`
+- [OBS-016] Cap Gemini Ernst & Young: additional costs of wireless notebooks achieve ROI in 6 months or less; Aberdeen research: campus meeting-attendee gains 30 min/day productivity; physicians 1 hr/day `[ps=-1]`

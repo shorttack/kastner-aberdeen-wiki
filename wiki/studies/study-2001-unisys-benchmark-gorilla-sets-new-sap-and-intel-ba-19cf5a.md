@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 4.0
 prescience_obs_count: 11
 ---
 
@@ -53,14 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Significant price-performance advantages over Unix-based systems `[ps=5]`
-- [OBS-011] Unisys Corporation remains active as IT services company; focuses on digital workplace and cloud solutions rather than hardware `[ps=5]`
-- [OBS-004] Running on Datacenter 2000 and SQL Server 2000 for mission-critical configurations `[ps=4]`
-- [OBS-010] Unisys exited hardware manufacturing circa 2015; transformed into IT services and solutions company; ES7000 line discontinued `[ps=4]`
-- [OBS-005] Suitable for mission-critical systems when combined with Datacenter 2000 `[ps=3]`
-- [OBS-008] Windows and SQL Server scalability addressed by Unisys benchmark series `[ps=3]`
-- [OBS-003] Benchmark gorilla — systematic pursuit of industry performance records to establish credibility `[ps=2]`
-- [OBS-007] ES7000 positioned as attractive option for high-end applications given performance and reliability `[ps=2]`
+- [OBS-003] Benchmark gorilla — systematic pursuit of industry performance records to establish credibility `[ps=5]`
+- [OBS-005] Suitable for mission-critical systems when combined with Datacenter 2000 `[ps=4]`
+- [OBS-006] Significant price-performance advantages over Unix-based systems `[ps=3]`
 - [OBS-001] 24000 SD concurrent users `[ps=0]`
 - [OBS-002] 32-processor Intel-based server `[ps=0]`
 - [OBS-009] Multiple SAP benchmarks announced by Unisys in 2001 to address scalability question `[ps=0]`
+- [OBS-004] Running on Datacenter 2000 and SQL Server 2000 for mission-critical configurations `[ps=-1]`
+- [OBS-007] ES7000 positioned as attractive option for high-end applications given performance and reliability `[ps=-1]`
+- [OBS-008] Windows and SQL Server scalability addressed by Unisys benchmark series `[ps=-1]`
+- [OBS-010] Unisys exited hardware manufacturing circa 2015; transformed into IT services and solutions company; ES7000 line discontinued `[ps=-1]`
+- [OBS-011] Unisys Corporation remains active as IT services company; focuses on digital workplace and cloud solutions rather than hardware `[ps=-1]`

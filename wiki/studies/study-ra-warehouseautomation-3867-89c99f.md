@@ -16,11 +16,11 @@ source_file: "ra_warehouseautomation_3867.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.83
+prescience_mean: 4.55
 prescience_obs_count: 93
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-030] Pick-tolight systems are shown to significantly boost lines-per-hour pick rates in forward pick areas with high SKU-density, and for Best in Class companies, this has translated into real, tangible benefits to the bottom line. `[ps=5]`
+- [OBS-004] **Companies undertaking large warehouse automation projects** should follow Best in Class practices and consider using a systems integrator to manage the complexities of combining multiple forms of mechanical equipment and control systems in a single system. `[ps=5]`
+- [OBS-005] Aberdeen has found that warehousing executives are faced with a myriad of market pressures they must address in the immediate future to ensure that their operation meets customer expectations (Figure 2). `[ps=5]`
+- [OBS-012] Despite the promise of increased productivity that automation and its many forms can provide, there are real (and perceived) barriers keeping supply chain professionals from investing in these solutions (Figure 4). `[ps=5]`
+- [OBS-049] Best-in Class companies have clearly moved beyond automating just the picking process. `[ps=5]`
+- [OBS-089] Best in Class companies should consider automating this process through improved visibility and stricter putaway discipline to realize gains in operational accuracy. `[ps=5]`
+- [OBS-087] Areas in which your company is not Best in Class can be targeted for improvement. `[ps=4.5]`
 - [OBS-001] Best in Class companies have moved beyond using bar-code scanning and are supplementing it with technologies such as pick-to-light and voice to reduce labor costs and improve accuracy (Figure 1). `[ps=4]`
-- [OBS-004] **Companies undertaking large warehouse automation projects** should follow Best in Class practices and consider using a systems integrator to manage the complexities of combining multiple forms of mechanical equipment and control systems in a single system. `[ps=4]`
-- [OBS-007] _**Faster turn-around requirements and space concerns**_ were a virtual tie for the number one pressure facing warehouses today, with about 42% of companies listing them as “strong pressures”. `[ps=4]`
-- [OBS-008] For example, pallet pick operations feel the “speed and space” demands less than the average operation, with only around 13% of respondents listing these factors as having a strong influence on their long-term planning. `[ps=4]`
-- [OBS-013] Nearly half of these companies cite _**cost issues**_ as their primary reason for not investing in automated warehouse solutions, with another 34% of companies saying _**flexibility**_ was their biggest concern. `[ps=4]`
-- [OBS-015] Best in Class companies have moved beyond using bar-code scanning and are supplementing it with technologies like pick-to-light and voice to reduce labor costs and improve accuracy. `[ps=4]`
-- [OBS-029] Aberdeen research shows that companies that are Best in Class for labor cost reduction are nearly 90% more likely to be using a _**pick-to-light**_ system than their counterparts (Figure 8). `[ps=4]`
-- [OBS-031] Best in Class companies were 56% more likely to be using voice-directed picking than companies in general. `[ps=4]`
-- [OBS-036] A plethora of companies now offer wireless carts equipped with “put-to-light” equipment to push cart-based picking into Best in Class accuracy standards. `[ps=4]`
-- [OBS-037] Companies with Best in Class pick accuracy were 22% more likely to be using voice. `[ps=4]`
-- [OBS-038] Interestingly, bar-code scanning, which was for years the “gold standard” for pick accuracy, has a much less compelling correlation to Best in Class accuracy of 99% of above. `[ps=4]`
-- [OBS-042] Best in Class companies have moved beyond bar-coding and are now using bar-coding in conjunction with technologies such as pick to light, voice-directed picking, AS/RS, and conveyor-based picking. `[ps=4]`
-- [OBS-044] Companies considered Best in Class for reduced labor costs were 78% more likely to be using _**parcel sortation systems**_ than their counterparts. `[ps=4]`
-- [OBS-045] Parcel sortation also correlated well with companies that were Best-in Class for On-Time and Complete Shipments. `[ps=4]`
-- [OBS-049] Best-in Class companies have clearly moved beyond automating just the picking process. `[ps=4]`
-- [OBS-052] Companies that are Best in Class for reduced labor costs were far more likely to have automated _**put-away**_ (81% more likely) and _**returns processing**_ (75% more likely) than their counterparts. `[ps=4]`
+- [OBS-018] Very few companies were Best in Class for all three categories – meaning that there is more than ample opportunity for even those considered top performers to improve their operations. `[ps=4]`
 - [OBS-055] This point attests to the fact that the multitude of automated equipment technologies offer companies a myriad of options in automation – keeping adoption rates relatively low for a single technology (Figure 11). `[ps=4]`
-- [OBS-064] Approximately 67% of case pick operations currently use _**bar-coding**_ to pick orders, the highest of any technology for any category. `[ps=4]`
-- [OBS-066] _**Voice-directed picking**_ is a major enabling technology, with 20% of operations currently using voice, and 20% of companies planning to adopt it within 18 months. `[ps=4]`
-- [OBS-068] Piece pick customers are beset by the widest array of pressures—everything from order turn around time and space issues to retail compliance mandates (Figure 14). `[ps=4]`
 - [OBS-073] To maintain their position, Best in Class companies should consider shipping technologies such as in-motion manifesting, parcel sortation, and buffering systems. `[ps=4]`
-- [OBS-080] Best in Class companies were significantly more likely to use an outside systems integration firm, with 52% reporting that they chose this route. `[ps=4]`
-- [OBS-089] Best in Class companies should consider automating this process through improved visibility and stricter putaway discipline to realize gains in operational accuracy. `[ps=4]`
-- [OBS-009] Instead, pallet pick operations are more concerned with _**meeting retail compliance mandates**_ —as a group, 40% of these types of operations cited it as a strong pressure. `[ps=3]`
+- [OBS-010] After factoring in all of the market pressures, companies were asked to pick just one top warehouse goal for 2007 to deal with those pressures (Figure 3). `[ps=0]`
+- [OBS-014] ## **Figure 4: Companies’ Top Reason for Not Investing in Warehouse Automation** `[ps=0]`
+- [OBS-016] ## **What Makes a Company Best in Class?** `[ps=0]`
+- [OBS-017] Aberdeen has broken out its Best in Class framework according to three key metrics: `[ps=0]`
+- [OBS-019] ## _**Best in Class Category #1--Labor Cost Reduction**_ `[ps=0]`
+- [OBS-020] ## **Figure 5: Changes in Warehouse Labor Costs Since 2004** `[ps=0]`
+- [OBS-021] Overall, more than 70% of all companies saw their<br>labor costs increase or remain flat since 2004.<br>1-10%<br>A small group, 27%, was able to decrease its labor costs since increase 2004<br>(Figure 5). `[ps=0]`
+- [OBS-022] These companies were considered Best in Class, 40% Same<br>and their choices for automation were analyzed. 21%<br>**----- End of picture text -----**<br> `[ps=0]`
+- [OBS-023] ## _**Best in Class Category #2--On-Time and Complete Shipments**_ `[ps=0]`
+- [OBS-024] ## **Figure 6: On-Time and Complete Shipment Rates** `[ps=0]`
+- [OBS-025] ## _**Best in Class Category #3—Pick Accuracy**_ `[ps=0]`
+- [OBS-026] ## **Figure 7: Pick Accuracy Rates** `[ps=0]`
+- [OBS-027] A full 72% of companies have still yet to reach the _99%+ picking accuracy threshold that Aberdeen’s Best in Class currently achieve._ More strikingly, more than 20% of companies are experiencing pick errors more than one out of every 10 times they pick. `[ps=0]`
+- [OBS-028] ## **What Picking Technologies Are Best in Class Companies Using?** `[ps=0]`
+- [OBS-034] In fact, 85% of all merchandise processed in the facility passes through the system. `[ps=0]`

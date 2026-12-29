@@ -12,9 +12,9 @@ era: "1960-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "[DEFERRED]"
 occurrence_count: 2
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # Semiconductor Manufacturing (fabs)
@@ -24,9 +24,9 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- industry looks for low cost AND dependable supply; China has provided both `[ps=5]` — [[study-cnbc-sars-electronics-supply-chain-impact-92deff]]
+- if quarantine implemented in China, it would lead to massive supply-chain disruption `[ps=1]` — [[study-cnbc-sars-electronics-supply-chain-impact-92deff]]
 - approximately half of all chips made in Southeast Asia — [[study-cnbc-sars-electronics-supply-chain-impact-92deff]]
-- industry looks for low cost AND dependable supply; China has provided both — [[study-cnbc-sars-electronics-supply-chain-impact-92deff]]
-- if quarantine implemented in China, it would lead to massive supply-chain disruption — [[study-cnbc-sars-electronics-supply-chain-impact-92deff]]
 - [DEFERRED] — [[study-cnbc-sars-electronics-supply-chain-impact-92deff]]
 - approximately $1 trillion globally — [[study-cnbc-sars-electronics-supply-chain-impact-92deff]]
 - major semiconductor mfrs, semi equipment mfrs, PC companies, HDD, communications — [[study-cnbc-sars-electronics-supply-chain-impact-92deff]]

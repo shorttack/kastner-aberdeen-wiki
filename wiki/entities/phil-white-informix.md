@@ -12,9 +12,9 @@ status: "Deferred Review"
 successor: "Deferred Review"
 years_active: "1980s-2000s"
 occurrence_count: 2
-prescience_max: null
+prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Phil White
@@ -26,5 +26,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Phil White (CEO): 'Informix redefines database performance, extending it into new dimensions' — [[study-informix-universal-server-launch-object-relational-fb2cd4]]
+- Phil White (CEO): 'Informix redefines database performance, extending it into new dimensions' `[ps=3]` — [[study-informix-universal-server-launch-object-relational-fb2cd4]]
 - Phil White closes: Universal Server is database reinvention from numbers-and-strings to all content types — [[study-informix-universal-server-launch-object-relational-fb2cd4]]

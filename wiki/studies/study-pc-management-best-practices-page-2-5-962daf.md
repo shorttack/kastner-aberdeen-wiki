@@ -16,11 +16,11 @@ source_file: "PC-Management-Best-Practices-page-2-5.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.2
+prescience_mean: 3.67
 prescience_obs_count: 7
 ---
 
@@ -54,9 +54,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-002] If your organization knows it has machines that are vulnerable, that may be called negligence. `[ps=5]`
-- [OBS-003] Older PCs actually cost more to operate, which might explain the high cost of extended warranties. `[ps=5]`
-- [OBS-006] From an IT standpoint, many companies still use older computers and older software, which might lead to a liability problem once hardware and software manufacturers stop supporting older versions. `[ps=5]`
 - [OBS-001] The optimal desktop lifecycle is three years, which corresponds with the duration of a standard warranty. `[ps=3]`
-- [OBS-007] Three-year corporate PC refresh became the de facto standard through the 2010s; partial reversal after 2015 as cloud/SaaS and remote work pushed lifecycles toward 4-5 years. `[ps=3]`
+- [OBS-006] From an IT standpoint, many companies still use older computers and older software, which might lead to a liability problem once hardware and software manufacturers stop supporting older versions. `[ps=3]`
 - [OBS-004] Effective January 1, 2004 The IIA Research Foundation, Educational Products, and Academic Relations merged under a unified mission statement and new Board of Research and Education Advisors (BREA). `[ps=0]`
 - [OBS-005] IIARF published 'PC Management Best Practices: A Study of the Total Cost of Ownership, Risk, Security, and Audit' by Mark Salamasick and Charles Le Grand (2003), using COSO and SAC models with case studies. `[ps=0]`
+- [OBS-003] Older PCs actually cost more to operate, which might explain the high cost of extended warranties. `[ps=-1]`
+- [OBS-007] Three-year corporate PC refresh became the de facto standard through the 2010s; partial reversal after 2015 as cloud/SaaS and remote work pushed lifecycles toward 4-5 years. `[ps=-1]`

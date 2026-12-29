@@ -12,7 +12,7 @@ era: "1980s-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- GaAs vs SiGe vs bulk CMOS continue to compete `[ps=4]` — [[study-topic-semiconductor-practice-definition-2002]]
+- GaAs vs SiGe vs bulk CMOS continue to compete `[ps=5]` — [[study-topic-semiconductor-practice-definition-2002]]

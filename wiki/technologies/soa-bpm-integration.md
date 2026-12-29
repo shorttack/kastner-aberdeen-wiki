@@ -12,7 +12,7 @@ era: "1995-2015"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
 occurrence_count: 3
-prescience_max: 0.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 2
 
 ## Top observations
 
+- qualitative `[ps=3]` — [[study-ra-bpm-2006-f5a558]]
 - 50% `[ps=0]` — [[study-ra-bpm-2006-f5a558]]
-- qualitative `[ps=0]` — [[study-ra-bpm-2006-f5a558]]
 - 175 — [[study-kastner-technology-breadth-memoir-2026]]

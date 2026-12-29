@@ -12,7 +12,7 @@ status: "acquired"
 successor: "workday"
 years_active: "1999-2008"
 occurrence_count: 1
-prescience_max: 1.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- True ESB must religiously adhere to WS-* stack; proprietary middleware wrappers do not qualify `[ps=1]` — [[study-esb-in-soa-e002b7]]
+- True ESB must religiously adhere to WS-* stack; proprietary middleware wrappers do not qualify `[ps=5]` — [[study-esb-in-soa-e002b7]]

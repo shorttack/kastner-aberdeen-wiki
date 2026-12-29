@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "Active"
 lifecycle_current: "Discontinued"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Sun chose DynaSoft as strategic partner for Sun Security Manager `[ps=2]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Sun chose DynaSoft as strategic partner for Sun Security Manager `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]

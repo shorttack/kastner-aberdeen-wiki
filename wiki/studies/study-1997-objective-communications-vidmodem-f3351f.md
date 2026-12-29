@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.44
+prescience_max: 3.5
+prescience_mean: 3.1
 prescience_obs_count: 17
 ---
 
@@ -55,20 +55,20 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Broadcast TV quality maintained across 4000 feet of twisted pair phone line `[ps=5]`
-- [OBS-008] VidModem and ATM service both declined; IP-based broadband and internet video bypassed the telco ATM path entirely `[ps=5]`
-- [OBS-006] Objective Communications did not survive as independent company; VidModem technology displaced by IP video `[ps=4]`
-- [OBS-007] Telephone carriers lined up behind VidModem for ATM promotion but dependency on telco buildout poses risk (like ISDN) `[ps=4]`
-- [OBS-010] H.323 SIP and IP video conferencing displaced analog approaches; Cisco Polycom Tandberg dominated enterprise video `[ps=4]`
-- [OBS-014] Objective should cultivate partnerships beyond telcos — ISPs NC players PC manufacturers cable companies `[ps=4]`
-- [OBS-015] Zoom Microsoft Teams Google Meet WebRTC-based platforms fulfilled enterprise multimedia vision Aberdeen described `[ps=4]`
-- [OBS-017] DSL used same twisted pair for broadband internet enabling IP video — different solution same physical medium insight `[ps=4]`
-- [OBS-001] Single-sideband FM enabling real-time bidirectional broadcast quality NTSC PAL S-VHS video and stereo audio over twisted pair `[ps=3]`
-- [OBS-005] IS shops with high-bandwidth WAN infrastructure should trial VidModem to fast-track multimedia learning curve `[ps=3]`
+- [OBS-014] Objective should cultivate partnerships beyond telcos — ISPs NC players PC manufacturers cable companies `[ps=3.5]`
+- [OBS-007] Telephone carriers lined up behind VidModem for ATM promotion but dependency on telco buildout poses risk (like ISDN) `[ps=3]`
 - [OBS-009] Best suited for call centers banking/finance ATM kiosks medical/imaging manufacturing shop floor military/field training `[ps=3]`
+- [OBS-011] Overcomes bandwidth CPU drain installation complexity and cost barriers of existing computer-analog integration schemes `[ps=3]`
 - [OBS-012] VidModem enables CTVI — Computer Telephony Video Integration — seamless segue from phone call to videoconference to document sharing `[ps=3]`
-- [OBS-016] Existing twisted pair phone wire viable as multimedia transport with VidModem — no rewiring required `[ps=3]`
-- [OBS-004] Switch handles 5 to 100 users; interfaces with ATM ISDN coax DSS `[ps=2]`
-- [OBS-011] Overcomes bandwidth CPU drain installation complexity and cost barriers of existing computer-analog integration schemes `[ps=2]`
-- [OBS-013] VidModem scales more easily than current multimedia-to-desktop solutions as IS upgrades WAN or incorporates different appliances `[ps=2]`
 - [OBS-003] Below $3000 per user in useful configuration `[ps=0]`
+- [OBS-005] IS shops with high-bandwidth WAN infrastructure should trial VidModem to fast-track multimedia learning curve `[ps=0]`
+- [OBS-013] VidModem scales more easily than current multimedia-to-desktop solutions as IS upgrades WAN or incorporates different appliances `[ps=0]`
+- [OBS-001] Single-sideband FM enabling real-time bidirectional broadcast quality NTSC PAL S-VHS video and stereo audio over twisted pair `[ps=-1]`
+- [OBS-002] Broadcast TV quality maintained across 4000 feet of twisted pair phone line `[ps=-1]`
+- [OBS-004] Switch handles 5 to 100 users; interfaces with ATM ISDN coax DSS `[ps=-1]`
+- [OBS-006] Objective Communications did not survive as independent company; VidModem technology displaced by IP video `[ps=-1]`
+- [OBS-008] VidModem and ATM service both declined; IP-based broadband and internet video bypassed the telco ATM path entirely `[ps=-1]`
+- [OBS-010] H.323 SIP and IP video conferencing displaced analog approaches; Cisco Polycom Tandberg dominated enterprise video `[ps=-1]`
+- [OBS-015] Zoom Microsoft Teams Google Meet WebRTC-based platforms fulfilled enterprise multimedia vision Aberdeen described `[ps=-1]`
+- [OBS-016] Existing twisted pair phone wire viable as multimedia transport with VidModem — no rewiring required `[ps=-1]`
+- [OBS-017] DSL used same twisted pair for broadband internet enabling IP video — different solution same physical medium insight `[ps=-1]`

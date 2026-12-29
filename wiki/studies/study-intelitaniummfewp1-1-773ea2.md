@@ -16,11 +16,11 @@ source_file: "intelitaniummfewp1[1].txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.65
+prescience_mean: 3.33
 prescience_obs_count: 59
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-032] SAP steadily migrating customers away from R/2 `[ps=5]`
-- [OBS-038] x86-64 won server market `[ps=5]`
-- [OBS-043] AMD64/x86-64 became standard `[ps=5]`
-- [OBS-050] x86-64 and cloud not Itanium `[ps=5]`
 - [OBS-057] Not surprisingly, mainframe users were in general reluctant to migrate existing applications to Itanium or “rip and replace” to Itanium-based systems (see Figure 2). `[ps=5]`
-- [OBS-001] overwhelmingly dominant; zSeries monopoly `[ps=4]`
-- [OBS-017] surround/extend (not migrate/replace) `[ps=4]`
-- [OBS-020] COBOL dominant `[ps=4]`
-- [OBS-051] Partially correct via x86-64 `[ps=4]`
+- [OBS-052] Batch and technical/scientific `[ps=4]`
 - [OBS-056] Mainframe users clearly value robustness above all, and scalability second (see Figure 1). `[ps=4]`
-- [OBS-012] 49% concerned, 3% satisfied `[ps=3]`
-- [OBS-016] migration risk (30%) and technology roadmap risk (26%) `[ps=3]`
-- [OBS-004] 1000+ key business apps; 50+ platforms `[ps=2]`
-- [OBS-006] [UNVERIFIED] `[ps=2]`
-- [OBS-022] double or more throughput on same workload `[ps=2]`
-- [OBS-058] **Source: Aberdeen Group, March 2004** At least 27% of respondents saw an Itanium-class machine as able to handle all mainframe-class workloads, and 40% as able to handle both technical/scientific and OLTP workloads (see Figure 3). `[ps=2]`
-- [OBS-005] 7x improvement planned `[ps=1]`
-- [OBS-011] #1 satisfaction; 48% satisfied, 4% concerned `[ps=1]`
-- [OBS-018] 66% indifferent; 24% prefer Itanium; 9% prefer Xeon `[ps=1]`
-- [OBS-021] 32% plan single OS; of those 56% choose Windows `[ps=1]`
-- [OBS-023] 1/3 of equivalent mainframe; 3-month payback `[ps=1]`
-- [OBS-027] Linux 20% less throughput than Wintel `[ps=1]`
-- [OBS-029] mainframe 10-20x greater TCO `[ps=1]`
-- [OBS-033] place Itanium on equal footing with mainframe in buying decisions `[ps=1]`
-- [OBS-035] ready and desirable for mainframe-class workloads; 30-40% of users will migrate `[ps=1]`
+- [OBS-035] ready and desirable for mainframe-class workloads; 30-40% of users will migrate `[ps=3]`
+- [OBS-033] place Itanium on equal footing with mainframe in buying decisions `[ps=2]`
+- [OBS-034] less real-world-tested `[ps=2]`
+- [OBS-002] 30-100% better (Intel estimate) `[ps=0]`
+- [OBS-003] 50-70% of native Itanium performance `[ps=0]`
+- [OBS-007] Intel aims to achieve cost parity `[ps=0]`
+- [OBS-008] [UNVERIFIED] `[ps=0]`
+- [OBS-009] increasingly discounting to maintain position `[ps=0]`
+- [OBS-010] 60% satisfied `[ps=0]`
+- [OBS-013] 64% `[ps=0]`
+- [OBS-014] ~40% `[ps=0]`
+- [OBS-015] cost of ownership (43% cited) `[ps=0]`
+- [OBS-019] 24% of mainframe users now have Linux `[ps=0]`
+- [OBS-024] close to order of magnitude `[ps=0]`
+- [OBS-025] 2900 programs migrated in 15 months without rewrite `[ps=0]`
+- [OBS-026] cited as hard port `[ps=0]`
+- [OBS-028] Wintel at least 50% better `[ps=0]`
+- [OBS-030] 40% from organizations with >$1B revenue `[ps=0]`
+- [OBS-031] WebSphere 48%; Linux 43%; OLTP 42%; app dev 41%; tech/sci CPU 40% `[ps=0]`
+- [OBS-036] [UNVERIFIED] `[ps=0]`
+- [OBS-037] discontinued `[ps=0]`
+- [OBS-039] Discount pricing and capacity-on-demand `[ps=0]`

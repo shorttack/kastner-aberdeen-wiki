@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 10
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 6
 ---
@@ -37,9 +37,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- active product (IBM Db2 family) `[ps=5]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
-- Aberdeen recommends new IBM CEO focus on RDBMS as top product priority immediately `[ps=2]` — [[study-nti-6-rdbms-technology-48f4aa]]
+- Aberdeen recommends new IBM CEO focus on RDBMS as top product priority immediately `[ps=4]` — [[study-nti-6-rdbms-technology-48f4aa]]
+- Worst-in-class across all platforms (DB2, QS/400, OS/2 Data Manager) `[ps=2]` — [[study-nti-6-rdbms-technology-48f4aa]]
 - DB2 does not have functionality of Oracle, Ingres, Sybase midrange competitors `[ps=2]` — [[study-nti-9-mainframe-role-1993-77fc40]]
-- Worst-in-class across all platforms (DB2, QS/400, OS/2 Data Manager) `[ps=1]` — [[study-nti-6-rdbms-technology-48f4aa]]
 - high-end server performance breakthrough `[ps=0]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
 - 300%-500% performance advantage over ODBC-based implementations `[ps=0]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
+- active product (IBM Db2 family) `[ps=-1]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]

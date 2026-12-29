@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Intranet adoption increases requirements for adaptive ROLAP tools `[ps=4]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
-- Confirmed: web-based BI reporting became dominant delivery mode by 2000-2003; Cognos ReportNet, Business Objects XI all web-native `[ps=4]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
-- Intranet strategies will increasingly drive enterprise ROLAP requirements `[ps=3]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
+- Intranet strategies will increasingly drive enterprise ROLAP requirements `[ps=-1]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
+- Confirmed: web-based BI reporting became dominant delivery mode by 2000-2003; Cognos ReportNet, Business Objects XI all web-native `[ps=-1]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]

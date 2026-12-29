@@ -16,11 +16,11 @@ source_file: "it-budget-realities-benchmark-1b1313.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.78
+prescience_max: 5.0
+prescience_mean: 4.38
 prescience_obs_count: 45
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Pressure to cut IT expenses `[ps=4]`
-- [OBS-007] Key corporate data is fragmented `[ps=4]`
-- [OBS-008] Sustained IT alignment with business strategic priorities `[ps=4]`
-- [OBS-009] Inadequate or inconsistent expertise across spend categories `[ps=4]`
-- [OBS-011] Consolidate data and provide unified visibility `[ps=4]`
-- [OBS-014] CobiT-style IT process model `[ps=4]`
-- [OBS-022] IT acquisition and lifecycle ill-defined and owned by separate lines of business `[ps=4]`
-- [OBS-023] Corporate IT lifecycle standards exist but numerous exceptions tolerated `[ps=4]`
+- [OBS-011] Consolidate data and provide unified visibility `[ps=5]`
+- [OBS-012] Eliminate redundant non-value-adding IT costs `[ps=5]`
+- [OBS-013] Establish customer-centric service levels `[ps=5]`
+- [OBS-033] outsourcing may mask problems rather than solve them `[ps=5]`
 - [OBS-026] Use a portfolio strategy that blends in-source/outsource and buy/ASP `[ps=4]`
-- [OBS-027] Ad hoc problem-specific if at all; no way to break down IT cost drivers `[ps=4]`
 - [OBS-028] Leadership team attention to minimal but key set of business-relevant metrics developed with user executives `[ps=4]`
-- [OBS-033] outsourcing may mask problems rather than solve them `[ps=4]`
-- [OBS-042] Best-in-class see sustaining IT alignment as top pressure; customer demand third `[ps=4]`
 - [OBS-043] continuous measurement will become best practice `[ps=4]`
-- [OBS-045] Continuous monitoring became industry standard `[ps=4]`
-- [OBS-013] Establish customer-centric service levels `[ps=3]`
-- [OBS-024] Corporate IT lifecycle standardized enforced enterprise-wide `[ps=3]`
-- [OBS-010] Eroding value of information technology investments `[ps=2]`
+- [OBS-027] Ad hoc problem-specific if at all; no way to break down IT cost drivers `[ps=3]`
 - [OBS-001] 15% `[ps=0]`
 - [OBS-002] 25% `[ps=0]`
 - [OBS-003] 10% `[ps=0]`
 - [OBS-004] 25% `[ps=0]`
 - [OBS-005] Business customers demanding new capabilities `[ps=0]`
-- [OBS-012] Eliminate redundant non-value-adding IT costs `[ps=0]`
+- [OBS-010] Eroding value of information technology investments `[ps=0]`
 - [OBS-015] 65% `[ps=0]`
+- [OBS-016] 58% `[ps=0]`
+- [OBS-017] 57% `[ps=0]`
+- [OBS-018] 67% `[ps=0]`
+- [OBS-019] 60% `[ps=0]`
+- [OBS-020] 41% `[ps=0]`
+- [OBS-021] 33% `[ps=0]`
+- [OBS-025] Buy everything and maintain/operate in house `[ps=0]`
+- [OBS-029] hallmark approach `[ps=0]`
+- [OBS-030] 74.3% `[ps=0]`
+- [OBS-031] 0% `[ps=0]`

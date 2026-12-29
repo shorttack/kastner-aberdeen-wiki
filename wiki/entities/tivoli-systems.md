@@ -13,7 +13,7 @@ successor: "IBM (1996, brand retired 2013)"
 years_active: "1988-present"
 occurrence_count: 14
 prescience_max: 5.0
-prescience_mean: 3.41
+prescience_mean: 3.94
 prescience_obs_count: 34
 ---
 
@@ -43,23 +43,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Tivoli will add capability for IS administrators to manage OS/400 and OS/390 (MVS) production environments using TMF `[ps=5]` — [[study-aberdeen-1996-ibm-tivoli]]
-- TME 10 NetView evolved into IBM Tivoli NetView; Tivoli brand became dominant IBM systems management platform through 2000s; NetView for z/OS still active as of 2026 for mainframe management `[ps=5]` — [[study-powerful-network-management-4cb125]]
-- Plans to add ACF2/TOP SECRET on mainframe; Oracle/Informix/Sybase databases; OS/2; DCE; web servers; smart card/public-key authentication; SSO; secure commerce `[ps=4]` — [[study-1997-tme-10-security-management-8178c6]]
+- TMF employs managers and agents as smart objects carrying out enterprise policies/procedures; well designed to scale as IT environment grows `[ps=5]` — [[study-aberdeen-1996-ibm-tivoli]]
+- Tivoli had competitive disadvantage because it could not deliver production-grade security services that competitors already provided `[ps=4]` — [[study-1997-tme-10-security-management-8178c6]]
+- TME 10 SM fills a glaring void in Tivoli's product portfolio by adding enterprise-class security management `[ps=4]` — [[study-1997-tme-10-security-management-8178c6]]
 - IBM has done an about-face and charged ahead with Tivoli; business-line executives, IT executives and IS managers will find their needs realized `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
-- IBM Tivoli became a multi-billion dollar franchise; Tivoli brand active 20+ years after acquisition; IBM Tivoli Monitoring still referenced in IBM bulletins as of 2024-2026 `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
-- Extends reach of centralized resources throughout enterprise; reduces cost of administration `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
-- Manages evolving IT environment using policies and procedures instead of administrative skill or whim `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
-- Controls distribution of software patches, updates, upgrades from central location to any managed Tivoli system (from OS/390 to desktops) `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
-- Monitors conditions on managed resources; provides alerts; enables thresholds for wide variety of conditions; takes automatic corrective actions `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
-- Remote branch sites provided same consistent policies and procedures as corporate sites without bloated staff expense `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
+- Tivoli has minds and hearts of ISVs, system platform suppliers, packaged application suppliers; where ISVs go, so goes the enterprise `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
 - Parallel Tivoli move toward simpler variants `[ps=4]` — [[study-management-heavies-seek-broader-base-8-723197]]
 - IBM retired Tivoli brand ~2013; products merged into IBM portfolio `[ps=4]` — [[study-management-heavies-seek-broader-base-8-723197]]
-- IBM acquisition prior to v5.0 brought additional technical resources and expertise providing catalyst for significant enhancements from TME 10 NetView version 4.1 `[ps=4]` — [[study-powerful-network-management-4cb125]]
-- Named as enterprise systems management integration target for 3rd-gen security `[ps=4]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
-- TME 10 SM fills a glaring void in Tivoli's product portfolio by adding enterprise-class security management `[ps=3]` — [[study-1997-tme-10-security-management-8178c6]]
-- TMF manages 18+ platform operating environments including Unix variants, Windows NT, NetWare, MVS, OS/400, OS/2, DOS `[ps=3]` — [[study-aberdeen-1996-ibm-tivoli]]
-- TME 10 EC removes administrators from details of underlying technology; manages according to enterprise policy; provides integrated unified view of IT resources `[ps=3]` — [[study-aberdeen-1996-ibm-tivoli]]
-- Enables rapid deployment of client-server applications instead of holding back due to management cost concerns `[ps=3]` — [[study-aberdeen-1996-ibm-tivoli]]
-- Unifies management of applications, operating environments, platforms and networks from mainframe to desktop `[ps=3]` — [[study-aberdeen-1996-ibm-tivoli]]
-- IBM's largest users told IBM they were already deploying the real Karat — and it was Tivoli; validates IBM's acquisition rationale `[ps=3]` — [[study-aberdeen-1996-ibm-tivoli]]
+- Aberdeen highly recommends TME 10 NetView for managers evaluating cost-effective robust scalable NT management options; leadership role in market `[ps=3.5]` — [[study-powerful-network-management-4cb125]]
+- TME 10 SM will serve as cornerstone for integrating security components; IS decision makers can depend on it for managing security through IT transitions `[ps=3]` — [[study-1997-tme-10-security-management-8178c6]]
+- Partner Exchange (TPE) program with 12+ security ISV partners to integrate point solutions: Axent; Cybersafe; Checkpoint Software; Cygnus; Dynasoft; Haystack Labs; IBM; ICL; ISS; Mergent; Memco; Trusted Information Systems `[ps=0]` — [[study-1997-tme-10-security-management-8178c6]]
+- Tivoli Systems acquired by IBM for $743M in 1996 before this study was published; study written under IBM ownership `[ps=0]` — [[study-1997-tme-10-security-management-8178c6]]
+- TMF framework allows plug-in of best-in-class ISV management applications; 45+ ISV partners in 10/Plus association `[ps=0]` — [[study-aberdeen-1996-ibm-tivoli]]
+- CA has no competitive white paper to hand to analysts `[ps=0]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
+- Tivoli completely rewrote TME 10 NetView 5.0 to fully exploit Windows APIs; designed for branch office NT environments with Mid-Level Manager agent architecture `[ps=0]` — [[study-powerful-network-management-4cb125]]
+- Released September 1997 `[ps=0]` — [[study-powerful-network-management-4cb125]]
+- Tivoli suffers from inadequate support staff due to substantial recent growth in demand for TME 10 NetView; neither company has strong advantage in sales/support `[ps=0]` — [[study-powerful-network-management-4cb125]]
+- Informix-OnLine 8.0 merges admin with Tivoli network management via SNMP `[ps=-1]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Plans to add ACF2/TOP SECRET on mainframe; Oracle/Informix/Sybase databases; OS/2; DCE; web servers; smart card/public-key authentication; SSO; secure commerce `[ps=-1]` — [[study-1997-tme-10-security-management-8178c6]]
+- TMF manages 18+ platform operating environments including Unix variants, Windows NT, NetWare, MVS, OS/400, OS/2, DOS `[ps=-1]` — [[study-aberdeen-1996-ibm-tivoli]]
+- IBM Tivoli became a multi-billion dollar franchise; Tivoli brand active 20+ years after acquisition; IBM Tivoli Monitoring still referenced in IBM bulletins as of 2024-2026 `[ps=-1]` — [[study-aberdeen-1996-ibm-tivoli]]

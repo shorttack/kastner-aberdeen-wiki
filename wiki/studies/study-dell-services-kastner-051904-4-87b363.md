@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.52
+prescience_mean: 4.16
 prescience_obs_count: 33
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Larger providers and ERP vendors re-discovering all-inclusive hosted solutions as means to deliver value, flexibility, transformation and scalable solutions. `[ps=5]`
-- [OBS-008] Offshore labor arbitrage is a key PSO issue. `[ps=5]`
+- [OBS-007] Appropriate support for global clients now that more clients than ever are global. `[ps=5]`
+- [OBS-014] Stack wars: customers buy fast, complete, scalable, transforming solutions — not software or hardware alone. `[ps=5]`
 - [OBS-017] Rise of Linux as services market driver. `[ps=5]`
+- [OBS-018] Transform business processes with Internet services. `[ps=5]`
+- [OBS-022] HP named as a competitive threat. `[ps=5]`
+- [OBS-023] IBM named as a competitive threat. `[ps=5]`
 - [OBS-001] Service organizations just beginning a major cost restructuring a la US manufacturing 30 years ago. `[ps=4]`
-- [OBS-003] Companies seeking lower-cost resources themselves (insourcing). `[ps=4]`
-- [OBS-007] Appropriate support for global clients now that more clients than ever are global. `[ps=4]`
-- [OBS-009] Bench optimization is a key PSO issue. `[ps=4]`
 - [OBS-012] BPO/On Demand are new account control mechanisms that adversely affect many service providers. `[ps=4]`
-- [OBS-014] Stack wars: customers buy fast, complete, scalable, transforming solutions — not software or hardware alone. `[ps=4]`
-- [OBS-018] Transform business processes with Internet services. `[ps=4]`
+- [OBS-019] Make vs. Buy transition going back to 'make' — buyers seeking more value and commoditization. `[ps=4]`
 - [OBS-020] Threats: commoditization of services, software, and hardware. `[ps=4]`
-- [OBS-023] IBM named as a competitive threat. `[ps=4]`
 - [OBS-026] Stage 2: Formalize partner program; cull marginal partners; hire in-country pre-sales and post-sales services. `[ps=4]`
-- [OBS-031] Tactical Partners: sell/install basics; focus on lowering TCO; highly interchangeable; often possess similar skills as Dell Services personnel. `[ps=4]`
-- [OBS-032] Strategic Partners: design & sell new solutions; extend technologies for new apps; create new markets; focus on client ROI not TCO; complement (not repeat) Dell skill sets; deep industry knowledge. `[ps=4]`
-- [OBS-002] Buyer dissatisfaction with IT service providers still high. `[ps=3]`
-- [OBS-005] CXO discomfort with value propositions of IT service providers. `[ps=3]`
-- [OBS-013] Motivating consulting staff now that careers aren't what they used to be. `[ps=3]`
-- [OBS-022] HP named as a competitive threat. `[ps=3]`
+- [OBS-033] Partner behaviors tied to solution focus (package vs custom) along risk and tactical/strategic axes. `[ps=4]`
+- [OBS-021] Linux named as a threat to services providers. `[ps=3.5]`
 - [OBS-025] Stage 1: Embrace every possible partner in-country; use partners to sell/install/support; on-site service personnel negligible. `[ps=3]`
 - [OBS-027] Stage 3: Build out service organization significantly; take more control of client implementations; dramatically cull partner count. `[ps=3]`
-- [OBS-030] Services ecosystem mapped on 'magnitude of effort on customer' vs 'nature of project' (tactical/strategic): Tech Support, Upgrades, Traditional Implementations, BPO/BTO, Hosted Apps, Strategic Consulting. `[ps=3]`
-- [OBS-033] Partner behaviors tied to solution focus (package vs custom) along risk and tactical/strategic axes. `[ps=3]`
-- [OBS-015] Account control slipping from technology component providers to large integrators (Microsoft -> IBM). `[ps=2]`
-- [OBS-019] Make vs. Buy transition going back to 'make' — buyers seeking more value and commoditization. `[ps=2]`
+- [OBS-028] Stage 4: Drop most partners except those developing add-on modules/products; focus on extraordinary complementary capabilities. `[ps=3]`
+- [OBS-004] Integrators seeing no movement in large, long-timeframe work. `[ps=0]`
+- [OBS-010] Marketing of services is a key PSO issue. `[ps=0]`
+- [OBS-011] Virtuous cycle: Bench strength + intellectual property + marketing. `[ps=0]`
+- [OBS-016] Global restructuring of service operations. `[ps=0]`
+- [OBS-024] Europe and Asia ABM named as threat. `[ps=0]`
+- [OBS-029] Open question to Dell: 'Where is Dell in this continuum?' `[ps=0]`
+- [OBS-002] Buyer dissatisfaction with IT service providers still high. `[ps=-1]`
+- [OBS-003] Companies seeking lower-cost resources themselves (insourcing). `[ps=-1]`
+- [OBS-005] CXO discomfort with value propositions of IT service providers. `[ps=-1]`

@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.32
+prescience_mean: 4.55
 prescience_obs_count: 25
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Aberdeen field experience: enterprises that build uncontrolled standalone data marts end up with contradictory business rules and enterprise-crippling data requests `[ps=5]`
-- [OBS-002] Most enterprises have one or more inconsistent definitions for basic enterprise expression 'revenue' across systems `[ps=5]`
-- [OBS-007] Managing synchronization across data marts is critical; requires disciplined ETL and common data stewardship `[ps=5]`
-- [OBS-010] Aberdeen advocates RDBMS-based architecture over proprietary multidimensional databases for enterprise data marts; RDBMS provides flexibility and integration path `[ps=5]`
+- [OBS-003] Begin with one data mart addressing a single subject area that links into an RDBMS-driven enterprise whole `[ps=5]`
+- [OBS-004] Enterprise must work from high-level model and common business metrics before building individual data marts `[ps=5]`
+- [OBS-006] Involve end users throughout design; data marts must reflect business drivers embedded in end-user behavior `[ps=5]`
 - [OBS-011] Standalone data marts: frequently commandeered by business units; adequately answer short-term objectives but prove shortsighted; risk of contradictory business rules `[ps=5]`
-- [OBS-013] RDBMS-driven technology is the preferred foundation; parallel-scalable hardware and RDBMS combine to create enterprise-capable warehouse platform `[ps=5]`
-- [OBS-021] Aberdeen identifies distinct data mart themes: sales/marketing, financial, manufacturing, supply chain — each requiring subject-specific modeling with common enterprise metrics `[ps=5]`
-- [OBS-023] Data transformation specialists (Prism Solutions et al.) provide critical ETL capabilities; short-term consulting engagements with suppliers a viable jump-start strategy `[ps=5]`
+- [OBS-014] Enterprise policy of encouraged fragmentation could be disastrous for the business; competitive disadvantage from incompatible data marts `[ps=5]`
 - [OBS-025] Proprietary multidimensional database technologies optimize for domain-specific queries but create proprietary lock-in; RDBMS preferred for enterprise integration `[ps=5]`
-- [OBS-003] Begin with one data mart addressing a single subject area that links into an RDBMS-driven enterprise whole `[ps=4]`
-- [OBS-004] Enterprise must work from high-level model and common business metrics before building individual data marts `[ps=4]`
 - [OBS-005] Use iterative method of building a road map for the enterprise to follow; each data mart funds the next `[ps=4]`
-- [OBS-006] Involve end users throughout design; data marts must reflect business drivers embedded in end-user behavior `[ps=4]`
+- [OBS-007] Managing synchronization across data marts is critical; requires disciplined ETL and common data stewardship `[ps=4]`
 - [OBS-008] Use Rapid Application Deployment to maintain business momentum; demonstrate ROI early to secure continued funding `[ps=4]`
-- [OBS-012] Early attempts at monolithic enterprise-wide warehouses failed due to rapidly changing business dynamics toppling top-down models `[ps=4]`
-- [OBS-014] Enterprise policy of encouraged fragmentation could be disastrous for the business; competitive disadvantage from incompatible data marts `[ps=4]`
-- [OBS-015] Enterprises that followed integrated model begin generating ROI that underwrites subsequent data mart efforts; project-by-project experience creates compounding value `[ps=4]`
-- [OBS-016] IS executives must build data access systems that reflect business drivers embedded in end-user behavior; IT-driven warehouses miss this requirement `[ps=4]`
-- [OBS-017] Aberdeen predicts integrated data mart approach (subject-by-subject building toward enterprise warehouse) will prove superior to standalone or top-down approaches `[ps=4]`
-- [OBS-018] Hub-and-spoke data warehouse architecture (matching Aberdeen's integrated model) became the dominant enterprise BI pattern through 2000s; standalone data marts caused exactly the fragmentation Aberdeen warned about `[ps=4]`
+- [OBS-010] Aberdeen advocates RDBMS-based architecture over proprietary multidimensional databases for enterprise data marts; RDBMS provides flexibility and integration path `[ps=4]`
 - [OBS-019] Aberdeen: enterprises moving away from integrated spirit will squander ROI and be ill-prepared for competitive battles `[ps=4]`
-- [OBS-020] 'Data swamp' problem became widespread by 2013-2015 as unmanaged data lakes replicated exactly the fragmentation Aberdeen warned about; data governance and data catalog tools emerged to address this `[ps=4]`
-- [OBS-022] 'Factory ready' data infrastructure requires: parallel-scalable hardware, RDBMS, ETL tools, and data quality/transformation capabilities before data mart build `[ps=4]`
-- [OBS-024] Global trading, global risk assessment, and competitive intelligence needs cited as primary business drivers accelerating data mart adoption in 1996 `[ps=4]`
-- [OBS-009] NCR, Tandem, and Prism Solutions positioned as providers of industry-specific data warehouse templates and short-term consulting engagements `[ps=3]`
+- [OBS-001] Aberdeen field experience: enterprises that build uncontrolled standalone data marts end up with contradictory business rules and enterprise-crippling data requests `[ps=-1]`
+- [OBS-002] Most enterprises have one or more inconsistent definitions for basic enterprise expression 'revenue' across systems `[ps=-1]`
+- [OBS-009] NCR, Tandem, and Prism Solutions positioned as providers of industry-specific data warehouse templates and short-term consulting engagements `[ps=-1]`
+- [OBS-012] Early attempts at monolithic enterprise-wide warehouses failed due to rapidly changing business dynamics toppling top-down models `[ps=-1]`
+- [OBS-013] RDBMS-driven technology is the preferred foundation; parallel-scalable hardware and RDBMS combine to create enterprise-capable warehouse platform `[ps=-1]`
+- [OBS-015] Enterprises that followed integrated model begin generating ROI that underwrites subsequent data mart efforts; project-by-project experience creates compounding value `[ps=-1]`
+- [OBS-016] IS executives must build data access systems that reflect business drivers embedded in end-user behavior; IT-driven warehouses miss this requirement `[ps=-1]`
+- [OBS-017] Aberdeen predicts integrated data mart approach (subject-by-subject building toward enterprise warehouse) will prove superior to standalone or top-down approaches `[ps=-1]`
+- [OBS-018] Hub-and-spoke data warehouse architecture (matching Aberdeen's integrated model) became the dominant enterprise BI pattern through 2000s; standalone data marts caused exactly the fragmentation Aberdeen warned about `[ps=-1]`
+- [OBS-020] 'Data swamp' problem became widespread by 2013-2015 as unmanaged data lakes replicated exactly the fragmentation Aberdeen warned about; data governance and data catalog tools emerged to address this `[ps=-1]`
+- [OBS-021] Aberdeen identifies distinct data mart themes: sales/marketing, financial, manufacturing, supply chain — each requiring subject-specific modeling with common enterprise metrics `[ps=-1]`
+- [OBS-022] 'Factory ready' data infrastructure requires: parallel-scalable hardware, RDBMS, ETL tools, and data quality/transformation capabilities before data mart build `[ps=-1]`
+- [OBS-023] Data transformation specialists (Prism Solutions et al.) provide critical ETL capabilities; short-term consulting engagements with suppliers a viable jump-start strategy `[ps=-1]`
+- [OBS-024] Global trading, global risk assessment, and competitive intelligence needs cited as primary business drivers accelerating data mart adoption in 1996 `[ps=-1]`

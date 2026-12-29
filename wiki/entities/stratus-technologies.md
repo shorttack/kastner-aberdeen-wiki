@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1975-present"
 occurrence_count: 4
-prescience_max: 0.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- weak / niche ('Stratus Radio') `[ps=0]` — [[study-marathon-d186ab]]
+- weak / niche ('Stratus Radio') `[ps=5]` — [[study-marathon-d186ab]]

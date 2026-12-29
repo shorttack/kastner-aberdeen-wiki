@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 3.81
 prescience_obs_count: 30
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] as400_y2k_transition_successful `[ps=5]`
 - [OBS-011] no_silver_bullet_y2k_solution `[ps=5]`
-- [OBS-017] as400_rebranded_iseries_2000 `[ps=5]`
-- [OBS-019] replacing_working_systems_rare `[ps=5]`
-- [OBS-024] programmers_hardcoded_19_in_year_dates `[ps=5]`
-- [OBS-025] different_applications_use_different_date_coding `[ps=5]`
-- [OBS-030] y2k_did_accelerate_some_platform_consolidation `[ps=5]`
-- [OBS-001] os400_v3_year_2000_safe `[ps=4]`
-- [OBS-004] developing_vulnerability_assessment_software `[ps=4]`
-- [OBS-009] y2k_leadership_will_increase_user_loyalty `[ps=4]`
-- [OBS-012] no_single_fix_confirmed_massive_industry_effort `[ps=4]`
-- [OBS-014] y2k_costs_must_be_expensed_not_capitalized `[ps=4]`
-- [OBS-015] requires_senior_executive_and_mis_management `[ps=4]`
-- [OBS-018] scarce_and_increasing_cost_of_resources `[ps=4]`
-- [OBS-026] making_customers_aware_of_y2k_issues `[ps=4]`
+- [OBS-015] requires_senior_executive_and_mis_management `[ps=5]`
+- [OBS-020] continuously_surfacing_problems `[ps=5]`
 - [OBS-028] enterprise_finds_predicament_larger_every_time `[ps=4]`
-- [OBS-003] requested_isv_compliance_statements `[ps=3]`
+- [OBS-008] doing_all_that_hw_supplier_can_do `[ps=3]`
+- [OBS-009] y2k_leadership_will_increase_user_loyalty `[ps=3]`
 - [OBS-016] as400_as_migration_safe_haven `[ps=3]`
-- [OBS-021] y2k_embedded_systems_chips_unexpected `[ps=3]`
-- [OBS-027] other_hw_suppliers_unsure_reluctant_to_act `[ps=2]`
-- [OBS-029] y2k_safe_haven_will_attract_migrations `[ps=2]`
+- [OBS-023] required_manual_date_input_after_jan_1_2000 `[ps=2.5]`
 - [OBS-002] published_compliant_software_list `[ps=0]`
 - [OBS-005] recruiting_y2k_professional_service_orgs `[ps=0]`
 - [OBS-006] 1940_to_2039 `[ps=0]`
 - [OBS-007] publicly_released_date_calculation_algorithms `[ps=0]`
+- [OBS-013] impact_different_for_each_enterprise `[ps=0]`
+- [OBS-022] os400_pre_v3_returned_ambiguous_year_dates `[ps=0]`
+- [OBS-027] other_hw_suppliers_unsure_reluctant_to_act `[ps=0]`
+- [OBS-001] os400_v3_year_2000_safe `[ps=-1]`
+- [OBS-003] requested_isv_compliance_statements `[ps=-1]`
+- [OBS-004] developing_vulnerability_assessment_software `[ps=-1]`
+- [OBS-010] as400_y2k_transition_successful `[ps=-1]`
+- [OBS-012] no_single_fix_confirmed_massive_industry_effort `[ps=-1]`
+- [OBS-014] y2k_costs_must_be_expensed_not_capitalized `[ps=-1]`
+- [OBS-017] as400_rebranded_iseries_2000 `[ps=-1]`
+- [OBS-018] scarce_and_increasing_cost_of_resources `[ps=-1]`
+- [OBS-019] replacing_working_systems_rare `[ps=-1]`
+- [OBS-021] y2k_embedded_systems_chips_unexpected `[ps=-1]`

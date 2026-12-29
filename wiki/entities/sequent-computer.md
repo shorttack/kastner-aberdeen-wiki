@@ -13,7 +13,7 @@ successor: "IBM (acquired 1999 for $810M)"
 years_active: "1983-1999"
 occurrence_count: 27
 prescience_max: 5.0
-prescience_mean: 3.41
+prescience_mean: 4.02
 prescience_obs_count: 62
 ---
 
@@ -41,23 +41,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Sequent acquired by IBM for approximately $810M; NUMA technology integrated into IBM x-series servers `[ps=5]` — [[study-1996-sequent-38f0b1]]
+- Engineering elegance delivering scalability with minimal overhead and no application software changes `[ps=5]` — [[study-1996-sequent-38f0b1]]
+- Builds on Intel's highly competitive, highly economical microprocessors and SMP building-blocks `[ps=5]` — [[study-1996-sequent-38f0b1]]
 - Certifiable top-of-tier engineering is necessary but not sufficient for market survival: Sequent had the certified SD benchmark and the SAP NT Competence Center and still got absorbed by IBM — ecosystem gravity beat point-technical superiority. `[ps=5]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]
-- $354 million (fiscal 1993) `[ps=5]` — [[study-sequent-592620]]
-- At risk — financial losses and sub-$500M revenue make survival uncertain `[ps=5]` — [[study-sequent-592620]]
-- Confirmed risk — Sequent's financial fragility noted; acquired by IBM July 1999 for $810M due to inability to sustain independently `[ps=5]` — [[study-sequent-592620]]
-- Early price-performance leader; overtaken by DEC, HP, IBM by 1992 `[ps=4]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
+- Sequent solutions worth a close look for enterprise IS buyers; data-center-ready; technology investment protection validated `[ps=5]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- Server architecture must offer clear least-cost migration path for scaling `[ps=5]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- Sequent must continue delivering TPC benchmark proof points against competitors `[ps=5]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- The deal makes sense for both vendors and customers. It lets Sequent leverage R&D, while NCR gains channel opportunities for its products. `[ps=5]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
+- As people move to Baan, Oracle, and SAP applications, there is a clear separation of tasks between the database and the application, causing increasing demand for NT servers around our own high-end servers. `[ps=5]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
+- Good to 4 processors; fair to 8; few do more than 10 well; Sequent does very well `[ps=4]` — [[study-1996-sequent-38f0b1]]
 - Aimed at world's toughest commercial computing problems: OLTP, complex DSS, and messaging `[ps=4]` — [[study-1996-sequent-38f0b1]]
-- Builds on Intel's highly competitive, highly economical microprocessors and SMP building-blocks `[ps=4]` — [[study-1996-sequent-38f0b1]]
-- 8-way and beyond NT systems: high-margin, low-volume; primarily for decision support, data warehousing, and consolidation servers `[ps=4]` — [[study-aberdeen-1996-digital-debunks-ntsmp-scalability-myth]]
-- Best-in-class SMP parallelism up to 30 processors `[ps=4]` — [[study-sequent-592620]]
-- Under-$500-million size; financial losses; lack of long-term profitability `[ps=4]` — [[study-sequent-592620]]
-- Fusion technology: SMP + MPP + commodity servers; experience-driven solutions; best-of-breed RDBMS packaging `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
-- Sequent acquired by IBM for $810M in July 1999; product roadmap collapsed before acquisition; NUMA-Q discontinued `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
-- Server architecture must offer clear least-cost migration path for scaling `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
-- Sequent must continue delivering TPC benchmark proof points against competitors `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- NUMA-Q will extend Intel-standard to well beyond even traditional mainframes while preserving software investments `[ps=4]` — [[study-1996-sequent-38f0b1]]
+- Positioning NT on Intel for early adopters while maintaining UNIX leadership `[ps=4]` — [[study-sequent-592620]]
+- At risk — financial losses and sub-$500M revenue make survival uncertain `[ps=4]` — [[study-sequent-592620]]
+- Sequent will continue to differentiate and deliver large-scale user value over next few years `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- Supplier must have clear roadmap to leverage technology advantages in future `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
 - Not confirmed — Sequent SMP was technically sound but company acquired by IBM 1999 for $810M before achieving enterprise dominance `[ps=4]` — [[study-sequent-sap-sequen~1-7f70e4]]
-- As people move to Baan, Oracle, and SAP applications, there is a clear separation of tasks between the database and the application, causing increasing demand for NT servers around our own high-end servers. `[ps=4]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
-- IBM acquired Sequent Computer Systems in July 1999 for approximately $810 million — validating Kastner"s 1997 flag that Sequent needed to broaden its product line or risk being consumed by the commodity market. `[ps=4]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
+- There is no downside for Sequent customers because the NCR boxes do tough work in tough places. It is also an indication that Sequent is serious about a broad line of products and is not cutting corners for an increasingly commodity marketplace. `[ps=3.5]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
+- Will be a benchmark for high-end commercial computing leadership into the 21st century `[ps=3]` — [[study-1996-sequent-38f0b1]]
 - Right about the arc even when recommending a box history would obsolete: Aberdeen called R/3's dominance in 1993 and never walked it back, and correctly named HP as the platform that would win the 1990s Unix tier. `[ps=3]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]
 - The archive correctly certified Sequent as the top of tier 3 but didn't reckon with how quickly SMP engineering credibility could evaporate into an $810M IBM acquisition before achieving enterprise dominance. `[ps=3]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]

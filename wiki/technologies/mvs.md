@@ -12,7 +12,7 @@ era: "1974-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
 occurrence_count: 5
-prescience_max: 2.0
+prescience_max: 1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Old proprietary OS (MVS, VMS) do not matter for new platform decisions `[ps=2]` — [[study-software-market-safegu~1-ea7453]]
+- Old proprietary OS (MVS, VMS) do not matter for new platform decisions `[ps=1]` — [[study-software-market-safegu~1-ea7453]]
 - living `[ps=0]` — [[study-199x-y2k-live-dead-wounded-platforms-835ea1]]

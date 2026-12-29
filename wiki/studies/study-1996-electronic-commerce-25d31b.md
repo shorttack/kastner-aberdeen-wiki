@@ -16,11 +16,11 @@ source_file: "Archive-1/1996 Electronic Commerce.docx"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.6
+prescience_mean: 4.38
 prescience_obs_count: 19
 ---
 
@@ -53,22 +53,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-015] True paradigm shift; will forever alter society and IT use `[ps=5]`
-- [OBS-017] Fine-granularity individual personality; dynamic personalized catalogs `[ps=5]`
+- [OBS-005] Buy integrated EC architecture `[ps=5]`
+- [OBS-008] Rapid but not overnight; exceptions see explosive growth `[ps=5]`
+- [OBS-012] Fast evolving but presently imprecise `[ps=5]`
+- [OBS-016] Hallmark of EC IT over at least next decade `[ps=5]`
+- [OBS-001] $7.2 billion `[ps=4]`
 - [OBS-006] Majority of B2C companies will have 1st or 2nd gen EC by ~1999 `[ps=4]`
-- [OBS-008] Rapid but not overnight; exceptions see explosive growth `[ps=4]`
-- [OBS-019] Our electronic commerce research indicates significant IT investments totaling over $7.2 billion are planned over the next three years for information technology used for Internet electronic commerce systems. `[ps=4]`
-- [OBS-005] Buy integrated EC architecture `[ps=3]`
-- [OBS-011] Strong internal Intranet required `[ps=3]`
-- [OBS-013] 4GL/CASE tools generating Java `[ps=3]`
-- [OBS-014] Authentication; encryption; firewalls; password control `[ps=3]`
-- [OBS-018] CGI being replaced by ORBs and gateways `[ps=2]`
-- [OBS-001] $7.2 billion `[ps=0]`
+- [OBS-015] True paradigm shift; will forever alter society and IT use `[ps=4]`
+- [OBS-017] Fine-granularity individual personality; dynamic personalized catalogs `[ps=3]`
 - [OBS-002] B2B; B2C; C2C `[ps=0]`
 - [OBS-003] EDI for purchase orders/invoices `[ps=0]`
 - [OBS-004] Decision support / data warehousing `[ps=0]`
 - [OBS-007] [UNVERIFIED] `[ps=0]`
 - [OBS-009] [UNVERIFIED] `[ps=0]`
 - [OBS-010] Hidden by competitive secrecy `[ps=0]`
-- [OBS-012] Fast evolving but presently imprecise `[ps=0]`
-- [OBS-016] Hallmark of EC IT over at least next decade `[ps=0]`
+- [OBS-011] Strong internal Intranet required `[ps=-1]`
+- [OBS-013] 4GL/CASE tools generating Java `[ps=-1]`
+- [OBS-014] Authentication; encryption; firewalls; password control `[ps=-1]`
+- [OBS-018] CGI being replaced by ORBs and gateways `[ps=-1]`
+- [OBS-019] Our electronic commerce research indicates significant IT investments totaling over $7.2 billion are planned over the next three years for information technology used for Internet electronic commerce systems. `[ps=-1]`

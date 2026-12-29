@@ -12,7 +12,7 @@ era: "1997-2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 0.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
+- Well-engineered for ease of use; 16-bit; lacks automated scheduling; not yet enterprise messaging server-class `[ps=3]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
 - $130 `[ps=0]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
 - $30/month including first 25 transactions at $0.45 each additional `[ps=0]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]
-- Well-engineered for ease of use; 16-bit; lacks automated scheduling; not yet enterprise messaging server-class `[ps=0]` — [[study-1997-the-ec-company-not-your-father-s-edi-c1ebff]]

@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - 40% of IT budget dedicated to application integration; SOA positioned as solution `[ps=3]` — [[study-soa-governance-626545]]
-- SOA Lite: ~50% of companies; Enterprise SOA: ~30%; ERP SOA: ~20% `[ps=2]` — [[study-soa-governance-626545]]
+- SOA Lite: ~50% of companies; Enterprise SOA: ~30%; ERP SOA: ~20% `[ps=-1]` — [[study-soa-governance-626545]]

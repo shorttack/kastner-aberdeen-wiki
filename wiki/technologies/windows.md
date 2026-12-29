@@ -13,7 +13,7 @@ lifecycle_at_study: "[DEFERRED]"
 lifecycle_current: "[DEFERRED]"
 occurrence_count: 55
 prescience_max: 5.0
-prescience_mean: 3.46
+prescience_mean: 3.89
 prescience_obs_count: 470
 ---
 
@@ -39,23 +39,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- For the cost-conscious organization, capital costs often in the range of $500-$1000/user for modern communications functionality can be converted into a period cost of $40-$50/user/month through a hosted service from any number of service providers. `[ps=5]` — [[study-ba-uc-pb-3704-82afab]]
+- In this Benchmark report the Best-in-Class, when compared to the rest of the sample had superior performance: `[ps=5]` — [[study-ba-uc-pb-3704-82afab]]
+- Clearly, the industry average and laggards have recognized security as an important obstacle to the effective deployment of Unified Communications, but represent a greater opportunity for security education and technology adoption than the Best-in-Class. `[ps=5]` — [[study-ba-uc-pb-3704-82afab]]
+- Collaboration in work execution and Unified Communications further reveals how the Best-in-Class make solutions decisions. `[ps=5]` — [[study-ba-uc-pb-3704-82afab]]
 - Best in Class companies need to review their endpoint data protection plans to ensure that their processes and technologies address not only the loss or theft of endpoints and removable media devices, but also the following: the inadvertent or intentional misappropriation of sensitive data by authorized employees, and unauthorized or improper access of sensitive data by outsiders, employees, and c `[ps=5]` — [[study-endpointdp-bg-3717-8ecfb0]]
-- So I bet it's {SD Memory Card] more than $25 for 128 megs, but then again, prices should have come down." (Boston male) `[ps=5]` — [[study-iha-full-report---draft-jul-28-41de81]]
-- "Well, whatever it sells for, if it's $100, I'm sure I could get it for $60 or $70 on the Internet somewhere." (San Diego female) `[ps=5]` — [[study-iha-full-report---draft-jul-28-41de81]]
-- Maybe I'd pay $30 for it." (Boston female) `[ps=5]` — [[study-iha-full-report---draft-jul-28-41de81]]
-- "If I got the one gigabyte, which is more like what I need, I'd pay $19.95. [LAUGHTER] I'm serious. `[ps=5]` — [[study-iha-full-report---draft-jul-28-41de81]]
-- "Not a great deal more because that's really not so unique. $25, tops." (Boston male) `[ps=5]` — [[study-iha-full-report---draft-jul-28-41de81]]
-- Aberdeen’s Enterprise Mobile Adoption Report of October 2006 shows companies are planning for substantial growth in their mobile devices. (Figure 4) The trend highlights growing adoption from voice-only phones to more complex devices with data applications that require more support and security. `[ps=5]` — [[study-mobility-management-jb-3822-93c2b3]]
-- 94% of organizations expect to increase bandwidth, 6% expect it to stay the same, none expect bandwidth requirements to decline `[ps=5]` — [[study-ra-wan-pb-3854-d0b6ab]]
-- Converging voice & data is a key capability for 88% of Best-in-Class, 65% of Others `[ps=5]` — [[study-ra-wan-pb-3854-d0b6ab]]
-- The combined HP/Compaq will have one-third of its $87 billion in revenues in what HP calls “access devices,” which include desktop PCs, laptops and notebooks, and personal digital assistants (PDAs) such as iPaq and Jornada. `[ps=4]` — [[study-09010005-d36601]]
-- We estimate Compaq and HP lost over $300 million on PCs in calendar Q2 this year alone — the kind of red-ink bath that gets serious boardroom attention — even while losing market share. `[ps=4]` — [[study-09010005-d36601]]
-- All Best-in-Class organizations measure their communications service availability, audio quality and capacity performance in real-time or on a daily basis `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
-- As well, the Best-in-Class have made these investments in consistently larger measure than the average and substantially larger measure than the laggards: audio, video and web conferencing (60% more), Instant Messaging and Presence (70% more) and Mobility (27% more). `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
-- s shown in figure 2, the adoption of Unified Communications solutions is primarily driven by needs for increase in employee productivity, improved collaboA ration within the organization, and better responsiveness to customer needs. `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
+- In addition to the Best in Class actions, companies should also evaluate their processes to ensure they effectively accomplish the following: `[ps=5]` — [[study-endpointdp-bg-3717-8ecfb0]]
+- Third world demand for Microsoft software surprisingly high due to job-skill development `[ps=5]` — [[study-kastner-letter-to-craig-barrett-intel-2008-1ea221]]
+- It is no wonder that escalating wireless expenses is** _“The most significant chal-_ **reported as a top priority for 64% of our** _lenge is managing inventory on a daily basis. `[ps=5]` — [[study-mobility-management-jb-3822-93c2b3]]
+- Managing escalating wireless expenses is a top priority for 64% of our respondents, but supporting devices is a close second priority for 57% of our respondents. (Figure 1) So cost management is only part of the challenge. `[ps=5]` — [[study-mobility-management-jb-3822-93c2b3]]
+- For Best in Class enterprises, look at tools that can enhance capabilities and performance for sourcing and security. `[ps=5]` — [[study-mobility-management-jb-3822-93c2b3]]
+- Standardization and reduction of the range of choices is critical to achieving Best in Class performance. `[ps=5]` — [[study-mobility-management-jb-3822-93c2b3]]
+- In this benchmark report the Best-in-Class, when compared to the rest of the population had superior performance: `[ps=5]` — [[study-ra-wan-pb-3854-d0b6ab]]
+- Through inefficient processes to manage and process telecom expenses causing late payment penalties, high frequency of service provider billing errors, incomplete comparative benchmarking of sourcing, and inadequate visibility into spend, many organizations are clearly missing opportunities to reduce telecom expenses by as much as 10% of their spend. `[ps=5]` — [[study-ra-wan-pb-3854-d0b6ab]]
+- Clearly, methods for integrating the device into the existing management and operational methods and tools are key for the Best-in-Class. `[ps=5]` — [[study-ra-wan-pb-3854-d0b6ab]]
+- 48% of organizations will be implementing new Unified Communications solutions within next 12 months `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
+- Yet, despite the evidence of extensive penetration of sophisticated applications throughout this market there is still plenty of growth available: 48% of respondents expect to implement technology solutions for Unified Communications within the next twelve months, and there are new capabilities emerging in virtually every category of Unified Communications applications. `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
 - The Best-in-Class see security as a greater challenge for the information infrastructure of the entire organization and are developing enterprise-wide policies to address that business need. `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
-- Sixty-seven percent of the Best-in-Class organizations see security as the biggest challenge and an even higher proportion of the Best-in-Class (82%) are developing enterprise-wide security policies to address this issue. `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
-- Unified security policy is also a major component of 94% of the Best-in-Class Unified Communications strategy (figure 4). `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
-- Clearly, the industry average and laggards have recognized security as an important obstacle to the effective deployment of Unified Communications, but represent a greater opportunity for security education and technology adoption than the Best-in-Class. `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
-- Figure 2 shows 72% of survey respondents selecting user productivity as the top factor driving Unified Communications adoption; `[ps=4]` — [[study-ba-uc-pb-3704-82afab]]
+- The Best-in-Class who have successes in executing contactless process optimization must aggressively pursue the differentiation process by enabling contactless solutions in all store locations that are suitable for implementation. `[ps=4]` — [[study-clpbenchmark-3708-63ff3f]]
+- Best in Class companies are better able to assess their endpoint compliance to data privacy and security policy through the enhanced auditing and report management of endpoint data protection solutions `[ps=4]` — [[study-endpointdp-bg-3717-8ecfb0]]
+- A number of organizations have some data protection solutions in place, but, by and large, companies across the board agree that they need to improve their solutions to do a better job of addressing data and intelligence loss risks (Figure 2). `[ps=4]` — [[study-endpointdp-bg-3717-8ecfb0]]
+- NT Backoffice is a $500 million (US) business `[ps=4]` — [[study-fdic-washington-cs-1995-e3de67]]

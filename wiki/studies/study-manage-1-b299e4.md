@@ -16,11 +16,11 @@ source_file: "MANAGE~1.DOC"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.5
+prescience_max: 2.0
+prescience_mean: null
 prescience_obs_count: 23
 ---
 
@@ -51,26 +51,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] 150+ countries `[ps=4]`
-- [OBS-008] Greater adoption predicted over next 5 years `[ps=4]`
-- [OBS-009] Early contracts widely considered failures `[ps=4]`
-- [OBS-012] Facilities-based end-to-end providers have market advantage `[ps=4]`
-- [OBS-013] Many original experiences disappointing; second contracts written defensively `[ps=4]`
-- [OBS-022] 1980: voice VPN; 1985: data VPN; 1988: outsourced networks; 1990s: managed services `[ps=4]`
-- [OBS-023] Global enterprises avoid coordinating last-mile with each local telco in every country `[ps=4]`
-- [OBS-016] Switched Virtual Circuits and bandwidth-on-demand identified as future trends `[ps=3]`
-- [OBS-017] Major network outsourcer taking complete control of network assets and personnel `[ps=3]`
-- [OBS-021] Computer traffic typically uses about 10% of network capacity `[ps=1]`
+- [OBS-004] $1.4 trillion (CAGR 19.5%) `[ps=2]`
+- [OBS-016] Switched Virtual Circuits and bandwidth-on-demand identified as future trends `[ps=1]`
 - [OBS-001] $563 billion `[ps=0]`
 - [OBS-002] $8.5 billion `[ps=0]`
 - [OBS-003] $36 billion `[ps=0]`
-- [OBS-004] $1.4 trillion (CAGR 19.5%) `[ps=0]`
 - [OBS-005] $2000-$5000 per month per connection `[ps=0]`
 - [OBS-006] 10:1 (access to backbone) `[ps=0]`
+- [OBS-008] Greater adoption predicted over next 5 years `[ps=0]`
 - [OBS-010] Cost reduction plus improved functionality `[ps=0]`
 - [OBS-011] 25% of end users surveyed cited pay-as-you-go as deciding factor `[ps=0]`
+- [OBS-012] Facilities-based end-to-end providers have market advantage `[ps=0]`
 - [OBS-014] Network Connectivity, Applications, Hardware, Remote Access, Network Security `[ps=0]`
 - [OBS-015] Voice VPN, Data VPN, IP-based VPN (intranet/extranet) `[ps=0]`
 - [OBS-018] Global facilities-based data service provider with end-to-end network coverage `[ps=0]`
 - [OBS-019] Offers customer-configurable committed information rate (CIR) parameters `[ps=0]`
 - [OBS-020] Will Frame Relay and ATM prevail or will IP-based services win long term? `[ps=0]`
+- [OBS-007] 150+ countries `[ps=-1]`
+- [OBS-009] Early contracts widely considered failures `[ps=-1]`
+- [OBS-013] Many original experiences disappointing; second contracts written defensively `[ps=-1]`
+- [OBS-017] Major network outsourcer taking complete control of network assets and personnel `[ps=-1]`
+- [OBS-021] Computer traffic typically uses about 10% of network capacity `[ps=-1]`
+- [OBS-022] 1980: voice VPN; 1985: data VPN; 1988: outsourced networks; 1990s: managed services `[ps=-1]`
+- [OBS-023] Global enterprises avoid coordinating last-mile with each local telco in every country `[ps=-1]`

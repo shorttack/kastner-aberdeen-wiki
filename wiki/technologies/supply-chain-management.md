@@ -13,8 +13,8 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "unknown"
 occurrence_count: 69
 prescience_max: 5.0
-prescience_mean: 3.68
-prescience_obs_count: 382
+prescience_mean: 4.05
+prescience_obs_count: 383
 ---
 
 # Supply Chain Management (SCM)
@@ -42,20 +42,20 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Best-in-class enterprises are leveraging real-time process and equipment condition information and diagnostics to detect and predict failures. `[ps=5]` — [[study-1q06-asset-20management-e1ca0f]]
 - The merchandising infrastructure of the 21st century is enabled by best-in-class applications that combine predictive forecasting and advanced analytics. `[ps=5]` — [[study-abra-market-to-order-retail-090204-5ba5a7]]
 - In fact, in the typical e-sourcing program 20% to 25% of savings negotiated online remains unrealized. `[ps=5]` — [[study-bvr-spendcompmgmt-121704b-e31821]]
-- SAP integrated SCM modules; Oracle acquired Siebel and supply chain vendors; SCM became standard ERP pillar by 2005 `[ps=5]` — [[study-decision-maker-erp-services-805ce8]]
+- ERP is heading toward and evolving into Supply Chain Management `[ps=5]` — [[study-decision-maker-erp-services-805ce8]]
 - All told, aftermarket service and parts account for 20% to 30% of revenues and about 40% of profits for most manufacturers. `[ps=5]` — [[study-dtp-2005-research-agenda-012705a-8d9c59]]
 - These factors will make the initial uptake of GPRS extremely low, potentially less than 5% of current GSM subscribers in these territories. `[ps=5]` — [[study-eurowiress-13e05b]]
-- Currently more than 40% of DoCoMo’s subscribers use the i-mode system. `[ps=5]` — [[study-eurowiress-13e05b]]
-- The benefits from outsourcing application development and maintenance map well to the chief drivers or pressures (Figure 3), which are reducing IT operating costs and the desire to have internal IT focus more heavily on strategic tasks. `[ps=5]` — [[study-outsourcing-adm-864c88]]
-- 2. _Know where your IT organization excels ─ and where it doesn’t._ Most Industry Average and Best in Class enterprises retain the most strategic functions associated with application development and maintenance, such as project management, business process optimization, and systems architecture. `[ps=5]` — [[study-outsourcing-adm-864c88]]
+- However, the responses to those challenges ─ especially the top two ─echo a key finding from Aberdeen’s July 2006 benchmark report, _The Business Value of IT Outsourcing:_ Achieving the goals of IT outsourcing sometimes requires stronger management of providers. `[ps=5]` — [[study-outsourcing-adm-864c88]]
 - Building on these findings, this report will focus on the increasing reliance best-in-class retailers place on analytics and business process management to better understand the dynamics of their mix of merchandise, locations, and customers. `[ps=5]` — [[study-q206-bisurvey-pr-9ea4ac]]
-- Although the technical basis for breaches and vulnerabilities must be part of the program, it is the actions that can be taken, including self-management, mitigation, ignoring risks, and transfer of risks to third parties that are a distinctive hallmark of today’s best-in-class security governance programs. `[ps=5]` — [[study-ra-governance-jh-1e6241]]
-- Best-in-class companies are also extending Lean processes beyond manufacturing across both their internal and external supply chains, achieving even more dramatic results. `[ps=4]` — [[study-1q06-leanbenchmarkslick-8e7b1e]]
-- ||**4Q05**|| |---|---|---| |Agile IT Benchmark||This study correlates business performance results against agile IT| |||planning, delivery, and operational procedures, to provide insight into| |||why flexible IT is “best in class” for some firms, simply average for| |||others, and downright laggards for some. `[ps=4]` — [[study-2005-ee-aberdeen-research-calendar-082405-2b2250]]
-- Retention of talent is always an issue,| ||especially when 85% of employees report a likelihood of jumping ship| ||when the economy improves.| |Strategy for IT Change:|This study examines what laggards and leaders are doing to maximize| |Outsource, Renovate, Purchase,|near-term results on IT spending. `[ps=4]` — [[study-2005-ee-aberdeen-research-calendar-082405-2b2250]]
-- All told,| ||aftermarket service and parts account for 20% to 30% of revenues and| ||about 40% of profits for most manufacturers. `[ps=4]` — [[study-2005-ee-aberdeen-research-calendar-082405-2b2250]]
-- Although changes to manual A/P processes has been| ||slow across the board, a number of best-in-class firms are making| ||invoice reconciliation and payment a strategic component of their| ||financial and procurement strategies. `[ps=4]` — [[study-2005-ee-aberdeen-research-calendar-082405-2b2250]]
-- ||**1Q05**|| |---|---|---| |Closed Loop Corporate||This study will explore the strategies of best in class enterprises| |Performance Management||focused on how they drive continuous improvement and success| |Strategies:|The Key to Continuous|<br>through a closed-loop process of planning, objective setting, metric| |Success||determination, execution, and monitoring and analysis. `[ps=4]` — [[study-2005-ee-aberdeen-research-calendar-082405-2b2250]]
-- ||**2Q05**|| |---|---|---| |Best Practices in Sales &||Best practices case studies will profile best-in-class companies that are| |Operations Planning||effectively leveraging S&OP for strong performance improvement and| |||competitive advantage. `[ps=4]` — [[study-2005-ee-aberdeen-research-calendar-082405-2b2250]]
-- This research will highlight how best-in-class companies are| ||reconsidering traditional product strategies, managing emerging| ||‘manufacturing networks’, and how manufacturing leaders can help| ||drive inevitable change.| |Warehousing: Optimizing|Warehouse operations are caught between two seemingly conflicting| |Productivity and Flexibility|requirements: driving greater throughput while handli `[ps=4]` — [[study-2005-ee-aberdeen-research-calendar-082405-2b2250]]
-- Having achieved cost-cutting and productivity goals, best-in-class service organizations can dramatically impact company revenues with growth-oriented strategies, processes, and personnel. `[ps=4]` — [[study-2005-ee-aberdeen-research-calendar-082405-2b2250]]
+- Best in Class enterprises use formal strategic sourcing and e-sourcing processes to drive greater e-sourcing throughput, achieve higher than average savings, and provide greater value to the enterprise. `[ps=5]` — [[study-ra-advancedsourcing-3857-9ede9d]]
+- Best in Class enterprises use formal strategic sourcing and e-sourcing processes to drive greater e-sourcing throughput, achieve higher average savings, and provide greater value to the enterprise. `[ps=5]` — [[study-ra-advancedsourcing-3857-9ede9d]]
+- Best in Class enterprises outperform their peers in many fronts. `[ps=5]` — [[study-ra-advancedsourcing-3857-9ede9d]]
+- Best in Class enterprises are more disciplined in their management of the sourcing process and the supporting organization. `[ps=5]` — [[study-ra-advancedsourcing-3857-9ede9d]]
+- Best in Class companies, on the other hand, understand the risk of non-managed PCs and they are doing something about it – now. `[ps=5]` — [[study-ra-final-endpointnac-bg-3723-84f1e0]]
+- An important performance gauge of any network security product is overall satisfaction (Figure 17). `[ps=5]` — [[study-ra-final-endpointnac-bg-3723-84f1e0]]
+- Assessing endpoint compliance (Figure 18) is very important to understanding the big picture of risks in the enterprise. `[ps=5]` — [[study-ra-final-endpointnac-bg-3723-84f1e0]]
+- Best in Class companies have good visibility into the compliance of endpoints in their network `[ps=5]` — [[study-ra-final-endpointnac-bg-3723-84f1e0]]
+- Furthermore, best-in-class firms place a strong emphasis on standards and policies to ensure everyone in the organization understands what’s expected of them, and the role everyone plays in improving security performance. `[ps=5]` — [[study-ra-governance-jh-1e6241]]
+- To achieve optimization, best-in-class firms are placing more emphasis on governance (Figure 1). `[ps=5]` — [[study-ra-governance-jh-1e6241]]
+- Best-in-class firms in security governance practices are leveraging security programs for two distinct purposes: enabling business operations to function at full throttle, and mitigating business risk (Table 4). `[ps=5]` — [[study-ra-governance-jh-1e6241]]
+- However, if your company is not operating at best-in-class levels, the practitioners recommend starting there, and making sure an executive-level steering committee meets regularly. `[ps=5]` — [[study-ra-governance-jh-1e6241]]

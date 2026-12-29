@@ -19,9 +19,9 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
+prescience_max: 4.5
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # Statement of Work: Aberdeen-Maxtor MaXLine Marketing Program
@@ -34,10 +34,10 @@ _Published 2003, author **Aberdeen Group / Peter Kastner**, type **employer-reco
 
 ## Top observations
 
+- [OBS-003] Maxtor wants to avoid cannibalizing its existing higher-margin SCSI disk drive product families when offering lower-priced ATA drives `[ps=4.5]`
+- [OBS-002] Fundamental program element is to define a new market segment in the storage hierarchy between disk and tape — 'active archiving' or 'rapid/instant archiving' `[ps=4]`
+- [OBS-004] Maxtor wants to blunt efforts of competitors with different technology portfolios and competing market development agendas `[ps=0]`
 - [OBS-001] MaXLine products quietly announced September 9 2002; market development campaign initiated thereafter
-- [OBS-002] Fundamental program element is to define a new market segment in the storage hierarchy between disk and tape — 'active archiving' or 'rapid/instant archiving'
-- [OBS-003] Maxtor wants to avoid cannibalizing its existing higher-margin SCSI disk drive product families when offering lower-priced ATA drives
-- [OBS-004] Maxtor wants to blunt efforts of competitors with different technology portfolios and competing market development agendas
 - [OBS-005] Minimum 75 interviews across wide variety of vertical markets and enterprise sizes including face-to-face interviews
 - [OBS-006] Survey results and analysis report plus outline for Aberdeen white paper — both due May 2 2003
 - [OBS-007] Aberdeen grants Maxtor exclusive unrestricted royalty-free worldwide perpetual license to copy publish distribute the Executive White Paper

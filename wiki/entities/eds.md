@@ -12,9 +12,9 @@ status: "acquired"
 successor: "HP Enterprise Services (2008) -> DXC Technology (2017)"
 years_active: "Deferred Review"
 occurrence_count: 23
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 7
+prescience_obs_count: 8
 ---
 
 # EDS (Electronic Data Systems)
@@ -45,16 +45,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- EDS not focused on ERP; GM revenue dependency forcing diversification `[ps=4]` — [[study-erppsp~1-31f088]]
-- EDS second-largest independent services provider; $15.2B revenue; outsourcing and data management specialty; global `[ps=3]` — [[study-ntpspr~1-728dc3]]
+- EDS not focused on ERP; GM revenue dependency forcing diversification `[ps=3]` — [[study-erppsp~1-31f088]]
 - $15.2 billion total revenue; approximately one-third from single client (GM) `[ps=0]` — [[study-1999pr~1-c5516b]]
 - E-commerce only 2% of revenues in 1997 `[ps=0]` — [[study-ecpspr~1-4968bf]]
+- Aberdeen judges that the best IPSPs for NT-related services generally have technical heritage, naming EDS, CSS, Lockheed Martin, and Perot. `[ps=0]` — [[study-nt-professional-services-market-services-2a3241]]
 - $110 million contract for complex distributed human resources computer system for State of Florida `[ps=0]` — [[study-psk-litigate98-72601c]]
 - EDS sued Florida HRS for $46 million in unpaid bills; HRS countersued that EDS had failed to deliver `[ps=0]` — [[study-unisys-florida-hrs-expert-witness-tallah-5b4524]]
 - EDS and IBM both bid on the $200M Florida statewide human services application RFP; EDS was a losing bidder alongside Unisys. `[ps=0]` — [[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015]]
+- EDS second-largest independent services provider; $15.2B revenue; outsourcing and data management specialty; global `[ps=-1]` — [[study-ntpspr~1-728dc3]]
 - QA responsibility rests with 75+ solutions centers and SBUs; not mandated from corporate level; CM&P organization since 1988 develops guidelines and templates — [[study-ie-appendix-lane-qa-research-e594cb]]
 - PM2 (ISO-influenced project management 2nd generation) and SC3 (SEI-based system lifecycle 3rd iteration since 1988); neither CMM-certified nor ISO-compliant — [[study-ie-appendix-lane-qa-research-e594cb]]
 - More than 75 solutions centers plus strategic account groups and strategic business units — [[study-ie-appendix-lane-qa-research-e594cb]]
 - While standards adherence not always mandated internally it can be driven by customer requirements; many units use ISO or SEI-certified processes independently — [[study-ie-appendix-lane-qa-research-e594cb]]
-- Aberdeen judges that the best IPSPs for NT-related services generally have technical heritage, naming EDS, CSS, Lockheed Martin, and Perot. — [[study-nt-professional-services-market-services-2a3241]]
 - Florida cancelled $110M EDS contract for non-performance; precisely the technical areas Kastner predicted were inadequate — [[study-psk-litigation-b452e6]]

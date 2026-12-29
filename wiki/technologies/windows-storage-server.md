@@ -12,7 +12,7 @@ era: "2003-2004"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'end-of-life', 'notes': 'Microsoft Windows Storage Server 2003 reached end of extended support on July 14, 2015, following Windows Server 2003 EOL. No security updates available.', 'source': 'https://security.berkeley.edu/news/microsoft-windows-server-2003-end-life'}"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Dell chose Windows Storage Server 2003 over proprietary NAS OS to eliminate IT administrator learning curve `[ps=2]` — [[study-dell-storage-profile-2004]]
+- Dell chose Windows Storage Server 2003 over proprietary NAS OS to eliminate IT administrator learning curve `[ps=5]` — [[study-dell-storage-profile-2004]]

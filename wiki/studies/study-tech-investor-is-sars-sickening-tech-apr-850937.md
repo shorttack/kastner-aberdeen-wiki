@@ -16,11 +16,11 @@ source_file: "Tech-Investor-Is-SARS-sickening-tech-Apr.-10-2003.webarchive"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.33
+prescience_max: 4.0
+prescience_mean: 2.67
 prescience_obs_count: 8
 ---
 
@@ -53,11 +53,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] The US CHIPS and Science Act (signed Aug 9 2022, $52B semiconductor subsidies) explicitly targeted the China-manufacturing-concentration risk Kastner flagged in 2003; Apple shifted iPhone assembly diversification to India 2022-2024; TSMC committed to US and Japan fabs. `[ps=5]`
 - [OBS-001] Goods are moving freely, and we haven't seen changes in commodity spot prices, which might indicate a decrease in supply. `[ps=4]`
-- [OBS-003] This isn't the first time China has stiff-armed the world on a major global health issue. `[ps=4]`
-- [OBS-007] COVID-19 (2020) vividly validated Kastner's 2003 China-basket warning: factory shutdowns in Wuhan/Hubei early 2020 triggered severe global tech supply shocks; catalyzed the Biden/Trump era semiconductor CHIPS Act (2022), friend-shoring to Vietnam/India/Mexico, and TSMC Arizona fab buildout. `[ps=4]`
-- [OBS-002] Tech companies, which heretofore had rushed to outsource to China because of the quality and low cost, are now rethinking whether they can put all their high-tech eggs in the China basket. `[ps=2]`
+- [OBS-002] Tech companies, which heretofore had rushed to outsource to China because of the quality and low cost, are now rethinking whether they can put all their high-tech eggs in the China basket. `[ps=3]`
 - [OBS-006] First Albany analyst Auguste Richard cut his 2003 semiconductor revenue growth forecast from 8% to zero growth, blaming SARS and the Iraq war — saying SARS effects will be bigger than the war. `[ps=1]`
+- [OBS-003] This isn't the first time China has stiff-armed the world on a major global health issue. `[ps=0]`
 - [OBS-004] Intel canceled developer conferences in Beijing and Taipei because attendees were afraid to travel to the region; Sun postponed Shanghai conference; Motorola briefly closed a Singapore factory. `[ps=0]`
 - [OBS-005] Microchip Technology blamed SARS (among other factors) for its Q1 2003 earnings warning — SARS's first appearance in a public-company earnings call. `[ps=0]`
+- [OBS-007] COVID-19 (2020) vividly validated Kastner's 2003 China-basket warning: factory shutdowns in Wuhan/Hubei early 2020 triggered severe global tech supply shocks; catalyzed the Biden/Trump era semiconductor CHIPS Act (2022), friend-shoring to Vietnam/India/Mexico, and TSMC Arizona fab buildout. `[ps=-1]`
+- [OBS-008] The US CHIPS and Science Act (signed Aug 9 2022, $52B semiconductor subsidies) explicitly targeted the China-manufacturing-concentration risk Kastner flagged in 2003; Apple shifted iPhone assembly diversification to India 2022-2024; TSMC committed to US and Japan fabs. `[ps=-1]`

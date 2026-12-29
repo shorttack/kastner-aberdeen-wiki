@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "NCR Corporation (1997)"
 years_active: "1991-1996"
 occurrence_count: 7
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 10
 ---
@@ -39,9 +39,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- AT&T GIS/NCR is positioned around open systems spanning departmental WorldMark servers to Teradata decision support, using Unix and Intel rather than RISC. `[ps=4]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
 - AT&T GIS is the strongest company-wide on DSS issues and has especially deep retail and banking experience, but it is weak elsewhere. `[ps=3]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
-- Failure to properly manage Teradata for big customers resulted in backlash and opened data warehousing/complex DSS opportunities `[ps=3]` — [[study-ibm-rs6000-midran~1-88f049]]
 - AT&T GIS controls a Teradata installed base of roughly 400 large sites. `[ps=0]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
 - ~$7.0 billion `[ps=0]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
 - Revenues flat for several years; financial results running in the red `[ps=0]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
@@ -49,6 +47,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - August 1994: AT&T GIS announced plan to bring NT into enterprise with scalability, manageability, reliability, serviceability features `[ps=0]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
 - ~$4.2 billion `[ps=0]` — [[study-ibm-rs6000-midran~1-88f049]]
 - $1.2 billion in 1994 `[ps=0]` — [[study-ibm-rs6000-midran~1-88f049]]
+- AT&T GIS/NCR is positioned around open systems spanning departmental WorldMark servers to Teradata decision support, using Unix and Intel rather than RISC. `[ps=-1]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
+- Failure to properly manage Teradata for big customers resulted in backlash and opened data warehousing/complex DSS opportunities `[ps=-1]` — [[study-ibm-rs6000-midran~1-88f049]]
 - AT&T GIS achieved price/performance improvements in the new WorldMark Servers by using powerful 133-MHz Pentium P6 microprocessors. — [[study-at-t-s-computer-unit-spin-off-unveils-wo-b0cd21]]
 - The servers support data warehouses ranging from 10 Gbytes to more than 100 terabytes, according to Mark Hurd, VP of marketing for GIS. — [[study-at-t-s-computer-unit-spin-off-unveils-wo-b0cd21]]
 - Because of the decision to stop manufacturing PCs, the GIS unit will drop from 43,000 to 35,800 employees worldwide. — [[study-at-t-s-computer-unit-spin-off-unveils-wo-b0cd21]]

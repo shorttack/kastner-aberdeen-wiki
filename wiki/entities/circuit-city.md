@@ -12,9 +12,9 @@ status: "dissolved"
 successor: "Liquidated January 2009; brand revived as online-only retailer by Systemax 2016"
 years_active: "1949-2009"
 occurrence_count: 65
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 8
+prescience_obs_count: 10
 ---
 
 # Circuit City Stores, Inc.
@@ -37,16 +37,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Challenged by new S&C provider competition `[ps=4]` — [[study-2002-alternate-consumer-electronics-channels-ppliers-em-b9052b]]
-- Threatened; S&C providers have structural advantages over traditional CE channels `[ps=4]` — [[study-2002-alternate-consumer-electronics-channels-ppliers-em-b9052b]]
-- Industry observers say Circuit City also considering private-label addition `[ps=2]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
 - Filed Chapter 11 November 2008; liquidated all US stores March 2009 `[ps=0]` — [[study-2002-alternate-consumer-electronics-channels-ppliers-em-b9052b]]
 - Circuit City has bundled deal on eMachines T2200 including flat screen monitor `[ps=0]` — [[study-dct-weekly-2002-11-03-mx]]
+- Circuit City: $100 gift card after mail-in rebates; 0% interest financing for a year; Kastner expects more incentives as holiday nears `[ps=0]` — [[study-dct-weekly-2002-12-15-mx]]
 - Circuit City: $100 gift card on AMD desktop and notebook purchases `[ps=0]` — [[study-dct-weekly-2002-12-22-mx]]
 - Circuit City ended great deal on Sony RXA-842 (Athlon 2400+, 512 MB DDR, 80 GB HDD, DVD/CD-RW) at $750 on Saturday; Kastner notes this is the kind of deal expected right after Christmas `[ps=0]` — [[study-dct-weekly-2002-12-22-mx]]
+- Circuit City Online features customer reviews on all products; Kastner recommends checking reviews at Circuit City Online, CNet, or Dealtime.com for unbiased critiques before purchase `[ps=0]` — [[study-dct-weekly-2002-12-30-mx]]
 - Circuit City no longer sells any Sony PCs on its website; all Circuit City AMD Athlon bundled deals include $100 gift cards `[ps=0]` — [[study-dct-weekly-2003-01-19-mx]]
-- Circuit City: $100 gift card after mail-in rebates; 0% interest financing for a year; Kastner expects more incentives as holiday nears — [[study-dct-weekly-2002-12-15-mx]]
-- Circuit City Online features customer reviews on all products; Kastner recommends checking reviews at Circuit City Online, CNet, or Dealtime.com for unbiased critiques before purchase — [[study-dct-weekly-2002-12-30-mx]]
+- Challenged by new S&C provider competition `[ps=-1]` — [[study-2002-alternate-consumer-electronics-channels-ppliers-em-b9052b]]
+- Threatened; S&C providers have structural advantages over traditional CE channels `[ps=-1]` — [[study-2002-alternate-consumer-electronics-channels-ppliers-em-b9052b]]
+- Industry observers say Circuit City also considering private-label addition `[ps=-1]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
 - All Circuit City AMD Athlon bundled deals include $100 gift cards. Circuit City no longer sells any Sony PCs on its website. — [[study-dct-weekly-2003-01-19]]
 - Circuit City's flyer only featured four PCs this week. All Circuit City AMD Athlon bundled deals include $100 gift cards. — [[study-dct-weekly-2003-01-26]]
 - All Circuit City AMD Athlon bundled deals include $100 gift cards; Circuit City flyer featured only four PCs this week — [[study-dct-weekly-2003-01-26-mx]]

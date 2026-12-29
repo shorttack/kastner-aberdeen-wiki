@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Intel -> various -> Enghouse Systems"
 years_active: "1983-2020"
 occurrence_count: 4
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 12
 ---
@@ -26,10 +26,8 @@ prescience_obs_count: 12
 
 ## Top observations
 
-- Intel acquired Dialogic for $780 million in 1999 `[ps=5]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
-- Open platform / ecosystem enabler `[ps=3]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
-- Intel acquired Dialogic for approximately $780 million in 1999, validating Aberdeen's assessment of CT infrastructure value. `[ps=2]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
-- Will become the standard open CT middleware `[ps=1]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
+- Open platform / ecosystem enabler `[ps=4]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
+- Will become the standard open CT middleware `[ps=3]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
 - 2000000 `[ps=0]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
 - 2000 `[ps=0]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
 - 74 `[ps=0]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
@@ -38,3 +36,5 @@ prescience_obs_count: 12
 - Founding member `[ps=0]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
 - 2,000,000+ `[ps=0]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]
 - Alcatel, Ericsson, Rolm `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- Intel acquired Dialogic for approximately $780 million in 1999, validating Aberdeen's assessment of CT infrastructure value. `[ps=-1]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
+- Intel acquired Dialogic for $780 million in 1999 `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]

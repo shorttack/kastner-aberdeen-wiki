@@ -12,7 +12,7 @@ era: "1998-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Intel Xeon remains the dominant server processor family. Xeon Scalable (Sapphire Rapids, Emerald Rapids) are current. Some older generations entering EOL (Sapphire Rapids entered discontinuation Sept 2025) but platform is active.', 'source': 'https://wccftech.com/intel-announces-discontinuation-period-for-12th-generation-alder-lake-and-sapphire-rapids-scalable-cpus/'}"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Rackspace and electrical requirements are hard barriers to expansion `[ps=4]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
-- ~10 million processors/year `[ps=0]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
+- Rackspace and electrical requirements are hard barriers to expansion `[ps=5]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]
+- ~10 million processors/year `[ps=4]` — [[study-2010-intel-ia-continuum-wp-1-2-fc5653]]

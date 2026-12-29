@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Intel vPro is an actively developed enterprise platform. Latest version announced March 2026 with Intel Core Ultra Series 3, adding AI-based diagnostics, remote management via SaaS, and enhanced security features.', 'source': 'https://newsroom.intel.com/client-computing/intel-core-ultra-series-3-with-vpro-powers-next-gen-pcs-on-18a'}"
 occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 4.14
+prescience_mean: 4.4
 prescience_obs_count: 28
 ---
 
@@ -24,10 +24,8 @@ prescience_obs_count: 28
 
 ## Top observations
 
+- spend-smart;do-more;be-more-secure `[ps=5]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - Hardware-rooted security + remote management would become standard for enterprise PCs `[ps=5]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
-- active-mainstream `[ps=4]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
-- smb-lack-of-specialists `[ps=4]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
-- Ecosystem-based; VMware, Symantec, Citrix, Microsoft partners `[ps=4]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - Platform Trust Technology ubiquitous in consumer CPUs `[ps=4]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - Distributed workforce drives vPro adoption `[ps=4]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
 - LaGrande as consumer-PC platform never shipped; enterprise TXT only `[ps=4]` — [[study-2026-kastner-intel-longitudinal-776f7e]]
@@ -39,8 +37,10 @@ prescience_obs_count: 28
 - T-series;W510;ThinkCentre-M90 `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - Latitude-13;Precision-M6500;Vostro-430 `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - Elitebook-8540p;Elitebook-8440p;Compaq-Elite-8100 `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
-- spend-smart;do-more;be-more-secure `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - manageability-partner `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - manageability-partner `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - manageability-partner `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - manageability-partner `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
+- cfo-cost-attention `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
+- geographic-distribution `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
+- users;finance;IT;CEO `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]

@@ -27,5 +27,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Start with Xbox — PC, controller, TV/monitor support, Ethernet, DVD `[ps=4]` — [[study-dct-microsoft-homestation-notes-2002]]
-- Japan's gaming computers lack traditional OS/app support; can they move up-scale vs Wintel PCs? `[ps=4]` — [[study-dct-personal-it-practice-launch-2001]]
 - Xbox has not turned into a megahit despite R&D investment `[ps=1]` — [[study-usatoday-maney-microsoft-patents-rd-spen-8fdf22]]
+- Japan's gaming computers lack traditional OS/app support; can they move up-scale vs Wintel PCs? `[ps=-1]` — [[study-dct-personal-it-practice-launch-2001]]

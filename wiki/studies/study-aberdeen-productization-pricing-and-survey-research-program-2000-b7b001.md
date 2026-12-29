@@ -19,7 +19,7 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 31
 ---
@@ -53,9 +53,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-029] Convert one-time print sales to recurring web-hosted subscriptions `[ps=5]`
-- [OBS-011] Application Service Providers; Collaborative Product Commerce; CRM; Data Knowledge Solutions; Enterprise Application Integration (EAI); Enterprise Applications; e-Sourcing; Internet Infrastructure; Managed Services Providers; Professional Services; Security Solutions; Storage Management Systems; Supply Chain Management; Wireless Infrastructure Technologies `[ps=4]`
-- [OBS-018] Client Web License $2,500 (Impact) - $10,000 (EWP); Aberdeen Hosting of Written Version with Link to Client Site $2,500/3mo - $7,500/3mo / $3,750/6mo - $7,500/6mo / $5,000/12mo - $10,000/12mo; Aberdeen Hosting of eVersion $5,000/3mo flat `[ps=2]`
+- [OBS-029] Convert one-time print sales to recurring web-hosted subscriptions `[ps=3]`
 - [OBS-001] $40,000+ ($15,000 research + $25,000 web hosting 12 months including 3 updates) `[ps=0]`
 - [OBS-002] Analyst fills 1.5-page worksheet + creates 8-10 slide PowerPoint + records 5-7 audio clips of 1-2 minutes each `[ps=0]`
 - [OBS-003] SalesLogix named beta program participant `[ps=0]`
@@ -78,3 +76,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-022] Donovan Gow co-lead with Kent Allen — Internet Marketing and Sales End-User Survey (April 2000) and Supplier Study (October 2000) `[ps=0]`
 - [OBS-023] Kent Allen co-lead with Donovan Gow on 2000 e-Marketing/e-Sales surveys `[ps=0]`
 - [OBS-024] Chris Martins — e-Customer Service three-phase research (End-User April 2000 + Corporate User July 2000 + Supplier September 2000) `[ps=0]`
+- [OBS-025] Karen Moser — e-Employee Self-Service Supplier Survey (June 2000) and End-User Competitive Landscape (December 2000) `[ps=0]`
+- [OBS-026] Judith Rosall — Emerging NetMarkets Financial Services Portals Applications and Services Functionality and Market Assessment (February 2000) `[ps=0]`

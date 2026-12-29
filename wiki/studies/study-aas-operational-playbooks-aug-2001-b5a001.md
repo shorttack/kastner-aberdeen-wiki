@@ -16,11 +16,11 @@ source_file: "Engaging-Aberdeen-Workshop-2-5.doc; Briefing-Workshop-3-16-2.doc; 
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 28
 ---
 
@@ -55,21 +55,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] Gather information on supplier; complete vendor/product profile template; coordinate team for major accounts `[ps=4]`
-- [OBS-007] Ensure consistent briefing methodology; train on mechanics and Q&A; provide specific tools to capture supplier information `[ps=3]`
-- [OBS-018] Supplier internal marketing material; supplier website; S1 filings; MSN investor.com/Quicken.com; trade publications; financial analyst reports; chat rooms; competitor websites `[ps=3]`
-- [OBS-004] Aberdeen positioned against Gartner, META Group, Forrester, IDC `[ps=2]`
+- [OBS-010] Analysts must understand the role of the supplier's PR representative before the briefing `[ps=5]`
+- [OBS-012] Stay awake and ask questions; specific tips for evaluating supplier presentations during briefing `[ps=4]`
+- [OBS-014] Workshop includes explicit 'Always' best practices and 'Never' prohibitions sections `[ps=3]`
 - [OBS-001] Ensure all employees understand who Aberdeen is and how it differentiates from competitors `[ps=0]`
 - [OBS-002] Positioning; Branding; Lifecycle Consulting Model `[ps=0]`
 - [OBS-003] Research Made Personal `[ps=0]`
 - [OBS-005] Step 1: determine client needs via sales data sheet and qualifying questions; Step 2: propose product via sales scenarios; Step 3: handle client questions `[ps=0]`
 - [OBS-006] Workshop includes 'And Always' (best practices) and 'And Never' (worst practices) sections `[ps=0]`
 - [OBS-008] A planned meeting between Aberdeen Analysts/Account Managers and IT suppliers `[ps=0]`
-- [OBS-010] Analysts must understand the role of the supplier's PR representative before the briefing `[ps=0]`
 - [OBS-011] Reconcile scheduling; take agenda control; brief Aberdeen overview; introduce practice area; clarify NDA ground rules `[ps=0]`
-- [OBS-012] Stay awake and ask questions; specific tips for evaluating supplier presentations during briefing `[ps=0]`
 - [OBS-013] Reflect and summarize what was heard in briefing; present pitch to client for follow-on engagement `[ps=0]`
-- [OBS-014] Workshop includes explicit 'Always' best practices and 'Never' prohibitions sections `[ps=0]`
 - [OBS-015] Dedicated Briefing Sales Strategies section concludes the Briefing Workshop manual `[ps=0]`
 - [OBS-016] 2-day interactive engagement; 4-6 page report; 1-hour teleconference; 1-2 page proposal for follow-on `[ps=0]`
 - [OBS-017] Competitive Analysis; Competitive Landscape; Product Analysis (SWOT); Market Overview (trends, segmentation, size, drivers, growth, strategic shifts); Current Positioning Analysis (current position, internal market perception) `[ps=0]`
@@ -80,3 +76,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-023] 1 day; on-site meeting reviewing client technology, strategy, business plan, and operating plans `[ps=0]`
 - [OBS-024] Market Overview: 1/2 day; Competitive Analysis: 1/2 day; Product Analysis (SWOT): 1/2 day; Current Position Analysis: 1/2 day `[ps=0]`
 - [OBS-025] Ability to conduct SWOT analysis on competitors; ability to capture data relating to the client's competition `[ps=0]`
+- [OBS-026] Review corporate presentation on-site; allow client to elaborate in their own words; provide critique of presentation `[ps=0]`
+- [OBS-027] What market is the client going after? Is this the best market? Is the client addressing the right market in the right way with the right breadth? `[ps=0]`
+- [OBS-028] Scalability; flexibility; extensibility; usability; industry acceptance; efficiency; integration; technological innovation; reliability; manageability; security `[ps=0]`
+- [OBS-004] Aberdeen positioned against Gartner, META Group, Forrester, IDC `[ps=-1]`

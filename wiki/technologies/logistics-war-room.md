@@ -12,7 +12,7 @@ era: "2003-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "standard-practice"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Most have already instituted logistics war room planning exercises — with frequent reports to the CEO. The planning consensus includes rapidly qualifying second and third supply sources outside Asia. `[ps=2]` — [[study-internetnews-will-sars-infect-high-tech--8569ea]]
+- Most have already instituted logistics war room planning exercises — with frequent reports to the CEO. The planning consensus includes rapidly qualifying second and third supply sources outside Asia. `[ps=-1]` — [[study-internetnews-will-sars-infect-high-tech--8569ea]]

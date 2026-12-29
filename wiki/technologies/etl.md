@@ -13,7 +13,7 @@ lifecycle_at_study: "mainstream"
 lifecycle_current: "active"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 4.5
+prescience_mean: null
 prescience_obs_count: 8
 ---
 
@@ -26,11 +26,11 @@ prescience_obs_count: 8
 
 ## Top observations
 
-- etl_evolved_to_elt_in_cloud_era `[ps=5]` — [[study-1997-data-integration-management-in-hete-de2429]]
-- Managing synchronization across data marts is critical; requires disciplined ETL and common data stewardship `[ps=5]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
-- Data transformation specialists (Prism Solutions et al.) provide critical ETL capabilities; short-term consulting engagements with suppliers a viable jump-start strategy `[ps=5]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
-- must_support_distributed_programming_environments `[ps=4]` — [[study-1997-data-integration-management-in-hete-de2429]]
-- Short iterative steps to create and continuously fine-tune DW information architectures `[ps=4]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
-- 'Factory ready' data infrastructure requires: parallel-scalable hardware, RDBMS, ETL tools, and data quality/transformation capabilities before data mart build `[ps=4]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
+- must_support_distributed_programming_environments `[ps=5]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- Short iterative steps to create and continuously fine-tune DW information architectures `[ps=5]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
+- Managing synchronization across data marts is critical; requires disciplined ETL and common data stewardship `[ps=4]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
+- $117 million; CAGR 18% to $192M by 2002 `[ps=1]` — [[study-data-know-69ab04]]
 - Oracle Data Mart Suite includes ETL/data transformation tools `[ps=0]` — [[study-1997-oracle-data-mart-suite-for-nt-926845]]
-- $117 million; CAGR 18% to $192M by 2002 `[ps=0]` — [[study-data-know-69ab04]]
+- etl_evolved_to_elt_in_cloud_era `[ps=-1]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- 'Factory ready' data infrastructure requires: parallel-scalable hardware, RDBMS, ETL tools, and data quality/transformation capabilities before data mart build `[ps=-1]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
+- Data transformation specialists (Prism Solutions et al.) provide critical ETL capabilities; short-term consulting engagements with suppliers a viable jump-start strategy `[ps=-1]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]

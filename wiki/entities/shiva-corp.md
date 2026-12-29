@@ -12,7 +12,7 @@ status: "dissolved"
 successor: ""
 years_active: "1985-1999"
 occurrence_count: 2
-prescience_max: 2.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Shiva Corporation filed Chapter 11 bankruptcy in 1999; Cisco won the SOHO remote access market `[ps=2]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]
+- Shiva Corporation filed Chapter 11 bankruptcy in 1999; Cisco won the SOHO remote access market `[ps=-1]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]

@@ -16,11 +16,11 @@ source_file: "ra_wan_pb_3854.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.63
+prescience_mean: 4.29
 prescience_obs_count: 76
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] 94% of organizations expect to increase bandwidth, 6% expect it to stay the same, none expect bandwidth requirements to decline `[ps=5]`
-- [OBS-026] Converging voice & data is a key capability for 88% of Best-in-Class, 65% of Others `[ps=5]`
+- [OBS-016] In this benchmark report the Best-in-Class, when compared to the rest of the population had superior performance: `[ps=5]`
+- [OBS-036] Through inefficient processes to manage and process telecom expenses causing late payment penalties, high frequency of service provider billing errors, incomplete comparative benchmarking of sourcing, and inadequate visibility into spend, many organizations are clearly missing opportunities to reduce telecom expenses by as much as 10% of their spend. `[ps=5]`
+- [OBS-051] Clearly, methods for integrating the device into the existing management and operational methods and tools are key for the Best-in-Class. `[ps=5]`
 - [OBS-002] 94% of respondents expect total WAN bandwidth requirements to grow within the next 12 months `[ps=4]`
-- [OBS-006] Best-in-Class measure more service attributes on a daily or real-time basis than any other class of respondent `[ps=4]`
+- [OBS-011] 94% of organizations expect to increase bandwidth, 6% expect it to stay the same, none expect bandwidth requirements to decline `[ps=4]`
 - [OBS-021] demand as forecasted by the respondents is quite robust: 94% of respondents expect total bandwidth requirements within the WAN to grow within the next 12 months while only 6% expect it to remain the same. `[ps=4]`
-- [OBS-022] And, in terms of 12 month purchase intent as shown in figure 2 below, the most widely deployed services are forecasted with nominal growth, while the emerging services such as MPLS and Ethernet WAN services are forecasted at more robust levels (21% and 12% respectively). `[ps=4]`
-- [OBS-033] Given the much higher emphasis of Best-in-Class organizations on Class of Service and Voice and Data Convergence, it is clear that managing the dynamics of multiple traffic types – voice requires low jitter (variability in packet transmission) and low latency (delay) while data traffic is far more tolerant of these – is a higher priority for Best-in-Class organizations. `[ps=4]`
-- [OBS-036] Through inefficient processes to manage and process telecom expenses causing late payment penalties, high frequency of service provider billing errors, incomplete comparative benchmarking of sourcing, and inadequate visibility into spend, many organizations are clearly missing opportunities to reduce telecom expenses by as much as 10% of their spend. `[ps=4]`
-- [OBS-046] Working with the escalation procedures of service providers who monitor their own service networks to proactively report in real-time the disruptions, service outages and recovery responses is the most frequently used method for 75% of the Best-in-Class. `[ps=4]`
-- [OBS-047] The presence of a 7x24 Network Operations Center to monitor and respond to the operational dynamics of the complete organizational communications and applications infrastructure is a strong complement to the service provider escalation process and is used by 69% of the Best-in-Class, but only 41% of the other respondents. `[ps=4]`
-- [OBS-052] The Best-in-Class measure more attributes on a daily or in real-time basis `[ps=4]`
-- [OBS-053] The Best-in-Class WAN measurements are on a site-by-site basis `[ps=4]`
-- [OBS-058] ||**Laggards**|**Industry Average **|**Best in Class**| |---|---|---|---| |**Technology**|Frame relay, ATM.|Frame relay, ATM, IP<br>VPN.|Frame relay, ATM, IP<br>VPN, Ethernet WAN,<br>MPLS, SIP trunking.<br>Application accelera-<br>tion/WAN optimization<br>Performance monitoring| `[ps=4]`
-- [OBS-059] Despite the illustration in figure 8 below, network size does not determine Best-in-Class. `[ps=4]`
-- [OBS-061] The Best-in-Class WANs use multiple services. `[ps=4]`
-- [OBS-071] The process and organizational discipline necessary to measure audio quality, availability, jitter and latency performance, and WAN caC pacity performance are among the top actions of the Best-in-Class. `[ps=4]`
-- [OBS-027] Class-of-Service is a key capability of 88% of the Best-in-Class WANs, 59% of Others `[ps=3]`
-- [OBS-028] urther to figure 3 below, the convergence of voice and data onto the WAN has been a major capability for the better part of the past decade. `[ps=3]`
-- [OBS-030] application traffic and is the top capability for 88% of the Best-in-Class, compared to 65% of the others. `[ps=3]`
-- [OBS-032] Similarly, centralizing applications and data warehousing was a top capability for 31% of the Best-in-Class. `[ps=3]`
-- [OBS-041] Service pricing is by far the greatest factor considered in service provider selection for laggards (85%) and average (80%) but equally balanced for the Best-in-Class, who also consider service provider reputation and technology (50% each) among the top three factors. `[ps=3]`
-- [OBS-042] In contrast, the Best-in-Class view WAN services as a necessary business infrastructure and therefore expect value for dollar paid through other features of the offering. `[ps=3]`
-- [OBS-050] As shown in figure 7 above, the other respondents chose reliability as the most important factor, while the Best-in-Class chose integration with existing management systems. `[ps=3]`
-- [OBS-051] Clearly, methods for integrating the device into the existing management and operational methods and tools are key for the Best-in-Class. `[ps=3]`
-- [OBS-054] The Best-in-Class use frame relay, ATM, MPLS, IP VPN, Ethernet WAN, Ethernet MAN and SIP trunking services `[ps=3]`
+- [OBS-022] And, in terms of 12 month purchase intent as shown in figure 2 below, the most widely deployed services are forecasted with nominal growth, while the emerging services such as MPLS and Ethernet WAN services are forecasted at more robust levels (21% and 12% respectively). `[ps=3]`
+- [OBS-001] Average Fortune 500 company spends 3.6% of revenues on network services, equipment and assets `[ps=0]`
+- [OBS-003] 21% of organizations plan to deploy MPLS services; 12% plan to deploy Ethernet WAN services in the next 12 months `[ps=0]`
+- [OBS-005] The Best-in-Class knows their WAN: `[ps=0]`
+- [OBS-007] Twice as many of the Best-in-Class measure attributes on a site-by-site basis `[ps=0]`
+- [OBS-008] 2.7 times more of the Best-in-Class rated their ability to measure ROI of the WAN as high or very high `[ps=0]`
+- [OBS-009] 94% of the Best-in-Class rated their organizations’ WAN knowledge as high or very high, compared to 48% for others `[ps=0]`
+- [OBS-010] 87% of organizations have had Asynchronous Transfer Mode (ATM) and 83% have had Frame Relay services in place for at least the past 24 months `[ps=0]`
+- [OBS-012] he Aberdeen Benchmark study, _The Challenge in Total Telecom Cost_ T _Management_ reported that the average Fortune 500 company spends 3.6% of revenues on network services, equipment and assets. `[ps=0]`
+- [OBS-014] ## **About the Best-in-Class** `[ps=0]`
+- [OBS-015] Aberdeen defines the Best-in-Class as no more than 20% of the respondents through the process, organization, knowledge and technology results reported. `[ps=0]`
+- [OBS-017] Less WAN bandwidth growth (average 19% growth versus 31% for others) `[ps=0]`
+- [OBS-018] The goal of this report was to provide an understanding of the root decision model and operational strategies of the Best-inClass WAN services consumers, such that the actions of the Best-in-Class could be imitated, in the evolution towards these newer services. `[ps=0]`
+- [OBS-019] As shown in figure 1 below, the ATM and frame relay services have the widest depth of market penetration of all services studied. `[ps=0]`
+- [OBS-020] ## **Figure 1 – WAN Services in Place For Over 24 Months** `[ps=0]`
+- [OBS-024] Organizations are already in various stages of deployments, pilots and testing as demonstrated in the number of services deployed in support of the business: 75% of respondents had at least three WAN services in place or planned, 37% had at least five services deployed or planned and 12% had only one. `[ps=0]`
+- [OBS-025] 20% of respondents did not have a WAN. `[ps=0]`
+- [OBS-031] Besides, only 38% of the Best-in-Class chose any-to-any connectivity as a top capability. `[ps=0]`
+- [OBS-033] Given the much higher emphasis of Best-in-Class organizations on Class of Service and Voice and Data Convergence, it is clear that managing the dynamics of multiple traffic types – voice requires low jitter (variability in packet transmission) and low latency (delay) while data traffic is far more tolerant of these – is a higher priority for Best-in-Class organizations. `[ps=0]`

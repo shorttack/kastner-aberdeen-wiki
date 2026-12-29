@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.04
+prescience_mean: 3.47
 prescience_obs_count: 42
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-025] will proliferate for specific user needs; more suppliers at all levels will enter market `[ps=5]`
-- [OBS-031] renamed IBM MQ; remained active enterprise messaging platform for 30+ years `[ps=5]`
-- [OBS-032] CORBA became largely obsolete; never provided mainstream Commercial Messaging `[ps=5]`
-- [OBS-034] verified; became dominant messaging paradigm (Apache Kafka, RabbitMQ, AWS SNS/SQS, Azure Service Bus) `[ps=5]`
-- [OBS-038] acquired by Sybase 1995; then SAP 2010; PowerBuilder continues as Appeon PowerBuilder `[ps=5]`
-- [OBS-1997] IBM MQSeries did achieve dominant enterprise messaging position; renamed IBM MQ in 2014; still a top enterprise messaging platform in 2026 `[ps=5]`
-- [OBS-017] e-mail is by far most frequent use; technology invisible to users `[ps=4]`
+- [OBS-1996] Aberdeen predicts IBM MQSeries will dominate enterprise commercial messaging; recommends immediate adoption as enterprise infrastructure `[ps=5]`
+- [OBS-007] market leader; sophisticated; highest flexibility, scalability, programmability among evaluated products `[ps=4]`
+- [OBS-014] outstanding example; repartitions and rebundles components online transparently with Commercial Messaging `[ps=4]`
 - [OBS-018] growing mass of networking-limited legacy applications; costly retrofit or early rearchitecting required `[ps=4]`
 - [OBS-019] no one-stop shop; market not yet developed for full bundled solution from single supplier `[ps=4]`
-- [OBS-020] VB and PowerBuilder dominant over second-generation CADEs at departmental level `[ps=4]`
-- [OBS-021] openness; broad scope of applicability; customizability; ability to evolve as market matures `[ps=4]`
-- [OBS-022] multithreading; multiple queues; effective caching and memory management; pointer-passing vs. copying; administrative reconfiguration `[ps=4]`
-- [OBS-023] APIs for wide range of tasks; coding and testing support; design tools for Queue Manager placement on enterprise internetwork `[ps=4]`
 - [OBS-024] potentially on verge of major increase in strategic importance to enterprise IS `[ps=4]`
 - [OBS-026] users will eventually see Commercial Messaging as applicable to most or all legacy and new applications `[ps=4]`
+- [OBS-028] market leader in core Commercial Messaging; full-service bundled solution with deep training, consulting, and support `[ps=4]`
 - [OBS-030] Commercial Messaging + enterprise-wide directory/name service + enterprise-wide systems management `[ps=4]`
-- [OBS-035] verified; enterprise integration and API modernization debt became multi-billion dollar challenge `[ps=4]`
-- [OBS-1996] Aberdeen predicts IBM MQSeries will dominate enterprise commercial messaging; recommends immediate adoption as enterprise infrastructure `[ps=4]`
 - [OBS-1998] Aberdeen predicts that companies not adopting Commercial Messaging will accumulate a growing mass of legacy networking-limited applications requiring costly retrofits `[ps=4]`
-- [OBS-1999] Confirmed: enterprises that delayed messaging adoption faced costly SOA/ESB modernization projects in 2000s; message broker architectures became multi-billion dollar market (IBM WebSphere MQ, TIBCO, webMethods) `[ps=4]`
-- [OBS-008] Unix, AS/400, MVS/ESA, Tandem; Windows/DOS client; Windows 95 and NT upcoming; TCP/IP, SNA, NetBIOS, DECnet simultaneous `[ps=3]`
-- [OBS-012] store-and-forward architecture present; full developer APIs not yet provided `[ps=3]`
 - [OBS-013] well integrated into toolset; pub/sub present; messaging not easily portable to applications outside toolset `[ps=3]`
 - [OBS-016] underutilized; IS not yet taking effective advantage `[ps=3]`
-- [OBS-029] staged: (1) skeleton on directory nodes, (2) 2/3/4-tier LAN deployment, (3) WAN extension for targets of opportunity `[ps=3]`
+- [OBS-025] will proliferate for specific user needs; more suppliers at all levels will enter market `[ps=3]`
+- [OBS-009] will not provide Commercial Messaging capabilities in near future `[ps=1]`
+- [OBS-010] will not provide Commercial Messaging capabilities in near future `[ps=1]`
+- [OBS-001] <$100 million `[ps=0]`
+- [OBS-002] ~$1 billion `[ps=0]`
+- [OBS-003] ~$1 billion `[ps=0]`
+- [OBS-004] $100-200 million `[ps=0]`
+- [OBS-005] <$10 million `[ps=0]`
+- [OBS-006] hundred-million range `[ps=0]`
+- [OBS-011] focused on e-mail market; transaction support planned within 2 years; not a full Commercial Messaging product `[ps=0]`
+- [OBS-015] 6-7x in 18 months `[ps=0]`
+- [OBS-027] HP indicated transaction support within next 2 years (by approximately 1997) `[ps=0]`
+- [OBS-029] staged: (1) skeleton on directory nodes, (2) 2/3/4-tier LAN deployment, (3) WAN extension for targets of opportunity `[ps=0]`

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.25
+prescience_mean: 3.83
 prescience_obs_count: 30
 ---
 
@@ -53,18 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-025] nt_evolved_windows_server_remains_enterprise_platform `[ps=5]`
-- [OBS-007] 10x_improvement_100k_sgi_vs_10k_nt `[ps=4]`
+- [OBS-021] too_costly_lengthy_risky `[ps=5]`
+- [OBS-017] economically_dead_nt_will_replace `[ps=4]`
 - [OBS-019] if_need_to_move_unix_to_nt_look_to_datafocus `[ps=4]`
-- [OBS-024] largely_displaced_by_linux_x86_not_just_nt `[ps=4]`
-- [OBS-026] wsl_windows_subsystem_for_linux_replaced_posix `[ps=4]`
-- [OBS-027] containerization_docker_became_dominant `[ps=4]`
-- [OBS-018] unix_apps_on_nt_servers_including_computationally_intensive `[ps=3]`
-- [OBS-020] performance_enhancement_and_multi_platform_dev_env `[ps=3]`
+- [OBS-030] policy_wonk_standard_check_off_item_rarely_deployed `[ps=4]`
+- [OBS-013] datafocus_pivotal_to_nt_everywhere `[ps=3]`
 - [OBS-029] accelerated_path_lower_opex_improved_perf_no_retraining `[ps=3]`
-- [OBS-013] datafocus_pivotal_to_nt_everywhere `[ps=2]`
-- [OBS-017] economically_dead_nt_will_replace `[ps=2]`
-- [OBS-016] prevents_win32_integration `[ps=1]`
 - [OBS-001] 7 `[ps=0]`
 - [OBS-002] 1994 `[ps=0]`
 - [OBS-003] May_1997 `[ps=0]`
@@ -78,3 +72,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] 220000 `[ps=0]`
 - [OBS-014] microsoft_industry_solutions_group_member `[ps=0]`
 - [OBS-015] thread_safe_multi_processor_pentium_validation `[ps=0]`
+- [OBS-020] performance_enhancement_and_multi_platform_dev_env `[ps=0]`
+- [OBS-022] acquired_mks_february_1999 `[ps=0]`
+- [OBS-023] acquired_ptc_may_2011 `[ps=0]`
+- [OBS-028] hard_to_find_expensive_impossible_to_retain `[ps=0]`
+- [OBS-007] 10x_improvement_100k_sgi_vs_10k_nt `[ps=-1]`
+- [OBS-016] prevents_win32_integration `[ps=-1]`

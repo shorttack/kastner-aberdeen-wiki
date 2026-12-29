@@ -12,7 +12,7 @@ era: "2007-2012"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 10
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 10
 
 ## Top observations
 
-- Hardware worked as expected but e-Learning Class v6.0 software is buggy, though shows great promise. Functionally v6.0 enables teacher sharing/collaboration in direct, blackboard, and multimedia ways with individuals and classes. `[ps=2]` — [[study-classmate-pc-evaluation-notes-8-103667]]
+- Hardware worked as expected but e-Learning Class v6.0 software is buggy, though shows great promise. Functionally v6.0 enables teacher sharing/collaboration in direct, blackboard, and multimedia ways with individuals and classes. `[ps=5]` — [[study-classmate-pc-evaluation-notes-8-103667]]
 - Tutorial Guide error 1.1 (page 5): item 5 incorrect — CMPC in wireless mode works fine with wired-Ethernet teacher PC on the same network. `[ps=0]` — [[study-classmate-pc-evaluation-notes-8-103667]]
 - Tutorial Guide error 2.1.2 (page 7): initial login instructions incorrect — typing name+password fails; removing password allows login but creates unprotected user. `[ps=0]` — [[study-classmate-pc-evaluation-notes-8-103667]]
 - Operation Bug #1: during login, hitting Enter instead of clicking Accept defaults to 'close'; Class v6.0 runs invisibly; restart fails with 'program already running.' Suggest default = 'connect' not 'close.' `[ps=0]` — [[study-classmate-pc-evaluation-notes-8-103667]]

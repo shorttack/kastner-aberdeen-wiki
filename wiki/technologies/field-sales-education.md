@@ -12,9 +12,9 @@ era: "2001"
 lifecycle_at_study: "emerging"
 lifecycle_current: "unknown [REVIEW]"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Field Sales Preparation & Education Program
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- 'Now more than ever, the field organization needs a clear message, with room for iterative updates, in order to effectively serve customers and prospects' — during pre-merger and post-merger stages. — [[study-hp-compaq-blackmore-7-7f30a3]]
+- 'Now more than ever, the field organization needs a clear message, with room for iterative updates, in order to effectively serve customers and prospects' — during pre-merger and post-merger stages. `[ps=5]` — [[study-hp-compaq-blackmore-7-7f30a3]]

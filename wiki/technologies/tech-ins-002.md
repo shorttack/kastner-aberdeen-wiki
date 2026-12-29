@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Organizations will need to leverage existing host-based ETS for extended period `[ps=5]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]
-- Confirmed: mainframe ETS systems (CICS, IMS, NonStop) remain in active use 2025; legacy integration still multi-billion dollar market `[ps=5]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]
-- Organizations want to preserve and leverage investments in ETS and associated data `[ps=4]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]
+- Organizations want to preserve and leverage investments in ETS and associated data `[ps=-1]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]
+- Confirmed: mainframe ETS systems (CICS, IMS, NonStop) remain in active use 2025; legacy integration still multi-billion dollar market `[ps=-1]` — [[study-1997-insession---accessing-and-leveragin-cb2e40]]

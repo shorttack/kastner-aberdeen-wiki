@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.17
+prescience_max: 5.0
+prescience_mean: 3.8
 prescience_obs_count: 35
 ---
 
@@ -55,12 +55,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-027] e-Business application and Enterprise application markets are the same market — not separate `[ps=4]`
+- [OBS-026] IT'S THE PROCESS, STUPID — process improvement is real opportunity of e-Business `[ps=5]`
 - [OBS-029] push to Internet Application Architectures; continued Integration of Enterprise Application Backbones; moving from Supply Chain Planning to Supply Chain Execution; impacts of ASPs on Application Supplier Business Models and Distribution Strategies `[ps=4]`
-- [OBS-026] IT'S THE PROCESS, STUPID — process improvement is real opportunity of e-Business `[ps=3]`
-- [OBS-033] strategic market positioning pricing and messaging; go-to-market planning and channel preparation; bullet-proofing sales and marketing programs; primary qualitative market research; development and delivery of street-strength sales training; market-readying and coaching of technology executives; ghost-writing of white papers and speeches; facilitation of end-user focus groups; speaking engagements `[ps=3]`
-- [OBS-034] most suppliers have not driven current technologies deeply enough into a business context — and toward solving a specific business problem `[ps=3]`
-- [OBS-030] EPIC architecture + Windows 2000 + Linux as 2000 disruptive triad `[ps=2]`
+- [OBS-034] most suppliers have not driven current technologies deeply enough into a business context — and toward solving a specific business problem `[ps=4]`
+- [OBS-027] e-Business application and Enterprise application markets are the same market — not separate `[ps=3]`
+- [OBS-030] EPIC architecture + Windows 2000 + Linux as 2000 disruptive triad `[ps=3]`
 - [OBS-001] Lead member of EAS practice team `[ps=0]`
 - [OBS-002] Authored four-segment Professional Services taxonomy `[ps=0]`
 - [OBS-003] Sole named team member of Enterprise Management practice `[ps=0]`
@@ -80,3 +79,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-017] $5.89B `[ps=0]`
 - [OBS-018] $1.3B `[ps=0]`
 - [OBS-019] $188M `[ps=0]`
+- [OBS-020] $138M `[ps=0]`

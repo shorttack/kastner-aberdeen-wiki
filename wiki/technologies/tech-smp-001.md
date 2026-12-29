@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Web servers and data marts must scale beyond 8-processor SMP limits `[ps=4]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- Informix-OnLine provides superior SMP scalability vs. Sybase System 11 `[ps=3]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Informix-OnLine provides superior SMP scalability vs. Sybase System 11 `[ps=-1]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]

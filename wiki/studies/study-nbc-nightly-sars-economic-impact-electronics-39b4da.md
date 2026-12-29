@@ -19,9 +19,9 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: null
+prescience_max: 2.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # NBC Nightly News (Tom Brokaw): SARS Economic Impact, Electronics Supply Chain, Asia Travel Bans
@@ -40,19 +40,19 @@ _Published 2003, author **NBC Nightly News (Tom Brokaw; Ann Thompson reporting; 
 
 ## Top observations
 
+- [OBS-009] If SARS forces Asia factories to close, US consumers unable to buy TVs/MP3/toys/PCs `[ps=2]`
+- [OBS-003] SARS could be tipping point taking world into second recession in three years `[ps=1]`
+- [OBS-013] Weakened Asia would hurt US exports, stunt key source of growth US recovery needs `[ps=0]`
 - [OBS-001] significant spike in first-time jobless claims (specific number not given on-air)
 - [OBS-002] dramatic drop in US service sector activity
-- [OBS-003] SARS could be tipping point taking world into second recession in three years
 - [OBS-004] [DEFERRED]
 - [OBS-005] Raymond Seuss agency business down 90%; only half staff working
 - [OBS-006] 27% of surveyed companies banning Asia travel
 - [OBS-007] $22 million per month in airline tickets to Asia from survey members
 - [OBS-008] Intel cancelling road shows in China and Taiwan due to SARS
-- [OBS-009] If SARS forces Asia factories to close, US consumers unable to buy TVs/MP3/toys/PCs
 - [OBS-010] [DEFERRED]
 - [OBS-011] TVs, electronic toys, PCs, high-tech computers, MP3 players
 - [OBS-012] Asian economies excluding Japan growing at 5% clip prior to SARS
-- [OBS-013] Weakened Asia would hurt US exports, stunt key source of growth US recovery needs
 - [OBS-014] [DEFERRED]
 - [OBS-015] Pat McCarrie cut trip short, came home five days early due to SARS
 - [OBS-016] Identified by NBC as 'high-tech consultant' (not 'Aberdeen Group CRO')

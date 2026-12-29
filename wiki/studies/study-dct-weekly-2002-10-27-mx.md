@@ -19,7 +19,7 @@ relevance: "medium"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 15
 ---
@@ -47,12 +47,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] HP has been slow to fully mesh with Compaq; Kastner expects Compaq brand to focus on business/home productivity while HP brand emphasizes performance and multimedia; new line-up due mid-2003 `[ps=5]`
-- [OBS-010] LCD display sales dollars (but not units) now exceed CRT displays at prices like $249 for a 15-inch LCD `[ps=4]`
-- [OBS-015] Kastner recommends holiday PC buyers wait until Thanksgiving for best deals; no supply concerns `[ps=3]`
-- [OBS-003] Option to build-your-own Compaq has disappeared; Kastner rates this 'quite a loss for the consumer' as customized Compaq PCs offered great value `[ps=2]`
+- [OBS-004] HP has been slow to fully mesh with Compaq; Kastner expects Compaq brand to focus on business/home productivity while HP brand emphasizes performance and multimedia; new line-up due mid-2003 `[ps=4]`
+- [OBS-015] Kastner recommends holiday PC buyers wait until Thanksgiving for best deals; no supply concerns `[ps=4]`
 - [OBS-001] Back after two-week hiatus; no notable price cuts but many price increases this week `[ps=0]`
 - [OBS-002] athome.compaq.com shut down; redirects to hpshopping.com; Compaq Presario 6000 series now sold via HP Online `[ps=0]`
+- [OBS-003] Option to build-your-own Compaq has disappeared; Kastner rates this 'quite a loss for the consumer' as customized Compaq PCs offered great value `[ps=0]`
 - [OBS-005] Dell Dimension 8250 (2.8 GHz, RDRAM) costs over $300 more this week than last; new-in-October 8250 is more expensive than 8200 predecessor `[ps=0]`
 - [OBS-006] Dell: $50 off Dimension 2300; free shipping on all Dimension models `[ps=0]`
 - [OBS-007] Best Buy offering $100-$150 rebate on all computer packages; no interest for 12 months on computer packages `[ps=0]`
@@ -62,3 +61,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] Sony Online: customize Sony Vaio PC starting at $699; $100 off all models; one cent shipping `[ps=0]`
 - [OBS-013] No eMachines retail deals this week; neither Best Buy nor Circuit City advertised any eMachines models `[ps=0]`
 - [OBS-014] HP Media Center PC at Best Buy for $2,000 with 15-inch LCD; same at CompUSA for $1,700 with 17-inch CRT; uses Microsoft Windows XP Media Center extensions `[ps=0]`
+- [OBS-010] LCD display sales dollars (but not units) now exceed CRT displays at prices like $249 for a 15-inch LCD `[ps=-1]`

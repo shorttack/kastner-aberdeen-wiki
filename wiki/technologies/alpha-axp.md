@@ -12,7 +12,7 @@ era: "1992-"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -24,8 +24,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Alpha/NT looks like a rosy future but lacks 1995 revenues to sustain the company `[ps=5]` — [[study-ibm-rs6000-midran~1-88f049]]
-- Partially confirmed — Alpha/NT had brief success but DEC acquired by Compaq 1998; Alpha discontinued by HP 2004 `[ps=5]` — [[study-ibm-rs6000-midran~1-88f049]]
+- Alpha/NT looks like a rosy future but lacks 1995 revenues to sustain the company `[ps=3]` — [[study-ibm-rs6000-midran~1-88f049]]
 - 3% `[ps=0]` — [[study-ibm-rs6000-midran~1-88f049]]
 - 150% `[ps=0]` — [[study-ibm-rs6000-midran~1-88f049]]
 - ~$2.5 billion (~20% of company) `[ps=0]` — [[study-ibm-rs6000-midran~1-88f049]]
+- Partially confirmed — Alpha/NT had brief success but DEC acquired by Compaq 1998; Alpha discontinued by HP 2004 `[ps=-1]` — [[study-ibm-rs6000-midran~1-88f049]]

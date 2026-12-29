@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.17
+prescience_mean: 3.86
 prescience_obs_count: 18
 ---
 
@@ -55,21 +55,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Obsolete by mid-2000s; TCP/IP won outright without bridging layer `[ps=5]`
-- [OBS-012] ATM failed to gain broad enterprise LAN/WAN adoption; displaced by Gigabit Ethernet and MPLS `[ps=5]`
-- [OBS-016] Positive: native sockets implementation improves TCP/IP performance on mainframe `[ps=4]`
-- [OBS-001] Positive: smaller software footprint, better performance than encapsulation `[ps=3]`
-- [OBS-002] Positive: automatic rerouting without network downtime; congestion control `[ps=3]`
-- [OBS-003] Low-risk: top-layer replacement preserves existing SNA infrastructure `[ps=3]`
-- [OBS-013] IBM deprecated SNA in IBM i 7.4 (2024); SNA largely replaced by TCP/IP `[ps=3]`
-- [OBS-017] Positive: CS/AIX hot standby allows failover if server hardware fails `[ps=3]`
-- [OBS-018] IBM's one-stop-shop service and support described as unmatched advantage `[ps=3]`
-- [OBS-006] Aberdeen recommends placing ECF high on lists to buy `[ps=2]`
+- [OBS-009] Predicted to remain important via multiprotocol bridging strategies `[ps=5]`
+- [OBS-001] Positive: smaller software footprint, better performance than encapsulation `[ps=4]`
+- [OBS-003] Low-risk: top-layer replacement preserves existing SNA infrastructure `[ps=4]`
+- [OBS-004] Positive outlook: expected to grow for high-bandwidth applications `[ps=4]`
+- [OBS-006] Aberdeen recommends placing ECF high on lists to buy `[ps=4]`
+- [OBS-018] IBM's one-stop-shop service and support described as unmatched advantage `[ps=4]`
 - [OBS-007] Predicted to remain strategically important for enterprise networking `[ps=2]`
-- [OBS-008] ATM predicted to expand as standards evolve `[ps=2]`
-- [OBS-004] Positive outlook: expected to grow for high-bandwidth applications `[ps=0]`
 - [OBS-005] Supported via AnyNet: SNA over TCP/IP and TCP/IP over SNA gateways `[ps=0]`
-- [OBS-009] Predicted to remain important via multiprotocol bridging strategies `[ps=0]`
 - [OBS-010] Distributed CS end-of-support announced April 2024; z/OS version continued `[ps=0]`
 - [OBS-014] Server-side (CS/2, CS/NT, CS/AIX, OS/400, NetWare, CS/MVS) + client-side (Personal Communications) `[ps=0]`
 - [OBS-015] Performance/scalability; open flexibility; robustness; ease of migration `[ps=0]`
+- [OBS-002] Positive: automatic rerouting without network downtime; congestion control `[ps=-1]`
+- [OBS-008] ATM predicted to expand as standards evolve `[ps=-1]`
+- [OBS-011] Obsolete by mid-2000s; TCP/IP won outright without bridging layer `[ps=-1]`
+- [OBS-012] ATM failed to gain broad enterprise LAN/WAN adoption; displaced by Gigabit Ethernet and MPLS `[ps=-1]`
+- [OBS-013] IBM deprecated SNA in IBM i 7.4 (2024); SNA largely replaced by TCP/IP `[ps=-1]`
+- [OBS-016] Positive: native sockets implementation improves TCP/IP performance on mainframe `[ps=-1]`
+- [OBS-017] Positive: CS/AIX hot standby allows failover if server hardware fails `[ps=-1]`

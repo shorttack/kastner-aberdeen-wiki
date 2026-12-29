@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.36
+prescience_mean: 5.0
 prescience_obs_count: 14
 ---
 
@@ -52,16 +52,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-002] integrated wireless functionality `[ps=5]`
+- [OBS-003] clear return on investment for enterprise customers `[ps=5]`
 - [OBS-006] 2002 will be the year vendors deliver integrated wireless enterprise PIM/email `[ps=5]`
-- [OBS-007] impending arrival of packaged enterprise mobility solutions `[ps=5]`
-- [OBS-011] acquired by Palm in 2003; Treo became Palm's smartphone line `[ps=5]`
-- [OBS-012] acquired by HP in 2010 for $1.2B; discontinued 2011; trademark to TCL 2014 `[ps=5]`
-- [OBS-014] became TerreStar; filed Chapter 11 bankruptcy 2010; assets to Dish Network 2011 `[ps=5]`
-- [OBS-004] secure delivery of wireless PIM and e-mail `[ps=4]`
-- [OBS-008] leading first-gen PDA vendor needing wireless upgrade `[ps=4]`
-- [OBS-013] enterprise mobile management category emerged; smartphones replaced PDAs by 2010 `[ps=4]`
-- [OBS-005] current downturn increasing ROI scrutiny for PDA investments `[ps=3]`
-- [OBS-009] Palm competitor offering early wireless capability via Treo `[ps=3]`
+- [OBS-008] leading first-gen PDA vendor needing wireless upgrade `[ps=5]`
 - [OBS-001] personal information management (PIM) in mobile form factor `[ps=0]`
-- [OBS-003] clear return on investment for enterprise customers `[ps=0]`
 - [OBS-010] competing PDA platform seeking enterprise wireless foothold `[ps=0]`
+- [OBS-004] secure delivery of wireless PIM and e-mail `[ps=-1]`
+- [OBS-005] current downturn increasing ROI scrutiny for PDA investments `[ps=-1]`
+- [OBS-007] impending arrival of packaged enterprise mobility solutions `[ps=-1]`
+- [OBS-009] Palm competitor offering early wireless capability via Treo `[ps=-1]`
+- [OBS-011] acquired by Palm in 2003; Treo became Palm's smartphone line `[ps=-1]`
+- [OBS-012] acquired by HP in 2010 for $1.2B; discontinued 2011; trademark to TCL 2014 `[ps=-1]`
+- [OBS-013] enterprise mobile management category emerged; smartphones replaced PDAs by 2010 `[ps=-1]`
+- [OBS-014] became TerreStar; filed Chapter 11 bankruptcy 2010; assets to Dish Network 2011 `[ps=-1]`

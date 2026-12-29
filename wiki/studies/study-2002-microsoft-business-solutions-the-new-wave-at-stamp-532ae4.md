@@ -19,7 +19,7 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 14
 ---
@@ -51,9 +51,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-013] became Dynamics NAV then Dynamics 365 Business Central; actively sold `[ps=5]`
-- [OBS-012] renamed Microsoft Dynamics 2006; became leading SME ERP suite `[ps=4]`
-- [OBS-010] faces significant challenges from ISVs and competing ERP vendors `[ps=3]`
 - [OBS-011] positioned to become dominant SME ERP platform `[ps=3]`
 - [OBS-001] surround strategy `[ps=0]`
 - [OBS-002] small to midsize enterprises (SMEs) `[ps=0]`
@@ -65,3 +62,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-008] $1.33 billion `[ps=0]`
 - [OBS-009] 2001 `[ps=0]`
 - [OBS-014] discontinued 2008; users migrated to GP `[ps=0]`
+- [OBS-010] faces significant challenges from ISVs and competing ERP vendors `[ps=-1]`
+- [OBS-012] renamed Microsoft Dynamics 2006; became leading SME ERP suite `[ps=-1]`
+- [OBS-013] became Dynamics NAV then Dynamics 365 Business Central; actively sold `[ps=-1]`

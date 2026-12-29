@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.17
+prescience_max: 4.5
+prescience_mean: 3.3
 prescience_obs_count: 26
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Integrated interactive broadcasting + e-commerce + transaction processing network `[ps=4]`
-- [OBS-014] Operators constrained by need to purchase millions of set-top boxes `[ps=4]`
-- [OBS-017] Minimal rewiring needed; analog/digital integration enables incremental digital channels `[ps=4]`
-- [OBS-018] Multi-media support: cable, phone, satellite, wireless; standards-compliant `[ps=4]`
-- [OBS-024] Rapid growth expected as analog channels converted to digital `[ps=4]`
-- [OBS-026] Mass deployment accelerated via DOCSIS and digital cable rollouts 1998-2002 `[ps=4]`
-- [OBS-015] ADSL and ISDN as primary home broadband approaches `[ps=3]`
-- [OBS-021] Internet first (1997), then cable TV, then full broadcast `[ps=3]`
-- [OBS-011] Early leader among 100M-household market competitors `[ps=2]`
-- [OBS-016] ISP/cable operators earn transaction fees without head-end admin costs `[ps=2]`
-- [OBS-019] Point-of-sale model with direct private phone line to financial institution; no SSL required `[ps=2]`
-- [OBS-025] Expected to mature in two years (1998) `[ps=2]`
+- [OBS-007] $100 million+ `[ps=4.5]`
+- [OBS-005] $300 retail CD-ROM recorder (1998 estimate) `[ps=4]`
+- [OBS-013] Direct competitor via satellite; limited to PC or TV separately `[ps=3]`
+- [OBS-024] Rapid growth expected as analog channels converted to digital `[ps=3]`
+- [OBS-017] Minimal rewiring needed; analog/digital integration enables incremental digital channels `[ps=2]`
 - [OBS-001] 100 million `[ps=0]`
 - [OBS-003] 4x lower bandwidth at equivalent picture quality `[ps=0]`
 - [OBS-004] Up to 100:1 `[ps=0]`
-- [OBS-005] $300 retail CD-ROM recorder (1998 estimate) `[ps=0]`
 - [OBS-006] Up to 60% according to Aberdeen research `[ps=0]`
-- [OBS-007] $100 million+ `[ps=0]`
 - [OBS-008] Industry standard with major manufacturer support `[ps=0]`
 - [OBS-009] Internet launch mid-1997; cable TV to follow `[ps=0]`
 - [OBS-010] Over 1 million desktops `[ps=0]`
+- [OBS-011] Early leader among 100M-household market competitors `[ps=0]`
 - [OBS-012] First successful demonstration on Time Warner Quantum system NYC `[ps=0]`
-- [OBS-013] Direct competitor via satellite; limited to PC or TV separately `[ps=0]`
+- [OBS-016] ISP/cable operators earn transaction fees without head-end admin costs `[ps=0]`
+- [OBS-018] Multi-media support: cable, phone, satellite, wireless; standards-compliant `[ps=0]`
 - [OBS-020] Second round of funding underway for 1997 national rollout `[ps=0]`
 - [OBS-022] Never achieved commercial rollout; company dissolved by late 1990s `[ps=0]`
+- [OBS-023] Did not reach 1 million desktop target; product never shipped commercially `[ps=0]`
+- [OBS-025] Expected to mature in two years (1998) `[ps=0]`
+- [OBS-002] Integrated interactive broadcasting + e-commerce + transaction processing network `[ps=-1]`
+- [OBS-014] Operators constrained by need to purchase millions of set-top boxes `[ps=-1]`
+- [OBS-015] ADSL and ISDN as primary home broadband approaches `[ps=-1]`
+- [OBS-019] Point-of-sale model with direct private phone line to financial institution; no SSL required `[ps=-1]`
+- [OBS-021] Internet first (1997), then cable TV, then full broadcast `[ps=-1]`

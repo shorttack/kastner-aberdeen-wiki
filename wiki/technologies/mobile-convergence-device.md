@@ -12,7 +12,7 @@ era: "2002-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "superseded-by-smartphone"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Convergent voice+data wireless = hottest segment `[ps=5]` — [[study-dct-webinar-announcement-2002-11]]
-- Building handsets is no longer black magic; PC makers increasingly competing with established phone makers; rapid innovation shortening product life cycle; shrinking margins require contract manufacturers `[ps=4]` — [[study-dct-webinar-nov-2002]]
-- Mobile devices are highly personal items; there is no ideal convergence device — rejecting single-device convergence model `[ps=2]` — [[study-dct-webinar-nov-2002]]
+- Convergent voice+data wireless = hottest segment `[ps=4]` — [[study-dct-webinar-announcement-2002-11]]
+- Building handsets is no longer black magic; PC makers increasingly competing with established phone makers; rapid innovation shortening product life cycle; shrinking margins require contract manufacturers `[ps=2]` — [[study-dct-webinar-nov-2002]]
+- Mobile devices are highly personal items; there is no ideal convergence device — rejecting single-device convergence model `[ps=0]` — [[study-dct-webinar-nov-2002]]

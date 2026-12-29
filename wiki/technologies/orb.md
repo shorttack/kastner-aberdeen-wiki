@@ -12,7 +12,7 @@ era: "1993-2002"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -28,6 +28,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Next big market move is object-oriented development; products in place but ORB infrastructure missing `[ps=4]` — [[study-software-market-safegu~1-ea7453]]
 - Growing strategic importance forecast `[ps=3]` — [[study-aberdeen-1995-digital-objectbroker]]
-- Object COBOL, legacy code-wrappers, ORBs, design/code/test tools `[ps=3]` — [[study-software-market-safegu~1-ea7453]]
+- Next big market move is object-oriented development; products in place but ORB infrastructure missing `[ps=3]` — [[study-software-market-safegu~1-ea7453]]
+- Object COBOL, legacy code-wrappers, ORBs, design/code/test tools `[ps=-1]` — [[study-software-market-safegu~1-ea7453]]

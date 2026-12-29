@@ -12,7 +12,7 @@ status: "unknown"
 successor: "Deferred Review"
 years_active: "1970s-present"
 occurrence_count: 7
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -33,6 +33,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Pricing is eroding PC margins, which declined 10% during the quarter. We expect to push higher-end desktops through up selling. `[ps=4]` — [[study-processor-editorial-article-one-powerhou-aa3f6c]]
-- Explicit goal: HP becomes world's #1 consumer IT company `[ps=2]` — [[study-dct-hp-compaq-pcs-insight-2001-09]]
-- We've kept our eye on the ball. We did well. `[ps=0]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
+- We've kept our eye on the ball. We did well. `[ps=3]` — [[study-2001-hp-cpq-merger-collection-edbca1]]
+- Explicit goal: HP becomes world's #1 consumer IT company `[ps=-1]` — [[study-dct-hp-compaq-pcs-insight-2001-09]]
+- Pricing is eroding PC margins, which declined 10% during the quarter. We expect to push higher-end desktops through up selling. `[ps=-1]` — [[study-processor-editorial-article-one-powerhou-aa3f6c]]

@@ -12,7 +12,7 @@ status: "unknown"
 successor: "unknown"
 years_active: "1993-2000s"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- NEON must expand beyond financial vertical where custom apps dominate `[ps=4]` — [[study-middle~1-a64fa0]]
+- NEON must expand beyond financial vertical where custom apps dominate `[ps=5]` — [[study-middle~1-a64fa0]]

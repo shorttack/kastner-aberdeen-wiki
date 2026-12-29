@@ -16,11 +16,11 @@ source_file: "NTscaling.docx"
 license: "CC-BY-4.0"
 importance: "low"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.4
+prescience_max: 5.0
+prescience_mean: 4.2
 prescience_obs_count: 7
 ---
 
@@ -53,10 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Not a panacea from desktop to enterprise, particularly for Fortune 500 complex environments `[ps=4]`
-- [OBS-005] Unix, AS/400, and mainframe legitimately remain the province of the enterprise high-end `[ps=3]`
-- [OBS-002] Considerable difficulty finding sites with more than a few hundred users `[ps=2]`
-- [OBS-003] Use Microsoft partners for enterprise-class software and services; beware all-Microsoft solutions `[ps=2]`
-- [OBS-004] Best suited to departmental applications only `[ps=1]`
-- [OBS-006] NT will be better in 1998 than it is now `[ps=0]`
+- [OBS-001] Not a panacea from desktop to enterprise, particularly for Fortune 500 complex environments `[ps=5]`
+- [OBS-006] NT will be better in 1998 than it is now `[ps=5]`
+- [OBS-003] Use Microsoft partners for enterprise-class software and services; beware all-Microsoft solutions `[ps=4]`
+- [OBS-005] Unix, AS/400, and mainframe legitimately remain the province of the enterprise high-end `[ps=4]`
+- [OBS-004] Best suited to departmental applications only `[ps=3]`
 - [OBS-007] unknown `[ps=0]`
+- [OBS-002] Considerable difficulty finding sites with more than a few hundred users `[ps=-1]`

@@ -12,7 +12,7 @@ era: "2004"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'succeeded', 'notes': 'Eclipsys SunriseXA Release 3.3 was a specific 2004-era version of the EHR platform. Eclipsys was acquired by Allscripts in 2010 for $1.3B. The product was rebranded as Allscripts Sunrise, later transferred to Altera Digital Health. Current version is Sunrise 25.1 (2026). The specific release 3.3 is succeeded.', 'source': 'https://histalk2.com/2010/06/09/industry-reaction-allscripts-to-acquire-eclipsys/'}"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 1.5
 prescience_mean: null
 prescience_obs_count: 18
 ---
@@ -24,7 +24,8 @@ prescience_obs_count: 18
 
 ## Top observations
 
-- Viable; sufficient throughput and headroom demonstrated `[ps=3]` — [[study-auditor-report-4-43ad9b]]
+- Acceptable; response times similar to LoadRunner results on Pentium III 750-MHz 256MB via 11-Mbps wireless `[ps=1.5]` — [[study-auditor-report-4-43ad9b]]
+- Viable; sufficient throughput and headroom demonstrated `[ps=1]` — [[study-auditor-report-4-43ad9b]]
 - 65,637 transactions `[ps=0]` — [[study-auditor-report-4-43ad9b]]
 - >1,000 transactions per minute `[ps=0]` — [[study-auditor-report-4-43ad9b]]
 - 0.54s avg (geom); 1.62s 99th pct; 6,525 transactions `[ps=0]` — [[study-auditor-report-4-43ad9b]]
@@ -35,7 +36,6 @@ prescience_obs_count: 18
 - 8 of 82 transaction types `[ps=0]` — [[study-auditor-report-4-43ad9b]]
 - 11.85 seconds `[ps=0]` — [[study-auditor-report-4-43ad9b]]
 - 721,158 transactions over 715 minutes `[ps=0]` — [[study-auditor-report-4-43ad9b]]
-- Acceptable; response times similar to LoadRunner results on Pentium III 750-MHz 256MB via 11-Mbps wireless `[ps=0]` — [[study-auditor-report-4-43ad9b]]
 - Sub-2-second for all transaction types `[ps=0]` — [[study-auditor-report-4-43ad9b]]
 - Early summer 2004 `[ps=0]` — [[study-auditor-report-4-43ad9b]]
 - [UNVERIFIED] `[ps=0]` — [[study-auditor-report-4-43ad9b]]

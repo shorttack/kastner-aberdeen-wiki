@@ -14,7 +14,7 @@ lifecycle_current: "mainstream"
 occurrence_count: 39
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 2
+prescience_obs_count: 3
 ---
 
 # Java Platform
@@ -37,5 +37,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - Java was thought to offer ODBMS vendors an excellent opportunity — but this was compromised by economic necessity with JDBC-first orientation. `[ps=5]` — [[study-october-1997-editor-s-buffer-5-771798]]
 - OO standardization was ultimately completed not by any incumbent CADE vendor converging, but by Java, a platform outside the CADE category. `[ps=4]` — [[study-2026-kastner-appdev-tools-gui-cade]]
-- Zander (Sun president): three industry dislocations -- internet/intranet, bandwidth, Java -- network is the computer — [[study-informix-universal-server-launch-object-relational-fb2cd4]]
+- Zander (Sun president): three industry dislocations -- internet/intranet, bandwidth, Java -- network is the computer `[ps=3]` — [[study-informix-universal-server-launch-object-relational-fb2cd4]]
 - Sun and Informix embed JVM in Universal Server for stored procedures and DataBlades — [[study-informix-universal-server-launch-object-relational-fb2cd4]]

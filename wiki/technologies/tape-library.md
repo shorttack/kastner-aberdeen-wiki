@@ -25,9 +25,9 @@ prescience_obs_count: 7
 ## Top observations
 
 - Offline tapes represent enormous liability in litigation; data retention policy adherence is critical `[ps=5]` — [[study-computerworld-ilm-waiting-2004]]
-- Offline data: offsite sequential tape for disaster recovery; no change from current practice; data retention liability risk `[ps=4]` — [[study-computerworld-ilm-waiting-2004]]
-- Backup windows still major problem; 75% don't have backup job failures; ~50% split on restore guarantee and management burden; nearly 2/3 say restore time too long `[ps=3]` — [[study-maxtor-survey-report-5-20c-0f458e]]
+- Longer than desired `[ps=3]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - 12 AM to 6 AM (6 hours) `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - 3 generations `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - 10 years `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
-- Longer than desired `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
+- Offline data: offsite sequential tape for disaster recovery; no change from current practice; data retention liability risk `[ps=-1]` — [[study-computerworld-ilm-waiting-2004]]
+- Backup windows still major problem; 75% don't have backup job failures; ~50% split on restore guarantee and management burden; nearly 2/3 say restore time too long `[ps=-1]` — [[study-maxtor-survey-report-5-20c-0f458e]]

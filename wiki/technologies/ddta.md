@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Digital Distributed Transaction Architecture: front-end (stimulus capture/forms), transaction server (monitor), resource manager (database); fully distributed in network `[ps=4]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
-- Distributed TP architecture will cover range from 16 transactions per second (low end) to hundreds of TPS (high end); distribution of stimulus capture + transaction server + DB access `[ps=3]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
-- Simple goal: be number one in distributed production systems; eventually replace mainframes as DEC systems become better at handling large jobs `[ps=2]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
+- Distributed TP architecture will cover range from 16 transactions per second (low end) to hundreds of TPS (high end); distribution of stimulus capture + transaction server + DB access `[ps=4]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
+- Simple goal: be number one in distributed production systems; eventually replace mainframes as DEC systems become better at handling large jobs `[ps=-1]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]

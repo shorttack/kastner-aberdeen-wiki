@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.89
+prescience_mean: 3.95
 prescience_obs_count: 40
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Software licensing shifted from per-processor to subscription/SaaS driven partly by server consolidation via virtualization; VMware's virtual CPU model further disrupted per-processor licensing `[ps=5]`
-- [OBS-009] Savvy internet marketers tracking every click; real-time analytics programs sifting marketing wheat from chaff; anonymous web behavior predicting real-world behavior `[ps=5]`
-- [OBS-010] Digital advertising and real-time behavioral analytics became a multi-hundred-billion-dollar industry; Google Facebook Amazon built empires on exactly this model `[ps=5]`
-- [OBS-015] SOX compliance drove massive IT investment in financial controls GRC systems and audit management software; spawned entire software category `[ps=5]`
-- [OBS-019] RFID adopted in logistics and warehouse management (Wal-Mart mandate 2005) but consumer retail tracking happened via web/mobile not physical RFID tags `[ps=5]`
-- [OBS-026] VMware ESX/vSphere drove dramatic server consolidation 2006-2015; server count reduced while capacity grew; per-processor licensing crisis intensified as Kastner predicted `[ps=5]`
-- [OBS-028] Consumers demanding power to do it themselves specifically in-store checkout; kiosks near point-of-sale and information on demand `[ps=5]`
-- [OBS-030] Consumer empowerment driving increased IT spending on retail automation CRM and analytics by savvy retailers both online and in stores `[ps=5]`
+- [OBS-023] IT buyers realizing not every data byte has same value to enterprise and that value changes over time — core ILM thesis `[ps=5]`
+- [OBS-039] Uncertain; hotspot investments hard to profit without corporate laptop adoption growth `[ps=5]`
 - [OBS-001] Enterprise storage decisions once simple (GB per disk); now complicated by compliance new data types and ILM policy-based tiers `[ps=4]`
 - [OBS-002] New thinking about pools of storage controlled by ILM policy opening doors to lower-cost storage devices and architectures `[ps=4]`
-- [OBS-003] Tiered storage became universal; ILM embedded in all major storage platforms (NetApp EMC IBM); cloud tiering (AWS S3 Glacier) extended the model `[ps=4]`
 - [OBS-004] Storage budgets skyrocketing due to compliance issues data replication for real-time/DSS and PC/project data proliferation `[ps=4]`
 - [OBS-005] 30% annual server technology deflation; today's servers have fewer processors than predecessors creating real problem for per-processor software licenses `[ps=4]`
-- [OBS-007] ~30% annual technology deflation for servers; IT buyers replacing older boxes with more powerful machines at same or lower prices `[ps=4]`
-- [OBS-008] At least 1/3 of US population considers themselves IT savvy; another 1/3 at least competent — driving retail IT spending on automation CRM and analytics `[ps=4]`
+- [OBS-009] Savvy internet marketers tracking every click; real-time analytics programs sifting marketing wheat from chaff; anonymous web behavior predicting real-world behavior `[ps=4]`
 - [OBS-011] Consumers have less privacy on web than ever; hue and cry of privacy advocates muted — but will consumers put up with electronic minder tracking every click? `[ps=4]`
 - [OBS-017] Dell and Wal-Mart's success driven by the modern consumer — educated online interconnected shopping machine forcing change on virtually every firm `[ps=4]`
-- [OBS-018] Automated replenishment RFID tags new process designs enhanced parcel tracking partially or totally attributed to rise of modern consumer `[ps=4]`
-- [OBS-022] Billions invested in enterprise management for inward-facing value chain; extended value chains complicate partner management; new technologies allow partner-system management without impinging on partner prerogatives `[ps=4]`
-- [OBS-023] IT buyers realizing not every data byte has same value to enterprise and that value changes over time — core ILM thesis `[ps=4]`
-- [OBS-024] Great ROI only relevant if technology addresses executive's top 3-5 pain points; executive committee demands high-ROI projects implementing in weeks not months `[ps=4]`
+- [OBS-020] WiFi scares executives fearful of security support and high initial cost; fewer than 30% corporate laptops; corridor cruisers the target use case `[ps=4]`
 - [OBS-025] Largest firms own dozens of redundant overlapping software pieces; smart CIOs/CFOs rationalizing IT purchases; remote data centers being consolidated `[ps=4]`
 - [OBS-027] Loyalty must be bought repeatedly; requires opt-in customer affinity programs backed by decision-support-backed promotion systems `[ps=4]`
-- [OBS-029] Not long ago multi-billion dollar technology club contained just a handful of firms; newer colossal firms possess astronomical R&D budgets dwarfing competitors `[ps=4]`
-- [OBS-031] Compliance costs so corrosive to earnings that some firms reverting to privately held status `[ps=4]`
+- [OBS-028] Consumers demanding power to do it themselves specifically in-store checkout; kiosks near point-of-sale and information on demand `[ps=4]`
+- [OBS-030] Consumer empowerment driving increased IT spending on retail automation CRM and analytics by savvy retailers both online and in stores `[ps=4]`
+- [OBS-034] Increasing in retail automation, CRM, analytics `[ps=4]`
+- [OBS-035] Real-time click tracking replacing survey/Nielsen panel methods `[ps=4]`
+- [OBS-012] CIOs see cost of integrating best-of-breed applications from different vendors as more expensive than single-vendor; CFOs prefer pre-integrated; colossal firms with astronomical R&D budgets dominating `[ps=3]`
+- [OBS-018] Automated replenishment RFID tags new process designs enhanced parcel tracking partially or totally attributed to rise of modern consumer `[ps=3]`
+- [OBS-038] Consumers expect purchase via store, phone, web, PDA; mass customization on demand `[ps=3]`
+- [OBS-014] Minimum several hundred thousand to several million dollars annually per affected business `[ps=0]`
+- [OBS-016] Beyond internal changes how will Sarbanes-Oxley affect B2B transactions and business processes? `[ps=0]`
+- [OBS-022] Billions invested in enterprise management for inward-facing value chain; extended value chains complicate partner management; new technologies allow partner-system management without impinging on partner prerogatives `[ps=0]`
+- [OBS-024] Great ROI only relevant if technology addresses executive's top 3-5 pain points; executive committee demands high-ROI projects implementing in weeks not months `[ps=0]`
+- [OBS-037] Commodity prices and cradle-to-grave services incompatible business models `[ps=0]`
+- [OBS-040] But they comprise well under 10% of enterprise users in most organizations. `[ps=0]`

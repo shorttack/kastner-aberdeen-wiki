@@ -12,7 +12,7 @@ status: "operating"
 successor: ""
 years_active: "1941-present"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 15
 ---
@@ -24,8 +24,6 @@ prescience_obs_count: 15
 
 ## Top observations
 
-- more than 50% replace PCs 'as needed' or on 4+ year cycle `[ps=4]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
-- approximately 50% differentiate PC risk by applications/processes `[ps=3]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
 - 93% respondents have overall security policy for PCs `[ps=0]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
 - only 33% considered policies/practices tightly controlled `[ps=0]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
 - less than 30% believed organization employed virus-protection best practices `[ps=0]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
@@ -39,3 +37,5 @@ prescience_obs_count: 15
 - 47% have full image backed up for PC recovery `[ps=0]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
 - 92% have controls to enforce corporate standards; only 8% tightly enforced `[ps=0]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
 - continuation of 1990, 1993, 2001 Systems Assurance and Control projects `[ps=0]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
+- approximately 50% differentiate PC risk by applications/processes `[ps=-1]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
+- more than 50% replace PCs 'as needed' or on 4+ year cycle `[ps=-1]` — [[study-topic-iia-pc-management-best-practices-2003-10]]

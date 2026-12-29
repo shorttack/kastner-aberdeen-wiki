@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "Dominant"
 lifecycle_current: "Superseded"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Dial-up superseded by broadband from early 2000s `[ps=5]` — [[study-1997-dynaflo-systems----e-mail-for-the-b-854582]]
 - ISPs will continue building out dial-up networks `[ps=4]` — [[study-1997-dynaflo-systems----e-mail-for-the-b-854582]]
+- Dial-up superseded by broadband from early 2000s `[ps=-1]` — [[study-1997-dynaflo-systems----e-mail-for-the-b-854582]]

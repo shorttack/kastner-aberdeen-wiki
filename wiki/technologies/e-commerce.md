@@ -13,7 +13,7 @@ lifecycle_at_study: "growth-1999"
 lifecycle_current: "ubiquitous"
 occurrence_count: 25
 prescience_max: 5.0
-prescience_mean: 3.59
+prescience_mean: 4.33
 prescience_obs_count: 177
 ---
 
@@ -39,23 +39,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Web site search is a minimum competitive requirement for online commerce as indicated by the 96% of eCommerce web sites that currently have or will have a search tool in place in the next twenty-four months. `[ps=5]` — [[study-ra-web-site-search-3910-5f9297]]
+- nhanced customer satisfaction via post-sales service is no longer the hidden secret of best-in-class companies. `[ps=5]` — [[study-ra-lbs-sd-3599-736223]]
+- Best-in-class service organizations adopt a holistic field service approach that addresses these four pillars in conjunction with technology deployment. `[ps=5]` — [[study-ra-lbs-sd-3599-736223]]
+- With best-in-class firms clearly outperforming laggards in terms of key performance metrics – it is vital to map out the performance gains from a strategic field service management approach. `[ps=5]` — [[study-ra-lbs-sd-3599-736223]]
+- Best-in-class firms though, due to their strategic support of their LBS investment, perform better in key areas when compared to firms that just adopt LBS technology as a solution **(Table 5 vs. `[ps=5]` — [[study-ra-lbs-sd-3599-736223]]
+- This implies a large opportunity for best-in-class firms to use the collected asset or customer-centric data for non-service related initiatives to meet/exceed customer expectations. `[ps=5]` — [[study-ra-lbs-sd-3599-736223]]
 - Aberdeen scaled years (1997-2001) were dominated by the internet boom and e-commerce infrastructure build-out. `[ps=5]` — [[study-volume-1-appendix-career-timeline]]
 - Technology spending during 1998-2001 had disconnected from economic reality; enterprises invested in e-commerce, web platforms, integration with optimistic ROI assumptions that couldn't survive scrutiny. `[ps=5]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
-- Our electronic commerce research indicates significant IT investments totaling over $7.2 billion are planned over the next three years for information technology used for Internet electronic commerce systems. `[ps=4]` — [[study-1996-electronic-commerce-25d31b]]
 - Four major trends: Internet/intranet/extranet development; component production/assembly; distributed-app deployment; modeling/repositories `[ps=4]` — [[study-1999pr~2-cd0049]]
-- 66% of respondents claim that field service is either “very” or "extremely” important to their operational and financial performance, while only 13% state the same level of satisfaction with their field service operations. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- • 69% of firms aim to purchase/upgrade technology to automate portions of their field service operations. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- As a top strategy, 69% of respondents state they are looking to purchase or upgrade technology solutions to automate their field service operations (Table 1). `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- GPS handhelds with data and voice are used by 64% of best-in-class and 42% report the use of AVL in their field service. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- Best-in-class service organizations adopt a holistic field service approach that addresses these four pillars in conjunction with technology deployment. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
 - With real-time system integration being a key pain point for LBS adoption – it is vital to note that best-in-class companies are almost two times more likely to have real-time integration and flow of data within their overall field service and enterprise systems. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- From the point of view of organizational support for mobile field service, fully 89% of best-in-class firms indicated that they have either director or vice-president oversight for field service profit and loss, cost cutting, and productivity targets. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- Best-in-class firms though, due to their strategic support of their LBS investment, perform better in key areas when compared to firms that just adopt LBS technology as a solution **(Table 5 vs. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- Forty-six percent of best-in-class firms stated the use of a field force scheduling system which indicates the combination of GPS handhelds and scheduling technology by best-in-class firms to strengthen their overall routing and field force capabilities in order to effectively meet customer requests. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- GPS handhelds with data, voice, and barcode capabilities also were a higher priority on the best-in-class shopping list. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- This implies a large opportunity for best-in-class firms to use the collected asset or customer-centric data for non-service related initiatives to meet/exceed customer expectations. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
-- The payoff in the eyes of 83% of leading online companies is a positive return on investment (ROI) from their web site search applications. `[ps=4]` — [[study-ra-web-site-search-3910-5f9297]]
-- • Search tools convert shoppers to buyers at conversion rates of 5% or higher for 60% of companies that track this metric. `[ps=4]` — [[study-ra-web-site-search-3910-5f9297]]
-- 62% of Best-in-Class companies continually fine-tune search to satisfy customers and meet their financial goals. `[ps=4]` — [[study-ra-web-site-search-3910-5f9297]]
-- Although search is a ubiquitous technology, producing accurate and relevant results remains a top pressure for 78% of survey respondents who seek to deliver search tools to enhance the customer experience. `[ps=4]` — [[study-ra-web-site-search-3910-5f9297]]
+- Technology in isolation – while effective in boosting results – can be leveraged to provide even greater returns when it is supported by best-in-class organizational strategy. `[ps=4]` — [[study-ra-lbs-sd-3599-736223]]
+- Web site search is a minimum competitive requirement for online commerce as indicated by the 96% of eCommerce web sites that currently have or will have a search tool in place in the next twenty-four months. `[ps=4]` — [[study-ra-web-site-search-3910-5f9297]]
+- Currently, only 18% of Laggards are using a faceted search structure, but this is likely to change as 44% all respondents plan to implant this taxonomy in the next 12 to 24 months. `[ps=4]` — [[study-ra-web-site-search-3910-5f9297]]
+- Although not easy to achieve, Best-in-Class merchants will be the pioneers of mastering this process to improve the online experience. `[ps=4]` — [[study-ra-web-site-search-3910-5f9297]]
+- This companion Best Practices report will look in-depth at the success strategies and supporting technologies of best-in-class retailers, using a case study format. `[ps=3]` — [[study-1q06-ff-bp-retail-transportation-081905a-192432]]
+- Nearly 56% of best-in-class plan on using RFID tags for their service parts in the near future. `[ps=3]` — [[study-ra-lbs-sd-3599-736223]]
+- Figure 2 shows an example of how this existing I/O infrastructure is implemented in today’s data center. `[ps=0]` — [[study-infiniband-data-center-wp-2002]]
+- As mentioned earlier, today's approach to storage uses a separate interface per server to access each of the varied storage platforms (Figure 2). `[ps=0]` — [[study-infiniband-data-center-wp-2002]]
+- Figure 3 illustrates a reference design for a blade-server rack containing 12 processing blades with a redundant switched backplane and common power. `[ps=0]` — [[study-infiniband-data-center-wp-2002]]
+- Figure 3 highlights a time line of events occurring relative to the delivery of key components for the InfiniBand architecture. `[ps=0]` — [[study-infiniband-data-center-wp-2002]]
+- Figure 5 depicts a late-2002 data center implementation of InfiniBand. `[ps=0]` — [[study-infiniband-data-center-wp-2002]]

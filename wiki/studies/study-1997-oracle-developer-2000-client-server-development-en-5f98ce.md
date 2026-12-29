@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.83
+prescience_max: 3.0
+prescience_mean: 2.92
 prescience_obs_count: 18
 ---
 
@@ -55,21 +55,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-009] Microsoft Visual Basic cited as low-end CADE competitor; lacks scalability for mission-critical enterprise applications `[ps=4]`
-- [OBS-010] PowerBuilder cited as high-end CADE competitor; strong in corporate IS but lacks Oracle's database integration depth `[ps=4]`
-- [OBS-012] Best suited for medium-scale to high-end data-intensive and mission-critical applications; effective down to workgroup level `[ps=4]`
-- [OBS-014] Oracle Developer/2000 (Forms/Reports) maintained large installed base but failed to win new Internet development projects; Java/J2EE, .NET, and PHP dominated web development by 2005; Forms extended support ended 2023 `[ps=4]`
 - [OBS-001] Widest range of scalable application development capabilities among CADEs; targets medium-to-large data-intensive mission-critical client/server `[ps=3]`
-- [OBS-011] Informix cited as RDBMS competitor offering application development tools `[ps=3]`
+- [OBS-009] Microsoft Visual Basic cited as low-end CADE competitor; lacks scalability for mission-critical enterprise applications `[ps=3]`
+- [OBS-010] PowerBuilder cited as high-end CADE competitor; strong in corporate IS but lacks Oracle's database integration depth `[ps=3]`
+- [OBS-012] Best suited for medium-scale to high-end data-intensive and mission-critical applications; effective down to workgroup level `[ps=3]`
 - [OBS-016] Aberdeen recommends Developer/2000 for medium-to-large data-intensive mission-critical applications; notes effective down to workgroup level `[ps=3]`
-- [OBS-002] Developer/2000 enables application deployment with Java interfaces over World Wide Web `[ps=2]`
-- [OBS-004] Developer/2000 is the CADE component of Oracle's Network Computing Architecture; uses cartridge approach for Internet deployment `[ps=2]`
-- [OBS-005] Developer/2000 encompasses transaction processing, decision support, and multi-platform connectivity `[ps=2]`
-- [OBS-015] Developer/2000 supports Java interfaces for web deployment without requiring all developers to learn Java `[ps=2]`
-- [OBS-013] Developer/2000 with Web Cartridge and Java interfaces will position Oracle as leading Internet application development platform `[ps=1]`
+- [OBS-013] Developer/2000 with Web Cartridge and Java interfaces will position Oracle as leading Internet application development platform `[ps=2.5]`
 - [OBS-003] Advanced 4GL including Forms/Graphics/GUIs, Reports, procedure building, connectivity tools, and server-based development tools `[ps=0]`
 - [OBS-006] Oracle Forms provides forms generation with PL/SQL support; runs on Windows, Unix, and Web via Java `[ps=0]`
 - [OBS-007] Oracle Reports provides sophisticated report generation from simple tabular to complex cross-tab and matrix formats `[ps=0]`
 - [OBS-008] Oracle Graphics provides chart and graph generation tightly integrated with Forms and Reports `[ps=0]`
 - [OBS-017] Developer/2000 front-end runs on Windows 95/NT/3.x; server side on Unix and major platforms `[ps=0]`
 - [OBS-018] Developer/2000 is a refinement of Oracle's second-generation Cooperative Development Environment (CDE 2) `[ps=0]`
+- [OBS-002] Developer/2000 enables application deployment with Java interfaces over World Wide Web `[ps=-1]`
+- [OBS-004] Developer/2000 is the CADE component of Oracle's Network Computing Architecture; uses cartridge approach for Internet deployment `[ps=-1]`
+- [OBS-005] Developer/2000 encompasses transaction processing, decision support, and multi-platform connectivity `[ps=-1]`
+- [OBS-011] Informix cited as RDBMS competitor offering application development tools `[ps=-1]`
+- [OBS-014] Oracle Developer/2000 (Forms/Reports) maintained large installed base but failed to win new Internet development projects; Java/J2EE, .NET, and PHP dominated web development by 2005; Forms extended support ended 2023 `[ps=-1]`
+- [OBS-015] Developer/2000 supports Java interfaces for web deployment without requiring all developers to learn Java `[ps=-1]`

@@ -16,12 +16,12 @@ source_file: "transcript oracle data warehousing launch.md"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 4.0
+prescience_obs_count: 4
 ---
 
 # Oracle Data Warehousing launch: Comprehensive Approach Including Multimedia and Spatial Data
@@ -40,10 +40,10 @@ _Published 1996, author **Peter S. Kastner**, type **transcript**._
 
 ## Top observations
 
+- [OBS-003] Kastner: data warehousing is fundamentally systems integration `[ps=5]`
+- [OBS-005] Oracle one-stop-shop story is a key competitive advantage in warehouse market `[ps=4]`
+- [OBS-006] Multimedia and spatial data will become standard warehouse content `[ps=4]`
+- [OBS-004] Cleansing data for the warehouse forces operational systems to clean up their own data `[ps=3]`
 - [OBS-001] Oracle presents complete-view warehouse: client tools, development, analysis, and population from production systems
 - [OBS-002] Adds multimedia, spatial, and text data types to the warehouse
-- [OBS-003] Kastner: data warehousing is fundamentally systems integration
-- [OBS-004] Cleansing data for the warehouse forces operational systems to clean up their own data
-- [OBS-005] Oracle one-stop-shop story is a key competitive advantage in warehouse market
-- [OBS-006] Multimedia and spatial data will become standard warehouse content
 - [OBS-007] [DEFERRED]

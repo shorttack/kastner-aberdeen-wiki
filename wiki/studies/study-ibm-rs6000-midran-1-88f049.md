@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.73
+prescience_max: 3.0
+prescience_mean: 3.0
 prescience_obs_count: 31
 ---
 
@@ -55,21 +55,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-017] IBM's chief competition for IS executive allegiance is not other hardware suppliers (HP) but software solution suppliers (Oracle, SAP, Microsoft) `[ps=5]`
-- [OBS-021] Digital not yet out of restructuring woods; has yet to establish critical mass for long-term viability; Alpha/NT looks rosy but lacks 1995 revenues to sustain `[ps=5]`
-- [OBS-026] PowerPC 600 will not be leading the industry for many years `[ps=5]`
-- [OBS-028] Alpha/NT looks like a rosy future but lacks 1995 revenues to sustain the company `[ps=5]`
-- [OBS-029] Partially confirmed — Alpha/NT had brief success but DEC acquired by Compaq 1998; Alpha discontinued by HP 2004 `[ps=5]`
-- [OBS-022] Oracle acquires RDB and installed base; Oracle and Digital increasing strategic commitments; Oracle is LIMD database `[ps=4]`
-- [OBS-030] Expect RS/6000 growth to continue in 1995 as datacenter managers experiment with RS/6000 Tier-2 surround strategies `[ps=4]`
-- [OBS-031] Partially confirmed — SP2 had moderate commercial success; IBM shifted to Linux clusters and BladeCenter `[ps=4]`
-- [OBS-018] IBM professional services orgs help customers implement RISC/UNIX-based open client-server computing `[ps=3]`
-- [OBS-019] Complex decision support, LAN server consolidation, OLTP; 380 ISV promises to port RDBMSs and applications `[ps=3]`
+- [OBS-017] IBM's chief competition for IS executive allegiance is not other hardware suppliers (HP) but software solution suppliers (Oracle, SAP, Microsoft) `[ps=3]`
 - [OBS-020] HP is mainframe alternative leader and trusted supplier for Unix transition; 3 years as Top Gun; getting arrogant and sloppy `[ps=3]`
-- [OBS-024] Failure to properly manage Teradata for big customers resulted in backlash and opened data warehousing/complex DSS opportunities `[ps=3]`
+- [OBS-021] Digital not yet out of restructuring woods; has yet to establish critical mass for long-term viability; Alpha/NT looks rosy but lacks 1995 revenues to sustain `[ps=3]`
+- [OBS-023] Real-world scalability of applications very poor on all Sun workstations and servers; Solaris transition problems in 1994 `[ps=3]`
 - [OBS-025] RS/6000 with DB2 is neither the fastest nor least expensive option; RDBMS ISVs fear IBM will switch customers to low-priced DB2 `[ps=3]`
-- [OBS-027] Confirmed — PowerPC 601 was first-gen with known limitations; IBM rapidly improved with Power2/Power3; RS/6000 line thrived `[ps=3]`
-- [OBS-023] Real-world scalability of applications very poor on all Sun workstations and servers; Solaris transition problems in 1994 `[ps=1]`
+- [OBS-028] Alpha/NT looks like a rosy future but lacks 1995 revenues to sustain the company `[ps=3]`
 - [OBS-001] $10 billion `[ps=0]`
 - [OBS-002] 19% `[ps=0]`
 - [OBS-003] $2 billion `[ps=0]`
@@ -80,3 +71,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-008] 60% `[ps=0]`
 - [OBS-009] 3% `[ps=0]`
 - [OBS-010] 150% `[ps=0]`
+- [OBS-011] ~$2.5 billion (~20% of company) `[ps=0]`
+- [OBS-012] 35% to 50% decline `[ps=0]`
+- [OBS-013] 10% `[ps=0]`
+- [OBS-014] ~$1.1 billion (~20% of Sun) `[ps=0]`
+- [OBS-015] ~$4.2 billion `[ps=0]`
+- [OBS-016] $1.2 billion in 1994 `[ps=0]`
+- [OBS-026] PowerPC 600 will not be leading the industry for many years `[ps=0]`
+- [OBS-030] Expect RS/6000 growth to continue in 1995 as datacenter managers experiment with RS/6000 Tier-2 surround strategies `[ps=0]`
+- [OBS-018] IBM professional services orgs help customers implement RISC/UNIX-based open client-server computing `[ps=-1]`

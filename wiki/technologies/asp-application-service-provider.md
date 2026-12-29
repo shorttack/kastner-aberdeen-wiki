@@ -12,7 +12,7 @@ era: "1998-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "retired-and-rebranded"
 occurrence_count: 2
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Oracle renewed its 'we'll do it for you' outsourcing pledge to users, even offering to buy back customer investment in hardware and IT staff to support the application suite. `[ps=3]` — [[study-2002-04-oracle-appsworld-insight-jones-fb0f43]]
+- Oracle renewed its 'we'll do it for you' outsourcing pledge to users, even offering to buy back customer investment in hardware and IT staff to support the application suite. `[ps=-1]` — [[study-2002-04-oracle-appsworld-insight-jones-fb0f43]]

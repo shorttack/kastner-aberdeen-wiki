@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.35
+prescience_mean: 4.43
 prescience_obs_count: 30
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Emerging low-cost OS alternative to Windows NT and Unix with high reliability and scalability `[ps=5]`
 - [OBS-003] Linux may be about to extend its reach within the enterprise `[ps=5]`
-- [OBS-004] Linux became dominant in server/cloud infrastructure; Red Hat acquired by IBM for $34B in 2019 `[ps=5]`
-- [OBS-007] Java delivering enterprise integration and performance enhancements; platform for robust scalable mission-critical web solutions `[ps=5]`
-- [OBS-008] Java became dominant enterprise backend language; Spring framework surpassed EJB; Java still top-3 language globally `[ps=5]`
-- [OBS-014] Both largely superseded by web services (SOAP/REST) and later microservices; neither CORBA nor DCOM won `[ps=5]`
-- [OBS-017] Web-to-host and legacy integration became critical IT discipline; middleware and ESB markets emerged `[ps=5]`
-- [OBS-019] Novell acquired by Attachmate in 2011 for $2.2B; NetWare product discontinued `[ps=5]`
-- [OBS-021] Dissolved in 2004; VINES NOS discontinued `[ps=5]`
-- [OBS-027] Voice/data/video consolidation on data networks is a sound business strategy `[ps=5]`
-- [OBS-009] LDAP and meta-directory fall far short of what is needed `[ps=4]`
+- [OBS-009] LDAP and meta-directory fall far short of what is needed `[ps=5]`
+- [OBS-012] Vital to supporting today's myriad applications and key to scaling enterprise networks `[ps=5]`
+- [OBS-002] Emerging low-cost OS alternative to Windows NT and Unix with high reliability and scalability `[ps=4]`
+- [OBS-007] Java delivering enterprise integration and performance enhancements; platform for robust scalable mission-critical web solutions `[ps=4]`
 - [OBS-010] Directory will become repository for desktop/system configs and instrumental in delivering QoS `[ps=4]`
-- [OBS-011] Active Directory (Microsoft) and OpenLDAP became foundational enterprise infrastructure; directory-guided IT materialized `[ps=4]`
-- [OBS-012] Vital to supporting today's myriad applications and key to scaling enterprise networks `[ps=4]`
-- [OBS-015] Seventy percent of corporate data still resides in legacy host-based systems `[ps=4]`
 - [OBS-016] Companies integrating legacy systems with Internet gain significant time-to-market tactical advantage `[ps=4]`
-- [OBS-025] Project underway to allow Linux to run Windows applications `[ps=4]`
-- [OBS-020] Legacy NOS still in use at Fortune 1000 organizations `[ps=3]`
-- [OBS-028] Voice over IP (VoIP)/unified communications fully materialized; voice/video/data convergence complete `[ps=3]`
-- [OBS-030] CDNow acquired by Columbia House/BMG Direct in 2000; eventually absorbed into Amazon `[ps=3]`
 - [OBS-001] Supplementing LANs/WANs as the backbone of enterprise networks `[ps=0]`
 - [OBS-005] Over 500000 developers worldwide `[ps=0]`
 - [OBS-006] Over 2000 solutions developed `[ps=0]`
 - [OBS-013] Crucial to ISV strategies; outcome undetermined in 1999 `[ps=0]`
 - [OBS-018] One of dominant NOSs that enterprises must integrate with Internet `[ps=0]`
+- [OBS-022] Interview-based tool for gauging market demand and implicit buyer requirements; 60-day turnaround with 30-day flash report `[ps=0]`
+- [OBS-023] Over a decade of experience analyzing business impact of network technology `[ps=0]`
+- [OBS-024] New office opened at 514 High Street Palo Alto CA `[ps=0]`
+- [OBS-026] Technology changes impacting multi-user computing; cost savings potential being analyzed `[ps=0]`
+- [OBS-029] CDNow accepts digital wallet payments to make transactions as straightforward as possible `[ps=0]`
+- [OBS-004] Linux became dominant in server/cloud infrastructure; Red Hat acquired by IBM for $34B in 2019 `[ps=-1]`
+- [OBS-008] Java became dominant enterprise backend language; Spring framework surpassed EJB; Java still top-3 language globally `[ps=-1]`
+- [OBS-011] Active Directory (Microsoft) and OpenLDAP became foundational enterprise infrastructure; directory-guided IT materialized `[ps=-1]`
+- [OBS-014] Both largely superseded by web services (SOAP/REST) and later microservices; neither CORBA nor DCOM won `[ps=-1]`
+- [OBS-015] Seventy percent of corporate data still resides in legacy host-based systems `[ps=-1]`
+- [OBS-017] Web-to-host and legacy integration became critical IT discipline; middleware and ESB markets emerged `[ps=-1]`
+- [OBS-019] Novell acquired by Attachmate in 2011 for $2.2B; NetWare product discontinued `[ps=-1]`
+- [OBS-020] Legacy NOS still in use at Fortune 1000 organizations `[ps=-1]`

@@ -12,7 +12,7 @@ era: "1972-present"
 lifecycle_at_study: "emerging-commercial"
 lifecycle_current: "dominant"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- C continued emphasis; gradual migration to object orientation in ISV community `[ps=5]` — [[study-nti-5-development-toolsets-0e71c5]]
-- Viable 3GL component; mostly-tools-some-C multi-component strategy emerging `[ps=3]` — [[study-nti-5-development-toolsets-0e71c5]]
+- Viable 3GL component; mostly-tools-some-C multi-component strategy emerging `[ps=4]` — [[study-nti-5-development-toolsets-0e71c5]]
+- C continued emphasis; gradual migration to object orientation in ISV community `[ps=4]` — [[study-nti-5-development-toolsets-0e71c5]]
 - [UNVERIFIED] `[ps=0]` — [[study-nti-5-development-toolsets-0e71c5]]

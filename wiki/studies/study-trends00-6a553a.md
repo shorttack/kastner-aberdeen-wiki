@@ -16,11 +16,11 @@ source_file: "Trends00.docx"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.29
+prescience_mean: 4.2
 prescience_obs_count: 12
 ---
 
@@ -53,15 +53,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] Extensively using WebEx + teleconference for client meetings; replacing face-to-face national sales meeting with videoconference `[ps=5]`
-- [OBS-002] Markedly lower growth compared with historic norms `[ps=4]`
-- [OBS-004] Level 1: speaker phone; Level 2: audio conference; Level 3: WebEx + teleconference; Level 4: Polycom videoconference; Level 5: one-to-many webcast `[ps=3]`
-- [OBS-007] Long waits in building-lobby security checks; half hour to attend meeting across street; air travel uncertainty `[ps=3]`
-- [OBS-008] Companies who think out of the box and quickly adapt will emerge from 2001-2002 IT recession with market-share gains `[ps=3]`
-- [OBS-011] Too many IT companies continuing business-as-usual; could create self-fulfilling revenue shortfall `[ps=3]`
-- [OBS-006] Aberdeen expanding use of e-learning for own use and client go-to-market sales-training projects; days of big-tent sales meeting are numbered `[ps=2]`
-- [OBS-001] Likely decrease by double digits `[ps=0]`
+- [OBS-002] Markedly lower growth compared with historic norms `[ps=5]`
+- [OBS-008] Companies who think out of the box and quickly adapt will emerge from 2001-2002 IT recession with market-share gains `[ps=5]`
+- [OBS-001] Likely decrease by double digits `[ps=4]`
+- [OBS-011] Too many IT companies continuing business-as-usual; could create self-fulfilling revenue shortfall `[ps=4]`
+- [OBS-006] Aberdeen expanding use of e-learning for own use and client go-to-market sales-training projects; days of big-tent sales meeting are numbered `[ps=3]`
 - [OBS-003] unknown `[ps=0]`
 - [OBS-009] unknown `[ps=0]`
 - [OBS-010] Consulting services to assist IT suppliers in selling and marketing their products; analysts with decades of IT experience `[ps=0]`
 - [OBS-012] Written to fellow IT supplier executives; sharing research/analysis and experience adapting to changed sales/marketing environment `[ps=0]`
+- [OBS-004] Level 1: speaker phone; Level 2: audio conference; Level 3: WebEx + teleconference; Level 4: Polycom videoconference; Level 5: one-to-many webcast `[ps=-1]`
+- [OBS-005] Extensively using WebEx + teleconference for client meetings; replacing face-to-face national sales meeting with videoconference `[ps=-1]`
+- [OBS-007] Long waits in building-lobby security checks; half hour to attend meeting across street; air travel uncertainty `[ps=-1]`

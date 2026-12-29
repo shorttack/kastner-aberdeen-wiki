@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: 3.83
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 53
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Best-in-Class retailers lead the way when it comes to managing customer product interaction: 70% of these organizations track new product adoption; 100% track promotion participation; and 91% of these retailers track product preferences/affinity. `[ps=4]`
-- [OBS-006] Other top uses of BI in customer management included sales analysis, identification and targeting specific households as potential customers, and prediction of spending patterns (Figure 1). `[ps=4]`
-- [OBS-008] Best-in-Class retailers are on the cutting edge of quantifying customer behaviors: 73% of these organizations measure customer conversion, and 100% of Best-in-Class retailers measure retention and acquisition. `[ps=4]`
-- [OBS-009] • Best-in-Class retailers also lead the way when it comes to managing a customer’s product interaction: 70% of these organizations track new product adoption, 100% track promotion participation, and 91% of these retailers track product preferences/affinity. `[ps=4]`
-- [OBS-010] Lack of data management centralization was the top challenge associated with business intelligence in customer management (according to 49% of respondents), and data cleansing projects to improve data quality was the top response to existing challenges (according to 61% of respondents). `[ps=4]`
-- [OBS-013] In addition, in all three metrics, Best-in-Class were much more likely then either of the previous two groups to use such metrics in their business process. `[ps=4]`
-- [OBS-018] ## **Best in Class Keep their C-Level Executives Invested in Business Intelligence** `[ps=4]`
-- [OBS-019] In the original Aberdeen Group business intelligence benchmark report, it was reported that 58% of average performers, and 70% of Best-in-Class performers noted that their BI endeavors were driven by top management, including C-level executives. `[ps=4]`
-- [OBS-020] Indeed, Best-in-Class C-level executives may be using Corporate Performance Dashboards, in addition to and augmented by operational BI, to monitor customer activity. `[ps=4]`
-- [OBS-026] Survey respondents in each of the three ComA petitive Framework categories – Laggard, Industry Average, or Best in Class — exhibited different characteristics in five key categories: _**process**_ (consistency across the enterprise); _**organization**_ (corporate focus/philosophy, level of collaboration among stakeholders); _**knowledge**_ (visibility into and timing of results); _**technology**_  `[ps=4]`
-- [OBS-028] While Best-in-Class retailers were focused on enterprise-related BI functionality (100% of responses), a majority of both average (81%) and laggard responders (100%) focused on departmental-based BI data. `[ps=4]`
-- [OBS-036] Surprisingly, customer retention was indicated as a top success measurement only by 33% of respondents. `[ps=4]`
-- [OBS-044] Industry norm retailers must take this to heart, as only 57% of these executives use enterprisewide business intelligence (compared with a full 100% of Best-in-Class retailers). `[ps=4]`
-- [OBS-047] But for Best in Class retailers, the focus of BI should not be limited to these specific niches of the enterprise. `[ps=4]`
-- [OBS-048] Best-in-Class respondents indicated they measure customer management data at the enterprise level. `[ps=4]`
-- [OBS-014] ## **Figure 2: Active BI Users More Likely to Have Traditional Customer Measurements Available for Use** `[ps=3]`
-- [OBS-024] 100% of BIC organizations measure customer retention. `[ps=3]`
-- [OBS-040] Seventeen percent of Laggard respondents indicated that they measure data only on an ad-hoc basis, compared to _zero_ Best in Class respondents. `[ps=3]`
-- [OBS-002] The net result is that Best-in-class retailers have a sharper understanding of customer/product behaviors. `[ps=0]`
+- [OBS-002] The net result is that Best-in-class retailers have a sharper understanding of customer/product behaviors. `[ps=5]`
+- [OBS-038] Comparing their own priorities to those of Best in Class retailers can provide valuable insight into performance improvement opportunities. `[ps=5]`
+- [OBS-047] But for Best in Class retailers, the focus of BI should not be limited to these specific niches of the enterprise. `[ps=5]`
+- [OBS-046] Although these challenges are consistent among all retailers, Best-in-Class show strength in other areas of BI use, such as data measurement, and must now manage these other issues to increase their overall process efficiency. `[ps=3]`
+- [OBS-044] Industry norm retailers must take this to heart, as only 57% of these executives use enterprisewide business intelligence (compared with a full 100% of Best-in-Class retailers). `[ps=2]`
 - [OBS-003] However, only 16% of survey respondents, and 33% of Best-in-Class respondents, use real- or near-real-time business intelligence-related data measuring techniques. `[ps=0]`
 - [OBS-004] Eighty two percent of respondents are using BI on an enterprise-wide basis, however, only 16% of survey respondents, and 33% of Best-in-Class respondents, use real- or near-real-time business intelligence-related data measuring techniques. `[ps=0]`
 - [OBS-005] Best in Class retailers, defined as having annual store sales growth of more than 3%, improved customer retention, and decreased shrink rates are seeking new and improved solutions to managing this process. `[ps=0]`
 - [OBS-011] n the Aberdeen Group BI benchmark report, Business Intelligence in Retail: Bringing Cohesion to a Fragmented Enterprise, it was reported that 76% of respondents indi- ~~I~~ cated they use or have active, budgeted plans to use business intelligence in some form within their organizations. `[ps=0]`
 - [OBS-012] ## **Best-in-Class Customer Management BI Users Know Them Well** `[ps=0]`
+- [OBS-020] Indeed, Best-in-Class C-level executives may be using Corporate Performance Dashboards, in addition to and augmented by operational BI, to monitor customer activity. `[ps=0]`
 - [OBS-023] This type of challenge was consistent among retailers of all types, such as laggard, industry average, and Best-in-Class respondents. `[ps=0]`
+- [OBS-025] Only 33% of all respondents use this measurement as a top BI-related KPI. `[ps=0]`
+- [OBS-027] In each category, survey results show that firms exhibiting Best-in-Class behaviors and characteristics also enjoy Best in Class sales improvements: `[ps=0]`
+- [OBS-029] Best in Class respondents (100%) indicated widespread use of BI across the enterprise (Figure 5). `[ps=0]`
+- [OBS-032] Only 33% of Best in Class and 16% of all survey respondents take the opportunity to review BI-related information in real- or near-real-time (Figure 6). `[ps=0]`
+- [OBS-035] Gross margin was not far behind, with 51% of respondents. `[ps=0]`
+- [OBS-039] Whether a company is trying to gradually move from Laggard to Industry Average, or Industry Average to Best in Class, the following actions will help spur the necessary performance improvements: `[ps=0]`
+- [OBS-041] However, only 33% of these retailers indicated they use this KPI as a measurement of how successful their business intelligence implementation is. `[ps=0]`
+- [OBS-042] ## **Industry Norm Steps to Achieve Best in Class Results** `[ps=0]`
+- [OBS-043] Forty three percent of industry average respondents indicate that they currently measure customer conversion metrics, versus 73% of Best-in-Class retailers. `[ps=0]`
+- [OBS-045] ## **Best in Class Next Steps** `[ps=0]`
+- [OBS-049] etween March and November 2006, Aberdeen Group examined the business intelligence practices, initiatives, procedures, experiences, and intentions of more B than 165 retailers, 78% of which indicated active or planned use of BI within the enterprise. `[ps=0]`
+- [OBS-050] Of that 78%, 53% of respondents are actively using business intelligence for retailer customer management, and an additional 43% are actively budgeting or planning for BI in this area. `[ps=0]`
+- [OBS-051] Fast-moving consumer goods companies represented 33% of the respondent base, including supermarket, convenience stores, chain drug, and warehouse stores. `[ps=0]`

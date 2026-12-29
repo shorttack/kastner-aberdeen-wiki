@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.25
+prescience_mean: 4.33
 prescience_obs_count: 19
 ---
 
@@ -51,14 +51,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] single-processor G5 models shipping last week (approx Jun 2003); dual-processor weeks behind `[ps=5]`
-- [OBS-007] Alpha, HP-PA, IBM PowerPC, Sun and Intel Itanium 2 all had 64-bit workstations first `[ps=5]`
-- [OBS-016] G5 renovates Apple base rather than attacks PC world `[ps=5]`
-- [OBS-019] IBM fabricates PowerPC G5 (PPC 970) for Apple `[ps=5]`
-- [OBS-002] G5 is workstation, not confused with high-end home PC `[ps=4]`
-- [OBS-004] 2.0 GHz G5 loses to Xeon and P4 in integer `[ps=4]`
-- [OBS-005] dual-G5 beats Xeon and P4 in integer, handily wins floating point `[ps=3]`
-- [OBS-006] Mac-centric apps like PhotoShop benefit from G5 `[ps=3]`
+- [OBS-017] enterprise Mac users should benchmark work files on G5 `[ps=5]`
+- [OBS-016] G5 renovates Apple base rather than attacks PC world `[ps=4]`
+- [OBS-018] hopes for economic recovery coda suggests post-dotcom business caution `[ps=4]`
 - [OBS-003] 2.0 GHz G5 beats Intel Xeon and P4 in floating point `[ps=0]`
 - [OBS-008] supports up to 8 GB DDR-400 SDRAM `[ps=0]`
 - [OBS-009] $3998 configured Power Mac G5 (dual 2GHz, 512MB, 160GB SATA, SuperDrive, ATI 9800 Pro, 17in Studio Display) `[ps=0]`
@@ -68,5 +63,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-013] three PCI-X I/O slots for server-grade peripherals `[ps=0]`
 - [OBS-014] 8x AGP support with latest ATI and nVidia cards `[ps=0]`
 - [OBS-015] 5 USB ports, FireWire 800, gigabit Ethernet, optical digital and analog audio `[ps=0]`
-- [OBS-017] enterprise Mac users should benchmark work files on G5 `[ps=0]`
-- [OBS-018] hopes for economic recovery coda suggests post-dotcom business caution `[ps=0]`
+- [OBS-001] single-processor G5 models shipping last week (approx Jun 2003); dual-processor weeks behind `[ps=-1]`
+- [OBS-002] G5 is workstation, not confused with high-end home PC `[ps=-1]`
+- [OBS-004] 2.0 GHz G5 loses to Xeon and P4 in integer `[ps=-1]`
+- [OBS-005] dual-G5 beats Xeon and P4 in integer, handily wins floating point `[ps=-1]`
+- [OBS-006] Mac-centric apps like PhotoShop benefit from G5 `[ps=-1]`
+- [OBS-007] Alpha, HP-PA, IBM PowerPC, Sun and Intel Itanium 2 all had 64-bit workstations first `[ps=-1]`
+- [OBS-019] IBM fabricates PowerPC G5 (PPC 970) for Apple `[ps=-1]`

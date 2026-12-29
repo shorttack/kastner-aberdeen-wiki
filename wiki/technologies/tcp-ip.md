@@ -12,8 +12,8 @@ era: "1970s-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'TCP/IP is the foundational protocol of the internet. Actively maintained (IPv4 and IPv6). Standard-current status. Fundamental to all internet communications.', 'source': 'https://blog.apnic.net/2025/01/13/ip-addresses-through-2024/'}"
 occurrence_count: 20
-prescience_max: 5.0
-prescience_mean: 4.25
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 10
 ---
 
@@ -37,13 +37,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- For experienced IS managers, networked application security appears like an egg—hard on the outside and soft on the inside; correctly configured externally but internally vulnerable `[ps=5]` — [[study-aberdeen-1996-iss-internet-security-systems]]
-- TCP/IP has become the common alphabet of the modern information age; backbone for Internet, Intranet, remote access; also universal attack vector `[ps=5]` — [[study-aberdeen-1996-iss-internet-security-systems]]
-- TOE cards became commercial products 2004-2008; IBA TOE validated for HPC but commodity NICs eventually handled offload via kernel bypass `[ps=5]` — [[study-infiniband-data-center-wp-2002]]
-- Security used to be one mainframe program; TCP/IP opens enormous holes; rampant complexity in distributed systems; unsolved whether LOB managers or CIO owns security `[ps=5]` — [[study-trends99-18726b]]
-- LAN-WAN integration; private IP networks; TCP/IP-SNA integration; network outsourcing alternatives `[ps=4]` — [[study-1998-network-integration-services-report-f75108]]
-- 150+ countries `[ps=4]` — [[study-manage~1-b299e4]]
-- Greater adoption predicted over next 5 years `[ps=4]` — [[study-manage~1-b299e4]]
-- Freeing server CPU from TCP/IP processing via IBA router; stretches per-processor software licenses `[ps=2]` — [[study-infiniband-data-center-wp-2002]]
+- For experienced IS managers, networked application security appears like an egg—hard on the outside and soft on the inside; correctly configured externally but internally vulnerable `[ps=4]` — [[study-aberdeen-1996-iss-internet-security-systems]]
+- Security used to be one mainframe program; TCP/IP opens enormous holes; rampant complexity in distributed systems; unsolved whether LOB managers or CIO owns security `[ps=4]` — [[study-trends99-18726b]]
 - Network-aware application services `[ps=0]` — [[study-1998-network-integration-services-report-f75108]]
+- TCP/IP has become the common alphabet of the modern information age; backbone for Internet, Intranet, remote access; also universal attack vector `[ps=0]` — [[study-aberdeen-1996-iss-internet-security-systems]]
+- Freeing server CPU from TCP/IP processing via IBA router; stretches per-processor software licenses `[ps=0]` — [[study-infiniband-data-center-wp-2002]]
+- Greater adoption predicted over next 5 years `[ps=0]` — [[study-manage~1-b299e4]]
 - Will Frame Relay and ATM prevail or will IP-based services win long term? `[ps=0]` — [[study-manage~1-b299e4]]
+- LAN-WAN integration; private IP networks; TCP/IP-SNA integration; network outsourcing alternatives `[ps=-1]` — [[study-1998-network-integration-services-report-f75108]]
+- TOE cards became commercial products 2004-2008; IBA TOE validated for HPC but commodity NICs eventually handled offload via kernel bypass `[ps=-1]` — [[study-infiniband-data-center-wp-2002]]
+- 150+ countries `[ps=-1]` — [[study-manage~1-b299e4]]

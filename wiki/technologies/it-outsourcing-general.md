@@ -12,7 +12,7 @@ era: "2000s"
 lifecycle_at_study: "mature"
 lifecycle_current: "mature"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -24,8 +24,8 @@ prescience_obs_count: 5
 
 ## Top observations
 
-- Saving money: most expected benefit; palming off dysfunctional IT on naïve outsourcer is a pipe dream `[ps=4]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]
-- IT resource constraints: lack of talent, costly talent, staff turnover, wrong skill-sets `[ps=4]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]
-- Culture wars: LOB management fed up with IT intransigence; outsourcing as 'blow it up' nuclear option `[ps=4]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]
+- Saving money: most expected benefit; palming off dysfunctional IT on naïve outsourcer is a pipe dream `[ps=5]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]
 - Time-to-market concern in highly competitive industries where IT agility is critical `[ps=0]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]
+- Culture wars: LOB management fed up with IT intransigence; outsourcing as 'blow it up' nuclear option `[ps=0]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]
 - Aberdeen tracking IT planning and outsourcing issues quantitatively since 2004 `[ps=0]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]
+- IT resource constraints: lack of talent, costly talent, staff turnover, wrong skill-sets `[ps=-1]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]

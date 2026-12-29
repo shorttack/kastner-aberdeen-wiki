@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 3.92
 prescience_obs_count: 25
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] 5 principles: quick upfront planning, sprint teams of ≤7, progress reviews at sprint end, done when functional+quality objectives met or budget/time runs out, subsequent versions not just patches `[ps=5]`
-- [OBS-012] Agile Manifesto (February 2001) codified SCRUM-aligned principles; SCRUM became one of most-adopted Agile frameworks globally `[ps=5]`
-- [OBS-002] 3 phases: Planning and System Architecture, Sprints (multiple), Closure `[ps=4]`
-- [OBS-003] 1-7 members; full staffing includes developer, QA person, documentation member `[ps=4]`
-- [OBS-004] 1 to 6 weeks per Sprint `[ps=4]`
+- [OBS-011] SCRUM is not a passing fad or one-shot fix; ISVs using it for sustained competitive advantage `[ps=5]`
 - [OBS-006] fixing mistake after release costs 10-100x the cost of identifying during planning `[ps=4]`
-- [OBS-007] Enterprise IS prioritizes cost, compatibility, functionality, quality; ISVs prioritize time-to-launch, functionality, personnel, quality (cost not primary) `[ps=4]`
-- [OBS-009] IS organizations must adopt ISV-style rapid development or face growing frustration with management demands `[ps=4]`
-- [OBS-011] SCRUM is not a passing fad or one-shot fix; ISVs using it for sustained competitive advantage `[ps=4]`
-- [OBS-016] Backlog: approved modifications from prior Sprint assigned to teams at start of next Sprint period `[ps=4]`
 - [OBS-017] adopting SCRUM would be radical departure from traditional methods for most in-house enterprise development groups `[ps=4]`
-- [OBS-020] Mainframe app suppliers failed transition to Unix/GUI; DOS app suppliers failed Windows 3 transition—inability to change fast enough `[ps=4]`
-- [OBS-022] Mid-Sprint platform change (OS/2 to Windows NT Client) assigned to teams at next Sprint start—SCRUM flexibility demonstrated `[ps=4]`
 - [OBS-025] New technology not proprietary—competitors use same tools; SCRUM/speed-to-deliver is the competitive differentiator `[ps=4]`
-- [OBS-005] 400,000 beta users before completion `[ps=3]`
-- [OBS-008] 4 modules: Process Engineer, Planner, Developer, Product Management Facility (new for SCRUM) `[ps=3]`
-- [OBS-013] Waterfall largely displaced by Agile/SCRUM for software development; remains in regulated industries only `[ps=3]`
-- [OBS-014] SCRUM/Agile adopted by majority of software development teams globally; Scrum.org holds ADM trademarks `[ps=3]`
-- [OBS-018] Sprint review includes teams, project manager, customers/prospects, enterprise senior executives `[ps=3]`
-- [OBS-010] SCRUM will help IS unlock OOP potential; most IS orgs still not planning to use OOP for mission-critical apps `[ps=2]`
-- [OBS-019] OO tools required for SCRUM to be more than theoretical vision; tools that didn't exist even one year ago `[ps=1]`
-- [OBS-021] Booch, Rumbaugh, Jacobson created Unify Metamodel underpinning SCRUM intellectual basis `[ps=1]`
+- [OBS-019] OO tools required for SCRUM to be more than theoretical vision; tools that didn't exist even one year ago `[ps=3.5]`
+- [OBS-010] SCRUM will help IS unlock OOP potential; most IS orgs still not planning to use OOP for mission-critical apps `[ps=3]`
+- [OBS-009] IS organizations must adopt ISV-style rapid development or face growing frustration with management demands `[ps=0]`
 - [OBS-015] SCRUM named for rugby action (forwards quickly move ball via team skill/strength); not an acronym `[ps=0]`
 - [OBS-023] Burlington, Massachusetts `[ps=0]`
 - [OBS-024] Volume 8/Number 17, December 7, 1995 `[ps=0]`
+- [OBS-001] 5 principles: quick upfront planning, sprint teams of ≤7, progress reviews at sprint end, done when functional+quality objectives met or budget/time runs out, subsequent versions not just patches `[ps=-1]`
+- [OBS-002] 3 phases: Planning and System Architecture, Sprints (multiple), Closure `[ps=-1]`
+- [OBS-003] 1-7 members; full staffing includes developer, QA person, documentation member `[ps=-1]`
+- [OBS-004] 1 to 6 weeks per Sprint `[ps=-1]`
+- [OBS-005] 400,000 beta users before completion `[ps=-1]`
+- [OBS-007] Enterprise IS prioritizes cost, compatibility, functionality, quality; ISVs prioritize time-to-launch, functionality, personnel, quality (cost not primary) `[ps=-1]`
+- [OBS-008] 4 modules: Process Engineer, Planner, Developer, Product Management Facility (new for SCRUM) `[ps=-1]`
+- [OBS-012] Agile Manifesto (February 2001) codified SCRUM-aligned principles; SCRUM became one of most-adopted Agile frameworks globally `[ps=-1]`
+- [OBS-013] Waterfall largely displaced by Agile/SCRUM for software development; remains in regulated industries only `[ps=-1]`
+- [OBS-014] SCRUM/Agile adopted by majority of software development teams globally; Scrum.org holds ADM trademarks `[ps=-1]`
+- [OBS-016] Backlog: approved modifications from prior Sprint assigned to teams at start of next Sprint period `[ps=-1]`
+- [OBS-018] Sprint review includes teams, project manager, customers/prospects, enterprise senior executives `[ps=-1]`
+- [OBS-020] Mainframe app suppliers failed transition to Unix/GUI; DOS app suppliers failed Windows 3 transition—inability to change fast enough `[ps=-1]`
+- [OBS-021] Booch, Rumbaugh, Jacobson created Unify Metamodel underpinning SCRUM intellectual basis `[ps=-1]`
+- [OBS-022] Mid-Sprint platform change (OS/2 to Windows NT Client) assigned to teams at next Sprint start—SCRUM flexibility demonstrated `[ps=-1]`

@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
+- Required for automated tiering; greatest savings with auto-migration online->midline->tape `[ps=5]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
 - IT must adopt QoS perspective and formal/informal SLAs to differentiate storage tiers `[ps=5]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
-- Required for automated tiering; greatest savings with auto-migration online->midline->tape `[ps=4]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]

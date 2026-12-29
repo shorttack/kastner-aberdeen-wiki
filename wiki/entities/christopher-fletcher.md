@@ -12,7 +12,7 @@ status: "unknown"
 successor: "unknown"
 years_active: "1998-2005"
 occurrence_count: 3
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Chris Fletcher, Aberdeen Group: 'If Omnigy is saying that a single customer record is added value, that is exaggerated. Many other companies have this [capability].' `[ps=3]` — [[study-2001-fletcher-spaght-3bb872]]
+- Chris Fletcher, Aberdeen Group: 'If Omnigy is saying that a single customer record is added value, that is exaggerated. Many other companies have this [capability].' `[ps=0]` — [[study-2001-fletcher-spaght-3bb872]]

@@ -12,7 +12,7 @@ era: "1993-2010"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
 occurrence_count: 2
-prescience_max: 2.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- De facto call control standard `[ps=2]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
-- Built-in hardware support for Microsoft TAPI; co-development with Microsoft for compatibility `[ps=2]` — [[study-aberdeen-1996-telechips-access-pc-telephony-interaction]]
+- De facto call control standard `[ps=3]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
+- Built-in hardware support for Microsoft TAPI; co-development with Microsoft for compatibility `[ps=-1]` — [[study-aberdeen-1996-telechips-access-pc-telephony-interaction]]

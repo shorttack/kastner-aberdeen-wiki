@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - SCADA systems as core energy management infrastructure requiring modernization `[ps=5]` — [[study-utilities-transformed-it-696ffb]]
-- Mature; new versions of controls systems will link to heterogeneous environments for ERP purposes `[ps=5]` — [[study-utilit~1-0596b5]]
+- Mature; new versions of controls systems will link to heterogeneous environments for ERP purposes `[ps=3.5]` — [[study-utilit~1-0596b5]]
 - Partnered to market transmission trading service for utilities; IBM is lead integrator for Western Exchange `[ps=0]` — [[study-utilit~1-0596b5]]

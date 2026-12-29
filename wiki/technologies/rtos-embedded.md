@@ -12,7 +12,7 @@ era: "1995-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Integrated software platform and development environment for broadband access gateways: RTOS + embedded web server + Ethernet + USB + xDSL + DOCSIS + voice/multimedia + home networking options (802.11a/b/g, HomePNA, Bluetooth, HomePlug) `[ps=4]` — [[study-dct-dceit-practice-v6-2002]]
+- Integrated software platform and development environment for broadband access gateways: RTOS + embedded web server + Ethernet + USB + xDSL + DOCSIS + voice/multimedia + home networking options (802.11a/b/g, HomePNA, Bluetooth, HomePlug) `[ps=-1]` — [[study-dct-dceit-practice-v6-2002]]

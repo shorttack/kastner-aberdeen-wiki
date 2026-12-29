@@ -12,7 +12,7 @@ era: "2001-2002"
 lifecycle_at_study: "pending-2002"
 lifecycle_current: "completed"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Pending purchase combines No. 1 and No. 2 retail PC players; expected to reduce selection further `[ps=4]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
+- Pending purchase combines No. 1 and No. 2 retail PC players; expected to reduce selection further `[ps=5]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]

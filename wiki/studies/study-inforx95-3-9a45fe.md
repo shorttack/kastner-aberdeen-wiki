@@ -16,11 +16,11 @@ source_file: "INFORX95-3.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 2.31
+prescience_mean: 3.43
 prescience_obs_count: 30
 ---
 
@@ -53,18 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-019] XPS just being delivered in Q4-1995; competes with IBM DB2/6000, Oracle, Sybase plus AT&T Teradata `[ps=5]`
-- [OBS-026] Informix has almost no services; many ISV apps; never own apps `[ps=4]`
-- [OBS-018] Infinite scalability (shared-nothing); excellent parallel SQL on SMP; high availability; full RDBMS functionality `[ps=3]`
+- [OBS-011] On track for $3.6+ billion in revenues in fiscal 1996 `[ps=5]`
+- [OBS-017] Informix-OnLine frequently highest performing midrange-server database on TPC-C benchmarks `[ps=4]`
+- [OBS-018] Infinite scalability (shared-nothing); excellent parallel SQL on SMP; high availability; full RDBMS functionality `[ps=4]`
+- [OBS-019] XPS just being delivered in Q4-1995; competes with IBM DB2/6000, Oracle, Sybase plus AT&T Teradata `[ps=4]`
 - [OBS-021] Informix is a secret success -- strong DSA architecture; advanced tools led by NewEra `[ps=3]`
-- [OBS-022] Top-10 ISV; fastest-growing independent RDBMS company; respected rival of Oracle and Sybase `[ps=3]`
-- [OBS-008] Third-largest RDBMS supplier `[ps=2]`
-- [OBS-017] Informix-OnLine frequently highest performing midrange-server database on TPC-C benchmarks `[ps=2]`
-- [OBS-023] Informix behind in replication and will remain so; better next year `[ps=2]`
-- [OBS-028] Excellent OO/GUI/4GL tools; leader in practical parallel RDBMS with OnLine 8.0; 100GB+ scalability; adequate replication; viable for most RDBMS requirements `[ps=2]`
-- [OBS-009] $2.4 billion total 1994 corporate revenue; up 40% from 1993 `[ps=1]`
-- [OBS-011] On track for $3.6+ billion in revenues in fiscal 1996 `[ps=1]`
-- [OBS-012] $826 million total 1994 corporate revenue; up 71% from 1993 `[ps=1]`
+- [OBS-028] Excellent OO/GUI/4GL tools; leader in practical parallel RDBMS with OnLine 8.0; 100GB+ scalability; adequate replication; viable for most RDBMS requirements `[ps=3]`
 - [OBS-025] NewEra only challenged by Ingres OPENROAD; best high-productivity commercial application tool `[ps=1]`
 - [OBS-001] $469 million total 1994 corporate revenue; up 33% from 1993 `[ps=0]`
 - [OBS-002] $568 million (last 12 months as of mid-1995) `[ps=0]`
@@ -78,3 +72,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-014] 41% stock price drop -- first week April 1995 `[ps=0]`
 - [OBS-015] $2.74 billion; 22.2% net profit margin (best in database industry) `[ps=0]`
 - [OBS-016] Client-server now 30% of CA business; remainder mainframe `[ps=0]`
+- [OBS-020] unknown `[ps=0]`
+- [OBS-023] Informix behind in replication and will remain so; better next year `[ps=0]`
+- [OBS-024] DRDA client; limited gateways; IBI ties; improving APIs `[ps=0]`
+- [OBS-027] Telecomm; Retail; Financial Services; Manufacturing; State/Local Government `[ps=0]`
+- [OBS-029] unknown `[ps=0]`
+- [OBS-030] Excellent performance on DEC Alpha @ 2,800 tpm_C `[ps=0]`

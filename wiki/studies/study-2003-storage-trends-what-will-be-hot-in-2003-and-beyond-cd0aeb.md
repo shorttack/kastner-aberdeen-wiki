@@ -16,11 +16,11 @@ source_file: "2003 Storage Trends_ What Will Be Hot in 2003 - And Beyond.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.6
 prescience_obs_count: 15
 ---
 
@@ -55,18 +55,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Storage will evolve toward utility computing model `[ps=5]`
+- [OBS-002] Strong — buyers will focus on storage staples including SAN `[ps=5]`
+- [OBS-003] Strong — NAS among storage staples buyers will continue buying `[ps=5]`
+- [OBS-004] Emerging — listed as key storage technology to watch in 2003+ `[ps=5]`
 - [OBS-001] Data center will be re-architected via storage automation for resource pooling and policy-driven management `[ps=4]`
-- [OBS-002] Strong — buyers will focus on storage staples including SAN `[ps=4]`
-- [OBS-003] Strong — NAS among storage staples buyers will continue buying `[ps=4]`
-- [OBS-005] Continued relevance for backup/restore in near-term `[ps=4]`
-- [OBS-014] Became foundational — virtualization enabled by 2010; 72% of orgs at least 25% virtual `[ps=4]`
-- [OBS-015] AWS S3 launched March 2006 as first mass-market storage utility `[ps=4]`
-- [OBS-009] Single-image global file system will emerge as data center infrastructure `[ps=3]`
-- [OBS-004] Emerging — listed as key storage technology to watch in 2003+ `[ps=0]`
+- [OBS-008] Storage will evolve toward utility computing model `[ps=4]`
 - [OBS-006] Mature staple — primary near-term storage buyer focus `[ps=0]`
 - [OBS-007] Will become key enabling technology for data center re-architecture `[ps=0]`
 - [OBS-010] 31.2% revenue share in open SAN market `[ps=0]`
 - [OBS-011] 15.7% year-over-year growth `[ps=0]`
 - [OBS-012] 20.6% ($2.65B revenues) `[ps=0]`
 - [OBS-013] $12.89 billion total `[ps=0]`
+- [OBS-005] Continued relevance for backup/restore in near-term `[ps=-1]`
+- [OBS-009] Single-image global file system will emerge as data center infrastructure `[ps=-1]`
+- [OBS-014] Became foundational — virtualization enabled by 2010; 72% of orgs at least 25% virtual `[ps=-1]`
+- [OBS-015] AWS S3 launched March 2006 as first mass-market storage utility `[ps=-1]`

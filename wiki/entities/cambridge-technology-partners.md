@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Novell (acquired 1999); later Unison Technologies"
 years_active: "1988-2001"
 occurrence_count: 11
-prescience_max: 5.0
+prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 8
 ---
@@ -41,11 +41,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Acquired by Novell for $266M in 2001; Jack Messman became Novell CEO `[ps=5]` — [[study-1999-crm-professional-services-rpt-96bf13]]
-- Middle market squeeze from ex-CTP employee spinoffs `[ps=2]` — [[study-erppsp~1-31f088]]
+- Middle market squeeze from ex-CTP employee spinoffs `[ps=3.5]` — [[study-erppsp~1-31f088]]
 - Acquired by Novell July 10 2001 for ~$266M; Jack Messman (CTP CEO) became Novell CEO `[ps=0]` — [[study-1998-nt-professional-services-buying-guide-1998-edition-14e452]]
 - Fixed-price rapid delivery systems integration with CRM focus `[ps=0]` — [[study-1999-crm-professional-services-rpt-96bf13]]
 - rapid application development and customization `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - 70% of new business internet-related in 1997; up from 50% in 1996 `[ps=0]` — [[study-ecpspr~1-4968bf]]
 - ~$370 million `[ps=0]` — [[study-erppsp~1-31f088]]
 - CTP solid client/server NT provider; fixed-time/fixed-price model; $407M revenue; key client Sun Microsystems `[ps=0]` — [[study-ntpspr~1-728dc3]]
+- Acquired by Novell for $266M in 2001; Jack Messman became Novell CEO `[ps=-1]` — [[study-1999-crm-professional-services-rpt-96bf13]]

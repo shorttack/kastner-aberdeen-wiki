@@ -16,11 +16,11 @@ source_file: "CISPRA~1.DOC"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.71
+prescience_mean: 4.25
 prescience_obs_count: 29
 ---
 
@@ -55,22 +55,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Majority still client-server but rapid shift to Web underway `[ps=5]`
+- [OBS-011] Web/Internet-native will replace client-server `[ps=5]`
+- [OBS-012] Web front-end ≠ Web-native application; requires two separate systems `[ps=5]`
 - [OBS-021] Vertical industry focus growing in importance as new markets targeted `[ps=5]`
-- [OBS-011] Web/Internet-native will replace client-server `[ps=4]`
-- [OBS-012] Web front-end ≠ Web-native application; requires two separate systems `[ps=4]`
-- [OBS-013] User organizations increasingly demand CIS-to-ERP integration `[ps=4]`
+- [OBS-002] $6.7 billion `[ps=4]`
 - [OBS-015] CIS suppliers will announce decision support alliances or capabilities within 18 months `[ps=4]`
-- [OBS-016] 10% sales increase = 3x entire IS budget impact for most corporations `[ps=4]`
-- [OBS-024] CTI critical success factor for telemarketing/telesales applications `[ps=4]`
-- [OBS-025] CIS generates revenues; ERP/financials reduce costs — CIS impact is order-of-magnitude greater `[ps=4]`
+- [OBS-020] Smaller suppliers will exit or be acquired; users will buy only from market leaders `[ps=4]`
 - [OBS-029] Start single module, get executive consensus, emphasize call quality over quantity, ensure legacy integration `[ps=4]`
-- [OBS-014] 2-5 years for complete CIS deployment `[ps=3]`
-- [OBS-020] Smaller suppliers will exit or be acquired; users will buy only from market leaders `[ps=3]`
-- [OBS-022] Support group is usually first to deploy CIS (before SFA or quality control) `[ps=2]`
-- [OBS-028] Acquiring Magic Solutions for help desk; integrating with McAfee ServiceDesk `[ps=2]`
+- [OBS-025] CIS generates revenues; ERP/financials reduce costs — CIS impact is order-of-magnitude greater `[ps=3]`
 - [OBS-001] $1.7 billion `[ps=0]`
-- [OBS-002] $6.7 billion `[ps=0]`
 - [OBS-003] 66% `[ps=0]`
 - [OBS-004] 49% of all CIS revenues `[ps=0]`
 - [OBS-005] $75-100 million in 1998 `[ps=0]`
@@ -78,5 +71,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-007] >$200 million combined calendar year 1997 `[ps=0]`
 - [OBS-008] $117 million `[ps=0]`
 - [OBS-009] >$60 million `[ps=0]`
+- [OBS-016] 10% sales increase = 3x entire IS budget impact for most corporations `[ps=0]`
 - [OBS-017] Entered CIS market with Front Office suites (OSM `[ps=0]`
 - [OBS-018] SAP-SFA announced March 1998; delivery planned Q4 1998 `[ps=0]`
+- [OBS-019] First enterprise-scale Web-native CIS solution (eService) `[ps=0]`
+- [OBS-023] Top supplier of internal help desk applications `[ps=0]`
+- [OBS-024] CTI critical success factor for telemarketing/telesales applications `[ps=0]`
+- [OBS-026] Clientele has >2000 customers and >30000 seats worldwide `[ps=0]`
+- [OBS-027] Sold over 15000 licenses `[ps=0]`
+- [OBS-010] Majority still client-server but rapid shift to Web underway `[ps=-1]`

@@ -12,7 +12,7 @@ era: "2006-present"
 lifecycle_at_study: "current"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'BitLocker is active. Known answer applied.', 'source': 'known'}"
 occurrence_count: 1
-prescience_max: 0.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- mainstream-business `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
+- mainstream-business `[ps=3]` — [[study-2010-intel-vpro-daily-globe-6f615e]]
 - default-enabled `[ps=0]` — [[study-2010-intel-vpro-daily-globe-6f615e]]

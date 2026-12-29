@@ -16,11 +16,11 @@ source_file: "1996 Software AG and Digital_ Spreading High-Performance Solutions
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.2
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 20
 ---
 
@@ -55,23 +55,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] 10-100x performance improvement for in-memory database operations over non-VLM systems `[ps=5]`
-- [OBS-009] Acquired by Compaq for $9.6B in June 1998; largest computer industry merger at the time `[ps=5]`
-- [OBS-012] VLM technology extends high-performance database to broader enterprise applications; orders-of-magnitude improvements achievable `[ps=5]`
-- [OBS-018] VLM enables ultra-high-performance OLTP by keeping hot data in main memory `[ps=5]`
-- [OBS-013] In-memory databases (SAP HANA 2011, Redis, Memcached, VoltDB) became mainstream; Aberdeen's directional prediction proved accurate `[ps=4]`
-- [OBS-019] VLM enables effective end-user access to larger databases with complex queries `[ps=4]`
-- [OBS-005] 32-bit architectures address less than 1GB main memory; 64-bit Alpha increases addressable memory by several orders of magnitude `[ps=3]`
-- [OBS-007] Available on HP-UX, IBM AIX, Sun Solaris, SCO Unix, Digital Unix, Windows NT, OS/2; broad cross-platform strategy `[ps=3]`
-- [OBS-011] Software AG survived and grew; acquired by Silver Lake in 2023 for €2.2B; ADABAS & Natural being spun off as independent business in 2025 `[ps=3]`
-- [OBS-006] VLM costs less than adding another system or solid-state disk; boosts topped-out SMP systems `[ps=2]`
-- [OBS-010] Aberdeen recommends IS buyers consider Software AG/Digital for RDBMS and VLM deployments; implies long-term viability `[ps=2]`
-- [OBS-014] Near-lights-out automated distributed-database administration; lower cost of ownership than Oracle/DB2 `[ps=2]`
-- [OBS-017] Digital has large installed VAX customer base currently upgrading to Alpha `[ps=2]`
-- [OBS-020] VLM delivers competitive advantage for ERP including SAP R/3 at medium enterprise scale `[ps=2]`
-- [OBS-008] Aberdeen implies DEC has strong market position via Alpha; large VAX install base upgrading to Alpha `[ps=1]`
+- [OBS-010] Aberdeen recommends IS buyers consider Software AG/Digital for RDBMS and VLM deployments; implies long-term viability `[ps=4]`
+- [OBS-006] VLM costs less than adding another system or solid-state disk; boosts topped-out SMP systems `[ps=3]`
 - [OBS-002] ADABAS D V6 supports 10-gigabytes-and-over data caches `[ps=0]`
 - [OBS-003] Upwards of $500 million in revenues in fiscal 1995 `[ps=0]`
 - [OBS-004] More than 15,000 Alpha servers shipped in the past year `[ps=0]`
+- [OBS-012] VLM technology extends high-performance database to broader enterprise applications; orders-of-magnitude improvements achievable `[ps=0]`
+- [OBS-014] Near-lights-out automated distributed-database administration; lower cost of ownership than Oracle/DB2 `[ps=0]`
 - [OBS-015] ADABAS D integrates with mainframe Oracle, ADABAS C, and DB2 via ENTIRE networking `[ps=0]`
 - [OBS-016] Available on HP-UX, AIX, Sun Solaris, SCO Unix, Digital Unix, Windows NT, OS/2 `[ps=0]`
+- [OBS-001] 10-100x performance improvement for in-memory database operations over non-VLM systems `[ps=-1]`
+- [OBS-005] 32-bit architectures address less than 1GB main memory; 64-bit Alpha increases addressable memory by several orders of magnitude `[ps=-1]`
+- [OBS-007] Available on HP-UX, IBM AIX, Sun Solaris, SCO Unix, Digital Unix, Windows NT, OS/2; broad cross-platform strategy `[ps=-1]`
+- [OBS-008] Aberdeen implies DEC has strong market position via Alpha; large VAX install base upgrading to Alpha `[ps=-1]`
+- [OBS-009] Acquired by Compaq for $9.6B in June 1998; largest computer industry merger at the time `[ps=-1]`
+- [OBS-011] Software AG survived and grew; acquired by Silver Lake in 2023 for €2.2B; ADABAS & Natural being spun off as independent business in 2025 `[ps=-1]`
+- [OBS-013] In-memory databases (SAP HANA 2011, Redis, Memcached, VoltDB) became mainstream; Aberdeen's directional prediction proved accurate `[ps=-1]`
+- [OBS-017] Digital has large installed VAX customer base currently upgrading to Alpha `[ps=-1]`
+- [OBS-018] VLM enables ultra-high-performance OLTP by keeping hot data in main memory `[ps=-1]`
+- [OBS-019] VLM enables effective end-user access to larger databases with complex queries `[ps=-1]`
+- [OBS-020] VLM delivers competitive advantage for ERP including SAP R/3 at medium enterprise scale `[ps=-1]`

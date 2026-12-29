@@ -19,8 +19,8 @@ relevance: "low"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.52
+prescience_max: 4.0
+prescience_mean: 3.4
 prescience_obs_count: 40
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] ASIC front-end 'fast path' + dual RISC processors; repetitive packet processing in ASIC, intelligent functions in RISC `[ps=5]`
-- [OBS-007] Collapsed backbone with server farm consolidation in data center; complex functions centralized in router `[ps=5]`
-- [OBS-031] Virtual Networking cited for security, bandwidth management, and ease of moves/adds/changes `[ps=5]`
-- [OBS-2501] 3Com shipped Fast Ethernet (100BaseTX) uplink cards for LANplex in 1996 as predicted; Fast Ethernet became dominant LAN technology by 1998 `[ps=5]`
-- [OBS-2502] ATM uplinks shipped but ATM failed to achieve predicted workgroup dominance; Gigabit Ethernet emerged as alternative by 1997-1998 `[ps=5]`
-- [OBS-2504] Competitive lead eroded quickly: Cisco and Bay Networks closed gap by 1997; 3Com acquired by HP in 2010 after struggles in enterprise networking `[ps=5]`
-- [OBS-2505] ATM did NOT become the desktop/workgroup successor; Gigabit Ethernet (1998) and 10GbE (2002) won. ATM limited to WAN/carrier backbones. `[ps=5]`
-- [OBS-015] Device must be fully flash PROM and fully downloadable from central site; no forklift upgrades acceptable `[ps=4]`
-- [OBS-023] Guaranteed minimum buffers per port with dynamic expansion; reduces packet drops under port contention `[ps=4]`
-- [OBS-027] Telnet server connectivity requirement puts Cisco on the defensive; 3Com lead expected to be short-lived `[ps=4]`
-- [OBS-2503] FDDI remained enterprise backbone technology through ~1997 then rapidly displaced by Gigabit Ethernet (802.3z ratified 1998) `[ps=4]`
-- [OBS-008] Distributed LAN switches in wiring closets; FDDI and Fast Ethernet high-speed links to servers and desktops `[ps=3]`
-- [OBS-017] 3Com: IP routing available; Cisco: IP/IPX routing with AT in Q3'95; Bay: will have key routing protocols like ALANTEC `[ps=3]`
-- [OBS-019] 3Com: redundant power and hot-swap modules; Cisco and 3Com appear stronger on reliability `[ps=3]`
-- [OBS-024] Any port can be designated a roving RMON port; unlimited roving ports per switch; works across multiple switches `[ps=3]`
-- [OBS-028] Switched Ethernet client connections to FDDI-based servers on campus backbone; replaces expensive router-based FDDI connections `[ps=3]`
+- [OBS-001] Feature-rich and aggressively priced; most capable offering vs. Cisco and ALANTEC `[ps=4]`
+- [OBS-035] 3Com must deliver Fast Ethernet and ATM uplink promise to maintain leadership; density improvements also expected `[ps=4]`
+- [OBS-013] Still prominent as active deliverable on planning agendas of many large enterprises `[ps=3]`
 - [OBS-032] Technology leadership through proprietary ASIC development; fewer components, higher reliability, better price/performance `[ps=3]`
-- [OBS-035] 3Com must deliver Fast Ethernet and ATM uplink promise to maintain leadership; density improvements also expected `[ps=3]`
-- [OBS-009] ATM migration beginning with campus backbone, extended to buildings where cost/performance justifies `[ps=2]`
-- [OBS-011] Users plan ATM backbone implementation in 1996 timeframe `[ps=2]`
-- [OBS-029] Isolated server traffic on separate backbone using second FDDI port; departmental backbone with local servers `[ps=2]`
-- [OBS-034] LANplex 2500 has met and fully exceeded its promise as excellent workgroup solution and flagship revenue performer for 3Com Switching Division `[ps=2]`
-- [OBS-004] Backbone switching market leader `[ps=1]`
-- [OBS-001] Feature-rich and aggressively priced; most capable offering vs. Cisco and ALANTEC `[ps=0]`
+- [OBS-034] LANplex 2500 has met and fully exceeded its promise as excellent workgroup solution and flagship revenue performer for 3Com Switching Division `[ps=3]`
 - [OBS-002] 565,000 pps (packets per second) `[ps=0]`
+- [OBS-003] 6 to 9 months ahead on performance and features `[ps=0]`
+- [OBS-006] Introduced first in LANplex 2500; next to be added to LANplex 6000 `[ps=0]`
+- [OBS-010] Q1 1996 `[ps=0]`
+- [OBS-012] Early 1996 (Q1) `[ps=0]`
+- [OBS-014] LANplex 2500 'came through in these environments with flying colors' `[ps=0]`
+- [OBS-016] Ethernet, FDDI, 565K pps (3Com) vs. IP/IPX routing with AT in Q3'95 (Cisco) vs. superior but not as complete as Cisco (Bay/ALANTEC) `[ps=0]`
+- [OBS-018] 3Com: FDDI today + Fast Ethernet and ATM; Cisco: ambitious timeframe; Bay/ALANTEC: all players have indicated support `[ps=0]`
+- [OBS-019] 3Com: redundant power and hot-swap modules; Cisco and 3Com appear stronger on reliability `[ps=0]`
+- [OBS-021] Up to 16 switched 10 Mbps Ethernet ports and 2 switched FDDI ports `[ps=0]`
+- [OBS-022] Breaks FDDI packets (max 4500 bytes) into Ethernet frames (max 1500 bytes) for FDDI-to-Ethernet translation `[ps=0]`
+- [OBS-025] RFC 1271 support enabling RMON access across all ports; developing in-box RMON agent `[ps=0]`
+- [OBS-026] Q4 1995 `[ps=0]`
+- [OBS-027] Telnet server connectivity requirement puts Cisco on the defensive; 3Com lead expected to be short-lived `[ps=0]`
+- [OBS-030] LANplex technology repackaged in SuperStack form factor for SMB/stackable segment `[ps=0]`
+- [OBS-033] Large number of early 2500 customers had existing LANplex 6000 installations or were evaluating 6000 `[ps=0]`
+- [OBS-004] Backbone switching market leader `[ps=-1]`
+- [OBS-005] ASIC front-end 'fast path' + dual RISC processors; repetitive packet processing in ASIC, intelligent functions in RISC `[ps=-1]`
+- [OBS-007] Collapsed backbone with server farm consolidation in data center; complex functions centralized in router `[ps=-1]`
+- [OBS-008] Distributed LAN switches in wiring closets; FDDI and Fast Ethernet high-speed links to servers and desktops `[ps=-1]`

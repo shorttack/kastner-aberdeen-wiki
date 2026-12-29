@@ -16,11 +16,11 @@ source_file: "1996 Live Object Caching_ High-Performance for Object_Relational A
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.89
+prescience_mean: 4.3
 prescience_obs_count: 28
 ---
 
@@ -48,23 +48,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-004] Poor marketing and lack of value proposition relegated ODBMS to few narrow markets; failed to capture significant commercial applications share `[ps=5]`
-- [OBS-005] Market continued to invest in relational technology; includes database engines, application portfolio, and programmer skillsets worldwide `[ps=5]`
+- [OBS-013] Objects combine functionality and data; business rules embedded directly; consistent enforcement across enterprise `[ps=5]`
 - [OBS-020] Architecture of the future will combine object-oriented application code running on top of database engines from the existing relational suppliers `[ps=5]`
 - [OBS-022] ODBMS relegated to few narrow markets; relational investment too strong; new solutions will layer OO code on relational engines `[ps=5]`
-- [OBS-024] ODBMS remained niche; major ODBMS vendors (Objectivity, Versant, Poet) never achieved commercial mainstream; relational databases with ORM layers dominated `[ps=5]`
-- [OBS-026] Object/relational mapping became dominant architecture; Hibernate (2001), JPA (2006), ActiveRecord, Django ORM all implement the pattern Aberdeen described `[ps=5]`
-- [OBS-028] Applications with multiple-reads-to-one-write transaction pattern (many-read:1-write); poor fit for classic 1-read:1-write OLTP (e.g., teller transactions) `[ps=5]`
-- [OBS-011] Objects involved in majority of transactions across customers, suppliers, internal operations `[ps=4]`
-- [OBS-012] Objects reused across billing, inventory, and customer support systems (e.g., product/service objects) `[ps=4]`
+- [OBS-014] Component-based architecture eliminates spaghetti code; single change to shared object updates multiple applications `[ps=4]`
+- [OBS-015] Object modularity enables deployment of data and functionality closer to end-user; major motivation for OO transition per Aberdeen field research `[ps=4]`
 - [OBS-016] Next-gen Internet/intranet applications will be OO; Java (de facto standard for internet apps) is an object language; multimedia mandate objects `[ps=4]`
 - [OBS-021] Live object caching is critical breakthrough making object/relational applications viable for commercial systems; will be increasingly important factor in next-gen strategic business applications `[ps=4]`
 - [OBS-023] Aberdeen expects additional partnerships for Persistence; Java support planned by end 1996 seen as important `[ps=4]`
-- [OBS-010] Objects updated weekly/daily rather than second-by-second; frequently accessed/read, rarely updated/written `[ps=3]`
-- [OBS-013] Objects combine functionality and data; business rules embedded directly; consistent enforcement across enterprise `[ps=3]`
-- [OBS-015] Object modularity enables deployment of data and functionality closer to end-user; major motivation for OO transition per Aberdeen field research `[ps=3]`
-- [OBS-014] Component-based architecture eliminates spaghetti code; single change to shared object updates multiple applications `[ps=2]`
-- [OBS-017] Requires purchase of ODBMS as part of solution; less resource investment in object caching than Persistence `[ps=2]`
-- [OBS-019] Persistence is 'the preeminent provider of tools that enable live object caching'; has distinct advantages over alternatives `[ps=2]`
+- [OBS-019] Persistence is 'the preeminent provider of tools that enable live object caching'; has distinct advantages over alternatives `[ps=3]`
 - [OBS-001] Introduced 1991; reduces total build time for new C++ applications by average 30% `[ps=0]`
 - [OBS-002] Informix, Oracle, Sybase, SQL Server, ODBC; C++ compilers: CenterLine ObjectCenter, HP SoftBench, IBM C++, Sun SparcWorks, Microsoft Visual C++ `[ps=0]`
 - [OBS-003] AT&T ASOS initiative uses Persistence; resold by Sybase and SunSoft `[ps=0]`
@@ -72,3 +64,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-007] Plans to add Java support by end of 1996 `[ps=0]`
 - [OBS-008] Persistence works with Iona Orbix, SunSoft NEO, Visigenic, and Expersoft ORBs `[ps=0]`
 - [OBS-009] Objects where variables are inherently related to other complementary objects (e.g., flight crew schedules, aircraft availability) `[ps=0]`
+- [OBS-017] Requires purchase of ODBMS as part of solution; less resource investment in object caching than Persistence `[ps=0]`
+- [OBS-018] All-in-one solution; used successfully but lacks openness of Persistence; does not support pure object programming model `[ps=0]`
+- [OBS-025] Sun licensed Persistence technology 1998 for Enterprise JavaBeans standard; Persistence IPO on NASDAQ (PRSW) in 1999; acquired by Progress Software for $16M in 2004 `[ps=0]`
+- [OBS-027] Average 30% reduction in total time and expenses to build new C++ applications `[ps=0]`
+- [OBS-005] Market continued to invest in relational technology; includes database engines, application portfolio, and programmer skillsets worldwide `[ps=-1]`
+- [OBS-010] Objects updated weekly/daily rather than second-by-second; frequently accessed/read, rarely updated/written `[ps=-1]`
+- [OBS-011] Objects involved in majority of transactions across customers, suppliers, internal operations `[ps=-1]`
+- [OBS-012] Objects reused across billing, inventory, and customer support systems (e.g., product/service objects) `[ps=-1]`

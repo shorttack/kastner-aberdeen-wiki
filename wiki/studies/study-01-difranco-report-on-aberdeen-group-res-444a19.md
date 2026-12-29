@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.05
+prescience_max: 5.0
+prescience_mean: 4.17
 prescience_obs_count: 30
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-021] DiFranco explicitly states he has no interest in shrinking the SCSI TAM; midline should create new opportunities not replace on-line storage `[ps=5]`
+- [OBS-022] MaXLine and Atlas positioned as 'co-operative enterprise brands' — on-line and mid-line enterprise storage complement each other `[ps=5]`
+- [OBS-026] There will be industry debate creating a battlefield for category creation — multiple problems the midline category can resolve `[ps=5]`
 - [OBS-008] At least 40% of respondents in all three operational categories expected to increase storage requirements `[ps=4]`
-- [OBS-009] Survey showed bi-polar response to whether data had variable usage frequency — key indicator that a segment of the market will advance concepts to others creating category opportunity `[ps=4]`
-- [OBS-010] Majority of sample indicated they have non-changing or 'fixed content' data `[ps=4]`
-- [OBS-013] SEC regulations under consideration will require real-time access to fixed-content data — driving enterprise demand for midline storage `[ps=4]`
-- [OBS-015] The mid-line category of HDDs can resolve both near-line backup and restore window issues with better mid-line software `[ps=4]`
-- [OBS-018] Backup is limited by restore times being too long and backup windows too short — midline can resolve both `[ps=4]`
-- [OBS-022] MaXLine and Atlas positioned as 'co-operative enterprise brands' — on-line and mid-line enterprise storage complement each other `[ps=4]`
-- [OBS-025] Multiple government regulations (HIPAA + SEC) will require enterprises to create fixed-content data warehouses creating a compliance-driven market `[ps=4]`
-- [OBS-026] There will be industry debate creating a battlefield for category creation — multiple problems the midline category can resolve `[ps=4]`
-- [OBS-028] Maxtor needs support of system vendors to lead midline category creation — vendor ecosystem essential `[ps=4]`
-- [OBS-001] DiFranco commissioned Aberdeen to research whether 'fixed content' storage could be defined as a new category and whether MaXLine could be positioned as the principal brand `[ps=3]`
-- [OBS-007] Most surveyed storage systems are 50-60% filled; expansion triggered at 80% fill `[ps=3]`
-- [OBS-017] Surveyed companies (banking finance insurance) have greatest adoption of SAN networks and largest data centers `[ps=3]`
-- [OBS-021] DiFranco explicitly states he has no interest in shrinking the SCSI TAM; midline should create new opportunities not replace on-line storage `[ps=3]`
-- [OBS-029] Aberdeen described as 'a respected research company that actively participates in setting Enterprise data-center strategies for Fortune 500 companies' `[ps=2]`
-- [OBS-002] Aberdeen created the CRM category for Siebel generating a $2B revenue stream before any competitor could field a competing application `[ps=1]`
-- [OBS-003] $2B revenue stream attributed to Aberdeen-led CRM category creation `[ps=1]`
-- [OBS-011] HIPAA regulations under consideration will likely require US enterprises to create fixed-content data warehouses with real-time access `[ps=1]`
-- [OBS-019] With Aberdeen research + vocal customer advocates + leading research firm + system vendor support Maxtor can lead the midline category and position MaXLine as the brand of choice `[ps=1]`
+- [OBS-019] With Aberdeen research + vocal customer advocates + leading research firm + system vendor support Maxtor can lead the midline category and position MaXLine as the brand of choice `[ps=4]`
+- [OBS-011] HIPAA regulations under consideration will likely require US enterprises to create fixed-content data warehouses with real-time access `[ps=2]`
 - [OBS-004] 70 companies interviewed including Fortune 1000 companies and government agencies `[ps=0]`
 - [OBS-005] Approximately 50% of sample had revenues over $1B; mix included smaller companies and divisions `[ps=0]`
 - [OBS-006] 90% of respondents reported to their company's CEO or CFO — strategic thinkers responsible for data center operations and economics `[ps=0]`
 - [OBS-012] [UNVERIFIED] `[ps=0]`
 - [OBS-014] [UNVERIFIED] `[ps=0]`
+- [OBS-015] The mid-line category of HDDs can resolve both near-line backup and restore window issues with better mid-line software `[ps=0]`
 - [OBS-016] [UNVERIFIED] `[ps=0]`
+- [OBS-018] Backup is limited by restore times being too long and backup windows too short — midline can resolve both `[ps=0]`
+- [OBS-020] [UNVERIFIED] `[ps=0]`
+- [OBS-023] Aberdeen identified as expert in identifying and launching hardware and software industry categories — key selection criterion `[ps=0]`
+- [OBS-024] Plan to include publicity + speaking opportunities + customer leverage + analyst promotion to position MaXLine as principal midline brand `[ps=0]`
+- [OBS-027] [UNVERIFIED] `[ps=0]`
+- [OBS-030] DiFranco will invite Aberdeen to present commissioned research to the team in Shrewsbury MA with Robert Wise attending `[ps=0]`
+- [OBS-001] DiFranco commissioned Aberdeen to research whether 'fixed content' storage could be defined as a new category and whether MaXLine could be positioned as the principal brand `[ps=-1]`
+- [OBS-002] Aberdeen created the CRM category for Siebel generating a $2B revenue stream before any competitor could field a competing application `[ps=-1]`
+- [OBS-003] $2B revenue stream attributed to Aberdeen-led CRM category creation `[ps=-1]`
+- [OBS-007] Most surveyed storage systems are 50-60% filled; expansion triggered at 80% fill `[ps=-1]`
+- [OBS-009] Survey showed bi-polar response to whether data had variable usage frequency — key indicator that a segment of the market will advance concepts to others creating category opportunity `[ps=-1]`
+- [OBS-010] Majority of sample indicated they have non-changing or 'fixed content' data `[ps=-1]`

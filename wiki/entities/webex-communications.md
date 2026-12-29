@@ -13,7 +13,7 @@ successor: "Cisco Webex (Webex by Cisco)"
 years_active: "1995-2007"
 occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 3.62
+prescience_mean: 4.14
 prescience_obs_count: 32
 ---
 
@@ -41,23 +41,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- telephone-utility `[ps=5]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - Very easy business case; presenters spend more time at jobs, less on airplanes; training has longer shelf life via recording/rebroadcast `[ps=5]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- Considerable market for internal training addressable by WebEx Training Center `[ps=5]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
+- Utility-grade conferencing infrastructure as competitive moat `[ps=5]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
 - Web-based business communications as complement/successor to videoconferencing `[ps=5]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
 - Cisco Systems acquired WebEx Communications for $3.2 billion in March 2007; WebEx became central to Cisco's UC/collaboration portfolio (Cisco Jabber, Webex Teams, Webex Meetings). `[ps=5]` — [[study-tech-investor-instant-messaging-goes-cor-1a14c2]]
 - clear-leader `[ps=4]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- as-easy-as-phone-call `[ps=4]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- Market leader in data-rich online business meetings `[ps=4]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- Core platform for live data-rich online business meetings `[ps=4]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- Live remote hands-on customer technical support service `[ps=4]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- Large online events and web seminars service `[ps=4]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- Rolling out April 2002 to address considerable internal training market `[ps=4]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- Covers data-rich online meetings, remote support, large events, and training `[ps=4]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- WebEx positioned as business communications summit — top-tier utility infrastructure `[ps=4]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- telephone-utility `[ps=3]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- 5 new capabilities: UCF, multi-document sharing, Access Anywhere, multipoint video, PDA support `[ps=3]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- Market for online business meetings growing; WebEx best positioned `[ps=3]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
+- noun-becoming-verb `[ps=4]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- Considerable market for internal training addressable by WebEx Training Center `[ps=3.5]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
+- WebEx provides utility-grade QoS; Internet provides none; competitors' erratic response times can be catastrophic `[ps=3]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- Uniquely used by WebEx; ideally suited for live data-rich business communications `[ps=3]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
 - WebEx launches Enterprise Edition packaging/pricing for Fortune 1000 `[ps=3]` — [[study-informationweek-webex-enterprise-collabo-e30ad5]]
-- WebEx provides utility-grade QoS; Internet provides none; competitors' erratic response times can be catastrophic `[ps=2]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- Uniquely used by WebEx; ideally suited for live data-rich business communications `[ps=2]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
-- Private-network infrastructure approach uniquely positions WebEx as long-term leader `[ps=2]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
+- 5000+ `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- 800+ `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- 40 `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- private-switched-WAN `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- third-generation `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- ~40 `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- 3200000000 `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- WebEx Training Center launched April 2002 as predicted `[ps=0]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
+- $3.2 billion acquisition at $57/share in May 2007 `[ps=0]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]

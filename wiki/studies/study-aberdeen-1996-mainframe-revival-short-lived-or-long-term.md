@@ -16,11 +16,11 @@ source_file: "1996 The Mainframe Revival_ Short Lived or Long Term.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.88
+prescience_mean: 4.25
 prescience_obs_count: 16
 ---
 
@@ -53,19 +53,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-010] Mainframes handle workload peaks more efficiently through dynamic resource allocation within single system image `[ps=5]`
 - [OBS-012] Enterprises with substantial COBOL and IMS/DB2 workloads find mainframe retention more economical than migration `[ps=5]`
 - [OBS-013] Aberdeen assessment: mainframe revival is substantive rather than temporary; mainframe will occupy defensible tier in enterprise computing `[ps=5]`
-- [OBS-014] IBM mainframe line evolved through zSeries (2000), System z9/z10 (2005-2008), z13/z14/z15/z16 (2015-2022); still dominant for OLTP/batch in 2026; IBM Z generates billions in annual revenue `[ps=5]`
-- [OBS-015] CMOS processors replacing bipolar: dramatically reduced cost and power consumption; foundational to mainframe price/performance competitiveness `[ps=5]`
 - [OBS-016] Study does not predict complete displacement of UNIX/NT servers; mainframe positioned for high-volume OLTP, batch, and mission-critical scenarios `[ps=5]`
-- [OBS-001] After a period of decline, mainframe business is recovering `[ps=4]`
-- [OBS-002] New generation mainframes: dramatically lower priced, less bulky, no plumbing required, substantially less electricity `[ps=4]`
-- [OBS-005] Leading contender in mainframe market; G3/G4 represents modernized competitive enterprise solution `[ps=4]`
+- [OBS-004] New clustering technology offers cost-effective alternative to large UNIX server farms `[ps=4]`
 - [OBS-009] Large UNIX server farms require proportionally larger system administration staffs; management complexity underestimated `[ps=4]`
-- [OBS-010] Mainframes handle workload peaks more efficiently through dynamic resource allocation within single system image `[ps=4]`
-- [OBS-011] Mainframe availability metrics (five-nines and above) remain superior to clustered UNIX alternatives `[ps=4]`
-- [OBS-004] New clustering technology offers cost-effective alternative to large UNIX server farms `[ps=3]`
-- [OBS-006] Primary IBM-compatible mainframe alternative; competitive pricing against IBM; focused on existing IBM mainframe customer base `[ps=3]`
-- [OBS-008] Amdahl Corporation dissolved in 2000; ceased mainframe operations; Fujitsu absorbed remaining assets `[ps=3]`
-- [OBS-003] New mainframes can run UNIX and Windows NT applications in addition to legacy applications `[ps=2]`
-- [OBS-007] Viable alternative mainframe vendor with Millennium series; competitive with IBM S/390 `[ps=2]`
+- [OBS-005] Leading contender in mainframe market; G3/G4 represents modernized competitive enterprise solution `[ps=3]`
+- [OBS-007] Viable alternative mainframe vendor with Millennium series; competitive with IBM S/390 `[ps=3]`
+- [OBS-001] After a period of decline, mainframe business is recovering `[ps=-1]`
+- [OBS-002] New generation mainframes: dramatically lower priced, less bulky, no plumbing required, substantially less electricity `[ps=-1]`
+- [OBS-003] New mainframes can run UNIX and Windows NT applications in addition to legacy applications `[ps=-1]`
+- [OBS-006] Primary IBM-compatible mainframe alternative; competitive pricing against IBM; focused on existing IBM mainframe customer base `[ps=-1]`
+- [OBS-008] Amdahl Corporation dissolved in 2000; ceased mainframe operations; Fujitsu absorbed remaining assets `[ps=-1]`
+- [OBS-011] Mainframe availability metrics (five-nines and above) remain superior to clustered UNIX alternatives `[ps=-1]`
+- [OBS-014] IBM mainframe line evolved through zSeries (2000), System z9/z10 (2005-2008), z13/z14/z15/z16 (2015-2022); still dominant for OLTP/batch in 2026; IBM Z generates billions in annual revenue `[ps=-1]`
+- [OBS-015] CMOS processors replacing bipolar: dramatically reduced cost and power consumption; foundational to mainframe price/performance competitiveness `[ps=-1]`

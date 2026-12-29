@@ -16,11 +16,11 @@ source_file: "1997 Knowledge Discovery One's Retail Discov...moting Retail Data 
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.58
+prescience_mean: 4.29
 prescience_obs_count: 12
 ---
 
@@ -48,14 +48,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-003] Buyer-loyalty patterns and need to predict customer behavior are increasing competitive requirements for retailers `[ps=5]`
-- [OBS-006] KD1 did not survive as independent company; no record of activity post-late 1990s; retail analytics market won by larger vendors `[ps=5]`
+- [OBS-005] KD1 and RDS well-positioned to address retail data mining market with democratized access to results `[ps=5]`
 - [OBS-007] Retail data mining market poised for growth as retailers seek to understand and predict customer behavior `[ps=5]`
-- [OBS-004] RDS parallel processing allows system to scale-up and speed-up as retailer brings more data into system `[ps=4]`
-- [OBS-008] Data mining software market grew from ~$50M in 1996 to ~$800M by 2000; retail analytics became a major enterprise software segment `[ps=4]`
-- [OBS-009] Data mining tools have not become proficient at delivering results to all retail professionals charged with daily decision making `[ps=4]`
-- [OBS-010] Retailers face continuously changing POS data requiring tools for value-added decisions on revenues, margins and cost reduction `[ps=4]`
-- [OBS-012] RDS parallel processing enables both scale-up and speed-up capabilities for growing retail data `[ps=4]`
+- [OBS-009] Data mining tools have not become proficient at delivering results to all retail professionals charged with daily decision making `[ps=5]`
+- [OBS-001] RDS eliminates much of the labor required to create a retail data mining system while providing analytical depth `[ps=4]`
 - [OBS-002] Comprehensive retail solutions have strong data analysis but lack drill-down detail capability; data mining has depth but requires substantial ongoing labor `[ps=3]`
-- [OBS-001] RDS eliminates much of the labor required to create a retail data mining system while providing analytical depth `[ps=2]`
-- [OBS-011] KD1 targets gap between comprehensive retail solutions and specialist data mining by eliminating specialist dependency `[ps=2]`
-- [OBS-005] KD1 and RDS well-positioned to address retail data mining market with democratized access to results `[ps=1]`
+- [OBS-011] KD1 targets gap between comprehensive retail solutions and specialist data mining by eliminating specialist dependency `[ps=3]`
+- [OBS-004] RDS parallel processing allows system to scale-up and speed-up as retailer brings more data into system `[ps=-1]`
+- [OBS-006] KD1 did not survive as independent company; no record of activity post-late 1990s; retail analytics market won by larger vendors `[ps=-1]`
+- [OBS-008] Data mining software market grew from ~$50M in 1996 to ~$800M by 2000; retail analytics became a major enterprise software segment `[ps=-1]`
+- [OBS-010] Retailers face continuously changing POS data requiring tools for value-added decisions on revenues, margins and cost reduction `[ps=-1]`
+- [OBS-012] RDS parallel processing enables both scale-up and speed-up capabilities for growing retail data `[ps=-1]`

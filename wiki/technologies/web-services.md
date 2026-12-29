@@ -12,7 +12,7 @@ era: "2000-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Web services (SOAP/REST/WSDL) remain active and foundational, though REST/JSON have largely superseded SOAP/XML in new development. Known answer applied.', 'source': 'known'}"
 occurrence_count: 9
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -35,7 +35,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- 76% have implemented or plan web services calls to existing applications within 12 months `[ps=4]` — [[study-esb-in-soa-e002b7]]
-- Billions invested in enterprise management for inward-facing value chain; extended value chains complicate partner management; new technologies allow partner-system management without impinging on partner prerogatives `[ps=4]` — [[study-technology-themes-2003-04]]
 - 76% `[ps=0]` — [[study-ra-enterprise-apps-312ba4]]
+- Billions invested in enterprise management for inward-facing value chain; extended value chains complicate partner management; new technologies allow partner-system management without impinging on partner prerogatives `[ps=0]` — [[study-technology-themes-2003-04]]
 - This study analyzes Entrust, Incorporated using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-entrustsnapshot-f78f15]]
+- 76% have implemented or plan web services calls to existing applications within 12 months `[ps=-1]` — [[study-esb-in-soa-e002b7]]

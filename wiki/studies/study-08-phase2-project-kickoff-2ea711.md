@@ -16,11 +16,11 @@ source_file: "08-Phase2-Project-Kickoff.txt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.5
+prescience_max: 5.0
+prescience_mean: 4.12
 prescience_obs_count: 25
 ---
 
@@ -53,14 +53,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-007] Enterprise customers must not perceive Pools of Storage as hierarchical storage management `[ps=5]`
 - [OBS-002] If ILM is 'getting control over storage' then Pools of Storage is the economic and flexibility 'best approach' `[ps=4]`
-- [OBS-007] Enterprise customers must not perceive Pools of Storage as hierarchical storage management `[ps=4]`
-- [OBS-003] Online (Transactional Processing); Midline (Fixed Content); Nearline (Disk Backup/Staging/Spooling); Offline (Tape Archive) `[ps=3]`
-- [OBS-006] Launch new storage category of midline storage within a year (by end 2004) `[ps=3]`
-- [OBS-024] Market science requires test messages before launch to avoid 'ready fire aim' situation `[ps=3]`
-- [OBS-004] All players in the Serial Storage ecosystem will adopt Maxtor's 'Pools' lexicon `[ps=1]`
-- [OBS-021] Plan to create web site as one-stop-shop for Pools of Storage subject for industry `[ps=1]`
-- [OBS-022] Maxtor will have significant voice in next generation of enterprise storage via Serial Storage in a Box `[ps=1]`
+- [OBS-022] Maxtor will have significant voice in next generation of enterprise storage via Serial Storage in a Box `[ps=4]`
+- [OBS-004] All players in the Serial Storage ecosystem will adopt Maxtor's 'Pools' lexicon `[ps=3.5]`
 - [OBS-001] Gain internal consensus on Pools of Storage messaging; establish strategic foundations; provide tools to validate new efficiencies `[ps=0]`
 - [OBS-005] [UNVERIFIED] `[ps=0]`
 - [OBS-008] Endorsement required from industry publications in US and Europe and from at least four Fortune 500 company CIOs `[ps=0]`
@@ -77,4 +73,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-019] VP Strategic Solutions; executive responsible for Task 2 Tools Development `[ps=0]`
 - [OBS-020] Research Director; primary contributor to ILM/Pools strategy workshop and messaging interviews `[ps=0]`
 - [OBS-023] [UNVERIFIED] `[ps=0]`
+- [OBS-024] Market science requires test messages before launch to avoid 'ready fire aim' situation `[ps=0]`
 - [OBS-025] Presentations to user storage groups including SNIA planned `[ps=0]`
+- [OBS-003] Online (Transactional Processing); Midline (Fixed Content); Nearline (Disk Backup/Staging/Spooling); Offline (Tape Archive) `[ps=-1]`
+- [OBS-006] Launch new storage category of midline storage within a year (by end 2004) `[ps=-1]`
+- [OBS-021] Plan to create web site as one-stop-shop for Pools of Storage subject for industry `[ps=-1]`

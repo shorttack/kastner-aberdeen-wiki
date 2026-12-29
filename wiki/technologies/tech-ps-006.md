@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - More enterprises will demand systematic DW approach as warehouses scale in importance `[ps=5]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
-- Confirmed: DW became universal enterprise infrastructure; cloud DW (Snowflake Redshift BigQuery) emerged 2010s `[ps=5]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
-- Business-driven demand: modify business rules alter data sources add technologies `[ps=4]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
+- Business-driven demand: modify business rules alter data sources add technologies `[ps=-1]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
+- Confirmed: DW became universal enterprise infrastructure; cloud DW (Snowflake Redshift BigQuery) emerged 2010s `[ps=-1]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]

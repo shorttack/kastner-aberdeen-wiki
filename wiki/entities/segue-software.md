@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Borland (2007)"
 years_active: "1992-2007"
 occurrence_count: 2
-prescience_max: 2.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Windows-specific testing — indirect competitor `[ps=2]` — [[study-qacenter-automated-software-quality-from-start-to--b7003b]]
+- Windows-specific testing — indirect competitor `[ps=-1]` — [[study-qacenter-automated-software-quality-from-start-to--b7003b]]

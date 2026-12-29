@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - SOA middleware picks up where raw web services leave off, providing the platform layer needed for enterprise-scale SOA `[ps=4]` — [[study-aberdeen-ra-soa-middleware-2007-68f39b]]
-- Proving to lower lifecycle costs vs. prior approaches `[ps=2]` — [[study-ma-ibm-webify-5e0d4b]]
+- Proving to lower lifecycle costs vs. prior approaches `[ps=3]` — [[study-ma-ibm-webify-5e0d4b]]

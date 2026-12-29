@@ -16,11 +16,11 @@ source_file: "Intel-Itanium-quote-2002-3-USA-Today-3.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.8
+prescience_mean: 4.33
 prescience_obs_count: 11
 ---
 
@@ -53,14 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Intel and H-P holding party, nobody's coming `[ps=5]`
 - [OBS-010] ISVs reluctant, OEMs reluctant, buyers reluctant `[ps=5]`
+- [OBS-001] Intel and H-P holding party, nobody's coming `[ps=4]`
 - [OBS-006] consolidation reduces server lines `[ps=4]`
-- [OBS-009] Sun and IBM also make 64-bit `[ps=3]`
-- [OBS-007] new version every year through 2005 `[ps=2]`
 - [OBS-002] ~$1 billion, six years `[ps=0]`
 - [OBS-003] $1,000-$4,000 per chip `[ps=0]`
 - [OBS-004] few thousand first-gen units `[ps=0]`
 - [OBS-005] yes per industry watchers `[ps=0]`
 - [OBS-008] months per business-grade program `[ps=0]`
 - [OBS-011] USA Today McLean VA, circ 2,241,677 `[ps=0]`
+- [OBS-007] new version every year through 2005 `[ps=-1]`
+- [OBS-009] Sun and IBM also make 64-bit `[ps=-1]`

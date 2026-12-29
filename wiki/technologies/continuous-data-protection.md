@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Continuous data protection (CDP) that quickly restores data to any point in time is an emerging concept enabled by mid-line disk `[ps=4]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
-- [UNVERIFIED] `[ps=4]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
-- Emerging concept for point-in-time restore; complements mid-line disk `[ps=4]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
+- [UNVERIFIED] `[ps=-1]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
+- Emerging concept for point-in-time restore; complements mid-line disk `[ps=-1]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]

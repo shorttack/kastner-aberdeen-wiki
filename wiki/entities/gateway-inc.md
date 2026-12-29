@@ -13,8 +13,8 @@ successor: "Acer Inc. (acquired October 2007, $710M); Gateway brand discontinued
 years_active: "1985-2007"
 occurrence_count: 102
 prescience_max: 5.0
-prescience_mean: 3.1
-prescience_obs_count: 54
+prescience_mean: 3.71
+prescience_obs_count: 66
 ---
 
 # Gateway, Inc.
@@ -41,23 +41,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- 235000000 `[ps=5]` — [[study-dct-gateway-acquires-emachines-2004-03]]
+- results have not justified management's confidence in retail strategy `[ps=5]` — [[study-dct-gateway-acquires-emachines-2004-03]]
 - Gateway will over time deemphasize and likely exit 170-store chain `[ps=5]` — [[study-dct-gateway-acquires-emachines-2004-03]]
+- Gateway will barge in with second brand next to eMachines over time `[ps=5]` — [[study-dct-gateway-acquires-emachines-2004-03]]
+- all-in-one with 17in LCD, 'tip of the hat to Apple' `[ps=5]` — [[study-dct-kastner-wish-list-2002-12]]
+- Gateway 450 Centrino 1.5 GHz is subjectively as fast as a 2 GHz Pentium 4 desktop for notebook workloads; fast bootups and crisp response; processor power unlikely to be a helpdesk complaint `[ps=5]` — [[study-dct-traveling-with-centrino-2003-05-mx]]
+- At 6.2 lbs the Gateway 450 is heavier than Kastner's preferred 4lb thin-and-light class but acceptable for corridor cruisers; true road warriors should wait for thin-and-light Centrino models; desktop-replacement form factor viable for many use cases `[ps=5]` — [[study-dct-traveling-with-centrino-2003-05-mx]]
+- Mike Moeller for Gateway: 'There's a lot more (in the consumer space) that just selling music or TVs.' `[ps=5]` — [[study-music-tv-central-to-dell-consumer-push-m-57e733]]
 - Gateway acquired by Acer in October 2007 for approximately $710 million (~$1.90/share), ending independent operations; retail stores had already closed in April 2004. `[ps=5]` — [[study-restructure-plans-weigh-on-gateway-marke-c5656c]]
 - April 2004: Gateway closed all 188 remaining Gateway Country Stores, laid off 2,500, and became a retail-distribution brand ahead of the eMachines merger. `[ps=5]` — [[study-restructure-plans-weigh-on-gateway-marke-c5656c]]
-- results have not justified management's confidence in retail strategy `[ps=4]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- ongoing decline in core PC sales has made life difficult `[ps=4]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- Gateway 450 Centrino 1.5 GHz is subjectively as fast as a 2 GHz Pentium 4 desktop for notebook workloads; fast bootups and crisp response; processor power unlikely to be a helpdesk complaint `[ps=4]` — [[study-dct-traveling-with-centrino-2003-05-mx]]
-- At 6.2 lbs the Gateway 450 is heavier than Kastner's preferred 4lb thin-and-light class but acceptable for corridor cruisers; true road warriors should wait for thin-and-light Centrino models; desktop-replacement form factor viable for many use cases `[ps=4]` — [[study-dct-traveling-with-centrino-2003-05-mx]]
+- Gateway high-end all-in-one media center + eMachines low-end = full-line HP competitor `[ps=4]` — [[study-dct-gateway-acquires-emachines-2004-03]]
 - Acer acquired Gateway for $710M in Oct 2007 — the Gateway enterprise networking line Kastner praised was retired after the acquisition, with Acer focusing Gateway branding on consumer PCs. The SMB-networking opportunity Kastner identified was captured instead by Ubiquiti (IPO 2011), Cisco Meraki (acquired $1.2B 2012), and HPE Aruba. `[ps=4]` — [[study-technology-news-hardware-gateway-goes-gi-4af738]]
-- Gateway will barge in with second brand next to eMachines over time `[ps=3]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- all-in-one with 17in LCD, 'tip of the hat to Apple' `[ps=3]` — [[study-dct-kastner-wish-list-2002-12]]
+- Gateway brand expanding into peripheral distribution: Gateway monitors for sale at multiple online stores; Gateway appearing as preferred supplier for Samsung LCD at Yahoo Shopping; taking Gateway into food fight with CDW.com and PCconnection `[ps=3.5]` — [[study-dct-weekly-2003-01-05-mx]]
+- Gateway.com changes online graphics and layout almost weekly; ready-to-buy configurations often include extras that inflate prices; recommends customizing especially high-end 700 series `[ps=3.5]` — [[study-dct-weekly-2003-06-15-mx]]
+- astute and timely move to expand distribution channel `[ps=3]` — [[study-dct-gateway-acquires-emachines-2004-03]]
+- Gateway one of the innovative leaders in delivering digital consumer technology `[ps=3]` — [[study-dct-gateway-acquires-emachines-2004-03]]
 - Gateway announced its launch 'in the aftermath of a major announcement about shutting all its retail stores' — the Gateway Country stores closure Apr 2004. The enterprise networking push was part of Gateway's pivot from consumer retail to commercial channels following the eMachines acquisition. `[ps=3]` — [[study-technology-news-hardware-gateway-goes-gi-4af738]]
-- Best Buy and Dell are Gateway's two biggest competitors today `[ps=3]` — [[study-wsj-mcwilliams-private-label-pcs-2002-05-bdab0a]]
-- Gateway high-end all-in-one media center + eMachines low-end = full-line HP competitor `[ps=2]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- eMachines relationship with retailers enables more Gateway DCE sales with less apparent captive-brand conflict `[ps=2]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- astute and timely move to expand distribution channel `[ps=2]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- Gateway brand expanding into peripheral distribution: Gateway monitors for sale at multiple online stores; Gateway appearing as preferred supplier for Samsung LCD at Yahoo Shopping; taking Gateway into food fight with CDW.com and PCconnection `[ps=2]` — [[study-dct-weekly-2003-01-05-mx]]
+- Gateway leader in plasma TVs could gain electronics-altar placement in big-box stores `[ps=2]` — [[study-dct-gateway-acquires-emachines-2004-03]]
+- industrial designs like Profile 4 help Gateway return to fiscal health `[ps=2]` — [[study-dct-kastner-wish-list-2002-12]]
+- Gateway's prices on the PCs we customize at www.gateway.com have not changed over the past few weeks. While this makes it easy to predict the price of a Gateway PC, it also means that Gateway is not lowering its prices as newer technology emerges. `[ps=2]` — [[study-dct-weekly-2003-06-22]]
 - Gateway, Sony, and HP identified as category leaders `[ps=2]` — [[study-less-is-more-stylin-pcs-3-de2c65]]
-- Gateway leader in plasma TVs could gain electronics-altar placement in big-box stores `[ps=1]` — [[study-dct-gateway-acquires-emachines-2004-03]]
-- Gateway one of the innovative leaders in delivering digital consumer technology `[ps=1]` — [[study-dct-gateway-acquires-emachines-2004-03]]

@@ -20,7 +20,7 @@ study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.4
+prescience_mean: 4.33
 prescience_obs_count: 6
 ---
 
@@ -53,9 +53,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Gartner's Martin Reynolds: the enhanced security features with XP SP2 are likely to help cut down on the spread of worms such as the recent Sasser outbreak — across the board from both AMD and Intel. `[ps=5]`
-- [OBS-005] Worldwide PC shipments: notebooks passed desktops in unit volume in 2008 per IDC/Gartner — validating Kastner's rising-laptop-share thesis. US retail notebook sales crossed over desktops already in 2005. `[ps=5]`
-- [OBS-001] The Athlon 64 has managed increased market traction because it is a lot of performance at a good value. `[ps=4]`
+- [OBS-001] The Athlon 64 has managed increased market traction because it is a lot of performance at a good value. `[ps=5]`
 - [OBS-002] As more consumers buy notebooks as desktop replacements, it makes sense for AMD to replace its mobility processors with 64-bit Athlons. The laptop share of the total PC market is rising steadily, prompting a response from chip and PC makers. `[ps=4]`
-- [OBS-006] NX bit / DEP hardware enforcement became a Windows baseline in Windows Vista (2006) and was later required for Windows 8 (2012). Code-injection worms of the Blaster/Sasser era largely disappeared; attackers shifted to return-oriented programming, JIT spraying, and browser-plugin vulnerabilities. `[ps=4]`
+- [OBS-004] Gartner's Martin Reynolds: the enhanced security features with XP SP2 are likely to help cut down on the spread of worms such as the recent Sasser outbreak — across the board from both AMD and Intel. `[ps=4]`
 - [OBS-003] AMD priced Mobile Athlon 64 2800+ at US$241 and 2700+ at $209 in 1,000-unit quantities, immediately available worldwide. Acer Ferrari and Chinese OEM Amoi Electronics named as first notebook launch partners. `[ps=0]`
+- [OBS-005] Worldwide PC shipments: notebooks passed desktops in unit volume in 2008 per IDC/Gartner — validating Kastner's rising-laptop-share thesis. US retail notebook sales crossed over desktops already in 2005. `[ps=-1]`
+- [OBS-006] NX bit / DEP hardware enforcement became a Windows baseline in Windows Vista (2006) and was later required for Windows 8 (2012). Code-injection worms of the Blaster/Sasser era largely disappeared; attackers shifted to return-oriented programming, JIT spraying, and browser-plugin vulnerabilities. `[ps=-1]`

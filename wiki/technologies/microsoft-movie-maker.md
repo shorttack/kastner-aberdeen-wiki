@@ -12,7 +12,7 @@ era: "2000-2017"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "discontinued"
 occurrence_count: 1
-prescience_max: 1.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -22,5 +22,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Ships with every Windows XP PC — nVidia wise to ensure seamless out-of-box Personal Cinema support `[ps=1]` — [[study-nvidia-personal-cinema-lab-report-2002]]
+- Ships with every Windows XP PC — nVidia wise to ensure seamless out-of-box Personal Cinema support `[ps=3]` — [[study-nvidia-personal-cinema-lab-report-2002]]
 - Does not reliably/automatically set up with Personal Cinema; video-configure choices randomly missing `[ps=0]` — [[study-nvidia-personal-cinema-lab-report-2002]]

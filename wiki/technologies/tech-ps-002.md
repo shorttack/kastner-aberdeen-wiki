@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "Active"
 lifecycle_current: "Defunct/Absorbed"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Metadata facility for both business and technical users; CDIF exchange with CASE tools `[ps=3]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
+- Metadata facility for both business and technical users; CDIF exchange with CASE tools `[ps=-1]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]

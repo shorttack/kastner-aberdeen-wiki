@@ -16,11 +16,11 @@ source_file: "1997 AcceleratedSAP strat pr.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.79
+prescience_mean: 4.33
 prescience_obs_count: 26
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Not suitable for large-scale reengineering; optimal for standard process adoption `[ps=5]`
-- [OBS-022] ASAP became global standard; superseded by SAP Activate methodology for S/4HANA in 2015 `[ps=5]`
-- [OBS-023] Dissolved 2002 following Enron accounting scandal conviction `[ps=5]`
-- [OBS-004] Project Preparation — Organizational Readiness `[ps=4]`
-- [OBS-006] Simulation — R/3 Knowledge Transfer To Customers `[ps=4]`
-- [OBS-008] Final Preparation — Testing interfaces and end-user acceptance `[ps=4]`
-- [OBS-010] Emerging: rapid configuration, modeling, and continuous improvement tool `[ps=4]`
+- [OBS-015] Common ASAP methodology enables parallel implementations across geographic/LOB boundaries `[ps=5]`
+- [OBS-020] Companies completing ASAP Phase 1 will need far fewer external resources for subsequent ASAP phases `[ps=5]`
+- [OBS-011] Not suitable for large-scale reengineering; optimal for standard process adoption `[ps=4]`
 - [OBS-012] Rapid deployment / best-practice adoption strategy `[ps=4]`
 - [OBS-013] ASAP as Y2K remediation path: replace legacy systems with R/3 in compressed timeline `[ps=4]`
-- [OBS-014] SAP plans to certify implementation partners for ASAP methodology `[ps=4]`
-- [OBS-015] Common ASAP methodology enables parallel implementations across geographic/LOB boundaries `[ps=4]`
-- [OBS-016] First branded implementation solution developed and directly supported by SAP `[ps=4]`
-- [OBS-017] Most customers selected R/3 implementors on basis of trust and comfort through past relationship or strong peer references `[ps=4]`
-- [OBS-018] Most National Implementation Partners strongly embraced ASAP and plan to incorporate into service offerings `[ps=4]`
 - [OBS-019] ASAP will become the standard implementation path for mid-market R/3 globally `[ps=4]`
-- [OBS-021] End-of-1997 R/3 4.0 release will offer further configuration capabilities in Business Engineer `[ps=3]`
-- [OBS-005] Business Blueprint — Define Business Requirements (3-4 weeks in 6-month project) `[ps=2]`
-- [OBS-020] Companies completing ASAP Phase 1 will need far fewer external resources for subsequent ASAP phases `[ps=2]`
-- [OBS-024] Merged with USinternetworking to form marchFIRST (2000); bankrupt 2001 `[ps=2]`
 - [OBS-001] 4 to 10 months `[ps=0]`
 - [OBS-002] $200 million to $2.5 billion annual revenue `[ps=0]`
 - [OBS-003] 1,000 consultants (goal: 1,200 by year-end 1997) `[ps=0]`
 - [OBS-007] Validation — Configuration Finalized and Knowledge Transfer Continued `[ps=0]`
 - [OBS-009] Go Live and Support — Self-sufficient operations `[ps=0]`
 - [OBS-025] 2 days for expectation alignment exercise `[ps=0]`
+- [OBS-026] 3 to 4 weeks concentrated effort `[ps=0]`
+- [OBS-004] Project Preparation — Organizational Readiness `[ps=-1]`
+- [OBS-005] Business Blueprint — Define Business Requirements (3-4 weeks in 6-month project) `[ps=-1]`
+- [OBS-006] Simulation — R/3 Knowledge Transfer To Customers `[ps=-1]`
+- [OBS-008] Final Preparation — Testing interfaces and end-user acceptance `[ps=-1]`
+- [OBS-010] Emerging: rapid configuration, modeling, and continuous improvement tool `[ps=-1]`
+- [OBS-014] SAP plans to certify implementation partners for ASAP methodology `[ps=-1]`
+- [OBS-016] First branded implementation solution developed and directly supported by SAP `[ps=-1]`
+- [OBS-017] Most customers selected R/3 implementors on basis of trust and comfort through past relationship or strong peer references `[ps=-1]`
+- [OBS-018] Most National Implementation Partners strongly embraced ASAP and plan to incorporate into service offerings `[ps=-1]`
+- [OBS-021] End-of-1997 R/3 4.0 release will offer further configuration capabilities in Business Engineer `[ps=-1]`
+- [OBS-022] ASAP became global standard; superseded by SAP Activate methodology for S/4HANA in 2015 `[ps=-1]`
+- [OBS-023] Dissolved 2002 following Enron accounting scandal conviction `[ps=-1]`

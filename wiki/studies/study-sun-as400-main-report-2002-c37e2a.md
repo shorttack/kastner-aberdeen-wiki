@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.41
+prescience_mean: 3.9
 prescience_obs_count: 42
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-025] Sun never captured meaningful AS/400 displacement share before Oracle acquisition; iSeries continued as IBM i on Power Systems `[ps=5]`
-- [OBS-041] IBM i (rebranded iSeries) continues shipping on Power Systems; installed base declining but stable `[ps=5]`
-- [OBS-042] Oracle acquired Sun Microsystems for $7.4B in 2010 `[ps=5]`
+- [OBS-010] one of the industry's leading business partner programs `[ps=5]`
+- [OBS-012] customers generally satisfied; no Oracle DBA required `[ps=5]`
+- [OBS-015] replace old AS/400s and centralize `[ps=5]`
+- [OBS-016] IGS-driven WebSphere upgrade `[ps=5]`
+- [OBS-022] Regatta transition will unleash ISV camp conflicts between AIX and OS/400 partners `[ps=5]`
 - [OBS-011] relatively poor; premium-priced, particularly on upgrades `[ps=4]`
-- [OBS-012] customers generally satisfied; no Oracle DBA required `[ps=4]`
-- [OBS-016] IGS-driven WebSphere upgrade `[ps=4]`
+- [OBS-013] Europe is the key battle ground; targeted SMB market `[ps=4]`
+- [OBS-017] HP3000 `[ps=4]`
+- [OBS-019] modernize customer apps in CRM/BI, ERP, SCM `[ps=4]`
+- [OBS-020] selectively target small business (<100 employees) `[ps=4]`
 - [OBS-026] 90%+ of base is 'rather-die-than-switch' `[ps=4]`
 - [OBS-028] 75% of installed base in low/no-growth state of inertia `[ps=4]`
 - [OBS-037] Sun must match IBM partner program; any non-partner-led program will fail `[ps=4]`
 - [OBS-038] Accenture and global SIs are short-list for frank discussions on CRM/EAS/SCM/B2B `[ps=4]`
-- [OBS-040] Installed base migration is an unattractive market — no identifiable dissatisfied class `[ps=4]`
-- [OBS-001] 450,000 machine AS/400 installed base `[ps=3]`
-- [OBS-010] one of the industry's leading business partner programs `[ps=3]`
-- [OBS-013] Europe is the key battle ground; targeted SMB market `[ps=3]`
-- [OBS-015] replace old AS/400s and centralize `[ps=3]`
-- [OBS-019] modernize customer apps in CRM/BI, ERP, SCM `[ps=3]`
-- [OBS-027] successfully transitioning to RISC late 1990s; offering partitioning, Domino, Linux, Java, xSeries management `[ps=3]`
-- [OBS-022] Regatta transition will unleash ISV camp conflicts between AIX and OS/400 partners `[ps=2]`
-- [OBS-023] Linux emergence in the enterprise creates new opportunity for Sun `[ps=2]`
-- [OBS-024] Sun has superior price and price-performance vs iSeries `[ps=2]`
+- [OBS-014] well crafted, tested, working positioning and messages `[ps=3]`
+- [OBS-018] Notes Domino, portals, mid-market ERP with Navision `[ps=3]`
+- [OBS-021] replace or refinance Y2K-era machines `[ps=3]`
+- [OBS-023] Linux emergence in the enterprise creates new opportunity for Sun `[ps=3]`
+- [OBS-040] Installed base migration is an unattractive market — no identifiable dissatisfied class `[ps=3]`
 - [OBS-035] 'Freeze AS/400, go with Sun for new business apps and Edge (H1)' `[ps=2]`
-- [OBS-036] Offer Linux to iSeries customers as alternative to IBM's OS upgrade; Sun Linux on SPARC/Intel or Cobalt appliance `[ps=2]`
 - [OBS-002] $7.7B `[ps=0]`
 - [OBS-003] $2.6B `[ps=0]`
 - [OBS-004] 23% `[ps=0]`
+- [OBS-005] $13.5B `[ps=0]`
+- [OBS-006] $56B `[ps=0]`

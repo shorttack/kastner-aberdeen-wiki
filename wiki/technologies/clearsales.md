@@ -12,7 +12,7 @@ era: "1996-2001"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- ClearTelesales expected mid-1997: closed-loop sales from marketing campaign management to lead generation, quotation, closure, and forecasting `[ps=4]` — [[study-aberdeen-1996-clarify-inc]]
-- Clarify elected to acquire rather than build SFA; recognized that robust SFA requires deep sales methodology expertise and mobile computing — both from Metropolis `[ps=3]` — [[study-aberdeen-1996-clarify-inc]]
+- Clarify elected to acquire rather than build SFA; recognized that robust SFA requires deep sales methodology expertise and mobile computing — both from Metropolis `[ps=-1]` — [[study-aberdeen-1996-clarify-inc]]
+- ClearTelesales expected mid-1997: closed-loop sales from marketing campaign management to lead generation, quotation, closure, and forecasting `[ps=-1]` — [[study-aberdeen-1996-clarify-inc]]

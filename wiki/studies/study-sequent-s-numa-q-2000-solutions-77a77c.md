@@ -16,11 +16,11 @@ source_file: "1997 Sequent_s NUMA-Q 2000 Solutions pvp.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.57
+prescience_mean: 4.29
 prescience_obs_count: 23
 ---
 
@@ -53,26 +53,26 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-012] RS/6000 SP emphasizes MPP; recently ported major RDBMSs; then later acquired Sequent itself `[ps=5]`
+- [OBS-019] Sequent solutions worth a close look for enterprise IS buyers; data-center-ready; technology investment protection validated `[ps=5]`
+- [OBS-022] Server architecture must offer clear least-cost migration path for scaling `[ps=5]`
+- [OBS-023] Sequent must continue delivering TPC benchmark proof points against competitors `[ps=5]`
 - [OBS-005] >1 terabyte in production; approaching 10 terabytes next year `[ps=4]`
-- [OBS-006] Hundreds of databases 100GB+ implemented; growing 6-7x every 18 months `[ps=4]`
-- [OBS-007] 99.99% availability required for mission-critical systems (less than 1 hour downtime/year) `[ps=4]`
-- [OBS-008] Large-scale DSS applications growing at rates exceeding 3x per year; expanding into terabyte range `[ps=4]`
-- [OBS-009] Fusion technology: SMP + MPP + commodity servers; experience-driven solutions; best-of-breed RDBMS packaging `[ps=4]`
-- [OBS-013] Ultra Enterprise x000: big-bus SMP scaling; scale-up via larger shared bus `[ps=4]`
-- [OBS-018] Sequent acquired by IBM for $810M in July 1999; product roadmap collapsed before acquisition; NUMA-Q discontinued `[ps=4]`
-- [OBS-022] Server architecture must offer clear least-cost migration path for scaling `[ps=4]`
-- [OBS-023] Sequent must continue delivering TPC benchmark proof points against competitors `[ps=4]`
-- [OBS-010] TruClusters: new clustering + MPP technology on AlphaServer; not quad-based `[ps=3]`
-- [OBS-019] Sequent solutions worth a close look for enterprise IS buyers; data-center-ready; technology investment protection validated `[ps=3]`
-- [OBS-017] Sequent will continue to differentiate and deliver large-scale user value over next few years `[ps=2]`
-- [OBS-015] All hardware suppliers will move towards fusion technology within the next 2 to 5 years `[ps=1]`
+- [OBS-017] Sequent will continue to differentiate and deliver large-scale user value over next few years `[ps=4]`
+- [OBS-021] Supplier must have clear roadmap to leverage technology advantages in future `[ps=4]`
+- [OBS-008] Large-scale DSS applications growing at rates exceeding 3x per year; expanding into terabyte range `[ps=3]`
 - [OBS-001] 252 processors (63 quads) demonstrated in-lab; 32 GB/s bus bandwidth; 16 GB/s I/O bandwidth; 64 GB RAM; 100 terabytes storage `[ps=0]`
 - [OBS-002] Up to order-of-magnitude (10x) performance increase over previous high-end Symmetry systems `[ps=0]`
 - [OBS-003] Simulation of up to 10,000 user login sessions at 35% CPU utilization `[ps=0]`
 - [OBS-004] Up to 500 GB per hour backup performance `[ps=0]`
+- [OBS-007] 99.99% availability required for mission-critical systems (less than 1 hour downtime/year) `[ps=0]`
 - [OBS-011] EPS31 connects up to 16 T600 servers via fiber channel switch; not quad-based `[ps=0]`
 - [OBS-014] cc-NUMA approach with Intel quads; focus on workstation-to-midrange buyers `[ps=0]`
+- [OBS-015] All hardware suppliers will move towards fusion technology within the next 2 to 5 years `[ps=0]`
 - [OBS-020] Supplier must have proven record in high-performance open-systems technology `[ps=0]`
-- [OBS-021] Supplier must have clear roadmap to leverage technology advantages in future `[ps=0]`
+- [OBS-006] Hundreds of databases 100GB+ implemented; growing 6-7x every 18 months `[ps=-1]`
+- [OBS-009] Fusion technology: SMP + MPP + commodity servers; experience-driven solutions; best-of-breed RDBMS packaging `[ps=-1]`
+- [OBS-010] TruClusters: new clustering + MPP technology on AlphaServer; not quad-based `[ps=-1]`
+- [OBS-012] RS/6000 SP emphasizes MPP; recently ported major RDBMSs; then later acquired Sequent itself `[ps=-1]`
+- [OBS-013] Ultra Enterprise x000: big-bus SMP scaling; scale-up via larger shared bus `[ps=-1]`
 - [OBS-016] IBM/HP/Sun adopted NUMA-like architectures within 2-5 years as predicted; IBM x440 (2002) used ccNUMA derived from Sequent acquisition `[ps=-1]`
+- [OBS-018] Sequent acquired by IBM for $810M in July 1999; product roadmap collapsed before acquisition; NUMA-Q discontinued `[ps=-1]`

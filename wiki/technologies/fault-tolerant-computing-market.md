@@ -12,7 +12,7 @@ era: "1980s-1990s"
 lifecycle_at_study: "early-commercial"
 lifecycle_current: "subsumed-into-HA-clusters"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 6
 ---
@@ -24,9 +24,9 @@ prescience_obs_count: 6
 
 ## Top observations
 
-- Two big developments: target-market expansion and price/performance pressure on TPS `[ps=4]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
-- Two-man fight: Stratus vs Tandem; IBM on edge unable to land solid punch `[ps=3]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
-- Recently introduced series of low-cost systems with expandable processor counts `[ps=3]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
+- Two big developments: target-market expansion and price/performance pressure on TPS `[ps=5]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
+- Two-man fight: Stratus vs Tandem; IBM on edge unable to land solid punch `[ps=5]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
+- $1B in 1987, $1.2B by 1990 (more conservative) `[ps=4]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
+- U.S. fault-tolerant market $2B in 1987, growing 40-50% per year through 1990 `[ps=1]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
 - banking, telecommunications, manufacturing, federal government `[ps=0]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
-- U.S. fault-tolerant market $2B in 1987, growing 40-50% per year through 1990 `[ps=-1]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
-- $1B in 1987, $1.2B by 1990 (more conservative) `[ps=-1]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
+- Recently introduced series of low-cost systems with expandable processor counts `[ps=-1]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.19
+prescience_mean: 4.0
 prescience_obs_count: 64
 ---
 
@@ -49,28 +49,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Computational chemistry payoff in chemical industry measured in hundreds of millions to billions of dollars if discovery time reduced even modestly `[ps=5]`
 - [OBS-049] Some CAD/CAM-like packages aimed at less-than-PhD practitioners will be on the market in 1990-91 `[ps=5]`
-- [OBS-023] ab initio, semiempirical, molecular mechanics - 10,000-to-1 computational intensity range `[ps=4]`
-- [OBS-024] Casale calls IBM a real sleeper gearing up for a lengthy assault on technical markets including computational chemistry `[ps=4]`
-- [OBS-026] IBM offering Polygen products on PC RT to bolster one of the least respected workstation lines in the industry `[ps=4]`
-- [OBS-028] From 1983 to 1987 Digital Equipment overwhelmingly dominated; VAXes in 80 percent of some 300 molecular modeling installations `[ps=4]`
-- [OBS-043] Drug design has been principal focus of all computational chemistry companies; projected payoff period typically a decade `[ps=4]`
-- [OBS-046] Successful future software differentiation must include proprietary chemistry or data, quantifiable leadtime advantage, or superior support; vendors relying on hardware markups can expect a profit squeeze `[ps=4]`
+- [OBS-056] Computer industry will continue its 40-year pattern of computing momentum shifting noisily among shared large systems, single-user smaller systems, and departmental systems `[ps=5]`
+- [OBS-057] Hardware drives a two-step cyclic computational chemistry process: new hardware permits software application advances, which generate demand for more powerful hardware `[ps=5]`
+- [OBS-025] Distinct risk that IBM will not stay the course because of inability to keep up competitively with technical product offerings - shorter life cycles and corporate nimbleness usually absent `[ps=4]`
 - [OBS-048] Aberdeen believes the correct outlook is much closer to the finite element analysis model (double-digit millions revenue, protracted losses then high profits, slow scale-up, high tech hurdles) than the CAD/CAM model (single-digit billions, faster profits, many suppliers) `[ps=4]`
-- [OBS-050] System integrators similar to those in FEA and CAD/CAM will mechanize routine design problems, increasing user count by at least 5x `[ps=4]`
-- [OBS-052] Computational chemistry users have little allegiance to hardware suppliers that have failed to keep pace - far more so than commercial markets `[ps=4]`
-- [OBS-053] Hardware war fought along three lines: (1) Point solutions vs systems; (2) Topology and integration; (3) Decision and control (senior mgmt/MIS vs technical scientists) `[ps=4]`
-- [OBS-056] Computer industry will continue its 40-year pattern of computing momentum shifting noisily among shared large systems, single-user smaller systems, and departmental systems `[ps=4]`
-- [OBS-057] Hardware drives a two-step cyclic computational chemistry process: new hardware permits software application advances, which generate demand for more powerful hardware `[ps=4]`
-- [OBS-015] Revenue mix among local-compute servers, central-site computers, and workstations to vary substantially year-to-year; each segment capturing 15-40 percent of overall hardware sales in any given year `[ps=3]`
-- [OBS-019] 35-50 year-old Ph.D. chemist; organic or physical chemistry background; FORTRAN plus statistics plus quantum mechanics skill set `[ps=3]`
-- [OBS-020] about half academic / half industrial research labs `[ps=3]`
-- [OBS-025] Distinct risk that IBM will not stay the course because of inability to keep up competitively with technical product offerings - shorter life cycles and corporate nimbleness usually absent `[ps=3]`
-- [OBS-044] Computational chemistry quantum-effects work will extend semiconductor technology 10-15 years beyond current limits if successful `[ps=3]`
-- [OBS-045] Adhesion, optoelectronics, new alloys, films/coatings, fibers, high-T superconductors, cold fusion `[ps=3]`
-- [OBS-051] Among directly competing suppliers, price/performance varies by as much as 3:1 (or more when total cost of ownership considered) `[ps=3]`
+- [OBS-063] High-temperature superconductors using ceramics and cold fusion using palladium have no theoretical bases - scientists lack ready ways to narrow further searches `[ps=4]`
+- [OBS-050] System integrators similar to those in FEA and CAD/CAM will mechanize routine design problems, increasing user count by at least 5x `[ps=3.5]`
+- [OBS-052] Computational chemistry users have little allegiance to hardware suppliers that have failed to keep pace - far more so than commercial markets `[ps=3.5]`
+- [OBS-029] Early 1990s will witness a major struggle for computational chemistry customer allegiance between Digital and IBM, with Cray Research fighting for machine placements independent of which system supplier is chosen `[ps=3]`
 - [OBS-059] After a period of respectable but unspectacular growth accompanied by hardware and software vendor shakeouts, field should become highly profitable for those with deep enough pockets to stay the course `[ps=3]`
-- [OBS-061] First-generation supercomputers used by pioneers were primarily the CDC 3600 and CDC 6600 `[ps=3]`
-- [OBS-062] Over 300 chemical enterprises worldwide with $1 billion-plus revenues `[ps=3]`
-- [OBS-063] High-temperature superconductors using ceramics and cold fusion using palladium have no theoretical bases - scientists lack ready ways to narrow further searches `[ps=3]`
+- [OBS-001] $237 million `[ps=0]`
+- [OBS-002] $27 million `[ps=0]`
+- [OBS-003] 65 percent `[ps=0]`
+- [OBS-004] Computational chemistry payoff in chemical industry measured in hundreds of millions to billions of dollars if discovery time reduced even modestly `[ps=0]`
+- [OBS-005] Pharmaceuticals, semiconductors, biologicals, superconductors, industrial materials and processes `[ps=0]`
+- [OBS-006] $210 million `[ps=0]`
+- [OBS-007] $160 million `[ps=0]`
+- [OBS-008] $275 million (up 31 percent over 1988) `[ps=0]`
+- [OBS-009] Computational chemistry revenues will not reach the billion-dollar level until 1993 `[ps=0]`
+- [OBS-010] 41.4 percent of $210M `[ps=0]`
+- [OBS-011] 25.6 percent of $210M `[ps=0]`
+- [OBS-012] 16.7 percent of $210M `[ps=0]`
+- [OBS-013] 7.1 percent of $210M `[ps=0]`
+- [OBS-014] 4.0 percent of $210M `[ps=0]`
+- [OBS-015] Revenue mix among local-compute servers, central-site computers, and workstations to vary substantially year-to-year; each segment capturing 15-40 percent of overall hardware sales in any given year `[ps=0]`

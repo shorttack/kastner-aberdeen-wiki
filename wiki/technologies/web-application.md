@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
+- Web apps primarily read-biased which reduces need for high-write-performance premium storage `[ps=4]` — [[study-15-classification-key-applications-55b6be]]
 - The web moved faster than any analyst predicted. `[ps=4]` — [[study-volume-1-epilogue-argument-with-reality]]
-- Web apps primarily read-biased which reduces need for high-write-performance premium storage `[ps=2]` — [[study-15-classification-key-applications-55b6be]]
 - Primarily random reads with a little transaction processing `[ps=0]` — [[study-15-classification-key-applications-55b6be]]

@@ -12,7 +12,7 @@ era: "2003-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy"
 occurrence_count: 3
-prescience_max: 3.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -26,6 +26,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Web-services application platform integrating applications while providing extensibility with .Net, J2EE, and WebSphere de facto standards. `[ps=3]` — [[study-dell-sap-v6-d08820]]
-- NetWeaver eliminates much of the EAI cost that accompanied the predecessor architecture. `[ps=3]` — [[study-dell-sap-v6-d08820]]
-- SAP (NetWeaver): 16% primary SOA vendor; 4% primary ESB vendor; 1/6 view SAP as primary SOA vendor `[ps=3]` — [[study-esb-0617-5cc5fa]]
+- NetWeaver eliminates much of the EAI cost that accompanied the predecessor architecture. `[ps=5]` — [[study-dell-sap-v6-d08820]]
+- Web-services application platform integrating applications while providing extensibility with .Net, J2EE, and WebSphere de facto standards. `[ps=-1]` — [[study-dell-sap-v6-d08820]]
+- SAP (NetWeaver): 16% primary SOA vendor; 4% primary ESB vendor; 1/6 view SAP as primary SOA vendor `[ps=-1]` — [[study-esb-0617-5cc5fa]]

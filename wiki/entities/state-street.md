@@ -12,7 +12,7 @@ status: "active"
 successor: "[none]"
 years_active: "1792-present"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 35
 ---
@@ -24,10 +24,9 @@ prescience_obs_count: 35
 
 ## Top observations
 
-- TCO savings overall, not just device cost reduction `[ps=4]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
-- Multiple decision makers in large organizations; silo-based `[ps=4]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
-- SAN consolidation may complicate multi-OS purchasing decisions if IT not operating as utility `[ps=4]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
-- Low-cost storage = 'overall good TCO'; active archiving = 'follow business rules to move data'; mezzanine/nearline = unknown `[ps=3]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
+- TCO savings overall, not just device cost reduction `[ps=5]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
+- SAN consolidation may complicate multi-OS purchasing decisions if IT not operating as utility `[ps=5]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
+- Longer than desired `[ps=3]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - Greater than $5 billion `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - $129 million `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - Reports to President/CEO `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
@@ -44,3 +43,4 @@ prescience_obs_count: 35
 - All production systems replicated to second data center `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - Read-write (not seldom-written) `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - Read-only `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
+- Read-only or seldom-written `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]

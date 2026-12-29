@@ -16,11 +16,11 @@ source_file: "Mirror Image Profile V2 (050404).txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.52
+prescience_mean: 4.43
 prescience_obs_count: 39
 ---
 
@@ -51,28 +51,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] CDN usage rose dramatically during 2001-2004 consolidation period `[ps=5]`
 - [OBS-004] CDNs moving beyond basic image page and media delivery toward application delivery `[ps=5]`
 - [OBS-006] Non-IT groups empowered with direct control over content delivery reducing IT mediation burden `[ps=5]`
-- [OBS-009] With a CDN we needed fewer servers less room less power and less floor space to meet performance thresholds `[ps=5]`
+- [OBS-012] By not focusing on scaling bandwidth server or security issues team could enhance products faster `[ps=5]`
+- [OBS-020] IT and Web operations can remove themselves from being key masters of content delivery; non-IT staff insert content directly `[ps=5]`
 - [OBS-021] Next stage of Web application delivery will benefit greatly from central management of rules applied on distributed basis `[ps=5]`
+- [OBS-026] Smart Content platform positioned as next evolution of CDN services enabling non-IT content management `[ps=5]`
 - [OBS-028] CDNs increase flexibility improve response times for end-users and lower scalability costs for Web operations `[ps=5]`
-- [OBS-034] significant price pressure on straight image/web site delivery `[ps=5]`
 - [OBS-035] central to on-the-fly content decisions by region `[ps=5]`
+- [OBS-037] customers need verifiable data before shifting more content/app delivery to CDNs `[ps=5]`
+- [OBS-009] With a CDN we needed fewer servers less room less power and less floor space to meet performance thresholds `[ps=4]`
 - [OBS-011] Traffic filtering and intrusion detection offloaded because everything goes through Mirror Image network `[ps=4]`
-- [OBS-012] By not focusing on scaling bandwidth server or security issues team could enhance products faster `[ps=4]`
-- [OBS-013] Working with Mirror Image on adding adaptive content action rules to improve geotargeting and ad rotation `[ps=4]`
-- [OBS-019] Customer programs content rules based on geotargeting time of day place in rotation and wild card image replacements `[ps=4]`
-- [OBS-020] IT and Web operations can remove themselves from being key masters of content delivery; non-IT staff insert content directly `[ps=4]`
-- [OBS-030] On-demand and live Web casting options enabling customer communication via Internet-based audio and video `[ps=4]`
-- [OBS-033] rose dramatically 2001-2004 despite vendor shakeout `[ps=4]`
-- [OBS-036] IT groups + marketing/e-commerce/creative teams should evaluate distributed application delivery capabilities `[ps=4]`
-- [OBS-037] customers need verifiable data before shifting more content/app delivery to CDNs `[ps=4]`
 - [OBS-005] Regional data center approach minimizes infrastructure costs and increases control security and manageability `[ps=3]`
-- [OBS-010] Price was a huge issue; Mirror Image willing to build pricing model accounting for growth trajectory over time `[ps=3]`
-- [OBS-014] Three major CDN vendors proved they could accelerate site offload data centers and reach consumers worldwide with similar pricing `[ps=3]`
 - [OBS-016] Mirror Image improved significantly the site performance; can scale very cost-effectively `[ps=3]`
-- [OBS-026] Smart Content platform positioned as next evolution of CDN services enabling non-IT content management `[ps=3]`
-- [OBS-027] Smart Content platform did not achieve widespread adoption; Mirror Image acquired before full market penetration `[ps=3]`
-- [OBS-038] minimizes Mirror Image infrastructure costs; translates to lower client costs `[ps=2]`
-- [OBS-039] positioned to succeed as CDN evolves to application delivery `[ps=2]`
+- [OBS-038] minimizes Mirror Image infrastructure costs; translates to lower client costs `[ps=3]`
+- [OBS-001] More than 40 CDN vendors tracked by Aberdeen in 2001 `[ps=0]`
+- [OBS-002] Fewer than a dozen CDN vendors remained by 2004 `[ps=0]`
+- [OBS-007] More than 5 billion impressions per month `[ps=0]`
+- [OBS-008] 14000 buyers and sellers connected through Fastclick Ad Network `[ps=0]`
+- [OBS-015] Chose Mirror Image for centralized yet distributed architecture ease of implementation high flexibility and strong reporting `[ps=0]`
+- [OBS-017] Mirror Image moved from request to production level monitoring tool in less than 45 days `[ps=0]`
+- [OBS-018] MI staff is almost a part of my staff; MI support team helps resolve problems whether or not from Mirror Image `[ps=0]`
+- [OBS-025] Fastclick acquired by ValueClick in 2005 `[ps=0]`
+- [OBS-029] 75 employees `[ps=0]`
+- [OBS-032] 1997 `[ps=0]`
+- [OBS-036] IT groups + marketing/e-commerce/creative teams should evaluate distributed application delivery capabilities `[ps=0]`

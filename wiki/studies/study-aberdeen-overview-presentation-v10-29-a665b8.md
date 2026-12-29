@@ -16,11 +16,11 @@ source_file: "Aberdeen Overview Presentation v10-29.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.75
+prescience_max: 5.0
+prescience_mean: null
 prescience_obs_count: 18
 ---
 
@@ -55,16 +55,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Designated analyst; research access; trade show dialogue; PR/press interaction; telephone/email access; interactive briefing `[ps=4]`
-- [OBS-008] e-Learning-based sales training for client sales forces `[ps=4]`
-- [OBS-010] Professional Services Automation; IT e-Business; Collaborative Product Commerce; Supply Chain Management; Customer Relationship; Security; Enterprise Systems; Data Knowledge Applications; Mobile/Handheld; Communications Service Providers; Personal Storage; Next Generation Networks; Application Platforms `[ps=4]`
-- [OBS-011] One-on-one analyst relationship; custom presentation of key market findings; retainer-based advisory `[ps=4]`
-- [OBS-015] Timely ad-hoc access; ongoing primary research access; trusted long-term advisory relationship; press/media availability `[ps=4]`
-- [OBS-017] Analyst participates in company-sponsored webcast for prospects and customers `[ps=4]`
-- [OBS-009] Market Knowledge; Go-to-Market Positioning; Messaging Strategy; Go-to-Market Readiness workshops `[ps=3]`
-- [OBS-014] Rapidly changing technologies; market confusion slows adoption; need unique value proposition in crowded market `[ps=3]`
+- [OBS-014] Rapidly changing technologies; market confusion slows adoption; need unique value proposition in crowded market `[ps=5]`
+- [OBS-002] Define, Differentiate, or Disappear `[ps=4]`
 - [OBS-001] 1988 `[ps=0]`
-- [OBS-002] Define, Differentiate, or Disappear `[ps=0]`
 - [OBS-003] Provide services to technology suppliers establishing leadership in emerging technology markets `[ps=0]`
 - [OBS-004] Boston, Palo Alto, Ft. Collins, Amsterdam `[ps=0]`
 - [OBS-005] Market research; dialogue with industry players; technology in business context; vision; actionable strategies `[ps=0]`
@@ -73,3 +66,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-013] Boston 617-723-7890; Palo Alto 650-325-5100; Ft. Collins 970-232-7000; Amsterdam +31 23 568 5929 `[ps=0]`
 - [OBS-016] Research Reports; Profiles; White Papers; Impacts; Viewpoints; Executive Briefing Papers `[ps=0]`
 - [OBS-018] Multiple analysts from different technology sectors; cross-practice collaboration `[ps=0]`
+- [OBS-006] Designated analyst; research access; trade show dialogue; PR/press interaction; telephone/email access; interactive briefing `[ps=-1]`
+- [OBS-008] e-Learning-based sales training for client sales forces `[ps=-1]`
+- [OBS-009] Market Knowledge; Go-to-Market Positioning; Messaging Strategy; Go-to-Market Readiness workshops `[ps=-1]`
+- [OBS-010] Professional Services Automation; IT e-Business; Collaborative Product Commerce; Supply Chain Management; Customer Relationship; Security; Enterprise Systems; Data Knowledge Applications; Mobile/Handheld; Communications Service Providers; Personal Storage; Next Generation Networks; Application Platforms `[ps=-1]`
+- [OBS-011] One-on-one analyst relationship; custom presentation of key market findings; retainer-based advisory `[ps=-1]`
+- [OBS-015] Timely ad-hoc access; ongoing primary research access; trusted long-term advisory relationship; press/media availability `[ps=-1]`
+- [OBS-017] Analyst participates in company-sponsored webcast for prospects and customers `[ps=-1]`

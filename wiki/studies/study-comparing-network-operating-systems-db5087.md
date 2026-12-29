@@ -16,12 +16,12 @@ source_file: "NOSRAT~1.PPT"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 3.86
+prescience_obs_count: 7
 ---
 
 # Comparing Network Operating Systems
@@ -34,10 +34,10 @@ _Published 1998, author **Aberdeen Group**, type **presentation**._
 
 ## Top observations
 
-- [OBS-001] Aberdeen identifies that Banyan Vines and ENS have limited hardware device support, poor technical support, and not enough money for ongoing R&D and marketing.
-- [OBS-002] Aberdeen recommends that Banyan users upgrade while migrating and devise a strategy to move over the next two years.
-- [OBS-003] Aberdeen identifies that Digital PathWorks currently lacks enterprise directory services and has too many pieces to keep track of.
-- [OBS-004] Aberdeen recommends that Digital PathWorks should be used only for large Digital installations as an upgrade, with a strategy to move over the next several years.
-- [OBS-005] Aberdeen judges that NT Server is a good operating system but a weaker NOS for the Enterprise, requiring BackOffice and Enterprise Management Server to function well.
-- [OBS-006] Aberdeen states that NetWare still dominates the NOS market and serves many well, but is losing mindshare to NT.
-- [OBS-007] Aberdeen concludes that outside of workgroup, NT Server has a long way to go to improve interoperability scores, and Microsoft usually wants others to spend resources to make their products interoperate with NT Server.
+- [OBS-002] Aberdeen recommends that Banyan users upgrade while migrating and devise a strategy to move over the next two years. `[ps=5]`
+- [OBS-004] Aberdeen recommends that Digital PathWorks should be used only for large Digital installations as an upgrade, with a strategy to move over the next several years. `[ps=5]`
+- [OBS-003] Aberdeen identifies that Digital PathWorks currently lacks enterprise directory services and has too many pieces to keep track of. `[ps=4]`
+- [OBS-005] Aberdeen judges that NT Server is a good operating system but a weaker NOS for the Enterprise, requiring BackOffice and Enterprise Management Server to function well. `[ps=4]`
+- [OBS-001] Aberdeen identifies that Banyan Vines and ENS have limited hardware device support, poor technical support, and not enough money for ongoing R&D and marketing. `[ps=3]`
+- [OBS-006] Aberdeen states that NetWare still dominates the NOS market and serves many well, but is losing mindshare to NT. `[ps=3]`
+- [OBS-007] Aberdeen concludes that outside of workgroup, NT Server has a long way to go to improve interoperability scores, and Microsoft usually wants others to spend resources to make their products interoperate with NT Server. `[ps=3]`

@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.53
+prescience_mean: 4.17
 prescience_obs_count: 32
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-004] Begin ILM adoption immediately using six-step recipe; waiting for software maturity is a poor approach `[ps=5]`
+- [OBS-005] SANs supplemented with NAS are affordable now for even small enterprises `[ps=5]`
 - [OBS-012] Offline tapes represent enormous liability in litigation; data retention policy adherence is critical `[ps=5]`
 - [OBS-017] Policy creation involves many enterprise interested parties — starting with legal — and will not be trivial `[ps=5]`
 - [OBS-019] Virtualization becoming embedded; automation reduces problem intervention demands on storage personnel `[ps=5]`
 - [OBS-026] More storage will exist in 2010 than in 2004 even with 80% efficiency gain — growth overrides efficiency savings `[ps=5]`
-- [OBS-029] Midline: capacity-oriented disks for active fixed content and compliance data; ~25% cost of FC/SCSI; moderate random access `[ps=5]`
-- [OBS-001] Policy-driven management of information as it changes value throughout its life cycle; data and data sets migrate around a storage hierarchy based on enterprise storage policy. `[ps=4]`
-- [OBS-008] More than half of enterprise data is semi-structured or unstructured and seldom changing — suited for midline tier `[ps=4]`
+- [OBS-002] Cross-application management software for integrated enterprise-wide ILM is 4-5 years away (circa 2008-2009) `[ps=4]`
 - [OBS-009] Industry projections of storage growth at 45% per year driving huge swing toward reference data on midline disks `[ps=4]`
-- [OBS-011] Disk backup libraries became primary nearline tier by 2008-2010; tape relegated to offline DR only as predicted. `[ps=4]`
-- [OBS-013] Three axes: (1) type of data (structured/semi-structured/unstructured), (2) use/frequency of access, (3) storage pool assignment `[ps=4]`
-- [OBS-021] Growth in FC/SCSI will be modest as midline pool absorbs much of what was on expensive disks `[ps=4]`
-- [OBS-022] Wikibon 2011: 85% of enterprise data on SATA/midline drives representing only 40% of storage spend. FC growth moderated exactly as predicted. `[ps=4]`
-- [OBS-025] Full legal and audit compliance sign-off on automated ILM policy management will not occur before 2008-2010 `[ps=4]`
-- [OBS-028] Online dynamic data: OLTP and high-activity DSS on FC/SCSI disks including structured database data; highest performance tier `[ps=4]`
-- [OBS-030] Nearline buffered data: adds midline disk-to-disk backup and restore to existing tape pool; compresses backup times by up to 50% `[ps=4]`
-- [OBS-031] Offline data: offsite sequential tape for disaster recovery; no change from current practice; data retention liability risk `[ps=4]`
-- [OBS-032] Compliance data cited as a primary use case for the midline disk storage tier alongside fixed content `[ps=4]`
-- [OBS-002] Cross-application management software for integrated enterprise-wide ILM is 4-5 years away (circa 2008-2009) `[ps=3]`
-- [OBS-004] Begin ILM adoption immediately using six-step recipe; waiting for software maturity is a poor approach `[ps=3]`
-- [OBS-005] SANs supplemented with NAS are affordable now for even small enterprises `[ps=3]`
-- [OBS-007] Midline (ATA/SATA) disks cost approximately 25% of FC/SCSI cost for moderate random access `[ps=3]`
 - [OBS-010] Disk-to-disk backup and restore compresses backup times by up to 50%; disk library is successor to tape library `[ps=3]`
-- [OBS-020] Storage virtualization and automated tiering became standard features in enterprise storage arrays by 2010. `[ps=3]`
-- [OBS-024] Automated tiering reduced manual storage intervention significantly; 80% reduction in storage-related production hours broadly achieved per prescience context. `[ps=3]`
-- [OBS-006] Online / Midline / Nearline / Offline — four standard pools increasingly adopted by IT professionals `[ps=2]`
+- [OBS-018] Every application platform changes within five years; no forced migration before its time is possible `[ps=3]`
+- [OBS-021] Growth in FC/SCSI will be modest as midline pool absorbs much of what was on expensive disks `[ps=3]`
+- [OBS-023] As ILM-based policy management software matures circa 2008-2010, storage-related hours on production systems will be reduced by 80% `[ps=3]`
+- [OBS-025] Full legal and audit compliance sign-off on automated ILM policy management will not occur before 2008-2010 `[ps=0]`
+- [OBS-027] Aberdeen Group co-developed and published the four-pool storage model and midline terminology used in this article `[ps=0]`
+- [OBS-001] Policy-driven management of information as it changes value throughout its life cycle; data and data sets migrate around a storage hierarchy based on enterprise storage policy. `[ps=-1]`
+- [OBS-003] EMC NetApp and HP all shipped mature automated tiering by 2009-2011 confirming the 2008-2010 window. `[ps=-1]`
+- [OBS-006] Online / Midline / Nearline / Offline — four standard pools increasingly adopted by IT professionals `[ps=-1]`
+- [OBS-007] Midline (ATA/SATA) disks cost approximately 25% of FC/SCSI cost for moderate random access `[ps=-1]`
+- [OBS-008] More than half of enterprise data is semi-structured or unstructured and seldom changing — suited for midline tier `[ps=-1]`
+- [OBS-011] Disk backup libraries became primary nearline tier by 2008-2010; tape relegated to offline DR only as predicted. `[ps=-1]`
+- [OBS-013] Three axes: (1) type of data (structured/semi-structured/unstructured), (2) use/frequency of access, (3) storage pool assignment `[ps=-1]`
+- [OBS-014] Structured data = database data that can be sorted; belongs in online pool `[ps=-1]`
+- [OBS-015] Semi-structured data = text information (e-mail, word processing documents) that can be searched; midline candidate `[ps=-1]`
+- [OBS-016] Unstructured data = bit-mapped data (medical images, video, audio) that can be sensed; nearline/midline candidate `[ps=-1]`
+- [OBS-020] Storage virtualization and automated tiering became standard features in enterprise storage arrays by 2010. `[ps=-1]`

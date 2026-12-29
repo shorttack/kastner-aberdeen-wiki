@@ -12,8 +12,8 @@ status: "acquired"
 successor: "Sun Microsystems (1999), then Oracle (2010)"
 years_active: "1991-1999"
 occurrence_count: 11
-prescience_max: 5.0
-prescience_mean: 3.17
+prescience_max: 4.0
+prescience_mean: 3.57
 prescience_obs_count: 25
 ---
 
@@ -39,23 +39,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- rebranded then discontinued `[ps=5]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
-- Forte is a competing high-end CADE with application partitioning support `[ps=4]` — [[study-1997-oracle-designer-2000-3201a7]]
+- best-in-class `[ps=4]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
+- advanced `[ps=4]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
+- outstanding example; repartitions and rebundles components online transparently with Commercial Messaging `[ps=4]` — [[study-aberdeen-1995-commercial-messaging]]
+- Forte, Dynasty, Seer Technologies; best for very complex and very data-intensive new applications with multiple suppliers' databases `[ps=4]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
+- Successful high-end enterprise distributed computing ADE; weathered client-server to Java transition well; needs more Internet and component development support `[ps=4]` — [[study-develo~1-d25652]]
 - viable/growing `[ps=3]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
-- Uniface and Dynasty Technologies cited as closest second-gen HADE peers `[ps=3]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
-- direct sales primary; Digital as reseller `[ps=2]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
-- Forte, Dynasty, Seer Technologies; best for very complex and very data-intensive new applications with multiple suppliers' databases `[ps=2]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
+- strong `[ps=2]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - leader `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - $43.5M `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - 130% `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - $4.3M `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
-- best-in-class `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - supported `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
-- advanced `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - design-time integration `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
-- strong `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - predicted delivery 1998 `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - acquired by Sun for $540M `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - partitioning+workflow+lifecycle `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - FRTE `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - well-integrated `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
+- acquired by Sun Microsystems 1999; then Oracle 2010; Forte CADE discontinued `[ps=0]` — [[study-aberdeen-1995-commercial-messaging]]
+- All-in-one solution; used successfully but lacks openness of Persistence; does not support pure object programming model `[ps=0]` — [[study-aberdeen-1996-live-object-caching-high-performance]]

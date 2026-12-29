@@ -16,11 +16,11 @@ source_file: "servers-Itanium-vs-Sun-2002-6-2.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.4
 prescience_obs_count: 7
 ---
 
@@ -45,10 +45,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-003] If you really want to know how the Itanium 2-based boxes will perform, wait until they are announced by the OEMs `[ps=5]`
+- [OBS-004] Clearly Intel wants to compare the Itanium with the best-in-breed of the RISC processors where Sun has the broadest market share `[ps=5]`
+- [OBS-002] Itanium has put more pressure on Sun earlier than we had anticipated `[ps=4]`
 - [OBS-005] Itanium 2 has trumped even Moore's Law in some performance tests; but the benchmarks that really matter will be those tested on shipping OEM systems `[ps=4]`
-- [OBS-002] Itanium has put more pressure on Sun earlier than we had anticipated `[ps=2]`
-- [OBS-006] Sun's UltraSPARC chips can really strut their stuff in systems with up to 100 processors operating simultaneously `[ps=2]`
-- [OBS-007] Itanium 1-2 performance benchmarks probably a little too close for comfort for Sun's liking in 1-way to 4-way boxes `[ps=2]`
+- [OBS-007] Itanium 1-2 performance benchmarks probably a little too close for comfort for Sun's liking in 1-way to 4-way boxes `[ps=4]`
 - [OBS-001] Peter Kastner, executive VP of the Aberdeen Group in Boston `[ps=0]`
-- [OBS-003] If you really want to know how the Itanium 2-based boxes will perform, wait until they are announced by the OEMs `[ps=0]`
-- [OBS-004] Clearly Intel wants to compare the Itanium with the best-in-breed of the RISC processors where Sun has the broadest market share `[ps=0]`
+- [OBS-006] Sun's UltraSPARC chips can really strut their stuff in systems with up to 100 processors operating simultaneously `[ps=-1]`

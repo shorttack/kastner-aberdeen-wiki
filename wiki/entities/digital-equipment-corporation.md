@@ -13,8 +13,8 @@ successor: "Compaq (1998); HP (2002)"
 years_active: "1957-1998"
 occurrence_count: 153
 prescience_max: 5.0
-prescience_mean: 3.29
-prescience_obs_count: 539
+prescience_mean: 3.69
+prescience_obs_count: 541
 ---
 
 # Digital Equipment Corporation (DEC)
@@ -63,16 +63,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Acquired by Compaq for $9.6B in January 1998; Alpha platform discontinued; confirms Aberdeen's 1993 concerns `[ps=5]` — [[study-1993-hercules-sap-28344a]]
-- Restructuring leaves customers uncertain about sales coverage, support continuity, and product commitments, while limited Alpha UNIX critical mass and weak near-term revenues raise viability concerns. `[ps=5]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
-- compaq_acquired_dec_june_1998 `[ps=5]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
-- renamed_tru64_final_support_ended_2012 `[ps=5]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
-- Compaq acquired DEC for $9.6 billion in June 1998, the largest tech acquisition at the time, as predicted. `[ps=5]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]
-- Compaq acquired DEC for $9.6 billion in June 1998, confirmed across multiple study records. `[ps=5]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]
-- Compaq announced Alpha processor phase-out in 2001 and sold Alpha IP to Intel. HP continued limited Alpha sales until the last system sold in April 2007. `[ps=5]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]
-- Compaq acquired DEC for $9.6 billion June 1998. HPTC (HP Technical Computing) group dissolved. Alpha continued under Compaq/HP until 2007. `[ps=5]` — [[study-1997-digital-ramps-up-for-the-leadership-fb5854]]
-- Compaq phased out Alpha in favor of Intel Itanium; sold Alpha IP to Intel in 2001. Last Alpha system sold by HP in April 2007. `[ps=5]` — [[study-1997-digital-ramps-up-for-the-leadership-fb5854]]
-- DEC acquired by Compaq January 26 1998 for $9.6B — the largest computer merger at the time; DEC's NT Professional Services became Compaq Professional Services `[ps=5]` — [[study-1998-nt-professional-services-buying-guide-1998-edition-14e452]]
 - The largest thread shows DEC repeatedly trying to translate proprietary strength into open systems, middleware, management, UNIX, NT, and web-era narratives. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - The archive preserves DEC as a living successor-chain object after 1998, especially through OpenVMS, Alpha/Itanium migration, HP/HPE inheritance, and VSI support. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - Wintel/x86 acts as a structural pressure throughout the 1990s, weakening proprietary and RISC economics even when DEC retained technical strengths. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
@@ -83,3 +73,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Refuted as an independent platform-renewal thesis: Alpha remained technically significant but did not preserve DEC as an independent systems vendor. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - Refuted: Windows NT became an enterprise force, but not through Alpha as a durable volume platform. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - Verified: OpenVMS persisted after DEC through Compaq/HP/HPE and VSI support, including x86-era support claims. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
+- Digital Equipment Corporation was purchased by Compaq in 1998 for $9.6 billion. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
+- DECtp was right that OLTP wouldn't stay confined to special-purpose machines and that benchmarks would matter, but DEC fought a platform war just as platform economics shifted beneath it. `[ps=5]` — [[study-2026-kastner-fault-tolerant-wars]]
+- Digital Equipment Corporation introduced LinkWorks in 1994 and had just announced version 3 at the time of the study (July 1995), described as 'years ahead of more traditional groupware providers.' `[ps=5]` — [[study-aberdeen-1995-digital-linkworks]]
+- Full-service systems integrator advantage `[ps=5]` — [[study-aberdeen-1995-digital-objectbroker]]
+- Study implied that as 64-bit platforms became available, LIMD would transition from specialty to mainstream for database workloads exceeding 32-bit memory ceiling `[ps=5]` — [[study-aberdeen-1995-limd-technology]]
+- Continuous computing server for back-end database/application services supporting NT clients; VMS migration path via Affinity program `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
+- High-end 64-bit Unix for decision-support, data warehouses; 32-bit NT not expected to compete in 64-bit market for several years `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
+- Premier client/server environment: Intel for commercial desktop/low-end servers; Alpha for high-performance technical and commercial desktops and application servers `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
+- DEC sold to Compaq Computer in 1998 for $9.6B — the consolidation Kastner predicted in 1989 WSJ quote (Honeywell Bull article) extended to DEC `[ps=5]` — [[study-boston-globe-dec-steul-cfo-resigns-1994-4013c6]]
+- Aberdeen recommends that Digital PathWorks should be used only for large Digital installations as an upgrade, with a strategy to move over the next several years. `[ps=5]` — [[study-comparing-network-operating-systems-db5087]]

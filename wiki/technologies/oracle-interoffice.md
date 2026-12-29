@@ -12,8 +12,8 @@ era: "1.0 (initial release, code-named Pegasus)"
 lifecycle_at_study: "declining"
 lifecycle_current: "discontinued"
 occurrence_count: 4
-prescience_max: 5.0
-prescience_mean: 2.91
+prescience_max: 4.0
+prescience_mean: 2.61
 prescience_obs_count: 56
 ---
 
@@ -24,23 +24,23 @@ prescience_obs_count: 56
 
 ## Top observations
 
-- Oracle InterOffice failed to gain significant market share against Microsoft Exchange and Lotus Notes. In September 1997 Oracle released InterOffice 4.1 but it failed to gain ground. In January 2002 Oracle CEO Larry Ellison announced Oracle would stop using Oracle InterOffice internally, switching to Internet Messaging. Product discontinued. `[ps=5]` — [[study-aberdeen-1995-oracle-interoffice]]
-- InterOffice takes a server-centric approach built around fewer, larger servers that are easier to administer than a server-per-workgroup model. `[ps=4]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
 - Oracle InterOffice failed to gain significant market share; Oracle abandoned the product 2002 `[ps=4]` — [[study-2026-kastner-oracle-longitudinal]]
 - Aberdeen defined 'Electronic Economic Community' as new paradigm — businesses communicating without electronic walls via Internet `[ps=4]` — [[study-2026-kastner-oracle-longitudinal]]
 - Document summarization as AI capability became mainstream 2022–2026 with LLMs — 27 years after Oracle InterOffice `[ps=4]` — [[study-2026-kastner-oracle-longitudinal]]
-- Modular cross-platform components for messaging, document management, workflow, and calendaring `[ps=4]` — [[study-aberdeen-1995-oracle-interoffice]]
-- Oracle InterOffice is implemented as functional modules (mail, document management, calendars, schedulers, workflow) sharing a common database engine and common access layer; modules are independent yet functionally enhance each other `[ps=4]` — [[study-aberdeen-1995-oracle-interoffice]]
-- Messaging features include mail & directory with synchronization, attachments, templates, conferencing, shared & public folders, filters, mobile support `[ps=4]` — [[study-aberdeen-1995-oracle-interoffice]]
-- Oracle InterOffice approaches data integration in a new way: server applications access via standard SQL, desktop clients through Web browsers, OLE Automation and OCX controls today, and Java objects tomorrow `[ps=4]` — [[study-aberdeen-1995-oracle-interoffice]]
-- A properly designed Internet Firewall coupled with a properly designed application like Oracle InterOffice offers safe and secure communications for most business transactions `[ps=4]` — [[study-aberdeen-1995-oracle-interoffice]]
-- Oracle did develop Java-based messaging capabilities but InterOffice failed commercially. Oracle pivoted to Internet-native applications and Oracle 9iAS. The Java integration prediction was technically pursued but irrelevant given product discontinuation by 2002. `[ps=4]` — [[study-aberdeen-1995-oracle-interoffice]]
+- Aberdeen is impressed with Oracle's ability to construct a robust, open, and flexible product with the InterOffice architecture `[ps=4]` — [[study-aberdeen-1995-oracle-interoffice]]
+- Kastner argues that Oracle runs on its own products, including InterOffice, whereas 'that's not true with a Microsoft'; buyers should seek references from fast-growing sites and test whether products were over-promised and have a future. `[ps=3]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
 - 25 platform support — Windows NT / 95 / 3.1 / Mac / UNIX + PDA clients in roadmap `[ps=3]` — [[study-2026-kastner-oracle-longitudinal]]
 - Oracle's trajectory from InterOffice document summarization (1995) to Oracle 23ai vector search (2024) is the archive's most complete 'first hint to full realization' AI arc `[ps=3]` — [[study-2026-kastner-oracle-longitudinal]]
-- Oracle InterOffice deconstructs earlier monolithic Oracle products: Document Management, Oracle Office, ConText, and Workflow `[ps=3]` — [[study-aberdeen-1995-oracle-interoffice]]
-- Oracle InterOffice is described as the first groupware product designed to meet the challenges imposed by the Internet, with Internet integration built in rather than added as a gateway `[ps=3]` — [[study-aberdeen-1995-oracle-interoffice]]
-- Oracle InterOffice makes extensive use of threads enabling multiprocessor configurations where each thread can be dispatched to its own processor `[ps=3]` — [[study-aberdeen-1995-oracle-interoffice]]
-- Oracle InterOffice messaging infrastructure supports thousands of users on a single server, data storage limited only by platform physical constraints, and networks of hundreds of mail servers `[ps=3]` — [[study-aberdeen-1995-oracle-interoffice]]
-- Oracle InterOffice comes pre-packaged so that all popular clients, including any World Wide Web browser, can access Oracle InterOffice functionality `[ps=3]` — [[study-aberdeen-1995-oracle-interoffice]]
-- Oracle intends to integrate Oracle InterOffice with Java (Sun's Distributed Object environment), enabling any Java object on any Java platform direct access to Oracle InterOffice functionality `[ps=3]` — [[study-aberdeen-1995-oracle-interoffice]]
-- InterOffice uses the MAPI Service Provider Interface to 'publish' unique Oracle InterOffice functionality to MAPI-aware devices; MAPI applications can 'subscribe' to these services `[ps=3]` — [[study-aberdeen-1995-oracle-interoffice]]
+- The unique capability to easily incorporate business partners and customers into any Oracle InterOffice enabled business process sets it apart from any other product Aberdeen has researched `[ps=2.5]` — [[study-aberdeen-1995-oracle-interoffice]]
+- Modular cross-platform groupware: messaging, document management, workflow, scheduling — built on Oracle RDBMS `[ps=2]` — [[study-2026-kastner-oracle-longitudinal]]
+- Oracle planned Java integration with InterOffice (Sun distributed objects / CORBA) `[ps=2]` — [[study-2026-kastner-oracle-longitudinal]]
+- Oracle InterOffice's multi-interface approach (SQL, OLE, OCX, Web, Java) defines a new breed of product that every other vendor will need to catch up to `[ps=2]` — [[study-aberdeen-1995-oracle-interoffice]]
+- Integration leads the market by 6-12 months. `[ps=1]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
+- Aberdeen predicted Oracle had 6–12 month competitive lead over nearest competitors with InterOffice `[ps=1]` — [[study-2026-kastner-oracle-longitudinal]]
+- Aberdeen believes Oracle has a 6–12 month lead over its nearest competitors with Oracle InterOffice `[ps=1]` — [[study-aberdeen-1995-oracle-interoffice]]
+- InterOffice offers a full set of messaging, scheduling, document-management, workflow, and internet-enablement features. `[ps=0]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
+- [DEFERRED] `[ps=0]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
+- 39 observations in aberdeen-1995-oracle-interoffice alone; 37 office-keyword obs total `[ps=0]` — [[study-2026-kastner-oracle-longitudinal]]
+- Oracle InterOffice included automated document summarization — first such feature documented in the Kastner archive `[ps=0]` — [[study-2026-kastner-oracle-longitudinal]]
+- Oracle InterOffice (1995) is the earliest product in the 73-study Kastner Oracle archive to offer an AI-adjacent feature (document summarization) `[ps=0]` — [[study-2026-kastner-oracle-longitudinal]]
+- Oracle InterOffice was originally code-named Pegasus prior to its December 13, 1995 announcement `[ps=0]` — [[study-aberdeen-1995-oracle-interoffice]]

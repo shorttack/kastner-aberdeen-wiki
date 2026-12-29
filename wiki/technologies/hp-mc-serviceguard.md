@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- continued-as-hpe-serviceguard `[ps=4]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
-- recommended `[ps=0]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
+- recommended `[ps=3.5]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
+- continued-as-hpe-serviceguard `[ps=-1]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]

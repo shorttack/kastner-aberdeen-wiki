@@ -12,9 +12,9 @@ status: "bankrupt-1992"
 successor: "Getronics (acquired assets 1999)"
 years_active: "Deferred Review"
 occurrence_count: 22
-prescience_max: 3.0
+prescience_max: 4.5
 prescience_mean: null
-prescience_obs_count: 13
+prescience_obs_count: 14
 ---
 
 # Wang Laboratories (Wang Global)
@@ -41,7 +41,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Wang Global (former Wang Laboratories) acquired by Getronics of Netherlands in 1999 for $1.5B; became Getronics North America `[ps=3]` — [[study-1998-network-integration-services-report-f75108]]
+- 'Without the manpower that PHI brought to the company, Wang Laboratories might never have been anything more than a small maker of scientific calculators' `[ps=4.5]` — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]
 - Kastner had nothing against Wang Laboratories; called it 'a remarkable company'—and noted Moros provided key technical leadership for An Wang's computing initiatives. `[ps=3]` — [[study-volume-1-ch02-physics-of-the-machine-1969-1972]]
 - $1.4 billion annual revenue in fiscal year 1997 `[ps=0]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
 - More than 100% revenue growth for last two years in Wang Software business unit `[ps=0]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
@@ -54,10 +54,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Wang Laboratories acquired PHI; professional staff ordered to relocate to Wang's facility in Tewksbury, Massachusetts (~25 miles north of Boston). `[ps=0]` — [[study-volume-1-ch02-physics-of-the-machine-1969-1972]]
 - Wang's Tewksbury facility approximately 25 miles north of Boston; on opposite side of city from South Shore employment center. `[ps=0]` — [[study-volume-1-ch02-physics-of-the-machine-1969-1972]]
 - Started trading Wang Laboratories stock options in his early twenties; watched technology market rhythms with increasing attention. `[ps=0]` — [[study-volume-1-ch03-physics-of-consulting-1972-1979]]
+- Wang Global (former Wang Laboratories) acquired by Getronics of Netherlands in 1999 for $1.5B; became Getronics North America `[ps=-1]` — [[study-1998-network-integration-services-report-f75108]]
 - Rung 2: Programming production code — [[study-kastner-technology-breadth-memoir-2026]]
 - Wang would later become a big player in the 1980s; desktop computers were still being invented by some colleagues a few offices away in 1969. — [[study-on-computers-tips-40th-anniversary-of-th-ee9cc5]]
 - Wang Labs acquired PHI in 1968 — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]
-- 'Without the manpower that PHI brought to the company, Wang Laboratories might never have been anything more than a small maker of scientific calculators' — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]
 - From 1976 (not in top 50 Datamation) to 1979 (#25) to 1981 (#11) — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]
 - Wang stock effective price climbed from $6.75 (1976) to $800 (1983) — a $8,000 1976 investment became $1M — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]
 - Wang Labs went from 350,000 sf to 2.5M sf in Lowell, cutting city unemployment to 3% — [[study-phi-legacy-in-wang-labs-runaway-horse-1995-b8e001]]

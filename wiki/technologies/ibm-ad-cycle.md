@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Cross-Life-Cycle-Application-Development-Platform-Repository `[ps=4]` — [[study-aberdeen-multitrak-headlines-context-kas-f941d1]]
-- Became a fiasco; IBM could not deliver promised services; killed mainframe ISV tools market `[ps=3]` — [[study-nti-9-mainframe-role-1993-77fc40]]
+- Became a fiasco; IBM could not deliver promised services; killed mainframe ISV tools market `[ps=-1]` — [[study-nti-9-mainframe-role-1993-77fc40]]

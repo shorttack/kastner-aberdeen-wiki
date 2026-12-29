@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.86
+prescience_mean: 3.77
 prescience_obs_count: 40
 ---
 
@@ -32,23 +32,23 @@ prescience_obs_count: 40
 
 ## Top observations
 
-- Complex product quoting and configuration; enables accurate pricing for multi-option products `[ps=5]` — [[study-1997-cis-report-ba825e]]
-- increasing customer expectation for service and support `[ps=5]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- Issue tracking, escalation, knowledge base for internal IT and external customer support `[ps=5]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
-- Companies rushing to install CIS systems cannot afford to make mistakes. Market filled with hundreds of suppliers — only a few will be around over the long term `[ps=5]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
-- Siebel Systems became dominant CRM vendor with ~$1.5B revenue before Oracle acquisition for $5.8B (2006); SAP CRM and Salesforce.com (2000) also emerged; hundreds of small vendors were consolidated or disappeared `[ps=5]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
+- full-service systems supplier with right products services and partnerships `[ps=5]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - Vertical industry focus growing in importance as new markets targeted `[ps=5]` — [[study-cispra~1-23a333]]
-- Reactive customer service; handling complaints, returns, inquiries; key CIS function `[ps=4]` — [[study-1997-cis-report-ba825e]]
-- Lead tracking, opportunity management, account management, forecasting; most mature CIS category `[ps=4]` — [[study-1997-cis-report-ba825e]]
-- Outbound calling, campaign management, lead qualification via telephone channels `[ps=4]` — [[study-1997-cis-report-ba825e]]
-- IT service desk for employee support; tracking incidents and resolutions `[ps=4]` — [[study-1997-cis-report-ba825e]]
 - High implementation risk, cost, and complexity without vendor partnership `[ps=4]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
-- Aberdeen predicts CIS market will sustain 40%+ annual growth through mid-to-late 1990s, reaching multi-billion dollar scale `[ps=4]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- Mixed: ISV ecosystem prediction correct as concept but wrong winner. Siebel dominated CRM (acquired by Oracle 2006 for $5.85B); Clarify acquired by Nortel 1998; Remedy acquired by BMC 2002; Vantive acquired by PeopleSoft 1999. HP not ecosystem winner. `[ps=4]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- Outbound/inbound calling campaigns, lead management, scripting `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
-- Profiled CIS supplier; strong in IT helpdesk/service management; Action Request System product `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
-- Profiled CIS supplier; focused on customer support and CRM; later acquired by Nortel for $2.1B in 1998 `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
+- Companies rushing to install CIS systems cannot afford to make mistakes. Market filled with hundreds of suppliers — only a few will be around over the long term `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
 - Growth and profit-oriented companies gaining market share through coordinated sales tactics and superior customer service via CIS `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
 - Most of hundreds of CIS suppliers will not survive long-term; only a few will remain to support users; buyers must choose right the first time `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
 - CIS suppliers will announce decision support alliances or capabilities within 18 months `[ps=4]` — [[study-cispra~1-23a333]]
-- CIS generates revenues; ERP/financials reduce costs — CIS impact is order-of-magnitude greater `[ps=4]` — [[study-cispra~1-23a333]]
+- Smaller suppliers will exit or be acquired; users will buy only from market leaders `[ps=4]` — [[study-cispra~1-23a333]]
+- Start single module, get executive consensus, emphasize call quality over quantity, ensure legacy integration `[ps=4]` — [[study-cispra~1-23a333]]
+- CIS clearly demonstrated ability to raise revenues; user organizations using CIS pulling ahead of rivals in customer satisfaction, retention, new business development, and profitability `[ps=3]` — [[study-1997-cis-report-ba825e]]
+- industry implementation capacity `[ps=3]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- CIS generates revenues; ERP/financials reduce costs — CIS impact is order-of-magnitude greater `[ps=3]` — [[study-cispra~1-23a333]]
+- Aberdeen predicts HP's partnerships with leading CIS ISVs (Clarify, Remedy, Scopus, Siebel, Vantive) will create a dominant ecosystem for enterprise CIS delivery `[ps=2]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- Multi-hundred million dollar market; report priced at $895 for 246-page analysis `[ps=0]` — [[study-1997-cis-report-ba825e]]
+- Over 60 CIS software suppliers profiled; 7 systems integrators; 3 systems suppliers `[ps=0]` — [[study-1997-cis-report-ba825e]]
+- Large-scale enterprise organizations `[ps=0]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
+- Fortune 1000 companies `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- new ISV applications and information technologies `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- several new ISVs entered market in last few years `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- profitable practices helping clients design develop and deploy CIS `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]

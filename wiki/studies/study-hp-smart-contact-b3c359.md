@@ -16,11 +16,11 @@ source_file: "1997 Solving the Needs of Integrated Contact...ers with Hewlett-Pa
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.43
+prescience_max: 5.0
+prescience_mean: 3.8
 prescience_obs_count: 10
 ---
 
@@ -51,13 +51,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Integrated solutions centers increasingly viewed as critical piece in achieving highest customer service levels `[ps=4]`
-- [OBS-006] HP takes collaborative approach combining best-of-breed partner software with its own CCM `[ps=3]`
-- [OBS-008] HP exited contact center software market in early 2000s; Smart Contact discontinued; HP restructured and divested software units `[ps=3]`
-- [OBS-001] Collaborative best-of-breed: HP provides CCM plus partner ecosystem with single point of contact for CIS deployment `[ps=2]`
-- [OBS-005] Aberdeen calls HP's ability to bring a complete solution, acting as umbrella integrator of partner software, the most important element; CCM is HP's own middleware within it `[ps=2]`
-- [OBS-007] User organizations turning to HP when building customer-focused contact centers for competitive advantage `[ps=2]`
-- [OBS-003] HP in excellent position to capitalize on integrated contact center mandate with Smart Contact `[ps=1]`
+- [OBS-004] Integrated solutions centers increasingly viewed as critical piece in achieving highest customer service levels `[ps=5]`
+- [OBS-005] Aberdeen calls HP's ability to bring a complete solution, acting as umbrella integrator of partner software, the most important element; CCM is HP's own middleware within it `[ps=5]`
+- [OBS-010] Organizations forging closer customer relationships must consistently provide highest levels of service and support `[ps=5]`
+- [OBS-003] HP in excellent position to capitalize on integrated contact center mandate with Smart Contact `[ps=3]`
+- [OBS-007] User organizations turning to HP when building customer-focused contact centers for competitive advantage `[ps=1]`
 - [OBS-002] Unique combination of advanced middleware + professional services + hardware + networking + partner software `[ps=0]`
 - [OBS-009] HP split into HP Inc. (hardware/printing) and Hewlett Packard Enterprise (services/enterprise technology) in November 2015 `[ps=0]`
-- [OBS-010] Organizations forging closer customer relationships must consistently provide highest levels of service and support `[ps=0]`
+- [OBS-001] Collaborative best-of-breed: HP provides CCM plus partner ecosystem with single point of contact for CIS deployment `[ps=-1]`
+- [OBS-006] HP takes collaborative approach combining best-of-breed partner software with its own CCM `[ps=-1]`
+- [OBS-008] HP exited contact center software market in early 2000s; Smart Contact discontinued; HP restructured and divested software units `[ps=-1]`

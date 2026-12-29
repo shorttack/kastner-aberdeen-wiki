@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 0.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- transition-away-recommended `[ps=0]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
+- transition-away-recommended `[ps=3]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
 - low-among-executives `[ps=0]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
 - still-active-but-contextualized `[ps=0]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]

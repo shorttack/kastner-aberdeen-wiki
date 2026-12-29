@@ -16,11 +16,11 @@ source_file: "1987-May-Stratus-on-Tandem-Product-Updates-2.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 2.83
+prescience_mean: 4.5
 prescience_obs_count: 16
 ---
 
@@ -54,11 +54,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-011] Tandem's trend toward proven comparator-based self-checking design is NOT a departure from their software approach to hardware fault tolerance; checkpointing still critical `[ps=5]`
-- [OBS-013] Stratus ET-1 measurements to date have been based on file system, not ORACLE SQL environment — apples-to-apples comparison complicated `[ps=3]`
-- [OBS-014] Business has only two basic functions — marketing and innovation `[ps=3]`
-- [OBS-016] In spite of Tandem's numerous announcements, Stratus maintains a strong competitive position `[ps=3]`
-- [OBS-015] LXN is an Altos 3068-based product resold by Tandem — 'unprecedented reselling of another company's product' `[ps=2]`
-- [OBS-001] Tandem has added new low-end and high-end products, cut prices, and cut performance to go with a new SQL database product `[ps=1]`
+- [OBS-010] Time will tell how well Tandem can market this customized UNIX product against other less costly UNIX offerings `[ps=4.5]`
+- [OBS-016] In spite of Tandem's numerous announcements, Stratus maintains a strong competitive position `[ps=4]`
 - [OBS-002] 2-CPU CLX 620: 5 NonStop SQL ET-1 tps; $85,000 unit (4Q87); $59,500 in qty 25-39 `[ps=0]`
 - [OBS-003] 4-CPU CLX 640: 10 tps; $161,000 unit; $112,700 in qty 25-39 (1Q88) `[ps=0]`
 - [OBS-004] 6-CPU CLX 660: 15 tps; $240,000 unit; $168,000 in qty 25-39 (2Q88) `[ps=0]`
@@ -67,5 +64,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-007] New 2- and 3-CPU VLX models; minimum VLX now $585K (down from ~$1M 4-CPU) `[ps=0]`
 - [OBS-008] NonStop SQL-based transaction-protected ratings are 2, 4.5, 6.5 tps/CPU for NS-II/EXT10, TXP/EXT25, VLX with 2-second 90%-ile response time (relaxed from sub-second) `[ps=0]`
 - [OBS-009] Official reason given is that this permits comparison across entire product line including low end `[ps=0]`
-- [OBS-010] Time will tell how well Tandem can market this customized UNIX product against other less costly UNIX offerings `[ps=0]`
 - [OBS-012] $8,000 per CPU for GUARDIAN XL (GUARDIAN 90, ENCOMPASS, NonStop SQL, TRANSFER, PS MAIL, EXPAND) `[ps=0]`
+- [OBS-014] Business has only two basic functions — marketing and innovation `[ps=0]`
+- [OBS-001] Tandem has added new low-end and high-end products, cut prices, and cut performance to go with a new SQL database product `[ps=-1]`
+- [OBS-013] Stratus ET-1 measurements to date have been based on file system, not ORACLE SQL environment — apples-to-apples comparison complicated `[ps=-1]`
+- [OBS-015] LXN is an Altos 3068-based product resold by Tandem — 'unprecedented reselling of another company's product' `[ps=-1]`

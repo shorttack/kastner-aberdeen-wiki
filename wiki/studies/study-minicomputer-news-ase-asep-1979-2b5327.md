@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 3.25
+prescience_mean: 3.0
 prescience_obs_count: 12
 ---
 
@@ -51,15 +51,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] TOU reduces oil needed for generation — aids national energy conservation goal `[ps=4]`
-- [OBS-006] Can shed non-essential loads during dangerous usage spikes; only minor customer inconvenience `[ps=4]`
-- [OBS-011] Two-way signaling over powerlines — communications medium already in place `[ps=4]`
-- [OBS-001] Small lifestyle change enables savings; Ralph Abbott (AS&E VP) asserts users will adopt TOU `[ps=3]`
-- [OBS-003] Utilities in ~12 states using ASEP on experimental basis in 1979 `[ps=3]`
-- [OBS-007] Florida Power Corp. to test dynamic rate system charging peak only when peak reached `[ps=3]`
-- [OBS-009] Individual meter usage checkable as often as every 30 minutes or as infrequently as monthly `[ps=3]`
-- [OBS-002] Most U.S. states forecast to adopt TOU by 1984-1985 `[ps=2]`
+- [OBS-002] Most U.S. states forecast to adopt TOU by 1984-1985 `[ps=4]`
+- [OBS-005] TOU reduces oil needed for generation — aids national energy conservation goal `[ps=3]`
+- [OBS-001] Small lifestyle change enables savings; Ralph Abbott (AS&E VP) asserts users will adopt TOU `[ps=2]`
 - [OBS-004] 154,000 homes under ASEP water-heater load control `[ps=0]`
 - [OBS-008] Florida, Wisconsin, Missouri, New Jersey, Minnesota, California `[ps=0]`
 - [OBS-010] Article dates to Kastner's Arthur D. Little tenure (1972-1979); likely an ADL reference piece on utility-automation minicomputer applications relevant to ADL clients `[ps=0]`
+- [OBS-003] Utilities in ~12 states using ASEP on experimental basis in 1979 `[ps=-1]`
+- [OBS-006] Can shed non-essential loads during dangerous usage spikes; only minor customer inconvenience `[ps=-1]`
+- [OBS-007] Florida Power Corp. to test dynamic rate system charging peak only when peak reached `[ps=-1]`
+- [OBS-009] Individual meter usage checkable as often as every 30 minutes or as infrequently as monthly `[ps=-1]`
+- [OBS-011] Two-way signaling over powerlines — communications medium already in place `[ps=-1]`
 - [OBS-012] Residential AC/heating systems and electrical water heaters under ASEP control `[ps=-1]`

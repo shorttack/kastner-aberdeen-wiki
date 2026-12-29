@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.79
+prescience_mean: 4.0
 prescience_obs_count: 32
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] EMV chip cards adopted in U.S. from 2015 (liability shift); stored-value smart cards remain niche `[ps=5]`
-- [OBS-008] Mobile carrier billing for digital content (app stores/ring tones) succeeded; ISP billing did not materialize broadly `[ps=5]`
-- [OBS-010] U.S. banks did not spearhead digital cash; PayPal/Stripe/Square succeeded outside traditional banking `[ps=5]`
-- [OBS-020] Acquired by Amdocs for $275M in 2006; over 6x annual revenues `[ps=5]`
-- [OBS-028] Acquired by FIS Global for $43B in 2019; one of largest payments industry acquisitions `[ps=5]`
-- [OBS-029] Spending on the Internet in the U.S. totals in the billions of dollars for 1999 `[ps=5]`
-- [OBS-002] Not well suited for numerous small purchases ($0.05-$5); high processing costs disincentivize merchants `[ps=4]`
-- [OBS-003] Failed miserably in U.S.; no viable business case for issuers `[ps=4]`
-- [OBS-005] Adopted in France/Germany/UK/South Africa/South America due to high credit card fraud and expensive telecom `[ps=4]`
+- [OBS-002] Not well suited for numerous small purchases ($0.05-$5); high processing costs disincentivize merchants `[ps=5]`
+- [OBS-025] Heavy-wallet approaches not working; lighter versions emerging to maximize user friendliness `[ps=5]`
+- [OBS-031] Underfunded digital cash providers will find scaling difficult `[ps=5]`
+- [OBS-007] ISPs and telcos expected to be particularly proactive; will deploy digital cash into billing infrastructure within next two years `[ps=4]`
 - [OBS-009] Banks showed typically conservative approach; lack of viable business models prevented bank buy-in `[ps=4]`
-- [OBS-012] Closed August 31 2001; part of wave of digital currency closures (Flooz/Beenz/CyberGold) `[ps=4]`
-- [OBS-014] Greater chance of success for credit card companies with large global installed bases `[ps=4]`
-- [OBS-015] Visa (NYSE: V) remains dominant; Visa Direct enables real-time payments globally; market cap ~$500B in 2024 `[ps=4]`
-- [OBS-016] MasterCard (NYSE: MA) remains dominant global payments network; market cap ~$400B in 2024 `[ps=4]`
-- [OBS-023] Hardware-based chip creates market for trusted PCs; ready-made network for security vendors `[ps=4]`
-- [OBS-025] Heavy-wallet approaches not working; lighter versions emerging to maximize user friendliness `[ps=4]`
-- [OBS-026] Apple Pay/Google Pay/PayPal became dominant; lighter/mobile wallet approach validated `[ps=4]`
-- [OBS-031] Underfunded digital cash providers will find scaling difficult `[ps=4]`
-- [OBS-021] One of few vendors providing comprehensive digital rights management solutions; ~9 years in business `[ps=3]`
-- [OBS-007] ISPs and telcos expected to be particularly proactive; will deploy digital cash into billing infrastructure within next two years `[ps=2]`
+- [OBS-032] ISPs and telcos have billing infrastructure that eliminates credit card processor friction `[ps=4]`
+- [OBS-014] Greater chance of success for credit card companies with large global installed bases `[ps=3]`
 - [OBS-013] Will challenge traditional means of exchanging value but challenge will take time to unfold; 2-3 year momentum build `[ps=2]`
-- [OBS-024] Pay-per-use and rent-to-own models for digital content enabled by trusted hardware `[ps=2]`
-- [OBS-030] Digital content must be compelling and tailored to wide geographic online consumer base before digital cash succeeds `[ps=2]`
-- [OBS-032] ISPs and telcos have billing infrastructure that eliminates credit card processor friction `[ps=2]`
 - [OBS-001] Credit cards used for 90% of online purchases `[ps=0]`
+- [OBS-004] $5 to $16 depending on microchip memory size `[ps=0]`
+- [OBS-011] 1 million users claimed by CyberGold `[ps=0]`
+- [OBS-017] Holder of DigiCash patents after DigiCash bankruptcy 1998; digital cash software and service provider `[ps=0]`
+- [OBS-018] Went bankrupt; acquired by InfoSpace (now Blucora) in 2002 `[ps=0]`
+- [OBS-019] Digital content and commerce enablement for content providers `[ps=0]`
+- [OBS-022] Acquired by Sony/Philips joint venture for $453M in 2002 `[ps=0]`
+- [OBS-027] International payment processing across multiple currencies and methods `[ps=0]`
+- [OBS-030] Digital content must be compelling and tailored to wide geographic online consumer base before digital cash succeeds `[ps=0]`
+- [OBS-003] Failed miserably in U.S.; no viable business case for issuers `[ps=-1]`
+- [OBS-005] Adopted in France/Germany/UK/South Africa/South America due to high credit card fraud and expensive telecom `[ps=-1]`
+- [OBS-006] EMV chip cards adopted in U.S. from 2015 (liability shift); stored-value smart cards remain niche `[ps=-1]`
+- [OBS-008] Mobile carrier billing for digital content (app stores/ring tones) succeeded; ISP billing did not materialize broadly `[ps=-1]`
+- [OBS-010] U.S. banks did not spearhead digital cash; PayPal/Stripe/Square succeeded outside traditional banking `[ps=-1]`
+- [OBS-012] Closed August 31 2001; part of wave of digital currency closures (Flooz/Beenz/CyberGold) `[ps=-1]`
+- [OBS-015] Visa (NYSE: V) remains dominant; Visa Direct enables real-time payments globally; market cap ~$500B in 2024 `[ps=-1]`
+- [OBS-016] MasterCard (NYSE: MA) remains dominant global payments network; market cap ~$400B in 2024 `[ps=-1]`

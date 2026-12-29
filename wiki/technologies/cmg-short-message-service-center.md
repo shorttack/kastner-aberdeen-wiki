@@ -12,7 +12,7 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- European market leader for messaging `[ps=2]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]
+- European market leader for messaging `[ps=-1]` — [[study-1997-digital-equipment-corporation-pr-c375a8]]

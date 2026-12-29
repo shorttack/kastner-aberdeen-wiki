@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Real-time event-driven software empowering network managers to incorporate variety of network elements and switching platforms `[ps=4]` — [[study-soft-mountain-java-a396b5]]
 - Electronic commerce and intranet services hinge on sophisticated transaction processing and fool-proof security and reliability `[ps=4]` — [[study-soft-mountain-java-a396b5]]
-- Implied viable vendor for telecom integration use case; Aberdeen publication implies endorsement `[ps=2]` — [[study-soft-mountain-java-a396b5]]
+- Real-time event-driven software empowering network managers to incorporate variety of network elements and switching platforms `[ps=-1]` — [[study-soft-mountain-java-a396b5]]
+- Implied viable vendor for telecom integration use case; Aberdeen publication implies endorsement `[ps=-1]` — [[study-soft-mountain-java-a396b5]]

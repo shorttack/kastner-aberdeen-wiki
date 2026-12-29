@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Integrated suite (eTrust whole > sum of parts) provides advantage over unconnected point security products `[ps=3]` — [[study-2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413]]
-- will go mainstream by 1999 with automated rules-engines `[ps=0]` — [[study-securi~1-3e7ced]]
+- will go mainstream by 1999 with automated rules-engines `[ps=3]` — [[study-securi~1-3e7ced]]
+- Integrated suite (eTrust whole > sum of parts) provides advantage over unconnected point security products `[ps=-1]` — [[study-2001-ca-s-etrust-directory-a-cornerstone-of-e-business--194413]]

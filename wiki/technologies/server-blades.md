@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - consolidation-power-reduction-management-flexibility `[ps=5]` — [[study-infoworld-dell-sharpens-blade-attack-nee-f9cb9c]]
-- dense computing and consolidation via IBA `[ps=3]` — [[study-infiniband-data-center-wp-2002]]
+- dense computing and consolidation via IBA `[ps=-1]` — [[study-infiniband-data-center-wp-2002]]

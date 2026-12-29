@@ -12,7 +12,7 @@ status: "dissolved"
 successor: "Oracle Corporation (January 2008)"
 years_active: "1995-2008"
 occurrence_count: 9
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -37,8 +37,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Market dominant position in TUXEDO TP monitor; aggressive acquisition strategy `[ps=3]` — [[study-middle~1-a64fa0]]
 - Tuxedo 6.1 CFS validated as performance enhancer for large SMP benchmark `[ps=0]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
 - BEA EII revenue estimate: $25 million (2003 projected) `[ps=0]` — [[study-aberdeen-eii-2003-ea3f1a]]
 - BEA Systems (AquaLogic): 57% primary SOA vendor; 14% ESB vendor installed `[ps=0]` — [[study-esb-0617-5cc5fa]]
 - BEA Systems promoted SOA platforms with full-page trade press campaigns by 2004-2005 `[ps=0]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
+- Market dominant position in TUXEDO TP monitor; aggressive acquisition strategy `[ps=-1]` — [[study-middle~1-a64fa0]]

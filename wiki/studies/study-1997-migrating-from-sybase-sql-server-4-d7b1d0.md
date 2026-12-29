@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.38
+prescience_mean: 3.83
 prescience_obs_count: 23
 ---
 
@@ -53,22 +53,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Acquired by SAP for $5.8 billion in July 2010 `[ps=5]`
-- [OBS-006] Informix database sold to IBM for $1 billion in 2001 after accounting fraud scandal `[ps=5]`
-- [OBS-023] Informix accounting fraud scandal in 1997; CEO Phillip White later convicted `[ps=5]`
-- [OBS-003] Financial difficulties may threaten long-term viability `[ps=4]`
-- [OBS-005] Strong candidate to be a long-term RDBMS market player `[ps=4]`
-- [OBS-010] Migration to System 11 requires hardware expansion, stored procedure rewrites, administrator retraining `[ps=4]`
+- [OBS-015] RDBMS market will support only 2-3 major players long-term `[ps=5]`
+- [OBS-022] Informix has strong VAR channel for mid-market customers `[ps=5]`
 - [OBS-014] Web servers and data marts must scale beyond 8-processor SMP limits `[ps=4]`
-- [OBS-015] RDBMS market will support only 2-3 major players long-term `[ps=4]`
-- [OBS-016] Oracle, Microsoft SQL Server, IBM DB2/PostgreSQL dominate; Informix and Sybase acquired `[ps=4]`
-- [OBS-001] End of support within 18 months `[ps=3]`
-- [OBS-008] Informix-OnLine provides superior SMP scalability vs. Sybase System 11 `[ps=3]`
-- [OBS-011] Informix migration requires few changes due to compatibility tooling `[ps=2]`
-- [OBS-019] Informix attractive to Internet providers as web database server `[ps=2]`
-- [OBS-021] Informix-OnLine 8.0 merges admin with Tivoli network management via SNMP `[ps=2]`
-- [OBS-022] Informix has strong VAR channel for mid-market customers `[ps=2]`
-- [OBS-009] Informix-OnLine supports row-level locking; Sybase System 11 does not `[ps=1]`
+- [OBS-019] Informix attractive to Internet providers as web database server `[ps=4]`
+- [OBS-005] Strong candidate to be a long-term RDBMS market player `[ps=3]`
+- [OBS-003] Financial difficulties may threaten long-term viability `[ps=2]`
+- [OBS-001] End of support within 18 months `[ps=0]`
 - [OBS-002] Less than 4% of $13B RDBMS market `[ps=0]`
 - [OBS-007] 25 DataBlade modules available `[ps=0]`
 - [OBS-012] DB-Lib converter planned for 2Q97 release `[ps=0]`
@@ -76,3 +67,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-017] Informix-OnLine XPS supports parallel scans, sorts, aggregates, joins, index builds, backup/restore `[ps=0]`
 - [OBS-018] Informix Universal Server combines RDBMS with object-relational DataBlade extensions `[ps=0]`
 - [OBS-020] Informix-OnLine supports three asynchronous replication types: high-availability, discrete, continuous `[ps=0]`
+- [OBS-004] Acquired by SAP for $5.8 billion in July 2010 `[ps=-1]`
+- [OBS-006] Informix database sold to IBM for $1 billion in 2001 after accounting fraud scandal `[ps=-1]`
+- [OBS-008] Informix-OnLine provides superior SMP scalability vs. Sybase System 11 `[ps=-1]`
+- [OBS-009] Informix-OnLine supports row-level locking; Sybase System 11 does not `[ps=-1]`
+- [OBS-010] Migration to System 11 requires hardware expansion, stored procedure rewrites, administrator retraining `[ps=-1]`
+- [OBS-011] Informix migration requires few changes due to compatibility tooling `[ps=-1]`
+- [OBS-016] Oracle, Microsoft SQL Server, IBM DB2/PostgreSQL dominate; Informix and Sybase acquired `[ps=-1]`
+- [OBS-021] Informix-OnLine 8.0 merges admin with Tivoli network management via SNMP `[ps=-1]`
+- [OBS-023] Informix accounting fraud scandal in 1997; CEO Phillip White later convicted `[ps=-1]`

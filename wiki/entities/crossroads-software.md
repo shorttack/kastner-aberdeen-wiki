@@ -12,9 +12,9 @@ status: "dissolved"
 successor: "unknown"
 years_active: "1990s"
 occurrence_count: 8
-prescience_max: 0.0
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 3
+prescience_obs_count: 7
 ---
 
 # Crossroads Software, Inc.
@@ -37,20 +37,20 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Crossroads positioned as enabler for customers to mix Oracle apps + SAP financials + Vantive customer rather than locked-in single suite `[ps=5]` — [[study-crossroads-ad-buy-vs-make-integration-fc4acd]]
+- Crossroads claims long-term maintenance savings translate into competitive advantage via faster business-process and tech adoption `[ps=5]` — [[study-crossroads-ad-buy-vs-make-integration-fc4acd]]
+- Crossroads positioned to CIOs as 'complete end-to-end solution that wasn't possible before' `[ps=3]` — [[study-crossroads-ad-process-wear-enterprise-apps-9c8527]]
+- Great idea — after market validation `[ps=0]` — [[study-crossroads-launch-front-back-office-integration-508c58]]
 - Plaintiff alleged trademark infringement on 'crossroads' name conflicting with plaintiff's technology conference name; demanded preliminary injunction `[ps=0]` — [[study-psk-litigate98-72601c]]
 - Multi-million dollar company branding campaign recently completed `[ps=0]` — [[study-psk-litigate98-72601c]]
 - Settled out of court `[ps=0]` — [[study-psk-litigate98-72601c]]
 - Kastner was the on-camera spokesperson at the June 1997 Crossroads launch, a promotional role and not a research study. His own framing was a great idea, after market validation. — [[study-2026-kastner-erp-beyond-sap]]
 - Kastner called integration plug and play in 1997 for Crossroads and in 1999 for CA. It never has been. — [[study-2026-kastner-integration-wars]]
-- Crossroads positioned as enabler for customers to mix Oracle apps + SAP financials + Vantive customer rather than locked-in single suite — [[study-crossroads-ad-buy-vs-make-integration-fc4acd]]
-- Crossroads claims long-term maintenance savings translate into competitive advantage via faster business-process and tech adoption — [[study-crossroads-ad-buy-vs-make-integration-fc4acd]]
 - [DEFERRED] — [[study-crossroads-ad-buy-vs-make-integration-fc4acd]]
 - Crossroads tagline: 'process wear for enterprise applications' — [[study-crossroads-ad-process-wear-enterprise-apps-9c8527]]
-- Crossroads positioned to CIOs as 'complete end-to-end solution that wasn't possible before' — [[study-crossroads-ad-process-wear-enterprise-apps-9c8527]]
 - Premise: modern businesses are 'so complex' and customers demand more integrated functionality — [[study-crossroads-ad-process-wear-enterprise-apps-9c8527]]
 - Kastner endorses Crossroads' approach in alternate phrasing — [[study-crossroads-june-1997-launch-variant-cut-caea12]]
 - Three people in a phone booth a year ago — now launching a category — [[study-crossroads-launch-front-back-office-integration-508c58]]
-- Great idea — after market validation — [[study-crossroads-launch-front-back-office-integration-508c58]]
 - No other company doing exactly what Crossroads is doing in plug-and-play integration — [[study-crossroads-launch-front-back-office-integration-508c58]]
 - Crossroads' plug-and-play integration category will succeed — [[study-crossroads-launch-front-back-office-integration-508c58]]
 - [DEFERRED] — [[study-crossroads-launch-front-back-office-integration-508c58]]

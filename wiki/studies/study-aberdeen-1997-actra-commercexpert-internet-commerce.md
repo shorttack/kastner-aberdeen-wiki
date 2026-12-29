@@ -16,11 +16,11 @@ source_file: "1997 Actra -- No Longer an Internet Commerce...tra's CommerceXpert
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "low"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 2.2
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 15
 ---
 
@@ -51,18 +51,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-013] Netscape acquired by AOL for $4.2B in 1998; Netscape brand discontinued 2008 `[ps=5]`
-- [OBS-008] Spring 1997: Aberdeen questioned whether Actra could deliver — 'Runs great on the overhead projector' `[ps=4]`
-- [OBS-002] Channel-only distribution via Netscape and GEIS; no dedicated Actra sales force `[ps=3]`
-- [OBS-003] Shipped to Beta and GA; best-of-breed candidate in Internet EDI market `[ps=2]`
-- [OBS-004] Shipped to Beta and GA; best-of-breed candidate in sales-to-order automation `[ps=2]`
-- [OBS-005] Delivered to early customers; best-of-breed candidate in procurement automation `[ps=2]`
-- [OBS-006] Work in progress but formidable when combined; individually best-of-breed candidates `[ps=1]`
-- [OBS-007] Other suppliers in B2B Internet commerce market are now looking over their shoulders towards Sunnyvale `[ps=1]`
-- [OBS-010] CommerceXpert is now a formidable offering; distribution via Netscape/GEIS gives market leadership potential `[ps=1]`
-- [OBS-011] Netscape+GEIS channel combination creates distribution advantage competitors cannot easily replicate `[ps=1]`
+- [OBS-006] Work in progress but formidable when combined; individually best-of-breed candidates `[ps=4]`
+- [OBS-007] Other suppliers in B2B Internet commerce market are now looking over their shoulders towards Sunnyvale `[ps=3]`
 - [OBS-001] Delivered 4 major products on or near promised dates in 5-month window `[ps=0]`
 - [OBS-009] ~200 employees `[ps=0]`
 - [OBS-012] Netscape acquired GEIS share in Actra for $56M stock (Nov 1997); Actra absorbed into Netscape; products rebranded Netscape CommerceXpert `[ps=0]`
 - [OBS-014] 4 of 5 planned products shipped to Beta/GA within 5-month window (Apr to Nov 1997) `[ps=0]`
 - [OBS-015] $56 million in Netscape stock (1.7M shares at ~$33/share) `[ps=0]`
+- [OBS-002] Channel-only distribution via Netscape and GEIS; no dedicated Actra sales force `[ps=-1]`
+- [OBS-003] Shipped to Beta and GA; best-of-breed candidate in Internet EDI market `[ps=-1]`
+- [OBS-004] Shipped to Beta and GA; best-of-breed candidate in sales-to-order automation `[ps=-1]`
+- [OBS-005] Delivered to early customers; best-of-breed candidate in procurement automation `[ps=-1]`
+- [OBS-008] Spring 1997: Aberdeen questioned whether Actra could deliver — 'Runs great on the overhead projector' `[ps=-1]`
+- [OBS-010] CommerceXpert is now a formidable offering; distribution via Netscape/GEIS gives market leadership potential `[ps=-1]`
+- [OBS-011] Netscape+GEIS channel combination creates distribution advantage competitors cannot easily replicate `[ps=-1]`
+- [OBS-013] Netscape acquired by AOL for $4.2B in 1998; Netscape brand discontinued 2008 `[ps=-1]`

@@ -12,7 +12,7 @@ era: "1993-2002"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- HP VISUALIZE Unix workstations outperform Vectra XW in compute-intensive tasks: CFD, FEA, crash/stress analysis `[ps=2]` — [[study-aberdeen-1996-hp-vectra-xw-personal-workstation]]
 - 50% of HP Unix workstation sales through direct sales force; 50% through indirect distributors/VARs `[ps=0]` — [[study-aberdeen-1996-hp-vectra-xw-personal-workstation]]
+- HP VISUALIZE Unix workstations outperform Vectra XW in compute-intensive tasks: CFD, FEA, crash/stress analysis `[ps=-1]` — [[study-aberdeen-1996-hp-vectra-xw-personal-workstation]]

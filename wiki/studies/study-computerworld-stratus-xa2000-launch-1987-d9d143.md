@@ -54,12 +54,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-006] Questioned how long IBM will maintain its relationship with Stratus if Stratus continues to compete with 3090 mainframes `[ps=4]`
-- [OBS-004] Selling into a market that has an insatiable appetite for tps; 45% annual growth over next 5 years `[ps=3]`
-- [OBS-005] First time Stratus has gotten into the VLX or IBM 3090 class in OLTP performance `[ps=2]`
-- [OBS-002] 68881 designed to help OLTP users perform financial modeling; NO plans to enter scientific or engineering markets `[ps=1]`
+- [OBS-004] Selling into a market that has an insatiable appetite for tps; 45% annual growth over next 5 years `[ps=2.5]`
 - [OBS-001] Peter S. Kastner, manager of marketing support programs for Stratus `[ps=0]`
 - [OBS-003] William E. Foster, Stratus Chief Executive Officer `[ps=0]`
 - [OBS-007] 15 / 27-29 / 37-40 / 47-53 tps for Models 110 / 120 / 130 / 140 `[ps=0]`
 - [OBS-008] 3x XA600 ET-1; 2.5x XA600 TP-1 `[ps=0]`
 - [OBS-009] Up to 64 MB memory, 64 KB cache, 128 MB virtual address space, 46 GB disk `[ps=0]`
 - [OBS-010] $260K-$500K Model 110; $770K-$1.1M Model 140; transaction-per-second cost half of earlier products `[ps=0]`
+- [OBS-002] 68881 designed to help OLTP users perform financial modeling; NO plans to enter scientific or engineering markets `[ps=-1]`
+- [OBS-005] First time Stratus has gotten into the VLX or IBM 3090 class in OLTP performance `[ps=-1]`

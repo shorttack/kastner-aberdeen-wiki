@@ -16,11 +16,11 @@ source_file: "Portal-99.docx"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.19
+prescience_max: 5.0
+prescience_mean: 4.25
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] N-tier application servers; object-oriented; load balancing; 4-level firewall; backup servers at each tier; complete API set `[ps=4]`
-- [OBS-007] Solect targeted smaller ISPs (up to 30K subscribers); single server limitation; few extensibility features; shrink-wrapped `[ps=4]`
-- [OBS-011] Portal is Oracle Business Alliance Partner; Oracle actively co-markets with Portal `[ps=4]`
-- [OBS-017] ISP data access services becoming commodity; ISPs must expand to value-added services beyond data access `[ps=4]`
+- [OBS-017] ISP data access services becoming commodity; ISPs must expand to value-added services beyond data access `[ps=5]`
+- [OBS-008] Kenan has telephony billing experience; acquired by Lucent; moving into Energy/Utilities; 2/3 of revenue from services; Portal argues real-time event handling superiority `[ps=4]`
+- [OBS-015] Under no circumstances should IT consider replicating Infranet's functionality themselves; Infranet is Aberdeen's first choice for traditional and new-breed ISPs `[ps=4]`
 - [OBS-018] Brand-name driven shake-out; big get bigger; small specialize; highly dynamic environment `[ps=4]`
-- [OBS-002] Registration, authentication/authorization, activity tracking, event rating/pricing, billing, customer management, business reporting `[ps=3]`
-- [OBS-004] Enhanced rating process architecture; real-time volume/tier model; unlimited branded service customers; Web-based brand interfaces; panel-based flexible design `[ps=3]`
-- [OBS-005] Pay-by-the-subscriber; 25,000-subscriber entry point; fixed cost increments as business grows; no per-server license penalty `[ps=3]`
-- [OBS-006] Second-generation Internet business billing leader; ISP market 25,000+ subscribers `[ps=3]`
-- [OBS-008] Kenan has telephony billing experience; acquired by Lucent; moving into Energy/Utilities; 2/3 of revenue from services; Portal argues real-time event handling superiority `[ps=3]`
-- [OBS-009] HP joint marketing; demonstrated Infranet scalability on Unix platforms via ITM-B benchmark `[ps=3]`
-- [OBS-012] Portal-Cisco development of metered billing applications using Cisco Netflow technology; plus IP telephony gateway support (VocalTec, Skywave) `[ps=3]`
-- [OBS-019] Multi-database support including Oracle Rdb and SQL Server 7; multi-threaded invoicing (HTML, XML, DOC1 formats) `[ps=3]`
-- [OBS-020] Medium-to-large ISPs with 25,000+ subscribers; online/internet-based services; IP telephony providers; gaming companies; content providers; billing service bureaus `[ps=3]`
-- [OBS-010] Tight integration with NT Server, SQL Server 7, MCIS; Microsoft worked extensively with Portal `[ps=2]`
-- [OBS-015] Under no circumstances should IT consider replicating Infranet's functionality themselves; Infranet is Aberdeen's first choice for traditional and new-breed ISPs `[ps=2]`
 - [OBS-001] Founded 1985; ran ISP operation for 10 years; released first Infranet in May 1996; IPO May 6 1999 NASDAQ: PRSF; 400+ employees worldwide `[ps=0]`
+- [OBS-007] Solect targeted smaller ISPs (up to 30K subscribers); single server limitation; few extensibility features; shrink-wrapped `[ps=0]`
 - [OBS-013] CompuServe uses Infranet for customer management and billing `[ps=0]`
 - [OBS-014] Sprint's Internet Passport service uses Portal Infranet `[ps=0]`
 - [OBS-016] unknown `[ps=0]`
+- [OBS-002] Registration, authentication/authorization, activity tracking, event rating/pricing, billing, customer management, business reporting `[ps=-1]`
+- [OBS-003] N-tier application servers; object-oriented; load balancing; 4-level firewall; backup servers at each tier; complete API set `[ps=-1]`
+- [OBS-004] Enhanced rating process architecture; real-time volume/tier model; unlimited branded service customers; Web-based brand interfaces; panel-based flexible design `[ps=-1]`
+- [OBS-005] Pay-by-the-subscriber; 25,000-subscriber entry point; fixed cost increments as business grows; no per-server license penalty `[ps=-1]`
+- [OBS-006] Second-generation Internet business billing leader; ISP market 25,000+ subscribers `[ps=-1]`
+- [OBS-009] HP joint marketing; demonstrated Infranet scalability on Unix platforms via ITM-B benchmark `[ps=-1]`
+- [OBS-010] Tight integration with NT Server, SQL Server 7, MCIS; Microsoft worked extensively with Portal `[ps=-1]`
+- [OBS-011] Portal is Oracle Business Alliance Partner; Oracle actively co-markets with Portal `[ps=-1]`
+- [OBS-012] Portal-Cisco development of metered billing applications using Cisco Netflow technology; plus IP telephony gateway support (VocalTec, Skywave) `[ps=-1]`
+- [OBS-019] Multi-database support including Oracle Rdb and SQL Server 7; multi-threaded invoicing (HTML, XML, DOC1 formats) `[ps=-1]`
+- [OBS-020] Medium-to-large ISPs with 25,000+ subscribers; online/internet-based services; IP telephony providers; gaming companies; content providers; billing service bureaus `[ps=-1]`

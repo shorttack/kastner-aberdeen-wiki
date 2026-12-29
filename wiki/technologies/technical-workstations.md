@@ -12,9 +12,9 @@ era: "1985-1995"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Technical Workstations
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Ingres Windows 4GL brings technical workstations into commercial use — [[study-ingres-windows-4gl-1990-gui-development-tools-75ade0]]
+- Ingres Windows 4GL brings technical workstations into commercial use `[ps=4]` — [[study-ingres-windows-4gl-1990-gui-development-tools-75ade0]]

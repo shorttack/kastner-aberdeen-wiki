@@ -13,8 +13,8 @@ lifecycle_at_study: "mainstream"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Relational databases remain the dominant data storage paradigm. MySQL, PostgreSQL, Oracle DB, SQL Server all actively developed and widely deployed.', 'source': 'General knowledge / industry consensus'}"
 occurrence_count: 44
 prescience_max: 5.0
-prescience_mean: 3.67
-prescience_obs_count: 130
+prescience_mean: 4.0
+prescience_obs_count: 131
 ---
 
 # Relational Database Management System (RDBMS)
@@ -43,23 +43,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Relational databases remained dominant; object-relational extensions by Oracle and IBM addressed complex-data needs `[ps=5]` — [[study-1997-object-databases-such-as-o2-odmg--t-c98c72]]
-- Aberdeen advocates RDBMS-based architecture over proprietary multidimensional databases for enterprise data marts; RDBMS provides flexibility and integration path `[ps=5]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
-- RDBMS-driven technology is the preferred foundation; parallel-scalable hardware and RDBMS combine to create enterprise-capable warehouse platform `[ps=5]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
-- Market continued to invest in relational technology; includes database engines, application portfolio, and programmer skillsets worldwide `[ps=5]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
 - Architecture of the future will combine object-oriented application code running on top of database engines from the existing relational suppliers `[ps=5]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
-- Object/relational mapping became dominant architecture; Hibernate (2001), JPA (2006), ActiveRecord, Django ORM all implement the pattern Aberdeen described `[ps=5]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
-- Flexible data access from multiple databases; data warehousing; real-time information access across enterprise `[ps=5]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
-- RDBMSs have been dominant database model for new installations for past decade `[ps=5]` — [[study-dbmspr~1-7c854e]]
-- XPS just being delivered in Q4-1995; competes with IBM DB2/6000, Oracle, Sybase plus AT&T Teradata `[ps=5]` — [[study-inforx95-3-9a45fe]]
+- RDBMS is foundation for Relational OLAP and Web warehousing; parallel-scalable RDBMS required; proprietary multidimensional DBs incompatible with Web architecture `[ps=5]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
+- IS should take hard look at parallel-scalable solutions now `[ps=5]` — [[study-informdsa-9f8bcf]]
+- SMP now; clusters and MPP soon (post-1995) `[ps=5]` — [[study-informdsa-9f8bcf]]
+- SMP will still be maturing in 5 years (i.e., ~2000) `[ps=5]` — [[study-informdsa-9f8bcf]]
+- Largest RDBMS supplier; on track for $3.6B+ revenues in fiscal 1996 `[ps=5]` — [[study-informix-dsa-presentation-2-8d5fa3]]
+- RDBMS tool growth is slowing in 1996; question of which tool is right `[ps=5]` — [[study-informix-dsa-presentation-2-8d5fa3]]
 - RDBMS is an integrable part of midrange server; provides speed of app dev, portability, customization, departmental customization `[ps=5]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
-- Enterprises will implement client-server applications based on RDBMS-of-choice rather than any one manufacturer's midrange platform `[ps=5]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
+- Critical glue with triggers, procedures, two-phase commit `[ps=5]` — [[study-nti-2-open-systems-1dd3af]]
+- Oracle seen as likely source of systems software for distributed processing `[ps=5]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
 - Not always necessary to select RDBMS supplier's toolkit; can supplement or replace `[ps=5]` — [[study-nti-5-development-toolsets-0e71c5]]
-- IS executives changing from hardware-oriented to software-platform-oriented decision criteria `[ps=5]` — [[study-nti-6-rdbms-technology-48f4aa]]
 - Relational DBMS is hot-hot-hot; existing players get richer `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
 - Relational databases remained dominant for operational systems through the 2010s. NoSQL carved out specific use cases but never displaced relational for enterprise applications. `[ps=5]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Kastner argued at Aberdeen in the early 1990s that data was becoming a competitive asset, not merely an operational record. `[ps=5]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
 - Dominance of RDBMS for operational systems correctly predicted. `[ps=5]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
 - Kastner argued at Aberdeen in the early 1990s that data was becoming a competitive asset, not merely an operational record — proven more important than even its most enthusiastic advocates expected. `[ps=5]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
+- Fair — long selling cycle; bidding regulations; competition among partners `[ps=4.5]` — [[study-informix-dsa-presentation-2-8d5fa3]]
+- RDBMS technology provides true competitive advantages to enterprises with skill and determination to master it `[ps=4.5]` — [[study-nti-6-rdbms-technology-48f4aa]]
 - Universal Server will provide RDBMS investment protection beyond 2005 `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
-- ROLAP multidimensional data, Internet/Intranet text+graphics, OOP development toolsets all pressure simple-data RDBMS `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
+- Aberdeen advocates RDBMS-based architecture over proprietary multidimensional databases for enterprise data marts; RDBMS provides flexibility and integration path `[ps=4]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]

@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.37
+prescience_max: 5.0
+prescience_mean: 3.17
 prescience_obs_count: 25
 ---
 
@@ -55,28 +55,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Overall Java market will be significant; market share cannot yet be predicted due to bifurcation caused by Microsoft's alternative approach `[ps=4]`
+- [OBS-002] Overall Java market will be significant; market share cannot yet be predicted due to bifurcation caused by Microsoft's alternative approach `[ps=5]`
 - [OBS-005] EJB extremely immature but rare supplier alliance forming; Microsoft has large installed base of COM-based apps; developer community clearly favors Microsoft in 1998 `[ps=4]`
-- [OBS-006] Windows DNA not made for inter-enterprise computing; NT-tied; lacks scalability and platform independence; Microsoft-only strategy risks missing IBM/Netscape/Sun/Oracle benefits `[ps=4]`
-- [OBS-010] Role of Internet outsourcers will increase substantially over next 5 years; migration from proprietary systems; software/hardware costs insignificant vs. expert labor `[ps=4]`
-- [OBS-012] Porting current applications to Java rarely satisfactory; Java is a communications environment not just a language; applications must be rewritten `[ps=4]`
-- [OBS-013] Three barriers to enterprise-class Internet deployment: Security, Trust, and Reliability; trust requires directory-based security certificates and PKI `[ps=4]`
-- [OBS-016] Excellent technology; struggles with consistent message and marketing strategy; many strategic relationships via Visigenic; unable to leverage into lasting market position `[ps=4]`
-- [OBS-019] Led on open standards; SuiteSpot initially defined Internet computing; too slow on server-side Java; lost momentum to Microsoft and IBM; new NetCenter + IOC Business Services strategy announced `[ps=4]`
+- [OBS-014] Java alliance expects EJB runtime on multiple platforms; Microsoft expects NT+COM+ on multiple hardware; battle will fragment market over next 1-2 years `[ps=4]`
+- [OBS-020] IntranetWare maintaining NOS dominance; EJB as infrastructure strategy; must prevent NT 5.0 erosion; Eric Schmidt-led Java/Internet plan; execution remains to be seen `[ps=4]`
 - [OBS-022] Substantial Java mindshare; Certificate, Mail and Directory Servers offered as components not integrated; need to integrate development tools/middleware/Java into scaleable offering `[ps=4]`
-- [OBS-023] Adaptive Server + Jaguar CTS + PowerDynamo + Enterprise CONNECT + Powersoft = integrated platform; challenge: Powersoft perceived as proprietary; market unaware of Sybase middleware `[ps=4]`
-- [OBS-025] Look for: in-depth knowledge of installed environment + proof of interoperability; AND credibility in supporting all relevant Internet Infrastructure services + consulting best-practices expertise `[ps=4]`
-- [OBS-001] Internet Object Computing: Java + CORBA + ISP services enabling distributed enterprise computing across corporate boundaries `[ps=3]`
+- [OBS-006] Windows DNA not made for inter-enterprise computing; NT-tied; lacks scalability and platform independence; Microsoft-only strategy risks missing IBM/Netscape/Sun/Oracle benefits `[ps=3]`
 - [OBS-009] Consumers driving market rejection of push and publish/subscribe; e-mail underestimated and outperforms complex messaging alternatives `[ps=3]`
-- [OBS-014] Java alliance expects EJB runtime on multiple platforms; Microsoft expects NT+COM+ on multiple hardware; battle will fragment market over next 1-2 years `[ps=3]`
-- [OBS-020] IntranetWare maintaining NOS dominance; EJB as infrastructure strategy; must prevent NT 5.0 erosion; Eric Schmidt-led Java/Internet plan; execution remains to be seen `[ps=3]`
-- [OBS-021] NCA strategy: Oracle8 + Java + Designer/2000 + Developer/2000; e-commerce providers report Oracle's products too proprietary and less useful than Microsoft's in Internet implementations `[ps=3]`
-- [OBS-003] Most if not all proprietary directories headed for extinction as LDAP becomes entrenched; even LDAP-capable proprietary directories will need to become fully interchangeable `[ps=2]`
-- [OBS-024] CORBA extends Java capabilities to legacy and disparate platforms; Aberdeen predicts CORBA will become lingua franca between different Java environments `[ps=2]`
-- [OBS-007] Key watch area: Microsoft delivery of production-quality COM+ on Unix platforms will greatly extend interoperability story `[ps=1]`
+- [OBS-010] Role of Internet outsourcers will increase substantially over next 5 years; migration from proprietary systems; software/hardware costs insignificant vs. expert labor `[ps=3]`
+- [OBS-016] Excellent technology; struggles with consistent message and marketing strategy; many strategic relationships via Visigenic; unable to leverage into lasting market position `[ps=3]`
+- [OBS-018] Exceptionally attractive solution; popular offerings across all IOC components; clear vision; mindshare in e-commerce; challenges: integrate disparate offerings and demonstrate enterprise-scale deployment `[ps=3]`
+- [OBS-003] Most if not all proprietary directories headed for extinction as LDAP becomes entrenched; even LDAP-capable proprietary directories will need to become fully interchangeable `[ps=1]`
+- [OBS-024] CORBA extends Java capabilities to legacy and disparate platforms; Aberdeen predicts CORBA will become lingua franca between different Java environments `[ps=1]`
 - [OBS-004] Deferred verification of LDAP dominance prediction. `[ps=0]`
+- [OBS-007] Key watch area: Microsoft delivery of production-quality COM+ on Unix platforms will greatly extend interoperability story `[ps=0]`
 - [OBS-008] Deferred verification. `[ps=0]`
 - [OBS-011] Deferred verification. `[ps=0]`
+- [OBS-012] Porting current applications to Java rarely satisfactory; Java is a communications environment not just a language; applications must be rewritten `[ps=0]`
 - [OBS-015] Deferred verification. `[ps=0]`
 - [OBS-017] Domain FoundationTools and FoundationWare appeal to large-enterprise; 'honest broker'; LDAP engine from Netscape as differentiator; never first to market; challenge: gain mindshare from IBM `[ps=0]`
-- [OBS-018] Exceptionally attractive solution; popular offerings across all IOC components; clear vision; mindshare in e-commerce; challenges: integrate disparate offerings and demonstrate enterprise-scale deployment `[ps=0]`
+- [OBS-019] Led on open standards; SuiteSpot initially defined Internet computing; too slow on server-side Java; lost momentum to Microsoft and IBM; new NetCenter + IOC Business Services strategy announced `[ps=0]`
+- [OBS-021] NCA strategy: Oracle8 + Java + Designer/2000 + Developer/2000; e-commerce providers report Oracle's products too proprietary and less useful than Microsoft's in Internet implementations `[ps=0]`
+- [OBS-023] Adaptive Server + Jaguar CTS + PowerDynamo + Enterprise CONNECT + Powersoft = integrated platform; challenge: Powersoft perceived as proprietary; market unaware of Sybase middleware `[ps=0]`
+- [OBS-001] Internet Object Computing: Java + CORBA + ISP services enabling distributed enterprise computing across corporate boundaries `[ps=-1]`
+- [OBS-013] Three barriers to enterprise-class Internet deployment: Security, Trust, and Reliability; trust requires directory-based security certificates and PKI `[ps=-1]`
+- [OBS-025] Look for: in-depth knowledge of installed environment + proof of interoperability; AND credibility in supporting all relevant Internet Infrastructure services + consulting best-practices expertise `[ps=-1]`

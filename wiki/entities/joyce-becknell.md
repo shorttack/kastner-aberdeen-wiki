@@ -12,7 +12,7 @@ status: "unknown"
 successor: ""
 years_active: "1999-2000+"
 occurrence_count: 2
-prescience_max: 2.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- EPIC architecture + Windows 2000 + Linux as 2000 disruptive triad `[ps=2]` — [[study-aberdeen-practice-definitions-compendium-2000-b7a001]]
+- EPIC architecture + Windows 2000 + Linux as 2000 disruptive triad `[ps=3]` — [[study-aberdeen-practice-definitions-compendium-2000-b7a001]]
 - Co-coordinator with James Gruener `[ps=0]` — [[study-aberdeen-practice-definitions-compendium-2000-b7a001]]

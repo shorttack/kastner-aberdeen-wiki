@@ -12,7 +12,7 @@ era: "1996-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 3
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Operators constrained by need to purchase millions of set-top boxes `[ps=4]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]
-- Recovering huge capital investments from subscribers one month at a time `[ps=0]` — [[study-2002-cable-and-telco-companies-battle-for-home-internet-2baa0b]]
+- Recovering huge capital investments from subscribers one month at a time `[ps=3]` — [[study-2002-cable-and-telco-companies-battle-for-home-internet-2baa0b]]
+- Operators constrained by need to purchase millions of set-top boxes `[ps=-1]` — [[study-aberdeen-1996-omnibox-interactive-broadcasting-network]]

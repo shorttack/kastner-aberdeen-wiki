@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 3.44
+prescience_max: 5.0
+prescience_mean: 4.0
 prescience_obs_count: 25
 ---
 
@@ -55,15 +55,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-015] At crossroads; CO software upgrade revenue model threatened by IP/open platforms `[ps=4]`
-- [OBS-016] Annual CO software upgrades disappearing; replaced by third-vendor OSS on open platforms `[ps=4]`
-- [OBS-019] Trade barriers removed January 1 1998; ISPs and CLECs posing serious threat to incumbent PTTs `[ps=4]`
+- [OBS-013] Technically feasible but back-office (billing/provisioning/care) gaps remain `[ps=5]`
+- [OBS-019] Trade barriers removed January 1 1998; ISPs and CLECs posing serious threat to incumbent PTTs `[ps=5]`
+- [OBS-024] Powerhouse in global data; extensive seamless network via SITA PTT partnerships `[ps=5]`
+- [OBS-012] 50% (per UUNet VP Alan Taffel) `[ps=4]`
+- [OBS-017] Not yet viable; hardware prototypes only; field trials within one year `[ps=4]`
 - [OBS-021] Formidable competitor; all competitors challenged to overcome IBM's dominant services position `[ps=4]`
-- [OBS-024] Powerhouse in global data; extensive seamless network via SITA PTT partnerships `[ps=4]`
 - [OBS-014] Not yet a reality; no public QoS; enterprises distrust public IP for traffic `[ps=3]`
-- [OBS-018] Signed November 1997; eliminated bilateral accounting rates; opened foreign competition in basic services `[ps=3]`
-- [OBS-020] Largely oligopolistic; financial crisis halted new investment `[ps=3]`
-- [OBS-025] Commonly assumed cheaper but incorrect; packet networks face same operational cost drivers `[ps=2]`
+- [OBS-015] At crossroads; CO software upgrade revenue model threatened by IP/open platforms `[ps=3]`
+- [OBS-025] Commonly assumed cheaper but incorrect; packet networks face same operational cost drivers `[ps=3]`
 - [OBS-001] $670 billion worldwide (75% services / 25% hardware+software) `[ps=0]`
 - [OBS-002] $10 billion+ `[ps=0]`
 - [OBS-003] $2.5 billion `[ps=0]`
@@ -74,9 +74,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-008] Placeholder for Phase 3 verification `[ps=0]`
 - [OBS-009] 10% per year; interconnects growing exponentially `[ps=0]`
 - [OBS-010] Over 2 million (up from 200,000 in 1997) `[ps=0]`
-- [OBS-012] 50% (per UUNet VP Alan Taffel) `[ps=0]`
-- [OBS-013] Technically feasible but back-office (billing/provisioning/care) gaps remain `[ps=0]`
-- [OBS-017] Not yet viable; hardware prototypes only; field trials within one year `[ps=0]`
 - [OBS-022] Solidly positioned for regional enterprise needs; leverages IBM for data; focuses on voice core `[ps=0]`
 - [OBS-023] Strengthened by NYNEX integration; 14 east coast states; All@Once managed services since 1995 `[ps=0]`
 - [OBS-011] PSTN: 99.9999% (53 min/year); public IP: ~95% (36.5 hr/month) `[ps=-1]`
+- [OBS-016] Annual CO software upgrades disappearing; replaced by third-vendor OSS on open platforms `[ps=-1]`
+- [OBS-018] Signed November 1997; eliminated bilateral accounting rates; opened foreign competition in basic services `[ps=-1]`
+- [OBS-020] Largely oligopolistic; financial crisis halted new investment `[ps=-1]`

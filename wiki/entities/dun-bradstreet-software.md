@@ -12,8 +12,8 @@ status: "acquired"
 successor: "Geac Computer Corporation"
 years_active: "1987-1998"
 occurrence_count: 3
-prescience_max: 5.0
-prescience_mean: 3.88
+prescience_max: 0.0
+prescience_mean: null
 prescience_obs_count: 23
 ---
 
@@ -26,14 +26,6 @@ prescience_obs_count: 23
 
 ## Top observations
 
-- dun_bradstreet_corp_preparing_spinoff `[ps=5]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
-- acquired_by_geac `[ps=5]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
-- data_and_processing_across_multiple_servers `[ps=5]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
-- formed_1990_merger_mccormack_dodge_msa `[ps=5]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
-- not_fulfilled_acquired_and_product_abandoned `[ps=4]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
-- cooperative_client_server_server_centric `[ps=3]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
-- largest_sybase_sql_server_isv `[ps=2]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
-- comprehensive_css_competitive_with_migration_path `[ps=2]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
 - server-based MDB with sparse-matrix `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - 100m_plus `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
 - 40_pct_new_customers_or_150_pct_over_1994 `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
@@ -46,3 +38,11 @@ prescience_obs_count: 23
 - sybase_sql_server_only `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
 - powerbuilder_cpp_sybase_sql_stored_procs `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
 - smartstream_de_v4_0 `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- mainframe_commitment_and_enhancement `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- windows_win95_windowsnt_unix_aix_solaris_hp_ux_dg_ux `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- support_as_long_as_demand_exists `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- cooperative_client_server_server_centric `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- dun_bradstreet_corp_preparing_spinoff `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- acquired_by_geac `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- not_fulfilled_acquired_and_product_abandoned `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- data_and_processing_across_multiple_servers `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]

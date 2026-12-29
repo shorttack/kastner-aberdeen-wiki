@@ -16,11 +16,11 @@ source_file: "1995-New-LIMD-Technology_-Speed-Plus-Real-World-Experience-1995-8.
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 3.75
 prescience_obs_count: 52
 ---
 
@@ -53,10 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-051] Study implied that as 64-bit platforms became available, LIMD would transition from specialty to mainstream for database workloads exceeding 32-bit memory ceiling `[ps=4]`
-- [OBS-050] Sybase System 11 and Oracle 7.x/8.x updates delivered significant memory-optimized improvements in 1996-1998. 64-bit Alpha/Oracle combination held TPC-C records. Performance improvements were confirmed but LIMD as distinct category was absorbed into mainstream RDBMS architecture by late 1990s. `[ps=3]`
-- [OBS-052] 64-bit Unix (DEC Alpha, IBM AIX, HP-UX) became standard for enterprise RDBMS by 1998-2000. Windows 64-bit server followed later. By 2000, multi-GB main memory databases were standard for OLTP and data warehousing. SAP HANA (2011) is ultimate realization of LIMD concept with in-memory RDBMS as primary paradigm. `[ps=3]`
-- [OBS-049] Aberdeen forecast up to order-of-magnitude performance improvements arriving over next 2 years as ISV applications were rewritten for LIMD architectures `[ps=1]`
+- [OBS-051] Study implied that as 64-bit platforms became available, LIMD would transition from specialty to mainstream for database workloads exceeding 32-bit memory ceiling `[ps=5]`
+- [OBS-042] 0.5 seconds `[ps=4]`
+- [OBS-047] 1-to-2 (orders of magnitude performance improvement possible with LIMD) `[ps=4]`
+- [OBS-041] 10 x-times `[ps=3.5]`
+- [OBS-036] 100 GB-per-hour `[ps=3]`
+- [OBS-049] Aberdeen forecast up to order-of-magnitude performance improvements arriving over next 2 years as ISV applications were rewritten for LIMD architectures `[ps=3]`
 - [OBS-002] 7 fold-increase `[ps=0]`
 - [OBS-003] 0 count `[ps=0]`
 - [OBS-004] 100 count `[ps=0]`
@@ -76,5 +78,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-018] 11456 tpmC `[ps=0]`
 - [OBS-019] 286 USD-per-tpmC `[ps=0]`
 - [OBS-020] 6 gigabytes `[ps=0]`
-- [OBS-021] 14 gigabytes `[ps=0]`
-- [OBS-022] 6 CPUs `[ps=0]`

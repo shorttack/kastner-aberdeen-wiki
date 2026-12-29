@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
-prescience_mean: 3.0
+prescience_max: 4.0
+prescience_mean: 3.11
 prescience_obs_count: 20
 ---
 
@@ -55,23 +55,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-015] Security used to be one mainframe program; TCP/IP opens enormous holes; rampant complexity in distributed systems; unsolved whether LOB managers or CIO owns security `[ps=5]`
-- [OBS-005] Intel will have a banner year; SME replacing PCs and LAN servers in mid-1999 for Y2K + Windows 95/DOS replacement; buying frenzy in 3Q99 `[ps=4]`
-- [OBS-014] After fixing Y2K, enterprises will use improved methodologies to develop web-based apps; roll-your-own e-commerce required for years; Y2K best-practice firms better positioned `[ps=4]`
+- [OBS-011] JRL very pessimistic; Y2K bugs found in supposedly corrected code; testing not succeeding; interfaces with trading partners not being tested; Y2K-compliant EDI not tested at application level `[ps=4]`
+- [OBS-015] Security used to be one mainframe program; TCP/IP opens enormous holes; rampant complexity in distributed systems; unsolved whether LOB managers or CIO owns security `[ps=4]`
+- [OBS-016] After 10 years, OO development mostly in supplier software products not IT apps; in 1999, leading ERP suppliers and IBM San Francisco project opening new era of objects for practical business use `[ps=3.5]`
 - [OBS-001] Logan: data warehouse best path; Kastner: data warehouse only good for past business; key is buy vs build; ERP vendors dark horse `[ps=3]`
-- [OBS-004] Office 2000 delayed beyond expected Q1 1999; represents 40% of Microsoft profits; key feature: move in/out of HTML for Intranet posting `[ps=3]`
-- [OBS-016] After 10 years, OO development mostly in supplier software products not IT apps; in 1999, leading ERP suppliers and IBM San Francisco project opening new era of objects for practical business use `[ps=3]`
-- [OBS-017] ISPs: are they just toll-takers or sustainable business? Consolidation, hot niches, key products; will 1999 be year of IP telephony? `[ps=3]`
-- [OBS-019] AT&T, WorldCom/MCI, Sprint, British Telecom, Cable and Wireless cutting each other's throats for overarching enterprise contracts; users worried about quality of service `[ps=3]`
-- [OBS-002] Will not be quickly adopted by large enterprises in 1999; Y2K issues, delayed functionality, requires both server and desktop for proper operation -- likely one of Microsoft's flops at end of 1999 `[ps=2]`
-- [OBS-009] Sun's ascendancy is inevitable; championing Java; beacon of intellectual ideas for web-based data center applications; HP has higher-end servers, IBM better services `[ps=2]`
-- [OBS-011] JRL very pessimistic; Y2K bugs found in supposedly corrected code; testing not succeeding; interfaces with trading partners not being tested; Y2K-compliant EDI not tested at application level `[ps=2]`
-- [OBS-013] Business units cut off from IS support; must use LAN + Office 97 + NT/Unix; three approaches: a) VBA + Office97 + Access + Outlook; b) Lotus Notes + Office97; c) Intranet toolset `[ps=2]`
+- [OBS-002] Will not be quickly adopted by large enterprises in 1999; Y2K issues, delayed functionality, requires both server and desktop for proper operation -- likely one of Microsoft's flops at end of 1999 `[ps=3]`
+- [OBS-007] SAP, Oracle, Cisco, Compaq (NT servers), Sun, IBM, Dell will increase shares in their specific areas of dominance in 1999; not year for new entrant `[ps=3]`
+- [OBS-009] Sun's ascendancy is inevitable; championing Java; beacon of intellectual ideas for web-based data center applications; HP has higher-end servers, IBM better services `[ps=3]`
+- [OBS-005] Intel will have a banner year; SME replacing PCs and LAN servers in mid-1999 for Y2K + Windows 95/DOS replacement; buying frenzy in 3Q99 `[ps=2.5]`
+- [OBS-014] After fixing Y2K, enterprises will use improved methodologies to develop web-based apps; roll-your-own e-commerce required for years; Y2K best-practice firms better positioned `[ps=2]`
 - [OBS-003] unknown `[ps=0]`
 - [OBS-006] unknown `[ps=0]`
 - [OBS-008] unknown `[ps=0]`
 - [OBS-010] unknown `[ps=0]`
 - [OBS-012] unknown `[ps=0]`
 - [OBS-018] unknown `[ps=0]`
+- [OBS-019] AT&T, WorldCom/MCI, Sprint, British Telecom, Cable and Wireless cutting each other's throats for overarching enterprise contracts; users worried about quality of service `[ps=0]`
 - [OBS-020] Internal collated list for HP sales training project and Joe's speech in the Bahamas; dual-audience memo `[ps=0]`
-- [OBS-007] SAP, Oracle, Cisco, Compaq (NT servers), Sun, IBM, Dell will increase shares in their specific areas of dominance in 1999; not year for new entrant `[ps=-1]`
+- [OBS-004] Office 2000 delayed beyond expected Q1 1999; represents 40% of Microsoft profits; key feature: move in/out of HTML for Intranet posting `[ps=-1]`
+- [OBS-013] Business units cut off from IS support; must use LAN + Office 97 + NT/Unix; three approaches: a) VBA + Office97 + Access + Outlook; b) Lotus Notes + Office97; c) Intranet toolset `[ps=-1]`
+- [OBS-017] ISPs: are they just toll-takers or sustainable business? Consolidation, hot niches, key products; will 1999 be year of IP telephony? `[ps=-1]`

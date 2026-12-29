@@ -12,8 +12,8 @@ era: "2001-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 4
-prescience_max: 4.0
-prescience_mean: 3.0
+prescience_max: 5.0
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -24,12 +24,12 @@ prescience_obs_count: 6
 
 ## Top observations
 
+- Dozens of blades in rack create cabling rat's nest; server-to-server bandwidth and latency become performance limiters `[ps=5]` — [[study-infiniband-data-center-wp-2002]]
 - datacenters will gradually become JBOR (just a bunch of racks) `[ps=4]` — [[study-enterprise-integration-perspective-2-cb6165]]
-- Largely validated; HP/IBM/Dell shipped IBA-capable blade systems 2003-2004 `[ps=4]` — [[study-infiniband-data-center-wp-2002]]
-- Dozens of blades in rack create cabling rat's nest; server-to-server bandwidth and latency become performance limiters `[ps=4]` — [[study-infiniband-data-center-wp-2002]]
-- Blade servers identified as key form factor for commodity cluster architecture `[ps=2]` — [[study-2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba]]
-- All major suppliers offering IBA-enabled blades by 2003 `[ps=1]` — [[study-infiniband-data-center-wp-2002]]
+- All major suppliers offering IBA-enabled blades by 2003 `[ps=4]` — [[study-infiniband-data-center-wp-2002]]
 - 12 processing blades with redundant switched backplane and common power `[ps=0]` — [[study-infiniband-data-center-wp-2002]]
+- Blade servers identified as key form factor for commodity cluster architecture `[ps=-1]` — [[study-2003-dell-and-oracle-boldly-predict-the-demise-of-big-i-073fba]]
+- Largely validated; HP/IBM/Dell shipped IBA-capable blade systems 2003-2004 `[ps=-1]` — [[study-infiniband-data-center-wp-2002]]
 - Peter Kastner, chief research officer at Aberdeen Group Inc., says the relatively low cost of ramp-up combined with improving automation of server management functions will attract customers to blade servers. — [[study-blade-servers-wait-til-next-year-c23e32]]
 - Peter Kastner says it is becoming increasingly clear that what once could be done with an expensive eight-way or larger Intel or Unix server can now be done with a handful of powerful blades. — [[study-blade-servers-wait-til-next-year-c23e32]]
 - IDC in Framingham, Mass., projects that in 2006, vendors will ship 1.7 million blade server units worth an estimated $3.5 billion in revenue. — [[study-blade-servers-wait-til-next-year-c23e32]]

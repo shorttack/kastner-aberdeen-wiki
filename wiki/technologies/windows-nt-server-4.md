@@ -13,7 +13,7 @@ lifecycle_at_study: "current"
 lifecycle_current: "end-of-life"
 occurrence_count: 5
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 3.88
 prescience_obs_count: 33
 ---
 
@@ -26,23 +26,23 @@ prescience_obs_count: 33
 
 ## Top observations
 
+- Aberdeen has not yet found a company or agency not in some stage of implementing NT Server; all interviews over past year indicate major increase in installations in 1997 `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- Microsoft has become the IBM of the 1990s — a 'safe' bet because of marketing clout, ability to attract key ISVs, and persistence in improving core products `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
 - Within a year of its introduction, Aberdeen expects NT 4.0 to be seen as a heavy workhorse as a database and application server at the workgroup and departmental level `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Microsoft is mindshare leader; leveraging desktop dominance to push NT Server; massive ISV/channel recruitment `[ps=5]` — [[study-nospra~1-bd7d6a]]
-- Windows NT servers part of strategic plans for more than 90% of Fortune 1000 IS executives `[ps=5]` — [[study-ntserv~1-56bd94]]
-- 1) Convenience and compatibility, 2) Integrated Internet/intranet capabilities, 3) Network integration, 4) Performance enhancements `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Aberdeen has not yet found a company or agency not in some stage of implementing NT Server; all interviews over past year indicate major increase in installations in 1997 `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Microsoft has become the IBM of the 1990s — a 'safe' bet because of marketing clout, ability to attract key ISVs, and persistence in improving core products `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Until NT Server 5.0 with LDAP and Exchange integration ships, NT missing essential interoperability; then single directory will overcome biggest obstacle to enterprise-wide deployment `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Ease of set-up, deployment, management, and use — identified by Microsoft focus groups as top customer reason for choosing NT `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Compatibility with existing systems — identified by Microsoft focus groups as customer reason for choosing NT `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Ability to use same OS for application servers, file servers, and communication servers `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- NT Server 4.0 being overused for enterprise-scale implementations it cannot support; NOS use mostly workgroup `[ps=4]` — [[study-nospra~1-bd7d6a]]
-- NT 4.0 compliant with minor issues; requires Service Pack 3 plus Site Server Express 3.0 plus QFE fixes; NT 3.51 must upgrade `[ps=4]` — [[study-nospra~1-bd7d6a]]
-- $3 billion in NT Professional Services on $750 million NT platform revenue ($4 services per $1 platform) `[ps=4]` — [[study-ntpspr~1-728dc3]]
-- Reached almost $20 billion; $12 services per $1 NT platform; driven by move to application servers `[ps=4]` — [[study-ntpspr~1-728dc3]]
-- ~$110 billion by 2001 based on 8x platform cost multiplier; platform revenues growing at astounding rate `[ps=4]` — [[study-ntpspr~1-728dc3]]
-- NT application revenues ~$2B in 1997; will grow to ~$13 billion by 2001 `[ps=4]` — [[study-ntserv~1-56bd94]]
+- Microsoft is mindshare leader; leveraging desktop dominance to push NT Server; massive ISV/channel recruitment `[ps=4]` — [[study-nospra~1-bd7d6a]]
+- NT has 5 critical weaknesses: scalability `[ps=4]` — [[study-ntpspr~1-728dc3]]
+- 50% annual growth for next 4 years; hardware market to grow to $9 billion by 2000 `[ps=4]` — [[study-ntserv~1-56bd94]]
+- Windows NT servers part of strategic plans for more than 90% of Fortune 1000 IS executives `[ps=4]` — [[study-ntserv~1-56bd94]]
 - NT deployments increasingly require professional services; IS without staff NT experience common `[ps=4]` — [[study-ntserv~1-56bd94]]
-- Misconception that NT/Intel servers are a Y2K safe harbor is false; require software updates at application/OS/hardware levels `[ps=4]` — [[study-ntserv~1-56bd94]]
-- Windows NT 4.0 succeeded by Windows 2000 Server (Feb 2000) and Windows Server 2003; dominated enterprise server market throughout late 1990s and 2000s; still active as Windows Server 2025 as of 2026 `[ps=3]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- NT has 5 critical weaknesses: scalability `[ps=3]` — [[study-ntpspr~1-728dc3]]
+- NT remains less robust/scalable/enterprise-ready than mature Unix platforms; second choice for larger mission-critical apps `[ps=4]` — [[study-ntserv~1-56bd94]]
+- NT Server has almost non-existent security at Windows desktop level vs. very adequate Unix and IBM/Novell NOS `[ps=3.5]` — [[study-nospra~1-bd7d6a]]
+- Until NT Server 5.0 with LDAP and Exchange integration ships, NT missing essential interoperability; then single directory will overcome biggest obstacle to enterprise-wide deployment `[ps=3]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- NT Server 4.0 being overused for enterprise-scale implementations it cannot support; NOS use mostly workgroup `[ps=3]` — [[study-nospra~1-bd7d6a]]
+- NT Server OS shipments to increase 88% in 1998; over 100% in 1999 `[ps=2]` — [[study-ntserv~1-56bd94]]
+- More than 5,000 ISVs attended Microsoft's initial NT Server software developers' conference in 1992; ~60,000 developer toolkits shipped by end of 1992 `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- Up to 40,000 users in a single domain; up to 500 trusted domains depending on server configuration `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- Versions for Intel, MIPS, Digital Alpha, PowerPC (IBM, Motorola, Groupe Bull); SMP support up to 32 processors `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- NT 4.0 vs. 3.51: network frames -32%, bytes written to disk -27%, interrupts -50%, server code path -33%, improved cache flushing `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- ~30% reduction in resource contention; 35% fewer resource allocations; new Pentium/PentiumPro optimizations; new MP communication protocol `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- ~$110 billion by 2001 based on 8x platform cost multiplier; platform revenues growing at astounding rate `[ps=0]` — [[study-ntpspr~1-728dc3]]
+- NT application revenues ~$2B in 1997; will grow to ~$13 billion by 2001 `[ps=0]` — [[study-ntserv~1-56bd94]]

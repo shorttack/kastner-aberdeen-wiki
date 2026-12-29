@@ -12,7 +12,7 @@ era: "1990-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "current"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Mac-centric apps like PhotoShop benefit from G5 `[ps=3]` — [[study-dct-apple-powermac-g5-2003-06]]
+- Mac-centric apps like PhotoShop benefit from G5 `[ps=-1]` — [[study-dct-apple-powermac-g5-2003-06]]

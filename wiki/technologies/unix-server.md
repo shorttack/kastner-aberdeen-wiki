@@ -13,7 +13,7 @@ lifecycle_at_study: "dominant"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'Unix enterprise servers (AIX, HP-UX, Solaris, SPARC) are in long-term decline. Fujitsu confirmed end of Unix sales by 2029/support by 2034. Oracle Solaris, IBM AIX, and HP-UX still have active but declining installed bases with long-term support contracts.', 'source': 'https://www.techzine.eu/news/applications/73825/end-date-for-unix-systems-and-mainframe-confirmed-by-fujitsu/'}"
 occurrence_count: 9
 prescience_max: 5.0
-prescience_mean: 3.75
+prescience_mean: null
 prescience_obs_count: 13
 ---
 
@@ -38,16 +38,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Changed in 1992: Unix/RDBMS contenders now lead TPC-A price-performance `[ps=5]` — [[study-tpc2-92-c2a45c]]
-- Early price-performance leader; overtaken by DEC, HP, IBM by 1992 `[ps=4]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
-- SMP is today's most prevalent hardware architecture `[ps=4]` — [[study-informdsa-9f8bcf]]
-- Many microprocessors; lots of memory; fast I/O buses; intelligent controllers; Unix `[ps=4]` — [[study-informdsa-9f8bcf]]
-- Client-Server implementations surging vs mainframe; 449 vs 210 planned `[ps=4]` — [[study-informix-dsa-presentation-2-8d5fa3]]
 - Contenders have sufficiently improved software efficiencies to support terminal user counts demanded by high-end TPC-A throughput `[ps=4]` — [[study-tpc2-92-c2a45c]]
-- Only in 1990s has Unix emerged as practical and reliable for commercial applications `[ps=3]` — [[study-informix-dsa-presentation-2-8d5fa3]]
 - Unix/RDBMS competition will more often run TPC-A (three reasons given) `[ps=2]` — [[study-tpc2-92-c2a45c]]
 - Led TPC-A price-performance below $10K/TPS-A in Q1 1992 `[ps=0]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 - Led TPC-A price-performance in Q1 1992 `[ps=0]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 - Both HP and Compaq offer Unix server lines; overlap area `[ps=0]` — [[study-hp-compaq-kastner-insight1-a5a4e0]]
 - Unix/RDBMS hot boxes were surprisingly missing from 1991's TPC-A price-performance leadership list `[ps=0]` — [[study-tpc2-92-c2a45c]]
 - unknown `[ps=0]` — [[study-tpc2-92-c2a45c]]
+- Early price-performance leader; overtaken by DEC, HP, IBM by 1992 `[ps=-1]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
+- SMP is today's most prevalent hardware architecture `[ps=-1]` — [[study-informdsa-9f8bcf]]
+- Many microprocessors; lots of memory; fast I/O buses; intelligent controllers; Unix `[ps=-1]` — [[study-informdsa-9f8bcf]]
+- Client-Server implementations surging vs mainframe; 449 vs 210 planned `[ps=-1]` — [[study-informix-dsa-presentation-2-8d5fa3]]
+- Only in 1990s has Unix emerged as practical and reliable for commercial applications `[ps=-1]` — [[study-informix-dsa-presentation-2-8d5fa3]]
 - 124 TPS on Sequent large minicomputer — [[study-debit-credit-ibm-dec-1988-2-2fc147]]

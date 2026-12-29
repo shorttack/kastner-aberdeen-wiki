@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Hewlett-Packard (acquired November 2006, $4.5B); became HP Software division"
 years_active: "Deferred Review"
 occurrence_count: 6
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -33,7 +33,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- One of largest and most successful testing solution suppliers; LoadRunner for web/client-server load testing; needs better cross-product integration and common repository `[ps=4]` — [[study-develo~1-d25652]]
-- Cross-platform testing strategy with Unix and Windows support; WinRunner product `[ps=3]` — [[study-aberdeen-1996-sqa-suite-50-automated-testing]]
+- One of largest and most successful testing solution suppliers; LoadRunner for web/client-server load testing; needs better cross-product integration and common repository `[ps=5]` — [[study-develo~1-d25652]]
 - Supports Unix, Linux, and Microsoft Windows Server `[ps=0]` — [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]]
 - Primary competitor for cross-platform automated testing `[ps=0]` — [[study-qacenter-automated-software-quality-from-start-to--b7003b]]
+- Cross-platform testing strategy with Unix and Windows support; WinRunner product `[ps=-1]` — [[study-aberdeen-1996-sqa-suite-50-automated-testing]]

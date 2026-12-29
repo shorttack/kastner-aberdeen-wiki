@@ -12,7 +12,7 @@ status: "active"
 successor: ""
 years_active: "1980s-present"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- ahead of Oracle and Sybase in MP support `[ps=2]` — [[study-datamation-informix-dsa-ad-aberdeen-cite-a9f18d]]
+- ahead of Oracle and Sybase in MP support `[ps=3]` — [[study-datamation-informix-dsa-ad-aberdeen-cite-a9f18d]]

@@ -12,7 +12,7 @@ status: "active"
 successor: "Deferred Review"
 years_active: "1955-present"
 occurrence_count: 7
-prescience_max: 3.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -35,6 +35,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- incredibly invested in success `[ps=3]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]
+- incredibly invested in success `[ps=5]` — [[study-informationweek-tablet-pc-microsoft-kast-72320d]]
 - By the end of 2003, one-third to half of all laptops sold will be Tablet PCs. It's difficult to estimate exactly how quickly the Tablet will be adopted, but the standard laptop components and ability to run Windows applications without modification make it incredibly easy and cost-effective for any business to move from laptops to Tablet PCs. `[ps=1]` — [[study-tablet-offers-high-risk-high-reward-port-7cf9f8]]
 - In an early-1990s fireside talk at Hood Canal, Bill Gates called Oracle a good partner. Kastner came away believing Microsoft had low enterprise aspirations beyond a large market for departmental systems. — [[study-2026-kastner-microsoft-accidental-empire]]

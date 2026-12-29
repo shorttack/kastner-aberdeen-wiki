@@ -19,8 +19,8 @@ relevance: "medium"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.15
+prescience_max: 4.0
+prescience_mean: 3.05
 prescience_obs_count: 30
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-025] AS/400 division is IBM's most profitable hardware division; IBM will be supporting AS/400 for a significant time to come; resellers and software developers still working on new products `[ps=5]`
-- [OBS-026] AS/400 evolved to iSeries (2000), System i (2006), IBM Power Systems running IBM i (2008-present); still actively used and developed in 2026 — 30+ years after this prediction; prediction proved highly accurate `[ps=5]`
-- [OBS-003] Installed base declining at a rate in excess of 20% per year; even third-parties finding support less profitable `[ps=4]`
-- [OBS-011] Entry level AS/400 around $8,000; initially comparable to Advanced 36 but may need larger configuration due to SSP Environment performance degradation `[ps=4]`
-- [OBS-013] OS/400 Version 3 Release 6 and Version 3 Release 7 are Year 2000 compliant; growing number of AS/400 applications also Year 2000 compliant `[ps=4]`
-- [OBS-021] PC-LAN migration may be appropriate for those automating for the first time; it is not practical for System/36 owners who cannot afford to build new IT infrastructure from scratch `[ps=4]`
-- [OBS-022] Majority of System/36 owners prefer NOT to migrate due to high satisfaction with stable platform; yet universally say 'it is time to move' due to external support ecosystem collapse `[ps=4]`
-- [OBS-024] IBM withdrew Advanced 36 from marketing by 2000; Advanced/36 Machine support removed in OS/400 V4R5; System/36 owners who migrated to Advanced 36 then migrated to AS/400 as predicted; prediction proved accurate `[ps=4]`
-- [OBS-030] System/36 hardware design and operating system underlying architecture is over 20 years old; has natural limitations compared to more modern systems `[ps=4]`
-- [OBS-012] AS/400 can function as application server, PC server (with data auto-inserted into PC spreadsheets), printer server, fax server, Internet gateway, and data warehouse `[ps=3]`
-- [OBS-014] Most System/36 applications will become dysfunctional well before January 1, 2000 — forecasting and planning use future dates starting years ahead; SSP Year 2000 compliant apps very hard to find `[ps=3]`
-- [OBS-023] Aberdeen recommends migrating to Advanced 36 within 12 months then planning for eventual move to OS/400 for Year 2000 compliant applications `[ps=3]`
-- [OBS-028] Y2K compliance deadline proved real; System/36 installed base dropped to near zero by 2000; IBM's 90%+ migration rate to AS/400 solutions validated both the urgency and Aberdeen's migration recommendation `[ps=3]`
-- [OBS-015] Priority #1 for System/36 owners; Advanced 36 rated Best, AS/400 Acceptable, PC-LAN Unacceptable `[ps=2]`
-- [OBS-017] Priority #3; Advanced 36 rated Best (1-day migration via TDL), AS/400 Acceptable, PC-LAN Unacceptable (cannot reuse any S/36 skills or data) `[ps=2]`
-- [OBS-018] Priority #4; Advanced 36 rated Best (same apps, same users, max 3-day cutover), AS/400 Acceptable, PC-LAN Unacceptable (all new processes) `[ps=2]`
-- [OBS-019] Priority #5; AS/400 rated Best (multi-billion dollar IBM division), Advanced 36 Acceptable (IBM direct support), PC-LAN Unacceptable (local dealers, hourly billing, no accountability) `[ps=2]`
-- [OBS-020] Advanced 36 is clearly the best choice for the vast majority of current System/36 owners; all former System/36 owners interviewed who chose Advanced 36 were extremely happy `[ps=2]`
-- [OBS-027] Most System/36 applications will become dysfunctional well before January 1, 2000 due to two-digit year fields and forecasting date ranges `[ps=2]`
-- [OBS-016] Priority #2; Advanced 36 rated Best, AS/400 Acceptable, PC-LAN Unacceptable `[ps=1]`
+- [OBS-023] Aberdeen recommends migrating to Advanced 36 within 12 months then planning for eventual move to OS/400 for Year 2000 compliant applications `[ps=4]`
+- [OBS-025] AS/400 division is IBM's most profitable hardware division; IBM will be supporting AS/400 for a significant time to come; resellers and software developers still working on new products `[ps=4]`
+- [OBS-019] Priority #5; AS/400 rated Best (multi-billion dollar IBM division), Advanced 36 Acceptable (IBM direct support), PC-LAN Unacceptable (local dealers, hourly billing, no accountability) `[ps=3.5]`
+- [OBS-015] Priority #1 for System/36 owners; Advanced 36 rated Best, AS/400 Acceptable, PC-LAN Unacceptable `[ps=3]`
+- [OBS-016] Priority #2; Advanced 36 rated Best, AS/400 Acceptable, PC-LAN Unacceptable `[ps=3]`
+- [OBS-017] Priority #3; Advanced 36 rated Best (1-day migration via TDL), AS/400 Acceptable, PC-LAN Unacceptable (cannot reuse any S/36 skills or data) `[ps=3]`
+- [OBS-018] Priority #4; Advanced 36 rated Best (same apps, same users, max 3-day cutover), AS/400 Acceptable, PC-LAN Unacceptable (all new processes) `[ps=3]`
+- [OBS-020] Advanced 36 is clearly the best choice for the vast majority of current System/36 owners; all former System/36 owners interviewed who chose Advanced 36 were extremely happy `[ps=3]`
+- [OBS-021] PC-LAN migration may be appropriate for those automating for the first time; it is not practical for System/36 owners who cannot afford to build new IT infrastructure from scratch `[ps=3]`
+- [OBS-030] System/36 hardware design and operating system underlying architecture is over 20 years old; has natural limitations compared to more modern systems `[ps=3]`
+- [OBS-014] Most System/36 applications will become dysfunctional well before January 1, 2000 — forecasting and planning use future dates starting years ahead; SSP Year 2000 compliant apps very hard to find `[ps=1]`
 - [OBS-001] Declined from approximately 87,000 sites (1992) to projected 42,000 sites (1996) — decline of more than 50% in four years `[ps=0]`
 - [OBS-002] Over 90% of System/36 sites that migrated in 1995 moved to AS/400 solutions — mainly the Advanced 36 `[ps=0]`
 - [OBS-004] Hardware: $24,125; Systems software: $9,690; Basic accounting package: ~$12,500 (additional) `[ps=0]`
 - [OBS-005] Hardware: $40,875; Systems software: $15,040; Basic accounting package: $22,500 `[ps=0]`
 - [OBS-006] $10,000 per year to manage, maintain, and upgrade a Windows NT Server + $1,000 per year for each attached PC `[ps=0]`
+- [OBS-007] $9,800 to $21,000 depending on model and additional peripherals; all existing System/36 applications run without modification `[ps=0]`
+- [OBS-008] Maintenance reduced from ~$330/month for larger System/36s to ~$95/month for even larger Advanced 36s (including internal storage) `[ps=0]`
+- [OBS-009] Advanced 36 runs batch processing jobs 8-10 times faster than System/36 — described as System/36 on steroids `[ps=0]`
+- [OBS-010] Average of one day to migrate from System/36 to Advanced 36 using IBM Transition Data Link (TDL); TDL transfers data at 45MB per hour `[ps=0]`
+- [OBS-029] Advanced 36 detects potential problems before they occur and automatically reports to system manager requesting IBM service call scheduling `[ps=0]`
+- [OBS-003] Installed base declining at a rate in excess of 20% per year; even third-parties finding support less profitable `[ps=-1]`
+- [OBS-011] Entry level AS/400 around $8,000; initially comparable to Advanced 36 but may need larger configuration due to SSP Environment performance degradation `[ps=-1]`
+- [OBS-012] AS/400 can function as application server, PC server (with data auto-inserted into PC spreadsheets), printer server, fax server, Internet gateway, and data warehouse `[ps=-1]`
+- [OBS-013] OS/400 Version 3 Release 6 and Version 3 Release 7 are Year 2000 compliant; growing number of AS/400 applications also Year 2000 compliant `[ps=-1]`

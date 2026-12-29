@@ -16,11 +16,11 @@ source_file: "SYSTEM~1.DOC"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.93
+prescience_mean: 4.31
 prescience_obs_count: 24
 ---
 
@@ -53,27 +53,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Framework acceptance will spread but leave plenty of market for best-of-breed `[ps=5]`
+- [OBS-002] Framework vs. Best-of-Breed `[ps=5]`
 - [OBS-008] SLA adoption proliferation creates market for innovative point solutions `[ps=5]`
-- [OBS-010] majority from third parties; almost all large enterprises augment with home-grown customization `[ps=5]`
-- [OBS-011] few enterprises deploy large-scale management without third-party planning and implementation `[ps=4]`
-- [OBS-015] senior IS managers and CIOs for enterprise-wide; LOB managers for narrow products `[ps=4]`
-- [OBS-016] aggressive and innovative product assaults on aging installed base of previous-generation solutions `[ps=4]`
-- [OBS-017] facing limitations as networks evolve rapidly `[ps=4]`
-- [OBS-018] 99%+ as minimum standard of acceptable service `[ps=4]`
-- [OBS-019] four levels: none / screen-level / event-level / business-centric `[ps=4]`
+- [OBS-017] facing limitations as networks evolve rapidly `[ps=5]`
+- [OBS-006] Framework acceptance will spread but leave plenty of market for best-of-breed `[ps=4]`
+- [OBS-009] AI pattern recognition first in network management then systems and application management `[ps=4]`
 - [OBS-020] requires massive cultural changes not just additional technology `[ps=4]`
 - [OBS-021] critical for success; no supplier can be all things to all organizations `[ps=4]`
-- [OBS-023] SPECTRUM network management; Best-of-Breed `[ps=3]`
-- [OBS-024] OMEGAMON application performance management; Best-of-Breed `[ps=3]`
-- [OBS-014] increasingly price insensitive at high end `[ps=2]`
+- [OBS-016] aggressive and innovative product assaults on aging installed base of previous-generation solutions `[ps=3.5]`
 - [OBS-001] ~20% `[ps=0]`
-- [OBS-002] Framework vs. Best-of-Breed `[ps=0]`
 - [OBS-003] co-leader of Framework camp `[ps=0]`
 - [OBS-004] co-leader of Framework camp `[ps=0]`
 - [OBS-005] leader of Best-of-Breed camp `[ps=0]`
 - [OBS-007] application management `[ps=0]`
 - [OBS-012] suitability to task `[ps=0]`
 - [OBS-013] effective integration, time to value, professional services, product vision `[ps=0]`
+- [OBS-014] increasingly price insensitive at high end `[ps=0]`
 - [OBS-022] PATROL; Best-of-Breed camp `[ps=0]`
-- [OBS-009] AI pattern recognition first in network management then systems and application management `[ps=-1]`
+- [OBS-010] majority from third parties; almost all large enterprises augment with home-grown customization `[ps=-1]`
+- [OBS-011] few enterprises deploy large-scale management without third-party planning and implementation `[ps=-1]`
+- [OBS-015] senior IS managers and CIOs for enterprise-wide; LOB managers for narrow products `[ps=-1]`
+- [OBS-018] 99%+ as minimum standard of acceptable service `[ps=-1]`
+- [OBS-019] four levels: none / screen-level / event-level / business-centric `[ps=-1]`
+- [OBS-023] SPECTRUM network management; Best-of-Breed `[ps=-1]`
+- [OBS-024] OMEGAMON application performance management; Best-of-Breed `[ps=-1]`

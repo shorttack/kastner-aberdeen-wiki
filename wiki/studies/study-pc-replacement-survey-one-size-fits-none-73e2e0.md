@@ -16,11 +16,11 @@ source_file: "PC-Replacement-Survey-One-Size-Fits-None-Peter-Kastner-PC-Replacem
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.71
+prescience_mean: 4.67
 prescience_obs_count: 11
 ---
 
@@ -51,14 +51,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] Judging by Intel's buoyant Q3 guidance and capacity-driven memory price increases in the past couple of months, it's fair to say the buying drought of the past couple of years is fading away. `[ps=5]`
-- [OBS-006] About 43% of desktops and 54% of laptops are replaced with a philosophy of 'when the need is justified', 'when they break', or 'when a new application requires it'. `[ps=4]`
-- [OBS-008] Get rid of those Windows 9x and NT liabilities before the software breaks for good, probably with a virus or worm attack. `[ps=4]`
-- [OBS-009] Those who replace PCs on a catch-as-catch-can basis also experience higher costs of ownership, according to my research, due to higher support costs. The TCO gap will widen further as the benefits of stable image platforms are not attained by this class. `[ps=4]`
-- [OBS-007] The schedule is 36 months (desktops), converging with ~42 months for laptops. `[ps=3]`
-- [OBS-010] Industries with the stingiest Yankees are healthcare and retail. Manufacturing is around the average, and financial services and - gasp - governments are least likely to wait for something to go wrong. `[ps=3]`
-- [OBS-011] Global corporate PC spending recovered strongly 2004-2007; 3-year replacement cycle became the de facto corporate standard through the 2010s. `[ps=3]`
+- [OBS-008] Get rid of those Windows 9x and NT liabilities before the software breaks for good, probably with a virus or worm attack. `[ps=5]`
+- [OBS-009] Those who replace PCs on a catch-as-catch-can basis also experience higher costs of ownership, according to my research, due to higher support costs. The TCO gap will widen further as the benefits of stable image platforms are not attained by this class. `[ps=5]`
+- [OBS-005] Judging by Intel's buoyant Q3 guidance and capacity-driven memory price increases in the past couple of months, it's fair to say the buying drought of the past couple of years is fading away. `[ps=4]`
 - [OBS-001] By Peter Kastner, the Aberdeen Group (InternetWeek); EVP and Chief Research Officer for the Consumer Digital Technology Practice at Aberdeen Group. `[ps=0]`
 - [OBS-002] Aberdeen/InternetWeek survey completed by over 250 readers managing about 750,000 business PCs; top-10 respondents manage over 550,000 users. `[ps=0]`
 - [OBS-003] Six deals of 10,000+ PCs totaling 70,000 PCs were done in the last twelve months. `[ps=0]`
 - [OBS-004] Three companies are now buying 30,000 PCs each and another handful of big orders bring the forward-looking total to 160,000. `[ps=0]`
+- [OBS-006] About 43% of desktops and 54% of laptops are replaced with a philosophy of 'when the need is justified', 'when they break', or 'when a new application requires it'. `[ps=-1]`
+- [OBS-007] The schedule is 36 months (desktops), converging with ~42 months for laptops. `[ps=-1]`
+- [OBS-010] Industries with the stingiest Yankees are healthcare and retail. Manufacturing is around the average, and financial services and - gasp - governments are least likely to wait for something to go wrong. `[ps=-1]`
+- [OBS-011] Global corporate PC spending recovered strongly 2004-2007; 3-year replacement cycle became the de facto corporate standard through the 2010s. `[ps=-1]`

@@ -16,11 +16,11 @@ source_file: "IBMfinal1-3.ppt"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 3.4
+prescience_mean: null
 prescience_obs_count: 16
 ---
 
@@ -53,11 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] IBM Goals: (1) drive deal flow via improved/qualified leads; (2) increase deal size via fact-based value impact proof points; (3) create pull-through for additional services; (4) detail fact-based differentiation for Procurement services; (5) provide field teams with actionable research and frameworks. `[ps=4]`
-- [OBS-004] Supply Chain/Fulfillment research agenda: Next Generation Order Fulfillment Benchmark (Q2), Postponement Strategies (Q2), Warehouse Management (Q2), Outsourced Manufacturing Strategies Benchmark (Q3), Transportation Management (Q3), Performance Management in Fulfillment Benchmark (Q3). `[ps=4]`
-- [OBS-006] Aberdeen Lifecycle Research Services cycle: Create Awareness (Customer Success Case Studies, Center of Excellence Sponsor, Speaking Engagements, Installed Base Research, Benchmarking, valuechainaccess, AOCS, Prospect Symposiums) → Create Demand → Accelerate Sales → Expand Customers. `[ps=4]`
 - [OBS-015] ERA definition: sponsored collaborative business-oriented research in partnership with widely-recognized industry media outlets having high decision-maker profile; used to capture leads, educate customers/partners/investors, and position vendors for market recognition. `[ps=4]`
-- [OBS-016] Aberdeen tagline: 'The trusted advisor to the Global 5000 and their solution providers for technology-driven business value, insight, and impact.' `[ps=1]`
+- [OBS-016] Aberdeen tagline: 'The trusted advisor to the Global 5000 and their solution providers for technology-driven business value, insight, and impact.' `[ps=4]`
 - [OBS-002] Supply Management Q1-Q2 research agenda: Procurement Outsourcing Benchmark (Q1), Spend Category Management — Contract Labor (Q1) and Travel (Q2), Strategic Sourcing in Retail (Q2), Best Practices in Contract Management (Q2). `[ps=0]`
 - [OBS-003] Joint workshop proposed: 'On Demand Supply Management: Accelerating and Achieving Value in Supply Relationships' in conjunction with ISM Conference in May. `[ps=0]`
 - [OBS-005] Aberdeen-IBM pricing: 10 program sponsorships @ $250K + 10 case studies @ $250K + joint On Demand Supply Management workshop @ $25K, bundled at $125K total to IBM (discount off $525K list). `[ps=0]`
@@ -69,3 +66,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] Testimonial — Brian Desmond, Sr. Marketing Director: 'Aberdeen's lead-generation programs are of high value. We can map two closed deals this year directly to these programs.' `[ps=0]`
 - [OBS-013] Fortune 100 Service Provider: of ~2,000 Aberdeen leads, ~20% solid; of those, 17% A-leads actively evaluating, 33% B-leads exploratory. `[ps=0]`
 - [OBS-014] Glen Kazerman, SVP Sales & Marketing: of one Aberdeen report sponsored in a year, 25% of leads entered pipeline and at least 3 closed deals directly attributed. `[ps=0]`
+- [OBS-001] IBM Goals: (1) drive deal flow via improved/qualified leads; (2) increase deal size via fact-based value impact proof points; (3) create pull-through for additional services; (4) detail fact-based differentiation for Procurement services; (5) provide field teams with actionable research and frameworks. `[ps=-1]`
+- [OBS-004] Supply Chain/Fulfillment research agenda: Next Generation Order Fulfillment Benchmark (Q2), Postponement Strategies (Q2), Warehouse Management (Q2), Outsourced Manufacturing Strategies Benchmark (Q3), Transportation Management (Q3), Performance Management in Fulfillment Benchmark (Q3). `[ps=-1]`
+- [OBS-006] Aberdeen Lifecycle Research Services cycle: Create Awareness (Customer Success Case Studies, Center of Excellence Sponsor, Speaking Engagements, Installed Base Research, Benchmarking, valuechainaccess, AOCS, Prospect Symposiums) → Create Demand → Accelerate Sales → Expand Customers. `[ps=-1]`

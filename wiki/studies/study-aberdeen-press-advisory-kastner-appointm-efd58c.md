@@ -53,8 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] Kastner was the first analyst to predict the emergence of transaction processing at the workgroup level — a trend that will shake up many of the established suppliers `[ps=4]`
 - [OBS-003] Transaction processing is growing faster than enterprises can cope with it, particularly as they distribute computing throughout their organizations `[ps=4]`
+- [OBS-002] Kastner was the first analyst to predict the emergence of transaction processing at the workgroup level — a trend that will shake up many of the established suppliers `[ps=3]`
 - [OBS-001] Named Vice President, Board Member, and general manager of new Aberdeen Transaction Services unit; December 5 1988 `[ps=0]`
 - [OBS-004] Aberdeen Group President; personal beat = financial / industry-trends / IBM / supercomputers / technical computing `[ps=0]`
 - [OBS-005] Aberdeen Executive Vice President; personal beat = midrange/IBM, DEC, H-P, etc., software companies, distributed architectures `[ps=0]`

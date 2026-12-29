@@ -19,7 +19,7 @@ relevance: "low"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
+prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 5
 ---
@@ -53,8 +53,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] Vitria's BPA vision aligns with our recent primary research: getting to process excellence by traditional means requires complex, custom, and costly integration of applications `[ps=4]`
-- [OBS-002] Buyers believe an SOA stack is the right integration strategy for the future `[ps=4]`
-- [OBS-003] Users want better and more timely views into their business processes `[ps=4]`
+- [OBS-001] Vitria's BPA vision aligns with our recent primary research: getting to process excellence by traditional means requires complex, custom, and costly integration of applications `[ps=3]`
 - [OBS-005] SOA stack is the right integration strategy for the future `[ps=3]`
 - [OBS-004] Goodyear, BP, ALLTEL, KPMG/BearingPoint, MasterBrand, SureWest cited as customers/partners `[ps=0]`
+- [OBS-002] Buyers believe an SOA stack is the right integration strategy for the future `[ps=-1]`
+- [OBS-003] Users want better and more timely views into their business processes `[ps=-1]`

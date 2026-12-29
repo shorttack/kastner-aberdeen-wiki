@@ -12,7 +12,7 @@ era: "1991-1997"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 3.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- obsolete; replaced by OCX/ActiveX/COM in 1996 `[ps=3]` — [[study-aberdeen-1995-progress-software-profile]]
 - OLE2, VBX, Browser, Combo-box, Print dialog, 3-D support `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
+- obsolete; replaced by OCX/ActiveX/COM in 1996 `[ps=-1]` — [[study-aberdeen-1995-progress-software-profile]]

@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "Emerging"
 lifecycle_current: "Dominant"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Rapid adoption of Internet technologies simultaneously creates opportunities and risks `[ps=4]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
+- Rapid adoption of Internet technologies simultaneously creates opportunities and risks `[ps=5]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]

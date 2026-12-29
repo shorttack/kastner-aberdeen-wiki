@@ -12,7 +12,7 @@ era: "1995-2003"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Modular plug-in, database-centric, geographically dispersed; Oracle or Sybase backend `[ps=4]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
-- Authentication, payment processing, order management, shipping/tax calculation, digital goods fulfillment `[ps=4]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
-- AT&T named as industry-leading CSP using Open Market products `[ps=2]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
+- Modular plug-in, database-centric, geographically dispersed; Oracle or Sybase backend `[ps=-1]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
+- AT&T named as industry-leading CSP using Open Market products `[ps=-1]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
+- Authentication, payment processing, order management, shipping/tax calculation, digital goods fulfillment `[ps=-1]` — [[study-aberdeen-1996-open-market-web-based-commerce]]

@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - AIX 7.3 released 2022; actively maintained; AIX on POWER10 current 2026 `[ps=5]` — [[study-2026-kastner-ibm-longitudinal]]
-- professional_services_pull_through `[ps=3]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
-- Not highly stable according to user reports; major reason few large enterprises deployed large RS/6000 counts; new Toronto AIX development center expected to produce more stable AIX/6000 before end 1993 `[ps=-1]` — [[study-1993-hercules-sap-28344a]]
+- Not highly stable according to user reports; major reason few large enterprises deployed large RS/6000 counts; new Toronto AIX development center expected to produce more stable AIX/6000 before end 1993 `[ps=3]` — [[study-1993-hercules-sap-28344a]]
+- professional_services_pull_through `[ps=-1]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]

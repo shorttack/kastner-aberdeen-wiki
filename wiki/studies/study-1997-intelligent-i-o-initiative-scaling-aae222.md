@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.33
+prescience_mean: 4.0
 prescience_obs_count: 15
 ---
 
@@ -55,18 +55,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] I2O failed to achieve broad adoption; I2O SIG dissolved; standard abandoned by early 2000s `[ps=5]`
-- [OBS-005] I2O-Ready never became a mainstream procurement criterion; label disappeared from server specifications by 2002 `[ps=5]`
+- [OBS-007] Demand for device driver portability and intelligent distributed I/O processing drives I2O development `[ps=5]`
 - [OBS-008] PCI bus bandwidth is insufficient for high-performance server I/O workloads `[ps=5]`
-- [OBS-012] Windows 2000 included limited I2O support but it was not widely used; Windows XP/Server 2003 effectively dropped I2O `[ps=5]`
-- [OBS-015] IA-64 (Itanium) failed to achieve mainstream server adoption; I2O IA-64 relevance never materialized `[ps=5]`
-- [OBS-009] PCI-Express (PCIe) released 2004 with dramatically higher bandwidth; solved problem I2O tried to address `[ps=4]`
-- [OBS-013] Novell NetWare 5 (1998) included I2O support and was the primary OS where I2O achieved any adoption `[ps=4]`
-- [OBS-007] Demand for device driver portability and intelligent distributed I/O processing drives I2O development `[ps=3]`
-- [OBS-002] I2O will be an important functional capability for servers in the near future `[ps=1]`
-- [OBS-004] Acquiring I2O-Ready should be a requirement for IS planners upgrading OS or buying new Intel servers `[ps=1]`
-- [OBS-011] Windows OS upgrades cited as I2O adoption driver; next releases or service patches will support I2O `[ps=1]`
-- [OBS-014] I2O is the key enabler for I/O on IA-64 platforms; develop drivers now for IA-64 compatibility `[ps=1]`
+- [OBS-002] I2O will be an important functional capability for servers in the near future `[ps=4]`
+- [OBS-004] Acquiring I2O-Ready should be a requirement for IS planners upgrading OS or buying new Intel servers `[ps=2]`
 - [OBS-001] Leading Intel server suppliers now shipping I2O-Ready products `[ps=0]`
 - [OBS-006] Steering committee includes 3Com Compaq HP Intel Microsoft NetFRAME Novell Symbios Logic `[ps=0]`
 - [OBS-010] I2O separates OS-specific Module Service Module (OSM) from device Hardware Device Module (HDM) `[ps=0]`
+- [OBS-014] I2O is the key enabler for I/O on IA-64 platforms; develop drivers now for IA-64 compatibility `[ps=0]`
+- [OBS-003] I2O failed to achieve broad adoption; I2O SIG dissolved; standard abandoned by early 2000s `[ps=-1]`
+- [OBS-005] I2O-Ready never became a mainstream procurement criterion; label disappeared from server specifications by 2002 `[ps=-1]`
+- [OBS-009] PCI-Express (PCIe) released 2004 with dramatically higher bandwidth; solved problem I2O tried to address `[ps=-1]`
+- [OBS-011] Windows OS upgrades cited as I2O adoption driver; next releases or service patches will support I2O `[ps=-1]`
+- [OBS-012] Windows 2000 included limited I2O support but it was not widely used; Windows XP/Server 2003 effectively dropped I2O `[ps=-1]`
+- [OBS-013] Novell NetWare 5 (1998) included I2O support and was the primary OS where I2O achieved any adoption `[ps=-1]`
+- [OBS-015] IA-64 (Itanium) failed to achieve mainstream server adoption; I2O IA-64 relevance never materialized `[ps=-1]`

@@ -25,10 +25,10 @@ prescience_obs_count: 8
 ## Top observations
 
 - Backup/restore will go from commodity to strategic capability `[ps=5]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
-- First-mover; ½ to 1-year technology lead `[ps=4]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
-- Compaq's acquisition of DEC in June 1998 effectively ended NonStop VLDB product development and marketing as predicted. `[ps=4]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
-- High-end Unix or cost-effective Windows NT `[ps=3]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
+- 1.5 TB/hour (with 1-2 additional TLIOP channels) `[ps=4]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
 - 400–750 GB/hour `[ps=0]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
 - 3-16% in tests `[ps=0]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
-- 1.5 TB/hour (with 1-2 additional TLIOP channels) `[ps=0]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
 - Oracle, Informix, Sybase, Microsoft SQL Server, SAP R/3 `[ps=0]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
+- High-end Unix or cost-effective Windows NT `[ps=-1]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
+- First-mover; ½ to 1-year technology lead `[ps=-1]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
+- Compaq's acquisition of DEC in June 1998 effectively ended NonStop VLDB product development and marketing as predicted. `[ps=-1]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]

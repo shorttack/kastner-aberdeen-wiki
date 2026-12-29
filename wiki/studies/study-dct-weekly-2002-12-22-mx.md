@@ -16,11 +16,11 @@ source_file: "PC Deals December 22 Update.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 4.0
-prescience_mean: null
+prescience_mean: 2.88
 prescience_obs_count: 11
 ---
 
@@ -48,8 +48,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-009] Kastner predicts excellent post-Christmas bargains for those who wait until December 26; best opportunities Thursday through Saturday `[ps=4]`
-- [OBS-003] Sony doing well because consumers are falling for the Memory Stick ploy: PCs with media readers compatible with Sony's proprietary flash memory, also fitting digital cameras and camcorders `[ps=3]`
+- [OBS-010] Pitiful number of retail deals the week of December 22; PC Deals expects mid-week flyers to appear advertising beginning of post-Christmas sales `[ps=3.5]`
 - [OBS-011] Many retailers offer best-price guarantees this holiday season; Blockbuster guarantees movie prices; Target same for electronics; reduces need to shop around for popular media items `[ps=3]`
+- [OBS-003] Sony doing well because consumers are falling for the Memory Stick ploy: PCs with media readers compatible with Sony's proprietary flash memory, also fitting digital cameras and camcorders `[ps=1]`
 - [OBS-001] Dell partially reduced recent price hikes; Dimension 4550 with P4 2.4 GHz is $149 less expensive than last week at just under $1,200; still far from pre-Thanksgiving pricing `[ps=0]`
 - [OBS-002] Dell: free shipping and memory upgrade; not enough to bring prices to prior levels `[ps=0]`
 - [OBS-004] Circuit City: $100 gift card on AMD desktop and notebook purchases `[ps=0]`
@@ -57,4 +58,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-006] Best Buy: no interest until 2004 on $299+ purchases; $200 off any P4 or AMD Athlon computer with purchase of digital camera, camcorder, or gaming console `[ps=0]`
 - [OBS-007] Staples: upgrade to Windows XP Pro for $25 with PC purchase `[ps=0]`
 - [OBS-008] Staples: Verbatim DVD+RW/R and CD-RW drive for $200, about $100 less than the going price for DVD writers `[ps=0]`
-- [OBS-010] Pitiful number of retail deals the week of December 22; PC Deals expects mid-week flyers to appear advertising beginning of post-Christmas sales `[ps=0]`

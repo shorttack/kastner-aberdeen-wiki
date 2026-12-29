@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: 5.0
-prescience_mean: 3.62
+prescience_max: 4.0
+prescience_mean: 3.5
 prescience_obs_count: 24
 ---
 
@@ -49,27 +49,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-019] Windows NT/2000 eventually dominated enterprise; Microsoft addressed stability issues via service packs and Windows 2000 `[ps=5]`
-- [OBS-020] OS/2 is being abandoned despite operational stability `[ps=5]`
-- [OBS-021] IBM ended OS/2 support in 2006 `[ps=5]`
-- [OBS-024] Windows Server dominated enterprise by early 2000s; NT 4.0 succeeded by Windows 2000/2003 `[ps=5]`
-- [OBS-011] Cache management, referential integrity, replication, messaging, log management, SQL debugging tools all viewed as inadequate `[ps=4]`
-- [OBS-015] Exodus of skilled engineers; replaced by junior staff `[ps=4]`
-- [OBS-022] Concern over Year 2000 (Y2K) compliance of SQL Server `[ps=4]`
-- [OBS-023] Microsoft selling NT as a loss-leader to gain enterprise market share `[ps=4]`
-- [OBS-012] Unable to service more than modest numbers of end-users; increasing domain engine count required `[ps=3]`
-- [OBS-017] Business executives should define requirements; IS executives should determine implementation `[ps=3]`
-- [OBS-008] Frequent database crashes requiring hours or days to rebuild `[ps=2]`
-- [OBS-016] Business executives dictated both WHAT and HOW of IT implementation `[ps=2]`
-- [OBS-003] 2-3 reboots per day minimum (most stable workstations) `[ps=1]`
+- [OBS-009] More frequent than desired or expected; time-consuming recovery `[ps=4]`
+- [OBS-018] 1995 business decision likely to have material impact on operations and bottom line in 1998 `[ps=4]`
+- [OBS-010] Poor; known bugs unfixed across three micro-revisions `[ps=3]`
+- [OBS-011] Cache management, referential integrity, replication, messaging, log management, SQL debugging tools all viewed as inadequate `[ps=3]`
 - [OBS-001] -33% (one-third decrease in performance) `[ps=0]`
 - [OBS-002] +50% (fifty-percent increase in management costs) `[ps=0]`
 - [OBS-004] 70% complete; remaining 30% considered extremely difficult `[ps=0]`
 - [OBS-005] 35,000 `[ps=0]`
 - [OBS-006] 12,000 `[ps=0]`
 - [OBS-007] 5,000 `[ps=0]`
-- [OBS-009] More frequent than desired or expected; time-consuming recovery `[ps=0]`
-- [OBS-010] Poor; known bugs unfixed across three micro-revisions `[ps=0]`
 - [OBS-013] Random packet drops, router timeouts, garbage packet congestion; cause unidentifiable `[ps=0]`
 - [OBS-014] Monthly customer service level reports suspended due to embarrassment `[ps=0]`
-- [OBS-018] 1995 business decision likely to have material impact on operations and bottom line in 1998 `[ps=0]`
+- [OBS-015] Exodus of skilled engineers; replaced by junior staff `[ps=0]`
+- [OBS-017] Business executives should define requirements; IS executives should determine implementation `[ps=0]`
+- [OBS-003] 2-3 reboots per day minimum (most stable workstations) `[ps=-1]`
+- [OBS-008] Frequent database crashes requiring hours or days to rebuild `[ps=-1]`
+- [OBS-012] Unable to service more than modest numbers of end-users; increasing domain engine count required `[ps=-1]`
+- [OBS-016] Business executives dictated both WHAT and HOW of IT implementation `[ps=-1]`
+- [OBS-019] Windows NT/2000 eventually dominated enterprise; Microsoft addressed stability issues via service packs and Windows 2000 `[ps=-1]`
+- [OBS-020] OS/2 is being abandoned despite operational stability `[ps=-1]`
+- [OBS-021] IBM ended OS/2 support in 2006 `[ps=-1]`
+- [OBS-022] Concern over Year 2000 (Y2K) compliance of SQL Server `[ps=-1]`
+- [OBS-023] Microsoft selling NT as a loss-leader to gain enterprise market share `[ps=-1]`
+- [OBS-024] Windows Server dominated enterprise by early 2000s; NT 4.0 succeeded by Windows 2000/2003 `[ps=-1]`

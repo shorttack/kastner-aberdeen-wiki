@@ -25,8 +25,8 @@ prescience_obs_count: 6
 ## Top observations
 
 - Very easy business case; presenters spend more time at jobs, less on airplanes; training has longer shelf life via recording/rebroadcast `[ps=5]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- Full training schedule/registration; breakout sessions; testing/scoring; SCORM support; re-broadcast `[ps=4]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
-- Rolling out April 2002 to address considerable internal training market `[ps=4]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
 - training-schedule-registration `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - test-building-scoring `[ps=0]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
 - WebEx Training Center launched April 2002 as predicted `[ps=0]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]
+- Full training schedule/registration; breakout sessions; testing/scoring; SCORM support; re-broadcast `[ps=-1]` — [[study-2002-webex--taking-conferencing-to-the-summit-05f195]]
+- Rolling out April 2002 to address considerable internal training market `[ps=-1]` — [[study-2002-webex-taking-conferencing-to-the-business-communic-85e330]]

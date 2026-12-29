@@ -12,7 +12,7 @@ era: "1992-2015"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
 occurrence_count: 1
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 2
 ---
@@ -24,5 +24,5 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- SAP referenced as benchmark for process-oriented enterprise software approach `[ps=4]` — [[study-2003-business-process-orientation-changes-ap-le-flows-d-ed067c]]
-- SAP S/4HANA adopted process-flow and simplified data model as core architecture; prediction directionally correct `[ps=4]` — [[study-2003-business-process-orientation-changes-ap-le-flows-d-ed067c]]
+- SAP referenced as benchmark for process-oriented enterprise software approach `[ps=-1]` — [[study-2003-business-process-orientation-changes-ap-le-flows-d-ed067c]]
+- SAP S/4HANA adopted process-flow and simplified data model as core architecture; prediction directionally correct `[ps=-1]` — [[study-2003-business-process-orientation-changes-ap-le-flows-d-ed067c]]

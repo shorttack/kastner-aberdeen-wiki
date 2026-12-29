@@ -16,11 +16,11 @@ source_file: "Traveling-With-Centrino-3.doc"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.17
+prescience_mean: 4.25
 prescience_obs_count: 19
 ---
 
@@ -53,12 +53,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-003] 11 Mbps 802.11b today, 802.11a summer 2003, 802.11g next year `[ps=5]`
+- [OBS-013] prefer distance at 1 Mbps over 11 Mbps at 30 feet `[ps=5]`
 - [OBS-015] Centrino becoming mainstream for business laptops `[ps=5]`
-- [OBS-016] thin-and-light, tablet, executive-performance Centrino models coming `[ps=5]`
-- [OBS-019] wireless infrastructure springing up rapidly in hotels and meeting places `[ps=5]`
-- [OBS-003] 11 Mbps 802.11b today, 802.11a summer 2003, 802.11g next year `[ps=4]`
-- [OBS-009] desktop users moving to notebook feel 2 GHz P4 equivalent `[ps=4]`
-- [OBS-013] prefer distance at 1 Mbps over 11 Mbps at 30 feet `[ps=2]`
+- [OBS-016] thin-and-light, tablet, executive-performance Centrino models coming `[ps=4]`
+- [OBS-014] 3 notebooks per 7 desktops in US corporate 2003 `[ps=3.5]`
+- [OBS-017] Centrino notebooks deliver better ROI at lower TCO than replaced models `[ps=3]`
 - [OBS-001] $300 million Centrino launch campaign `[ps=0]`
 - [OBS-002] Pentium M + chipset + wireless radio `[ps=0]`
 - [OBS-004] 6.2 `[ps=0]`
@@ -69,6 +69,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] standard battery plays DVD movie plus 1hr+ email `[ps=0]`
 - [OBS-011] typical day ends with 40%+ battery remaining `[ps=0]`
 - [OBS-012] logged into Cometa hotspot in McDonald's from 15th-floor hotel room across street ~football field away `[ps=0]`
-- [OBS-014] 3 notebooks per 7 desktops in US corporate 2003 `[ps=0]`
-- [OBS-017] Centrino notebooks deliver better ROI at lower TCO than replaced models `[ps=0]`
 - [OBS-018] three coast-to-coast trips during the review period `[ps=0]`
+- [OBS-009] desktop users moving to notebook feel 2 GHz P4 equivalent `[ps=-1]`
+- [OBS-019] wireless infrastructure springing up rapidly in hotels and meeting places `[ps=-1]`

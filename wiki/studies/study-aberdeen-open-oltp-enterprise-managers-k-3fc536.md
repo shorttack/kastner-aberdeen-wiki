@@ -16,11 +16,11 @@ source_file: "NCR-Open-OLTP-1991-Hangul-Korean-8.docx + NCR-Korea-1991-Google-Tr
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 4.12
+prescience_mean: 4.67
 prescience_obs_count: 13
 ---
 
@@ -47,16 +47,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Atomicity / Consistency / Isolation / Durability `[ps=5]`
+- [OBS-007] openness / reliability / compatibility / functionality / supplier-relationships `[ps=5]`
 - [OBS-008] Open OLTP technically mature enough for serious business consideration `[ps=5]`
-- [OBS-001] computer mechanism that changes the state of a business in real time while using industry standards that support interoperability across diverse computing systems `[ps=4]`
-- [OBS-003] up to 5x cheaper per transaction `[ps=4]`
-- [OBS-007] openness / reliability / compatibility / functionality / supplier-relationships `[ps=4]`
-- [OBS-009] client-server / distributed databases / desktop utilization / heterogeneous interoperability `[ps=4]`
 - [OBS-013] no business too big or too small to benefit from Open OLTP `[ps=4]`
-- [OBS-002] >90% of OLTP applications need <=12 transactions per second `[ps=3]`
 - [OBS-005] ISO / X-Open / POSIX / SQL Access Group / OSF DCE / Unix International `[ps=0]`
 - [OBS-006] leadership / qualified technical staff / productive tools / external experts / realistic funded plan / goal-oriented evaluation `[ps=0]`
 - [OBS-010] Hangul translation distributed by NCR Korea `[ps=0]`
 - [OBS-011] Peter S. Kastner, Aberdeen Group, Inc. `[ps=0]`
 - [OBS-012] Google Translate (clean) chosen as primary English text; older translation retained but unreliable `[ps=0]`
+- [OBS-001] computer mechanism that changes the state of a business in real time while using industry standards that support interoperability across diverse computing systems `[ps=-1]`
+- [OBS-002] >90% of OLTP applications need <=12 transactions per second `[ps=-1]`
+- [OBS-003] up to 5x cheaper per transaction `[ps=-1]`
+- [OBS-004] Atomicity / Consistency / Isolation / Durability `[ps=-1]`
+- [OBS-009] client-server / distributed databases / desktop utilization / heterogeneous interoperability `[ps=-1]`

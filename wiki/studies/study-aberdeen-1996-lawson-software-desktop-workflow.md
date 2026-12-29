@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.16
+prescience_mean: 4.0
 prescience_obs_count: 25
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-022] Lawson did implement web-enabled delivery (Self-Evident Applications 1997, browser-based Insight II 1999) but did not become a CSS Internet vanguard leader `[ps=5]`
-- [OBS-023] PeopleSoft acquired by Oracle for $10.3 billion in January 2005 after hostile takeover battle `[ps=5]`
-- [OBS-006] Moved from third-party Cascade (spring 1995) to internally-developed R/3 integrated workflow management system `[ps=4]`
-- [OBS-011] Cross-domain workflow spanning Lawson and non-Lawson via plug-and-play APIs; supports Wang OpenWorkflow and FileNet Visual Workflow `[ps=4]`
-- [OBS-013] Data capture of key process efficiency metrics; Rapid Process Development (RPD) methodology for continuous improvement `[ps=4]`
-- [OBS-016] Highly structured, repeatable OLTP-grade processes; highest complexity and integration depth `[ps=4]`
-- [OBS-003] Multi-tier product/market strategy combining best-of-breed workflow with integrated process-oriented GUI desktop `[ps=3]`
-- [OBS-007] Process-oriented GUI with Lawson Toolbar and Intelligent Folder Tabs; C/C++ Win32; supports Windows 95 and NT `[ps=3]`
-- [OBS-008] Three levels: Personal (OED agents), Departmental/Workgroup (OED + Departmental Workflow Engine), Enterprise (OED + Process Suites) `[ps=3]`
-- [OBS-009] MAPI-compliant email with embedded active/passive application objects; future VIM support in v7.0 `[ps=3]`
-- [OBS-012] Three deployment levels (personal/departmental/enterprise) matching diverse computing environments `[ps=3]`
-- [OBS-014] Unstructured, user-defined process sequences; lowest complexity; suitable for knowledge workers `[ps=3]`
-- [OBS-015] Semi-structured process support for workgroups; intermediate complexity `[ps=3]`
+- [OBS-019] Lawson will escalate the client-server fray and could redefine the CSS value-added technology model; potential for significant competitive market advantage `[ps=5]`
+- [OBS-020] When OED with Java is delivered, Lawson could find itself in the vanguard of CSS suppliers able to fully exploit the Internet's business potential `[ps=5]`
+- [OBS-003] Multi-tier product/market strategy combining best-of-breed workflow with integrated process-oriented GUI desktop `[ps=4]`
+- [OBS-010] R&D working on OED release with Java-based Internet deployment; Aberdeen expects Lawson in CSS Internet vanguard `[ps=4]`
+- [OBS-017] OED's business-process perspective 'stands unique among CSS' and represents 'distinct market advantage' `[ps=3]`
 - [OBS-018] Lawson should be on any prospective customer's evaluation list; uniquely qualified to compete across multiple market segments `[ps=3]`
-- [OBS-010] R&D working on OED release with Java-based Internet deployment; Aberdeen expects Lawson in CSS Internet vanguard `[ps=2]`
-- [OBS-017] OED's business-process perspective 'stands unique among CSS' and represents 'distinct market advantage' `[ps=2]`
-- [OBS-019] Lawson will escalate the client-server fray and could redefine the CSS value-added technology model; potential for significant competitive market advantage `[ps=2]`
-- [OBS-020] When OED with Java is delivered, Lawson could find itself in the vanguard of CSS suppliers able to fully exploit the Internet's business potential `[ps=2]`
-- [OBS-024] 20 predefined models across 4 suites vs. competitors offering single enterprise workflow strategy `[ps=2]`
 - [OBS-001] Over 20 years of core-business applications experience as of 1996; strong AS/400 midrange heritage `[ps=0]`
 - [OBS-002] 4 Process Suites incorporating 20 predefined best-practice process models (AP Invoice Approval, Requisitions, Credit Check, Employee Review) `[ps=0]`
 - [OBS-004] Internal development of Oracle Workflow via Cooperative Application Initiative (CAI); initial availability Q1 1996 `[ps=0]`
 - [OBS-005] Proprietary workflow in version 5.0: email-based, database-based (stored procedures/triggers), and planned third-party APIs `[ps=0]`
 - [OBS-021] Lawson Software acquired by Infor/Golden Gate Capital for approximately $2 billion in 2011 after IPO in 2001; grew to 4,500 customers and $736M revenue `[ps=0]`
 - [OBS-025] OED and Lawson Workflow available on AS/400 (OS/400 V3R6) in addition to Windows 95/NT `[ps=0]`
+- [OBS-006] Moved from third-party Cascade (spring 1995) to internally-developed R/3 integrated workflow management system `[ps=-1]`
+- [OBS-007] Process-oriented GUI with Lawson Toolbar and Intelligent Folder Tabs; C/C++ Win32; supports Windows 95 and NT `[ps=-1]`
+- [OBS-008] Three levels: Personal (OED agents), Departmental/Workgroup (OED + Departmental Workflow Engine), Enterprise (OED + Process Suites) `[ps=-1]`
+- [OBS-009] MAPI-compliant email with embedded active/passive application objects; future VIM support in v7.0 `[ps=-1]`
+- [OBS-011] Cross-domain workflow spanning Lawson and non-Lawson via plug-and-play APIs; supports Wang OpenWorkflow and FileNet Visual Workflow `[ps=-1]`
+- [OBS-012] Three deployment levels (personal/departmental/enterprise) matching diverse computing environments `[ps=-1]`
+- [OBS-013] Data capture of key process efficiency metrics; Rapid Process Development (RPD) methodology for continuous improvement `[ps=-1]`
+- [OBS-014] Unstructured, user-defined process sequences; lowest complexity; suitable for knowledge workers `[ps=-1]`
+- [OBS-015] Semi-structured process support for workgroups; intermediate complexity `[ps=-1]`
+- [OBS-016] Highly structured, repeatable OLTP-grade processes; highest complexity and integration depth `[ps=-1]`
+- [OBS-022] Lawson did implement web-enabled delivery (Self-Evident Applications 1997, browser-based Insight II 1999) but did not become a CSS Internet vanguard leader `[ps=-1]`
+- [OBS-023] PeopleSoft acquired by Oracle for $10.3 billion in January 2005 after hostile takeover battle `[ps=-1]`
+- [OBS-024] 20 predefined models across 4 suites vs. competitors offering single enterprise workflow strategy `[ps=-1]`

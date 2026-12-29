@@ -14,7 +14,7 @@ lifecycle_current: "legacy-supported"
 occurrence_count: 8
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 8
+prescience_obs_count: 10
 ---
 
 # IBM Mainframe (zSeries predecessors)
@@ -37,6 +37,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Mainframes will be around for a long, long time because of installed software `[ps=5]` — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
+- Mainframes aren't going away — role shifts to managing large-scale data networks `[ps=5]` — [[study-software-2000-it-paradigm-shift-client-server-9e9445]]
 - Mainframe was not technically obsolete when minicomputers displaced it; it was economically uncompetitive for departmental workloads. `[ps=5]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
 - Mainframe fell not because minicomputer engineering was better but because economics inverted and glass-house culture could not adapt quickly enough. `[ps=4]` — [[study-volume-1-epilogue-argument-with-reality]]
 - 4.0 percent of $210M `[ps=0]` — [[study-conflicting-trends-computational-chemistry-fe5c31]]
@@ -45,8 +47,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Found critical data point in 525-run IBM simulation; testified IBM’s own performance estimator showed the system would have 20–30 second average response times. `[ps=0]` — [[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015]]
 - IBM’s own performance estimator indicated 20–30 second average response times on a system whose RFP required specific lower thresholds. `[ps=0]` — [[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015]]
 - System was built at $200M cost; failed acceptance tests with 20–30 second response times — exactly as Kastner had predicted. `[ps=0]` — [[study-volume-1-ch09-expert-witness-technology-on-trial-1992-2015]]
-- Mainframes will be around for a long, long time because of installed software — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
 - [DEFERRED] — [[study-cnbc-technology-edge-ibm-dec-hp-transitions-d4f84c]]
-- Mainframes aren't going away — role shifts to managing large-scale data networks — [[study-software-2000-it-paradigm-shift-client-server-9e9445]]
 - Mainframes will remain in production indefinitely managing large-scale data networks — [[study-software-2000-it-paradigm-shift-client-server-9e9445]]
 - [DEFERRED] — [[study-software-2000-it-paradigm-shift-client-server-9e9445]]

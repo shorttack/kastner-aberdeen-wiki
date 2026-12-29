@@ -16,11 +16,11 @@ source_file: "On-Computers-Tips-Good-News-for-NCR-Dell-Loses-CIO-to-HP-7.webarch
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "low"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.0
+prescience_mean: 2.33
 prescience_obs_count: 8
 ---
 
@@ -51,11 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-007] Mott led major HP IT transformation but was ousted in 2011 after Leo Apotheker CEO era; later became GM CIO in 2012. `[ps=5]`
-- [OBS-002] Randy Mott was Walmart CIO who used NCR Teradata systems to create the supply-chain gorilla with industry's best real-time decision-making; then lured to Dell for similar work; now moves to HP. `[ps=4]`
-- [OBS-004] Part of opinion rests on deep strategic use of Teradata by industry-leading companies betting their business on NCR Teradata. `[ps=4]`
-- [OBS-008] Teradata was spun off from NCR as independent company in 2007 — consistent with continued growth trajectory Kastner identified. `[ps=3]`
-- [OBS-001] There is no better technology for creating the complex, near-real-time transaction systems that drive supplier-facing and customer-facing operational excellence. `[ps=2]`
-- [OBS-003] Mark Hurd courted Randy Mott when Hurd was CEO of NCR; now as HP CEO he enticed Mott to HP — which is why HP will (quietly) become a major Teradata customer. `[ps=2]`
+- [OBS-004] Part of opinion rests on deep strategic use of Teradata by industry-leading companies betting their business on NCR Teradata. `[ps=5]`
+- [OBS-003] Mark Hurd courted Randy Mott when Hurd was CEO of NCR; now as HP CEO he enticed Mott to HP — which is why HP will (quietly) become a major Teradata customer. `[ps=1]`
 - [OBS-006] Prediction: HP will quietly become a major Teradata customer under Hurd/Mott. `[ps=1]`
+- [OBS-001] There is no better technology for creating the complex, near-real-time transaction systems that drive supplier-facing and customer-facing operational excellence. `[ps=0]`
 - [OBS-005] For the record, I have no financial relationship with NCR. `[ps=0]`
+- [OBS-002] Randy Mott was Walmart CIO who used NCR Teradata systems to create the supply-chain gorilla with industry's best real-time decision-making; then lured to Dell for similar work; now moves to HP. `[ps=-1]`
+- [OBS-007] Mott led major HP IT transformation but was ousted in 2011 after Leo Apotheker CEO era; later became GM CIO in 2012. `[ps=-1]`
+- [OBS-008] Teradata was spun off from NCR as independent company in 2007 — consistent with continued growth trajectory Kastner identified. `[ps=-1]`

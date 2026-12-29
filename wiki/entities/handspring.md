@@ -13,7 +13,7 @@ successor: "Palm Inc. (2003)"
 years_active: "Palm Inc. (2003)"
 occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 4.33
+prescience_mean: null
 prescience_obs_count: 6
 ---
 
@@ -35,10 +35,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Acquired by Palm in 2003 in stock deal; Treo smartphone line absorbed `[ps=5]` — [[study-2001-pdas-in-the-enterprise-analyzing-supplier-viabilit-b2c1d0]]
-- acquired by Palm in 2003; Treo became Palm's smartphone line `[ps=5]` — [[study-2002-second-generation-pdas-it-s-high-time-for-wireless-c6563f]]
-- Handspring acquired by Palm in 2003 for $169M `[ps=5]` — [[study-2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1]]
-- Evaluated under MPP; declining PDA share; pivoting to Treo smartphone `[ps=4]` — [[study-2001-pdas-in-the-enterprise-analyzing-supplier-viabilit-b2c1d0]]
-- Handspring at risk as Dell enters market; weaker position `[ps=4]` — [[study-2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1]]
-- Palm competitor offering early wireless capability via Treo `[ps=3]` — [[study-2002-second-generation-pdas-it-s-high-time-for-wireless-c6563f]]
+- Handspring at risk as Dell enters market; weaker position `[ps=5]` — [[study-2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1]]
+- Evaluated under MPP; declining PDA share; pivoting to Treo smartphone `[ps=-1]` — [[study-2001-pdas-in-the-enterprise-analyzing-supplier-viabilit-b2c1d0]]
+- Acquired by Palm in 2003 in stock deal; Treo smartphone line absorbed `[ps=-1]` — [[study-2001-pdas-in-the-enterprise-analyzing-supplier-viabilit-b2c1d0]]
+- Palm competitor offering early wireless capability via Treo `[ps=-1]` — [[study-2002-second-generation-pdas-it-s-high-time-for-wireless-c6563f]]
+- acquired by Palm in 2003; Treo became Palm's smartphone line `[ps=-1]` — [[study-2002-second-generation-pdas-it-s-high-time-for-wireless-c6563f]]
+- Handspring acquired by Palm in 2003 for $169M `[ps=-1]` — [[study-2002-undercutting-and-upselling-dell-s-foray-into-the-h-3d70b1]]
 - Merged into Palm 2003 — [[study-dct-supplier-list-2002]]

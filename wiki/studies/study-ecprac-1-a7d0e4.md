@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.75
+prescience_mean: 3.72
 prescience_obs_count: 30
 ---
 
@@ -55,23 +55,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-022] Much enterprise-level EC investment driven by fear of losing market share rather than strategic understanding of opportunity `[ps=5]`
-- [OBS-024] Shortage of skilled personnel to perform EC integration services; people resources remain the limiting factor `[ps=5]`
-- [OBS-027] Acquired by CMG and Engage Technologies; signals market recognition of ad server and profiling integration need `[ps=5]`
-- [OBS-004] 90% of revenues enjoyed by fewer than 10% of web businesses `[ps=4]`
-- [OBS-014] EDI will continue as important form for high-volume structured B2B; internet commerce will become dominant over next decade `[ps=4]`
-- [OBS-015] Consolidation inevitable; not all suppliers will survive into next millennium `[ps=4]`
-- [OBS-023] Largest sales/marketing sites built in-house 1995-1997 being migrated to ISV applications in 1998 `[ps=4]`
-- [OBS-028] EC ISVs must adopt platform strategy; align with web server and transaction management middleware `[ps=4]`
+- [OBS-028] EC ISVs must adopt platform strategy; align with web server and transaction management middleware `[ps=5]`
+- [OBS-029] Internet commerce and object development architectures are a natural match `[ps=5]`
+- [OBS-015] Consolidation inevitable; not all suppliers will survive into next millennium `[ps=4.5]`
+- [OBS-003] 8% to 12% `[ps=4]`
+- [OBS-001] $10 billion to $15 billion `[ps=3]`
+- [OBS-006] $4.1 billion by year 2000 `[ps=3]`
+- [OBS-014] EDI will continue as important form for high-volume structured B2B; internet commerce will become dominant over next decade `[ps=3]`
+- [OBS-024] Shortage of skilled personnel to perform EC integration services; people resources remain the limiting factor `[ps=3]`
 - [OBS-025] Payback often less than 12 months with conservative assumptions; investments ranging from $250K to $5M `[ps=3]`
-- [OBS-029] Internet commerce and object development architectures are a natural match `[ps=3]`
-- [OBS-018] Market leader in EC industry for over 3 decades; 40000 EDI trading partners; largest global trading network `[ps=2]`
-- [OBS-021] Largest publicly traded ISV dedicated to sales/marketing EC; first company with EC intellectual property rights (US patents) `[ps=2]`
-- [OBS-001] $10 billion to $15 billion `[ps=0]`
 - [OBS-002] >20% of households `[ps=0]`
-- [OBS-003] 8% to 12% `[ps=0]`
 - [OBS-005] $750 million `[ps=0]`
-- [OBS-006] $4.1 billion by year 2000 `[ps=0]`
 - [OBS-007] $40 million `[ps=0]`
 - [OBS-008] $71.2 million `[ps=0]`
 - [OBS-009] $400 million (est.) `[ps=0]`
@@ -80,3 +74,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-012] 70% of all commercial sites `[ps=0]`
 - [OBS-013] More than 60 companies tracked; hundreds more exist `[ps=0]`
 - [OBS-016] Increasingly potent force; well on way to establishing standard for mid-range and low-end demand-side EC `[ps=0]`
+- [OBS-019] $120M+ annualized `[ps=0]`
+- [OBS-020] >$40M `[ps=0]`
+- [OBS-022] Much enterprise-level EC investment driven by fear of losing market share rather than strategic understanding of opportunity `[ps=0]`
+- [OBS-026] More than 18 billion B2B financial transactions per year (Robertson Stephens 1996) `[ps=0]`
+- [OBS-030] Agreements with Ingram Micro Tech Data and HP; 300+ VARs ISPs and systems integrators `[ps=0]`
+- [OBS-004] 90% of revenues enjoyed by fewer than 10% of web businesses `[ps=-1]`

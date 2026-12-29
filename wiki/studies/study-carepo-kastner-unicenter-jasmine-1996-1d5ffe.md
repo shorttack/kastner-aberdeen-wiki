@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 4.0
-prescience_mean: 3.0
+prescience_mean: 3.56
 prescience_obs_count: 18
 ---
 
@@ -53,21 +53,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-002] 'Ask for the #1 product by name' branding stage `[ps=4]`
 - [OBS-005] instrument name-brand first-tier business apps for Unicenter management `[ps=4]`
-- [OBS-007] establish a partner-run national fault-response center for small companies `[ps=4]`
-- [OBS-012] Tivoli TME was repeatedly rearchitected post-1996 IBM acquisition; rebranded through multiple generations (TME 10, Tivoli Enterprise, etc.) `[ps=4]`
-- [OBS-018] new support model for unserved small companies via partners `[ps=4]`
-- [OBS-006] aggressive worldwide VAR program for lower/middle-tier markets `[ps=3]`
+- [OBS-006] aggressive worldwide VAR program for lower/middle-tier markets `[ps=4]`
+- [OBS-011] 'We are unconvinced that Tivoli's product as now constituted will be IBM's product of three years from now' `[ps=4]`
+- [OBS-016] can tie computing resources together — past, present, and future `[ps=4]`
+- [OBS-017] CIOs hold service contracts with user orgs; Unicenter can raise service levels, scale, cut costs `[ps=4]`
+- [OBS-001] dominant market share, largest installed base, impressive/leading technology `[ps=3]`
 - [OBS-009] target management of office buildings, shop-floor robots, PBX, routers `[ps=3]`
-- [OBS-013] 'not to buy from a company whose initials are Computer Associates' `[ps=3]`
-- [OBS-017] CIOs hold service contracts with user orgs; Unicenter can raise service levels, scale, cut costs `[ps=3]`
-- [OBS-001] dominant market share, largest installed base, impressive/leading technology `[ps=2]`
-- [OBS-016] can tie computing resources together — past, present, and future `[ps=2]`
-- [OBS-011] 'We are unconvinced that Tivoli's product as now constituted will be IBM's product of three years from now' `[ps=1]`
-- [OBS-002] 'Ask for the #1 product by name' branding stage `[ps=0]`
+- [OBS-008] invest modestly to produce references and success stories `[ps=2]`
 - [OBS-003] business-executive ads in Business Week, Forbes `[ps=0]`
 - [OBS-004] Measure, Secure, Adapt, Manage `[ps=0]`
-- [OBS-008] invest modestly to produce references and success stories `[ps=0]`
+- [OBS-007] establish a partner-run national fault-response center for small companies `[ps=0]`
 - [OBS-010] CA has no competitive white paper to hand to analysts `[ps=0]`
 - [OBS-014] commission a TCO study of Unicenter vs selected competitors `[ps=0]`
 - [OBS-015] Aberdeen consulting proposals for high-level market messages, white papers, CEO/CIO speeches, partner training, go-to-market consulting, case studies `[ps=0]`
+- [OBS-012] Tivoli TME was repeatedly rearchitected post-1996 IBM acquisition; rebranded through multiple generations (TME 10, Tivoli Enterprise, etc.) `[ps=-1]`
+- [OBS-013] 'not to buy from a company whose initials are Computer Associates' `[ps=-1]`
+- [OBS-018] new support model for unserved small companies via partners `[ps=-1]`

@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- Nortel Magellan Passport enables true multimedia network carrying voice, data, and video for telemedicine `[ps=4]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
-- Magellan ATM/Frame Relay switches #1 in multimedia networking `[ps=2]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Magellan ATM/Frame Relay switches #1 in multimedia networking `[ps=4]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - $435,000 per year in reduced line costs for 1,600-user 10-county frame relay network `[ps=0]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - 24-36 months payback for Nortel Magellan multimedia network `[ps=0]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Nortel Magellan Passport enables true multimedia network carrying voice, data, and video for telemedicine `[ps=-1]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]

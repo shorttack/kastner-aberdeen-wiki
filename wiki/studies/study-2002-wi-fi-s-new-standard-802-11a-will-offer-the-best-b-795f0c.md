@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.38
+prescience_mean: 3.25
 prescience_obs_count: 13
 ---
 
@@ -53,16 +53,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] 802.11a is incompatible with 802.11b — a significant adoption barrier `[ps=5]`
-- [OBS-007] 802.11g ratified June 2003; rapidly adopted in market starting January 2003 before ratification `[ps=5]`
-- [OBS-008] 802.11a found only niche enterprise adoption; never achieved predicted consumer market dominance `[ps=5]`
-- [OBS-001] Wireless home networking via 802.11b quickly becoming a reality; prices coming down `[ps=4]`
-- [OBS-002] Price-points have come down; technology delivers reliable high-bandwidth wireless access `[ps=4]`
-- [OBS-010] Vendors steadily improving installation experience for 802.11b `[ps=4]`
-- [OBS-013] 802.11n (Wi-Fi 4) delivered 600 Mbps dual-band in 2009; made 802.11a obsolete `[ps=4]`
-- [OBS-009] Quickly becoming a reality; vendors improving installation experience `[ps=3]`
+- [OBS-001] Wireless home networking via 802.11b quickly becoming a reality; prices coming down `[ps=5]`
+- [OBS-010] Vendors steadily improving installation experience for 802.11b `[ps=5]`
 - [OBS-004] 802.11a presents compelling alternative for consumers installing wireless home network `[ps=2]`
-- [OBS-005] 802.11a offers best bandwidth for the buck vs. 802.11b `[ps=2]`
-- [OBS-006] Smart hardware vendors should deliver 802.11a as tomorrow's standard today `[ps=2]`
-- [OBS-011] Compelling alternative for consumers seeking to install wireless home network in coming months `[ps=2]`
-- [OBS-012] Best bandwidth for the buck — superior cost-performance ratio vs. 802.11b `[ps=2]`
+- [OBS-012] Best bandwidth for the buck — superior cost-performance ratio vs. 802.11b `[ps=1]`
+- [OBS-002] Price-points have come down; technology delivers reliable high-bandwidth wireless access `[ps=-1]`
+- [OBS-003] 802.11a is incompatible with 802.11b — a significant adoption barrier `[ps=-1]`
+- [OBS-005] 802.11a offers best bandwidth for the buck vs. 802.11b `[ps=-1]`
+- [OBS-006] Smart hardware vendors should deliver 802.11a as tomorrow's standard today `[ps=-1]`
+- [OBS-007] 802.11g ratified June 2003; rapidly adopted in market starting January 2003 before ratification `[ps=-1]`
+- [OBS-008] 802.11a found only niche enterprise adoption; never achieved predicted consumer market dominance `[ps=-1]`
+- [OBS-009] Quickly becoming a reality; vendors improving installation experience `[ps=-1]`
+- [OBS-011] Compelling alternative for consumers seeking to install wireless home network in coming months `[ps=-1]`
+- [OBS-013] 802.11n (Wi-Fi 4) delivered 600 Mbps dual-band in 2009; made 802.11a obsolete `[ps=-1]`

@@ -12,7 +12,7 @@ era: "2003-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "historical"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- A SAS/SATA backplane allowing plug play and population of any mix of SAS and SATA drives in detached storage arrays — next-generation enterprise storage packaging `[ps=5]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
-- In synchronization with external program Maxtor aligns specific HDD brands with Pools of Storage — empowering Maxtor to have significant voice in next-generation enterprise storage `[ps=1]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
-- Maxtor will have significant voice in next generation of enterprise storage via Serial Storage in a Box `[ps=1]` — [[study-08-phase2-project-kickoff-2ea711]]
+- Maxtor will have significant voice in next generation of enterprise storage via Serial Storage in a Box `[ps=4]` — [[study-08-phase2-project-kickoff-2ea711]]
 - [UNVERIFIED] `[ps=0]` — [[study-08-phase2-project-kickoff-2ea711]]
+- A SAS/SATA backplane allowing plug play and population of any mix of SAS and SATA drives in detached storage arrays — next-generation enterprise storage packaging `[ps=-1]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
+- In synchronization with external program Maxtor aligns specific HDD brands with Pools of Storage — empowering Maxtor to have significant voice in next-generation enterprise storage `[ps=-1]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]

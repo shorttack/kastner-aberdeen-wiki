@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.67
+prescience_max: 5.0
+prescience_mean: 3.75
 prescience_obs_count: 33
 ---
 
@@ -55,24 +55,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Kickoff > Primary field research (interviews) > Analysis > Deliverable writing > Client presentation `[ps=4]`
-- [OBS-005] Users/prospects/customers of client's technology; typically 10-20 interviews `[ps=4]`
-- [OBS-008] One-on-one analyst-client relationship; analyst as trusted advisor `[ps=4]`
+- [OBS-033] Fast-moving; confusion-prone; buyer need for trusted third-party guidance; emerging technology cycles `[ps=5]`
+- [OBS-022] Maintain analytical independence; client cannot dictate conclusions; may review for factual accuracy only `[ps=4.5]`
 - [OBS-010] Open-ended questions; active listening; hypothesis testing; avoid leading questions `[ps=4]`
-- [OBS-012] In-depth report on emerging technologies or common end-user problems; educates market on supplier product `[ps=4]`
-- [OBS-014] Technology understanding; business analysis; writing; interviewing; client communication; market context `[ps=4]`
-- [OBS-020] Aberdeen analyst perspective/opinion publication; shorter than profile; focused on single trend or issue `[ps=4]`
-- [OBS-024] Structured agenda; send pre-read; follow up with written summary; document key decisions `[ps=4]`
-- [OBS-025] Supplements primary research; never substitutes; used for market context and background `[ps=4]`
-- [OBS-028] Telephone interviews; in-person briefings; surveys; trade show intelligence; analyst council input `[ps=4]`
 - [OBS-032] Third-party credibility; market positioning; sales force enablement; competitive differentiation `[ps=4]`
-- [OBS-033] Fast-moving; confusion-prone; buyer need for trusted third-party guidance; emerging technology cycles `[ps=4]`
-- [OBS-006] Executive summary; company overview; product/service review; market positioning; Aberdeen recommendation `[ps=3]`
-- [OBS-007] Positive, actionable direction; avoid belittling; translate technology into business benefit language `[ps=3]`
-- [OBS-013] Analyst draft > Technical edit > Client fact-check > Aberdeen approval > Publication `[ps=3]`
-- [OBS-015] Research report; presentation deck; executive briefing; recommended action plan `[ps=3]`
+- [OBS-007] Positive, actionable direction; avoid belittling; translate technology into business benefit language `[ps=3.5]`
 - [OBS-017] Analysts are primary business developers; relationships lead to consulting revenue `[ps=3]`
-- [OBS-018] Monitor Gartner, IDC, Forrester, Meta for conflicting coverage; counter with own analysis `[ps=3]`
+- [OBS-024] Structured agenda; send pre-read; follow up with written summary; document key decisions `[ps=3]`
+- [OBS-025] Supplements primary research; never substitutes; used for market context and background `[ps=3]`
 - [OBS-001] Objective third-party review of supplier's go-to-market strategy or major product families `[ps=0]`
 - [OBS-002] Rapid Accurate Market Positioning — in-depth primary customer and prospect market research and analysis within short time frame `[ps=0]`
 - [OBS-003] Increase comfort with clients; describe research conduct; coach on communicating results; provide starting point for organizing thoughts `[ps=0]`
@@ -80,3 +70,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-011] Analyst synopsis of how supplier announcement/product intro affects market and supplier future prospects `[ps=0]`
 - [OBS-016] Provide objective quotes; background briefings; do not reveal client confidences; maintain analytical independence `[ps=0]`
 - [OBS-019] Factually accurate; technology placed in business context; recommendations actionable; writing clear and concise `[ps=0]`
+- [OBS-021] Day 1 (Aberdeen overview, market context); Day 3 (Profile writing, RAMP methodology) `[ps=0]`
+- [OBS-023] Typically 4-8 weeks from kickoff to deliverable `[ps=0]`
+- [OBS-026] 6-8 pages, approximately 2,500-3,000 words `[ps=0]`
+- [OBS-027] Dress professionally; arrive early; bring business cards and analyst credentials; take notes `[ps=0]`
+- [OBS-029] Sample representativeness; question neutrality; analysis rigor; actionable recommendations `[ps=0]`
+- [OBS-030] Client reprints; Aberdeen website; supplier proposals; analyst council; press briefings `[ps=0]`
+- [OBS-031] Technical editing; research database access; competitive intelligence files; marketing support `[ps=0]`
+- [OBS-004] Kickoff > Primary field research (interviews) > Analysis > Deliverable writing > Client presentation `[ps=-1]`
+- [OBS-005] Users/prospects/customers of client's technology; typically 10-20 interviews `[ps=-1]`
+- [OBS-006] Executive summary; company overview; product/service review; market positioning; Aberdeen recommendation `[ps=-1]`

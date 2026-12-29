@@ -16,11 +16,11 @@ source_file: "source/_raw_text.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.43
+prescience_max: 5.0
+prescience_mean: null
 prescience_obs_count: 11
 ---
 
@@ -51,14 +51,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-001] distributes and decouples processing from data center to network edge and anywhere in-between `[ps=4]`
-- [OBS-005] requires new balance between architectural readiness and business value realization `[ps=4]`
-- [OBS-009] network infrastructure taking on new application-layer roles `[ps=4]`
-- [OBS-002] moving from data packets to XML-based content routing and Web Services request messaging `[ps=3]`
-- [OBS-003] SOA middleware now delivered inside XML-aware appliances `[ps=3]`
-- [OBS-007] SOA security in web services and XML processing identified as key finding area `[ps=3]`
-- [OBS-008] SOA on network requires new clarity of roles between application architect and network architect `[ps=3]`
+- [OBS-005] requires new balance between architectural readiness and business value realization `[ps=5]`
+- [OBS-002] moving from data packets to XML-based content routing and Web Services request messaging `[ps=4]`
 - [OBS-001] Key findings will provide insights into: `[ps=0]`
 - [OBS-004] total reach in excess of 1 million value chain executives `[ps=0]`
 - [OBS-006] third in ongoing series of Aberdeen SOA reports `[ps=0]`
 - [OBS-010] broad-based survey of IT organizations plus one-on-one interviews `[ps=0]`
+- [OBS-001] distributes and decouples processing from data center to network edge and anywhere in-between `[ps=-1]`
+- [OBS-003] SOA middleware now delivered inside XML-aware appliances `[ps=-1]`
+- [OBS-007] SOA security in web services and XML processing identified as key finding area `[ps=-1]`
+- [OBS-008] SOA on network requires new clarity of roles between application architect and network architect `[ps=-1]`
+- [OBS-009] network infrastructure taking on new application-layer roles `[ps=-1]`

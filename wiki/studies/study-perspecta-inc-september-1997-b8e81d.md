@@ -16,11 +16,11 @@ source_file: "1997 Perspecta Inc. — September 1997 pr.pdf"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 4.5
 prescience_obs_count: 8
 ---
 
@@ -45,11 +45,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-006] Perspecta survived until at least 2002 (added XML support) but never achieved mainstream commercial adoption; company eventually dissolved `[ps=5]`
-- [OBS-002] Analyzes and defines complex relationships between disparate information sources; dynamically reorganizes content in real-time based on user behavior `[ps=4]`
-- [OBS-007] Companies amassing digital data creating information warehouses that are dispersed and hard to manage — industry-wide problem `[ps=4]`
-- [OBS-001] Server-based technology analogous to OLAP but applied to non-numeric information; unique in market `[ps=3]`
-- [OBS-003] Pursuing Java and Internet/intranet/extranet-enabled markets needing more effective access formats `[ps=3]`
-- [OBS-005] Aberdeen implies Perspecta is a viable market participant with a distinctive product worthy of enterprise consideration `[ps=2]`
-- [OBS-004] Perspecta should be on the short list for applications benefiting from more effective interfaces `[ps=0]`
-- [OBS-008] Elevates user from two-dimensional information environment; extends digital metaphor to new level via dynamic content reorganization `[ps=0]`
+- [OBS-004] Perspecta should be on the short list for applications benefiting from more effective interfaces `[ps=5]`
+- [OBS-008] Elevates user from two-dimensional information environment; extends digital metaphor to new level via dynamic content reorganization `[ps=5]`
+- [OBS-003] Pursuing Java and Internet/intranet/extranet-enabled markets needing more effective access formats `[ps=4]`
+- [OBS-005] Aberdeen implies Perspecta is a viable market participant with a distinctive product worthy of enterprise consideration `[ps=4]`
+- [OBS-001] Server-based technology analogous to OLAP but applied to non-numeric information; unique in market `[ps=-1]`
+- [OBS-002] Analyzes and defines complex relationships between disparate information sources; dynamically reorganizes content in real-time based on user behavior `[ps=-1]`
+- [OBS-006] Perspecta survived until at least 2002 (added XML support) but never achieved mainstream commercial adoption; company eventually dissolved `[ps=-1]`
+- [OBS-007] Companies amassing digital data creating information warehouses that are dispersed and hard to manage — industry-wide problem `[ps=-1]`

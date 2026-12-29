@@ -19,9 +19,9 @@ relevance: "low"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
+prescience_max: 1.5
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # Letter to Mark Weber (Gibson Dunn) re: AMD v Intel — Offering Expert Witness Services
@@ -34,10 +34,10 @@ _Published 2007, author **Peter S. Kastner (Scott-Page Associates)**, type **mem
 
 ## Top observations
 
+- [OBS-005] Kastner, having read many of the public documents in the case, stated he 'can agree with Intel's publicly stated conclusion that it has an affirmative defense' in AMD v Intel. `[ps=1.5]`
+- [OBS-004] Kastner's self-described analytical style: 'what is the impact of technology on business and how do business people deal with deploying technology for business advantage.' `[ps=0]`
+- [OBS-006] Kastner offered his services to Gibson Dunn's AMD v Intel team, stating he has 'the experience to add value.' `[ps=0]`
 - [OBS-001] Context: follow-up to a prior-month meeting between Kastner, Mark Weber (Gibson Dunn), and John Casey (Intel) regarding the AMD v Intel antitrust case.
 - [OBS-002] Enclosure 1: Internetweek column reporting a 2003 survey by Kastner of 250 companies on PC replacement buying plans (column no longer on the web at time of letter).
 - [OBS-003] Enclosure 2: copy of Kastner's June 1999 expert witness report in Intelligent Electronics v Andersen Consulting, cited as demonstration of his analytical style for complex technology litigation.
-- [OBS-004] Kastner's self-described analytical style: 'what is the impact of technology on business and how do business people deal with deploying technology for business advantage.'
-- [OBS-005] Kastner, having read many of the public documents in the case, stated he 'can agree with Intel's publicly stated conclusion that it has an affirmative defense' in AMD v Intel.
-- [OBS-006] Kastner offered his services to Gibson Dunn's AMD v Intel team, stating he has 'the experience to add value.'
 - [OBS-007] Scott-Page Associates address in 2007: 401 Pine Hill Rd., PO Box 3685, Westport MA 02790; cell (508) 264-6451.

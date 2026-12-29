@@ -19,7 +19,7 @@ relevance: "low"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 5.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 27
 ---
@@ -53,9 +53,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-027] Global IT spending resumed growth post-2001 through 2005; magnitudes varied but recovery directionally validated `[ps=5]`
-- [OBS-005] $1,298.7B `[ps=4]`
-- [OBS-024] 8.6% CAGR 2002-2005 Intel servers for Medium (100-999) `[ps=3]`
 - [OBS-001] $1,117.3B `[ps=0]`
 - [OBS-002] $1,200.0B `[ps=0]`
 - [OBS-003] $1,202.5B `[ps=0]`
@@ -78,3 +75,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-021] $517.7B `[ps=0]`
 - [OBS-022] 17.4% CAGR 2002-2005 Intel servers for SMB (1-99 employees) `[ps=0]`
 - [OBS-023] 9.5% CAGR 2002-2005 all servers for SMB `[ps=0]`
+- [OBS-024] 8.6% CAGR 2002-2005 Intel servers for Medium (100-999) `[ps=0]`
+- [OBS-025] 12.8% CAGR 2002-2005 Intel servers for Large (1000+) `[ps=0]`
+- [OBS-026] 10.2% CAGR 2002-2005 Intel servers for Government `[ps=0]`

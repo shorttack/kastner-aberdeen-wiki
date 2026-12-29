@@ -12,7 +12,7 @@ status: "acquired"
 successor: "Hyperion Solutions (1998) then Oracle (2007)"
 years_active: "1977–present"
 occurrence_count: 4
-prescience_max: 4.0
+prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
 ---
@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- Arbor Software Essbase has significant mindshare and marketing might; adopted as popular proprietary multidimensional engine by many financial software developers via APIs `[ps=4]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
-- Arbor Software and Hyperion Software announced intentions to merge into Hyperion Solutions; targeting leadership in custom on-demand and packaged analytic applications `[ps=4]` — [[study-dssune~1-cbf6e3]]
 - server-based MDB `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - alliance with Hewlett-Packard `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
+- Arbor Software Essbase has significant mindshare and marketing might; adopted as popular proprietary multidimensional engine by many financial software developers via APIs `[ps=-1]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
+- Arbor Software and Hyperion Software announced intentions to merge into Hyperion Solutions; targeting leadership in custom on-demand and packaged analytic applications `[ps=-1]` — [[study-dssune~1-cbf6e3]]

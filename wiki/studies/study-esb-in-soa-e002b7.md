@@ -19,8 +19,8 @@ relevance: "high"
 study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
-prescience_max: 4.0
-prescience_mean: 3.38
+prescience_max: 5.0
+prescience_mean: 4.17
 prescience_obs_count: 16
 ---
 
@@ -53,19 +53,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-002] 76% have implemented or plan web services calls to existing applications within 12 months `[ps=4]`
-- [OBS-004] 69% currently use or plan business process/workflow services within 12 months `[ps=4]`
-- [OBS-005] 65% currently use or plan XML gateways/adapters within 12 months `[ps=4]`
-- [OBS-006] 60% implementing or planning shared messaging services (registry or bus) within 12 months `[ps=4]`
-- [OBS-007] 58% implementing or planning governance/management of services within 12 months `[ps=4]`
+- [OBS-012] True ESB must religiously adhere to WS-* stack; proprietary middleware wrappers do not qualify `[ps=5]`
+- [OBS-009] most of the market is in second wave (services orchestration phase) `[ps=4]`
 - [OBS-010] ESB of the future will interact with/inherit Services Registry, exhibit policy/governance management, and interact with specialized data bus `[ps=4]`
 - [OBS-011] Adopting SOA is about choosing methodology rather than buying a product; traditional ESB was a finite-task product `[ps=4]`
 - [OBS-014] Evaluate ESB extensibility; go beyond messaging to orchestration/mediation; include registry/governance; investigate at least one vendor per segment `[ps=4]`
-- [OBS-016] Strong on BPM but does not offer granularity of services; weak on architectural scalability; marriage with SOA pioneers could be powerful `[ps=4]`
-- [OBS-013] 4 segments: ESB pioneers/SOA-specific; traditional EAI/EII; application/integration platforms; process-centric `[ps=3]`
-- [OBS-015] As companies increase quantity of services, demand for more comprehensive ESBs increases commensurably `[ps=3]`
-- [OBS-009] most of the market is in second wave (services orchestration phase) `[ps=1]`
-- [OBS-012] True ESB must religiously adhere to WS-* stack; proprietary middleware wrappers do not qualify `[ps=1]`
+- [OBS-015] As companies increase quantity of services, demand for more comprehensive ESBs increases commensurably `[ps=4]`
 - [OBS-001] 60% using or planning shared messaging services within 12 months `[ps=0]`
 - [OBS-003] 73% implementing or planning applications-related services within 12 months `[ps=0]`
 - [OBS-008] 49% currently use or plan composite applications within 12 months `[ps=0]`
+- [OBS-016] Strong on BPM but does not offer granularity of services; weak on architectural scalability; marriage with SOA pioneers could be powerful `[ps=0]`
+- [OBS-002] 76% have implemented or plan web services calls to existing applications within 12 months `[ps=-1]`
+- [OBS-004] 69% currently use or plan business process/workflow services within 12 months `[ps=-1]`
+- [OBS-005] 65% currently use or plan XML gateways/adapters within 12 months `[ps=-1]`
+- [OBS-006] 60% implementing or planning shared messaging services (registry or bus) within 12 months `[ps=-1]`
+- [OBS-007] 58% implementing or planning governance/management of services within 12 months `[ps=-1]`
+- [OBS-013] 4 segments: ESB pioneers/SOA-specific; traditional EAI/EII; application/integration platforms; process-centric `[ps=-1]`

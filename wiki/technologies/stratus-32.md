@@ -12,8 +12,8 @@ era: "1981-1990s"
 lifecycle_at_study: "introduced"
 lifecycle_current: "obsolete"
 occurrence_count: 8
-prescience_max: 5.0
-prescience_mean: 3.12
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 22
 ---
 
@@ -39,14 +39,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Ad asserts hardware-component cost trajectory continues downward while software/people costs rise `[ps=5]` — [[study-stratus-fault-tolerant-revolution-ad-198-797e0e]]
-- Stratus' second generation is at least a year away; will do best to maintain compatibility; would not rule out different CPU base via code-generator change `[ps=4]` — [[study-cbn-bochner-stratus-oem-strategy-1982-06-245fd5]]
-- Fully redundant / partially redundant / non-redundant; configurable per module; reconfiguration on-line without affecting running programs `[ps=4]` — [[study-ieee-db-stratus-32-psk-1d4564]]
-- A failed board can be replaced in a running system by a non-technical person without special tools and without affecting any user's program; VOS dynamically reconfigures `[ps=4]` — [[study-ieee-db-stratus-32-psk-1d4564]]
+- Ad asserts hardware-component cost trajectory continues downward while software/people costs rise `[ps=4]` — [[study-stratus-fault-tolerant-revolution-ad-198-797e0e]]
+- Companies such as DG have not yet come out with FT computers because of difficulty of compatibility; startups often have problems getting out second-generation products `[ps=3]` — [[study-cbn-bochner-stratus-oem-strategy-1982-06-245fd5]]
 - Most sales volume in later years; Stratus cannot build $40M of computers in 1982; Olivetti needs time to integrate `[ps=3]` — [[study-stratus-olivetti-40m-deal-eagle-tribune--b7e3b1]]
-- Companies such as DG have not yet come out with FT computers because of difficulty of compatibility; startups often have problems getting out second-generation products `[ps=2]` — [[study-cbn-bochner-stratus-oem-strategy-1982-06-245fd5]]
-- Single CPU board = 4 Motorola 68000s organized as 2 software-visible CPUs; redundant virtual/physical address-translation maps; redundant partner CPU board for board-level fault tolerance `[ps=2]` — [[study-ieee-db-stratus-32-psk-1d4564]]
-- 'Multiple modules are used only to achieve greater system capacity; they never serve as backup for other modules.' `[ps=1]` — [[study-ieee-db-stratus-32-psk-1d4564]]
 - Up to 32 processing modules per Stratus system, connected via StrataLINK high-speed coax `[ps=0]` — [[study-ieee-db-stratus-32-psk-1d4564]]
 - Memory + 2 Motorola 68000 CPUs (software-visible) + ≥1 disk + peripheral controllers; CPU board contains 4 actual 68000 dies (2 self-checking pairs) `[ps=0]` — [[study-ieee-db-stratus-32-psk-1d4564]]
 - Single 125 nsec cycle-time high-speed bus implemented as two parallel buses with independent data and control-logic paths `[ps=0]` — [[study-ieee-db-stratus-32-psk-1d4564]]
@@ -59,3 +54,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Ad dates to Kastner's Stratus Computer marketing tenure (early 1980s) `[ps=0]` — [[study-stratus-fault-tolerant-revolution-ad-198-797e0e]]
 - 30 systems shipped in 1982 at $150,000-$300,000 each `[ps=0]` — [[study-stratus-olivetti-40m-deal-eagle-tribune--b7e3b1]]
 - Four firms shipped, including West Lynn Creamery and Thom McAn Shoe Co. `[ps=0]` — [[study-stratus-olivetti-40m-deal-eagle-tribune--b7e3b1]]
+- $172,000 typical config (4MB memory, dual i43MB disks, 600 lpm printer, mag tape, COBOL + VOS licenses) `[ps=0]` — [[study-stratus-olivetti-40m-deal-eagle-tribune--b7e3b1]]
+- Stratus' second generation is at least a year away; will do best to maintain compatibility; would not rule out different CPU base via code-generator change `[ps=-1]` — [[study-cbn-bochner-stratus-oem-strategy-1982-06-245fd5]]
+- Stratus/32 pits against Prime 750, DEC VAX 11/750 and IBM 4341 Model 1; not directly going after Tandem with price/performance `[ps=-1]` — [[study-cbn-bochner-stratus-oem-strategy-1982-06-245fd5]]
+- Fully redundant / partially redundant / non-redundant; configurable per module; reconfiguration on-line without affecting running programs `[ps=-1]` — [[study-ieee-db-stratus-32-psk-1d4564]]
+- 'Multiple modules are used only to achieve greater system capacity; they never serve as backup for other modules.' `[ps=-1]` — [[study-ieee-db-stratus-32-psk-1d4564]]

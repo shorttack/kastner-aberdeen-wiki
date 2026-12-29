@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
 prescience_max: 5.0
-prescience_mean: 3.07
+prescience_mean: 3.73
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-005] SOA Lite projects may not sustain common IT failures or follow company or mandated policies due to absence of ESB, repository, management, governance, and lifecycle tools `[ps=5]`
+- [OBS-006] IBM WebSphere suite of SOA infrastructure software meets the definition of Enterprise SOA `[ps=5]`
+- [OBS-008] General-purpose SOA toolkits (Eclipse IDE) lack vertical-market process orientation — forcing developers to invest time defining basic business-process service building blocks before adding value `[ps=5]`
 - [OBS-016] SOA services will contain a composite of packaged and homegrown applications for the foreseeable future — not a total rewrite `[ps=5]`
-- [OBS-004] One-third of organizations planning four or more SOA projects in 2006 `[ps=4]`
-- [OBS-008] General-purpose SOA toolkits (Eclipse IDE) lack vertical-market process orientation — forcing developers to invest time defining basic business-process service building blocks before adding value `[ps=4]`
-- [OBS-017] IBM can take Webify technology and amplify it around the globe in products and services as only an $80 billion technology giant can `[ps=4]`
-- [OBS-001] 90% of Global 5000 businesses will exit 2006 with SOA planning, design, or programming activities underway `[ps=3]`
-- [OBS-005] SOA Lite projects may not sustain common IT failures or follow company or mandated policies due to absence of ESB, repository, management, governance, and lifecycle tools `[ps=3]`
-- [OBS-006] IBM WebSphere suite of SOA infrastructure software meets the definition of Enterprise SOA `[ps=3]`
-- [OBS-007] IBM Software Group acquires Webify Solutions to add vertical-market SOA application building blocks to WebSphere and Rational portfolios `[ps=3]`
-- [OBS-009] Webify provides pre-built customizable SOA parts, models, and business policies for insurance, healthcare, banking, and telecom markets `[ps=3]`
+- [OBS-017] IBM can take Webify technology and amplify it around the globe in products and services as only an $80 billion technology giant can `[ps=5]`
+- [OBS-018] Webify enables IBM to hold business transformation discussions at boardroom level; time-to-market conversations with application programming managers; software lifecycle costs conversations with CIOs `[ps=4]`
+- [OBS-002] Proving to lower lifecycle costs vs. prior approaches `[ps=3]`
 - [OBS-011] IBM with Webify is in a class of its own — vertical-market application components represent a viable adjunct to ERP systems from SAP/Oracle/Infor/Lawson `[ps=3]`
-- [OBS-012] Oracle process-model-driven Fusion applications expected next year (2007) `[ps=3]`
-- [OBS-002] Proving to lower lifecycle costs vs. prior approaches `[ps=2]`
-- [OBS-013] Vitria's vertical applications may gain more consideration now that IBM is blessing the concept of flexible customization `[ps=2]`
-- [OBS-014] HP has had outstanding vertical process models on the shelf for three years and now, with Mercury Interactive acquisition SOA infrastructure, is better positioned to enter next-gen application space — but has not yet done so `[ps=2]`
-- [OBS-015] Enterprise application programmer executives (especially healthcare and insurance) should evaluate IBM-Webify vs. Eclipse or Microsoft Visual Studio on metric of lifecycle lines of code written `[ps=2]`
+- [OBS-014] HP has had outstanding vertical process models on the shelf for three years and now, with Mercury Interactive acquisition SOA infrastructure, is better positioned to enter next-gen application space — but has not yet done so `[ps=3]`
+- [OBS-001] 90% of Global 5000 businesses will exit 2006 with SOA planning, design, or programming activities underway `[ps=2]`
+- [OBS-012] Oracle process-model-driven Fusion applications expected next year (2007) `[ps=1]`
 - [OBS-001] 120 employees `[ps=0]`
 - [OBS-002] ~50% of survey participants building SOA applications using web services and lightweight SOA tools (SOA Lite) `[ps=0]`
 - [OBS-003] Building new composite applications across custom-built and/or third-party applications using general-purpose SOA development tools `[ps=0]`
 - [OBS-010] Initial Webify solutions for IBM WebSphere and IBM Rational will cover insurance and healthcare; subsequent solutions for banking, telecom, and public sector under development `[ps=0]`
-- [OBS-018] Webify enables IBM to hold business transformation discussions at boardroom level; time-to-market conversations with application programming managers; software lifecycle costs conversations with CIOs `[ps=0]`
+- [OBS-013] Vitria's vertical applications may gain more consideration now that IBM is blessing the concept of flexible customization `[ps=0]`
+- [OBS-015] Enterprise application programmer executives (especially healthcare and insurance) should evaluate IBM-Webify vs. Eclipse or Microsoft Visual Studio on metric of lifecycle lines of code written `[ps=0]`
+- [OBS-004] One-third of organizations planning four or more SOA projects in 2006 `[ps=-1]`
+- [OBS-007] IBM Software Group acquires Webify Solutions to add vertical-market SOA application building blocks to WebSphere and Rational portfolios `[ps=-1]`
+- [OBS-009] Webify provides pre-built customizable SOA parts, models, and business policies for insurance, healthcare, banking, and telecom markets `[ps=-1]`

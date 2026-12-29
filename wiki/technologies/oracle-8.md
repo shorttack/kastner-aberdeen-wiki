@@ -25,6 +25,6 @@ prescience_obs_count: 4
 ## Top observations
 
 - Oracle 8 with OO technology not until 1997 `[ps=5]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
-- Confirmed — Oracle 8 released June 1997, consistent with the projected timeline `[ps=5]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
 - Most aggressive in multimedia marketing; objects by 1997; serious about video on demand `[ps=3]` — [[study-jungle-6-7af8b7]]
 - unknown `[ps=0]` — [[study-jungle-6-7af8b7]]
+- Confirmed — Oracle 8 released June 1997, consistent with the projected timeline `[ps=-1]` — [[study-rdbms-for-ibm-powera~1-7a44be]]

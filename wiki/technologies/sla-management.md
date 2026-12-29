@@ -12,7 +12,7 @@ era: "1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
 occurrence_count: 2
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Poor scope understanding; inaccurate internal metrics; business changes over time away from contract terms `[ps=4]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]
+- Poor scope understanding; inaccurate internal metrics; business changes over time away from contract terms `[ps=-1]` — [[study-the-business-value-in-it-outsourcing-7d5f23]]

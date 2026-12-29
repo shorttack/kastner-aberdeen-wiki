@@ -16,11 +16,11 @@ source_file: "2006_UnisysWipro_RS_3747.txt"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 3.0
-prescience_mean: null
+prescience_max: 5.0
+prescience_mean: 4.25
 prescience_obs_count: 30
 ---
 
@@ -40,7 +40,10 @@ _Published 2006, author **Aberdeen Group**, type **article**._
 
 ## Top observations
 
-- [OBS-001] cost-savings `[ps=3]`
+- [OBS-018] combines-cost-savings-with-customer-focus `[ps=5]`
+- [OBS-021] high-potential `[ps=5]`
+- [OBS-023] cost-plus-customer-care `[ps=3.5]`
+- [OBS-029] growth-phase `[ps=3.5]`
 - [OBS-002] local-customer-care `[ps=0]`
 - [OBS-003] communication-cultural-gaps `[ps=0]`
 - [OBS-004] securing-right-skill-set `[ps=0]`
@@ -57,11 +60,8 @@ _Published 2006, author **Aberdeen Group**, type **article**._
 - [OBS-015] local-support-subcontractor `[ps=0]`
 - [OBS-016] remote-services-prime-contractor `[ps=0]`
 - [OBS-017] 20000 `[ps=0]`
-- [OBS-018] combines-cost-savings-with-customer-focus `[ps=0]`
 - [OBS-019] cheaper-labor-and-high-quality `[ps=0]`
 - [OBS-020] top-three-indian-providers `[ps=0]`
-- [OBS-021] high-potential `[ps=0]`
 - [OBS-022] cost-savings-and-strategic-focus `[ps=0]`
-- [OBS-023] cost-plus-customer-care `[ps=0]`
 - [OBS-024] dissolved-or-inactive `[ps=0]`
 - [OBS-025] industry-standard `[ps=0]`

@@ -35,8 +35,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Kastner was the first analyst to predict the emergence of transaction processing at the workgroup level — a trend that will shake up many of the established suppliers `[ps=4]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]
 - Transaction processing is growing faster than enterprises can cope with it, particularly as they distribute computing throughout their organizations `[ps=4]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]
+- Kastner was the first analyst to predict the emergence of transaction processing at the workgroup level — a trend that will shake up many of the established suppliers `[ps=3]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]
 - Aberdeen Group President; personal beat = financial / industry-trends / IBM / supercomputers / technical computing `[ps=0]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]
 - Casale ran Investor Relations at Prime Computer during its rocket-ship years; stock climbed 272% in a single year. `[ps=0]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Scientific and high-performance computing; held registered financial analyst credential giving Aberdeen unique capabilities. `[ps=0]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]

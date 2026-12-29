@@ -16,11 +16,11 @@ source_file: "TestaHur95.docx"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "high"
+study_prescience_enum: "medium"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.6
+prescience_mean: 4.0
 prescience_obs_count: 9
 ---
 
@@ -51,11 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-003] Society has embraced computer systems to such a degree we cannot work without them; going back to pencil and paper is not possible `[ps=5]`
-- [OBS-004] Number of business, social, and government applications that must keep operating regardless of conditions is larger than most understand, and is growing `[ps=5]`
 - [OBS-006] Trend towards distributed computing creates more failure opportunities at desktop, workgroup, departmental, and enterprise levels `[ps=5]`
+- [OBS-004] Number of business, social, and government applications that must keep operating regardless of conditions is larger than most understand, and is growing `[ps=4]`
 - [OBS-005] Sophisticated industry of hardware, software, and service companies; all thrive on pain and paranoia surrounding computer application failures `[ps=4]`
 - [OBS-007] Reliability, availability, and serviceability are major buying criteria for markets from home/small business to largest enterprises `[ps=4]`
+- [OBS-003] Society has embraced computer systems to such a degree we cannot work without them; going back to pencil and paper is not possible `[ps=3]`
 - [OBS-001] Who Cares If the Computer Breaks? at Testa, Hurwitz & Thibeault law firm forum `[ps=0]`
 - [OBS-002] Group Vice President, Corporate Computing practice `[ps=0]`
 - [OBS-008] September 12, 1995; Donald L. Anglehart, Esq., Testa Hurwitz & Thibeault `[ps=0]`

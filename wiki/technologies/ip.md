@@ -12,7 +12,7 @@ era: "1983-present"
 lifecycle_at_study: "emerging-dominant"
 lifecycle_current: "dominant"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -24,6 +24,6 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Commonly assumed cheaper but incorrect; packet networks face same operational cost drivers `[ps=2]` — [[study-teleco~1-c01702]]
+- 50% (per UUNet VP Alan Taffel) `[ps=4]` — [[study-teleco~1-c01702]]
+- Commonly assumed cheaper but incorrect; packet networks face same operational cost drivers `[ps=3]` — [[study-teleco~1-c01702]]
 - $300 million `[ps=0]` — [[study-teleco~1-c01702]]
-- 50% (per UUNet VP Alan Taffel) `[ps=0]` — [[study-teleco~1-c01702]]

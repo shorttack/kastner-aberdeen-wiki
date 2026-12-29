@@ -13,7 +13,7 @@ lifecycle_at_study: "mainstream"
 lifecycle_current: "evolved-to-SAP-S4HANA"
 occurrence_count: 41
 prescience_max: 5.0
-prescience_mean: 4.09
+prescience_mean: 4.19
 prescience_obs_count: 120
 ---
 
@@ -39,23 +39,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- HP 9000 Series 800 was original targeted hardware platform for SAP R3 redevelopment `[ps=5]` — [[study-1993-hercules-sap-28344a]]
-- SAP R3 became dominant ERP platform worldwide; SAP became largest enterprise software company globally `[ps=5]` — [[study-1993-hercules-sap-28344a]]
-- Global Logo Partners may view SAP standards/controls as challenge to their own successful business models `[ps=5]` — [[study-1997-teamsap-a3591b]]
-- Inert model of re-engineer-then-implement being replaced by smaller continuous technology-enabled changes `[ps=5]` — [[study-1997-teamsap-a3591b]]
+- TeamSAP will provide real benefit to customers seeking rapid and ongoing R/3 results `[ps=5]` — [[study-1997-teamsap-a3591b]]
 - Across the whole arc, R/3's failure mode was never the box or the database — it was organizations that never honestly assessed their desire for change before throwing the 10,000 switches. `[ps=5]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]
-- SAP America near-100% YoY growth; R/3 at 85% of North American revenues; first vendor to $1B; high R&D spend signals continued innovation `[ps=5]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
-- SAP became the global ERP leader, dominating the market through 2000s. R/3 evolved to SAP ECC, then S/4HANA (2015). IBM became SAP's largest customer in 1994 and partnership deepened. SAP SE had revenues of ~$35B by 2023. `[ps=5]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
-- Vast majority of senior executives evaluating or implementing R/3 recognize that use of outside professional services firms is mandatory `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - Company's ability to adopt best practice processes embedded in R/3 must be assessed before implementation `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
-- Prolonged blue-sky reengineering planning projects proven wasteful; customers frustrated; multi-million technology investment underemployed `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
+- Availability of internal skills and resources to accomplish both anticipated business and technology changes must be assessed `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - Strategic R/3 change requires: explicit business objective consensus; evaluation of all critical processes; coordination of reengineering with R/3 functionality; aggressive change management `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
-- Aberdeen separately published 'Decision-Makers Guide to Professional Services Support for SAP America Implementations' indicating large consultant-led market `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - Aberdeen implies R/3 will be implemented broadly; professional services for R/3 will be a major industry `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
-- Organization must identify: executive sponsor; core team knowledge workers; change agents in business units `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - End-user project control is critical; questions raised by R/3 implementation must be answered at senior levels quickly and decisively `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
-- R/3 pioneers report massive reengineering required with strong change management expertise `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
-- Aberdeen recommends outside firm with R/3 knowledge AND business grounding to facilitate enterprise introspection before any R/3 project `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
-- SAP AG is enterprise CSS market leader `[ps=5]` — [[study-informix-dsa-presentation-2-8d5fa3]]
-- SAP became the dominant enterprise ERP system globally; evolved from R/3 to ECC to S/4HANA `[ps=5]` — [[study-kastner-ie-v-andersen-expert-report-3de98a]]
-- 100 SAPS = 2000 order line items fully processed per hour = 6000 dialogue steps + 2400 SAP transactions `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
+- Partial — if read/write data can be clearly segregated; best for new implementations `[ps=5]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
+- SAP SD benchmarks reflect only OLTP; real world mixes OLTP/reporting/DSS `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
+- Slow to make no-holds-barred commitment to NT; AS/400 roots create competitive risk `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
+- Wintel confirmed as viable enterprise platform for mid-range SAP; organizations should evaluate for deployments under 500 users `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
+- SAP R/3 ASE support eventually arrived but Sybase was never a major share-holder of the SAP database installed base. SAP customers continued to split between Oracle, IBM DB2, SQL Server, and later SAP HANA. `[ps=5]` — [[study-sap-sybase-face-off-f2612e]]
+- Barriers to entry for Financials, HR, and high-end manufacturing (SAP) are huge `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
+- Distribute SAP R/3 to $100M manufacturers; high barrier but large opportunity `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
+- Enterprise must assess both strategic need for change AND desire for change; executives and managers may differ on both dimensions `[ps=4.5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
+- Inert model of re-engineer-then-implement being replaced by smaller continuous technology-enabled changes `[ps=4]` — [[study-1997-teamsap-a3591b]]
+- SAP America near-100% YoY growth; R/3 at 85% of North American revenues; first vendor to $1B; high R&D spend signals continued innovation `[ps=4]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
+- Implementing SAP R/3 throughout an enterprise is a once-in-twenty-year project transforming operational infrastructure `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
+- SAP customers tell Aberdeen R/3 has more functionality than any other client-server integrated business process application `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
+- Organization must honestly evaluate corporate need and desire for fundamental enterprise change before implementing R/3 `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]

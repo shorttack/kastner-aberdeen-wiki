@@ -16,11 +16,11 @@ source_file: "1997 Silicon Graphics Origin Servers_ A High...duct With Potential
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "low"
-study_prescience_enum: "medium"
+study_prescience_enum: "not-applicable"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
-prescience_max: 5.0
-prescience_mean: 3.45
+prescience_max: 4.0
+prescience_mean: null
 prescience_obs_count: 11
 ---
 
@@ -53,14 +53,14 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-004] Improvements in IS support and service required for enterprise acceptance `[ps=5]`
-- [OBS-007] SGI filed Chapter 11 bankruptcy in May 2006; failed to overcome workstation-culture and enterprise support barriers; commodity Linux/Intel clusters displaced high-end Unix workstations `[ps=5]`
-- [OBS-002] SGI beginning all-out push to focus on enterprise-scale business customers; improving IS support/service; customizing for vertical markets (financial/telecom) `[ps=4]`
-- [OBS-003] SGI must overcome its technical-workstation culture to succeed in enterprise commercial markets `[ps=4]`
-- [OBS-010] Scalability is the key constraint for data-intensive competitive-advantage solutions; server hardware becoming the bottleneck `[ps=4]`
-- [OBS-011] SGI recognizing increasing shift from technical/workstation revenues to commercial revenues; beginning enterprise push `[ps=4]`
-- [OBS-001] Highly scalable with high-bandwidth bus; VLM and complex-data support; strong TPC-C benchmark results `[ps=3]`
-- [OBS-008] IS buyers should keep a closer eye on SGI servers for performance-critical buying decisions; monitor but wait for enterprise readiness `[ps=3]`
-- [OBS-005] SGI particularly strong in financial and telecommunications verticals; customization for these markets underway `[ps=2]`
-- [OBS-006] SGI servers could become attractive alternative for high-end data warehouses, web servers, and ORDBMS applications if cultural and support barriers are overcome `[ps=2]`
-- [OBS-009] Recent barnburner TPC-C benchmark result cited as proof of commercial-scale performance `[ps=2]`
+- [OBS-008] IS buyers should keep a closer eye on SGI servers for performance-critical buying decisions; monitor but wait for enterprise readiness `[ps=4]`
+- [OBS-003] SGI must overcome its technical-workstation culture to succeed in enterprise commercial markets `[ps=3]`
+- [OBS-010] Scalability is the key constraint for data-intensive competitive-advantage solutions; server hardware becoming the bottleneck `[ps=0]`
+- [OBS-001] Highly scalable with high-bandwidth bus; VLM and complex-data support; strong TPC-C benchmark results `[ps=-1]`
+- [OBS-002] SGI beginning all-out push to focus on enterprise-scale business customers; improving IS support/service; customizing for vertical markets (financial/telecom) `[ps=-1]`
+- [OBS-004] Improvements in IS support and service required for enterprise acceptance `[ps=-1]`
+- [OBS-005] SGI particularly strong in financial and telecommunications verticals; customization for these markets underway `[ps=-1]`
+- [OBS-006] SGI servers could become attractive alternative for high-end data warehouses, web servers, and ORDBMS applications if cultural and support barriers are overcome `[ps=-1]`
+- [OBS-007] SGI filed Chapter 11 bankruptcy in May 2006; failed to overcome workstation-culture and enterprise support barriers; commodity Linux/Intel clusters displaced high-end Unix workstations `[ps=-1]`
+- [OBS-009] Recent barnburner TPC-C benchmark result cited as proof of commercial-scale performance `[ps=-1]`
+- [OBS-011] SGI recognizing increasing shift from technical/workstation revenues to commercial revenues; beginning enterprise push `[ps=-1]`

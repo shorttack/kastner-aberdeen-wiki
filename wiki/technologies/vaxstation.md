@@ -25,4 +25,4 @@ prescience_obs_count: 2
 ## Top observations
 
 - Seven times more commercial computing users than technical users; DEC must win commercial desktop business while keeping technical users `[ps=4]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
-- DEC became fastest-growing workstation vendor in industry FY1988; surpassed Sun Microsystems growth rate; leaped over Apollo to number two position `[ps=2]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
+- DEC became fastest-growing workstation vendor in industry FY1988; surpassed Sun Microsystems growth rate; leaped over Apollo to number two position `[ps=-1]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]

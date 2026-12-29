@@ -16,11 +16,11 @@ source_file: "2001 SAP_ The Once and Future King.pdf"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.36
+prescience_mean: 4.5
 prescience_obs_count: 15
 ---
 
@@ -53,18 +53,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-015] Filed for bankruptcy 2004; dissolved — SAP's B2B exchange approach outlasted it `[ps=5]`
-- [OBS-004] More than competitive as integrated suite; now the leader `[ps=4]`
-- [OBS-006] Will compete effectively against more narrowly defined CRM leaders (e.g. Siebel) `[ps=4]`
-- [OBS-007] Will compete effectively in enterprise portal segment `[ps=4]`
-- [OBS-014] SAP acquired Ariba in 2012 for $4.3B — validating SAP's B2B exchange strategy `[ps=4]`
-- [OBS-008] Will compete effectively in B2B exchange segment against Commerce One and Ariba `[ps=3]`
-- [OBS-009] SAP will not cede ERP market leadership; lion metaphor used `[ps=3]`
-- [OBS-012] SAP S/4HANA dominant cloud ERP; SAP remains #1 ERP vendor globally per Gartner and IDC 2024 `[ps=3]`
-- [OBS-013] Siebel acquired by Oracle 2006; SAP CRM became competitive; SAP Customer Experience suite active 2026 `[ps=3]`
-- [OBS-001] Immature; vision blurred; mySAP.com new and unproven; few customers `[ps=2]`
-- [OBS-002] Defensive; management uncertain about direction `[ps=2]`
-- [OBS-003] Mature product family; significant customer base using new products `[ps=0]`
+- [OBS-004] More than competitive as integrated suite; now the leader `[ps=5]`
+- [OBS-006] Will compete effectively against more narrowly defined CRM leaders (e.g. Siebel) `[ps=5]`
+- [OBS-007] Will compete effectively in enterprise portal segment `[ps=5]`
+- [OBS-008] Will compete effectively in B2B exchange segment against Commerce One and Ariba `[ps=5]`
+- [OBS-009] SAP will not cede ERP market leadership; lion metaphor used `[ps=5]`
+- [OBS-003] Mature product family; significant customer base using new products `[ps=3.5]`
+- [OBS-011] SAP clearly articulated product family direction; compelling story `[ps=3]`
+- [OBS-001] Immature; vision blurred; mySAP.com new and unproven; few customers `[ps=0]`
+- [OBS-002] Defensive; management uncertain about direction `[ps=0]`
 - [OBS-005] Significant development resources focused on executing key priorities `[ps=0]`
 - [OBS-010] Three years of development effort (1998-2001) yielding results `[ps=0]`
-- [OBS-011] SAP clearly articulated product family direction; compelling story `[ps=0]`
+- [OBS-012] SAP S/4HANA dominant cloud ERP; SAP remains #1 ERP vendor globally per Gartner and IDC 2024 `[ps=-1]`
+- [OBS-013] Siebel acquired by Oracle 2006; SAP CRM became competitive; SAP Customer Experience suite active 2026 `[ps=-1]`
+- [OBS-014] SAP acquired Ariba in 2012 for $4.3B — validating SAP's B2B exchange strategy `[ps=-1]`
+- [OBS-015] Filed for bankruptcy 2004; dissolved — SAP's B2B exchange approach outlasted it `[ps=-1]`

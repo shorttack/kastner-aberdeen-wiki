@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.5
+prescience_mean: 4.0
 prescience_obs_count: 40
 ---
 
@@ -53,22 +53,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-005] 70-80% of PC TCO in operations; only 20-30% in acquisition/deployment `[ps=5]`
+- [OBS-036] 'objective of reducing number of standard images should be to get to a few' `[ps=5]`
 - [OBS-004] 20-25% cost reduction from PC best practices `[ps=4]`
-- [OBS-007] 40 million+ desktops running outdated operating systems `[ps=4]`
-- [OBS-019] more than 50% replace PCs 'as needed' or on 4+ year cycle `[ps=4]`
-- [OBS-029] approximately 90% of digital attacks target known vulnerabilities `[ps=4]`
-- [OBS-030] standardizing on 4-6 application configs = 15-25% IT cost reduction (~$1600/system) `[ps=4]`
-- [OBS-031] consolidating client management tools reduces support costs 30%+ `[ps=4]`
-- [OBS-032] Fortune 1000 to spend $2.5B on initial SOA compliance; 85% making IT systems changes `[ps=4]`
-- [OBS-033] Aberdeen 2003 top-3 PC mgmt ROI best practices includes standard images + software distribution (2 of top 3) `[ps=4]`
-- [OBS-036] 'objective of reducing number of standard images should be to get to a few' `[ps=4]`
-- [OBS-003] 8000-9000 TCO per system typical enterprise `[ps=3]`
-- [OBS-018] approximately 50% differentiate PC risk by applications/processes `[ps=3]`
-- [OBS-028] Information Security #1 issue in AICPA 2003 Top Technologies survey `[ps=3]`
-- [OBS-037] many Forum participants said they did not maintain reliable PC inventory, preventing adequate TCO analysis `[ps=3]`
-- [OBS-006] $4000 per user annual savings (~50% reduction) from automated PC mgmt tools `[ps=2]`
-- [OBS-008] Microsoft ending Windows 98 support in 2003 `[ps=1]`
+- [OBS-032] Fortune 1000 to spend $2.5B on initial SOA compliance; 85% making IT systems changes `[ps=3]`
 - [OBS-001] 221 responses as of 2003-07-16 `[ps=0]`
 - [OBS-002] 2003-07-24 through 2003-07-25 `[ps=0]`
 - [OBS-009] Microsoft ending Windows NT 4.0 support in 2003 `[ps=0]`
@@ -78,3 +65,16 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-013] only 21% had performed wireless cost analysis `[ps=0]`
 - [OBS-014] only 30% addressed wireless in PC policy/procedures `[ps=0]`
 - [OBS-015] only 58% automatically deliver software patches `[ps=0]`
+- [OBS-016] 85% deliver patches as needed rather than on fixed schedule `[ps=0]`
+- [OBS-017] over 80% include PC in overall enterprise risk assessment `[ps=0]`
+- [OBS-020] 32% replace OS 'as needed'; 54% have no OS upgrade criteria `[ps=0]`
+- [OBS-021] 40% back up PC data in central location `[ps=0]`
+- [OBS-022] 47% have full image backed up for PC recovery `[ps=0]`
+- [OBS-023] 92% have controls to enforce corporate standards; only 8% tightly enforced `[ps=0]`
+- [OBS-024] 76,404 security incidents reported first half 2003 (vs 82,094 total 2002) `[ps=0]`
+- [OBS-025] 56% increase 2001 to 2002 `[ps=0]`
+- [OBS-026] 86% increase 2002 to 2003 if pace continues `[ps=0]`
+- [OBS-027] 90% of FBI/CSI respondents detected computer security breaches in past year `[ps=0]`
+- [OBS-034] report organizes survey and chapters around COSO Internal Control Integrated Framework `[ps=0]`
+- [OBS-035] continuation of 1990, 1993, 2001 Systems Assurance and Control projects `[ps=0]`
+- [OBS-038] [UNVERIFIED] `[ps=0]`

@@ -12,7 +12,7 @@ era: "2007-present"
 lifecycle_at_study: "not yet existing"
 lifecycle_current: "active"
 occurrence_count: 2
-prescience_max: 5.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Apple launched iPhone June 29 2007 creating entirely new smartphone/handheld paradigm; both Pocket PC and Palm OS made irrelevant `[ps=5]` — [[study-2001-winning-the-enterprise-pocket-pc-will-he-pervasive-7686b2]]
+- Apple launched iPhone June 29 2007 creating entirely new smartphone/handheld paradigm; both Pocket PC and Palm OS made irrelevant `[ps=-1]` — [[study-2001-winning-the-enterprise-pocket-pc-will-he-pervasive-7686b2]]

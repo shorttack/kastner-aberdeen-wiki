@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 3.52
+prescience_mean: 4.12
 prescience_obs_count: 47
 ---
 
@@ -53,28 +53,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-010] Offloads transport from host CPU via InfiniBand processor organizing I/O into packets `[ps=5]`
-- [OBS-011] RDMA concepts from IBA directly influenced RoCE (RDMA over Converged Ethernet) and NVMe-oF; foundational to AI/ML training infrastructure `[ps=5]`
-- [OBS-013] TOE cards became commercial products 2004-2008; IBA TOE validated for HPC but commodity NICs eventually handled offload via kernel bypass `[ps=5]`
-- [OBS-017] PCI-X and PCI-X 2.0 are inadequate and will not satisfy long-term data center connectivity needs `[ps=5]`
-- [OBS-018] PCI Express (PCIe) — not IBA — became the universal server I/O bus; IBA coexisted as an external fabric rather than replacing internal I/O `[ps=5]`
-- [OBS-029] Bandwidth scales as number of I/O ports increases; IBA overcomes shared bus bandwidth ceiling `[ps=5]`
-- [OBS-031] IBA/Mellanox critical for NVIDIA AI/ML training clusters; NVIDIA acquired Mellanox for $6.9B in 2019-2020 `[ps=5]`
-- [OBS-035] IBA is not intended to replace PCI for board-level components; it will coexist with PCI and extend server I/O, first in 2002 through adapters in PCI slots `[ps=5]`
-- [OBS-002] 500 MB/s per link minimum scaling to 6 GB/s; 12-wire config reaches 30 Gb/s `[ps=4]`
-- [OBS-007] Largely validated; HP/IBM/Dell shipped IBA-capable blade systems 2003-2004 `[ps=4]`
-- [OBS-015] Dozens of blades in rack create cabling rat's nest; server-to-server bandwidth and latency become performance limiters `[ps=4]`
-- [OBS-023] Virtual Lanes allow QoS multiplexing on same physical link; every switch acts as QoS director `[ps=4]`
-- [OBS-024] Decouples CPU from I/O controller; extends distance from inches to kilometers `[ps=4]`
+- [OBS-015] Dozens of blades in rack create cabling rat's nest; server-to-server bandwidth and latency become performance limiters `[ps=5]`
+- [OBS-019] FC is an early network storage I/O protocol providing superior performance; IBA will route FC traffic and coexist initially `[ps=5]`
+- [OBS-020] Large enterprise and research data centers where greatest need for expanded I/O bandwidth exists `[ps=5]`
+- [OBS-025] iSCSI cited as example of storage-over-IP architecture trend aligned with IBA's fabric model `[ps=5]`
+- [OBS-028] Aberdeen research identifies fabric topology as preferred architecture for storage networking `[ps=5]`
+- [OBS-030] IBA well positioned to become transport of choice for inter-processor communications and server clustering `[ps=5]`
+- [OBS-006] All major suppliers offering IBA-enabled blades by 2003 `[ps=4]`
+- [OBS-014] ~50% TCO reduction; ~70% lower I/O management costs `[ps=4]`
+- [OBS-017] PCI-X and PCI-X 2.0 are inadequate and will not satisfy long-term data center connectivity needs `[ps=4]`
 - [OBS-026] Enterprise production deployment possible starting 2003; first-gen HW/SW available late 2002 `[ps=4]`
-- [OBS-028] Aberdeen research identifies fabric topology as preferred architecture for storage networking `[ps=4]`
-- [OBS-030] IBA well positioned to become transport of choice for inter-processor communications and server clustering `[ps=4]`
-- [OBS-039] high cost and complexity limits to large enterprise data centers `[ps=4]`
+- [OBS-035] IBA is not intended to replace PCI for board-level components; it will coexist with PCI and extend server I/O, first in 2002 through adapters in PCI slots `[ps=4]`
+- [OBS-041] complementary: 3GIO replaces PCI; IBA handles I/O connectivity beyond motherboard `[ps=4]`
 - [OBS-004] Phased deployment beginning 2003; HCA silicon on system board by late 2003 `[ps=3]`
-- [OBS-019] FC is an early network storage I/O protocol providing superior performance; IBA will route FC traffic and coexist initially `[ps=3]`
-- [OBS-020] Large enterprise and research data centers where greatest need for expanded I/O bandwidth exists `[ps=3]`
-- [OBS-021] IBA >70% of TOP500 supercomputers by mid-2010s; dominant AI/ML training cluster fabric `[ps=3]`
-- [OBS-025] iSCSI cited as example of storage-over-IP architecture trend aligned with IBA's fabric model `[ps=3]`
-- [OBS-032] Multiple different cables in enterprise rack replaced with single common cable per server/storage unit `[ps=3]`
-- [OBS-036] dense computing and consolidation via IBA `[ps=3]`
-- [OBS-040] server-to-server, server-to-storage, TCP offload in 2004 `[ps=3]`
+- [OBS-037] late 2002 or early 2003 `[ps=3]`
+- [OBS-039] high cost and complexity limits to large enterprise data centers `[ps=3]`
+- [OBS-042] begin evaluating 2002; phased deployment 2003 `[ps=3]`
+- [OBS-001] 133 MB/s shared by all devices on bus `[ps=0]`
+- [OBS-003] 200+ technology sponsors `[ps=0]`
+- [OBS-005] [UNVERIFIED] `[ps=0]`
+- [OBS-008] Up to three levels of redundancy `[ps=0]`
+- [OBS-009] Three: Host Channel Adapter (HCA) + Target Channel Adapter (TCA) + Switches/Routers `[ps=0]`
+- [OBS-012] Freeing server CPU from TCP/IP processing via IBA router; stretches per-processor software licenses `[ps=0]`
+- [OBS-016] 12 processing blades with redundant switched backplane and common power `[ps=0]`
+- [OBS-022] Compaq acquired by HP in 2002 during paper publication period `[ps=0]`
+- [OBS-033] 500 MB/second, shared by all devices `[ps=0]`

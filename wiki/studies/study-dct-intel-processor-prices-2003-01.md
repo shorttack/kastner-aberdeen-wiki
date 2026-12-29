@@ -16,11 +16,11 @@ source_file: "Analysis-of-Intel-Processor-Prices-Jan-2.doc"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "medium"
+study_prescience_enum: "high"
 prescience_3y_enum: "high"
 prescience_5y_enum: "high"
 prescience_max: 5.0
-prescience_mean: 4.0
+prescience_mean: 4.83
 prescience_obs_count: 19
 ---
 
@@ -53,11 +53,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- [OBS-012] near end for 2.0 GHz P4 following 2.4 GHz price drop `[ps=5]`
 - [OBS-019] Q1 2003 spring quarter will force price cuts to move inventory `[ps=5]`
-- [OBS-001] Celeron CPUs consistently hold lowest price point under $600 `[ps=4]`
-- [OBS-012] near end for 2.0 GHz P4 following 2.4 GHz price drop `[ps=4]`
-- [OBS-016] HT processors will NOT eliminate middle 533 MHz P4s like 2.53 GHz anytime soon `[ps=4]`
-- [OBS-017] Back-to-school period had best PC deals; Christmas saw price increases `[ps=3]`
+- [OBS-016] HT processors will NOT eliminate middle 533 MHz P4s like 2.53 GHz anytime soon `[ps=4.5]`
 - [OBS-002] P4 1.8 GHz dropped below $900 in August 2002 `[ps=0]`
 - [OBS-003] 2002-06-12 `[ps=0]`
 - [OBS-004] 2002-08-26 `[ps=0]`
@@ -72,3 +70,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-014] 2.66 and 2.8 GHz P4 remained in same price category for 4+ months after launch `[ps=0]`
 - [OBS-015] 3.06 GHz HT creates new $2200-$3000 PC price category `[ps=0]`
 - [OBS-018] Dell among sources raising prices during holiday 2002 `[ps=0]`
+- [OBS-001] Celeron CPUs consistently hold lowest price point under $600 `[ps=-1]`
+- [OBS-017] Back-to-school period had best PC deals; Christmas saw price increases `[ps=-1]`

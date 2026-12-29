@@ -20,7 +20,7 @@ study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 3.38
+prescience_mean: 4.0
 prescience_obs_count: 107
 ---
 
@@ -48,27 +48,27 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - [OBS-011] Best in Class companies need to review their endpoint data protection plans to ensure that their processes and technologies address not only the loss or theft of endpoints and removable media devices, but also the following: the inadvertent or intentional misappropriation of sensitive data by authorized employees, and unauthorized or improper access of sensitive data by outsiders, employees, and c `[ps=5]`
-- [OBS-002] All Best in Class comWithout successful solution implementation we panies have high to complete visibility of their end user compliance to endpoint and data privacy risk the high probability of loss of clients. policies, and in turn, are seeing a reduction in the — Director of Risk Management for a Business number of data loss incidents involving endpoints Process Outsourcing Organization and end  `[ps=4]`
-- [OBS-004] Among the top risks influencing our survey respondent’s decision regarding endpoint security solutions is loss or theft of mobile devices (such as laptops), vulnerabilities introduced through unauthorized application use or installation, loss or theft of removable devices (such as USB thumb drives, CD-R), and misappropriation of sensitive data by authorized employees (see Figure 1). `[ps=4]`
-- [OBS-007] A further 52% of respondents report wanting the solution to protect loss of corporate intellectual property (IP) including product roadmaps, design plans, and financial information. `[ps=4]`
+- [OBS-012] In addition to the Best in Class actions, companies should also evaluate their processes to ensure they effectively accomplish the following: `[ps=5]`
 - [OBS-015] Best in Class companies are better able to assess their endpoint compliance to data privacy and security policy through the enhanced auditing and report management of endpoint data protection solutions `[ps=4]`
-- [OBS-030] Best in Class companies are most concerned by public exposure of personal or private data (67%), followed by failure to meet regulatory requirements (56%). `[ps=4]`
-- [OBS-035] Best in Class companies are having a particularly difficult time gaining end user acceptance of endpoint auditing and controls (44%) and understanding regulatory or policy requirements (44%). `[ps=4]`
-- [OBS-039] Best in Class companies are having a particularly difficult time gaining end user acceptance of endpoint auditing and controls and understanding regulatory or policy requirements. `[ps=4]`
-- [OBS-042] Best in Class companies also reported success in selecting systems that allow centralized policy definition and enforcement (33%) and improving integration of currently deployed endpoint security systems (33%) to improve endpoint security and drive adoption of endpoint data protection solutions. `[ps=4]`
-- [OBS-044] Companies are taking a new look at data classification to achieve greater accuracy in their endpoint data protection solutions (Figure 9). `[ps=4]`
-- [OBS-051] Unfortunately, as shown Figure 11, the majority of respondents are not using formal procedures to erase data when disposing of these resources. `[ps=4]`
-- [OBS-058] Consider Figure 14, which shows that organizations are resource-strapped and dedicated resources to maintain endpoint security policy definitions often do not exist. `[ps=4]`
-- [OBS-072] Most respondents generally agree that a multi-layer strategy is the best approach to endpoint data security protection (Figure 18). `[ps=4]`
-- [OBS-092] Best in Class organizations proactively involve cross-functional teams in planning their endpoint data protection solutions. `[ps=4]`
-- [OBS-097] All Best in Class firms have a strategy to protect development consisdata stored and used on endpoints, and 89% of tently had less data those firms are adopting a multi-layer strategy to loss events. address endpoint data protection; versus Laggard firms with an endpoint data protection strategy (only 46% report having a strategy and 45% report it is not multi-layered). `[ps=4]`
-- [OBS-001] Best in Class companies, on the other hand, understand the risk of unprotected endpoints and are taking steps to protect sensitive data in use at the endpoint. `[ps=3]`
-- [OBS-003] Interestingly, over 85% of the individuals surveyed had little or no visibility into the compliance of end users to endpoint and data privacy policies. `[ps=3]`
-- [OBS-014] Best in Class companies are successfully deploying endpoint data protection solutions, and are realizing benefits through reduced risk and enhanced compliance `[ps=3]`
-- [OBS-016] A number of organizations have some data protection solutions in place, but, by and large, companies across the board agree that they need to improve their solutions to do a better job of addressing data and intelligence loss risks (Figure 2). `[ps=3]`
-- [OBS-020] Best in Class companies are most concerned with loss or theft of mobile devices (such `[ps=3]`
-- [OBS-022] Coincidentally, 88% of Laggard companies report that their existing endpoint data protection solutions either only partially reduce the risk or are inadequate in reducing risks altogether. `[ps=3]`
-- [OBS-023] Only 27% of Laggard respondents indicate training staff to understand regulatory requirements, policies and best practices is a priority in overcoming endpoint data protection implementation challenges. `[ps=3]`
-- [OBS-036] Thirty-three percent of Best in Class respondents report understanding security requirements is a challenge when implementing these solutions. `[ps=3]`
-- [OBS-064] The data shows that Best in Class respondents are generally using database protection/encryption (88%), server tape (backup/archive) protection (88%), server disk protection (88%), file-based encryption (88%) and USB device management (88%). `[ps=3]`
-- [OBS-080] The results show that Best in Class respondents are most likely to be using endpoint data protection solutions on their laptops, databases, desktops, and removable storage. `[ps=3]`
+- [OBS-016] A number of organizations have some data protection solutions in place, but, by and large, companies across the board agree that they need to improve their solutions to do a better job of addressing data and intelligence loss risks (Figure 2). `[ps=4]`
+- [OBS-031] For Best in Class companies, the cost of remediation of a lost, stolen, or improperly disposed of endpoint containing sensitive data has no influence in the decision to implement an endpoint security solution. `[ps=2]`
+- [OBS-008] Another 44% of respondents report that they want to protect against the loss of personal or private data. `[ps=0]`
+- [OBS-009] Interestingly, we found that only 40% of organizations are currently using endpoint data protection technologies, including encryption for data storage, data in transit and infor- `[ps=0]`
+- [OBS-010] Forty-two percent of our survey respondents report that between 1-5% of IT staff would be dedicated to updating endpoint security policy definitions on an ongoing basis. `[ps=0]`
+- [OBS-013] Best in Class companies are in agreement that a sound data protection strategy using these technologies is now critical to the success of most businesses. `[ps=0]`
+- [OBS-019] There are a number of problem or risk areas that decision makers have in view (Figure 3). `[ps=0]`
+- [OBS-024] Surprisingly, 50% of re— IT Staff, Communications Services Industry spondents report losing — or worse, intentionally disposing of — a corporate resource containing unprotected sensitive data (Figure `[ps=0]`
+- [OBS-027] To gauge why companies are considering endpoint data protection, Aberdeen asked study respondents to rank the top business drivers for implementation of the solution (Figure 5). `[ps=0]`
+- [OBS-032] A number of our respondents have started down the road of advocacy for an endpoint data protection and security solution, but are encountering numerous challenges (Figure 6, Table 1). `[ps=0]`
+- [OBS-037] Best in Class companies are also reporting challenges concern- `[ps=0]`
+- [OBS-038] Clearly, concern does not equal action as 79% of Laggard companies are reporting they are either using Ad Hoc methods, or doing nothing at all, in measure endpoint compliance to data privacy and security policy (Figure 7). `[ps=0]`
+- [OBS-039] Best in Class companies are having a particularly difficult time gaining end user acceptance of endpoint auditing and controls and understanding regulatory or policy requirements. `[ps=0]`
+- [OBS-041] Best in Class companies (Figure 8) concentrated mostly on training staff in regulatory requirements, policies, and best practices to overcome these challenges (78%). `[ps=0]`
+- [OBS-045] Forty-four percent of Best in Class companies report that this capability is very important to any endpoint data protection solution. `[ps=0]`
+- [OBS-048] In Figure 10, the data shows that all Best in Class respondents report that they are successfully using data classification as part of their multi-layer approach to endpoint data protection. `[ps=0]`
+- [OBS-054] Figure 12 shows how respondents evaluated the importance of various data-in-motion risks. `[ps=0]`
+- [OBS-056] Figure 13 shows the top five functional areas involved in planning endpoint and data privacy security requirements. `[ps=0]`
+- [OBS-061] In fact, the most common response was that companies could only dedicate 1% to 5% of their staff to updating endpoint security policy definitions on an ongoing basis. `[ps=0]`
+- [OBS-062] The following figures show some of the most popular solutions categories, and are broken up by “solutions currently in use” and “solutions planned for use in the next 12 months.” The Best in Class respondents are represented in Figure 15. `[ps=0]`
+- [OBS-066] Laggard respondents (Figure 16), in comparison to Best in Class respondents, currently use less technology but have aggressive plans for implementation in the next 12 months. `[ps=0]`
+- [OBS-068] Unsurprisingly, Best in Class companies (Figure 17) report the highest current usage of endpoint data protection solutions. `[ps=0]`

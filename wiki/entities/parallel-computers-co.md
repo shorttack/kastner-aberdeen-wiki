@@ -12,7 +12,7 @@ status: "defunct"
 successor: "Santa Cruz CA; defunct early 1990s"
 years_active: "1980s-1990s"
 occurrence_count: 4
-prescience_max: 4.0
+prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -26,4 +26,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Targeting Unix-based systems at telecom and niche apps like law enforcement `[ps=4]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]
+- Targeting Unix-based systems at telecom and niche apps like law enforcement `[ps=-1]` — [[study-computerworld-fault-tolerant-market-1987-fc3dca]]

@@ -28,7 +28,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- Running on Datacenter 2000 and SQL Server 2000 for mission-critical configurations `[ps=4]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
 - Datacenter Server will pique IT's interest; their response will be — Call me when it's ready `[ps=4]` — [[study-informationweek-windows-2000-high-end-am-4ccdae]]
-- Key OS platform for high-end x86 multi-processor consolidation `[ps=3]` — [[study-2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2]]
 - Datacenter Server has not begun beta testing and isn't due until three months after Microsoft ships the initial Windows 2000 releases, which have been delayed `[ps=3]` — [[study-informationweek-windows-2000-high-end-am-4ccdae]]
+- Running on Datacenter 2000 and SQL Server 2000 for mission-critical configurations `[ps=-1]` — [[study-2001-unisys-benchmark-gorilla-sets-new-sap-and-intel-ba-19cf5a]]
+- Key OS platform for high-end x86 multi-processor consolidation `[ps=-1]` — [[study-2002-beyond-windows-8-way-servers-why-businesses-are-de-6828b2]]

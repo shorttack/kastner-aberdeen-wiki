@@ -16,11 +16,11 @@ source_file: "Perspective 041304.doc"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.31
+prescience_max: 5.0
+prescience_mean: 3.12
 prescience_obs_count: 20
 ---
 
@@ -53,23 +53,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-008] Mainframe hardware + software licensing perceived as more expensive than open systems `[ps=4]`
-- [OBS-013] Surround / Offload / Replace / Migrate `[ps=4]`
-- [OBS-016] Replace strategy has cultural resistance and long implementation time `[ps=4]`
-- [OBS-002] 40% looking to offload or surround mainframes `[ps=3]`
-- [OBS-004] Xeon-based mainframe solutions already in production 1+ years `[ps=3]`
-- [OBS-007] IBM increasingly discounting mainframe prices `[ps=3]`
-- [OBS-009] Largest payback: CPU-intensive workloads (batch, data warehousing, analytics) `[ps=3]`
-- [OBS-019] Most success stories just reaching production in Q1-2004 `[ps=3]`
-- [OBS-010] More scalable, more cost-effective, more flexible, smaller footprint, more programmer-productive `[ps=2]`
-- [OBS-020] DB2 on Intel multiprocessor more cost-effective than mainframe VM-based allocation `[ps=2]`
-- [OBS-003] Itanium 2 superior to Xeon; comparable or superior to mainframe `[ps=1]`
-- [OBS-005] Straightforward; no code changes required `[ps=1]`
-- [OBS-011] AMD Opteron seen as less real-world-tested `[ps=1]`
-- [OBS-012] Linux on mainframe less manageable and less performant `[ps=1]`
-- [OBS-014] Itanium will increasingly host former mainframe workloads `[ps=1]`
-- [OBS-018] Itanium ecosystem matured; nearly all major EBAs support Itanium with customers in production `[ps=1]`
+- [OBS-016] Replace strategy has cultural resistance and long implementation time `[ps=5]`
+- [OBS-006] Significant but doable `[ps=4]`
+- [OBS-009] Largest payback: CPU-intensive workloads (batch, data warehousing, analytics) `[ps=3.5]`
+- [OBS-010] More scalable, more cost-effective, more flexible, smaller footprint, more programmer-productive `[ps=3]`
+- [OBS-020] DB2 on Intel multiprocessor more cost-effective than mainframe VM-based allocation `[ps=3]`
+- [OBS-003] Itanium 2 superior to Xeon; comparable or superior to mainframe `[ps=2.5]`
+- [OBS-005] Straightforward; no code changes required `[ps=2]`
+- [OBS-014] Itanium will increasingly host former mainframe workloads `[ps=2]`
 - [OBS-001] ~40% of mainframe users `[ps=0]`
-- [OBS-006] Significant but doable `[ps=0]`
+- [OBS-011] AMD Opteron seen as less real-world-tested `[ps=0]`
+- [OBS-012] Linux on mainframe less manageable and less performant `[ps=0]`
 - [OBS-015] [UNVERIFIED] `[ps=0]`
 - [OBS-017] 98 qualified mainframe users surveyed `[ps=0]`
+- [OBS-002] 40% looking to offload or surround mainframes `[ps=-1]`
+- [OBS-004] Xeon-based mainframe solutions already in production 1+ years `[ps=-1]`
+- [OBS-007] IBM increasingly discounting mainframe prices `[ps=-1]`
+- [OBS-008] Mainframe hardware + software licensing perceived as more expensive than open systems `[ps=-1]`
+- [OBS-013] Surround / Offload / Replace / Migrate `[ps=-1]`
+- [OBS-018] Itanium ecosystem matured; nearly all major EBAs support Itanium with customers in production `[ps=-1]`
+- [OBS-019] Most success stories just reaching production in Q1-2004 `[ps=-1]`

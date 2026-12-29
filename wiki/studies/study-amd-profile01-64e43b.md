@@ -16,11 +16,11 @@ source_file: "Archive-1/AMD Profile01.doc"
 license: "CC-BY-4.0"
 importance: "medium"
 relevance: "high"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: "medium"
 prescience_5y_enum: "medium"
-prescience_max: 4.0
-prescience_mean: 2.83
+prescience_max: 5.0
+prescience_mean: 3.67
 prescience_obs_count: 17
 ---
 
@@ -55,12 +55,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] AMD's 1/3-1/3-1/3 office/content/gaming workload mix not representative of many users `[ps=4]`
-- [OBS-017] AMD processors are efficient for many applications and do not need GHz-E to deserve market respect `[ps=4]`
+- [OBS-011] AMD's 1/3-1/3-1/3 office/content/gaming workload mix not representative of many users `[ps=5]`
+- [OBS-014] Aberdeen recommends AMD examine SPECcpu 2000 before advancing TPI `[ps=5]`
+- [OBS-017] AMD processors are efficient for many applications and do not need GHz-E to deserve market respect `[ps=5]`
 - [OBS-013] European ads reported GHz-E model numbers as actual GHz; could constitute deceptive trade practices `[ps=3]`
-- [OBS-014] Aberdeen recommends AMD examine SPECcpu 2000 before advancing TPI `[ps=3]`
+- [OBS-007] AMD will be forced to abandon GHz-E and introduce new rating methodology within 2002 `[ps=2]`
 - [OBS-015] GHz-E methodology projected to break down completely within 90 days of any measurement `[ps=2]`
-- [OBS-007] AMD will be forced to abandon GHz-E and introduce new rating methodology within 2002 `[ps=1]`
 - [OBS-001] Athlon XP 2000+ (1.667GHz) rated equivalent to Intel P4 2.0GHz Willamette `[ps=0]`
 - [OBS-002] No Athlon XP 2000+ results filed with BAPCo as of Feb 15, 2002 `[ps=0]`
 - [OBS-003] ~33.3% (one-half Office Productivity plus two-thirds Content Creation) `[ps=0]`

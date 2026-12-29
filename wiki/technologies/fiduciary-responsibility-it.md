@@ -12,7 +12,7 @@ era: "2002-present"
 lifecycle_at_study: "new"
 lifecycle_current: "active"
 occurrence_count: 1
-prescience_max: 2.0
+prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
 ---
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- It's time to throw the words 'fiduciary responsibility' around the boardroom, and get a PC replacement cycle going soon. `[ps=2]` — [[study-pc-replacements-lawyers-auditors-and-com-ce8ebb]]
+- It's time to throw the words 'fiduciary responsibility' around the boardroom, and get a PC replacement cycle going soon. `[ps=5]` — [[study-pc-replacements-lawyers-auditors-and-com-ce8ebb]]

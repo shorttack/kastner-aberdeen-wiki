@@ -12,7 +12,7 @@ status: "unknown"
 successor: "PricewaterhouseCoopers (1998)"
 years_active: "1849-1998"
 occurrence_count: 8
-prescience_max: 0.0
+prescience_max: 1.0
 prescience_mean: null
 prescience_obs_count: 3
 ---
@@ -37,6 +37,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- More than double over next 2-5 years `[ps=1]` — [[study-erppsp~1-31f088]]
 - Cited as a collaboration user that was both technologically sophisticated and organizationally sophisticated. `[ps=0]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
 - Will create largest/premier IPSP globally `[ps=0]` — [[study-erppsp~1-31f088]]
-- More than double over next 2-5 years `[ps=0]` — [[study-erppsp~1-31f088]]

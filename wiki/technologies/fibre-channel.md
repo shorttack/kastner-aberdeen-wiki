@@ -12,8 +12,8 @@ era: "1990s-present"
 lifecycle_at_study: "dominant"
 lifecycle_current: "{'lifecycle_current': 'mature', 'notes': 'Fibre Channel remains active in mission-critical SANs. Gen 7 (64GFC) is mainstream as of 2024; Gen 8 (128GFC) standard completed. Still dominant for Tier-1 enterprise storage but facing Ethernet-based competition.', 'source': 'https://www.ampcom.com/blogs/industry-insights/fibre-channel-networking-market'}"
 occurrence_count: 27
-prescience_max: 4.0
-prescience_mean: 3.6
+prescience_max: 5.0
+prescience_mean: null
 prescience_obs_count: 9
 ---
 
@@ -37,12 +37,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- Standardization → larger market → technology refinements → declining costs → next standard `[ps=4]` — [[study-dell-storage-profile-2004]]
-- high cost and complexity limits to large enterprise data centers `[ps=4]` — [[study-infiniband-data-center-wp-2002]]
-- In 30TB+ FC environments: savings greater than $100K off deals formerly $300K+ `[ps=4]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
-- In large FC-based disk array environments (>30 TB) saving more than $100000 off a $500000 deal still very significant even if percentage savings less dramatic `[ps=3]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
-- FC is an early network storage I/O protocol providing superior performance; IBA will route FC traffic and coexist initially `[ps=3]` — [[study-infiniband-data-center-wp-2002]]
+- FC is an early network storage I/O protocol providing superior performance; IBA will route FC traffic and coexist initially `[ps=5]` — [[study-infiniband-data-center-wp-2002]]
+- high cost and complexity limits to large enterprise data centers `[ps=3]` — [[study-infiniband-data-center-wp-2002]]
 - 23.6% had ≥60% FC; 32.7% used no FC at all `[ps=0]` — [[study-maxtor-survey-report-5-20c-0f458e]]
 - 70-80% `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - 100 MB per second `[ps=0]` — [[study-storag~1-262bc7]]
 - 80% FC `[ps=0]` — [[study-timex-ramp-interview-for-maxtor-project-8c1b71]]
+- In large FC-based disk array environments (>30 TB) saving more than $100000 off a $500000 deal still very significant even if percentage savings less dramatic `[ps=-1]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
+- Standardization → larger market → technology refinements → declining costs → next standard `[ps=-1]` — [[study-dell-storage-profile-2004]]
+- In 30TB+ FC environments: savings greater than $100K off deals formerly $300K+ `[ps=-1]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]

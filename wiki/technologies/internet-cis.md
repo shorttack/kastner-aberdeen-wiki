@@ -25,5 +25,5 @@ prescience_obs_count: 3
 ## Top observations
 
 - Internet-enabled CIS will create unexpected implications; future CIS systems will leverage web technologies `[ps=5]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
-- Salesforce.com (founded 1999) pioneered SaaS/web-based CRM and reached $300M revenue by 2006; web-based CRM became standard; prediction proved highly accurate `[ps=5]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
-- Aberdeen explains 'unexpected implications' of Internet-enabled CIS; web-based customer interaction beginning to emerge `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
+- Aberdeen explains 'unexpected implications' of Internet-enabled CIS; web-based customer interaction beginning to emerge `[ps=-1]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
+- Salesforce.com (founded 1999) pioneered SaaS/web-based CRM and reached $300M revenue by 2006; web-based CRM became standard; prediction proved highly accurate `[ps=-1]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]

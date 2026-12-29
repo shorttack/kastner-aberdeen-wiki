@@ -13,7 +13,7 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'evolved', 'notes': 'Information Lifecycle Management (ILM) as a distinct term has evolved into data lifecycle management, tiered storage, and cloud data management frameworks.', 'source': 'pre-verified'}"
 occurrence_count: 17
 prescience_max: 5.0
-prescience_mean: 3.88
+prescience_mean: 4.25
 prescience_obs_count: 41
 ---
 
@@ -37,23 +37,23 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Pools of Storage must be an integral part of enterprise ILM; not just a standalone storage reorganization concept `[ps=5]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
 - IT organizations need to focus on information life cycle and how content progressively moves through storage tiers as a function of value and access requirements `[ps=5]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
 - Value and use of content change as content ages (birth/youth/middle age/old age); access drops dramatically as data ages `[ps=5]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
+- Content changes from dynamic to fixed as updates cease — becoming read-only and therefore fixed content `[ps=5]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
 - As data amount increases frequency of access to particular piece drops; compliance with new regulations will further reinforce this tendency `[ps=5]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
-- More copies being made of content to ensure faster access and better data protection `[ps=5]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
-- Manages 'content' through different stages of its life using policy-driven software automation; assigns data to least expensive storage device without compromising service `[ps=5]` — [[study-09-maxtor-workshop-prep-guide-a218dc]]
-- ILM is a next-decade initiative; no single vendor can deliver on ILM vision anytime soon `[ps=5]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
+- Most data is in 'middle age' where value is less — mid-line disk is most appropriate; data in middle age is typically frozen making lower performance adequate `[ps=5]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
+- IT organizations must think about storage from a quality of service (QoS) perspective — not all applications require the same service levels `[ps=5]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
+- 1.ILM 2.Pools of Storage 3.Disk Drives; strategy is to drive buying discussion to Pools of Storage in 2004 while nodding to ILM `[ps=5]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
 - Different application access patterns justify different storage tiers with distinct cost-performance profiles `[ps=5]` — [[study-15-classification-key-applications-55b6be]]
 - Three data types: Structured; Semi-Structured; Unstructured — each with percentage allocation `[ps=5]` — [[study-18-maxtor-strategy-event-template-faeb40]]
-- Big concept short on solutions — no one can deliver on the ILM vision anytime soon. `[ps=5]` — [[study-aberdeen-preso-for-emc-final-storage-5-d855b8]]
+- ILM definition is too vague, but vagueness gives ability to morph the concept over time as products mature. `[ps=5]` — [[study-aberdeen-preso-for-emc-final-storage-5-d855b8]]
 - Immediate services opportunity around ILM despite long product roadmap. `[ps=5]` — [[study-aberdeen-preso-for-emc-final-storage-5-d855b8]]
-- Pools of Storage must be an integral part of enterprise ILM; not just a standalone storage reorganization concept `[ps=4]` — [[study-03-contract-pools-of-storage-phase2-a47fd3]]
-- Content changes from dynamic to fixed as updates cease — becoming read-only and therefore fixed content `[ps=4]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
-- IT organizations must think about storage from a quality of service (QoS) perspective — not all applications require the same service levels `[ps=4]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
+- Enterprises that manage ILM effectively will: cut disk storage costs; balance performance to need; focus IT administrator resources; achieve greater scalability and flexibility `[ps=5]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
+- Likely includes ILM/cost comparison elements consistent with the white paper; ROI/TCO visualization of midline storage savings `[ps=4.5]` — [[study-maxtor-flash-demo-2003]]
+- More copies being made of content to ensure faster access and better data protection `[ps=4]` — [[study-04-mid-line-storage-v2-whitepaper-7db9bc]]
 - Lack of effective information management software and concurrent lack of information policies will be the major inhibitor for aggressive adoption of tiered storage `[ps=4]` — [[study-05-idc-sata-report-0872b8]]
 - If ILM is 'getting control over storage' then Pools of Storage is the economic and flexibility 'best approach' `[ps=4]` — [[study-08-phase2-project-kickoff-2ea711]]
-- 1.Centralize storage 2.Create Pools on 3 axes 3.Create lifecycle policies 4.Populate apps on Pools 5.Drive economies of scale 6.Implement complex ILM circa 2008 `[ps=4]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
-- 1.ILM 2.Pools of Storage 3.Disk Drives; strategy is to drive buying discussion to Pools of Storage in 2004 while nodding to ILM `[ps=4]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
-- Driver 6: Staging data on devices based on an information lifecycle plan. `[ps=4]` — [[study-aberdeen-preso-for-emc-final-storage-5-d855b8]]
-- The 'decade-long battle' for ILM leadership was won not by a single vendor but by cloud storage economics. EMC, IBM, and HP competed through the 2000s, but by 2010-2015 cloud object storage (AWS S3, Azure Blob) disrupted traditional tiered storage ILM frameworks. The battle outcome was ultimately displacement rather than vendor consolidation. `[ps=4]` — [[study-aberdeen-preso-for-emc-final-storage-5-d855b8]]
-- ILM definition is too vague, but vagueness gives ability to morph the concept over time as products mature. `[ps=4]` — [[study-aberdeen-preso-for-emc-final-storage-5-d855b8]]
+- ILM will come to be the big storage-related mindshare and market battle of the decade `[ps=4]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
+- ILM is a next-decade initiative; no single vendor can deliver on ILM vision anytime soon `[ps=4]` — [[study-10-maxtor-workshop-02-09-eod-53f22b]]
+- ILM is a classic 'Great New Idea' with all the challenges and opportunities. `[ps=4]` — [[study-aberdeen-preso-for-emc-final-storage-5-d855b8]]

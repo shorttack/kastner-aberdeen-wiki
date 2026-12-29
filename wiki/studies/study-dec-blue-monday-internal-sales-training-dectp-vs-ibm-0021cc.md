@@ -16,11 +16,11 @@ source_file: "transcript DEC Blue Monday 8_1_1988 DECtp.md"
 license: "CC-BY-4.0"
 importance: "high"
 relevance: "medium"
-study_prescience_enum: "low"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
 prescience_max: 5.0
-prescience_mean: 2.96
+prescience_mean: 3.45
 prescience_obs_count: 42
 ---
 
@@ -47,28 +47,28 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
-- [OBS-011] Tandem TP revenue ~$1B/year (Rick Case, DEC, comparing to DEC) `[ps=5]`
-- [OBS-029] AS/400 becomes IBM's primary midrange TP platform through the 1990s `[ps=5]`
-- [OBS-003] Kastner: TP market $21 billion/year, growing at more than twice the rate of the overall computer market `[ps=4]`
+- [OBS-034] Kastner: Tandem retains fault-tolerant TP niche; DEC plays middle ground between IBM scale and Tandem availability `[ps=5]`
+- [OBS-039] Kastner presents three-axis TP buyer framework: throughput, availability, cost-per-transaction `[ps=5]`
 - [OBS-013] Smith (Payne-Webber): 'the dinosaur mainframe approach is being challenged' by VAX-class distributed TP `[ps=4]`
-- [OBS-019] Rick Case (DEC): IBM SAA conversion requires ~50,000 pages of documentation; 3-7 year customer conversion timeline `[ps=4]`
-- [OBS-025] Kastner: IBM DB2 for TP still maturing; many customers still on IMS/CICS-VSAM `[ps=4]`
-- [OBS-026] DECnet's distributed peer model contrasted with SNA's hierarchical mainframe-centric model `[ps=4]`
-- [OBS-031] Rick Case: IBM 9370 (1986) positions as IBM's distributed/departmental TP entry; underwhelming uptake `[ps=4]`
-- [OBS-034] Kastner: Tandem retains fault-tolerant TP niche; DEC plays middle ground between IBM scale and Tandem availability `[ps=4]`
-- [OBS-035] Stratus cited as the other fault-tolerant TP option behind Tandem; smaller market `[ps=4]`
-- [OBS-036] Hoppe (Applied Expert Systems): AI/expert-systems are next layer above TP for automated decision support `[ps=4]`
-- [OBS-039] Kastner presents three-axis TP buyer framework: throughput, availability, cost-per-transaction `[ps=4]`
-- [OBS-016] Rick Case (DEC): VAX 8830 nearly matches IBM 3090 Model 200E TP throughput at ~1/5 the cost `[ps=3]`
+- [OBS-021] Rod Sutherland (DEC): ACMS provides modern transaction-control alternative to IBM CICS for VAX customers `[ps=4]`
+- [OBS-025] Kastner: IBM DB2 for TP still maturing; many customers still on IMS/CICS-VSAM `[ps=3.5]`
+- [OBS-004] Kastner: DEC has less than 5% of the TP market; 'everyone projects' it will more than triple its size in TP in the next several years `[ps=3]`
 - [OBS-020] DEC SMP architecture (VAX 8800 series) cited as the key technical enabler for VAX-class TP at IBM 3090 throughput `[ps=3]`
-- [OBS-021] Rod Sutherland (DEC): ACMS provides modern transaction-control alternative to IBM CICS for VAX customers `[ps=3]`
 - [OBS-027] SNA architecture criticized as hierarchical and mainframe-centric, ill-suited to distributed TP `[ps=3]`
-- [OBS-032] VAXlink positioned as DEC-IBM coexistence path so customers don't need full rip-and-replace `[ps=3]`
-- [OBS-033] American Airlines SABRE on IBM TPF cited as the high-end TP ceiling case nobody else can yet match `[ps=3]`
-- [OBS-012] Smith (Payne-Webber): 'DEC TP will drive demand for bigger computers' as VAX TP workloads scale `[ps=2]`
-- [OBS-014] IBM CICS/IMS mainframe TP loses share to VAX-class distributed TP through early 1990s `[ps=2]`
-- [OBS-017] VAX 8830 SMP RAMP-C TP throughput approaches IBM 3090 Model 200E `[ps=2]`
-- [OBS-037] Expert-systems integration becomes mainstream TP component in the 1990s `[ps=2]`
-- [OBS-040] Logan: DEC has a 2-3 year window to convert IBM TP customers before SAA matures `[ps=2]`
-- [OBS-004] Kastner: DEC has less than 5% of the TP market; 'everyone projects' it will more than triple its size in TP in the next several years `[ps=1]`
-- [OBS-005] Kastner, as a Digital marketing executive: 'everyone projects' Digital will more than triple its size in transaction processing in the next several years `[ps=1]`
+- [OBS-007] Logan (Aberdeen), as quoted by Kastner: 'Digital may well become the vendor of choice for TP in the 1990s' `[ps=2]`
+- [OBS-026] DECnet's distributed peer model contrasted with SNA's hierarchical mainframe-centric model `[ps=2]`
+- [OBS-001] Ted Koppel/Nightline 19 Oct 1987 Black Monday excerpt used to set 'Blue Monday' theme for DEC TP event `[ps=0]`
+- [OBS-002] Roper poll: <30% of Americans felt economy was sound after Oct 1987 crash `[ps=0]`
+- [OBS-005] Kastner, as a Digital marketing executive: 'everyone projects' Digital will more than triple its size in transaction processing in the next several years `[ps=0]`
+- [OBS-006] [DEFERRED] `[ps=0]`
+- [OBS-009] [DEFERRED] `[ps=0]`
+- [OBS-010] Rick Case (DEC): DEC TP revenue ~$1B/year, equal to Tandem's TP revenue `[ps=0]`
+- [OBS-012] Smith (Payne-Webber): 'DEC TP will drive demand for bigger computers' as VAX TP workloads scale `[ps=0]`
+- [OBS-015] [DEFERRED] `[ps=0]`
+- [OBS-022] ACMS captures meaningful TP monitor share in the 1990s as VAX TP workloads scale `[ps=0]`
+- [OBS-023] [DEFERRED] `[ps=0]`
+- [OBS-024] DEC Rdb positioned as relational TP database for VAX, vs IBM DB2 on mainframe `[ps=0]`
+- [OBS-028] IBM AS/400 announced 21 Jun 1988; cited at Blue Monday as IBM's midrange TP move `[ps=0]`
+- [OBS-030] [DEFERRED] `[ps=0]`
+- [OBS-036] Hoppe (Applied Expert Systems): AI/expert-systems are next layer above TP for automated decision support `[ps=0]`
+- [OBS-037] Expert-systems integration becomes mainstream TP component in the 1990s `[ps=0]`

@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # DCT Christmas Pitch: Digital Holiday Consumer Tech
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.33 of 5 on 3 scored claims, scored against searched sources
+
 > Dreaming of a Digital Christmas? If so, great deals abound. Technology improvements and market forces have resulted in an unprecedented array of low-priced, high-powered consumer technology products for shoppers to chose from this holiday season.
 
 

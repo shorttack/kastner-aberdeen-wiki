@@ -11,10 +11,10 @@ sector: "Business Intelligence / Analytics"
 status: "acquired"
 successor: "Business Objects -> SAP"
 years_active: "1939–present"
-occurrence_count: 9
+occurrence_count: 10
 prescience_max: 5.0
 prescience_mean: 3.42
-prescience_obs_count: 34
+prescience_obs_count: 35
 ---
 
 # Business Objects S.A.

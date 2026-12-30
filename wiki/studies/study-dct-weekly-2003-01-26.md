@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: January 26, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > PC Deals never planned to cover vpr Matrix machines because they are exclusively sold at BestBuy stores. The past few weeks have shown us that vpr Matrix machines are highly competitive within PC Deals, winning their price categories for the past two weeks when offered as bundled weekly flyer deals. While no vpr Matrix bundled deals appeared in this week's flyer, the online unbundled prices still impress.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # PC Deals Weekly Update: August 17, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Dell prices surge over $200 from prior week's seasonal low; HP-Compaq remain competitive with Compaq prices dropping slightly. Best Buy bundled HP A250y with 2.6 GHz HT, 256MB DDR, 80GB, DVD/CD-RW, 15" LCD, and HP color printer for $900. Sony PCV-RS210 discontinued from PC Deals.
 
 

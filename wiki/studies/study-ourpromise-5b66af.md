@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Our Promise: Common Questions About Aberdeen Group's Sponsored Research Integrity
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A 2005 policy document in FAQ format addressing common questions about Aberdeen Group's sponsored research program, including vendor logo placement, editorial control, multi-sponsor requirements, privacy practices for research downloads, and analyst independence. It is not a benchmark study but an explanation of Aberdeen's research integrity and sponsorship practices.
 
 

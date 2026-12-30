@@ -27,6 +27,11 @@ prescience_obs_count: 5
 # WatchIT.com April 2002 lineup — PSK as Aberdeen Chief Research Officer presenter on 'Microsoft's Future Paths' (with Jackson Shaw and Isaac Ro)
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.20 over 5 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

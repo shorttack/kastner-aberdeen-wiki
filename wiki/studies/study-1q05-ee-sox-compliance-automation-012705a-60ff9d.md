@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # SOX Compliance & Automation Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This benchmark report, led by analyst Jim Hurley in 1Q05, examines how enterprises invest in and automate Sarbanes-Oxley (SOX) compliance processes. It benchmarks spending on compliance automation against organizational performance outcomes.
 
 

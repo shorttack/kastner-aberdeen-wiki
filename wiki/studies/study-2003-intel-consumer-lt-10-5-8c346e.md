@@ -27,6 +27,11 @@ prescience_obs_count: 42
 # LaGrande Technology: A Proposal for Consumer Market Research
 
 
+## Overall prescience
+
+- **Overall verdict:** low, average 2.83 of 5 on 9 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.41 over 41 usable obs -> medium [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

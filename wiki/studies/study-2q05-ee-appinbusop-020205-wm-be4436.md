@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Application Integration and Infrastructure Transformation: Building the Business Operating System
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This short research preview introduces Aberdeen's planned study on application integration and infrastructure transformation, framed around the concept of a 'business operating system.' It previews the upcoming benchmark research rather than presenting completed findings.
 
 

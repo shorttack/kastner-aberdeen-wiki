@@ -26,6 +26,11 @@ prescience_obs_count: 93
 
 # Warehouse Automation: What's Really Working for Pallet, Case, and Piece-Pick Operations
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.55 of 5 on 10 scored claims, scored against searched sources
+
 > This January 2007 benchmark report examines warehouse automation technologies including bar coding, pick-to-light, voice, conveyors, carousels, and AS/RS, finding Best-in-Class companies have moved beyond basic bar-code scanning to supplement it with pick-to-light and voice systems for lower labor costs and improved accuracy. It shows top performers are now focused on innovations in put-away, replenishment, and returns processing after building out core inventory and order-picking capabilities.
 
 

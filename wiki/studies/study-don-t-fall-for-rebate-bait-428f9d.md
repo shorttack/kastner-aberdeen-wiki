@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Don't fall for rebate bait
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A personal blog post recounting the author's frustrating experience trying to obtain a 'free' phone through Verizon's upgrade plan, which turned out to require a mail-in rebate. The post cites statistics showing that about 40% of mail-in rebates go unredeemed and discusses how companies use rebates as a profit strategy. It also references the FTC settlement against CompUSA and new state laws in Rhode Island and Connecticut requiring upfront rebates.
 
 

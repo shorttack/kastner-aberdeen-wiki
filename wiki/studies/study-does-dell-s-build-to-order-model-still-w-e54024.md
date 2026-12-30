@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Does Dell's Build-to-Order Model Still Work?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An analysis of Dell's build-to-order model for selling PCs and servers, examining its strengths in the current economic climate and potential long-term challenges. The article cites analysts who note Dell's cost-cutting efficiency and market share gains but also its weaknesses in consulting services, global presence, and the need to establish a premium product line for enterprise customers.
 
 

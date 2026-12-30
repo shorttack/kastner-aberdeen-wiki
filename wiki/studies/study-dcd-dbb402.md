@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Digital Content Distribution: New Media, New Challenges
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Digital Content Distribution: New Media, New Challenges using Aberdeen Group research material and prepared extraction artifacts.
 
 

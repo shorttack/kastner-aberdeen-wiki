@@ -11,10 +11,10 @@ vendor: "Baan Company"
 era: "1996-2003"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 2
-prescience_max: 3.0
+occurrence_count: 3
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 8
+prescience_obs_count: 9
 ---
 
 # Dynamic Enterprise Modeling (DEM)
@@ -24,6 +24,7 @@ prescience_obs_count: 8
 
 ## Top observations
 
+- Aberdeen judges that Baan's industry focus and Dynamic Enterprise Modeling capabilities drove its evolution. `[ps=5]` — [[study-baan-goes-for-the-implementation-bulls-e-43efcd]]
 - Aberdeen concludes that inherently dynamic BPM capability is 'the key value-added technology' for next-century manufacturing ERP `[ps=3]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
 - Aberdeen asserts Static-ERP must give way to Dynamic-ERP with internet enablement capabilities `[ps=3]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
 - Four components: Business Function Model, Business Process Model, Business Organization Model, BAAN IV Configurator `[ps=0]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]

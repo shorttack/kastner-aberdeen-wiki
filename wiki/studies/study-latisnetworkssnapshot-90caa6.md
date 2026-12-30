@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Latis Networks — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Latis Networks, a supplier of network security solutions under the StillSecure brand, including Border Guard intrusion prevention and VAM vulnerability assessment products. It covers company facts, markets served, partnerships, management, and related Aberdeen research on automated vulnerability remediation.
 
 

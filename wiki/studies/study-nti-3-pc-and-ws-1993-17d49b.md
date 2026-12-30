@@ -27,6 +27,11 @@ prescience_obs_count: 29
 # PCs and Workstations: Vying for the 1990's Desktop
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.77 of 5 on 13 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.25 over 28 usable obs (1 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

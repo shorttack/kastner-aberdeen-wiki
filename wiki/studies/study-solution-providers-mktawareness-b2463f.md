@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Driving Market Awareness: Aberdeen Solutions & Licensing Options
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group sales collateral document (dated 2006 in the source) describing licensing/service options for solution providers seeking to drive market awareness, including an AberdeenAccess Company-wide License, Research Advisory Service, Aberdeen Research Syndication Licensing, and Analyst Speaking Events/Webinars, each with service descriptions and deliverables.
 
 

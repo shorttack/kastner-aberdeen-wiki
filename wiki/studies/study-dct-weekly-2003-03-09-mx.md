@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # PC Deals Weekly Update: March 9, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Compaq leads mid-range and high-end deals for the week. Best deal: Compaq 6000T at BestBuy configuration station for $1,369.99 with P4 HT 3.06 GHz processor. Analysis covers Pentium price compression, AMD Athlon XP resurgence, Dell 4550/8250 promotions, Gateway product line cuts, and Intel supply-chain price-cut forecast.
 
 

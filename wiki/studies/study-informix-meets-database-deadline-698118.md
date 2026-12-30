@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Informix Meets Database Deadline
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Informix Software has met its first delivery deadline for Universal Server, an object-relational database merging Informix's Dynamic Scalable Architecture with Illustra's object-oriented extensions. A test release combining roughly 1.5 million lines of code has begun shipping to about 30 companies, with general availability planned by year's end. Some features from Illustra, such as time travel and virtual columns, were deferred to later releases to meet the schedule.
 
 

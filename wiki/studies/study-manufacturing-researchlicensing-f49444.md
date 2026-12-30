@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Manufacturing Research Licensing Series
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A promotional brochure describing Aberdeen Group's Manufacturing Research Licensing Series, a program letting technology marketers license Aberdeen benchmark reports, sector insights, and KPIs for their own marketing campaigns. It outlines four licensing options and lists sample benchmark report and KPI titles rather than presenting original research findings.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Releases Research Report on SOA Governance Progress
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > iTKO, Inc. announces the availability of an Aberdeen Group research report titled 'Management and Governance: Planning for an Optimized SOA Application Lifecycle,' co-sponsored by iTKO. The report, based on a survey of over 950 organizations worldwide, finds that lack of governance is the chief roadblock to effective SOA strategy and that companies adopting SOA-specific operations automation earlier achieve higher value from their investments. About 40 percent of best-in-class organizations earned paybacks of more than $1 million on SOA investments compared to 14 percent of the overall survey pool.
 
 

@@ -11,7 +11,7 @@ vendor: "various"
 era: "1997-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 1.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -27,3 +27,4 @@ prescience_obs_count: 1
 ## Top observations
 
 - $543 million; CAGR 34% to $1.307B by 2003 `[ps=1]` — [[study-data-know-69ab04]]
+- Hyperion Solutions takes on SAP and Oracle for market dominance in on-line analytical application solutions. — [[study-hyperion-solutions-the-new-king-kong-of-8bf66e]]

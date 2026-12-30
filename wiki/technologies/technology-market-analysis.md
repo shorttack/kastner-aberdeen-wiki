@@ -11,10 +11,10 @@ vendor: "multi-vendor"
 era: "[DEFERRED]"
 lifecycle_at_study: "[DEFERRED]"
 lifecycle_current: "[DEFERRED]"
-occurrence_count: 123
+occurrence_count: 121
 prescience_max: 5.0
-prescience_mean: 3.57
-prescience_obs_count: 181
+prescience_mean: 3.6
+prescience_obs_count: 174
 ---
 
 # Technology Market Analysis
@@ -51,9 +51,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen _Group_ research indicates that companies that are best in class at meeting product development targets are four times more likely to use PLM technology and adopt organizational approaches designed to foster effective innovation. `[ps=4]` — [[study-q106-smmidplm-overview-f25f0e]]
 - Our research shows that SOA projects are underE way at more than 60% of all companies and 80% of large companies with more than $1 billion revenue (Sept 2005). `[ps=4]` — [[study-q206-esb-psk-a58802]]
 - In recognition of this problem, 58% of these retailers plan on updating employee and store management technology. `[ps=4]` — [[study-q206-retailwfm-gb-e031a9]]
-- This report will reveal how best-in-class companies leverage endpoint security solutions to address internal security threats, increase policy compliance, improve user knowledge of policies, and increase productivity. `[ps=4]` — [[study-q406-endpointnac-66d658]]
 - However, a number of best-in-class firms are making telecommunications category management a strategic initiative and being rewarded with impressive results. `[ps=3]` — [[study-1q05-dtp-best-practices-telecom012705a-0e3ad6]]
 - First in the series is a primary benchmark study to determine the current and recommended steps to improve future performance of firms at three levels of maturity: best-in-class, average and lagging. `[ps=3]` — [[study-1q06-tresury-cashmngt-jp-3dc92d]]
 - The total costs of training include the up-front costs of developing the training and the ongoing costs of delivering the training, as well as travel-related expenses — with travel costs consuming up to 40% of the average corporate `[ps=3]` — [[study-2000-e-learning-in-the-enterprise-psk-5caf5b]]
 - In 1996, about 90% of the enterprise training opportunities used the traditional classroom method. `[ps=3]` — [[study-2000-e-learning-in-the-enterprise-psk-5caf5b]]
 - In 1998, the traditional classroom method decreased to about 70% of training situations, whereas TBT provided about 25% of the other training opportunities. `[ps=3]` — [[study-2000-e-learning-in-the-enterprise-psk-5caf5b]]
+- Today’s best-in-class organizations are applying new workforce management strategies and increasingly employing new technology to better manage the employee life cycle and to drive continuous improvements in corporate performance. `[ps=3]` — [[study-2006-hr-aberdeen-research-calendar-hcm-aa035b]]

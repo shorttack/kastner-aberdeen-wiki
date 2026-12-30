@@ -27,6 +27,11 @@ prescience_obs_count: 16
 # Maxtor ILM Pools of Storage Strategy Event Data Collection Template
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.29 of 5 on 7 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.60 over 15 usable obs (0 prefiltered, 1 pending) -> high; 1 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

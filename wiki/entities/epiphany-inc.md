@@ -11,10 +11,10 @@ sector: "CRM-software"
 status: "acquired"
 successor: "SSA GT -> Infor"
 years_active: "1996-2005"
-occurrence_count: 1
-prescience_max: null
+occurrence_count: 2
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Epiphany Inc.
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen expects Epiphany’s EpiCenter and associated applications to allow enterprises to transform customer interactions through an integrated suite that can help reconstitute business processes non disruptively. `[ps=4]` — [[study-epiphany-data-mart-driven-applications-f-3d0a30]]

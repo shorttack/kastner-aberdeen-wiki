@@ -26,6 +26,11 @@ prescience_obs_count: 60
 
 # Retail Contactless Payment Systems Benchmark Report: Improving Customer Retention & Loyalty
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > January 2007 benchmark report on retail contactless payment systems, using Aberdeen's PACE framework and survey data to assess how contactless payment adoption affects customer retention and loyalty.
 
 

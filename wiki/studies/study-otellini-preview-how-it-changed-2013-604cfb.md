@@ -27,6 +27,11 @@ prescience_obs_count: 13
 # How the IT Industry Changed Under Intel's Paul Otellini (Kastner Blog Preview)
 
 
+## Overall prescience
+
+- **Overall verdict:** low, average 2.80 of 5 on 5 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.00 over 11 usable obs -> medium [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

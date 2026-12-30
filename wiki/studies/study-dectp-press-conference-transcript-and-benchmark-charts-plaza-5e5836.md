@@ -26,6 +26,11 @@ prescience_obs_count: 26
 
 # DECtp Press Conference Transcript and Benchmark Charts, Plaza Hotel NYC, July 1988
 
+
+## Overall prescience
+
+- **Overall verdict:** high, set by hand
+
 > Cleaned transcript of DEC's DECtp product launch press conference, Plaza Hotel, New York City, July 19, 1988. Presenters include Ken Olsen (President, DEC), Bob Glorioso (VP Engineering), and Bob Hughes (VP Marketing). Glorioso presents Debit-Credit benchmark results for VAX systems vs. IBM and Tandem in two configurations (RDBMS and flat-file). Hughes presents price/performance charts showing DEC at half IBM's cost per TPS. Includes four high-resolution benchmark chart images. Source: Computer History Museum catalogue #102717571, accession X2675.2004, Gift of Hewlett-Packard. Kastner was present as a Debit-Credit subject matter expert; traveled by helicopter with Olsen and Glorioso to the DEC private jet.
 
 

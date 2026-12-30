@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Network Appliance — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Network Appliance, a global provider of network-attached storage and data management hardware, software, and services. It covers company facts (fiscal 2001 revenue, installed base), the NetApp Center-to-Edge storage solution, markets served, partnerships, and management team.
 
 

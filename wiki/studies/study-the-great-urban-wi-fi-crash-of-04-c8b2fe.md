@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # The Great Urban Wi-Fi Crash of '04?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A blog post discussing Aberdeen Group's prediction of massive wireless traffic congestion in urban and suburban areas by 2004 due to the inherent limitations of Wi-Fi. Aberdeen analyst Peter Kastner argues that as more users set up wireless access points, competing interference will degrade performance, and suggests that the real solution requires federal regulators to allocate more bandwidth for wireless networking. The post includes reader comments from 2003 and 2005.
 
 

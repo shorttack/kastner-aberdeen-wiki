@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Azerity: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This vendor snapshot profiles Azerity, a provider of Web-based enterprise sales, CRM, and channel automation software for high-tech manufacturers, marketed under the ProChannel brand. It describes the company's products, customer base (including Texas Instruments and Analog Devices), and strategic partnerships as of 2003.
 
 

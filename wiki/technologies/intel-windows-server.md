@@ -12,9 +12,9 @@ era: "1990s-2000s"
 lifecycle_at_study: "mature"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Intel/Windows-based servers remain the dominant server platform. Windows Server 2022/2025 on Xeon processors is the mainstream enterprise server configuration.', 'source': 'General knowledge'}"
 occurrence_count: 1
-prescience_max: -1.0
+prescience_max: null
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 0
 ---
 
 # Intel/Windows-based Servers
@@ -24,4 +24,3 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Both HP and Compaq offer Intel/Windows-based servers; significant overlap `[ps=-1]` — [[study-hp-compaq-kastner-insight1-a5a4e0]]

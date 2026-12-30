@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # PC Deals Weekly Update: July 13, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.33 of 5 on 3 scored claims, scored against searched sources
+
 > Dell replaces Dimension 2350 with 2400; eMachines and HP new desktops dominate weekly retail flyers; clearance HP-Compaq deals available but consumer caution advised on pricing. Kastner tracks Gateway 700XL HT upgrade and HP A250 line dominance.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Benchmarking Performance: Enterprise Solutions & Licensing Options
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Brief promotional description of Aberdeen's fee-based Personalized Benchmark and Annual Benchmarking Program services, letting clients compare their performance against Aberdeen's benchmark study results. Not a research study; it is services/licensing collateral.
 
 

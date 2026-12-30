@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Apple aims to keep online-music groove with next move
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Apple Computer is expected to unveil a Windows version of its iTunes MusicStore at a press event in San Francisco's Moscone Center, following speculation in the computer industry. The article discusses the competitive landscape for online music downloads, noting rivals such as BuyMusic.com, RealNetworks' Rhapsody, and the relaunch of Napster, and examines how a Windows iTunes could boost iPod sales, which totaled 304,000 units in Apple's third quarter. Analysts estimate Apple will earn 7 cents a share on $1.7 billion in revenue for the fourth quarter.
 
 

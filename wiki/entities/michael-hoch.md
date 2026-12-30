@@ -11,7 +11,7 @@ sector: "market-research"
 status: "active"
 successor: "Deferred Review"
 years_active: "Deferred Review"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,7 +20,10 @@ prescience_obs_count: 0
 # Michael Hoch
 
 > .........................................................61 Michael Hoch Senior Analyst, Internet Infrastructure ...................
+>
+> [merged from analyst-hoch-michael] Aberdeen Group analyst; lead analyst on 16 publications in 2002. (Deferred Review)
 
 
 ## Top observations
 
+- 16 — [[study-dct-pubs-2002]]

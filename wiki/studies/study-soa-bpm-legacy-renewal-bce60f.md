@@ -27,6 +27,11 @@ prescience_obs_count: 22
 # Embracing the Future: The Case for Integrating SOA and BPM in Legacy Application Renewal
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.43 of 5 on 21 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** pending — 3y Rule A: all 22 obs in not-yet-elapsed window (22 pending) -> pending.

@@ -14,7 +14,7 @@ years_active: "1987 (Yankee Group)"
 occurrence_count: 33
 prescience_max: 2.0
 prescience_mean: null
-prescience_obs_count: 11
+prescience_obs_count: 10
 ---
 
 # John R. Logan
@@ -24,6 +24,8 @@ prescience_obs_count: 11
 > [merged from john-r-logan] Aberdeen Group Vice President; author of this Executive Viewpoint. Confirmed in HP Professional Jan 1997 as 'Vice President of Aberdeen Group Inc.'
 >
 > [merged from john-r-logan-aberdeen] Aberdeen Group co-founder, partner, and board chairman; compiled the 1999 trends list (TRENDS-1-14.DOC) annotated by Kastner; later Managing Director, Automated Compliance Solutions LLC. (verified 2026-04 via Microsoft 2000 press release + Emerald Insight + CB Insights)
+>
+> [Aberdeen biography, from its web pages of 1997-1999] John R. Logan was Aberdeen Group's President and Co-founder in 1997 and Chairman and Co-founder in 1998 and 1999. He analyzed technology's effects on enterprise operations and competition, advised senior corporate executives, assessed IT suppliers' products, services and policies against user needs, and tracked information-systems architectures and infrastructures, enterprise servers and applications. His projects covered e-commerce and decision-support tools across a consumer-goods value chain, enterprise-wide application implementation, and application trade-offs among Windows NT Server, UNIX and proprietary server operating systems. His research addressed the Year 2000, integrated-process applications, e-commerce, business-process automation, and 64-bit and highly parallel servers. He was a frequent keynote speaker on computer-industry trends at user and educational seminars. He earned a BSE in Industrial Engineering from the University of Michigan and an MBA from Harvard University. His listed research included “IBM: The Transformation From Business Machines To Information-Service Solutions”; “IBM's AS/400 versus Microsoft's NT Server: The Challenge That Is Not”; “Commercial, Multiuser Risc/Unix 1995: High Growth and HP Dominate”; “HP 9000 Enterprise Server Performance Leadership Again: The 64-bit PA-8000 Has Arrived”; “AS/400 and The Year 2000: IBM Leading Users Across an Unknown Chasm”; “Commercial, Multiuser Risc/Unix 1996: HP Achieves Over 50% Share in a 28% Growth Market”; and “AS/400 and NT Server -- IBM and Microsoft Working Together”. Source: https://web.archive.org/web/19970112013132/http://www.aberdeen.com:80/webbios/john.htm ; https://web.archive.org/web/19980131055951/http://www.aberdeen.com:80/company/webbios/john.htm ; https://web.archive.org/web/19990508183435/http://www.aberdeen.com:80/ab_company/bios/logan.htm
 
 
 ## Summary
@@ -51,7 +53,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Harvard MBA; previously published Kastner’s Yankee Group study on transaction processing; covered financial side of Aberdeen. `[ps=0]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Minicomputers. `[ps=0]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - one-of-the-cheapest-tricks-IBM-could-have-pulled `[ps=0]` — [[study-wsj-digital-challenges-ibm-tests-bulkele-e2e227]]
-- Aberdeen helps clients understand why Microsoft's desktop orientation is not transferable to enterprise IS; intended to help executives build consensus on where/where not to use Microsoft beyond desktop `[ps=-1]` — [[study-1997-microsoft--the-joker-of-enterprise--158636]]
 - John Logan's 1997 argument that Microsoft's desktop strengths would not transfer directly to enterprise computing held for years. — [[study-2026-kastner-microsoft-accidental-empire]]
 - CEO, Obian Group — [[study-aberdeen-company-profile-post-kastner-b01a12]]
 - Co-founded Aberdeen Group with Kastner in 1988; former Prime Computer colleague — [[study-volume-1-about-the-author]]

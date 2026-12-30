@@ -11,10 +11,10 @@ vendor: "Computer Associates"
 era: "1993-"
 lifecycle_at_study: "emerging"
 lifecycle_current: "end-of-life"
-occurrence_count: 2
-prescience_max: -1.0
+occurrence_count: 3
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 2
 ---
 
 # CA OpenROAD
@@ -24,4 +24,5 @@ prescience_obs_count: 1
 
 ## Top observations
 
+- OpenROAD and C++ front ends could be translated into multimedia-enhanced GUIs using Meta4 technology. `[ps=0]` — [[study-the-music-in-harmony-is-the-synergy-a670b1]]
 - OPENROAD left customers with character 4GL behind — incompatible environment `[ps=-1]` — [[study-cab199-1-2-0cb163]]

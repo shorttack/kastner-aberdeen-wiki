@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # traq-wireless
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor spotlight profiling traq-wireless, a privately held wireless expense management provider founded in 1999 targeting U.S. Fortune 1000 enterprises. It covers the company's hosted application for organizing, analyzing, and optimizing wireless usage and spend, its patent-pending Plan Expert Engine, and leadership team.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Finding the Key to Software Security
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Describes the use of hardware keys (dongles, plugs, locks) to protect software from unauthorized duplication and piracy, a practice costing the industry billions annually. The article covers the growing mainstream adoption of hardware locking devices by vendors such as Computer Associates, Apple, and Encyclopaedia Britannica, and profiles the two dominant suppliers, Rainbow Technologies and Aladdin Knowledge Systems. It discusses user resistance, market size estimates, and potential benefits including lower software prices.
 
 

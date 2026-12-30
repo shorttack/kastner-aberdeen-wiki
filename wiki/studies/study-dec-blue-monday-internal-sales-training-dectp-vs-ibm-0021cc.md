@@ -26,6 +26,11 @@ prescience_obs_count: 42
 
 # DEC 'Blue Monday' Internal Sales Training: DECtp Strategy vs IBM and Tandem
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.45 of 5 on 10 scored claims, scored against searched sources
+
 > Verbatim transcript of DEC's 'Blue Monday' internal sales training event (Burlington, VT, 1 Aug 1988) on Digital's transaction-processing strategy versus IBM and Tandem. Peter Kastner, then a Digital marketing executive, says Digital will more than triple its size in TP and quotes Aberdeen Group's John Logan that DEC may well become the TP vendor of choice in the 1990s; Steve Smith of Payne-Webber argues DEC TP will drive demand for bigger systems. Heavy benchmark content: VAX 8830 ≈ IBM 3090-200E at one-fifth the cost; DEC TP revenue estimated at $1B/year, equal to Tandem; TP market $21B/year growing 2x the broader computer market.
 
 

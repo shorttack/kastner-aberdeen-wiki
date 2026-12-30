@@ -11,10 +11,10 @@ vendor: "Lucent Technologies"
 era: "1997-2002"
 lifecycle_at_study: "Emerging"
 lifecycle_current: "Obsolete (superseded by softswitch/SIP)"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 5
+prescience_obs_count: 6
 ---
 
 # Internet Telephony Server SP
@@ -27,5 +27,6 @@ prescience_obs_count: 5
 - System falls back to another data network or PSTN when data network goes down; near toll-grade sound quality `[ps=3]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
 - Lucent is first supplier capable of wide-scale implementation required for internet telephony and fax to reach mass-markets `[ps=3]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
 - Scaleable from 24 ports upward with real-time alternate routing and flexible call routing `[ps=0]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
+- Aberdeen judges Lucent well-positioned to provide turnkey Internet telephony solutions using service-provider infrastructure for voice and fax over IP networks. `[ps=0]` — [[study-february-march-1997-abstracts-01c9e3]]
 - Lucent developed first scaleable carrier-grade turnkey gateway platform for internet telephony `[ps=-1]` — [[study-1997-lucent-delivers-internet-telephony--888598]]
 - Lucent merged with Alcatel in 2006 before achieving predicted VoIP dominance; Cisco VOIP infrastructure and Sonus softswitch became more influential in carrier VoIP buildout; Lucent's specific product line was superseded `[ps=-1]` — [[study-1997-lucent-delivers-internet-telephony--888598]]

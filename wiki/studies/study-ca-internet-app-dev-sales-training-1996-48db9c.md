@@ -27,6 +27,11 @@ prescience_obs_count: 10
 # An Overview of Internet Application Development (CA Sales Training June 1996)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 7 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.00 over 7 usable obs (0 prefiltered, 3 pending) -> high; 3 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # US Army Drafts Apple Xserve for Supercomputer
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > MacNewsWorld coverage of the U.S. Army's MACH 5 supercomputer built on Apple Xserve G5 (via COLSA), projected at ~25 teraflops and ranked second after DOE systems at the time. Peter Kastner, executive vice president and chief research officer at Aberdeen Group, calls the deal a 'wakeup call' and declares Apple 'not a one-shot wonder, but a force to be reckoned with' in supercomputing after Virginia Tech's earlier System X deployment.
 
 

@@ -48,7 +48,7 @@ source_csv: master_studies.csv
 - [[prime-computer|Prime Computer]]
 - [[stratus-computer|Stratus Computer]]
 - [[tandem-computer|Tandem Computer]]
-- [[tom-willmott|Tom Willmott]]
+- [[tom-h-willmott|Tom Willmott]]
 - [[tpc|Transaction Processing Performance Council (TPC)]]
 - [[wang-laboratories|Wang Laboratories]]
 

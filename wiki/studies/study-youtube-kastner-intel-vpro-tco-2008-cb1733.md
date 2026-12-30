@@ -27,6 +27,11 @@ prescience_obs_count: 2
 # Industry Analyst Discusses Impact of Intel vPro Technology
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.50 over 2 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # ChannelMedia Retail Newsletter
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A retail industry newsletter covering product announcements including Toshiba's Satellite Pro 6100 with built-in dual Wi-Fi, Maxell's LTO Ultrium 2 data cartridges, and Electronic Arts' The Sims Online. It also includes commentary on retail marketing strategies such as capturing customer e-mail addresses, promoting end-of-life product sales, and the shift from large network management software to mid-tier monitoring tools like NetCrunch.
 
 

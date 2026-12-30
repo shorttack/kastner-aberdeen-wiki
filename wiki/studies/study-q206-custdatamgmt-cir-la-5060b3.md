@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Customer Data Management: Gaining a 360-Degree View of Your Customers
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > A research preview (May 2006) for an Aberdeen survey-based benchmark study, led by analyst Leslie Ament, examining how organizations manage customer data integration, quality, and analysis to build a unified customer view and how Best-in-Class enterprises differ in strategy, execution, and results.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Chapter 1: The Managed Conversation — Analyst Relations and Executive Access in the Golden Age of IT
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > Peter S. Kastner's memoir of the analyst-relations (AR) era at Aberdeen Group, tracing AR's evolution from a 1990s logistics function (Microsoft's outsourced Waggener Edstrom; the Hood Canal briefing) into a sophisticated discipline of narrative control and competitive intelligence (IBM's three-inch clippings folder). Recounts how accountable executives broke free of AR for candid analyst counsel — Bill Zeitler's AS/400 lunch at Somers, Lew Platt's Palo Alto dinners, Charles Wang's St. Martin gathering and the Prudential CEO introduction, Larry Ellison's Atherton interview and the Dubai conference ego-trip platform, Greg Joswiak's iPod briefing — and contrasts the controlling AR apparatus with its enabling ideal (NCR's Tom Rampenthal on the Asia OLTP tour).
 
 

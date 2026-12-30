@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Proactive Service: The Next-Generation Contact Center
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned Aberdeen study examining how companies can transform Contact Centers from reactive, cost-focused operations into proactive, revenue-generating capabilities. It describes the hypothesis, research approach (a survey with CRM Magazine plus interviews), target audience, and time frame (4Q04), led by analyst Chris Selland.
 
 

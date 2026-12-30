@@ -11,10 +11,10 @@ sector: "business-intelligence-OLAP"
 status: "acquired"
 successor: "SAP AG (via Platinum Equity -> Accrue Software)"
 years_active: "1986-2007"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 18
+prescience_obs_count: 19
 ---
 
 # Pilot Software Inc.
@@ -24,6 +24,7 @@ prescience_obs_count: 18
 
 ## Top observations
 
+- Aberdeen believes Pilot's Web interface and multidimensional OLAP server will enable enterprises to access and manipulate data through the Web. `[ps=5]` — [[study-february-march-1997-abstracts-01c9e3]]
 - Web-driven functionality will extend OLAP to more users than enterprises have been able to cost-justify in the past `[ps=5]` — [[study-pilot-internet-publisher-51e601]]
 - For enterprises needing to support large populations with multidimensional data access, combination of Pilot Internet Publisher and Pilot Analysis Server delivers complete Web-enabled OLAP solution `[ps=4]` — [[study-pilot-internet-publisher-51e601]]
 - Aberdeen predicts Pilot will continue to offer a solid cost-effective choice for distributed OLAP through upcoming months and years `[ps=3]` — [[study-pilot-internet-publisher-51e601]]

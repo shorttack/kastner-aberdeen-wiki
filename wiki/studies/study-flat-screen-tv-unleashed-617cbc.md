@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Flat-screen TV unleashed
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Reviews the Sharp Aquos LC-15L1, one of the first wireless flat-screen televisions, which uses Wi-Fi technology to receive video and audio signals without cables. The article notes the TV's $1,800 price, 12-pound weight, built-in battery lasting two to three hours, and limited range of about 50 feet. It also mentions that Sony, Samsung, Philips, and JVC plan to release competing wireless TV products.
 
 

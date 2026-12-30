@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Worldwide Storage Management
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Worldwide Storage Management using Aberdeen Group research material and prepared extraction artifacts.
 
 

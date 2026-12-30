@@ -11,7 +11,7 @@ sector: "Networking Software"
 status: "dissolved"
 successor: "Renamed ePresence (1999); assets acquired by Unisys (2003); ceased operations Oct 2003"
 years_active: "1983-present"
-occurrence_count: 10
+occurrence_count: 9
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 8

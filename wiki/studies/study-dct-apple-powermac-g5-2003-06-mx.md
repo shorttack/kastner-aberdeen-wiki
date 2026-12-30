@@ -26,6 +26,11 @@ prescience_obs_count: 16
 
 # Apple Ships Hot PowerMac G5
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.38 of 5 on 4 scored claims, scored against searched sources
+
 > Hot Topic analysis of Apple's Power Mac G5 launch. Single-processor models began shipping; dual-processor version weeks behind. Using SPEC CPU 2000 benchmarks, 2.0 GHz PowerPC G5 beats Intel Xeon and Pentium 4 in floating point but loses integer; dual-G5 wins both. G5 is 64-bit (PowerPC 970) supporting up to 8 GB DDR-400 memory. Configured $3,998 dual-2GHz system with ATI 9800 Pro, 160 GB SATA, SuperDrive, Apple 17in Studio Display. Aberdeen concludes G5 is legitimate workstation competitor renovating Apple base rather than attacking PC market.
 
 

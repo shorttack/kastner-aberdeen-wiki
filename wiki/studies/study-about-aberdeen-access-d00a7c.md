@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Aberdeen Access: What You Get, How to Join
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is promotional collateral for the 'Aberdeen Access' membership program, describing member benefits such as KPIs and metrics, business value frameworks, centers of excellence, and direct analyst access, along with $399 membership dues. It is marketing material describing a subscription offering, not a research study.
 
 

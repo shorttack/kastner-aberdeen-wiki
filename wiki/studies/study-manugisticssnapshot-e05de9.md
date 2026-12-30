@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Manugistics Inc — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Manugistics, a provider of enterprise optimization solutions spanning supply chain management, logistics resource management, and pricing/revenue optimization. It covers company overview, financial highlights (fiscal 2001 results), management, key partnerships (Vastera, Manhattan Associates), and NetWORKS suite functionality.
 
 

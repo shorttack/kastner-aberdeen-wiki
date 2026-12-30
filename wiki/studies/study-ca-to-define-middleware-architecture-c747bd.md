@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # CA to Define Middleware Architecture
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Computer Associates plans to roll out a Common Computing Infrastructure within 12 to 18 months as part of its Harmony information management strategy, combining cross-platform middleware services using Java and CORBA technologies. The infrastructure will integrate existing CA products including Jasmine object-relational database, Unicenter TNG management platform, and the Opal interface generator, with Neugents neural networking technology planned for predictive network management. Analyst Peter Kastner of the Aberdeen Group compared CA's plan to Microsoft's Distributed Internet Architecture.
 
 

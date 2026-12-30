@@ -11,7 +11,7 @@ vendor: "Baan Company"
 era: "1997-"
 lifecycle_at_study: "emerging"
 lifecycle_current: "unknown"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -25,3 +25,4 @@ prescience_obs_count: 1
 ## Top observations
 
 - Previously integrated ERP vendors decoupling for easier implementation `[ps=-1]` — [[study-erpv2p~1-b15573]]
+- Baan was preparing near-term enhancements for market in conjunction with the BaanSeries product release. — [[study-baan-goes-for-the-implementation-bulls-e-43efcd]]

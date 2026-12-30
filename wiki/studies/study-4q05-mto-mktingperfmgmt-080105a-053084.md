@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Marketing Performance Management: Metrics that Matter — Evaluating and Selecting Processes and Technology to Drive Business Value
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This research preview introduces an upcoming Aberdeen benchmark study on marketing performance management, focused on identifying the metrics, processes, and technologies that drive measurable business value. Leslie Ament is named as lead analyst for the study.
 
 

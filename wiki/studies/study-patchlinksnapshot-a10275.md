@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # PatchLink Corporation: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling PatchLink Corporation, a privately held supplier of automated security patch management solutions, including PatchLink Update, WebConsole Universal, and eManagement Services. It covers company facts, markets served, products, and related Aberdeen research on automated security patching.
 
 

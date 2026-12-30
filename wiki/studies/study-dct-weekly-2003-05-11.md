@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # PC Deals Weekly Update: May 11, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Been waiting for the high-end Intel Pentium 4 processors to drop to more accessible price points? Well, this week brings some drastic price changes that you'll definitely want to check out. With Dell.com lowering its prices, especially on the 4550 models, you can now own an Intel Pentium 4 2.8 GHz PC and monitor for under $1,200.
 
 

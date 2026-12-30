@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # CA Division Eyes Business-Process Management
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Computer Associates International created a new division called InterBiz Solutions to manage its move into business-process management, combining enterprise management technologies with five CA business units to deliver turnkey e-commerce solutions. The division, overseen by Reuven Battat as president, leverages technologies including Unicenter TNG, Jasmine, 3-D visualizations, and Neugents neural network pattern recognition for real-time business-process reporting. Analysts from the Aberdeen Group and Yankee Group commented on the novelty and non-traditional nature of the move.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The 2005–2006 CIO Strategic Agenda Research
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Quarterly research calendar for 4Q05 and 2006 outlining planned Aberdeen CIO-focused studies covering topics including Great IT, data warehousing, IT cost structures, IT talent, real-time decision-making, and device relationship management.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Corporate Notebook Lineup Snapshot, January 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Two-sheet (Business and Consumer) snapshot of corporate notebook lineups as of January 2003, profiling HP Compaq Evo and IBM ThinkPad models across Standard, Thin & Light, and Value form-factor bands. Each entry captures manufacturer online price, street price, processor (Mobile P4-M / P3-M / Celeron / AMD Mobile Athlon), screen size, memory, HDD, optical drive, weight, warranty, and OS (Windows XP Pro).
 
 

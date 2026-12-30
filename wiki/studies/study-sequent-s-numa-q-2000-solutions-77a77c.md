@@ -27,6 +27,11 @@ prescience_obs_count: 23
 # Sequent's NUMA-Q 2000 Solutions: Reliability Availability Scalability Plus Technology Investment Protection
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.29 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.70 over 23 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Storage Growth in the Enterprise: Infinite in All Directions
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This benchmark report, led by analyst Bill Malik in 1Q05, examines the risks and management challenges posed by uncontrolled enterprise storage growth. It references vendor pricing data, including Hitachi and IBM DS6000 storage systems, as context for CIOs assessing storage strategy.
 
 

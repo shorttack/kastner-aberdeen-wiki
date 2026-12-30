@@ -26,6 +26,11 @@ prescience_obs_count: 11
 
 # Traveling With Centrino
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.50 of 5 on 6 scored claims, scored against searched sources
+
 > Hands-on review after two months of travel with a Gateway 450 Intel Centrino notebook. Covers the Pentium M + chipset + WiFi Centrino platform architecture, 15in 1400x1050 screen trade-offs, 6.2lb weight versus preferred thin-and-light 4lb class, 1.5 GHz performance versus Pentium III/P4 desktops, battery life including DVD playback plus full business day, WiFi range including a Cometa McDonald's hotspot picked up from a 15th-floor hotel room, and corporate 3-per-7-desktops adoption forecast.
 
 

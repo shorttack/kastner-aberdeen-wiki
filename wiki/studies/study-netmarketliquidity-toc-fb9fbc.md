@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # What Works: Best Practices That Drive Net Market Viability
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 5.00 of 5 on 3 scored claims, scored against searched sources
+
 > This report by Aberdeen Group examines best practices for achieving net market liquidity and viability in online B2B marketplaces. It covers topics including signs of liquidity, activity acceleration, revenue generation, profitability projections for 2002, participant enablement, integration progress, and the role of auctions in net markets. The document is an industry analysis produced by Aberdeen Group, an IT market analysis and positioning services firm based in Boston, Massachusetts.
 
 

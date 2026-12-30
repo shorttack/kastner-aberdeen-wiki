@@ -27,6 +27,11 @@ prescience_obs_count: 32
 # Point Solutions Versus Integrated Oracle Applications: The Road to IT Investment ROI
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.33 of 5 on 6 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.67 over 24 usable obs -> high [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

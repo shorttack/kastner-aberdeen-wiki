@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # HP's push of new consumer products highlights its strength
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Hewlett-Packard unveiled more than 150 new consumer-oriented products, including printing, imaging, and digital entertainment devices, and plans a $300 million marketing campaign in the fall. The article notes that HP's printing and imaging division accounts for 31 percent of total sales and yields operating margins of 16.6 percent, far exceeding its services division. Analysts commented that HP's focus on the consumer market gives it an edge over rivals such as Dell and Gateway.
 
 

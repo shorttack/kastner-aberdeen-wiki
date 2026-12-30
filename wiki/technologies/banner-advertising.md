@@ -12,9 +12,9 @@ era: "1994-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 1
-prescience_max: -1.0
+prescience_max: null
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 0
 ---
 
 # Banner Advertising (HTML)
@@ -24,4 +24,3 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Multiple formats emerging; banner dominant `[ps=-1]` — [[study-1998-advertising-on-the-internet-leveraging-the-virtual-3972d6]]

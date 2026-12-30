@@ -11,10 +11,10 @@ vendor: "Various"
 era: "1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
-occurrence_count: 1
-prescience_max: null
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # Data Marts
@@ -24,3 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Enterprises could end up with isolated data marts based on contradictory business rules. `[ps=5]` — [[study-abstracts-august-september-1996-0ce36d]]
+- A planned enterprise-wide warehouse architecture can provide users with different combinations of summarized and detailed data. `[ps=5]` — [[study-abstracts-august-september-1996-0ce36d]]

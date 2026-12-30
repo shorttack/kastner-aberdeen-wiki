@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # PC Deals Analysis: August 24-31, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.20 of 5 on 5 scored claims, scored against searched sources
+
 > Week of August 24-31 2002 PC Deals analysis. P4 2.53 GHz machines appear on radar; 2.26 GHz under $900. Compaq leads with P4 2.0A with monitor under $750, and 2.26 GHz with monitor under $800. P4/Athlon 1.8 GHz disappearing as 2 GHz+ becomes baseline. Best Buy leads retailers. Includes per-price-band winners from $550 to over $1550.
 
 

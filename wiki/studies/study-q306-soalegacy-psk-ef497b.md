@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Getting to Legacy Applications with Service-Oriented Architecture
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned July 2006 Aberdeen benchmark study, led by analyst Peter S. Kastner, examining how enterprises integrate legacy mainframe and Unix applications with newer systems using service-oriented architecture (SOA) and web services, including cost, skills, and technical challenges.
 
 

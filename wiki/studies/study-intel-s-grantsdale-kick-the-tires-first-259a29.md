@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel's Grantsdale: Kick the Tires First
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel unveiled its next-generation Grantsdale and Alderwood chipsets at pre-launch events, designed to support the 90-nanometer Prescott Pentium 4 processors. Analysts quoted in the article advise enterprise buyers to thoroughly test the new platform before adoption, citing significant changes including DDR2 memory, PCI Express, and integrated graphics. The transition involves a new chipset, processor, motherboard design, and associated software, representing a major leap for corporate IT planners.
 
 

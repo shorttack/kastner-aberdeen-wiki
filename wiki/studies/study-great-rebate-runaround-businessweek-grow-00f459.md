@@ -27,6 +27,11 @@ prescience_obs_count: 14
 # The Great Rebate Runaround
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.57 over 14 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

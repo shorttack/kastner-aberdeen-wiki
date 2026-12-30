@@ -11,15 +11,19 @@ sector: "technology research and advisory"
 status: "unknown"
 successor: ""
 years_active: "1979-present"
-occurrence_count: 10
+occurrence_count: 12
 prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 5
+prescience_obs_count: 6
 ---
 
 # Charles T. Casale, C.F.A.
 
 > Co-founder of Aberdeen Group. Previously ran Investor Relations at Prime Computer. Held registered financial analyst credential. Covered scientific and high-performance computing.
+>
+> [merged from c-t-casale] Aberdeen co-author with Kastner on commercial client/server applications study (Feb 1992)
+>
+> [merged from chuck-casale] Investor Relations VP at Prime Computer; later became Kastner’s partner at Aberdeen Group. Also referenced in cache as charles-t-casale and c-t-casale.
 
 
 ## Summary
@@ -38,6 +42,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Transaction processing is growing faster than enterprises can cope with it, particularly as they distribute computing throughout their organizations `[ps=4]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]
 - Kastner was the first analyst to predict the emergence of transaction processing at the workgroup level — a trend that will shake up many of the established suppliers `[ps=3]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]
 - Aberdeen Group President; personal beat = financial / industry-trends / IBM / supercomputers / technical computing `[ps=0]` — [[study-aberdeen-press-advisory-kastner-appointm-efd58c]]
+- Investor Relations VP at Prime; stock up 272% made his job easy; later became Kastner’s partner at Aberdeen Group. `[ps=0]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
 - Casale ran Investor Relations at Prime Computer during its rocket-ship years; stock climbed 272% in a single year. `[ps=0]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Scientific and high-performance computing; held registered financial analyst credential giving Aberdeen unique capabilities. `[ps=0]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Joined Prime Computer in late 1970s (stated: 1979); company was undergoing significant transformation and expansion — [[study-charles-t-casale-influence-cdfb3f]]

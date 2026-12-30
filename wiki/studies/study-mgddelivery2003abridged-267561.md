@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Buyer's Guide to Managed Delivery
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Buyer's Guide to Managed Delivery using Aberdeen Group research material and prepared extraction artifacts.
 
 

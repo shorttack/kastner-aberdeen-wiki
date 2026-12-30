@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Don't Count Intel Out
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen Group analyst Peter Kastner warns that Intel is expected to announce faster versions of its 32-bit Xeon and next-generation Itanium 64-bit processors within 60 to 90 days, potentially eroding AMD's competitive advantage. Kastner also contends that AMD's claim of seamless 32-bit to 64-bit upgrading with Opteron is more difficult than detailed, citing implications for systems builders such as new server images, compilers, and ISV applications.
 
 

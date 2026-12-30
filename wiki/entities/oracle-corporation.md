@@ -11,10 +11,10 @@ sector: "database & enterprise software"
 status: "active"
 successor: ""
 years_active: "1977-present"
-occurrence_count: 191
+occurrence_count: 200
 prescience_max: 5.0
-prescience_mean: 3.67
-prescience_obs_count: 386
+prescience_mean: 3.66
+prescience_obs_count: 391
 ---
 
 # Oracle Corporation

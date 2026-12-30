@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Manufacturing Research Agenda (2005–2006)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research-agenda grid listing Aberdeen's planned manufacturing research deliverables from 3Q05 through 4Q06, organized by category (Benchmark and Best Practices Reports, Solution Selection and Technology Landscape, Enterprise Strategies, Mid-Market Strategies, Technology Market Strategies, Perspectives/Thought Leadership, and Other Research Deliverables). The source is essentially a publication calendar table rather than a report with findings.
 
 

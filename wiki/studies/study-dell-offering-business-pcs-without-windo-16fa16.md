@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell offering business PCs without Windows
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell Computer Corp. is selling certain business desktop models (Optiplex GX260, Precision 530, Precision 340) to high-volume business clients without Microsoft Windows installed, shipping them instead with a clean hard drive and a copy of FreeDOS. The practice allows business customers to install their own operating systems such as Linux without violating Microsoft's licensing policies that require PCs to ship with an OS. The option is available only to business customers, not consumers. Dell also announced it would discontinue its entry-level SmartStep desktop for consumers.
 
 

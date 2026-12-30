@@ -11,10 +11,10 @@ vendor: "Intel/HP"
 era: "2001-2017"
 lifecycle_at_study: "novel-launching"
 lifecycle_current: "discontinued"
-occurrence_count: 22
+occurrence_count: 21
 prescience_max: 5.0
 prescience_mean: 3.8
-prescience_obs_count: 35
+prescience_obs_count: 34
 ---
 
 # Itanium (IA-64)

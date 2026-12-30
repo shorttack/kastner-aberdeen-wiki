@@ -27,6 +27,11 @@ prescience_obs_count: 58
 # HP Smart ContAct/CIS: Customer Interaction Software - The New Market Weapon
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.14 of 5 on 14 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.29 over 58 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

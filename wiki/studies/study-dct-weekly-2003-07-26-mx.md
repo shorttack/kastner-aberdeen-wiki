@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # PC Deals Weekly Update: July 26, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.00 of 5 on 3 scored claims, scored against searched sources
+
 > PC Deals stops tracking old eMachines, HP, and Compaq models; accessory prices noted as excellent including 802.11g routers and HP psc 2110 all-in-one at $100. Dell prices spike upward; HP M200 Media Center PC pricing criticized as over-the-top. eMachines T2605 wins $600 category at CircuitCity.com.
 
 

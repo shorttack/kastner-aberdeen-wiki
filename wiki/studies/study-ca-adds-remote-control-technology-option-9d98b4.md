@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # CA adds remote-control technology options
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Computer Associates International announced a Remote Control Option for its Unicenter TNG systems management solution, allowing federal IT staff to remotely diagnose and fix problems on servers and desktops. The article includes pricing details, with remote-control manager software starting at $500 and desktop agent software at $80 on the GSA schedule. Analysts from IDC and Aberdeen Group commented on the significance of integrated remote-control capabilities in enterprise management products.
 
 

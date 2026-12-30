@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Lumeta Corporation — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Lumeta, a privately held supplier of network security analysis solutions, including the Lumeta Discovery Suite for network mapping and the Lumeta Firewall Analyzer for firewall rule assessment. It covers company facts, markets served, partnerships, and management team.
 
 

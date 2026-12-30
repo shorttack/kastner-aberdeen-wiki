@@ -48,7 +48,7 @@ source_csv: master_studies.csv
 - [[peter-s-kastner|Peter S. Kastner]]
 - [[salesforce-com|Salesforce.com]]
 - [[sap-ag|SAP]]
-- [[tom-willmott|Tom Willmott]]
+- [[tom-h-willmott|Tom Willmott]]
 - [[ziff-davis|Ziff-Davis]]
 
 ## Technologies (21)

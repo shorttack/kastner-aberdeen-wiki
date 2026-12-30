@@ -11,7 +11,7 @@ sector: "Consumer Electronics"
 status: "active"
 successor: "Sony Group Corporation (renamed 2021)"
 years_active: "1946-present"
-occurrence_count: 86
+occurrence_count: 85
 prescience_max: 5.0
 prescience_mean: 3.3
 prescience_obs_count: 32

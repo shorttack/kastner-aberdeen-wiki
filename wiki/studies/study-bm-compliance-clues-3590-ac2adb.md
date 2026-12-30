@@ -26,6 +26,11 @@ prescience_obs_count: 38
 
 # Source-to-Settle: Compliance Clues for the CFO
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.83 of 5 on 6 scored claims, scored against searched sources
+
 > This October 2006 benchmark report surveys over 200 finance and procurement executives on compliance visibility within the source-to-settle process. It finds that nearly half of enterprises lack clear insight into their own non-compliant events, and recommends that CFOs and CPOs adopt contract lifecycle management and supplier performance systems to improve compliance visibility.
 
 

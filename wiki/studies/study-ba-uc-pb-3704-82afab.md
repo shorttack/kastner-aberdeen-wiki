@@ -26,6 +26,11 @@ prescience_obs_count: 80
 
 # Beyond Dial-Tone: Unified Communications Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.29 of 5 on 7 scored claims, scored against searched sources
+
 > This December 2006 benchmark report examines enterprise adoption of Unified Communications, finding that 66% of organizations have at least five UC applications and that increased employee productivity is the top adoption driver. Best-in-Class organizations show superior ROI, audio quality, availability, and user satisfaction outcomes, and the report recommends accelerating adoption of collaboration applications and mobile UC solutions.
 
 

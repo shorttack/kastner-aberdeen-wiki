@@ -11,10 +11,10 @@ vendor: "Sybase's RDBMS with Named Caches (up to 2GB per cache) variable block I
 era: "evolved"
 lifecycle_at_study: "System 11 superseded by later Sybase/SAP versions; SAP ASE (Adaptive Server Enterprise) is current successor"
 lifecycle_current: "1995"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 12
+prescience_obs_count: 13
 ---
 
 # Sybase System 11
@@ -39,5 +39,7 @@ prescience_obs_count: 12
 - 10000 users `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
 - 10000 users `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
 - 10 x-times `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
+- Aberdeen expects Intershop’s use of stored procedures in the database to provide superior performance and management at high transaction volumes and for commerce service providers. `[ps=0]` — [[study-intershop-9b2d80]]
 - Migration to System 11 requires hardware expansion, stored procedure rewrites, administrator retraining `[ps=-1]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Intershop’s use of Sybase System 11 centrally distinguishes it from mid-range commerce application platforms that typically rely on ODBC or less sophisticated databases. — [[study-intershop-9b2d80]]
 - Kastner: Sybase needs 'different databases, different capabilities, because people have different kinds of applications. Online transaction processing, data warehousing, disconnected users, and the mass distributed replicated systems that Aberdeen talks about.' — [[study-sybase-xi-launch-boats-analogy-multiple-databases-79c9ee]]

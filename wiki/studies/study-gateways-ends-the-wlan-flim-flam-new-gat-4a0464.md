@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Gateways Ends the WLAN Flim-Flam; New Gateway Wireless Access Points Add High Security, Remove High Price
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Gateway, Inc. announces the launch of the Gateway 7000 Series wireless access points, offering enterprise-class security features at prices starting at $299. The article details two models — a single-band 802.11g and a dual-band 802.11a+g — targeting small and medium-sized businesses, mid-tier corporations, and educational institutions. It covers features such as built-in RADIUS server, power over Ethernet, automatic wireless distribution, and various security protocols including WPA and AES encryption.
 
 

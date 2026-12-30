@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # PC Deals Special: Pentium 4 with HyperThreading
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > HT technology works by providing hardware support for a second executing compute task. There is still only a single central processor unit (CPU). But HT provides a second ready task with the hardware-assist needed to quickly swap from one task to another.
 
 

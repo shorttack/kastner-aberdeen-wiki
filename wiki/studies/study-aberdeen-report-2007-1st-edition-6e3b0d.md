@@ -26,6 +26,11 @@ prescience_obs_count: 114
 
 # The Aberdeen Report — 2007
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.92 of 5 on 12 scored claims, scored against searched sources
+
 > This study analyzes The Aberdeen Report — 2007 using Aberdeen Group research material and prepared extraction artifacts.
 
 

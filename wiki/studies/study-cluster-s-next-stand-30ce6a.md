@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Cluster's Next Stand
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Discusses the state of server clustering technology in 1996, focusing on Tandem Computers' introduction of ServerNet interconnect hardware for proprietary and NT servers, and Microsoft's upcoming 'Wolfpack' generic NT clustering solution. Quotes IS managers from General Motors' Saturn factory, Kmart, and Chevron about their cautious adoption of clustering for fault tolerance and enterprise reliability. Surveys multiple vendors including Digital, Compaq, HP, and IBM offering NT clustering solutions.
 
 

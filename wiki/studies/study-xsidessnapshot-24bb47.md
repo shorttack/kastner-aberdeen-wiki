@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # xSides Corporation
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A 2002 Aberdeen Group vendor snapshot on xSides Corporation, maker of the Vaxine security product that creates a secured area on PCs for running high-value applications, data, and transactions. It covers the company's investors, partnerships (Broadcom, IBM, Sun Microsystems, and others), and leadership team.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Compliance and interoperability spark new interest in metadata repositories; DB vendors hot on BI, BI vendors stay cool
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This article discusses growing interest in metadata repositories driven by Sarbanes-Oxley compliance demands and the need for real-time access to data transformations across IT systems. It cites Gartner's Magic Quadrant report identifying leaders such as Allen Systems Group, Computer Associates, Logic Library, and Flashline, and includes a case study from TelCove on a 66% reduction in upgrade labor. A second section covers how database vendors including Microsoft, Oracle, IBM, and NCR are incorporating business intelligence capabilities into their core database engines to raise their strategic standing.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # 1999 Aberdeen Group Retainer Services Proposal to Computer Associates
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > November 20, 1998 Aberdeen Group retainer services proposal from Peter S. Kastner to Herb Siegel (VP Analyst Relations) at Computer Associates, proposing five Knowledge Center retainer subscriptions (Information Security, Internet Infrastructures, Application Development & SDM, Systems & Network Management, Electronic Commerce) plus Industry Services for calendar year 1999. Documents the commercial relationship structure between Aberdeen and CA at the height of the CA-Aberdeen analyst partnership.
 
 

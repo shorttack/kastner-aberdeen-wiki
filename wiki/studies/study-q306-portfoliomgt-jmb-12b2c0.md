@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Product Portfolio Management Benchmark Report: Targeting and Realizing Product Lifecycle Value
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned July 2006 Aberdeen survey-based benchmark study, led by analyst Jim Brown, examining how manufacturers manage product portfolios for profitability, citing Aberdeen findings that increasing product-market fit (72%), new product value (70%), and product innovation (65%) are top actions for revenue growth.
 
 

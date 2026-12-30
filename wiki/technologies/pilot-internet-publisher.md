@@ -11,10 +11,10 @@ vendor: "Pilot Software Inc."
 era: "1996-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
-prescience_max: 4.0
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 7
+prescience_obs_count: 8
 ---
 
 # Pilot Internet Publisher
@@ -24,6 +24,7 @@ prescience_obs_count: 7
 
 ## Top observations
 
+- Aberdeen believes Pilot's Web interface and multidimensional OLAP server will enable enterprises to access and manipulate data through the Web. `[ps=5]` — [[study-february-march-1997-abstracts-01c9e3]]
 - For enterprises needing to support large populations with multidimensional data access, combination of Pilot Internet Publisher and Pilot Analysis Server delivers complete Web-enabled OLAP solution `[ps=4]` — [[study-pilot-internet-publisher-51e601]]
 - $10000 per Windows NT Server plus $695/user `[ps=0]` — [[study-pilot-internet-publisher-51e601]]
 - Multi-tiered server-centric architecture: browser -> Web Server -> Pilot Internet Publisher -> Pilot Analysis Server -> MDB `[ps=-1]` — [[study-pilot-internet-publisher-51e601]]

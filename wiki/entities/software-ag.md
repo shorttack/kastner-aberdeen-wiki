@@ -11,10 +11,10 @@ sector: "Enterprise Software"
 status: "acquired"
 successor: "Silver Lake-owned (2023); now Software AG GmbH"
 years_active: "1969-present"
-occurrence_count: 18
+occurrence_count: 20
 prescience_max: 5.0
 prescience_mean: 3.75
-prescience_obs_count: 29
+prescience_obs_count: 30
 ---
 
 # Software AG
@@ -59,5 +59,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Near-lights-out automated distributed-database administration; lower cost of ownership than Oracle/DB2 `[ps=0]` — [[study-aberdeen-1996-software-ag-digital-high-performance-solutions]]
 - ADABAS D integrates with mainframe Oracle, ADABAS C, and DB2 via ENTIRE networking `[ps=0]` — [[study-aberdeen-1996-software-ag-digital-high-performance-solutions]]
 - Available on HP-UX, AIX, Sun Solaris, SCO Unix, Digital Unix, Windows NT, OS/2 `[ps=0]` — [[study-aberdeen-1996-software-ag-digital-high-performance-solutions]]
+- Software AG's ADABAS D with Digital's 64-bit Alpha servers promises scalability across a broad range of data-management applications. `[ps=0]` — [[study-aberdeen-abstracts-2-96-3-96-42cd49]]
 - Top-selling platform is RS/6000; Windows NT pricing model; tied with Informix for #2 RDBMS on SAP; NIST 127-2 secure; location transparency; distributed referential integrity `[ps=0]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
-- Insurers still tend to build rather than buy `[ps=-1]` — [[study-199x-us-insurance-industry-overview-saga-6ce857]]

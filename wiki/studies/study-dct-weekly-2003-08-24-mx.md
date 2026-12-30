@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: August 24, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Gateway lowers 500S, 500X, and 500XL prices by $100 in response to Dell's announced 6%-22% price cuts. Dell Dimension 2400 drops under $900; Dimension 4600 falls over $100; Dimension 8300 rises slightly. Kastner concludes Dell's cuts level inflated prices rather than beat competition.
 
 

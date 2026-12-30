@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Security Best Practices: Performance and Spend Management Results
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This research preview introduces an upcoming Aberdeen best-practices report on security performance and spend management. Jim Hurley is named as lead analyst; the document outlines the study's intended scope rather than reporting completed benchmark results.
 
 

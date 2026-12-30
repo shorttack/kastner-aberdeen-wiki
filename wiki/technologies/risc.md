@@ -14,7 +14,7 @@ lifecycle_current: "legacy-end-of-life"
 occurrence_count: 7
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 15
+prescience_obs_count: 14
 ---
 
 # RISC (Reduced Instruction Set Computing)
@@ -25,7 +25,6 @@ prescience_obs_count: 15
 ## Top observations
 
 - low `[ps=5]` — [[study-nti-2-open-systems-1dd3af]]
--  `[ps=3]` — [[study-dectp92-0ca51c]]
 - All major suppliers shipping under $5,000 color systems by Q3 1993 `[ps=3]` — [[study-nti-3-pc-and-ws-1993-17d49b]]
 - High-end RISC now has power of largest mainframe TCM processors; next-gen RISC will handily outperform `[ps=3]` — [[study-nti-9-mainframe-role-1993-77fc40]]
 - Midrange: 20-32 MB/sec channel I/O; mainframe ESCOM: 9.5 MB/sec `[ps=0]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]

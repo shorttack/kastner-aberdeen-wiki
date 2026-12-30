@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Avatier Corporation: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This vendor snapshot profiles Avatier Corporation, a privately held identity management software provider whose products include Trusted Enterprise Manager and Password Station.Net. It describes the company's markets served, technology partnerships with firms such as HP, IBM, and Microsoft, and leadership as of 2003.
 
 

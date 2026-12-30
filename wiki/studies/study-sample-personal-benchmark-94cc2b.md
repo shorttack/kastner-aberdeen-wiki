@@ -26,6 +26,11 @@ prescience_obs_count: 22
 
 # Personal Benchmark - Contract Management: International Goods & Services Corporation (IGS)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This September 2004 confidential 'Personal Benchmark' report presents Aberdeen Group's private gap analysis of International Goods & Services Corporation's (IGS) contract management practices, priorities, capabilities, and performance, compared against a broader Aberdeen benchmarking study of more than 100 procurement and supply chain executives and 35+ enterprise contract lifecycle management deployments. It outlines the survey methodology used to collect IGS data and presents recommendations, including defining common contracting procedures, adopting contract templates, and establishing a central repository of key contract terms.
 
 

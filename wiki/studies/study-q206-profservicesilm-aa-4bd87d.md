@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Professional Services, Consulting & Data Management: IT Needs a Helping Hand
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 2Q06 Aberdeen survey, led by analyst Alex Adamopoulos, examining IT organizations' use of professional services and consulting firms to fill gaps in data management, compliance, governance, and storage management expertise.
 
 

@@ -27,6 +27,11 @@ prescience_obs_count: 15
 # Distributed Object Technology: Dead Skunk Or Live Wire
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.22 of 5 on 9 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.73 over 15 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

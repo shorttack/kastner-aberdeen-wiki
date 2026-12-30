@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Worldwide Enterprise Business Integration Spending: Forecast and Analysis 2002–2006
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > January 2003 Market Analysis Service report forecasting worldwide enterprise business integration spending from 2002 through 2006. The recovered source text is largely a table-of-contents/structural outline rather than full prose findings.
 
 

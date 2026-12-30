@@ -27,6 +27,11 @@ prescience_obs_count: 27
 # HP 3000: Continuously Increasing Customers' Successes
 
 
+## Overall prescience
+
+- **Overall verdict:** low, average 2.64 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.44 over 27 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

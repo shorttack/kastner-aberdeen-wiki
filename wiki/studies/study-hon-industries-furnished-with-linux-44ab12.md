@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # HON Industries Furnished With Linux
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > HON Industries replaced dumb terminals across its 12 manufacturing plants with Intermec workstations running Linux and SCO Group's Volution Manager software, investing roughly $2 million for about 350 production lines. The article details cost savings compared to Windows, improved system uptime from under 95% to over 99%, and increased production capacity. It also includes commentary from industry analysts on the cost advantages of Linux for manufacturing environments.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Best Practices: Category Spend Management in Telecommunications
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This research preview describes an upcoming Aberdeen benchmark study on best practices in category spend management for telecommunications, building on prior 2004 benchmark research. The study, led by analyst Christa M. Degnan in 1Q05, aims to identify how leading enterprises manage telecom spend categories more effectively.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # Novell and Microsoft: Good for Business?
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.75 of 5 on 4 scored claims, scored against searched sources
+
 > NewsFactor feature analyzing the landmark Microsoft-Novell interoperability and patent-covenant deal and Oracle's concurrent move to offer support for Linux at lower fees than Red Hat. Peter Kastner (VP research director enterprise technology, Aberdeen Group) argues large IT buyers want 'Tier One' support — one throat to choke — and Oracle and Microsoft fit that role.
 
 

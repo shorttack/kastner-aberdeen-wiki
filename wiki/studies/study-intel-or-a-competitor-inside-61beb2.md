@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel or a competitor inside?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An examination of Intel's competitive landscape, arguing that its biggest threats come not from direct rivals like AMD but from major customers such as Nokia, Cisco, Samsung, and Sony who could choose to design their own chips. Intel CTO Pat Gelsinger outlines the company's strategy of positioning itself as a building-block supplier to prevent these companies from becoming competitors. Analysts note Intel's advantage in mass-production economics but also its higher cost structure, which makes low-margin businesses difficult.
 
 

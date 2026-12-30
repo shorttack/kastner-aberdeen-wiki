@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # SPI Dynamics Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling SPI Dynamics Inc., a privately held supplier of automated web application vulnerability testing solutions. It covers the company's WebInspect product, investors (Southeastern Technology Fund, Gray Ventures, C&B Capital, Jemison Investment Company), target markets, and leadership team as of 2002.
 
 

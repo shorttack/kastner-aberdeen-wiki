@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Moving at Light Speed: The Transition to Optical Networks
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Moving at Light Speed: The Transition to Optical Networks using Aberdeen Group research material and prepared extraction artifacts.
 
 

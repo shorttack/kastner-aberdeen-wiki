@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # BOC Information Technologies Consulting Ltd.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling BOC Information Technologies Consulting, a supplier of business process management and modeling software including the ADONIS tool. Covers company facts, markets served, products/services, partnerships, and key executives.
 
 

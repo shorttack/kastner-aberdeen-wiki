@@ -26,6 +26,11 @@ prescience_obs_count: 49
 
 # Surfing the Parallel Architectures
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.45 of 5 on 19 scored claims, scored against searched sources
+
 > This board-level presentation surveys the 1994 commercial parallel-computing market across uniprocessors, SMP systems, clusters, and massively parallel machines, then compares the leading hardware and database suppliers against Tandem's position. Kastner argues that software-enabled clustering and parallel databases will matter more than pure MPP experimentation, and he frames data warehousing plus distributed object computing as Tandem's best near-term strategic opening. The deck combines architecture taxonomy, vendor-by-vendor competitive critique, and explicit forward-looking judgments about how the market would evolve.
 
 

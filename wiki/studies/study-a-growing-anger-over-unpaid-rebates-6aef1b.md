@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # A Growing Anger Over Unpaid Rebates
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > The article reports that approximately 40 percent of consumer rebate offers are never redeemed, saving manufacturers an estimated $10 billion on personal computers alone. Complaints about rebates rose sharply from 964 in 2001 to 2,715 in 2005 according to the Council of Better Business Bureaus. It includes case studies of consumers who struggled with complicated rebate processes and discusses the role of fulfillment houses and FTC enforcement.
 
 

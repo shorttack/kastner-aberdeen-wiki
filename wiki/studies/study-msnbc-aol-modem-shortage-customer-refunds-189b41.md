@@ -27,6 +27,11 @@ prescience_obs_count: 5
 # MSNBC: AOL Modem Shortage and Customer Refunds (Flat-Rate Fiasco)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.80 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.43 over 14 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

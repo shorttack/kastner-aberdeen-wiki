@@ -11,10 +11,10 @@ vendor: "Multiple"
 era: "1990-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 12
+occurrence_count: 16
 prescience_max: 5.0
-prescience_mean: null
-prescience_obs_count: 6
+prescience_mean: 4.75
+prescience_obs_count: 12
 ---
 
 # Sales Force Automation (SFA)
@@ -48,9 +48,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Core established module; market leaders competing on integration depth `[ps=5]` — [[study-1998-cis-report-customer-interaction-software-631068]]
+- Internal adoption and sales-professional resistance were among the major challenges facing SFA suppliers and users. `[ps=5]` — [[study-beyond-sfa-sales-force-effectiveness-for-35e062]]
+- SFA decisions often emphasized management control and reporting while giving insufficient attention to sales professionals as end users. `[ps=5]` — [[study-beyond-sfa-sales-force-effectiveness-for-35e062]]
+- Sales professionals were likely to ignore or resist technology that served management reporting needs while neglecting their ability to sell effectively. `[ps=5]` — [[study-beyond-sfa-sales-force-effectiveness-for-35e062]]
+- Aberdeen expects sales effectiveness technologies to augment SFA and equip sales professionals to qualify opportunities, communicate value, and sell more effectively. `[ps=5]` — [[study-beyond-sfa-sales-force-effectiveness-for-35e062]]
+- Aberdeen expects sales effectiveness tools to extend SFA and drive adoption of traditional enterprise and mid-market SFA applications. `[ps=3.5]` — [[study-beyond-sfa-sales-force-effectiveness-for-35e062]]
+- SFA growth was projected to exceed 50% per annum from 1997 through 2001. `[ps=0]` — [[study-beyond-sfa-sales-force-effectiveness-for-35e062]]
 - 10% sales increase = 3x entire IS budget impact for most corporations `[ps=0]` — [[study-cispra~1-23a333]]
 - Siebel's SFA competitors named as Vantive Corp., Aurum Corp. (Baan subsidiary), and Clarify Corp. `[ps=-1]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - Shifted from cost-reduction focus to revenue growth and customer loyalty focus over past five years `[ps=-1]` — [[study-1999-crm-professional-services-rpt-96bf13]]
 - Contact management, opportunity tracking, forecasting, sales territory management `[ps=-1]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
 - Profiled CIS supplier; founded 1993 by Tom Siebel; focused on enterprise sales force automation; early-stage high-growth vendor `[ps=-1]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
+- SFA enables enterprises to monitor opportunities, manage forecasts and pipelines, and convert prospects into customers. — [[study-beyond-sfa-sales-force-effectiveness-for-35e062]]
+- Sales force automation applications have focused primarily on opportunity management, forecasting, and management reporting. — [[study-market-touch-context-driven-sales-effect-715a08]]
+- Aberdeen judges that the real value to sales professionals lies in technologies beyond SFA. — [[study-market-touch-context-driven-sales-effect-715a08]]
+- Aberdeen judges that few Sales Force Automation solutions appear to address issues associated with RFPs, even though they may include proposal-creation modules. — [[study-maximizing-sales-with-a-proposal-machine-310b4a]]
+- UpDate Marketing provides a solution addressing integrated automation requirements and the needs of multinational sales- and marketing-focused enterprises. — [[study-update-marketing-inc-integrated-internat-9b95b0]]
+- UpDate Marketing is described as a leading European supplier with a sizable installed base in several industry segments. — [[study-update-marketing-inc-integrated-internat-9b95b0]]
 - Sales Force Automation requirements are shifting from lead tracking and opportunity management to mobile capabilities, competitive comparisons, needs analysis, pricing, team selling, and links to production applications. — [[study-using-cis-to-acquire-and-retain-long-ter-2df12b]]

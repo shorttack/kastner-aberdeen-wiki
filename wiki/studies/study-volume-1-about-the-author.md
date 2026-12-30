@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # About the Author
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This biographical summary introduces Peter S. Kastner as a fifty-year participant in the information technology industry, tracing his path from a Cape Cod restaurant bookkeeping department through MIT, Cornell, and a succession of influential roles at Philip Hankins, Arthur D. Little, Prime Computer, Stratus Computer, Digital Equipment Corporation, and Aberdeen Group. It highlights his role in founding Aberdeen Group, building its research practice to 150 analysts, co-founding the Transaction Processing Performance Council, and maintaining an active expert witness practice in technology disputes.
 
 

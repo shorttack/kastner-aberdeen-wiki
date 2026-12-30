@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Analysis: October 6, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > Week of October 6 2002 PC Deals analysis. Major retail channel rotation after back-to-school season ends. eMachines, HP, and Sony deliver new models incorporating Intel August price cuts (nine weeks late). P3-based Celerons to 1.4 GHz now clearance; P4-based Celerons 1.8-2.0 GHz at low end. More Athlon XP options. HP finally has P4 above 2.2 GHz at retail; Compaq Presario brand appearing to exit consumer channel. Microsoft enters home networking hardware. Per-price-band winners $550-$1550+.
 
 

@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "[DEFERRED]"
 lifecycle_at_study: "[DEFERRED]"
 lifecycle_current: "[DEFERRED]"
-occurrence_count: 55
+occurrence_count: 53
 prescience_max: 5.0
-prescience_mean: 3.89
-prescience_obs_count: 470
+prescience_mean: 3.88
+prescience_obs_count: 463
 ---
 
 # Microsoft Windows

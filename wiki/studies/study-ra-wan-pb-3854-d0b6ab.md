@@ -26,6 +26,11 @@ prescience_obs_count: 76
 
 # Latency Matters: The Wide Area Network (WAN) Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.29 of 5 on 7 scored claims, scored against searched sources
+
 > This January 2007 benchmark report finds the average Fortune 500 company spends 3.6% of revenue on network services and equipment, with 94% of respondents expecting WAN bandwidth requirements to grow within 12 months. It shows Best-in-Class organizations achieve 63% less bandwidth growth with zero cost increase by measuring more service attributes in real time, and recommends migrating to MPLS/Ethernet WAN services and deploying WAN optimization and total telecom cost management tools.
 
 

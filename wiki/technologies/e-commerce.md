@@ -11,10 +11,10 @@ vendor: "industry"
 era: "1995-present"
 lifecycle_at_study: "growth-1999"
 lifecycle_current: "ubiquitous"
-occurrence_count: 25
+occurrence_count: 24
 prescience_max: 5.0
 prescience_mean: 4.33
-prescience_obs_count: 177
+prescience_obs_count: 176
 ---
 
 # E-Commerce Infrastructure

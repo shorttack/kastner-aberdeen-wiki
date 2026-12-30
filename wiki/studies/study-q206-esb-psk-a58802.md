@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Enterprise Service Bus: The Foundation of Successful Service-Oriented Architecture
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > A research preview for a planned mid-2006 Aberdeen study, led by VP Peter S. Kastner, on the role of the Enterprise Service Bus (ESB) in SOA strategy, citing that SOA projects were underway at more than 60% of companies (and 80% of firms over $1 billion in revenue) as of September 2005.
 
 

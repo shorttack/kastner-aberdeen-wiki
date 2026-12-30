@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # ProfitLine
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor spotlight profiling ProfitLine, a privately held telecom administrative outsourcing (TAO) company founded in 1992 with more than 100 employees. It covers the company's customer base of blue-chip and Fortune 1000 enterprises, a $12 million funding round from Menlo Ventures in June 2002, and leadership team.
 
 

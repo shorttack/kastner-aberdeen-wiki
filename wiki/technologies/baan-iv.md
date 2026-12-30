@@ -11,10 +11,10 @@ vendor: "Baan Corporation"
 era: "1994-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 9
+prescience_obs_count: 10
 ---
 
 # Baan IV (ERP)
@@ -25,6 +25,7 @@ prescience_obs_count: 9
 ## Top observations
 
 - Aberdeen recommends Baan be on every serious ERP evaluation shortlist `[ps=4]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
+- Aberdeen judges BAAN IV to be a significant achievement in integrated ERP and a step toward Dynamic-ERP. `[ps=4]` — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]
 - BAAN IV classified as 'Dynamic-ERP'; competitors classified as 'Static-ERP' `[ps=3]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
 - Aberdeen believes Baan enjoys at least a 12-month advantage over major ERP competitors `[ps=3]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]
 - Three key criteria: process-oriented, best-practices-based, supports continuous business improvement `[ps=0]` — [[study-aberdeen-1996-baan-changes-rules-erp-game]]

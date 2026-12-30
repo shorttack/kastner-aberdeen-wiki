@@ -27,6 +27,11 @@ prescience_obs_count: 10
 # Much In Store Beyond 2004: Microsoft Has Experts Questioning Some Initiatives
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.30 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.00 over 8 usable obs (0 prefiltered, 2 pending) -> high; 2 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

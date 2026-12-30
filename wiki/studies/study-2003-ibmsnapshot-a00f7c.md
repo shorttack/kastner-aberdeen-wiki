@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # International Business Machines Corporation
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This one-page Aberdeen vendor snapshot profiles IBM, covering company facts, its xSeries server line, and reporting $88.4 billion in FY2000 revenue.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Digital Fountain
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor spotlight profiling Digital Fountain, a privately held company founded in 1998 that develops patented 'MetaContent' file-transfer technology. It covers the Transporter Fountain appliance, corporate investors (Adobe, British Telecom, Cisco, Macrovision, Sony, Texas Instruments, and others), technology partnerships, and leadership team.
 
 

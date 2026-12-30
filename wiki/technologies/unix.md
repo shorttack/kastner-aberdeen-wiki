@@ -14,7 +14,7 @@ lifecycle_current: "legacy-supported"
 occurrence_count: 34
 prescience_max: 5.0
 prescience_mean: 3.9
-prescience_obs_count: 42
+prescience_obs_count: 41
 ---
 
 # Proprietary Unix (Solaris, AIX, HP-UX)
@@ -30,7 +30,7 @@ Adoption patterns favored Unix for specific enterprise segments, particularly fo
 
 The transition from proprietary minicomputer architectures to open Unix standards was viewed as an evolutionary process rather than a revolutionary one ([[study-nti-4-nextgen-os-timing-1993-a45049|OBS-024]]). By 1985, open standards were recognized as obvious by many analysts, though the shift was delayed by margin compression in commodity hardware ([[study-volume-1-epilogue-argument-with-reality|OBS-033]]). This margin compression was later described as mathematically inevitable, leaving no vendor with a durable strategy against commodity hardware ([[study-volume-1-epilogue-argument-with-reality|OBS-007]]). IBM’s role in this shift included funding the research that produced Unix, illustrating a pattern where proprietary platform margins funded the open alternative that eventually displaced them ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-016]]).
 
-Market dynamics in the late 1990s saw Unix remain legitimate for enterprise high-end platforms alongside AS/400 and mainframes ([[study-ntscaling-07177f|OBS-005]]). However, the Unix workstation market declined sharply against NT by 2000, while the Unix server market remained stronger in high-end segments ([[study-1997-unix-and-nt-application-servers-and-workstations-1-29257b|OBS-012]]). Technical support infrastructure quality was cited as a differentiating factor between Unix and NT in enterprise decisions during this period ([[study-1997-unix-and-nt-application-servers-and-workstations-1-29257b|OBS-008]]). By 1995, Unix-server database management system revenue had surpassed mainframe revenues, marking a significant shift in enterprise computing economics ([[study-jungle-1-5-675c58|OBS-007]])([[study-jungle-6-7af8b7|OBS-004]]).
+Market dynamics in the late 1990s saw Unix remain legitimate for enterprise high-end platforms alongside AS/400 and mainframes ([[study-1997-microsoft-nt-scalability-day-the-e-6460e2|OBS-005]]). However, the Unix workstation market declined sharply against NT by 2000, while the Unix server market remained stronger in high-end segments ([[study-1997-unix-and-nt-application-servers-and-workstations-1-29257b|OBS-012]]). Technical support infrastructure quality was cited as a differentiating factor between Unix and NT in enterprise decisions during this period ([[study-1997-unix-and-nt-application-servers-and-workstations-1-29257b|OBS-008]]). By 1995, Unix-server database management system revenue had surpassed mainframe revenues, marking a significant shift in enterprise computing economics ([[study-jungle-1-5-675c58|OBS-007]])([[study-jungle-6-7af8b7|OBS-004]]).
 
 Analysts in 1990 predicted that proprietary platforms were doomed and that Unix and x86 would dominate, a forecast that proved correct in direction but missed the specific outcome of standardization ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-046]]). The expectation was that Unix would standardize cleanly, but instead, the ecosystem remained fragmented by vendor, with Linux eventually winning through open licensing and community development rather than technical standardization ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-053]])([[study-volume-1-epilogue-argument-with-reality|OBS-013]]). This fragmentation persisted despite the earlier vision of Unix as a universal operating system, which was later assessed as having too narrow a view of application portability ([[study-nti-2-open-systems-1dd3af|OBS-019]]).
 
@@ -49,7 +49,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 -  `[ps=4]` — [[study-bbn1989-1e6838]]
 - Dominant revenue supplier of midrange servers for new enterprise applications `[ps=4]` — [[study-nti-11-distributed-midrange-servers-1993-dedd19]]
 - Clear leader for at least 18-24 months regardless of Windows NT outcome `[ps=4]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
-- Unix, AS/400, and mainframe legitimately remain the province of the enterprise high-end `[ps=4]` — [[study-ntscaling-07177f]]
 - Proprietary platforms doomed; Unix and x86 to dominate. Outcome: correct on direction but Unix fragmentation persisted; Linux won via open licensing not technical standardization. `[ps=4]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Open systems transition correctly predicted. `[ps=4]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
 - Margin compression was mathematically inevitable; no vendor found a durable strategy against commodity hardware. Open standards obvious to many by 1985. `[ps=4]` — [[study-volume-1-epilogue-argument-with-reality]]
@@ -59,3 +58,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Full swing for new applications; RDBMS dominant glue `[ps=3]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
 - Evolutionary not revolutionary process `[ps=3]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
 - Expected Unix standardization to succeed more cleanly. Instead Linux won via open licensing and community development, not technical standardization. Unix remained fragmented per vendor. `[ps=1]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
+- IBM funded the research that produced Unix, exemplifying Pattern 2 where proprietary platform margins fund the open alternative that displaces them. `[ps=1]` — [[study-volume-1-ch10-the-long-view-1966-2026]]

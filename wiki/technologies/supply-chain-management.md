@@ -14,7 +14,7 @@ lifecycle_current: "unknown"
 occurrence_count: 69
 prescience_max: 5.0
 prescience_mean: 4.05
-prescience_obs_count: 383
+prescience_obs_count: 381
 ---
 
 # Supply Chain Management (SCM)

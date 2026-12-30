@@ -11,10 +11,10 @@ vendor: "Cobalt/Encanto/Network-Engines"
 era: "2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "retired"
-occurrence_count: 1
-prescience_max: null
+occurrence_count: 2
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Appliance Servers
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen expects simplified single-purpose Appliance Servers to arrive soon. `[ps=0]` — [[study-aberdeengroup-newsletter-june-1999-8159ff]]

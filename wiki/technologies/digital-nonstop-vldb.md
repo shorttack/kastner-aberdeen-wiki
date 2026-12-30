@@ -11,7 +11,7 @@ vendor: "Digital Equipment Corporation"
 era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 8
@@ -32,3 +32,5 @@ prescience_obs_count: 8
 - High-end Unix or cost-effective Windows NT `[ps=-1]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
 - First-mover; ½ to 1-year technology lead `[ps=-1]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
 - Compaq's acquisition of DEC in June 1998 effectively ended NonStop VLDB product development and marketing as predicted. `[ps=-1]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
+- Digital's NonStop VLDB is characterized by terabyte-per-hour capacity. — [[study-aberdeen-group-viewpoints-e46d63]]
+- Digital Equipment's NonStop VLDB tested at 400-500 gigabytes per hour for backup and restore and should be able to scale to one terabyte per hour in many situations. — [[study-april-march-1997-abstracts-9eb157]]

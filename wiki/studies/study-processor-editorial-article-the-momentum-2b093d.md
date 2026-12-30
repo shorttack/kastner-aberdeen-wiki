@@ -27,6 +27,11 @@ prescience_obs_count: 8
 # The Momentum Is Gathering At Cisco: Developing SME Products Is A Growing Priority
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.20 of 5 on 5 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.88 over 8 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

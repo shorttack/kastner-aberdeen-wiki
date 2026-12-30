@@ -11,10 +11,10 @@ vendor: "various (webMethods/TIBCO/Vitria/SeeBeyond)"
 era: "1990s-2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "displaced-by-api-economy"
-occurrence_count: 20
+occurrence_count: 23
 prescience_max: 5.0
-prescience_mean: 4.6
-prescience_obs_count: 36
+prescience_mean: 4.62
+prescience_obs_count: 35
 ---
 
 # Enterprise Application Integration (EAI)
@@ -32,7 +32,7 @@ prescience_obs_count: 36
 
 ## Summary
 
-Enterprise Application Integration (EAI) is defined as a category covering data and process-automation products that tie existing applications together ([[study-ca-interbiz-bizworks-profile-054f3c|OBS-009]]). It is distinguished from traditional middleware by providing a flexible, reusable architecture rather than one-time fixes for individual applications ([[study-1998-enterprise-application-integration-advanced-techno-71496c|OBS-004]]). The concept emerged in the early 1990s, with the "integration tax"—a permanent overhead cost regardless of component quality—coined by Kastner during that period ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-027]]). By 1998, EAI was recognized as a new and distinct market in its early stages of formation ([[study-1998-enterprise-application-integration-advanced-techno-71496c|OBS-001]]) ([[study-erpv2p~1-b15573|OBS-015]]).
+Enterprise Application Integration (EAI) is defined as a category covering data and process-automation products that tie existing applications together ([[study-interbiz-bizworks-ebusiness-intelligence-103582|OBS-009]]). It is distinguished from traditional middleware by providing a flexible, reusable architecture rather than one-time fixes for individual applications ([[study-1998-enterprise-application-integration-advanced-techno-71496c|OBS-004]]). The concept emerged in the early 1990s, with the "integration tax"—a permanent overhead cost regardless of component quality—coined by Kastner during that period ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-027]]). By 1998, EAI was recognized as a new and distinct market in its early stages of formation ([[study-1998-enterprise-application-integration-advanced-techno-71496c|OBS-001]]) ([[study-erpv2p~1-b15573|OBS-015]]).
 
 The technology was driven by the proliferation of client-server systems, which created N-squared integration complexity ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-044]]) ([[study-volume-1-ch10-the-long-view-1966-2026|OBS-028]]). This complexity was identified in 1992 as a mathematical property where each new application, acquired company, or data source multiplied the integration burden ([[study-volume-1-ch08-aberdeen-go-go-years-1998-2006|OBS-102]]). Consequently, integration became a first-class problem, with predictions made in 1992 that this complexity would accelerate ([[study-volume-1-ch07-founding-aberdeen-1988-1997|OBS-050]]). The adoption of best-of-breed software further fueled this trend by moving integration decisions into the integration layer, increasing costs by three to ten times the license fee ([[study-2026-kastner-erp-beyond-sap|OBS-012]]).
 
@@ -52,6 +52,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - EII is now a market separate from EAI and ETL; distinction driven by need to integrate information across enterprise as strategic infrastructure decision `[ps=5]` — [[study-aberdeen-eii-2003-ea3f1a]]
 - Kastner: 'this is a clear buy versus make decision. You don't want to be making these complex collaborations. They break easily, they cost a fortune to build, and they're really hard to maintain.' `[ps=5]` — [[study-crossroads-ad-buy-vs-make-integration-fc4acd]]
 - EAI to become critical and strategic `[ps=5]` — [[study-erpv2p~1-b15573]]
+- Aberdeen judges that many current products are in their infancy, surrounded by marketing hype and offering little documented guidance for users. `[ps=5]` — [[study-scalable-solutions-for-mission-critical-cc6299]]
 - As client-server proliferated, integration complexity exploded into N-squared complexity. Pattern: architectural proliferation → integration pain → demand for integration platforms → new standards → further proliferation. `[ps=5]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Integration complexity accelerated as predicted, driving massive investment in middleware, EAI, SOA, and eventually API management. Clients who acted on early Aberdeen research avoided enormous technical debt. `[ps=5]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Integration technology market exploded 2000-2006 with EAI platforms, ETL tools, data quality software, MDM systems, and SOA infrastructure; integration remained expensive because application proliferation outpaced tools. `[ps=5]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
@@ -64,4 +65,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Integration complexity would accelerate despite improved tools; each new application, acquired company, or data source adds to integration burden (N-squared complexity). `[ps=4]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
 - Every architectural improvement creates new integration complexity; this is a structural property of technology ecosystems that grow through proliferation rather than replacement. `[ps=4]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
 - The N-squared complexity of point-to-point integrations was visible and predictable in 1992. `[ps=4]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
-- Integration complexity is N-squared: each new application, acquired company, or data source multiplies integration burden. This is a mathematical property, not a solvable engineering problem. `[ps=3]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]

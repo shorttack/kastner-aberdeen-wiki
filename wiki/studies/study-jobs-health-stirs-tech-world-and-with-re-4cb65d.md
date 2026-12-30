@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Jobs' health stirs tech world, and with reason
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A blog post reporting on the global reaction to Apple CEO Steve Jobs' announcement of a medical leave of absence, including comments from Guy Kawasaki, Peter Kastner, and Bob LeVitus via Facebook. The piece notes the impact on Apple stock and discusses the SEC's classification of CEO health as 'material' information for shareholders. It draws a historical parallel to AT&T chairman Charles Brown's undisclosed illness and its consequences for the company.
 
 

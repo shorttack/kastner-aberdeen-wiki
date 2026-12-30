@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group & Nexaweb to Host eConference on How SOA Standards and Composite Applications Can Accelerate Business Change
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Press release announcing a joint eConference by Aberdeen Group and Nexaweb Technologies on how SOA standards and composite applications can accelerate business change. The conference, scheduled for April 26, 2007, was to review Aberdeen's report 'The Composite Application Benchmark Report' and discuss how enterprises can leverage Enterprise Web 2.0 technology to build composite applications using legacy infrastructure. Key findings from the Aberdeen report on investment areas, training, and development tools for composite application adoption are summarized.
 
 

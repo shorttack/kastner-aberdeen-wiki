@@ -11,7 +11,7 @@ vendor: "Bay Networks"
 era: "1997-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: 4.67
 prescience_obs_count: 12
@@ -36,3 +36,4 @@ prescience_obs_count: 12
 - 5-slot chassis; 16-port 10Base-T; 8-port 10Base-FL; 2-port 100Base-TX switching modules; RISC processors for wire-speed forwarding `[ps=0]` — [[study-1997-bay-networks--switch-node-routing-s-4d9885]]
 - Non-disruptive integration strategy: fits existing network architecture, no reconfiguration of routers or clients required `[ps=0]` — [[study-1997-bay-networks--switch-node-routing-s-4d9885]]
 - Bay Networks acquired by Nortel for $9.1B in June 1998; Switch Node product line discontinued post-acquisition; Cisco's Catalyst series dominated campus Layer 3 switching market through 2000s `[ps=-1]` — [[study-1997-bay-networks--switch-node-routing-s-4d9885]]
+- Bay Networks' Switch Node Routing Switch is described as bringing micro-second latency and wire-speed switching performance to routing. — [[study-february-march-1997-abstracts-01c9e3]]

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Privastaff: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Privastaff, a privately held professional services firm specializing in privacy compliance consulting, including HIPAA and EU Safe Harbor services. It covers company facts, markets, products/services, partnerships, executives, and related Aberdeen privacy research.
 
 

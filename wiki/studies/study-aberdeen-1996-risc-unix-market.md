@@ -27,6 +27,11 @@ prescience_obs_count: 74
 # Commercial, Multiuser Risc/Unix 1995: High Growth and HP Dominate
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.36 of 5 on 11 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.71 over 62 usable obs (12 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

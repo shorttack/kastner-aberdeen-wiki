@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Apple faces the music
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An analysis of Apple's dominant position in the digital music player market during the 2003 holiday season, covering strong iPod sales of 336,000 units and iTunes' growth to 17 million song downloads. The article discusses rising competition from Dell, Creative Labs, Samsung, and Napster, as well as pricing pressures and analyst speculation about future Apple products such as a video iPod or smartphone.
 
 

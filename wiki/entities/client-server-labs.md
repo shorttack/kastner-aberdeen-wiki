@@ -11,7 +11,7 @@ sector: "benchmarking"
 status: "unknown"
 successor: "Deferred Review"
 years_active: "1990s"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,6 +24,7 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Client/Server Labs describes RPM/dbs as the industry's first open, scalable, mixed-workload benchmark. — [[study-aberdeen-abstracts-2-96-3-96-42cd49]]
 - Client/Server Labs LLC named four more companies to its Testing Services Network: Aberdeen Group, Atre Associates, Client/Server Technologies and TEAM International. — [[study-aberdeen-group-and-atre-associates-among-b36481]]
 - Client/Server Labs owns and manages industry standard benchmarks: RPMark95, RPM/dbs and intraMARK 1.0. — [[study-aberdeen-group-and-atre-associates-among-b36481]]
 - Members of CSL's Testing Services Network will become part of an international network focused on life cycle testing which provides test design, development, execution and consulting to vendors and end-users around the world. — [[study-aberdeen-group-and-atre-associates-among-b36481]]

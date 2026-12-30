@@ -11,7 +11,7 @@ vendor: "Multiple"
 era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
@@ -26,3 +26,4 @@ prescience_obs_count: 2
 
 - scales_to_large_databases `[ps=0]` — [[study-1997-data-mining-buying-guide-71e463]]
 - filed_chapter_11_august_1994 `[ps=0]` — [[study-1997-data-mining-buying-guide-71e463]]
+- Aberdeen reports that midrange servers typically use SMP for 4-8 processors, clustering for 32-128 processors, and MPP for up to thousands of processors. — [[study-sequents-architecture-led-data-warehouse-67bfa1]]

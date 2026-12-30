@@ -7,7 +7,7 @@ tier: 1
 
 # Kastner Aberdeen Wiki
 
-Built 2026-12-29. 1561 studies, 2797 entities, 4041 technologies, 25617 observations (21223 obs scored for prescience), 6 decades, 9 collections, 1297 codes.
+Built 2026-12-30. 1873 studies, 2911 entities, 4436 technologies, 29414 observations (22288 obs scored for prescience), 6 decades, 11 collections, 1297 codes.
 
 ## Top-level navigation
 

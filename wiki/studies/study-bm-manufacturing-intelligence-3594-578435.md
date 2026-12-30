@@ -26,6 +26,11 @@ prescience_obs_count: 61
 
 # The Manufacturing Intelligence Benchmark Report: Bridging the ERP and Shop Floor Divide
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.38 of 5 on 8 scored claims, scored against searched sources
+
 > This October 2006 benchmark report, based on research across 440 companies, examines how manufacturers use Manufacturing Intelligence (MI) solutions to bridge the gap between ERP systems and shop-floor execution. Best-in-Class manufacturers achieved a 27% improvement in yield and other performance gains by aggregating plant and enterprise data for real-time visibility and decision-making.
 
 

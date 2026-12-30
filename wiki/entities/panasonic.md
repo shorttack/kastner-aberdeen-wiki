@@ -11,7 +11,7 @@ sector: "Consumer Electronics"
 status: "reorganized"
 successor: "Panasonic Holdings Corporation (holding company structure adopted April 2022); major restructuring April 2026 splitting into multiple operating companies"
 years_active: "1918-present"
-occurrence_count: 6
+occurrence_count: 5
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1

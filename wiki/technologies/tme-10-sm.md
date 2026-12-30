@@ -11,10 +11,10 @@ vendor: "Tivoli Systems / IBM"
 era: "1996-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
-prescience_mean: null
-prescience_obs_count: 14
+prescience_mean: 3.5
+prescience_obs_count: 15
 ---
 
 # TME 10 Security Management
@@ -26,6 +26,7 @@ prescience_obs_count: 14
 
 - Tivoli had competitive disadvantage because it could not deliver production-grade security services that competitors already provided `[ps=4]` — [[study-1997-tme-10-security-management-8178c6]]
 - TME 10 SM fills a glaring void in Tivoli's product portfolio by adding enterprise-class security management `[ps=4]` — [[study-1997-tme-10-security-management-8178c6]]
+- Aberdeen advises IS executives responsible for protecting enterprise information assets to evaluate TME 10 Security Management. `[ps=3.5]` — [[study-february-march-1997-abstracts-01c9e3]]
 - TME 10 SM will serve as cornerstone for integrating security components; IS decision makers can depend on it for managing security through IT transitions `[ps=3]` — [[study-1997-tme-10-security-management-8178c6]]
 - Aberdeen recommends IS executives 'run — not walk — to evaluate the TME 10 Security Management solution' `[ps=3]` — [[study-1997-tme-10-security-management-8178c6]]
 - Supports HP-UX/RISC; IBM OS/390-RACF and AIX/RISC; Windows NT Server/Intel; Novell NetWare; SunOS and Solaris/RISC — via TME v3.1+ `[ps=0]` — [[study-1997-tme-10-security-management-8178c6]]

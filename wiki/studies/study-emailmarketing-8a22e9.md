@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # e-Mail Marketing: Relevancy, Retention, and ROI
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes e-Mail Marketing: Relevancy, Retention, and ROI using Aberdeen Group research material and prepared extraction artifacts.
 
 

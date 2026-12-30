@@ -11,10 +11,10 @@ sector: "fault-tolerant computing / hardware"
 status: "dissolved"
 successor: "Compaq (1997) -> HP (2002) -> HPE NonStop (2015-present)"
 years_active: "1974-1997"
-occurrence_count: 76
+occurrence_count: 80
 prescience_max: 5.0
-prescience_mean: 3.75
-prescience_obs_count: 127
+prescience_mean: 3.76
+prescience_obs_count: 128
 ---
 
 # Tandem Computers Incorporated

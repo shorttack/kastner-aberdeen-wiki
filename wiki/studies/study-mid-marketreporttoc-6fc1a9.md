@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The Small and Middle Market Enterprise
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes The Small and Middle Market Enterprise using Aberdeen Group research material and prepared extraction artifacts.
 
 

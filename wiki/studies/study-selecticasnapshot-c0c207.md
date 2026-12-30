@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Selectica, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling Selectica, Inc. (Nasdaq: SLTC), a supplier of Interactive Selling Systems for e-business including product configurators and guided-selling solutions. It covers the company's customer base (including ABB, Cisco, Dell, HP), product line (Selectica Configuration, Pricer, Workflow, and others), key partnerships (Accenture, IBM Global Services, BearingPoint), and leadership team as of 2002.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # WebSideStory, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A one-page Aberdeen Group vendor snapshot on WebSideStory, provider of the HitBox family of Web analytics and benchmarking services (co-branded with comScore). It describes the company's transition from ad-supported low-end analytics to an enterprise-market leader, its funding, customers, and product lineup as of 2002.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 48
 
 # The Supply Chain Innovator’s Technology Footprint
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.71 of 5 on 21 scored claims, scored by the earlier method
+
 > This study analyzes The Supply Chain Innovator’s Technology Footprint using Aberdeen Group research material and prepared extraction artifacts.
 
 

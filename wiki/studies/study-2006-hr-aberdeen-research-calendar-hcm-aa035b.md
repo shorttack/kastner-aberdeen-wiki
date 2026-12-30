@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # 2006 Human Capital Management Research Calendar
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This is Aberdeen's 2006 Human Capital Management research overview, previewing studies on retention and succession planning, performance and reward management, employee life cycle management, and HR outsourcing. It describes planned research themes rather than presenting benchmark findings.
 
 

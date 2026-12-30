@@ -11,7 +11,7 @@ vendor: "DMTF"
 era: "1990s"
 lifecycle_at_study: "growing"
 lifecycle_current: "superseded"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 8
@@ -34,3 +34,4 @@ prescience_obs_count: 8
 - IS buyers have made DMI adherence a checklist item for PC purchases; failure to implement means no sale `[ps=0]` — [[study-1997-desktop-and-systems-management-the--169a9b]]
 - DMI reached end-of-life on March 31 2005; superseded by CIM and Windows Management Instrumentation (WMI); DMTF ended active development December 31 2003 `[ps=-1]` — [[study-1997-desktop-and-systems-management-the--169a9b]]
 - DMTF sponsors annual DMI compliance bake-off to certify supplier compliance; certification is a competitive differentiator `[ps=-1]` — [[study-1997-desktop-and-systems-management-the--169a9b]]
+- Hewlett-Packard committed to using DMI as an open, industry-standard approach to desktop management. — [[study-july-1997-abstracts-244f1c]]

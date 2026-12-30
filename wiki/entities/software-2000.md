@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "Infinium then SSA Global"
 years_active: "1979-2003"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Software 2000 had a customer base of more than 1,300 Fortune-class enterprises. — [[study-abstracts-august-september-1996-0ce36d]]

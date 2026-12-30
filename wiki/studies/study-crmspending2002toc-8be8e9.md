@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Worldwide CRM Spending: Forecast and Analysis 2001-2005 (July 2002 edition)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Worldwide CRM Spending: Forecast and Analysis 2001-2005 (July 2002 edition) using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell may use AMD's new chip
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell Computer Corp. president Kevin Rollins says the company is looking 'very closely' at AMD's newly launched Opteron chip, which allows servers to process both 32-bit and 64-bit information. IBM has announced it will use the Opteron in its servers, but other major manufacturers have not committed. Analysts suggest the chip's payoff will be slow, noting that Dell has historically installed only Intel chips in its products.
 
 

@@ -11,7 +11,7 @@ vendor: "Oracle"
 era: "1992-1997"
 lifecycle_at_study: "mature"
 lifecycle_current: "obsolete"
-occurrence_count: 9
+occurrence_count: 10
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 4
@@ -39,3 +39,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Bristol Myers cited as large-scale real-world customer using Oracle7 multimedia capabilities `[ps=0]` — [[study-1997-oracle8-the-database-for-network-computing-674c9d]]
 - Pacific Bell cited as large-scale real-world customer using Oracle7 spatial data capabilities `[ps=0]` — [[study-1997-oracle8-the-database-for-network-computing-674c9d]]
 - SMCC clusters support Oracle 7.3 distributed parallel query; pair of servers clustered using high-speed fiber channels; RDBMS contacts admitted product could not have been marketed without SMCC engineering involvement `[ps=0]` — [[study-aberdeen-1996-sun-microsystems-decision-warehouse]]
+- Oracle7 became the standard for the highest-performance TPC-A benchmarks, surpassing Informix. — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]

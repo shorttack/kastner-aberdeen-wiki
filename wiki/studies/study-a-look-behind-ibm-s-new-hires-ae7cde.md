@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # A Look Behind IBM's New Hires
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > IBM announced plans to hire 10,000 new employees, signalling growing IT spending in 2004 and beyond. The article cites IBM's Joe Stunkard and analysts from Aberdeen, Yankee Group, and AMR Research, who discuss the hiring as an indicator of demand for open standards, Linux, middleware, and on-demand computing skills. Analysts note the move may also serve as a marketing signal to customers and raise questions about whether positions will be filled domestically or overseas.
 
 

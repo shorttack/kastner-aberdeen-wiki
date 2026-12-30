@@ -11,10 +11,10 @@ sector: "fault-tolerant computing / hardware"
 status: "acquired"
 successor: "Stratus Technologies (now Penguin Solutions)"
 years_active: "1980-present"
-occurrence_count: 69
+occurrence_count: 70
 prescience_max: 5.0
-prescience_mean: 4.02
-prescience_obs_count: 120
+prescience_mean: 4.0
+prescience_obs_count: 121
 ---
 
 # Stratus Computer, Inc.

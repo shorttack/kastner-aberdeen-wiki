@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Asset Management: Moving Toward Zero Downtime
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This benchmark study, led by analysts Mark O'Hearne and Jane Biddle in 1Q06, examines manufacturing asset management and predictive maintenance practices. It benchmarks how organizations reduce unplanned downtime through improved asset management strategies and technology.
 
 

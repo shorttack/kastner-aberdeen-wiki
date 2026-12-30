@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Companies Reap Benefits from BPM Investments
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An article discussing the growing adoption of business process management (BPM) and business process monitoring technologies, citing an Aberdeen survey. The survey found that 42% of companies are in the planning stages of business process monitoring, and that Best in Class organisations see average returns on BPM investments of 20%. Customer-facing applications such as call center management are the most common first BPM applications, chosen by 70% of survey respondents.
 
 

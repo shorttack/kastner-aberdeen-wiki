@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Biography of Peter S. Kastner, Chief Research Officer (2004)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A 2004 professional biography of Peter S. Kastner in his role as Aberdeen Group's Chief Research Officer (CRO) and Executive Vice President of Technology Research. The document describes his consulting focus with Global 5000 enterprises and technology suppliers, involvement in billion-dollar product rollouts and M&A advisory, and broad coverage of hardware infrastructure, business latency, mobility, retail, consumer electronics, and channel practices. Over 35 years of IT industry experience is cited.
 
 

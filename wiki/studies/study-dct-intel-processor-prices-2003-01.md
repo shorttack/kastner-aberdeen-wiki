@@ -27,6 +27,11 @@ prescience_obs_count: 19
 # Analysis of Intel Processor Prices in PC Deals (January 2003)
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.83 of 5 on 3 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.53 over 17 usable obs (2 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Aberdeen Advisory Access Service (AAS) — Retainer Sales Kit
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > Aberdeen Group internal sales/marketing collateral for the Advisory Access Service (AAS) retainer offering. Documents client benefits, 3-tier deliverables (Core Access Deliverables for all clients, Six-Month Introductory AAS for new clients at $6K, Twelve-Month Multi-Day AAS), a full labor-rate pricing ladder from Associate ($10,200) through Executive ($21,000), sales scripts for cold-call prospecting, research-briefing close, and follow-up, plus a canonical objection-handling playbook distinguishing Aberdeen from Forrester/Gartner (subscription-style) by positioning Aberdeen as 'personal service that takes research and puts it into your company's exact context'.
 
 

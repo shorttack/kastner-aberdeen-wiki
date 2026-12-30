@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Accelerating Sales: Aberdeen Solutions & Licensing Options
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group sales collateral document (dated 2006 in the source) describing licensing/service options for solution providers seeking to accelerate sales, including a Sales Team Monthly Newsletter, Customer Success Story development, Sales Executive Workshop, and Competitive Differentiation Workshop, each with service descriptions and deliverables.
 
 

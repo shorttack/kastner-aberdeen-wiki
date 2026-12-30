@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # Contact: Leslie Granese Leslie Granese, Aberdeen Group (617) 854-5226, granese@aberdeen.com
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Contact: Leslie Granese Leslie Granese, Aberdeen Group (617) 854-5226, granese@aberdeen.com using Aberdeen Group research material and prepared extraction artifacts.
 
 

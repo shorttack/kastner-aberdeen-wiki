@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # e-Business@Aberdeen Research and Consulting for e-Business
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes e-Business@Aberdeen Research and Consulting for e-Business using Aberdeen Group research material and prepared extraction artifacts.
 
 

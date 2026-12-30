@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Numero 230 - 16 Settembre 2004
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Newsletter reporting on the sudden replacement of Al Zollar by Mike Borman as general manager of IBM's iSeries division, timed during the critical launch phase of the new i5 systems. Analysts from IDC, Aberdeen Group, and Nate Viall & Associates comment on the reasons for the change, citing disappointing iSeries sales (a 28% decline over two quarters) and weak Tivoli middleware performance. The newsletter also discusses Borman's background in pSeries, Power architecture, and channel sales as an asset for the role.
 
 

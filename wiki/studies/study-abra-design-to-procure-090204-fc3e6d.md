@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # Design-to-Procure: Looking at the Whole Value Chain
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This 2004 research agenda outlines Aberdeen's planned Design-to-Procure studies on total cost management across sourcing, procurement, design, and supply chain operations. Planned Q3 and Q4 2004 topics include contract labor management, e-sourcing best practices, spend analytics, category spend management (advertising, MRO, packaging), design for compliance, and outsourced manufacturing.
 
 

@@ -11,10 +11,10 @@ vendor: "Multiple (Oracle, Sybase, Informix, SQL Server)"
 era: "1970s-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Relational databases remain the dominant data storage paradigm. MySQL, PostgreSQL, Oracle DB, SQL Server all actively developed and widely deployed.', 'source': 'General knowledge / industry consensus'}"
-occurrence_count: 44
+occurrence_count: 43
 prescience_max: 5.0
-prescience_mean: 4.0
-prescience_obs_count: 131
+prescience_mean: 4.02
+prescience_obs_count: 133
 ---
 
 # Relational Database Management System (RDBMS)
@@ -54,6 +54,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Critical glue with triggers, procedures, two-phase commit `[ps=5]` — [[study-nti-2-open-systems-1dd3af]]
 - Oracle seen as likely source of systems software for distributed processing `[ps=5]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
 - Not always necessary to select RDBMS supplier's toolkit; can supplement or replace `[ps=5]` — [[study-nti-5-development-toolsets-0e71c5]]
+- Aberdeen judges that Sequent is strengthening its position through parallel-scalable RDBMS fit, open best-of-breed packaging, and architecture-led implementation services. `[ps=5]` — [[study-sequents-architecture-led-data-warehouse-67bfa1]]
 - Relational DBMS is hot-hot-hot; existing players get richer `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
 - Relational databases remained dominant for operational systems through the 2010s. NoSQL carved out specific use cases but never displaced relational for enterprise applications. `[ps=5]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Kastner argued at Aberdeen in the early 1990s that data was becoming a competitive asset, not merely an operational record. `[ps=5]` — [[study-volume-1-ch10-the-long-view-1966-2026]]
@@ -62,4 +63,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Fair — long selling cycle; bidding regulations; competition among partners `[ps=4.5]` — [[study-informix-dsa-presentation-2-8d5fa3]]
 - RDBMS technology provides true competitive advantages to enterprises with skill and determination to master it `[ps=4.5]` — [[study-nti-6-rdbms-technology-48f4aa]]
 - Universal Server will provide RDBMS investment protection beyond 2005 `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
-- Aberdeen advocates RDBMS-based architecture over proprietary multidimensional databases for enterprise data marts; RDBMS provides flexibility and integration path `[ps=4]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]

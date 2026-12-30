@@ -26,6 +26,11 @@ prescience_obs_count: 20
 
 # Internet Development Frameworks: IBM, Microsoft, Netscape & Sun
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.44 of 5 on 16 scored claims, scored against searched sources
+
 > Aberdeen Group presentation slide deck by Tim Sloane comparing the competing Internet development architectures of IBM, Microsoft, Netscape, and Sun Microsystems for enterprise deployment. The deck reviews Internet Object Computing platforms, Microsoft's DNA (Distributed interNet Applications) architecture, and the promise versus reality of cross-vendor interoperability using EJB and ORB technologies. It concludes that Microsoft's DNA architecture is best suited for departmental intranet solutions but is not yet ready for enterprise extranet deployment.
 
 

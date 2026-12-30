@@ -27,6 +27,11 @@ prescience_obs_count: 12
 # The New PeopleSoft: Long-Term Strategy, Near-Term Benefits
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.20 over 10 usable obs (0 prefiltered, 2 pending) -> medium; 2 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

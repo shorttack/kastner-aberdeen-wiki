@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Making e-Sourcing Strategic
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Making e-Sourcing Strategic using Aberdeen Group research material and prepared extraction artifacts.
 
 

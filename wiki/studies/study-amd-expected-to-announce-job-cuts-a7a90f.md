@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # AMD expected to announce job cuts
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Advanced Micro Devices (AMD) is expected to announce workforce reductions of 10% to 15% of its 13,000 employees in order to lower its break-even point. The article notes AMD's expectation of a 20% revenue increase in the fourth quarter and analyst predictions of a quarterly loss. AMD stated it has no plans to sell business units and that its product roadmap, including Hammer processors and the Barton-core Athlon XP, remains unaffected.
 
 

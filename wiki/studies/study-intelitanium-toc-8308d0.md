@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Evolving Itanium into the Enterprise
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Evolving Itanium into the Enterprise using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # SD cards overtake Memory Stick
 
+
+## Overall prescience
+
+- **Overall verdict:** high, set by hand
+
 > Computing.co.uk (vnunet) news article (May 12 2003) reporting that Secure Digital (SD) Memory Cards captured almost 25% of the $81M US retail removable-media market in January-February 2003, overtaking Sony's Memory Stick for the first time. NPD Group data shows 400% SD sales growth in 2002. Peter Kastner, chief research officer at Aberdeen Group, comments: 'Consumers are gravitating to SD based on form factor, price, wide availability and extensive interchangeability among consumer digital electronics. The rapid consumer adoption of MP3 players, PDAs, digital cameras and camcorders are driving SD demand. We think that the miniSD will become a critical technology enabler in next-generation cellphones.' Ray Creech (President, SD Card Association) echoes the 550+ supporting-company roster and 5x yearly demand growth. SD Card Association introduced the miniSD Card in March 2003 for ultra-small devices such as next-generation mobile phones.
 
 

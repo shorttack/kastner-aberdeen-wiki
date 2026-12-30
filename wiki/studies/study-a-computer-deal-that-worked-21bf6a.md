@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # A Computer Deal That Worked
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > The article examines how AT&T's hostile takeover of NCR Corporation has proven strategically sound, as NCR shifted from traditional mainframes to networked computers based on off-the-shelf chips and open operating systems. NCR's new System 3000 line reached $1 billion in sales in 1992, though critics note the company faces competition from Novell, Microsoft, and newer networking firms. The piece also discusses how NCR's international presence complements AT&T's domestic focus.
 
 

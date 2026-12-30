@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # IBM embraces Java as key to platform compatibility
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > IBM has identified Java, developed by Sun Microsystems, as the key to solving its cross-platform compatibility burden across its many operating systems including OS/390, OS/400, AIX, and OS/2. Mark Cathcart of IBM UK's S/390 division states that Java provides binary compatibility across all IBM platforms, something IBM failed to deliver in 25 years. Analysts note that independent software vendors are already adopting Java to reduce porting costs and reach beyond their installed base.
 
 

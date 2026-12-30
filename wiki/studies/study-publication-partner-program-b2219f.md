@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Aberdeen Publication Partner Program: Program Overview
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A 2006 promotional/program overview describing Aberdeen Group's Publication Partner Program, which aligns Aberdeen's research with media partners' subscribers through co-branded promotion, complimentary research offers, and press coverage. It details the value proposition, partner commitments (survey promotion and research download offers), and publication partner packet contents.
 
 

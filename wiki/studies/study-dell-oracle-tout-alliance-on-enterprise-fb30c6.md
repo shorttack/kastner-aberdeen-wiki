@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell, Oracle tout alliance on enterprise server systems
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell and Oracle announced a growing alliance centred on selling clustered server systems to enterprises, with new low-cost cluster configurations starting at US$18,000 optimised for the Oracle database on Red Hat Linux and Microsoft Windows. The two CEOs predicted that open-standards approaches would relegate proprietary RISC/Unix systems to niche status, and the companies also announced a services partnership to ease migration from proprietary platforms. IT managers and analysts quoted in the article discussed the benefits and potential risks of the open-systems approach for enterprise reliability and cost.
 
 

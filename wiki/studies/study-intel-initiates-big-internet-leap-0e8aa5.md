@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel Initiates Big Internet Leap
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel announces plans to build Internet data center hosting farms, partner with ISPs, and expand into network infrastructure. The company has already signed a deal with Excite Inc. to host a shopping service, with the first test center expected online by June 1999. Intel also outlines its strategy to be the 'building block supplier to the Internet economy,' covering client PCs, networking devices, servers, and services, while continuing to push Pentium III processor speed advances.
 
 

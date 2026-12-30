@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # PC Deals Weekly Update: April 13, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.33 of 5 on 3 scored claims, scored against searched sources
+
 > Dell end-of-quarter price cuts make this the best week to buy from Dell: $200 off 4550, nearly $300 off 8250 — deepest discounts in nearly a year of PC Deals tracking. Intel 875P Canterwood chipset launches with P4 3.0 GHz; 865 Springdale and 3.2 GHz P4 expected by July 4th. New Intel 800 MHz bus outperforms existing 533 MHz bus chips. Sony PCV-RZ series customized at Sony.com saves $330 vs. retail.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # The Identity and Authentication Management Benchmark: Know Your Friends and Partners
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This research preview/sponsor prospectus outlines Aberdeen's planned benchmark on identity and authentication management, addressing how organizations verify identity and manage trust as network boundaries blur with SOA, mobile, and outsourcing trends. It covers privacy considerations for protecting customer, partner, and employee information, and describes sponsor benefits rather than presenting completed research findings.
 
 

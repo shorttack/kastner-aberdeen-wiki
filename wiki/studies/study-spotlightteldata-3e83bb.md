@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Teldata Control
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor spotlight profiling Teldata Control, a privately held telecom cost-control solutions company founded in 1988 with more than 240 employees. It covers the company's customer base of more than 100 corporate clients with over $12 million in annual telecom spend, vertical market focus (financial services, insurance, pharmaceutical, government), growth figures, and leadership team.
 
 

@@ -27,6 +27,11 @@ prescience_obs_count: 27
 # World IT Spending 2002-2005: Timing the Recovery
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.17 over 6 usable obs (21 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

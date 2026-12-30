@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # World IT Spending 2003–2006
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes World IT Spending 2003–2006 using Aberdeen Group research material and prepared extraction artifacts.
 
 

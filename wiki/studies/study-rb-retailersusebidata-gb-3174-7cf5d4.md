@@ -26,6 +26,11 @@ prescience_obs_count: 13
 
 # Retailers Strive to Use Business Intelligence Data in a Real-Time, Portal- and Dashboard-Based Environment
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > This June 2006 Research Brief finds 76% of surveyed retailers use or plan to use business intelligence (BI) within their organizations, yielding benefits like organized enterprise data management and easier access to decision-making criteria. It notes retailers still have work to do adopting real-time, portal- and dashboard-based BI (rather than spreadsheets), with predictive analytics identified as a key emerging component.
 
 

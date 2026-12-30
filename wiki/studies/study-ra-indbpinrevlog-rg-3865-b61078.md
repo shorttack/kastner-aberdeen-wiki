@@ -26,6 +26,11 @@ prescience_obs_count: 48
 
 # Industry Best Practices in Reverse Logistics: Benchmarking the Success Strategies of Top Industry Performers
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.36 of 5 on 11 scored claims, scored by the earlier method
+
 > This January 2007 benchmark report examines reverse logistics practices (returns, exchange, repair, refurbishment, remarketing, and disposition) across aerospace & defense, consumer goods, high tech, industrial equipment, telecom/utilities, and medical device manufacturing sectors. It finds consumer goods companies lead in value recapture (31% vs. a best-in-class mark of 64%) and details industry-specific best practices for cost containment and quality improvement.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Apple unveils smaller personal music player
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Apple CEO Steve Jobs unveiled the iPod mini at the Macworld Conference in San Francisco, a smaller, cheaper digital music player with a 4-gigabyte hard drive priced at $249. Jobs also announced an upgrade to the existing iPod's hard drive to 15 gigabytes and reported that Apple had sold more than 2 million iPods and over 30 million songs through its iTunes Music Store. The crowd's reaction was notably muted when the price was announced, as speculation had suggested a price as low as $100.
 
 

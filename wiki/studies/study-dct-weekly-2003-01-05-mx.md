@@ -26,6 +26,11 @@ prescience_obs_count: 11
 
 # PC Deals Weekly Update: January 5, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Gateway's brand is expanding into peripheral distribution; Kastner detects Intel Celeron attack on AMD's low-end foothold. Dell's 4550 prices spiked $80-$100 in two days. EMachines unveils new T2042 and T1842 models. Sony's retail presence has dropped over the past six weeks. HP and Compaq lack competitive retail deals due to expired rebates.
 
 

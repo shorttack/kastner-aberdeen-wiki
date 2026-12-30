@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # 2005 — The Sell-Side Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research-agenda document outlining Aberdeen's planned 2005 Sell-Side research themes, including Marketing Analytics, Sales Compensation Management, Marketing Effectiveness, and Strategic Selling, plus a list of potential Business Value Research topics such as sell-side contract management, pricing/revenue management, and multichannel marketing best practices.
 
 

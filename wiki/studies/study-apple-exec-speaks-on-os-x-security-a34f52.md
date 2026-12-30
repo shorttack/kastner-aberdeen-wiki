@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Apple Exec Speaks On OS X Security
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An article reporting on comments by Ken Bereskin, Apple's director of Mac OS X product marketing, addressing criticism that Apple communicated poorly about security updates. Bereskin acknowledges the feedback was valid and notes Apple has since added links to its security website in updates. The article also references a Wired News report and analyst commentary on Apple's security track record, followed by user comments debating the value of antivirus software for Mac OS X.
 
 

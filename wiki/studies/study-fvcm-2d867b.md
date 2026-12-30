@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # 'Show Me the Money': How e-Business Will Transform B-to-B Financial Processes
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.25 of 5 on 4 scored claims, scored against searched sources
+
 > This Aberdeen Group report examines how e-Business technologies will transform business-to-business financial processes through Financial Value Chain Management (FVCM). It defines the FVCM market and its components—including Qualify, Finance, Price, Assure, Invoice, Review, Dispute, Pay, and Analyze—and discusses market dynamics, trends, and issues surrounding FVCM adoption. The report provides an executive summary, findings, and market definition relevant to financial institutions and organizations seeking to modernize their B-to-B financial operations.
 
 

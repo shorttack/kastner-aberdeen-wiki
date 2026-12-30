@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # 2005 Design-to-Procure Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This document is a listing of Aberdeen's planned Design-to-Procure (procurement and sourcing) benchmark studies scheduled across the 2005 calendar quarters. It previews upcoming research topics rather than presenting findings from a completed study.
 
 

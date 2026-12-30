@@ -27,6 +27,11 @@ prescience_obs_count: 70
 # Enterprise Integration Technology: Aberdeen Group's Market Trends & Research for 2006
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.29 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.30 over 70 usable obs -> medium [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

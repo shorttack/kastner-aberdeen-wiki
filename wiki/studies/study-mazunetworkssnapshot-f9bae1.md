@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Mazu Networks, Inc. — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Mazu Networks, a privately held supplier of adaptive, anomaly-based network security solutions for detecting distributed denial-of-service attacks. It covers company facts, markets served, the Mazu Enforcer product, partnerships, and management team.
 
 

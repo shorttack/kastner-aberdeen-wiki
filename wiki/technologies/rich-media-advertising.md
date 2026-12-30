@@ -12,9 +12,9 @@ era: "1997-2010"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
 occurrence_count: 1
-prescience_max: 5.0
+prescience_max: null
 prescience_mean: null
-prescience_obs_count: 3
+prescience_obs_count: 0
 ---
 
 # Rich Media Advertising
@@ -24,6 +24,3 @@ prescience_obs_count: 3
 
 ## Top observations
 
-- Will grow as bandwidth constraints ease `[ps=5]` — [[study-1998-advertising-on-the-internet-leveraging-the-virtual-3972d6]]
-- Low bandwidth and connectivity speeds limiting advertiser adoption `[ps=-1]` — [[study-1998-advertising-on-the-internet-leveraging-the-virtual-3972d6]]
-- Rich media became standard with broadband proliferation post-2002 `[ps=-1]` — [[study-1998-advertising-on-the-internet-leveraging-the-virtual-3972d6]]

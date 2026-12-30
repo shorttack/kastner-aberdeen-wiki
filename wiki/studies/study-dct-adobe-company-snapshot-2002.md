@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Adobe Systems Inc. — Aberdeen DCT Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Short Aberdeen DCT company-snapshot on Adobe Systems, covering corporate facts (founded 1982, second-largest PC software company, 345 Park Avenue San Jose), product categories (content design/production/publishing; digital video; digital imaging; document rendering including fonts, print rendering, ePaper), and executive roster (Warnock, Geschke as co-chairmen; Chizen CEO; Demo CFO; Lamkin SVP Graphics; Eschbach VP ePaper).
 
 

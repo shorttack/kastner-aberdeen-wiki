@@ -11,10 +11,10 @@ sector: "enterprise-performance-management"
 status: "dissolved"
 successor: "Exact Software (2007) -> Marlin Equity (2014) -> insightsoftware (2020)"
 years_active: "1994-present"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 19
+prescience_obs_count: 20
 ---
 
 # Longview Solutions
@@ -25,6 +25,7 @@ prescience_obs_count: 19
 ## Top observations
 
 - With Khalix 2.1 Longview Solutions has guaranteed itself a worthy position on technology buyers' must-RFP shortlist of financial management/analysis software `[ps=4]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
+- Aberdeen judges that Longview Solutions raised the bar for integrated financial management software with Khalix. `[ps=4]` — [[study-abstracts-august-september-1996-0ce36d]]
 - Basic LAN site license (up to 50 users): $145,000; additional $95,000 for data warehouse components on RDBMSs `[ps=0]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
 - Plans to double sales during coming year to more than $10 million U.S. `[ps=0]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
 - Received funding in October 1995 from Edison Venture Capital Fund; established first U.S. office `[ps=0]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]

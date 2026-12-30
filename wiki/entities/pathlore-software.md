@@ -11,7 +11,7 @@ sector: "LMS-software"
 status: "acquired"
 successor: "SumTotal Systems (acquired 2004)"
 years_active: "1991-2004"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Pathlore's PHOENIX NetWorks delivers cross-platform computer-based training and virtual classroom solutions across corporate networks, intranets, and the Internet. — [[study-pathlore-proving-that-distance-learning-e61328]]

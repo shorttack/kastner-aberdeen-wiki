@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Introduction: The Physics of the Machine
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Peter Kastner opens his fifty-year memoir by tracing his organizing conviction—that machines should handle paper work so people can handle everything else—to childhood summers sorting receipts in a Cape Cod restaurant and observing the labor-intensive nature of American commerce. The introduction frames the book as neither a standard industry history nor a conventional business autobiography, but as an insider's account of how information technology collides with institutions, economics, and human nature across successive eras. Kastner previews five analytical frameworks developed during the Aberdeen years, the book's chronological-but-modular structure, and its deliberate shift from third-person to first-person narration.
 
 

@@ -11,7 +11,7 @@ sector: "asset-management-software"
 status: "dissolved"
 successor: "ABB Group (2006)"
 years_active: "1978-2006"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen places Indus's products based on the Indus Internet Framework in the network-centric phase rather than the component phase. — [[study-distributed-components-building-blocks-f-35a04b]]
+- Indus plans to establish business objects wrapped in EJB/CORBA or CORBA for remote access and execution. — [[study-distributed-components-building-blocks-f-35a04b]]

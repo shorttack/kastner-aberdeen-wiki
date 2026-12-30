@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Emagia
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling Emagia, a provider of enterprise cash flow management software including receivables, payables, and working capital optimization tools. Lists clients (Coca-Cola, Hyperion, Solectron, Xilinx), partnerships, and executives Veena Gundavelli (CEO) and Harnish Kanani (COO).
 
 

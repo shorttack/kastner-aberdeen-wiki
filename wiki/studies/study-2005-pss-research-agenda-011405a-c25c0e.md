@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # 2005 Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This document is a quarterly listing of Aberdeen's planned field-service research topics across 1Q05 through 4Q05, including Field Service Optimization Part 2, Service Chain Management, Best Practices in Field Service Management, and Revenue-Driven Service Organizations, plus a 'Promise to Research Sponsors' section.
 
 

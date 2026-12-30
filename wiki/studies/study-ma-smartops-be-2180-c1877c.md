@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # IBM and SmartOps Launch Super-Scale Inventory Optimization
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A Market Alert analyzing IBM and SmartOps' announcement of a Deep Computing Capacity on Demand (Blue Gene supercomputer) offering for large-scale multi-echelon inventory optimization. It discusses performance gains (an optimization run dropping from six hours to about a minute), market readiness, and recommendations for which enterprises should consider the offering.
 
 

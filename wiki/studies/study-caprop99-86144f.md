@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Proposal for CA interBiz White Paper (July 1999)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This proposal outlines an Aberdeen Group engagement to produce a white paper analyzing Computer Associates' market position and interBiz initiative—a suite of managed business process solutions built on the bizWorks infrastructure announced at CA World 99. Aberdeen proposes conducting executive interviews, delivering strategic analysis of CA's products, technologies, and competitive positioning in the application infrastructure space, and packaging findings as an Aberdeen Profile for broad use in CA's sales, marketing, and investor relations activities.
 
 

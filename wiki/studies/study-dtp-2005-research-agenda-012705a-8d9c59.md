@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # Design-to-Procure: Creating Value in the Global Economy
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > Research agenda outlining Aberdeen's Design-to-Procure research calendar for 1Q05–3Q05, previewing planned quarterly studies on creating value in the global supply economy.
 
 

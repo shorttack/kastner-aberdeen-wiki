@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # DocuCorp Consulting Project Plan (Aberdeen Group, ~June 2000)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This project plan details a multi-phase Aberdeen Group management consulting engagement for DocuCorp, a document management software vendor, beginning with a two-day on-site Discovery phase in Dallas to interview managers across sales, R&D, support, and professional services, followed by a presentation of preliminary findings to DocuCorp's executive team. Subsequent phases include competitive analysis, strategic positioning recommendations, and delivery of a final report, with the overall goal of helping DocuCorp optimize its market position, organizational structure, and go-to-market strategy.
 
 

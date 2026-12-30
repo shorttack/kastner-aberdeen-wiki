@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell Officially Launches Printer Line
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell Computer announced four new printers for personal and workgroup use, including the A940 color inkjet combination unit and three laser models (P1500, S2500, S2500n), positioning them against HP on price. The article details Dell's ink cartridge use-and-return policy, which includes a chip that disables refilled cartridges and a licensing agreement obligating users to return cartridges to Dell for recycling. The launch was initially limited to the U.S., Canada, Mexico, and Puerto Rico, with a European launch planned later in 2003.
 
 

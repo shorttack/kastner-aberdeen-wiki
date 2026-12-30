@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: January 12, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Weekly deals are back with explosion of options in $600 and $900 price categories. VPR Matrix 3110 is PC Deals' overall winner at $900 with 2.66 GHz P4. eMachines and Compaq fill low-to-mid-range. Dell bounces back from last week's price hikes with over $70 savings on 2350 and over $180 on 4550. Dell Dimension 8250 vs 4550 price discrepancy explored.
 
 

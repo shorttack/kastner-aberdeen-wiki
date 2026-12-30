@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Lab Journal
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Lab Journal using Aberdeen Group research material and prepared extraction artifacts.
 
 

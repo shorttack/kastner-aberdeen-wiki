@@ -27,6 +27,11 @@ prescience_obs_count: 98
 # Intel Corporation Across Five Decades of the Kastner Archive: Technology Emergence, Decline, and the x86 Market Calls
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.24 of 5 on 50 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.49 over 41 usable obs (0 prefiltered, 57 pending) -> high; 57 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

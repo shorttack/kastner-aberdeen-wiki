@@ -27,6 +27,11 @@ prescience_obs_count: 23
 # The 64-bit Tipping Point: Optimizing Performance, Flexibility, and Value with Intel Itanium Architecture and Intel EM64T
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.14 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.70 over 23 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

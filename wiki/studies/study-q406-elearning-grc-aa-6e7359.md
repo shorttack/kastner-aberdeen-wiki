@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # eLearning for Compliance & Ethics Management: Existing Platforms Are Driving the GRC Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 4Q06 Aberdeen survey, led by analyst Alex Adamopoulos, examining how eLearning platforms are evolving from basic corporate training tools into systems supporting Governance, Risk, and Compliance (GRC) programs, incident management, and employee compliance education.
 
 

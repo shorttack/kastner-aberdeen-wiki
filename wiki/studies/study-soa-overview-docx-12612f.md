@@ -27,6 +27,11 @@ prescience_obs_count: 10
 # Summary of Peter Kastner's Research on Service-Oriented Architecture (SOA)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.90 of 5 on 10 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.11 over 9 usable obs (0 prefiltered, 1 pending) -> high; 1 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

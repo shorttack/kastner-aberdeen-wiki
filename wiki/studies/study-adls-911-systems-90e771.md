@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # Confirm the procurement date of City of Boston police radio technology.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Confirm the procurement date of City of Boston police radio technology. using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # Mobile Handheld Devices: Enabling Enterprise Communications and Data Management
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.75 of 5 on 4 scored claims, scored against searched sources
+
 > A market research report by Aberdeen Group examining the mobile handheld device market for enterprise communications and data management. The report covers market drivers, technology and market enablers, barriers to adoption, and general market trends, with particular attention to wireless corporate e-mail as a key application, the role of PANs and LANs, and new pricing models. It profiles the mobile handheld device marketplace and discusses the business benefits of deploying such devices in enterprise settings.
 
 

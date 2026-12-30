@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # Avoiding the Children of 'the Love Bug' Requires Event Triggers, Not Just Pattern Matching
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.17 of 5 on 6 scored claims, scored against searched sources
+
 > An Aberdeen Group Impact analysis of the Love Bug virus/worm/Trojan horse that spread via e-mail attachments in May 2000, detailing how it replicated through Outlook, overwrote files, and modified system registries. The report argues that traditional pattern-matching anti-virus technology is inadequate against evolving threats and advocates for context-sensitive event triggers as a next-generation approach. It identifies several suppliers currently capable of delivering such technology and calls for cooperation between AV suppliers and Microsoft.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # H-P profit rises 49 percent on cost cuts
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Hewlett-Packard reported a 49 percent increase in first-quarter profit to $721 million (24 cents per share), driven by cost-cutting and improved performance in its personal and enterprise businesses. Revenue rose 57 percent to $17.9 billion, largely due to the Compaq merger addition, but fell short of analyst estimates, causing shares to drop 4.4 percent in after-hours trading. CEO Carly Fiorina and CFO Bob Wayman commented on the challenging IT environment and the company's progress toward $3 billion in expense reductions.
 
 

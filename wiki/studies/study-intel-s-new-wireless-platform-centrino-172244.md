@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel's New Wireless Platform: Centrino
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel officially launches its Centrino mobile computing platform, combining the Pentium M processor, the Intel 855 chipset family, and the PRO/Wireless 2100 Network Connection card to enable wireless Internet access in laptops. The article covers the platform's power-saving features, expected battery life improvements, security protocols, and Intel's broader wireless networking strategy including its involvement with Cometa. Analysts comment on the significance of the announcement for the notebook PC market and note potential limitations of the 802.11b-only standard.
 
 

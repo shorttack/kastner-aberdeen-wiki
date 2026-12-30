@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Making the Case for Collaborative Product Commerce: Ten Significant CPC Implementations — What Works
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An August 2001 Aberdeen Group benchmark report examining Collaborative Product Commerce (CPC) as an emerging enterprise application category for manufacturers, arguing that CPC delivers core product-related business value despite market volatility following the dot-com downturn. The report presents Aberdeen's 2001 CPC Top Ten and Honorable Mention vendor lists and includes detailed customer case studies (e.g., Agile Software, BetaSphere, CoCreate, Framework Technologies, IBM, MatrixOne, NexPrise) documenting implementation lessons learned and measured business results.
 
 

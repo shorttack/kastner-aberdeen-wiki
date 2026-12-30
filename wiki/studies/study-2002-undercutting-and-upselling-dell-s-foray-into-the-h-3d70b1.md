@@ -27,6 +27,11 @@ prescience_obs_count: 17
 # Undercutting and Upselling: Dell's Foray into the Handheld Market
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.29 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.82 over 17 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

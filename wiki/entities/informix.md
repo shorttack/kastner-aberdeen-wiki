@@ -11,10 +11,10 @@ sector: "relational database software"
 status: "dissolved"
 successor: "IBM Corporation (2001)"
 years_active: "1980-2001"
-occurrence_count: 66
+occurrence_count: 75
 prescience_max: 5.0
 prescience_mean: 3.54
-prescience_obs_count: 84
+prescience_obs_count: 86
 ---
 
 # Informix Software Corp.

@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # e-Learning in the Enterprise
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.57 of 5 on 7 scored claims, scored by the earlier method
+
 > This study analyzes e-Learning in the Enterprise using Aberdeen Group research material and prepared extraction artifacts.
 
 

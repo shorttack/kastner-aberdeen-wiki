@@ -11,10 +11,10 @@ vendor: "ibm-as400-division"
 era: "1995-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 2
+occurrence_count: 9
 prescience_max: 5.0
-prescience_mean: 4.06
-prescience_obs_count: 81
+prescience_mean: 3.86
+prescience_obs_count: 84
 ---
 
 # IBM AS/400 Advanced Series
@@ -30,7 +30,10 @@ prescience_obs_count: 81
 - include_in_r3_evaluation `[ps=4.5]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - Integrated client-server solution via AS/400 Advanced Servers + FSIOP + CA/400 + ODBC; evolutionary not revolutionary `[ps=4]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - In 1997 the industry will view the great AS/400-NT Server debate as the challenge-that-was-not `[ps=4]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
+- Aberdeen judges the 64-bit RISC-powered AS/400 Advanced Series with OS/400 Version 3 to be a more pragmatic evolutionary path to distributed client-server computing than conversion to NT Server. `[ps=4]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
 - Study positioned AS/400 Advanced Series as a long-term enterprise platform due to simplicity, integration, and 64-bit RISC advantages `[ps=3]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
+- Aberdeen judges the contest between IBM AS/400 and Microsoft's NT Server to be no real challenge. `[ps=3]` — [[study-aberdeen-group-viewpoints-e46d63]]
+- Aberdeen judges that PeopleSoft EBA solutions on IBM AS/400 may be the right answer to enterprises' need for business advantage with less complexity. `[ps=3]` — [[study-peoplesoft-and-the-as-400-when-leading-t-7460cb]]
 - Almost all (95%+) AS/400 customers will opt for evolution to AS/400 Advanced Series rather than migrate to NT Server `[ps=2]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - 325000 units `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - 25 percent YoY `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
@@ -41,6 +44,3 @@ prescience_obs_count: 81
 - 2 GB `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - 24 GB `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - 400 TPm `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
-- 50S `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
-- 1 count `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
-- 64 MB `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]

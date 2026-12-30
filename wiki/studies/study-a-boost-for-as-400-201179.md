@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # A Boost For AS/400
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > SAP AG plans to release its R/3 client-server applications for IBM's PowerPC-enabled AS/400 midrange computers by fall 1995, offering hope to the 275,000 AS/400 users that the seven-year-old proprietary platform can compete in client-server computing. IBM plans to ship its 64-bit RISC-based PowerPC AS/400s by the second quarter of 1995, with upgrade kits for existing F and Advance Server models. Analysts are divided on whether SAP's move will be enough to revive interest in the AS/400 platform.
 
 

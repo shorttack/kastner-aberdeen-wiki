@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Employee Performance Management: The Aligned, Performance-Driven Workforce
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Research preview for a planned Q4 2004 Aberdeen study, conducted with the Human Capital Institute, on employee performance management (EPM). Describes the hypothesis that companies using technology for goal alignment and performance tracking may achieve better outcomes, and outlines the planned benchmark survey approach. Lead analyst: Katherine Jones.
 
 

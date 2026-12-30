@@ -11,10 +11,10 @@ vendor: "Tandem Computers"
 era: "1997-1999"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 12
+prescience_obs_count: 13
 ---
 
 # Tandem Object Relational Data Mining Architecture
@@ -29,6 +29,7 @@ prescience_obs_count: 12
 - Create de facto standard SQL interface between data mining tools and RDBMS using SQL extensions `[ps=3.5]` — [[study-1997-tandem-object-relational-data-mining-architecture-2d8139]]
 - Object Relational Data Mining architecture available Q3 1997 on ServerWare/NT and Himalaya; credit card/micromerchandising/claims packages available without SQL extensions immediately `[ps=0]` — [[study-1997-tandem-object-relational-data-mining-architecture-2d8139]]
 - ORDM increases overall reliability of supplier code; saves data mining suppliers from writing redundant code; encourages more value-added development `[ps=0]` — [[study-1997-tandem-object-relational-data-mining-architecture-2d8139]]
+- Tandem is developing an SQL-extension interface that could become a de facto standard between data-mining tools and relational or object-relational databases. `[ps=0]` — [[study-february-march-1997-abstracts-01c9e3]]
 - Data-manipulation functions integrated into RDBMS; enterprise executes against data directly in warehouse; no flat-file extract required `[ps=-1]` — [[study-1997-tandem-object-relational-data-mining-architecture-2d8139]]
 - Scales from SMP to MPP as data mining demands grow; runs on ServerWare/NT or Himalaya servers `[ps=-1]` — [[study-1997-tandem-object-relational-data-mining-architecture-2d8139]]
 - Determine what data will likely return best results — precedes algorithm execution `[ps=-1]` — [[study-1997-tandem-object-relational-data-mining-architecture-2d8139]]

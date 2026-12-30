@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # PC Deals Weekly Update: March 9, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.88 of 5 on 4 scored claims, scored against searched sources
+
 > Looks like Compaq is putting out the best mid-range and high-end deals. With winners in the $900, $1050, $1200, and $1400 categories this week - and a decent showing at $600 and $750 - it looks like HP's branding of Compaq Presario's for consumers as "best value" machines is paying off. By far, the best deal of the week is the Compaq 6000T at BestBuy's configuration station.
 
 

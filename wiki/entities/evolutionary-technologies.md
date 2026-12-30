@@ -11,10 +11,10 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "Versata (May 2008)"
 years_active: "1980s-2000s"
-occurrence_count: 2
+occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 14
+prescience_obs_count: 16
 ---
 
 # Evolutionary Technologies International (ETI)
@@ -36,5 +36,7 @@ prescience_obs_count: 14
 - data_integration_management_specialist `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
 - success_first_methodology `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
 - strategic_alliance_partners_program `[ps=0]` — [[study-1997-data-integration-management-in-hete-de2429]]
+- ETI•EXTRACT provides bi-directional translation between relational and hierarchical databases, distinguishing it from tools focused on hierarchical-to-relational data warehousing feeds. `[ps=0]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
+- Aberdeen judges ETI's tools particularly effective for large migrations, consolidations, and system interfaces. `[ps=0]` — [[study-july-1997-abstracts-244f1c]]
 - virtually_any_dbms_or_file_system `[ps=-1]` — [[study-1997-data-integration-management-in-hete-de2429]]
 - acquired_market_consolidated `[ps=-1]` — [[study-1997-data-integration-management-in-hete-de2429]]

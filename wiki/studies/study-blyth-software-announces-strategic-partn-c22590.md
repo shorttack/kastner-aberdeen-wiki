@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Blyth Software announces strategic partnership with Informix Software
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Blyth Software announces a strategic partnership with Informix Software, combining Blyth's development tools with Informix's INFORMIX-ONLINE DYNAMIC Server for intranet and Internet products. The release includes endorsements from Alejandro Rojas of BITAL and Peter Kastner of Aberdeen Group. Blyth Software is described as a provider of application tools for electronic commerce with over 25,000 registered developers worldwide.
 
 

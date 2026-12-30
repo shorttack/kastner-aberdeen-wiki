@@ -11,7 +11,7 @@ vendor: "Multiple (SAP, PeopleSoft, Great Plains, MAPICS)"
 era: "1990s-present"
 lifecycle_at_study: "current"
 lifecycle_current: "active"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 7
@@ -31,3 +31,4 @@ prescience_obs_count: 7
 - Unisys ES7000 set new SAP standard on Windows/Intel platform `[ps=-1]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - IT faces challenge balancing best-practices functionality vs integration and support costs of enterprise application portfolio `[ps=-1]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - Great Plains became Microsoft Dynamics GP; Microsoft Dynamics became multi-billion dollar ERP/CRM business `[ps=-1]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
+- Surveyed IT decision-makers saw a logical connection between ECM and ERP software and said sharing ERP data would benefit enterprises through better information and reduced administrative costs. — [[study-enterprise-continuity-management-ecm-whi-da7064]]

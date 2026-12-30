@@ -27,6 +27,11 @@ prescience_obs_count: 27
 # The Fault-Tolerant Wars, and The Last Call: NonStop, Stratus, System/88, DECtp, and Tandem's Engineered Exit
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.14 of 5 on 21 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** [DEFERRED] — SH pending

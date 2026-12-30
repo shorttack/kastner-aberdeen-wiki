@@ -11,7 +11,7 @@ sector: "Embedded DBMS Software"
 status: "dissolved"
 successor: "Actian (2013)"
 years_active: "1994-2012"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen uses “Low IT” for small and medium-sized businesses and workgroups or departments within larger businesses, following Pervasive Software's terminology. — [[study-low-it-database-cost-of-ownership-study-784f39]]

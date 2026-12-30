@@ -27,6 +27,11 @@ prescience_obs_count: 137
 # Chapter 10: The Long View — What Fifty Years of Technology Markets Teach (1966-2026)
 
 
+## Overall prescience
+
+- **Overall verdict:** high, set by hand
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.78 over 36 usable obs (0 prefiltered, 101 pending) -> high; 101 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

@@ -11,7 +11,7 @@ sector: "market-research"
 status: "active"
 successor: ""
 years_active: "1990s-present"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -20,6 +20,8 @@ prescience_obs_count: 1
 # Ethan Cohen
 
 > Aberdeen Home Networking analyst
+>
+> [merged from analyst-cohen-ethan] Aberdeen Group analyst; lead analyst on 2 publications in 2002. (Deferred Review)
 
 
 ## Top observations

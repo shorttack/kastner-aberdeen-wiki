@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # Analysis of Intel Processor Prices in PC Deals (January 2003)
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.90 of 5 on 5 scored claims, scored against searched sources
+
 > Analysis of Intel Celeron and Pentium 4 processor price tiers in Aberdeen's PC Deals tracking from August 2002 through January 2003. Documents the bifurcation of P4 into 400 MHz and 533 MHz front-side-bus families, the introduction of hyperthreading 3.06 GHz P4, and how older CPUs are pushed down price bands by new releases. Predicts near-term obsolescence of the P4 2.0 GHz.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Apple to answer rumors with facts
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Ahead of a Monday press event in San Francisco, Apple Computer faced intense speculation that it would announce a digital music subscription service and a new iPod, possibly linked to Universal Music Group. CEO Steve Jobs publicly denied that Apple had made any offer to acquire a major music company. The article also notes Apple's declining PC market share and shrinking quarterly profits, positioning the company's potential music venture as a high-risk but potentially transformative strategy.
 
 

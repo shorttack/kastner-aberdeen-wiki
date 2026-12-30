@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # The 2005 Security Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This document is a quarterly listing of Aberdeen's planned Enterprise Strategy and security research topics across 1Q05 through 4Q05, covering SOX Compliance, Internet Security Best Practices, Information Management, and Operational IT Excellence.
 
 

@@ -27,6 +27,11 @@ prescience_obs_count: 4
 # Analyst: 'Apple will have problems filling' G5 orders; demand 'will not impact Apple's market position'
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.25 over 4 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

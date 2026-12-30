@@ -11,10 +11,10 @@ sector: "PC and Enterprise Hardware"
 status: "dissolved"
 successor: "HP (May 2002 merger); brand retired 2013"
 years_active: "1982-2002"
-occurrence_count: 150
+occurrence_count: 158
 prescience_max: 5.0
-prescience_mean: 4.12
-prescience_obs_count: 104
+prescience_mean: 3.99
+prescience_obs_count: 133
 ---
 
 # Compaq Computer Corporation
@@ -70,6 +70,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - The chain from DEC to Compaq to HP/HPE is the archive's central corporate continuity axis after 1998. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - Compaq agreed to buy Digital Equipment Corporation for about $9.6 billion in 1998. `[ps=5]` — [[study-2026-kastner-dec-longitudinal-22d177]]
 - Meets product breadth/depth requirements but lacks enterprise-level systems integration and deployment experience necessary for mission-critical NT `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
-- HP's printer and Compaq's storage products are possible exceptions to significant product integration decisions required `[ps=5]` — [[study-hp-compaq-kastner-insight1-a5a4e0]]
-- Pre-Digital Compaq rated limited in high-end NT; only 9000 services staff; weak vs. IBM and HP for midrange enterprise `[ps=5]` — [[study-ntpspr~1-728dc3]]
-- If Digital acquisition goes through Compaq becomes major player in NT upscale universe; neutralizes HP in 11 of 15 categories `[ps=5]` — [[study-ntpspr~1-728dc3]]
+- Aberdeen anticipates that Compaq will soon introduce similar systems for SAP’s Business Information Warehouse. `[ps=5]` — [[study-compaqs-decision-support-leadership-stra-923772]]
+- Aberdeen judges that Compaq’s hardware, software, databases, middleware, and ability to enhance industry-standard components support its goal of packaged and integrated applications. `[ps=5]` — [[study-compaqs-decision-support-leadership-stra-923772]]
+- Aberdeen judges that Compaq’s Alpha architecture and PowerStorm graphics position it to penetrate technical and creative markets. `[ps=5]` — [[study-compaqs-nt-workstations-making-a-bid-in-ab7f7a]]

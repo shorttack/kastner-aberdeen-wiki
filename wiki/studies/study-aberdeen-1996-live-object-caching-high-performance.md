@@ -26,6 +26,11 @@ prescience_obs_count: 28
 
 # Live Object Caching: High-Performance for Object/Relational Applications
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.30 of 5 on 10 scored claims, scored against searched sources
+
 > Aberdeen Group analyzes the performance challenge of combining object-oriented application code with relational databases, defining 'live object caching' as the solution to object-relational impedance mismatch. The study profiles Persistence Software's Object Builder and Object Server as the leading tools enabling commercial object/relational production systems, and recommends that IS organizations adopting OO development evaluate live object caching before proceeding.
 
 

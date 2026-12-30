@@ -27,6 +27,11 @@ prescience_obs_count: 61
 # Dell Asset Recovery Services: An Effective Solution to a Very Real Problem
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.82 of 5 on 19 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.60 over 35 usable obs (0 prefiltered, 5 pending) -> high; 5 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Grand Opening: Introducing Aberdeen Access
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > A promotional letter from Aberdeen Group's President and CEO Jamie Bedard announcing the launch of 'Aberdeen Access,' a subscription research service offering the company's benchmark reports, KPIs, frameworks, and analyst access for a discounted grand-opening price. It outlines subscription benefits, sign-up incentives, and referral prizes rather than presenting research findings.
 
 

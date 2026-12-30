@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # 40th Anniversary of the Independent Software Industry
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Kastner blog post on OnComputersTips marking the 40th anniversary of the independent software industry. On June 23, 1969, IBM unbundled software and services under US antitrust pressure, catalyzing the modern software business. Kastner recalls being a few months into his first programming job — combining COBOL labor-accounting programs for his employer, a subsidiary of Wang Laboratories — on an IBM 360-65 mainframe. Recounts the rise of Cullinet/John Cullinane, Computer Associates/Charles Wang, Gene Amdahl, and the 1970s-1980s minicomputer era.
 
 

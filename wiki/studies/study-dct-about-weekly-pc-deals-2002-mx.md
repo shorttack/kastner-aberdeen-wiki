@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # About Aberdeen Weekly PC Deals
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Program documentation for Aberdeen Group's Weekly PC Deals Section. Describes methodology for tracking online retailers' lowest prices on name-brand PCs from Compaq, Dell, eMachines, Gateway, HP, and Sony — manufacturers covering over 60% of U.S. PC market share. Defines nine price-point targets ($550–$1,550+) and weekly winner selection criteria: processor speed, memory, hard drive, optical drives, and bundled components. Aberdeen factors in shipping and mail-in rebates; may note in-store-only deals. The first bold row in each price band is the weekly winner.
 
 

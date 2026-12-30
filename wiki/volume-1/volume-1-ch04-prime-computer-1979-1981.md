@@ -36,7 +36,7 @@ source_csv: master_studies.csv
 - [[arthur-d-little|Arthur D. Little]]
 - [[bernie-bradstreet|Bernie Bradstreet]]
 - [[bob-clausen|Bob Clausen]]
-- [[chuck-casale|Chuck Casale]]
+- [[charles-t-casale|Chuck Casale]]
 - [[cia|Central Intelligence Agency]]
 - [[computer-associates|Computer Associates]]
 - [[data-general-corporation|Data General]]

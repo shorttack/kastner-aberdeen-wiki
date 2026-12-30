@@ -26,6 +26,11 @@ prescience_obs_count: 30
 
 # The New Retail Differentiator: Making Extended Points of Service a Reality
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.40 of 5 on 5 scored claims, scored against searched sources
+
 > This study analyzes The New Retail Differentiator: Making Extended Points of Service a Reality using Aberdeen Group research material and prepared extraction artifacts.
 
 

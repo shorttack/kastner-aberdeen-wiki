@@ -11,10 +11,10 @@ sector: "networking-hardware-software"
 status: "active"
 successor: "[none]"
 years_active: "1984-present"
-occurrence_count: 36
+occurrence_count: 42
 prescience_max: 5.0
-prescience_mean: 4.33
-prescience_obs_count: 87
+prescience_mean: 4.3
+prescience_obs_count: 90
 ---
 
 # Cisco Systems, Inc.
@@ -57,6 +57,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Flexible platforms needed for both digital (ISDN) and analog dial-in access; both segments growing `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
 - Cisco's depth and diversity in remote access makes company force to be reckoned with at all market levels `[ps=5]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
 - Cisco clearing path for carrier-class dial access market `[ps=5]` — [[study-aberdeen-1997-aberdeen-group-impacts]]
+- Aberdeen judges Cisco's AccessPath to be a well-conceived modular, pre-configured, carrier-class dial-access solution that appeals to service providers and enterprises. `[ps=5]` — [[study-june-1997-abstracts-22a544]]
 - Unspecified amount of Cisco IOS proprietary source code was stolen and posted publicly on the Internet May 2004. `[ps=5]` — [[study-processor-editorial-article-the-momentum-2b093d]]
 - John Morgridge would later become Cisco's first non-founder CEO and build it into a generation-defining enterprise. `[ps=5]` — [[study-volume-1-ch05-stratus-fault-tolerant-wars-1981-1987]]
 - Cisco IOS described as de facto standard in internetworking; unifying thread across disparate networks; embedded in hardware, server software, client OS `[ps=4]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
@@ -64,4 +65,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Cisco's strategy to add software value-add for ISPs looking to offer more value will prove attractive; IOS software sell will prove compelling long-term `[ps=4]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]
 - ISPs shifting from price-only to demanding intelligent software, managed modems, security, and single-vendor solutions `[ps=4]` — [[study-aberdeen-1996-ciscos-access-business-unit-crystallizes-vision]]
 - Robustness and depth of IOS software is Cisco's primary value-add; cross-platform consistency `[ps=4]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]
-- High-density digital modem concentration for next-gen ISP access servers; enables sub-T3 installations `[ps=4]` — [[study-aberdeen-1996-remote-access-cisco-untold-story]]

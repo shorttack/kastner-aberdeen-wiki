@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Operating Systems Market Overview: Mainframe, Midrange, Unix, and Desktop/Workgroup Computing (1995 Conference Presentation)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > A 1995 Aberdeen Group conference-style slide presentation reviewing the state of the operating systems market, covering mainframe OSs (IBM MVS), midrange/proprietary systems (AS/400), Unix fragmentation, and desktop/workgroup platforms (Windows 95, Windows NT, OS/2, NetWare). The source consists almost entirely of speaker notes/bullet points behind omitted slide images, with commentary on IBM, Microsoft, Novell, and market dynamics of the era.
 
 

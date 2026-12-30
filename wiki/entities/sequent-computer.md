@@ -11,10 +11,10 @@ sector: "enterprise-computing"
 status: "dissolved"
 successor: "IBM (acquired 1999 for $810M)"
 years_active: "1983-1999"
-occurrence_count: 27
+occurrence_count: 30
 prescience_max: 5.0
-prescience_mean: 4.02
-prescience_obs_count: 62
+prescience_mean: 4.09
+prescience_obs_count: 66
 ---
 
 # Sequent Computer Systems, Inc.
@@ -34,7 +34,7 @@ Technologically, Sequent was recognized for its symmetric multiprocessing (SMP) 
 
 In the mid-1990s, Sequent pursued a competitive strategy centered on Fusion technology, which combined SMP, MPP, and commodity servers with experience-driven solutions and best-of-breed RDBMS packaging ([[study-sequent-s-numa-q-2000-solutions-77a77c|OBS-009]]). The company aimed to protect technology investments by offering clear least-cost migration paths for scaling ([[study-sequent-s-numa-q-2000-solutions-77a77c|OBS-022]]). Sequent’s Symmetry SE70 was positioned as a viable enterprise platform for SAP R/3 workloads, competing against vendors such as HP, Sun, and IBM ([[study-sequent-sap-sequen~1-7f70e4|OBS-014]]). Despite having certified SD benchmarks and an SAP NT Competence Center, the company faced challenges in maintaining market dominance, with analysts noting that ecosystem gravity often outweighed point-technical superiority ([[study-2026-kastner-sap-r3-hana-longitudinal|OBS-006]]).
 
-Sequent’s market position evolved from being an early price-performance leader in TPC-A benchmarks in 1991 to being overtaken by DEC, HP, and IBM by 1992 ([[study-1992-tpc-benchmarks-vp-ed0e0d|OBS-027]]). The company’s primary sales range was identified as $100,000 to $150,000 in 1991 ([[study-1991-encore-and-metadata-47f414|OBS-021]]). By 1997, analysts flagged that Sequent needed to broaden its product line to avoid being consumed by the commodity market, a warning that was validated by its subsequent acquisition ([[study-server-deal-turns-rivals-into-allies-seq-bdc3af|OBS-007]]). Although Sequent’s SMP technology was technically sound, the company was acquired before achieving enterprise dominance, leading to the discontinuation of the NUMA-Q product line and the collapse of its product roadmap ([[study-sequent-s-numa-q-2000-solutions-77a77c|OBS-018]])([[study-sequent-sap-sequen~1-7f70e4|OBS-015]]). The acquisition integrated Sequent’s NUMA technology into IBM’s x-series servers ([[study-1996-sequent-38f0b1|OBS-026]]).
+Sequent’s market position evolved from being an early price-performance leader in TPC-A benchmarks in 1991 to being overtaken by DEC, HP, and IBM by 1992 ([[study-1992-tpc-benchmarks-vp-745fa1|OBS-027]]). The company’s primary sales range was identified as $100,000 to $150,000 in 1991 ([[study-1991-encore-and-metadata-47f414|OBS-021]]). By 1997, analysts flagged that Sequent needed to broaden its product line to avoid being consumed by the commodity market, a warning that was validated by its subsequent acquisition ([[study-server-deal-turns-rivals-into-allies-seq-bdc3af|OBS-007]]). Although Sequent’s SMP technology was technically sound, the company was acquired before achieving enterprise dominance, leading to the discontinuation of the NUMA-Q product line and the collapse of its product roadmap ([[study-sequent-s-numa-q-2000-solutions-77a77c|OBS-018]])([[study-sequent-sap-sequen~1-7f70e4|OBS-015]]). The acquisition integrated Sequent’s NUMA technology into IBM’s x-series servers ([[study-1996-sequent-38f0b1|OBS-026]]).
 
 _Summary written by qwen3.6:27b-mlx from the cited observations._
 
@@ -47,6 +47,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Sequent solutions worth a close look for enterprise IS buyers; data-center-ready; technology investment protection validated `[ps=5]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
 - Server architecture must offer clear least-cost migration path for scaling `[ps=5]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
 - Sequent must continue delivering TPC benchmark proof points against competitors `[ps=5]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
+- Sequent distinguishes its clustering offerings by supporting Unix on Intel chips, high-end performance, open systems, and high availability. `[ps=5]` — [[study-sequents-architecture-led-data-warehouse-67bfa1]]
+- Aberdeen judges that Sequent is strengthening its position through parallel-scalable RDBMS fit, open best-of-breed packaging, and architecture-led implementation services. `[ps=5]` — [[study-sequents-architecture-led-data-warehouse-67bfa1]]
+- Aberdeen recommends that users consider Sequent as an experienced supplier and partner for data-warehouse design and implementation. `[ps=5]` — [[study-sequents-architecture-led-data-warehouse-67bfa1]]
 - The deal makes sense for both vendors and customers. It lets Sequent leverage R&D, while NCR gains channel opportunities for its products. `[ps=5]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
 - As people move to Baan, Oracle, and SAP applications, there is a clear separation of tasks between the database and the application, causing increasing demand for NT servers around our own high-end servers. `[ps=5]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
 - Good to 4 processors; fair to 8; few do more than 10 well; Sequent does very well `[ps=4]` — [[study-1996-sequent-38f0b1]]
@@ -58,6 +61,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Supplier must have clear roadmap to leverage technology advantages in future `[ps=4]` — [[study-sequent-s-numa-q-2000-solutions-77a77c]]
 - Not confirmed — Sequent SMP was technically sound but company acquired by IBM 1999 for $810M before achieving enterprise dominance `[ps=4]` — [[study-sequent-sap-sequen~1-7f70e4]]
 - There is no downside for Sequent customers because the NCR boxes do tough work in tough places. It is also an indication that Sequent is serious about a broad line of products and is not cutting corners for an increasingly commodity marketplace. `[ps=3.5]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
-- Will be a benchmark for high-end commercial computing leadership into the 21st century `[ps=3]` — [[study-1996-sequent-38f0b1]]
-- Right about the arc even when recommending a box history would obsolete: Aberdeen called R/3's dominance in 1993 and never walked it back, and correctly named HP as the platform that would win the 1990s Unix tier. `[ps=3]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]
-- The archive correctly certified Sequent as the top of tier 3 but didn't reckon with how quickly SMP engineering credibility could evaporate into an $810M IBM acquisition before achieving enterprise dominance. `[ps=3]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]

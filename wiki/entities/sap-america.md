@@ -11,7 +11,7 @@ sector: "ERP-software"
 status: "active"
 successor: "part of SAP SE"
 years_active: "1992-present"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
@@ -28,3 +28,4 @@ prescience_obs_count: 4
 - 85 percent `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - 1,000 consultants (goal: 1,200 by year-end 1997) `[ps=0]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - 350+ utility customers worldwide; SAP Utilities 1998 release features purchasing accounting asset management HR `[ps=0]` — [[study-utilit~1-0596b5]]
+- SAP's AcceleratedSAP is designed as a rapid implementation option for enterprises seeking to realize R/3 benefits quickly while establishing a technology foundation for continued improvement. — [[study-june-1997-abstracts-22a544]]

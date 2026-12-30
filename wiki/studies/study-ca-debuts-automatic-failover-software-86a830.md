@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # CA Debuts Automatic Failover Software
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Computer Associates is described as a leading supplier of systems-management and mainframe software that is expanding into data management, business intelligence, electronic-business infrastructure, and IT services through acquisitions and internal development. The article covers CA's $3.5 billion acquisition of Platinum Technology Inc., upcoming product announcements at the CA World conference in New Orleans, and customer and analyst reactions to the integration. It also discusses CA's growing services organization, licensing policy changes for IBM mainframes, and plans to develop Unicenter software for Linux.
 
 

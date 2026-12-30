@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Wireless Enterprise Messaging in Western Europe
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Wireless Enterprise Messaging in Western Europe using Aberdeen Group research material and prepared extraction artifacts.
 
 

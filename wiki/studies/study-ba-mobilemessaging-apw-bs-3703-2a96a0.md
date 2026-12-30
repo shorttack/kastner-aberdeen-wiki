@@ -26,6 +26,11 @@ prescience_obs_count: 63
 
 # The Enterprise Mobile Messaging Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.20 of 5 on 5 scored claims, scored against searched sources
+
 > This December 2006 benchmark report examines enterprise adoption of mobile messaging applications, finding that 68% of surveyed organizations use two or more mobile messaging tools and that security is the leading adoption challenge. It uses Aberdeen's Best-in-Class/PACE framework to show that 67% of Best-in-Class organizations have unified mobile messaging infrastructure, and offers recommendations for defining metrics and integrating mobile messaging with back-end systems.
 
 

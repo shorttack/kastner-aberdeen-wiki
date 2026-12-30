@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "1998-2006"
 lifecycle_at_study: "end-of-life"
 lifecycle_current: "end-of-life"
-occurrence_count: 9
+occurrence_count: 10
 prescience_max: 5.0
-prescience_mean: null
-prescience_obs_count: 14
+prescience_mean: 4.0
+prescience_obs_count: 15
 ---
 
 # Microsoft Windows 98
@@ -39,6 +39,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - Get rid of those Windows 9x and NT liabilities before the software breaks for good, probably with a virus or worm attack. `[ps=5]` — [[study-pc-replacement-survey-one-size-fits-none-73e2e0]]
 - It's ugly out there in Cube Land. Dusty monitors surrounded by sticky notes and keyboards that show distinct signs of harboring biological activity -- are still in operation, which is the problem. `[ps=5]` — [[study-pc-replacements-lawyers-auditors-and-com-ce8ebb]]
+- Aberdeen reports that initial Windows releases were historically seen as too unstable for business environments. `[ps=4]` — [[study-desktop-os-plans-rubenesque-ae1bf5]]
 - 'Windows 98 and NT machines are obsolescent. It's pretty provable that workers with those machines can't make use of the productivity improvements in the latest software.' `[ps=3]` — [[study-moore-s-law-true-but-irrelevant-internet-661e40]]
 - Too many businesses have been hanging on to Windows 98- and NT Workstation 4-generation desktop computers. IT managers know that these PCs are past their prime, but have met stiff resistance from CFOs and CEOs who would rather hoard the cash saved by endlessly postponing capital asset replacement. `[ps=3]` — [[study-pc-replacements-lawyers-auditors-and-com-ce8ebb]]
 - January 16, 2004 `[ps=0]` — [[study-dct-pc-replacement-insight1-2003-04]]
@@ -51,3 +52,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Software does wear out. PC software is programmed and supported by businesses that need to be efficient and profitable, just like their customers. Ford only guarantees spare parts for five years after a car is built. Guess what? Microsoft will only support an operating system for five years after it is introduced. `[ps=-1]` — [[study-pc-replacements-lawyers-auditors-and-com-ce8ebb]]
 - Microsoft ended Windows 98 support in July 2006; Windows NT 4 Workstation support ended December 2004; corporations largely migrated to Windows XP by 2005-2006. `[ps=-1]` — [[study-pc-replacements-lawyers-auditors-and-com-ce8ebb]]
 - Microsoft ending Windows 98 support in 2003 `[ps=-1]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
+- A small group planned long-range moves to Windows 98 or Windows NT Workstation, while most managers were waiting for new releases to stabilize before making buying decisions. — [[study-desktop-os-plans-rubenesque-ae1bf5]]

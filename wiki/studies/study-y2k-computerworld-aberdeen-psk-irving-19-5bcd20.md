@@ -27,6 +27,11 @@ prescience_obs_count: 12
 # Year 2000 Solutions Series Part 1 — Aberdeen Group lead article + 12-point Best Practices (PSK + Susan Irving + John R. Logan, Computerworld Custom Publication, 1997)
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.40 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.42 over 12 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # IBM Corporation — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling IBM's security product and services portfolio, including Tivoli-branded security solutions, RACF, and resold Norton Antivirus. It covers company facts, recent acquisitions (Sequent, Dascom, Mylex), and management, noting that no dedicated Aberdeen research on IBM's security offerings was available at the time.
 
 

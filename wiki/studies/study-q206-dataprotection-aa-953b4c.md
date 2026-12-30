@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Continuous Data Protection: It's Not Just a Technology, It's a Discipline
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 2Q06 Aberdeen survey, led by analyst Alex Adamopoulos, examining IT organizations' use of continuous data protection (CDP), virtualization (VTL), and disaster recovery/business continuity solutions as part of a broader shift from preventative to proactive data management approaches.
 
 

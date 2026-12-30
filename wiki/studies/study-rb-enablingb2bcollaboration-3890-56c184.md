@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Enabling B2B Collaboration with Customers and Suppliers: The Growing Role of On-Demand Platforms
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This February 2007 Research Brief examines B2B collaboration trends, finding two-thirds of companies do some level of inventory collaboration with customers and almost half do forecast collaboration. It describes B2B collaboration maturity stages and the benefits achieved by companies combining data and process collaboration, including shorter planning/execution cycles, faster demand response, and shorter cash-to-cash cycles, plus on-demand B2B vendors to consider.
 
 

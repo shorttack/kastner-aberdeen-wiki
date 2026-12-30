@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Secure Records Management: Enterprise Records and Data Solutions Take Precedent
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 1Q07 Aberdeen benchmark study, led by analyst Alex Adamopoulos, investigating enterprise content management maturity and how organizations select secure records and data management solutions amid growing compliance, data security, and privacy requirements.
 
 

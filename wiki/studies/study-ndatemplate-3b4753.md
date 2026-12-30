@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group Mutual Confidentiality Agreement Template
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is Aberdeen Group's standard Mutual Confidentiality Agreement template, governed by Massachusetts law. It establishes mutual obligations for confidentiality of proprietary information shared during potential business transactions, including a 24-month non-solicitation of employees clause, provisions for return/destruction of confidential information, and standard exceptions for publicly available information. The document is blank with placeholder fields for parties and dates.
 
 

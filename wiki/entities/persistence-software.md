@@ -11,7 +11,7 @@ sector: "middleware-software"
 status: "acquired"
 successor: "Progress Software (acquired 2004 for $16M)"
 years_active: "1991-2004"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 10
@@ -34,3 +34,4 @@ prescience_obs_count: 10
 - Plans to add Java support by end of 1996 `[ps=0]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
 - Sun licensed Persistence technology 1998 for Enterprise JavaBeans standard; Persistence IPO on NASDAQ (PRSW) in 1999; acquired by Progress Software for $16M in 2004 `[ps=0]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
 - Average 30% reduction in total time and expenses to build new C++ applications `[ps=0]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
+- Persistence Software's Object Builder and Object Server are presented as tools for building commercially ready object/relational systems. — [[study-abstracts-august-september-1996-0ce36d]]

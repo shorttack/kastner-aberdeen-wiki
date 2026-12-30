@@ -27,6 +27,11 @@ prescience_obs_count: 11
 # Open Online Transaction Processing: An Enterprise Manager's Guide
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.82 over 11 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

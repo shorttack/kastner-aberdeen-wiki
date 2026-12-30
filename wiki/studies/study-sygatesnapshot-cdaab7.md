@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Sygate Technologies, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A one-page Aberdeen Group vendor snapshot profiling Sygate Technologies, a privately held supplier of security and privacy software, including its Sygate Secure Enterprise product suite (management server, enforcers, and security agents) combining firewall, intrusion prevention, and policy-compliance enforcement. The snapshot covers company facts, target markets, products, partnerships, and executive team as of 2003.
 
 

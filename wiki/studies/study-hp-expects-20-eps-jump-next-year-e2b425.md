@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # HP Expects 20% EPS Jump Next Year
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Hewlett-Packard CEO Carly Fiorina told financial analysts that HP expects earnings per share to grow 20% in 2004, meeting Wall Street estimates of $1.43 a share on revenue of $77.6 billion. The article also covers HP's planned sales force reorganization, targeted small software acquisitions of about $100 million, and Fiorina's projection that corporate tech spending will grow only in the low single digits in 2004. HP's bullish forecast came amid concerns about its competitive position between Dell and IBM and inconsistent quarterly performance following the Compaq acquisition.
 
 

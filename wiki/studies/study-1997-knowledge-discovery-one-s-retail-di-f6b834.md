@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # Knowledge Discovery One's Retail Discovery Suite: Promoting Retail Data Mining Applications
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.29 of 5 on 7 scored claims, scored against searched sources
+
 > Aberdeen Group profiles KD1 and its Retail Discovery Suite (RDS), a parallel-processing data mining platform designed to deliver POS analytics to retail professionals without requiring dedicated data mining specialists. Aberdeen highlights RDS's ability to automate labor-intensive mining tasks and scale with growing data volumes.
 
 

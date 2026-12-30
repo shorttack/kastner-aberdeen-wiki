@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # 2006 Financial Value Chain Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This 2006 research agenda outlines Aberdeen's planned studies across the Financial Value Chain, spanning business intelligence and financial analytics, treasury and cash management, and related finance topics. It lists upcoming benchmark studies and their intended scope rather than presenting completed findings.
 
 

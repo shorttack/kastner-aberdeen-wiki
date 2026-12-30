@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: August 24, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > Gateway lowered its prices on its 500S, 500X, and 500XL desktops by $100, making these models much more competitive. We suspect this much needed drop in Gateway's desktop prices comes as Dell announces price cuts ranging from 6% in consumer desktops to 22% for business servers. We were not sure how Dell's price cuts would be reflected in the Dimension models we configure for Pc Deals as Dell's prices have fluctuated in the past weeks.
 
 

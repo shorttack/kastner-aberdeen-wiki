@@ -26,6 +26,11 @@ prescience_obs_count: 29
 
 # Customer Intelligence Benchmark Series: Success Strategies in Leveraging Customer Intelligence
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > This study analyzes Customer Intelligence Benchmark Series: Success Strategies in Leveraging Customer Intelligence using Aberdeen Group research material and prepared extraction artifacts.
 
 

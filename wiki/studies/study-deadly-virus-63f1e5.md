@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Deadly Virus
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A Business Week commentary examining the economic disruption caused by the SARS epidemic in Asia, covering flight cancellations, falling tourism and retail, supply-chain risks to the global electronics industry, and Morgan Stanley's revised growth forecasts for Asia. The piece also notes China's eventual cooperation with WHO investigators after months of apparent concealment, and the spread of SARS to Canada and the U.S.
 
 

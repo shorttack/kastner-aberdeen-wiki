@@ -11,7 +11,7 @@ sector: "computing/mainframe"
 status: "acquired"
 successor: "Acquired by Atos SE in October 2014 for €620M (~$844M)"
 years_active: "1931-2014"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 25

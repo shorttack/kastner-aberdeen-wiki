@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # NetScreen Technologies, Inc. — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling NetScreen Technologies, a publicly traded (Nasdaq: NSCN) network security appliance vendor offering VPN, firewall, denial-of-service protection, and intrusion blocking. It covers quarterly revenue, markets, partnerships, the 2002 OneSecure acquisition, and management team.
 
 

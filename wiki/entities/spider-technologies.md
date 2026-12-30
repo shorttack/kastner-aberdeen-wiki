@@ -11,10 +11,10 @@ sector: "internet-middleware"
 status: "dissolved"
 successor: "Sun Microsystems (July 1998, ~$160-170M)"
 years_active: "1994-2000"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: 4.0
-prescience_obs_count: 14
+prescience_obs_count: 15
 ---
 
 # Spider Technologies, Inc.
@@ -32,9 +32,11 @@ prescience_obs_count: 14
 - 45 employees; $10.9 million first-round funding from Hummer Winblad Venture Partners `[ps=0]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Large corporate customers include Merrill Lynch, ABB, and Harvard Medical School `[ps=0]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Alliances with Informix, Sybase, Oracle, Silicon Graphics, Sun, and Hewlett-Packard `[ps=0]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
+- Aberdeen raises concerns about Spider Technologies' business practices and its long-term ability to serve customers' interests. `[ps=0]` — [[study-abstracts-august-september-1996-0ce36d]]
 - Automatically creates server-side Java code for application runtime; vendor-independent; leverages Java's multithreaded execution `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Integrates via CGI and Netscape NSAPI; SQL-based native RDBMS interfaces; application-level security bridge `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Eliminates CGI process start/stop overhead; multithreaded; load balances across multiple DB servers; query optimization on SQL construction `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Visual drag-and-drop Windows 95 environment; code generation from templates; Java class library integration; write-once multi-platform `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Acquired by Sun Microsystems July 1998 for approximately $160-170M in stock; NetDynamics became Sun Application Server `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Load balancing across multiple database servers from multiple vendors; SQL-based native interfaces to all major RDBMSs `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
+- NetDynamics connects Web applications to several relational databases and ODBC-compliant databases without requiring knowledge of specified programming languages. — [[study-abstracts-august-september-1996-0ce36d]]

@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # What Works in Europe: Success Stories in Customer Relationship Management
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.50 of 5 on 4 scored claims, scored against searched sources
+
 > This report by Aberdeen Group examines the CRM market in Europe, covering market segments including sales force automation, marketing automation, and customer support automation. It presents case studies of CRM implementations at companies such as Avis UK, British American Tobacco, BUPA, Ericsson, FBTO, and Heineken Ireland. The report also includes a market forecast for 2001–2005, best practices identified from the case studies, and analysis of the competitive landscape among ISVs in Western Europe.
 
 

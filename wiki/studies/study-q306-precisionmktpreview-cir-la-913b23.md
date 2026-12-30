@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Precision Marketing: Technology or Outsourced Service?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned July 2006 Aberdeen survey-based benchmark study, led by analyst Leslie Ament, examining how companies use technology enablers, outsourced marketing service providers, and internal resources for precision marketing techniques such as segmentation, predictive modeling, and closed-loop marketing.
 
 

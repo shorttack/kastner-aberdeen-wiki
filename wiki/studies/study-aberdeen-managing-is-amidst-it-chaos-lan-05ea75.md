@@ -27,6 +27,11 @@ prescience_obs_count: 10
 # Managing IS Amidst IT Chaos: A May 1993 Seminar for Land O'Lakes
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.25 of 5 on 4 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.60 over 10 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

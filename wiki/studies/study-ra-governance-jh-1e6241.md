@@ -26,6 +26,11 @@ prescience_obs_count: 40
 
 # Best Practices in Security: Governance
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.21 of 5 on 12 scored claims, scored against searched sources
+
 > This June 2005 best-practices report examines security governance, finding that while 26% of firms operate at best-in-class levels for overall security management, less than 10% have best-in-class governance programs specifically. It identifies six business pressures driving electronic security (including regulatory oversight and data leakage risk) and links strong governance to increased sales, brand reputation, and lowered risk.
 
 

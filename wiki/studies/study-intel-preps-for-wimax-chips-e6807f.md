@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel Preps for WiMax Chips
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel announces it will begin shipping WiMAX (802.16a) silicon by the second half of 2004, signaling to product designers that they should begin developing WiMAX-based products. Intel executive Sean Maloney outlines a three-stage deployment plan for WiMAX, progressing from fixed outdoor antennas to indoor installations and finally portable solutions. The article notes skepticism from some analysts about whether WiMAX will achieve the popularity of Wi-Fi.
 
 

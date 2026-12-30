@@ -26,6 +26,11 @@ prescience_obs_count: 13
 
 # New Supply Chain Strategies for Process Industries
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.33 of 5 on 3 scored claims, scored against searched sources
+
 > This March 2007 Research Brief outlines Aberdeen's planned research into how process industry companies (chemicals, food & beverage, pharmaceuticals, paper & pulp, health & beauty aids, oil & gas) are redesigning supply chains amid rising energy costs and regulatory demands. It provides a guide to 33 technology vendors serving the sector and invites manufacturers, distributors, and vendors to participate in the forthcoming study on sales and operations planning, traceability, and multi-echelon inventory optimization.
 
 

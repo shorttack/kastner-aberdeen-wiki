@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Compaq Computer Corporation
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This one-page Aberdeen vendor snapshot profiles Compaq Computer Corporation, summarizing company facts, product lines, and the company's pending merger with Hewlett-Packard. The snapshot is copyrighted Aberdeen Group, 2002.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Next Steps in SOA: Achieving More Value from Enterprise Applications
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 1Q06 Aberdeen survey, led by analyst Peter S. Kastner, examining how enterprises are extending the value of ERP and enterprise application investments using service-oriented architecture (SOA) and web services, referencing prior Aberdeen findings that ERP ROI often falls below 50%.
 
 

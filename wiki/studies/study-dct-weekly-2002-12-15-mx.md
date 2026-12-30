@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: December 15, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > eMachines and Sony are the hot retail tickets for the week of December 15, 2002. eMachines wins on low price; Sony benefits from consumer lock-in via Memory Stick media readers. Kastner identifies Compaq 6310US and Gateway 300L as price-value leaders under $600. Dell raises prices aggressively while maintaining market share. Gateway offers an innovative two-for-one deal.
 
 

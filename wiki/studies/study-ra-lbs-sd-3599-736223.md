@@ -26,6 +26,11 @@ prescience_obs_count: 81
 
 # The Location-Based Mobile Field Service Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.50 of 5 on 8 scored claims, scored against searched sources
+
 > This October 2006 benchmark report examines the use of location-based solutions (LBS) such as GPS, GIS, and AVL in field service operations, finding 63% of respondents use LBS and that these firms complete nearly one more work order per technician per day, yielding a 110-basis-point service margin advantage. It shows 83% of Best-in-Class firms use LBS tools versus 51% of laggards, and offers recommendations for identifying needs, training staff, and increasing executive visibility.
 
 

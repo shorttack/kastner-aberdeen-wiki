@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # Customer Intelligence Research: Managing, Analyzing and Applying Customer Intelligence for Profitable Growth
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This 2006 research preview outlines Aberdeen's Customer Intelligence research agenda, focused on how companies manage, analyze, and apply customer intelligence to drive profitable growth. Leslie Ament is named as lead analyst for the research area, but the document is a program preview rather than a completed benchmark report.
 
 

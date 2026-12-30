@@ -26,6 +26,11 @@ prescience_obs_count: 41
 
 # PyramidOLTP Overview
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.34 of 5 on 16 scored claims, scored against searched sources
+
 > This Aberdeen Group presentation frames mid-1990s enterprise computing with its Three Tier Plus model and then profiles the leading commercial midrange RISC/UNIX suppliers. It combines market-share and revenue sizing with vendor-by-vendor strengths, challenges, and buying guidance for IBM, Hewlett-Packard, Digital Equipment, Sun Microsystems, and AT&T GIS/NCR. The deck is also notable for explicit forward-looking claims about RS/6000 momentum, UltraSPARC, Digital large in-memory databases, and NCR's Intel server role.
 
 

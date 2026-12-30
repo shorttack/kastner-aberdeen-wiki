@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Strategic Enterprise IT Budget Management Realities: A Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > Research preview for a planned Q4 2004 Aberdeen benchmark study on IT budget management, noting that on average 85% of IT budgets are dedicated to maintaining existing operations. Outlines a planned survey of financial and IT executives to benchmark budget planning, funding sources, and cost-cutting strategies. Lead analyst: Bill Malik.
 
 

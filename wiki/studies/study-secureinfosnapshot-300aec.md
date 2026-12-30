@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # SecureInfo Corporation
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling SecureInfo Corporation, a privately held supplier of enterprise-class security solutions serving federal, state, municipal, and commercial customers. It covers products such as InSiteEVM (vulnerability management) and SAW (network certification and accreditation), technology partnerships with ISS, Netforensics, Northrop Grumman IT, Unisys, and Veridian, and leadership team.
 
 

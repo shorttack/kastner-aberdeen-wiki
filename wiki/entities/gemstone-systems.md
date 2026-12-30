@@ -11,7 +11,7 @@ sector: "Object DBMS / Application Server"
 status: "dissolved"
 successor: "unknown"
 years_active: "1982-2009"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- GemStone announced GemStone for Java as an object application server and resource manager for large-scale Java applications coordinating multiple Java Virtual Machines. — [[study-april-march-1997-abstracts-9eb157]]

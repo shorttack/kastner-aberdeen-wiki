@@ -11,7 +11,7 @@ sector: "IT-professional-services"
 status: "dissolved"
 successor: "unknown"
 years_active: "1989-2000s"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -26,3 +26,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- TSC's Enterprise Customer Management business unit announced that it had adopted the name eLoyalty. — [[study-eloyalty-tscs-enterprise-customer-manage-fb4a96]]
+- TSC intended to spin off its Enterprise Customer Management unit as an independent company. — [[study-eloyalty-tscs-enterprise-customer-manage-fb4a96]]

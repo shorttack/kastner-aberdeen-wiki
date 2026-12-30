@@ -27,6 +27,11 @@ prescience_obs_count: 15
 # The Long Fall: Compaq Computer, 1997-2002
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.21 of 5 on 14 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** [DEFERRED] — SH pending

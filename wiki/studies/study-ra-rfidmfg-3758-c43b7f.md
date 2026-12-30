@@ -26,6 +26,11 @@ prescience_obs_count: 48
 
 # Can RFID Deliver the Goods? The Manufacturer's Visibility into Supply and Demand
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.25 of 5 on 4 scored claims, scored against searched sources
+
 > This January 2007 benchmark report (also referenced internally as 'Benchmark Report: RFID in Manufacturing') surveys more than 150 manufacturers using or planning to adopt RFID technology, finding penetration is only 3-4% today but growing over 112% in 2007, with average budgets rising from $50-75K to $100-200K per year. It identifies data integration as the top cost concern (62% of respondents) and shows Best-in-Class manufacturers favor vendors based on customer service and infrastructure maintenance record.
 
 

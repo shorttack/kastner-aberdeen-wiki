@@ -11,7 +11,7 @@ vendor: "Oracle"
 era: "1977-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: 4.6
 prescience_obs_count: 9
@@ -33,3 +33,4 @@ prescience_obs_count: 9
 - 73 `[ps=0]` — [[study-2026-kastner-oracle-longitudinal]]
 - 1988-2026 `[ps=0]` — [[study-2026-kastner-oracle-longitudinal]]
 - 1990s `[ps=0]` — [[study-2026-kastner-oracle-longitudinal]]
+- Interbase and Microsoft SQL Server are supported databases; Oracle was scheduled for July and Sybase for the fall of 1997. — [[study-saleslogix-corp-53fd19]]

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Get help with SOA's Big Three: Governance, quality, and management
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This article from JavaWorld's Network World Data Center series on SOA examines three key challenges in service-oriented architecture—governance, quality, and management—and profiles 10 tools designed to address them. The tools covered include AmberPoint's SOA Management System, BMC's AppSight, and CA's SOA Solution, with details on each product's capabilities, users, and vendor background. Industry experts quoted note that SOA management often requires a set of products rather than a single stand-alone solution.
 
 

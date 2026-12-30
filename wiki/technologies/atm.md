@@ -11,10 +11,10 @@ vendor: "ITU/ATM Forum standard"
 era: "1988-2005"
 lifecycle_at_study: "emerging-mainstream"
 lifecycle_current: "obsolete"
-occurrence_count: 8
-prescience_max: 4.0
-prescience_mean: null
-prescience_obs_count: 11
+occurrence_count: 11
+prescience_max: 5.0
+prescience_mean: 3.6
+prescience_obs_count: 13
 ---
 
 # ATM (Asynchronous Transfer Mode)
@@ -43,8 +43,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Aberdeen judges the Olicom and CrossComm acquisition to be an excellent fit in technology and core competency. `[ps=5]` — [[study-april-march-1997-abstracts-9eb157]]
 - Positive outlook: expected to grow for high-bandwidth applications `[ps=4]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
 - Telephone carriers lined up behind VidModem for ATM promotion but dependency on telco buildout poses risk (like ISDN) `[ps=3]` — [[study-1997-objective-communications--vidmodem--f3351f]]
+- Aberdeen judges that ATM is ready to serve as a campus backbone solution, with scalable bandwidth and quality-of-service guarantees, following LANE's success. `[ps=3]` — [[study-june-1997-abstracts-22a544]]
 - ATM is a mature technology with advantages of scalability and QoS but is costly, complicated, and unfamiliar to network managers. `[ps=3]` — [[study-networking-dynamics-trends-and-challenge-669fbd]]
 - Q1 1996 `[ps=0]` — [[study-aberdeen-1995-3com-lanplex-2500]]
 - ATM predicted to expand as standards evolve `[ps=-1]` — [[study-1997-ibm-s-enterprise-communications-fam-14559a]]
@@ -54,3 +56,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Users plan ATM backbone implementation in 1996 timeframe `[ps=-1]` — [[study-aberdeen-1995-3com-lanplex-2500]]
 - ATM uplinks shipped but ATM failed to achieve predicted workgroup dominance; Gigabit Ethernet emerged as alternative by 1997-1998 `[ps=-1]` — [[study-aberdeen-1995-3com-lanplex-2500]]
 - ATM did NOT become the desktop/workgroup successor; Gigabit Ethernet (1998) and 10GbE (2002) won. ATM limited to WAN/carrier backbones. `[ps=-1]` — [[study-aberdeen-1995-3com-lanplex-2500]]
+- Sattel's DSS Class 4/5 switch can connect to ATM networks and simplifies and flattens telecommunications network architecture. — [[study-april-march-1997-abstracts-9eb157]]

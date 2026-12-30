@@ -11,10 +11,10 @@ sector: "ERP-enterprise-applications"
 status: "dissolved"
 successor: "PeopleSoft -> Oracle (hostile acquisition 2004)"
 years_active: "1884-present"
-occurrence_count: 45
+occurrence_count: 52
 prescience_max: 5.0
-prescience_mean: 3.8
-prescience_obs_count: 56
+prescience_mean: 3.67
+prescience_obs_count: 60
 ---
 
 # PeopleSoft Incorporated
@@ -58,10 +58,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Fighting hostile takeover while integrating JDE acquisition `[ps=3]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
 - #3 CRM vendor; gaining momentum `[ps=3]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
 - Should note interesting cross-industry capabilities from merger — incremental value from existing suites `[ps=3]` — [[study-2003-the-new-peoplesoft-long-term-strategy-near-term-be-5cb14f]]
+- Aberdeen judges that PeopleSoft EBA solutions on IBM AS/400 may be the right answer to enterprises' need for business advantage with less complexity. `[ps=3]` — [[study-peoplesoft-and-the-as-400-when-leading-t-7460cb]]
+- Aberdeen judges that PeopleSoft's integrated solutions demonstrate an understanding of the challenges facing schools, colleges, and universities. `[ps=3]` — [[study-peoplesoft-makes-the-deans-list-higher-e-70aa67]]
+- Aberdeen Group judges that PeopleSoft is best positioned to meet the requirements because it completed the integration of Enterprise Financials and Treasury within PeopleSoft Financial Management. `[ps=3]` — [[study-treasury-ascendant-in-the-enterprise-fin-485f9b]]
 - Carefully orchestrated leadership position among global enterprise software vendors `[ps=2]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
 - Closed July 18 2003 for $1.75B `[ps=1]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
 - 15 employee and business-partner self-service pilot modules released with PeopleSoft 7 `[ps=0]` — [[study-1997-peoplesoft-works-the-internet-452445]]
 - Two years ago only visionary few IS budgets allocated funding for Internet; today any IS organization without such a budget line item is behind the times `[ps=0]` — [[study-1997-peoplesoft-works-the-internet-452445]]
-- Uncertain — both parties showing damage `[ps=0]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
-- $2.9 billion `[ps=0]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]
-- 11900 customers `[ps=0]` — [[study-2003-oracle-v-peoplesoft-don-t-wait-until-the-bout-is-o-4da869]]

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Searchspace, Ltd.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling Searchspace, Ltd., a supplier of analytical framework and agent technologies for anti-money laundering (AML) and fraud detection at financial institutions. It covers the company's Intelligent Enterprise Framework and Sentinel agent products, funding ($16M from 3i Group, HSBC Private Equity, Friends Ivory & Sime), leadership team, and its close relationship with IBM Global Services.
 
 

@@ -11,10 +11,10 @@ sector: "CTI-software"
 status: "acquired"
 successor: "Interactive Intelligence"
 years_active: "1993-2001"
-occurrence_count: 1
-prescience_max: null
+occurrence_count: 2
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # AnswerSoft
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen believes AnswerSoft's Concerto takes a significant step forward in helping customer-service organizations meet heightened customer expectations. `[ps=4]` — [[study-february-march-1997-abstracts-01c9e3]]

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: January 26, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Contemporaneous Kastner weekly tracking of PC deals at Best Buy, Circuit City, CompUSA, and online retailers in January 2003. Notable coverage of vpr Matrix BestBuy-exclusive machines, HP/Compaq product transitions, eMachines value lineup, Dell price volatility, and Sony retail presence decline.
 
 

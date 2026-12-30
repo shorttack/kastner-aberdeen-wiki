@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # PC Deals Weekly Update: December 1, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Amidst the weekend of turkey, stuffing, and crazed holiday shopping, the deals to pounce on arrived. In fact, the weekly offers arrived Thanksgiving Day amidst the department store flyers and announcements of holiday savings. These huge post-Thanksgiving Day offers mean the best bargains we have seen in six months, but also mean more work for the consumer to track more sources than usual.
 
 

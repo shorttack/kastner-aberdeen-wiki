@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "Vista Equity Partners (private 2014) then Cloud Software Group"
 years_active: "1985-present"
-occurrence_count: 7
+occurrence_count: 8
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
@@ -41,3 +41,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - TIBCO IPO on July 14 1999 raising $109.5 million `[ps=0]` — [[study-1998-enterprise-application-integration-advanced-techno-71496c]]
 - Acquired by Vista Equity Partners for $4.3 billion in December 2014 `[ps=-1]` — [[study-1998-enterprise-application-integration-advanced-techno-71496c]]
 - Pioneered publish-subscribe technology; Wall Street de facto standard; expanding to EAI `[ps=-1]` — [[study-middle~1-a64fa0]]
+- TIBCO's TIB/ActiveEnterprise architecture enables application-to-application messaging, transformation, routing, and process flow for EAI initiatives. — [[study-tib-active-enterprise-integrating-your-b-b986c5]]

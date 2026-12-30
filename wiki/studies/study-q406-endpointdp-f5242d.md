@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # Endpoint Security Strategies Part II: The Data Protection Benchmark
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for the second in a series of Aberdeen endpoint security studies (4Q06), led by Research Director Mounil Patel and analyst Heather DalleTezze, examining how organizations protect data on desktops and laptops against risks from portable media, lost devices, and unauthorized copying, and the technologies (encryption, digital rights management, removable media control) used by best-in-class organizations.
 
 

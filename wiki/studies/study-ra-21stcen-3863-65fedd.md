@@ -26,6 +26,11 @@ prescience_obs_count: 75
 
 # The 21st Century Retailer Benchmark Report: Managing Customers, Merchandise & Data
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.56 of 5 on 8 scored claims, scored against searched sources
+
 > This benchmark report examines how retailers are adapting to multi-channel commerce, finding that 84% of surveyed retailers sell across more than one channel and 66% are building processes for a unified 360-degree customer view. It covers customer management, merchandising/inventory management, and data management as the top areas for multi-channel technology investment, and provides recommendations for Average and Laggard retailers to close the gap with Best-in-Class performers.
 
 

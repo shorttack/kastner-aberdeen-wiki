@@ -27,6 +27,11 @@ prescience_obs_count: 122
 # Outsourcing Application Development and Maintenance: Joining Cost Savings with IT Human Asset Management
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.10 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.23 over 95 usable obs -> medium [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

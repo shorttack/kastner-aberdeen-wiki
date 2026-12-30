@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Computer Associates International, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling Computer Associates International, focused on its eTrust security suite, covering company facts, markets, products, partnerships, and executives.
 
 

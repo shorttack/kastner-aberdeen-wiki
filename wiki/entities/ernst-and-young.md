@@ -11,10 +11,10 @@ sector: "it-professional-services"
 status: "active"
 successor: ""
 years_active: "1989-present"
-occurrence_count: 9
-prescience_max: 0.0
+occurrence_count: 10
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 2
+prescience_obs_count: 3
 ---
 
 # Ernst & Young LLP
@@ -37,6 +37,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Aberdeen judges that Ernst & Young's Ernie may deliver small-business consulting effectively over the Internet and may broaden the firm's reach and relationships. `[ps=4]` — [[study-abstracts-june-july-1996-f1ef46]]
 - Ernst & Young served as Aberdeen Group's auditor for fiscal years 2002-2005. `[ps=0]` — [[study-volume-1-appendix-career-timeline]]
 - Ernst & Young audited Aberdeen Group financial statements through fiscal years 2002-2003 `[ps=0]` — [[study-volume-1-ch08-aberdeen-go-go-years-1998-2006]]
 - Quality Advisor program started 1992; outgrowth of internal restructuring triggered by unhappy client engagements from Ernst and Whinney / Arthur Young merger — [[study-ie-appendix-lane-qa-research-e594cb]]

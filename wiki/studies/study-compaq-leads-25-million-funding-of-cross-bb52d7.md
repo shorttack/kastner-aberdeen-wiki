@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Compaq Leads $25 Million Funding of CrossWorlds Software
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Compaq Computer Corporation led a $25 million funding round for CrossWorlds Software, a developer of Processware integration software that connects disparate enterprise applications from multiple vendors. Corporate investors include Compaq, J.D. Edwards, Kanematsu, Manugistics, and OMRON, while financial investors include Attractor Investment Management, Galleon Management, Levensohn Capital Management, and Seligman Communications and Information Fund. CrossWorlds has raised over $40 million since its inception in April 1996 and has delivered its first product suite, CrossWorlds Customer Interaction.
 
 

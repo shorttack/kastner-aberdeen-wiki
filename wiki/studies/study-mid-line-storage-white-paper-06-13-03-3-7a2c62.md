@@ -27,6 +27,11 @@ prescience_obs_count: 55
 # Mid-Line Disk Storage: Emerging as Significant Cost-Saving Opportunity
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.47 of 5 on 15 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.67 over 55 usable obs -> high [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

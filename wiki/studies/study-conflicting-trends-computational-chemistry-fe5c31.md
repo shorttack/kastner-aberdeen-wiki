@@ -26,6 +26,11 @@ prescience_obs_count: 64
 
 # Conflicting Trends In Computational Chemistry
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 10 scored claims, scored against searched sources
+
 > First Aberdeen Group full-length market research report. Quantifies the 1988 computational chemistry market at $237 million combined software/hardware revenues and profiles seven molecular modeling software firms and twelve hardware suppliers. Argues that the field's commercial leverage — accelerating drug, polymer, and materials discovery — will drive sustained 35-65% growth, while predicting that no single hardware platform (supercomputers, workstations, or minisupers) will dominate as computing momentum cyclically shifts. Notes original publication January 1989; cover of recovered copy reads May 1989 (likely reprint).
 
 

@@ -11,7 +11,7 @@ vendor: "Cisco Systems"
 era: "1986-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: 4.25
 prescience_obs_count: 20

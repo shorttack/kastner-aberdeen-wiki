@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Benett, Gordon
 
 > Aberdeen Group analyst; lead analyst on 3 publications in 2002. (Deferred Review)
+>
+> [merged from analyst-bennett-gordon] Aberdeen Group analyst; lead analyst on 1 publications in 2002. (Deferred Review)
 
 
 ## Top observations

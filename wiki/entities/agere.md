@@ -11,7 +11,7 @@ sector: "semiconductor"
 status: "acquired"
 successor: "LSI Corporation"
 years_active: "2000-2007"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -26,3 +26,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- The publication characterizes Agere as a strong contender in the network processor space. — [[study-agere-providing-the-tools-for-building-n-308026]]

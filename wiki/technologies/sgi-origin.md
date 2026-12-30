@@ -11,10 +11,10 @@ vendor: "Silicon Graphics Inc."
 era: "1996-2006"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
-prescience_max: 4.0
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 6
+prescience_obs_count: 7
 ---
 
 # SGI Origin Servers
@@ -24,6 +24,7 @@ prescience_obs_count: 6
 
 ## Top observations
 
+- Aberdeen characterizes Silicon Graphics Origin Servers as highly scalable and as having enterprise potential. `[ps=5]` — [[study-aberdeen-group-viewpoints-e46d63]]
 - IS buyers should keep a closer eye on SGI servers for performance-critical buying decisions; monitor but wait for enterprise readiness `[ps=4]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
 - Scalability is the key constraint for data-intensive competitive-advantage solutions; server hardware becoming the bottleneck `[ps=0]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]
 - Highly scalable with high-bandwidth bus; VLM and complex-data support; strong TPC-C benchmark results `[ps=-1]` — [[study-silicon-graphics-origin-servers-a-high-duct-with-p-447a86]]

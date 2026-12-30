@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # Business Intelligence: A Customer Analysis Solution Selection Guide
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.60 of 5 on 5 scored claims, scored by the earlier method
+
 > This January 2007 solution selection guide addresses how marketers use business intelligence and customer analytics to identify and invest in their most valuable customers while optimizing budgets. Based on a survey/interview program of more than 400 companies, it examines selection criteria for customer analytics deployments and their impact on customer retention, up-sell/cross-sell revenue, and churn reduction.
 
 

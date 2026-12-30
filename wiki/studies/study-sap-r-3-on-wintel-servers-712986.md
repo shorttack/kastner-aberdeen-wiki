@@ -27,6 +27,11 @@ prescience_obs_count: 23
 # SAP R/3 on Wintel Servers: To NT or Not to NT...That is the Question
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.43 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.74 over 23 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

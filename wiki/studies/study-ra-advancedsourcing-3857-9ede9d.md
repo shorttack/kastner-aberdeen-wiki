@@ -26,6 +26,11 @@ prescience_obs_count: 38
 
 # The Advanced Sourcing & Negotiation Benchmark Report: The Art & Science of the Deal
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.17 of 5 on 6 scored claims, scored against searched sources
+
 > This benchmark report (January 2007) finds that enterprises using advanced sourcing strategies identify average savings of 11.9% and realize 9.4% per sourcing event, while utilizing formal strategic sourcing on 43% of total spend and e-sourcing on 20%. It shows Best-in-Class companies are 32% more likely to employ advanced sourcing strategies and achieve 39% better realized savings than competitors, despite 36% of respondents still not using any e-sourcing.
 
 

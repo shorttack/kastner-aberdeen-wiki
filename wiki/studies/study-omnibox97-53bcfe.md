@@ -27,6 +27,11 @@ prescience_obs_count: 30
 # OmniBox International Confidential Business Plan
 
 
+## Overall prescience
+
+- **Overall verdict:** low, average 2.71 of 5 on 7 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** low — 3y Rule A: mean=1.57 over 30 usable obs (0 prefiltered, 0 pending) -> low [high>=3.5, medium>=2.0].

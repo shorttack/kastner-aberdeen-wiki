@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Report Urges SOA Mgmt, Governance Focus
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen Group's benchmark report, based on a survey of over 210 organizations worldwide, finds that 60 percent of SOA best-in-class companies are seeing positive ROI through greater quality across the SOA lifecycle and the use of SOA-specific operations automation and governance software. The report identifies key roadblocks to effective SOA, including testing and deployment problems spilling into production, and stresses the importance of continuous testing and design-time governance. The research was co-sponsored by Mindreef, Inc.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # New and Noteworthy
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes New and Noteworthy using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -11,7 +11,7 @@ vendor: "Various"
 era: "1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'SSO is active. Known answer applied.', 'source': 'known'}"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 8
@@ -36,3 +36,4 @@ prescience_obs_count: 8
 - Common authentication authorization and auditing across multiple technology domains `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - No cadre of highly-skilled IS staff required `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - Confirmed: SSO is universal enterprise infrastructure `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Information systems decision makers told Aberdeen that enterprise single sign-on appeared out of reach. — [[study-june-1997-abstracts-22a544]]

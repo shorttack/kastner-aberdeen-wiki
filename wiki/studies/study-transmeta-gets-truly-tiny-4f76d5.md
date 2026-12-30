@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Transmeta Gets Truly Tiny
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Transmeta announced two new Crusoe processors, the TM5700 and TM5900, which are 50 percent smaller than the existing TM5800 chip and aimed at mobile and embedded-computing product developers. The new chips offer up to 1 GHz clock speed in a .8 inch by .8 inch package with integrated Northbridge, x86-compatible performance, and low heat dissipation. An analyst from the Aberdeen Group noted that customer concerns over TM5800 performance have been an issue for Transmeta.
 
 

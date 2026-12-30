@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # DCT Access PC Deals Database, 2002-2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Kastner's master Access/Excel database of U.S. consumer-PC retail pricing, 2002-07 through 2003-08: 2,154 dated SKU price observations across 9 PC makers, 17 CPU classes, and 65 retail channels (12 columns: PricingDate, PCmaker, SKU, ListPrice, CPUclass, CPUspeed, Memory, HDD, Opticals, Monitor, Printer, Merchant). This re-ingest reconstructs 249 per-SKU price journeys (first/last/min/max price, delta, channels, CPU class) preserving the price-war arc the prior monthly-average aggregation destroyed.
 
 

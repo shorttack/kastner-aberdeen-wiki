@@ -11,7 +11,7 @@ sector: "technology research management"
 status: "Deferred Review"
 successor: "Deferred Review"
 years_active: "2002-2006"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
@@ -20,6 +20,8 @@ prescience_obs_count: 2
 # Jamie Bedard
 
 > Became Aberdeen Group CEO in mid-2002; priorities were operational excellence, research productization, sales force professionalization, and financial discipline; restructured Aberdeen's business model 2003-2006.
+>
+> [merged from james-bedard] the Software 500 as clients ## **Aberdeen Leadership** James Bedard President and CEO Tim A. Minahan Chief Service Officer
 
 
 ## Top observations

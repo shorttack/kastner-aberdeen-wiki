@@ -11,10 +11,10 @@ vendor: "Internet Security Systems"
 era: "1995-2006"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: 4.33
-prescience_obs_count: 12
+prescience_mean: 4.43
+prescience_obs_count: 13
 ---
 
 # ISS SAFESuite
@@ -26,6 +26,7 @@ prescience_obs_count: 12
 
 - ISS's technology appears to be leading the industry; continuously developing new capabilities; security is ongoing arms race `[ps=5]` — [[study-aberdeen-1996-iss-internet-security-systems]]
 - Aberdeen recommends IS organizations building web-based e-commerce applications evaluate SAFEsuite as foundation for comprehensive security program `[ps=5]` — [[study-aberdeen-1996-iss-internet-security-systems]]
+- Aberdeen recommends that organizations building web-based commerce and internal business applications evaluate ISS's SAFEsuite as a security-program foundation. `[ps=5]` — [[study-abstracts-august-september-1996-0ce36d]]
 - Leading supplier of third-generation detection and assessment tools; pole position ahead of several other suppliers `[ps=5]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
 - Commercial packaged security scanner vs SATAN's free Unix-based approach; ready-to-install; no Unix expertise required `[ps=4]` — [[study-aberdeen-1996-iss-internet-security-systems]]
 - Spending IS budget on security controls without understanding vulnerabilities or continuously monitoring is blindly throwing money away `[ps=4]` — [[study-aberdeen-1996-iss-internet-security-systems]]

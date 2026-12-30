@@ -26,6 +26,11 @@ prescience_obs_count: 25
 
 # Best Practices in Sales and Operations Planning
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.78 of 5 on 9 scored claims, scored by the earlier method
+
 > This June 2005 benchmark report examines sales and operations planning (S&OP) practices, presenting six best-practice-leader case studies (including Bedoukian Research, Campbell Soup, and Centillium Communications) that illustrate successful S&OP strategies, technology deployments, and lessons learned. It positions dynamic S&OP as the key process for managing risk and profitability amid market uncertainty.
 
 

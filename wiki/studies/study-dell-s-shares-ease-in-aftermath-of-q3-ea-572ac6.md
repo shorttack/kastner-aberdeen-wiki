@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell's shares ease in aftermath of Q3 earnings report
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell reported 21 percent growth in third-quarter profit, earning $677 million (26 cents a share) on revenue of $10.6 billion, meeting analyst consensus estimates. Despite the results, Dell shares fell 40 cents to close at $35.24 amid a broad tech selloff. CEO Michael Dell guided fiscal fourth-quarter earnings to 28 cents a share on revenue of $11.5 billion, above consensus forecasts, while the company highlighted strong enterprise server and services growth alongside new consumer-electronics products.
 
 

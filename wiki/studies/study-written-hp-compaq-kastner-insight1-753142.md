@@ -26,6 +26,11 @@ prescience_obs_count: 10
 
 # The HP-Compaq Merger: If There's the Will, There's a Way
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.33 of 5 on 9 scored claims, scored against searched sources
+
 > Aberdeen Group analyst Peter Kastner examines the proposed HP-Compaq merger, highlighting customer concerns about product overlap, internal integration challenges, and the need for sustained outward focus on customers during the transition. The report identifies significant multidimensional product-integration decisions across server, Unix, and services lines, and argues that the combined company must clearly articulate its value proposition to avoid losing ground to Dell, IBM, and Sun. Aberdeen concludes that timely customer communications, sales force retraining, and quality marketing programs are critical to merger success.
 
 

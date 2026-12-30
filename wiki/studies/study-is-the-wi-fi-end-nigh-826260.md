@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Is the Wi-Fi End Nigh?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Discusses a report by Aberdeen Group analyst Peter Kastner warning that increasing Wi-Fi interference from proliferating access points, Intel's Centrino push, and consumer wireless devices could degrade the wireless experience. Kastner argues that the limited number of 802.11b/g channels causes signal collisions and throughput degradation, and suggests solutions including migration to 802.11a, smart antennas, or regulatory expansion of the 2.4 GHz band.
 
 

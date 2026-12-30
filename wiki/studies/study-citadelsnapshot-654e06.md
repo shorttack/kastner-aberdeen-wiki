@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Citadel Security Software, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling Citadel Security Software, covering company facts, markets, product lines, partnerships, and key executives in the security/vulnerability management space.
 
 

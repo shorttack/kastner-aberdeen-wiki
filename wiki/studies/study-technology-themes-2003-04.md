@@ -27,6 +27,11 @@ prescience_obs_count: 40
 # IT Technology Themes and Trends
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.95 of 5 on 19 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.85 over 39 usable obs -> high [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Imperito Networks, Inc. — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Imperito Networks, a privately held supplier of secure remote access management solutions for client PCs. It covers the SafeSecure Access product family, investors, partnerships, management team, and related Aberdeen research on VPN provisioning and managed security services.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Propagating Best Practices across Manufacturing Networks
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This benchmark survey, led by analyst Jane Biddle in 1Q06, examines how manufacturers propagate best practices across distributed manufacturing networks. It benchmarks methods and technologies used to spread operational improvements across multiple sites.
 
 

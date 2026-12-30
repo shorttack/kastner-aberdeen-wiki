@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # E2open Broadens Supply Chain Capabilities, Expands Discrete Manufacturing Industries Served
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > A Market Alert analyzing E2open's expansion of its on-demand supply chain and supplier relationship management platform beyond electronics manufacturing into other discrete manufacturing segments, along with new Technology Performance Guarantees. It details E2open's eight newly pre-configured business process templates (order management, inventory management, logistics visibility, etc.) and provides recommendations for which manufacturers should or should not consider the vendor.
 
 

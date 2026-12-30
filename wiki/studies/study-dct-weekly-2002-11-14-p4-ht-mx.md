@@ -26,6 +26,11 @@ prescience_obs_count: 10
 
 # PC Deals Special: Pentium 4 with HyperThreading
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 4 scored claims and at least 5 are needed
+
 > Intel's Pentium 4 at 3.06 GHz with Hyper-Threading technology arrived November 14, 2002. Kastner explains HT technology mechanics, assesses its performance benefit (80-90% improvement vs. 50% GHz increase alone), and forecasts that 3.06 GHz HT machines will reach the $1,350 price band by April 1, 2003. Custom-configured HT computers from Dell, HP, and Gateway featured.
 
 

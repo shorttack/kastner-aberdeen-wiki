@@ -11,10 +11,10 @@ vendor: "W3C"
 era: "1998-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'XML is a standard-current W3C technology. Widely used in configuration files, data exchange, and web services. Not growing for new APIs (JSON preferred) but remains broadly deployed.', 'source': 'https://www.w3.org/XML/'}"
-occurrence_count: 12
+occurrence_count: 14
 prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 10
+prescience_obs_count: 11
 ---
 
 # XML (Extensible Markup Language)
@@ -39,6 +39,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Aberdeen expects a common XML framework to reduce the time, cost, and expertise needed to integrate disparate applications. `[ps=3]` — [[study-microsoft-net-a-foundation-for-connected-a785bb]]
 - The future holds promise of eased application integration through adherence to XML standards, supported by the major suppliers. `[ps=3]` — [[study-oracle-middleware-fragment-5-d3d774]]
 - XML standardization (RosettaNet, OAGI) ascribed to by Microsoft, Oracle, SAP will prove invaluable to future ease of product integration. `[ps=3]` — [[study-oracle-wp-prod-6-a42b4b]]
 - XML standardization via RosettaNet/OAGI (adopted by Microsoft, Oracle, SAP) will prove invaluable to future integration ease. `[ps=3]` — [[study-oracleroiwhitepaperprod-7-bcf73f]]
@@ -49,6 +50,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - XML/web services became the dominant integration layer by 2001-2003 as predicted, with SOA frameworks solidifying by 2005-2008. The prediction that XML would underpin integration architectures was validated. `[ps=-1]` — [[study-oracleroiwhitepaperprod-7-bcf73f]]
 - This study analyzes Product Innovation and Engineering Research Channel: Research Agenda, November 2006 using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-product-innovation-snapshot-e17d47]]
 - This study analyzes xSides Corporation using Aberdeen Group research material and prepared extraction artifacts. `[ps=-1]` — [[study-xsidessnapshot-24bb47]]
+- Aberdeen anticipates that XML standards will also be adopted to facilitate communication between components across organizational boundaries. — [[study-distributed-components-building-blocks-f-35a04b]]
 - Aberdeen believes XML is the technology that will enable applications to incorporate data and functionality from third-party Web sites and applications. — [[study-iaa-7f9ede]]
 - Several procurement automation application suppliers have announced support for Extensible Markup Language (XML), a new data definition format that allows an application to recognize a document type, individual data fields, and specific data located within a document based on standard data tags. — [[study-v12n1-70fd0c]]
 - The use of XML for application integration is likely to reduce the effort and costs associated with establishing system-to-system interoperation both within the enterprise and between trading partners. — [[study-v12n1-70fd0c]]

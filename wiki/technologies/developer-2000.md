@@ -11,10 +11,10 @@ vendor: "Oracle"
 era: "1994-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy"
-occurrence_count: 1
-prescience_max: null
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Developer/2000
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges Developer/2000 worthy of attention for its broad development-tool range and support for leading-edge technologies, including Internet development. `[ps=5]` — [[study-february-march-1997-abstracts-01c9e3]]

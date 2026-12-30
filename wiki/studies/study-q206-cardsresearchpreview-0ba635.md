@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Corporate Payment Cards: More Value, Higher Savings
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview (May-June 2006) for an Aberdeen survey-based benchmark study, led by analysts Viktoriya Sadlovska and Lalig Musserian, examining why companies implement Purchasing, Travel, and Fleet corporate payment card programs, how Best-in-Class companies use them, and the resulting performance improvements.
 
 

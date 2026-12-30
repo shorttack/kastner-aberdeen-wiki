@@ -26,6 +26,11 @@ prescience_obs_count: 10
 
 # PC Deals Weekly Update: August 17, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.88 of 5 on 4 scored claims, scored against searched sources
+
 > Last week was a great time to customize a new desktop at www.dell.com. This week, Dimension desktop prices jolted upwards in some cases over $200. But this doesn't mean that other online retailers that allow customization have increased their prices.
 
 

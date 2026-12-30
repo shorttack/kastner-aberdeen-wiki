@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # The Security Spend Management Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Research preview for a planned Q4 2004 Aberdeen benchmark study correlating information security spending with business pressures and performance outcomes across company size, industry, and business function, aiming to identify best-in-class, industry-norm, and laggard spending patterns. Lead analyst: Jim Hurley.
 
 

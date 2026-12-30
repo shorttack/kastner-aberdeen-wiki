@@ -27,6 +27,11 @@ prescience_obs_count: 28
 # A Fault-Tolerant Transaction Processing Environment (Stratus/32, IEEE Database Engineering, June 1983)
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.68 over 28 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

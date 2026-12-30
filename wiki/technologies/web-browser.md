@@ -11,10 +11,10 @@ vendor: "Netscape/Microsoft"
 era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
-prescience_mean: 4.45
-prescience_obs_count: 14
+prescience_mean: 4.42
+prescience_obs_count: 15
 ---
 
 # Web Browser (Netscape Navigator / MSIE)
@@ -32,6 +32,7 @@ prescience_obs_count: 14
 - Thin-client Web browser as presentation layer enables application architecture that runs on servers and presents via browser — foundational framing for the next decade of enterprise apps. `[ps=5]` — [[study-ca-internet-app-dev-sales-training-1996-48db9c]]
 - Browsers must mature to accommodate dynamic portfolio analysis, not just static financial data `[ps=4]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
 - Aberdeen: as browsers mature, CEOs and high-level decision makers will mandate IS to build Web-enabled decision support `[ps=4]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
+- Aberdeen expects embedded systems in many enterprises to become network nodes managed centrally using a Web browser before long. `[ps=4]` — [[study-agranat-systems-promoting-the-idea-of-us-983a56]]
 - Thin-client Web browser (e.g., Netscape); WAN/LAN using TCP/IP; HTTP server; CGI scripts; firewall for enterprise-network privacy; application RDBMS. `[ps=4]` — [[study-ca-internet-app-dev-sales-training-1996-48db9c]]
 - Web application architecture (server-side app + browser presentation) became the dominant enterprise-app architecture by ~2001 and remains so. Kastner prediction verified. `[ps=4]` — [[study-ca-internet-app-dev-sales-training-1996-48db9c]]
 - Better integration with desktop applications (spreadsheets) required for power user adoption `[ps=3]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]

@@ -26,6 +26,11 @@ prescience_obs_count: 19
 
 # Spend Compliance Management: Implementing and Sustaining Supply Savings
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.12 of 5 on 8 scored claims, scored by the earlier method
+
 > Business Value Research Series report (Dec 2004) examining how enterprises implement and sustain negotiated procurement savings through spend compliance management. Reports that roughly 60% of enterprises struggle to implement negotiated savings and outlines strategies and technologies to close that gap.
 
 

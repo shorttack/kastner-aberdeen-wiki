@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Coping with the New Supply Chain Reality: Achieving Productivity, Flexibility, and Control
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This 2004 supply chain research agenda describes Aberdeen's planned studies addressing the growing complexity of global supply chains, including supplier and inventory management, outsourcing, logistics, compliance, manufacturing intelligence, and corporate performance management. It outlines the scope of upcoming research rather than presenting findings.
 
 

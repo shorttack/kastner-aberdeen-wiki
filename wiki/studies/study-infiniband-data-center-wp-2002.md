@@ -27,6 +27,11 @@ prescience_obs_count: 47
 # InfiniBand Architecture: Planning the Next-Generation Data Center
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.12 of 5 on 16 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.45 over 42 usable obs -> medium [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

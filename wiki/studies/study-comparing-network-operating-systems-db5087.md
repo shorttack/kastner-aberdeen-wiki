@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # Comparing Network Operating Systems
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.86 of 5 on 7 scored claims, scored against searched sources
+
 > Aberdeen Group slide deck comparing five network operating systems—Microsoft NT Server 4.0, Novell NetWare 4.11, IBM OS/2 Warp Server, Banyan Vines/ENS, and Digital PathWorks—across criteria including file and print services, application and database services, directory services, RAS, performance, remote services, and systems management. Each NOS is graded on a 1-to-5 scale with listed strengths and weaknesses, followed by Aberdeen's deployment recommendations. The deck also includes a diagram of multi-tier hardware and operating system architecture for the commercial and government sector.
 
 

@@ -27,6 +27,11 @@ prescience_obs_count: 22
 # Blyth's REN Architecture: A Prescription for IT Success
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.17 of 5 on 6 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.23 over 22 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

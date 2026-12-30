@@ -11,7 +11,7 @@ vendor: ""
 era: ""
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 5
+occurrence_count: 7
 prescience_max: 5.0
 prescience_mean: 2.8
 prescience_obs_count: 17
@@ -47,3 +47,5 @@ prescience_obs_count: 17
 - Teradata spun off from NCR as independent company in 2007; became publicly traded on NYSE `[ps=-1]` — [[study-safeway-damages-report-draft-b502f4]]
 - Walmart operated the world's largest Teradata system — Safeway benchmarked its DW ambitions against Walmart and Kroger `[ps=-1]` — [[study-safeway-damages-report-draft-b502f4]]
 - Teradata remains active as independent company in 2025; shifted to cloud (Teradata Vantage) but faces competition from Snowflake and Databricks `[ps=-1]` — [[study-safeway-damages-report-draft-b502f4]]
+- NCR Teradata is a scalable data warehouse engine designed for decision support. — [[study-ncr-deepening-customer-relationships-wit-7ddaa2]]
+- Aberdeen judges Teradata to be a leading high-end database running on Unix. — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]

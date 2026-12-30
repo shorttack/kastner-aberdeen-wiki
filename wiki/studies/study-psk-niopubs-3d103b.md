@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Peter S. Kastner -- EVP/CRO Biography, Publications List, and Career History
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This document presents Peter S. Kastner's professional biography as Aberdeen Group's Executive Vice President and Chief Research Officer, detailing his career from 1967 through 1999, including roles at Cornell University, PHI Computer Services (Wang subsidiary), Arthur D. Little, Prime Computer, Stratus Computer, Digital Equipment Corporation, and Aberdeen Group. It also records his ten-year publications list (1988-1998) of over 60 Aberdeen publications and lists speaking engagements on behalf of major IT companies.
 
 

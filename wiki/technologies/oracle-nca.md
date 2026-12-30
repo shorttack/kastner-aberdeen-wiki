@@ -11,7 +11,7 @@ vendor: "Oracle Corporation"
 era: "1996-2001"
 lifecycle_at_study: "declining"
 lifecycle_current: "discontinued"
-occurrence_count: 6
+occurrence_count: 8
 prescience_max: 4.0
 prescience_mean: 2.86
 prescience_obs_count: 23

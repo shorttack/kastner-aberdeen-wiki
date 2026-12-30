@@ -11,10 +11,10 @@ vendor: ""
 era: ""
 lifecycle_at_study: ""
 lifecycle_current: "end-of-life"
-occurrence_count: 2
+occurrence_count: 1
 prescience_max: -1.0
 prescience_mean: null
-prescience_obs_count: 3
+prescience_obs_count: 1
 ---
 
 # HP MPE/iX
@@ -25,5 +25,3 @@ prescience_obs_count: 3
 ## Top observations
 
 - No significant penalty between OS choices `[ps=-1]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
--  `[ps=-1]` — [[study-hptpc92-2fd423]]
--  `[ps=-1]` — [[study-hptpc92-2fd423]]

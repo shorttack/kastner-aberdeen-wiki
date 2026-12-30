@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # SOA is hard to do, Aberdeen finds
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen Group analyst Peter S. Kastner reports on research from over a thousand companies showing that SOA adoption is proving difficult in practice, with application integration costs consuming roughly 40 percent of IT budgets. Kastner notes that many IT departments lack the skills to build a complete SOA infrastructure and often resort to composite applications as a stopgap, though some organizations, particularly in banking, are making meaningful progress by consolidating thousands of legacy applications into a smaller set of governed services.
 
 

@@ -11,7 +11,7 @@ sector: "Internet Software / e-Commerce"
 status: "dissolved"
 successor: "unknown"
 years_active: "1990s-2000s"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 8
@@ -32,3 +32,4 @@ prescience_obs_count: 8
 - Real-time transaction processing interoperation between web-based sales channel and legacy systems `[ps=-1]` — [[study-spaceworks-ordermanager-d51dab]]
 - SpaceWorks shut down operations abruptly in May 2001 after fifth round of financing failed to materialize `[ps=-1]` — [[study-spaceworks-ordermanager-d51dab]]
 - Product functionality and pricing positions it for mid-to-large sized organizations and Commerce Service Providers offering hosting `[ps=-1]` — [[study-spaceworks-ordermanager-d51dab]]
+- SpaceWorks' OrderManager provides support for both ends of the supply chain. — [[study-spaceworks-ordermanager-provides-support-72b820]]

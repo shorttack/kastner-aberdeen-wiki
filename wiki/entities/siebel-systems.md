@@ -11,10 +11,10 @@ sector: "Enterprise Software / CRM"
 status: "dissolved"
 successor: "Oracle Corporation (acquired 2006 for $5.8B)"
 years_active: "1993-2006"
-occurrence_count: 21
+occurrence_count: 26
 prescience_max: 5.0
-prescience_mean: 3.58
-prescience_obs_count: 43
+prescience_mean: 3.61
+prescience_obs_count: 51
 ---
 
 # Siebel Systems, Inc.
@@ -48,18 +48,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Siebel's solutions appropriate for firms selling directly or through indirect channels; ideal for large multi-national firms with multiple distribution channels `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - Aberdeen expects Siebel to capitalize on ability to help forward-looking organizations increase revenues while driving down costs in growing CIS market `[ps=5]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - Siebel will face serious challenge from web-native startups but retains near-term dominance `[ps=5]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
+- Aberdeen judges that Siebel has the products and technology to help achieve its goal of connecting suppliers, channel partners, and customers. `[ps=5]` — [[study-siebel-systems-internet-strategy-transla-fe85a3]]
 - Three elements driving rapid growth: robust N-tiered architecture; partner-leveraged business model; rapid application development methodology `[ps=4]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - Aberdeen expects Siebel-Microsoft relationship will increase in value for both companies throughout 1997 `[ps=4]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - Enterprise-grade sales force automation and customer service/support `[ps=4]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
+- The Siebel Systems Internet strategy was presented as translating into higher client revenues and profits. `[ps=4]` — [[study-profiles-1996-6fcaf9]]
+- Aberdeen judges Siebel’s advanced architecture and application-development techniques to be its market advantage. `[ps=4]` — [[study-siebel-systems-internet-strategy-transla-fe85a3]]
 - Dominant single supplier at enterprise tier `[ps=3]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
+- Siebel Systems' sales force automation application is described as easy to use and rich in product and competitive analysis information. `[ps=3]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
+- Aberdeen expects customers to be able to access Siebel Sales Enterprise directly over the Internet, with sales costs declining and sales cycles shortening. `[ps=3]` — [[study-siebel-systems-internet-strategy-transla-fe85a3]]
+- Aberdeen judges that Siebel’s vision of Internet-enabled sales and marketing applications meets user organizations’ demanding needs. `[ps=3]` — [[study-siebel-systems-internet-strategy-transla-fe85a3]]
 - 45% CRM market share at peak `[ps=1]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
 - #1 CRM vendor globally `[ps=1]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
 - Acquired by Oracle September 2005 for $5.85B `[ps=1]` — [[study-2003-peoplesoft-gains-crm-market-momentum-b4b610]]
 - Leading SFA vendor; profiled as dominant supplier of sales force automation software `[ps=0]` — [[study-1997-cis-report-ba825e]]
 - Siebel Systems has over 214 employees `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel 1997 revenue rose to $120 million `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel 1998 revenue rose 89% to $391.5 million; net income rose 135% to $55.7 million `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel revenue surpassed $1 billion mark in 2000; named fastest-growing US company by Fortune magazine in 1999 `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel Enterprise Applications built on N-tiered client-server architecture; supports Windows and Windows NT clients; Unix and Windows NT servers; Oracle, Sybase, Informix and MS SQL Server databases `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel Enterprise Applications written in Microsoft Visual C++ and MFC; object-oriented design `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
-- Siebel announced Version 3.0 in January 1997 with enhanced customization via Siebel Tools; remote software distribution; Application Upgrader; CTI integration `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]

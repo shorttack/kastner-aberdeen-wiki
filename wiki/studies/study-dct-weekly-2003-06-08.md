@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # PC Deals Weekly Update: June 8, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > The retail world calls this time of year the "Dads and Grads" season. It's the last holiday on which retailers count to get them through the slow summer months until "Back to School" shopping frenzy beings in August. Surprisingly (to us, anyways), retailers do not seem to be giving desktops much attention.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Akonix Systems: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This vendor snapshot profiles Akonix Systems, a privately held security software provider whose Akonix L7 Gateway product mitigates risk from rogue Internet protocols such as instant messaging and peer-to-peer file sharing. It describes the company's products, leadership, and relevant prior Aberdeen research and analysis from 2001–2002.
 
 

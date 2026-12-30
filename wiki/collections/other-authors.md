@@ -3,14 +3,14 @@ title: "other-authors"
 slug: "collection-other-authors"
 page_type: collection
 tier: 1
-study_count: 486
+study_count: 477
 ---
 
 
 # other-authors
 
 
-**486** studies, ~4196 entity refs, ~3210 tech refs, ~8189 observations.
+**477** studies, ~4132 entity refs, ~3168 tech refs, ~8219 observations.
 
 
 ```dataview

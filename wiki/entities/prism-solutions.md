@@ -11,7 +11,7 @@ sector: "data-transformation"
 status: "Deferred Review"
 successor: "Evolutionary Technologies International"
 years_active: "Deferred Review"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 18
@@ -57,3 +57,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Prism stock crashed from $35 to $2; acquired by Ardent for $42M (fire sale) in Jan 1999 `[ps=-1]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
 - Unix/NT data marts; Unix-based departmental marts/warehouses; full enterprise warehouses `[ps=-1]` — [[study-1997-dw-competitive-advantage-through-pr-b307c7]]
 - Data transformation specialists (Prism Solutions et al.) provide critical ETL capabilities; short-term consulting engagements with suppliers a viable jump-start strategy `[ps=-1]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
+- Prism's metadata-driven software is presented as a way to build, manage, access, refresh, and scale data warehouses and data marts as business conditions change. — [[study-december-1996-january-1997-abstracts-a52163]]

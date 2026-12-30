@@ -27,6 +27,11 @@ prescience_obs_count: 21
 # Hewlett-Packard V-Class: Providing Enterprise Customers With the Power Path They Need
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.48 over 21 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

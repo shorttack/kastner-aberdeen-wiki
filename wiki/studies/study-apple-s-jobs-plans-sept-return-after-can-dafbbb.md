@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Apple's Jobs plans Sept. return after cancer surgery
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Apple Computer CEO Steve Jobs disclosed in an email to employees that he underwent surgery to remove a cancerous islet cell neuroendocrine tumor from his pancreas and expects a full recovery. Jobs said he would take time off in August and return in September, with Timothy Cook running Apple and Ed Catmull leading Pixar in his absence. Apple shares fell 76 cents to $31.58 and Pixar fell 42 cents to $67.82 on the news.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # The Best Path to ILM Is Through Pools of Storage
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > Aberdeen Group executive white paper (May 2004), underwritten by Maxtor Corporation, arguing that the best near-term path to information life cycle management (ILM) is a logical four-pool storage model: online (OLTP/high-activity DSS on FC/SCSI), midline (capacity-oriented enterprise-class ATA disk for active fixed/reference and compliance data at ~25% of FC/SCSI cost), nearline (disk-to-disk-to-tape backup), and offline (offsite tape for disaster recovery). Aberdeen projects ~45% annual compounded storage growth, notes midline storage at roughly $9/GB versus ~$30/GB for FC/SCSI arrays, and prescribes a six-step, five-year migration toward ILM, concluding that cross-application enterprise-wide ILM software is three to five years away (major deployments expected by ~2008).
 
 

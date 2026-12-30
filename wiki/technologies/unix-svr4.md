@@ -11,7 +11,7 @@ vendor: "AT&T USL"
 era: "1989-1990s"
 lifecycle_at_study: "mainstream-rising"
 lifecycle_current: "obsolete-as-svr4-mature-into-solaris-aix-hpux"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -25,3 +25,4 @@ prescience_obs_count: 1
 ## Top observations
 
 - UNIX System V Release 4 across System 3000 family `[ps=0]` — [[study-ncr-system-3000-model-3550-brochure-1992-b15aed]]
+- Plans call for NCR’s enterprise RAS capabilities from UNIX SVR4 MP-RAS to be incorporated into Solaris. — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]

@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: January 19, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > It's getting on to February. Intel has not changed microprocessor prices since November. As a result, we have not seen much of a downward trend in high-end configurations, such as the 2.8 GHz machines.
 
 

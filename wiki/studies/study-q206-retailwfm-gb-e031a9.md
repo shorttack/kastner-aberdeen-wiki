@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Workforce Management Strategies for Retailers: Leveraging Advanced Workforce Automation to Gain the Competitive Edge
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > A research preview (May 2006) for an Aberdeen study, led by analyst Gregory Belkin, building on a 2005 benchmark report to examine how mid-size retailers can move from manual workforce scheduling (used by 42% of retailers) to automated workforce management to improve efficiency and ROI.
 
 

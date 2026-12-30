@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # PC Deals Weekly Update: April 13, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 4 scored claims, scored against searched sources
+
 > Spring Cleaning It's spring. Dell is cutting prices. All is status quo?
 
 

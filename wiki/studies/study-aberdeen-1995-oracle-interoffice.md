@@ -27,6 +27,11 @@ prescience_obs_count: 54
 # Oracle InterOffice: Helping IS Deploy Solutions to Business Partners and Customers Over the Internet
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.05 of 5 on 10 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.40 over 52 usable obs (2 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

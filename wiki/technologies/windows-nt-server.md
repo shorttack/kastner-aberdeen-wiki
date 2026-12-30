@@ -13,8 +13,8 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "discontinued"
 occurrence_count: 20
 prescience_max: 5.0
-prescience_mean: 3.5
-prescience_obs_count: 47
+prescience_mean: 3.47
+prescience_obs_count: 45
 ---
 
 # Windows NT Server 4.0 Enterprise Edition
@@ -42,8 +42,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - NT-based systems will begin to close sales gap vs Unix for mid-tier application servers within 24 months; will at least equal unit sales in workgroup `[ps=4]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
 - Will NOT slow RISC/Unix for business-critical apps `[ps=4]` — [[study-aberdeen-1996-risc-unix-market]]
 - gaining market share in mission-critical `[ps=4]` — [[study-marathon-d186ab]]
-- NT Server's growing role in enterprise and decline of other suppliers making IS decisions urgent `[ps=4]` — [[study-mockup~1-ca8fde]]
-- Many NT servers ostensibly look alike (same fundamental hardware running Windows NT Server); IS decision makers finding tremendous differences in robustness `[ps=4]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
+- Many NT servers ostensibly look alike (same fundamental hardware running Windows NT Server); IS decision makers finding tremendous differences in robustness `[ps=4]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
 - IS decision makers sought single standard OS platform across hardware; reduced management complexity `[ps=3.5]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
 - NT is now considered data mart platform-of-choice; suppliers formerly Unix-focused have tuned for NT; NT has driven down data mart prices `[ps=3.5]` — [[study-dssune~1-cbf6e3]]
 - parallel_not_replacement `[ps=3]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
@@ -57,3 +56,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Scale towards glass house in 1997; challenge: gaining trust of IT executives for enterprise-class computing `[ps=3]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
 - NT scalability limits beyond 4-way are not engineering-based but are a deliberate market economics decision by Microsoft `[ps=2.5]` — [[study-aberdeen-1996-digital-debunks-ntsmp-scalability-myth]]
 - $4+ billion annual revenue (Unicenter TNG at $1B run rate = ~25% of total) `[ps=0]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
+- 38000 (top 14 = ~50% of revenue) `[ps=0]` — [[study-1998as400-1-146289]]

@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Enterprise Talent Management: Hiring Right, Hiring Smart
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This benchmark study, conducted with the Human Capital Institute and led by analyst Katherine Jones in 1Q05, examines the maturity of enterprise hiring automation and talent management practices. It benchmarks how organizations use technology to improve hiring effectiveness and outcomes.
 
 

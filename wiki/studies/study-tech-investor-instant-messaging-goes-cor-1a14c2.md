@@ -27,6 +27,11 @@ prescience_obs_count: 6
 # Tech Investor: Instant Messaging goes corporate
 
 
+## Overall prescience
+
+- **Overall verdict:** high, set by hand
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.17 over 6 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

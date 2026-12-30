@@ -26,6 +26,11 @@ prescience_obs_count: 24
 
 # Internet Procurement Automation Looks Like a Winner
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.75 of 5 on 12 scored claims, scored by the earlier method
+
 > This Aberdeen Group Market View reports on a November 1998 survey of early adopters of Internet-based MRO (Maintenance, Repair, and Operations) procurement automation, identifying six key benefit streams including reduced prices, lower administrative costs, shorter fulfillment cycles, and improved control over off-contract purchasing. The document argues that Internet technologies will prove most valuable for supply chain management and corporate procurement rather than retail e-commerce, and notes that MRO purchasing typically accounts for 30–35% of manufacturer expenditures yet remains largely unautomated. It identifies two areas needing future improvement: virtual catalog content management and integration with internal and external business systems.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # PC Deals Weekly Update: March 23, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > In PC Deals, the $1200 and $1400 price categories, previously hot spots for deals, have diminished to sparse pickings. Concurrently, a new group of systems has boomed in the over $1600 range. What does this all mean?
 
 

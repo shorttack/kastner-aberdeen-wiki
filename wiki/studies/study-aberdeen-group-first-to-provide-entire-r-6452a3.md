@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group First to Provide Entire Research Collection Online; Aberdeen Publications Online Offers More than 400 Publications
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen Group, a Boston-based IT consulting and market strategy firm, announced the launch of Aberdeen Publications Online, making its entire collection of more than 400 research publications available online. The service uses digital rights management technology provided by Reciprocal, Inc. to allow customers to search, purchase, and download individual research reports, white papers, profiles, viewpoints, and impacts. The press release includes quotes from chairman John R. Logan, senior VP Hugh Bishop, Reciprocal president John Schwartz, and chief research officer Peter S. Kastner describing the new distribution model.
 
 

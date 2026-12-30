@@ -27,6 +27,11 @@ prescience_obs_count: 17
 # Cabletron and Ipsilon: Linking SecureFast Architecture and IP Switching
 
 
+## Overall prescience
+
+- **Overall verdict:** low, average 2.75 of 5 on 4 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.47 over 17 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 9
 
 # Customer Intelligence 2005–2006: Managing, Analyzing and Applying Customer Intelligence for Profitable Growth
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.17 of 5 on 6 scored claims, scored by the earlier method
+
 > Research preview describing a planned series of four quarterly Aberdeen studies (2005–2006) on customer intelligence practices, covering how enterprises manage, analyze, and apply customer data for profitable growth. Outlines topics, audience, and lead analyst Leslie Ament rather than presenting completed benchmark findings.
 
 

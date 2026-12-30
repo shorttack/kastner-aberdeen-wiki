@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Planning and Advanced Analytics Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This 2005 Aberdeen Group document is a research agenda/calendar listing planned Planning and Advanced Analytics studies from 3Q05 through 4Q06, organized by document type (Major Studies, Business Value Reports, Technology Strategy Briefs, Mid Market Briefs, Enterprise Strategy Briefs, Thought Leadership Briefs, CPG Sector Briefs). It is a listing of upcoming topics rather than a completed study with findings.
 
 

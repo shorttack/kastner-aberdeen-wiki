@@ -26,6 +26,11 @@ prescience_obs_count: 63
 
 # The Clicks to Customers Benchmark Report: The Real ROI in B2C eCommerce
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.81 of 5 on 8 scored claims, scored against searched sources
+
 > This January 2007 benchmark report examines ROI expectations and measurement practices among B2C online retailers, finding nearly 50% describe online sales as essential to company success and 21% expect ROI from online tools within weeks. It highlights that 29% of companies admit they don't measure ROI as much as they should, and identifies predetermined ROI measurement as a key differentiator for the most profitable online merchants.
 
 

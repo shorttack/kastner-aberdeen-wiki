@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # ADL Public Safety / 911 CAD Systems: Boston, Philadelphia, Minneapolis, Aurora, and St. Petersburg (1973-1979)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Kastner's role at Arthur D. Little Systems (ADLS) on the federally-funded LEAA-grant 911 computer-aided dispatch (CAD) systems built in the 1970s. ADLS designed a fault-tolerant dual-Data-General-Eclipse minicomputer dispatch architecture first deployed in Boston, then migrated to Philadelphia, Minneapolis, and Aurora CO. As vendor support manager, Kastner led hardware configuration, procurement, burn-in, and installation for all four cities. He separately led ADL's design of the St. Petersburg FL 911 dispatch on the city's IBM 370/135 with CICS, recommending and modifying the Hampton Roads VA dispatch system for transfer.
 
 

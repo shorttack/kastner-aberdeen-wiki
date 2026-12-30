@@ -11,10 +11,10 @@ sector: ""
 status: "acquired"
 successor: ""
 years_active: ""
-occurrence_count: 4
+occurrence_count: 7
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 11
+prescience_obs_count: 12
 ---
 
 # Intersolv Inc.
@@ -32,8 +32,12 @@ prescience_obs_count: 11
 - Aberdeen believes that the Virtual Data Warehouse's principle differentiation is its ability to share its metadata layer with other ODBC-compliant tools, unlike competitors whose metadata layers are tool-specific. `[ps=4]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
 - Profiled as strong Y2K tools provider `[ps=0]` — [[study-1998-y2k-report-f512fb]]
 - Intersolv Inc. introduced the Virtual Data Warehouse on October 2, 1995. `[ps=0]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
+- Aberdeen advises IS buyers to expect Allegris to help with related enterprise solutions, rapid Internet customer-interface delivery, and adoption of new development processes. `[ps=0]` — [[study-abstracts-june-july-1996-f1ef46]]
 - Aberdeen predicted by end of the decade (by 2000) most enterprises would use some form of complex decision support to develop better understanding of customers `[ps=-1]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
 - Aberdeen believed metadata-driven Virtual Data Warehouse approach can help some organizations eliminate need for physical departmental data warehouse `[ps=-1]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
 - Virtual/federated data access gained traction in 2000s as data virtualization (Composite Software, Denodo); physical data warehouses also proliferated. Both approaches coexist. Intersolv was acquired by Micro Focus for $534M in 1998; DataDirect ODBC technology survived as Progress DataDirect. Virtual warehouse concept evolved into data virtualization and later data fabric. `[ps=-1]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
 - Aberdeen predicted rapid re-stratification of query/reporting marketplace making room for Intersolv to occupy high-end query and reporting tool slot `[ps=-1]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
 - Intersolv was acquired by Micro Focus for $534M in June 1998 before achieving high-end market leadership. The combined entity was renamed Merant. DataDirect ODBC technology continued; business intelligence market consolidated around Cognos (IBM), Business Objects (SAP), and Microsoft. Intersolv's prediction did not materialize as independent entity. `[ps=-1]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
+- Intersolv created a separately purchasable Year 2000 services suite, and SWAT2000 was designed to reduce risk through a low entry price point, early results, and specific objectives. — [[study-intersolv-and-the-millennium-solution-30aa45]]
+- INTERSOLV would conduct Year 2000 renovation from inventory through re-implementation and testing. — [[study-strategic-industry-alliance-forms-to-dri-cb97d6]]
+- INTERSOLV’s Gary Wright said demand for solutions delivering tangible results had not lessened as the Year 2000 deadline approached. — [[study-strategic-industry-alliance-forms-to-dri-cb97d6]]

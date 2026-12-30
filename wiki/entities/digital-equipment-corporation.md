@@ -11,10 +11,10 @@ sector: "computer-hardware-software-services"
 status: "dissolved"
 successor: "Compaq (1998); HP (2002)"
 years_active: "1957-1998"
-occurrence_count: 153
+occurrence_count: 161
 prescience_max: 5.0
-prescience_mean: 3.69
-prescience_obs_count: 541
+prescience_mean: 3.63
+prescience_obs_count: 535
 ---
 
 # Digital Equipment Corporation (DEC)
@@ -82,4 +82,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - High-end 64-bit Unix for decision-support, data warehouses; 32-bit NT not expected to compete in 64-bit market for several years `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
 - Premier client/server environment: Intel for commercial desktop/low-end servers; Alpha for high-performance technical and commercial desktops and application servers `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
 - DEC sold to Compaq Computer in 1998 for $9.6B — the consolidation Kastner predicted in 1989 WSJ quote (Honeywell Bull article) extended to DEC `[ps=5]` — [[study-boston-globe-dec-steul-cfo-resigns-1994-4013c6]]
-- Aberdeen recommends that Digital PathWorks should be used only for large Digital installations as an upgrade, with a strategy to move over the next several years. `[ps=5]` — [[study-comparing-network-operating-systems-db5087]]
+- Aberdeen judges that Digital’s company-wide commitment and resources support its stated role in safely deploying NT and Exchange in enterprises of any size. `[ps=5]` — [[study-bringing-nt-and-exchange-to-the-enterpri-746e85]]

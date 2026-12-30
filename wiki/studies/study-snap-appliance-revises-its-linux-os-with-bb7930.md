@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Snap Appliance revises its Linux OS with NDMP, S2S, iSCSI
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Snap Appliance, the storage products division of Adaptec, has revised GuardianOS 3.1, the embedded Linux operating system powering its Snap Server line of network-attached storage devices. The update adds support for NDMP for enterprise backup and recovery, an optional S2S Synchronization v2 module for asynchronous byte-level data replication over WANs, and enhanced iSCSI support with compatibility with multiple initiators from Microsoft, Red Hat, Sun, Adaptec, and Intel. The new Snap Server 18000 (30TB, ~$140,000) is announced alongside the OS update, and upgrades from v3.0 are free to existing customers.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Creating Demand: Aberdeen Solutions & Licensing Options
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group sales collateral document (dated 2006 in the source) describing licensing/service options for solution providers seeking to create demand, including Research Study Sponsorship, Business Value Research (BVR) Series, Private Access Content Syndication, and Aberdeen Research Syndication Licensing, each with service descriptions and deliverables.
 
 

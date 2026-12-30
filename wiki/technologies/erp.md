@@ -13,8 +13,8 @@ lifecycle_at_study: "current"
 lifecycle_current: "dominant"
 occurrence_count: 107
 prescience_max: 5.0
-prescience_mean: 3.88
-prescience_obs_count: 1587
+prescience_mean: 3.89
+prescience_obs_count: 1584
 ---
 
 # Enterprise Resource Planning (ERP)
@@ -59,7 +59,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - |||**Before**|**After**|| |---|---|---|---|---| ||**Spend under management**|40%|55%|| ||**Requisition-to-PO costs**|$63.20|$32.28|| ||**Requisition-to-PO time**|12.4 days|3.2 days|| `[ps=5]` — [[study-e-proc-tech-rb-vc-ab-3778-7525d9]]
 - Shortage of qualified ERP consultants `[ps=5]` — [[study-erppsp~1-31f088]]
 - Three-way split: integrated architecture vs. best-of-breed vs. hybrid `[ps=5]` — [[study-erpv2p~1-b15573]]
+- Aberdeen says Infrastructure Management financial management should integrate with legacy financial-accounting and ERP applications. `[ps=5]` — [[study-infrastructure-management-a-compelling-e-46e5b6]]
 - Not surprisingly, mainframe users were in general reluctant to migrate existing applications to Itanium or “rip and replace” to Itanium-based systems (see Figure 2). `[ps=5]` — [[study-intelitaniummfewp1[1]-773ea2]]
 - Best-in-Class (BIC) merchants distinguish themselves from the “others” (Average & Laggard merchants) through channel integration in three key areas: CRM, Merchandising & Inventory, and Data Management. `[ps=5]` — [[study-ra-21stcen-3863-65fedd]]
 - However, retailers should not be misled – acquiring technology alone will not elevate a company to Best-in-Class. `[ps=5]` — [[study-ra-21stcen-3863-65fedd]]
-- Best-in-Class findings in this report clearly show that customers can and will be won or lost based on differentiated value offerings based on service innovation and consumer need. `[ps=5]` — [[study-ra-21stcen-3863-65fedd]]

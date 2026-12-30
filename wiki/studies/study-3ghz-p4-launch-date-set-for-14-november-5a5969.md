@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # 3GHz P4 launch date set for 14 November
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel's Pentium 4 processor was set to reach 3.06GHz on 14 November 2002, becoming the first desktop processor to include hyperthreading technology previously found in Xeon server chips. PC Advisor's own tests of a 3.06GHz Pentium 4 PC showed strong video encoding and gaming performance but less impressive WorldBench results, with the chip scoring better with hyperthreading turned off. The article notes that software developers will need to write code that genuinely exploits hyperthreading to realise its full potential.
 
 

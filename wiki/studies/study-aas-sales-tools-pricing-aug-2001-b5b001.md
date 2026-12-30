@@ -27,6 +27,11 @@ prescience_obs_count: 29
 # Aberdeen AAS Sales Tools, Proposals, and Pricing Economics (August 2001): Repricing Memo, Client Profile Template, Impact Proposal, Market Knowledge Proposal Template, and Consulting Revenue Analysis
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.90 over 29 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

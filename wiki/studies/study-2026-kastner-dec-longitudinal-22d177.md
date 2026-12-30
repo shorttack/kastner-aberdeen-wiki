@@ -27,6 +27,11 @@ prescience_obs_count: 79
 # Digital Equipment Corporation Longitudinal Study, 1985-Present
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.22 of 5 on 23 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.05 over 19 usable obs (2 prefiltered, 58 pending) -> high; 58 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

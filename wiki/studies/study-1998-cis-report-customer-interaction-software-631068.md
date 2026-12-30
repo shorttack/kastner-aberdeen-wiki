@@ -27,6 +27,11 @@ prescience_obs_count: 18
 # Managing Customers with Next-Generation Software Applications: 1998 Edition (CIS Report)
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.30 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.61 over 18 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

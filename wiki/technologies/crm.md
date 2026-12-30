@@ -11,10 +11,10 @@ vendor: "multi-vendor"
 era: "1995-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'CRM is a core enterprise software category. Salesforce, Microsoft Dynamics, HubSpot dominate. Market growing with AI integration.', 'source': 'pre-verified'}"
-occurrence_count: 47
+occurrence_count: 50
 prescience_max: 5.0
-prescience_mean: 4.12
-prescience_obs_count: 373
+prescience_mean: 4.14
+prescience_obs_count: 374
 ---
 
 # Customer Relationship Management (CRM)
@@ -51,11 +51,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Looking at the best-in-class companies however, one can find that there are many choices when it comes to finding ways to turn the contact center into a profit center beyond simple cost-economy. `[ps=5]` — [[study-callcenteroptimization-researchreport-rk-3503-0ea8b5]]
 - Thus, firms in these industries should constantly strive to improve their organizations. (Figure 7). `[ps=5]` — [[study-callcenteroptimization-researchreport-rk-3503-0ea8b5]]
 - √ Best-in-class companies utilize both **operational BI and predictive analytics** to better understand and respond to high value customers. `[ps=5]` — [[study-ci-factoids-188ee5]]
+- Aberdeen judges that meeting customer-management challenges requires deeply integrated technologies that can be installed relatively quickly and will have to be malleable enough to support business-process changes. `[ps=5]` — [[study-epiphany-data-mart-driven-applications-f-3d0a30]]
 - Best-in-class retailers are increasingly turning to technology to solve this conundrum by extending customer touch points out into the body of the store, and across the internet. `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
 - In essence, retailers are caught in a tug of war between becoming high touch vs. high efficiency (see Figure 1). `[ps=5]` — [[study-ra-pointsofservice-pr-2858-838bf8]]
 - The net result is that Best-in-class retailers have a sharper understanding of customer/product behaviors. `[ps=5]` — [[study-rr-businessintelligencecustmgmt-gb-3697-5bf0f4]]
 - Comparing their own priorities to those of Best in Class retailers can provide valuable insight into performance improvement opportunities. `[ps=5]` — [[study-rr-businessintelligencecustmgmt-gb-3697-5bf0f4]]
 - But for Best in Class retailers, the focus of BI should not be limited to these specific niches of the enterprise. `[ps=5]` — [[study-rr-businessintelligencecustmgmt-gb-3697-5bf0f4]]
+- Aberdeen judges that most CRM systems rely on multiple, often poorly integrated technologies grafted onto existing enterprise structures. `[ps=4.5]` — [[study-epiphany-data-mart-driven-applications-f-3d0a30]]
 - |**Applying Customer**|| |---|---| |**Intelligence**|| |**_Success Strategies for_**|In Q4 2005, Aberdeen surveyed hundreds of enterprises to benchmark| |**_Leveraging Customer_**|how Customer Intelligence is extracted, managed, analyzed and applied| |**_Intelligence Q1 2006_**|toward profitable growth and found dramatic room for improvement.| ||Aberdeen research revealed that 74% of the best-in-c `[ps=4]` — [[study-2006-researchpreviewci-f551f1]]
-- Best-in-class companies enjoy a performance advantage over their peers in understanding not only who their customers are, but what type of relationship their customers want with them (Figure i). `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]
-- Best in class companies demonstrate proficiency in multiple marketing capabilities, which directly impact their greater-than-average performance. `[ps=4]` — [[study-2007-ra-cmo-smemme-la-3607-eff289]]

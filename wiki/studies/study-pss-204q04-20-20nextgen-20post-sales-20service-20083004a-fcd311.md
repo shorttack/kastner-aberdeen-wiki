@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Next Generation Post-Sales Service: Maximizing Self-Service Solutions for Improved Revenue, Profitability, and Cash Flow
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview describing a planned Aberdeen survey-based benchmark study (targeted for 4Q04, led by analyst Mark Vigoroso) examining how post-sales service organizations are adopting self-service and remote diagnostic/intelligent device management (IDM) tools to reduce in-person service calls and improve revenue, profitability, and cash flow.
 
 

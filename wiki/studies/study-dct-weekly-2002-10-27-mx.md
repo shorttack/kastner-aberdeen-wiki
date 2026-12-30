@@ -26,6 +26,11 @@ prescience_obs_count: 15
 
 # PC Deals Weekly Update: October 27, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > The retail ad circulars are back after a two-week hiatus. No notable price cuts emerged this week, although many price increases appeared. Retailers and manufacturers should be gearing up for the holiday season; Compaq custom configurations migrated to hpshopping.com following HP-Compaq merger, and Dell reversed prior week's pricing trend.
 
 

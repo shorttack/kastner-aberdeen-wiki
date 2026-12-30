@@ -11,10 +11,10 @@ vendor: "HP / Andover Working Group"
 era: "1996-2002"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 1
-prescience_max: 4.0
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 8
+prescience_obs_count: 9
 ---
 
 # Enterprise Communication Framework (ECF)
@@ -24,6 +24,7 @@ prescience_obs_count: 8
 
 ## Top observations
 
+- Aberdeen believes HP's Andover Working Group will help make healthcare standardization a reality. `[ps=5]` — [[study-aberdeen-abstracts-2-96-3-96-42cd49]]
 - Transcends common interoperability interests; two highly influential groups consolidated vision and technical specs for standardization `[ps=4]` — [[study-aberdeen-1997-hp-andover-working-group]]
 - Industry support and actual standardization development efforts rarely aligned so succinctly in traditionally fragmented healthcare market `[ps=4]` — [[study-aberdeen-1997-hp-andover-working-group]]
 - AWG Enterprise Communicators will bring application interoperability closer to reality than ever before `[ps=4]` — [[study-aberdeen-1997-hp-andover-working-group]]

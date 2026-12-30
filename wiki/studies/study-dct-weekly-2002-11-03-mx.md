@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # PC Deals Weekly Update: November 3, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.67 of 5 on 3 scored claims, scored against searched sources
+
 > AMD ruled the retail ads this week with an abundance of Athlon machines at great prices, winning the $600, $750, and $900 price categories. Kastner identifies $1,050 as the sweet spot where additional spend yields significant processor upgrades from Celeron/AMD to Intel P4.
 
 

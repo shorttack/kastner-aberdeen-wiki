@@ -11,10 +11,10 @@ sector: "PC/Server Hardware"
 status: "acquired"
 successor: "Acer Inc. (acquired October 2007, $710M); Gateway brand discontinued ~2011"
 years_active: "1985-2007"
-occurrence_count: 102
+occurrence_count: 101
 prescience_max: 5.0
 prescience_mean: 3.71
-prescience_obs_count: 66
+prescience_obs_count: 65
 ---
 
 # Gateway, Inc.

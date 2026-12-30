@@ -3,14 +3,14 @@ title: "aberdeen-group-inc"
 slug: "collection-aberdeen-group-inc"
 page_type: collection
 tier: 1
-study_count: 29
+study_count: 28
 ---
 
 
 # aberdeen-group-inc
 
 
-**29** studies, ~626 entity refs, ~416 tech refs, ~673 observations.
+**28** studies, ~620 entity refs, ~411 tech refs, ~663 observations.
 
 
 ```dataview

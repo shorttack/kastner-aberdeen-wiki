@@ -11,7 +11,7 @@ vendor: "IBM Corporation"
 era: "1987-1995"
 lifecycle_at_study: "vendor-strategy"
 lifecycle_current: "abandoned"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 1.0
 prescience_mean: null
 prescience_obs_count: 5
@@ -31,3 +31,4 @@ prescience_obs_count: 5
 -  `[ps=-1]` — [[study-10ibmiss-f66945]]
 - IBM SAA described as 'still undelivered' in February 1992; Sapiens modularity fulfills what SAA promised `[ps=-1]` — [[study-1992-sapiens-and-metadata-0608b6]]
 - No clear client-server path despite 1987 promises; did not fulfill vision `[ps=-1]` — [[study-nti-9-mainframe-role-1993-77fc40]]
+- Major suppliers crafted frameworks to convey vision and order to cross-platform enterprise implementations, with IBM's Systems Application Architecture given as an example. — [[study-sunconnect-a-framework-for-enterprise-in-224c90]]

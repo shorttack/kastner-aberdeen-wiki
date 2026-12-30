@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Informix Crafts Web Architecture
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Informix Software introduced its Universal Web Architecture, a software environment for developing Web applications that work with its OnLine Dynamic Server, Illustra, and forthcoming Universal Server object-relational database. New products include JWorks, a Java-based development tool, and Universal Web Connect middleware. The architecture stores all data, application logic, HTML, graphics, audio, and video in the database rather than the Web server's file system, enabling intelligent Web sites that generate personalized pages.
 
 

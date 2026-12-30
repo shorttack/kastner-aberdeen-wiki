@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "1993-2000"
 lifecycle_at_study: "scaling-challenged"
 lifecycle_current: "legacy-superseded"
-occurrence_count: 4
-prescience_max: 5.0
+occurrence_count: 5
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 6
+prescience_obs_count: 3
 ---
 
 # Microsoft Windows NT
@@ -26,9 +26,8 @@ prescience_obs_count: 6
 
 ## Top observations
 
-- Not a panacea from desktop to enterprise, particularly for Fortune 500 complex environments `[ps=5]` — [[study-ntscaling-07177f]]
-- NT will be better in 1998 than it is now `[ps=5]` — [[study-ntscaling-07177f]]
-- Best suited to departmental applications only `[ps=3]` — [[study-ntscaling-07177f]]
+- Aberdeen judges that taking NT beyond the workgroup and department generally requires many servers and a complicated architecture that makes key administrative goals exceptionally difficult. `[ps=4]` — [[study-sun-microsystems-project-cascade-nt-inte-6a06df]]
+- Aberdeen argues that NT alone will be limited in its ability to handle large-scale enterprise architectures in the next few years. `[ps=4]` — [[study-sun-microsystems-project-cascade-nt-inte-6a06df]]
 - By 1994: MS-NT, IBM Big Pink, Solaris replace 1991's MS-DOS/OS/2/Unix triad on desktop `[ps=2]` — [[study-aberdeen-trends-90s-logan-1991-648c68]]
-- unknown `[ps=0]` — [[study-ntscaling-07177f]]
-- Considerable difficulty finding sites with more than a few hundred users `[ps=-1]` — [[study-ntscaling-07177f]]
+- Aberdeen's case studies found that none of the large-scale enterprises studied had achieved a full enterprise implementation of Windows NT. — [[study-sun-microsystems-project-cascade-nt-inte-6a06df]]
+- Aberdeen's case studies found one enterprise implementing NT across the enterprise used an average of one server for every four end users. — [[study-sun-microsystems-project-cascade-nt-inte-6a06df]]

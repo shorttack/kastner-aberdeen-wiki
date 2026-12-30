@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Field Service Optimization – Part 2: Synchronizing Supply and Demand in Real Time
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This benchmark study, led by analyst Mark Vigoroso in 1Q05, examines technologies and practices for optimizing field service operations by synchronizing supply and demand in real time. It is the second installment in Aberdeen's field service optimization research series.
 
 

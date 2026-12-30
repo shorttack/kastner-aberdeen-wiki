@@ -11,7 +11,7 @@ sector: "Technology Media / Publishing"
 status: "renamed"
 successor: "Part of IDG/Foundry (IDG acquired by Blackstone 2017; digital brand continues under Foundry/IDG Communications)"
 years_active: "1967-present"
-occurrence_count: 13
+occurrence_count: 14
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -37,3 +37,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - Ad appears in Computerworld — the dominant IT trade weekly in 1981 `[ps=0]` — [[study-stratus-fault-tolerant-revolution-ad-198-797e0e]]
 - Kastner remembers his August 2004 Computerworld article as an advertorial and recalls that Computerworld knew of the sponsorship. Published copies class it as opinion and do not mention Maxtor. — [[study-2026-kastner-maxtor-midline-storage]]
+- A ComputerWorld customer survey found that systems suppliers made up 4 out of 5 of the top providers of systems integration services. — [[study-the-midrange-legacy-system-paradox-f86fcd]]

@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Workforce Optimization Benchmark Study in Retail: From Product Management to People Management
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This research preview describes an upcoming Aberdeen benchmark study on workforce optimization in retail, examining the shift from product-centric to people-centric management practices. Dr. Katherine Jones is named as lead analyst for the study.
 
 

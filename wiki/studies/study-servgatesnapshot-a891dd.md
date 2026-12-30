@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # ServGate Technologies, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling ServGate Technologies, Inc., a privately held network security appliance supplier with more than 95 employees. It covers products such as the SG2000L/H multigigabit security appliances, EdgeForce integrated security appliances, and the SG100 telecommuter appliance, technology partnerships (Allied Telesyn, Extreme Networks, McAfee, SafeNet, Websense, Intel), and leadership team.
 
 

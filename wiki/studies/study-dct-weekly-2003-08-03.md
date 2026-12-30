@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # PC Deals Weekly Update: August 3, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 3 scored claims, scored against searched sources
+
 > A lot more deals appeared in this week's flyers from Best Buy and Circuit City, finally hailing the back-to-school buying frenzy. While HP, Sony, and eMachines all had multiple bundled offers, Compaq only had one desktop deal. We noticed an increase in Compaq's pricing on customized desktops at www.hpshopping.com, especially on Compaq monitors.
 
 

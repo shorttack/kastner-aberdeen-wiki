@@ -11,10 +11,10 @@ sector: "industry-analysis"
 status: "active"
 successor: "Deferred Review"
 years_active: "1979-present"
-occurrence_count: 19
+occurrence_count: 18
 prescience_max: 5.0
-prescience_mean: 4.22
-prescience_obs_count: 14
+prescience_mean: 4.25
+prescience_obs_count: 13
 ---
 
 # Gartner, Inc.
@@ -26,7 +26,7 @@ prescience_obs_count: 14
 
 Gartner, Inc. is an active industry-analysis firm operating from 1979 to the present [Status, Years]. In 1998, the company was characterized as a giant attempting to cover all IT issues, with its primary buyers being everyone in IT ([[study-wsj-tech-watching-analyst-industry-1998-002531|OBS-010]]). That same year, forecasts indicated that revenue for U.S. computer-industry research firms would rise approximately 28% to $3 billion ([[study-wsj-tech-watching-analyst-industry-1998-002531|OBS-001]]). By 1997, Gartner reported revenue of $511.2 million, representing a 30% year-over-year increase, and employed 550 analysts based in Stamford, Connecticut ([[study-wsj-tech-watching-analyst-industry-1998-002531|OBS-002]]).
 
-The firm has issued various market assessments and predictions regarding hardware and software trends. In 2002, Gartner characterized the state of the U.S. PC market as a respite rather than a turning point ([[study-rbj-pc-reseller-slump-psk-2002-07-05-9cb170|OBS-006]]). Regarding the broader industry, analysts stated in 2001 that future sustained high-growth rates were improbable without a major shift ([[study-dct-personal-it-forecast-research-2001|OBS-029]]). In 2003, Gartner estimated that small form factor PC shipments, which stood at 1.2 million units that year ([[study-usatoday-reuters-small-pcs-form-factor-2-5ffca5|OBS-003]]), were expected to soar to 32.1 million units by 2008 ([[study-small-is-huge-in-pcs-these-days-blog-arc-655851|OBS-002]]) ([[study-usatoday-reuters-small-pcs-form-factor-2-5ffca5|OBS-004]]).
+The firm has issued various market assessments and predictions regarding hardware and software trends. In 2002, Gartner characterized the state of the U.S. PC market as a respite rather than a turning point ([[study-rbj-pc-reseller-slump-psk-2002-07-05-9cb170|OBS-006]]). Regarding the broader industry, analysts stated in 2001 that future sustained high-growth rates were improbable without a major shift ([[study-dct-personal-it-forecast-research-2001|OBS-029]]). In 2003, Gartner estimated that small form factor PC shipments, which stood at 1.2 million units that year ([[study-usatoday-reuters-small-pcs-form-factor-2-5ffca5|OBS-003]]), were expected to soar to 32.1 million units by 2008 ([[study-usatoday-reuters-small-pcs-form-factor-2-5ffca5|OBS-002]]) ([[study-usatoday-reuters-small-pcs-form-factor-2-5ffca5|OBS-004]]).
 
 Gartner analysts, including Martin Reynolds, provided specific commentary on processor performance and security. Reynolds noted that memory bandwidth, rather than raw processing speed, was key to the Opteron's performance in Photoshop, while also highlighting that Apple's value extended beyond pure processor speed ([[study-technology-news-hardware-amd-beats-apple-5399ec|OBS-006]]). He described the Opteron as a price-performance story, offering significant capability for the cost ([[study-technology-news-hardware-amd-s-opteron-a-ecf5a9|OBS-005]]). Reynolds further predicted that a major processor cycle would serve as the basis for most PCs for the next two years and become the mainstream platform within a year ([[study-technology-news-hardware-intel-ships-gra-47f656|OBS-004]]).
 
@@ -42,7 +42,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Gartner's Martin Reynolds: 'It's a price-performance story. When you get an Opteron box, you get a lot of capability for what you pay, so it's just cost-effective.' `[ps=5]` — [[study-technology-news-hardware-amd-s-opteron-a-ecf5a9]]
 - Gartner's Martin Reynolds: It's going to be incredibly expensive to redesign chips. By building chip features that are not yet enabled, IBM still can cost-effectively create the chips while OEM customers customize them. Intel ships 150 million processors a year that are largely the same; it's at the other end of the spectrum. `[ps=5]` — [[study-technology-news-hardware-ibm-opens-custo-7fdf18]]
 - Consider it a respite, not a turning point for the U.S. PC market `[ps=4]` — [[study-rbj-pc-reseller-slump-psk-2002-07-05-9cb170]]
-- Gartner estimated that shipment volume of small PCs is expected to soar to 32.1 million units by 2008, from a scant 1.2 million units shipped in 2003. `[ps=4]` — [[study-small-is-huge-in-pcs-these-days-blog-arc-655851]]
 - Gartner's Martin Reynolds: memory bandwidth rather than raw processing speed delivered Opteron's Photoshop win; Apple's value is well beyond pure processor speed. `[ps=4]` — [[study-technology-news-hardware-amd-beats-apple-5399ec]]
 - Gartner's Martin Reynolds: the enhanced security features with XP SP2 are likely to help cut down on the spread of worms such as the recent Sasser outbreak — across the board from both AMD and Intel. `[ps=4]` — [[study-technology-news-hardware-amd-makes-athlo-214a36]]
 - Gartner's Martin Reynolds: This is a major cycle rather than a minor cycle. This is a big cycle and it provides the platform headroom for new processors. It will be the basis of most PCs for the next two years; will represent the mainstream platform in a year's time. `[ps=4]` — [[study-technology-news-hardware-intel-ships-gra-47f656]]

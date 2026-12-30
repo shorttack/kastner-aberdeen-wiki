@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Digital Consumer Technology Supplier List (2002)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen's four-category taxonomy of the Digital Consumer Technology (DCT) supplier landscape as of early 2002, spanning PCs & peripherals, networks & automation, applications & services, and leisure & entertainment. Catalogs 150+ named suppliers organized by the analytical framework used in Aberdeen's DCT tracking program.
 
 

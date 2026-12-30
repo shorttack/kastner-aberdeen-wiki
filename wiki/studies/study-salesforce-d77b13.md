@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # salesforce.com
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling salesforce.com, founded by Marc Benioff in 1999 to deliver hosted enterprise CRM applications. It covers the company's product suite (Sales Force Automation, Marketing Automation, Customer Service, Reporting & Analysis), financial highlights (roughly $24.5 million in 2001 revenue, projected $55 million in 2002), leadership team, and partnerships, along with a list of related Aberdeen research reports.
 
 

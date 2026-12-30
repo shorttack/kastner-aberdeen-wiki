@@ -24,7 +24,7 @@ prescience_obs_count: 4
 
 ## Top observations
 
-- IS decision makers looking for leading-edge HATP servers would be well-served to evaluate NCR's NT services for transaction-intensive NT applications `[ps=4]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
-- Processing power — NCR distinguishable from Compaq HP and IBM `[ps=3]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
-- Applications focus — NCR distinguishable in transaction-intensive application support `[ps=3]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
-- Service/support availability — NCR distinguishable from competitors `[ps=3]` — [[study-ncr-bringing-highly-available-nt-ecb055]]
+- IS decision makers looking for leading-edge HATP servers would be well-served to evaluate NCR's NT services for transaction-intensive NT applications `[ps=4]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
+- Processing power — NCR distinguishable from Compaq HP and IBM `[ps=3]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
+- Applications focus — NCR distinguishable in transaction-intensive application support `[ps=3]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
+- Service/support availability — NCR distinguishable from competitors `[ps=3]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]

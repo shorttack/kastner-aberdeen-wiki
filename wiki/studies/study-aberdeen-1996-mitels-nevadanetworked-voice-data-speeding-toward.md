@@ -27,6 +27,11 @@ prescience_obs_count: 22
 # Mitel's NeVaDa (Networked Voice and Data) – Speeding Toward Convergence
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 8 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.43 over 21 usable obs (0 prefiltered, 1 pending) -> medium; 1 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

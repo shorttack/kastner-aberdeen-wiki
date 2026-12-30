@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # PC Deals Script: August 24-31, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 3 scored claims, scored against searched sources
+
 > Radio/broadcast Q&A script (Brian and Peter) for Aberdeen's PC Deals segment, week of August 27 2002. Covers back-to-school market trends: P4 2.53 GHz on radar, 2.26 GHz under $900, Compaq leads with P4 2.0A under $750 / 2.26 GHz under $800, technology shift from 1.8 GHz baseline, RDRAM vs DDR divergence, Intel expected high-end 2.8 GHz chip announcement, Gateway all-in-one debut, and Compaq 6000T buy of the week.
 
 

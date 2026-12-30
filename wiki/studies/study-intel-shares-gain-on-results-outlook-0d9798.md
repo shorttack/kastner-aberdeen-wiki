@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel shares gain on results, outlook
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel reported first-quarter net income of $915 million (14 cents per share) on revenue of $6.75 billion, beating analyst expectations, and its shares rose 5 percent. The company forecast second-quarter sales of $6.4–7 billion with a gross margin of 48–52 percent, citing strong desktop processor sales offsetting a decline in flash-memory operations. CFO Andy Bryant expressed cautious optimism about a potential recovery, while analysts noted ongoing global economic uncertainty as a risk.
 
 

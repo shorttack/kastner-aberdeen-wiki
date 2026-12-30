@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The Sell Side — Driving Revenue Growth
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This 2004 research agenda outlines Aberdeen's planned sell-side studies on driving revenue growth through technology-enabled customer relationship strategies. Planned topics include sales effectiveness, proactive contact-center service, marketing analytics, sell-side channel management, outsourcing the customer relationship, and integrated multichannel selling.
 
 

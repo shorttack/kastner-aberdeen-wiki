@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Strategic e-Sourcing: A Framework for Competitive Advantage
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Strategic e-Sourcing: A Framework for Competitive Advantage using Aberdeen Group research material and prepared extraction artifacts.
 
 

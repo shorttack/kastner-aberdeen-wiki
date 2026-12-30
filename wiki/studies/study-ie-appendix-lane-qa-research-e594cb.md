@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Research Findings: The Role of Professional Services Suppliers' Internal Quality Assurance Organizations in Large-scale Systems Integration Engagements
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Comprehensive comparative study of internal QA programs at eight major IT professional services firms: Ernst & Young, CSC, KPMG, Deloitte Consulting, Keane, EDS, PricewaterhouseCoopers, and Andersen Consulting. Based on telephone interviews with QA practice leaders and document review. Concludes that Andersen Consulting's QA standards and practices were equal to or above industry norms.
 
 

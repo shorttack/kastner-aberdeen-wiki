@@ -27,6 +27,11 @@ prescience_obs_count: 20
 # AS/400 And NT Server — IBM and Microsoft Working Together To Comprehensively Meet Real User Requirements
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.29 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.68 over 19 usable obs (0 prefiltered, 1 pending) -> high; 1 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

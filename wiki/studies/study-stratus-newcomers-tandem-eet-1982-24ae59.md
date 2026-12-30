@@ -27,6 +27,11 @@ prescience_obs_count: 10
 # Newcomers Invade Fault-Tolerant Field, But Tandem Has Big Lead — Electronic Engineering Times, 24 May 1982 (PSK quoted)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.25 of 5 on 4 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.20 over 10 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

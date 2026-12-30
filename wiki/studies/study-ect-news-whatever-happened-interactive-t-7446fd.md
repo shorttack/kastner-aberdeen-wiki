@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # Whatever Happened to Interactive TV?
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.17 of 5 on 3 scored claims, scored against searched sources
+
 > E-Commerce Times reporter Lou Hirsh examines why interactive TV (ITV) failed to materialize as a mass-market category circa 2002. Aberdeen Group chief research officer Peter Kastner argues consumer time and dollars have shifted to broadband Internet and that interactive gaming from Microsoft and Sony will not require a TV set. Kastner predicts ITV capabilities must be built into future TV sets because consumers won't pay extra for set-top hardware on existing TVs.
 
 

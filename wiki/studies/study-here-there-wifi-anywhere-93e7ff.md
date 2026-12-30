@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Here, There, WiFi Anywhere
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > The Washington Post explores the growing problem of WiFi interference in urban areas as wireless access point adoption surges. The article cites analyst Peter Kastner's warning that the boom in WiFi hardware sales relative to available airspace could cause wireless traffic jams, and explains how overlapping networks on the 802.11b standard degrade performance. It notes that experts recommend using only three of the eleven available channels to minimize interference.
 
 

@@ -27,6 +27,11 @@ prescience_obs_count: 3
 # Crossroads Ad 2 (1997): Process Wear for Enterprise Applications
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.17 of 5 on 3 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.60 over 5 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

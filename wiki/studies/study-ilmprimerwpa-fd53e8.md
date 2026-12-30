@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Information Life Cycle Management
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Information Life Cycle Management using Aberdeen Group research material and prepared extraction artifacts.
 
 

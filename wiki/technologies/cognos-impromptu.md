@@ -11,7 +11,7 @@ vendor: "Cognos Corp."
 era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,6 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Cognos had installed more than 700,000 seats of Impromptu and PowerPlay. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Cognos’s current Impromptu version did not support stored procedures, which could increase administration costs and query load times. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Cognos officials said Impromptu would support stored procedures in early 1999. — [[study-cognos-an-architecture-for-business-inte-1243f6]]

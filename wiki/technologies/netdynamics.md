@@ -11,7 +11,7 @@ vendor: "Spider Technologies"
 era: "1995-1999"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 13
@@ -37,3 +37,4 @@ prescience_obs_count: 13
 - Committing a sizable portion of next-generation client/server applications to NetDynamics and Java `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Acquired by Sun Microsystems July 1998 for approximately $160-170M in stock; NetDynamics became Sun Application Server `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - Load balancing across multiple database servers from multiple vendors; SQL-based native interfaces to all major RDBMSs `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
+- NetDynamics connects Web applications to several relational databases and ODBC-compliant databases without requiring knowledge of specified programming languages. — [[study-abstracts-august-september-1996-0ce36d]]

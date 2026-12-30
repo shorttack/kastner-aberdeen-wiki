@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Best Practices in Online Services Procurement (OSP)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Best Practices in Online Services Procurement (OSP) using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -11,10 +11,10 @@ sector: "Application Development Tools"
 status: "acquired"
 successor: "Sun Microsystems (1999), then Oracle (2010)"
 years_active: "1991-1999"
-occurrence_count: 11
+occurrence_count: 13
 prescience_max: 4.0
-prescience_mean: 3.57
-prescience_obs_count: 25
+prescience_mean: 3.62
+prescience_obs_count: 26
 ---
 
 # Forte Software Inc.
@@ -43,6 +43,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - advanced `[ps=4]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - outstanding example; repartitions and rebundles components online transparently with Commercial Messaging `[ps=4]` — [[study-aberdeen-1995-commercial-messaging]]
 - Forte, Dynasty, Seer Technologies; best for very complex and very data-intensive new applications with multiple suppliers' databases `[ps=4]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
+- Aberdeen judges Forte's development products particularly suitable for organizations handling architectural change, rapid growth, complex distributed systems, or mission-critical performance needs. `[ps=4]` — [[study-abstracts-june-july-1996-f1ef46]]
 - Successful high-end enterprise distributed computing ADE; weathered client-server to Java transition well; needs more Internet and component development support `[ps=4]` — [[study-develo~1-d25652]]
 - viable/growing `[ps=3]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - strong `[ps=2]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
@@ -58,4 +59,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - FRTE `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - well-integrated `[ps=0]` — [[study-1997-forte-enterprise-development-enviro-a07cf9]]
 - acquired by Sun Microsystems 1999; then Oracle 2010; Forte CADE discontinued `[ps=0]` — [[study-aberdeen-1995-commercial-messaging]]
-- All-in-one solution; used successfully but lacks openness of Persistence; does not support pure object programming model `[ps=0]` — [[study-aberdeen-1996-live-object-caching-high-performance]]

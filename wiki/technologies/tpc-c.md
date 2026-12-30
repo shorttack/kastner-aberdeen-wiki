@@ -11,10 +11,10 @@ vendor: "Transaction Processing Performance Council"
 era: "1992-present"
 lifecycle_at_study: "dominant"
 lifecycle_current: "TPC-C benchmark still used for OLTP performance measurement"
-occurrence_count: 32
+occurrence_count: 35
 prescience_max: 5.0
 prescience_mean: 3.7
-prescience_obs_count: 27
+prescience_obs_count: 28
 ---
 
 # TPC-C OLTP benchmark

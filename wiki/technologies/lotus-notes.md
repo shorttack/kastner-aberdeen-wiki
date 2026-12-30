@@ -11,10 +11,10 @@ vendor: "Lotus Development Corporation"
 era: "1989-present"
 lifecycle_at_study: "evolved"
 lifecycle_current: "Acquired by IBM 1995; evolved through IBM Lotus Notes to HCL Notes after HCL Technologies acquired the product line from IBM in 2019."
-occurrence_count: 18
+occurrence_count: 19
 prescience_max: 5.0
 prescience_mean: 4.5
-prescience_obs_count: 20
+prescience_obs_count: 21
 ---
 
 # Lotus Notes / Domino
@@ -55,6 +55,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - ~$1 billion `[ps=0]` — [[study-aberdeen-1995-commercial-messaging]]
 - acquired by IBM for $3.5 billion in 1995 `[ps=0]` — [[study-aberdeen-1995-commercial-messaging]]
 - provides replication support between Notes and DB2 via ODBC interface `[ps=0]` — [[study-aberdeen-1995-ibm-db2-common-server]]
+- Aberdeen judges that Intell Agent Control's Notes development and architecture combine application functionality with groupware and distributed computing capabilities. `[ps=0]` — [[study-intellagent-control-101137]]
 - Sold by IBM to HCL for $1.8B; lost collaboration market to Microsoft 365 `[ps=-1]` — [[study-1997-ibm-extended-transaction-systems-fa-0369fa]]
 - Notes-based system providing immediate secure access to high-risk patient data `[ps=-1]` — [[study-1997-ibm-s-solution-centric-global-healt-7a073f]]
 - Lotus Notes Release 5 expected end of 1997 to further blur distinction between Notes and Domino; anticipated as significant enhancement `[ps=-1]` — [[study-1997-the-business-value-of-applications-hosting-e92e09]]
@@ -62,4 +63,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - IBM planned close integration of Lotus Notes (then being incorporated into IBM) with DB2, building on NotesPump ODBC replication announced at study time `[ps=-1]` — [[study-aberdeen-1995-ibm-db2-common-server]]
 - IBM acquired Lotus in June 1995 for $3.5B; Notes and DB2 integration deepened through late 1990s. Lotus Domino 5.0 (1999) provided tighter database integration. However Notes market share was eventually eroded by Microsoft Exchange. Product continues as HCL Notes after IBM sold to HCLSoftware in 2019. `[ps=-1]` — [[study-aberdeen-1995-ibm-db2-common-server]]
 - IBM sold more Notes licenses in first 6 months of ownership than Lotus had in previous 6 years; Domino Notes (internet version) extends value `[ps=-1]` — [[study-aberdeen-1996-ibm-transformation-business-machines-information-service]]
-- New departmental computing metaphor; message-passing and LAN-based technologies for multi-user apps `[ps=-1]` — [[study-nti-12-client-server-goals-1993-15a519]]

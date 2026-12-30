@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # ePresence Incorporated
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling ePresence Incorporated, a publicly traded professional services firm focused on security, access, and identity management consulting, with about 200 employees and $68 million in fiscal 2001 revenue. Covers markets, services, partnerships, and executives led by CEO Bill Ferry.
 
 

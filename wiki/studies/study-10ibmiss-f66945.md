@@ -27,6 +27,11 @@ prescience_obs_count: 30
 # Ten Issues for IBM Mainframe MIS Executives
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.33 of 5 on 3 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.00 over 7 usable obs (23 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

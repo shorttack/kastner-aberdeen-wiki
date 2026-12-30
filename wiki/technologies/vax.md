@@ -11,7 +11,7 @@ vendor: "Digital Equipment Corporation"
 era: "1977-1998"
 lifecycle_at_study: "growing"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 12
@@ -36,3 +36,4 @@ prescience_obs_count: 12
 - 50% per annum `[ps=0]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
 - <10% `[ps=0]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
 - Acquired by Compaq for $9.6 billion in June 1998 `[ps=0]` — [[study-dec-mgmt-memo-v7n5-state-of-company-1988-6a9954]]
+- DEC ranked #1 in the cited survey of systems integration providers. — [[study-the-midrange-legacy-system-paradox-f86fcd]]

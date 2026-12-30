@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Vertical Solutions, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A one-page Aberdeen Group vendor snapshot on Vertical Solutions, Inc. (VSI), a Cincinnati-based CRM and customer-service technology provider whose PowerHelp Millennium product serves call centers, outsourcers, and industrial/manufacturing clients such as ABB. It notes VSI's industry awards and 2003 company/financial facts.
 
 

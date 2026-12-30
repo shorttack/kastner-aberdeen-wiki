@@ -11,7 +11,7 @@ sector: "PSA-software"
 status: "dissolved"
 successor: ""
 years_active: "1997-2003"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Augeo Software presents Intelligent Planner as enabling services professionals to scope, plan, staff, and manage an engagement portfolio across its life cycle. — [[study-intelligent-planner-a-professional-servi-fb876a]]
+- Augeo Software presents Intelligent Planner as resulting in more profitable and efficient organizations with satisfied clients. — [[study-intelligent-planner-a-professional-servi-fb876a]]

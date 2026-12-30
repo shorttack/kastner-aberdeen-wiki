@@ -27,6 +27,11 @@ prescience_obs_count: 7
 # Boston Globe — Wang Labs Q1 turnaround (Jeffrey Krasner; PSK Aberdeen Group quoted, 1990-10)
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.57 over 7 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

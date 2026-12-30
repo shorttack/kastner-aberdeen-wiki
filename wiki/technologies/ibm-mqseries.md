@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 6
+occurrence_count: 7
 prescience_max: 5.0
 prescience_mean: 4.29
 prescience_obs_count: 18
@@ -48,3 +48,4 @@ prescience_obs_count: 18
 - Unix, AS/400, MVS/ESA, Tandem; Windows/DOS client; Windows 95 and NT upcoming; TCP/IP, SNA, NetBIOS, DECnet simultaneous `[ps=-1]` — [[study-aberdeen-1995-commercial-messaging]]
 - renamed IBM MQ; remained active enterprise messaging platform for 30+ years `[ps=-1]` — [[study-aberdeen-1995-commercial-messaging]]
 - IBM MQSeries did achieve dominant enterprise messaging position; renamed IBM MQ in 2014; still a top enterprise messaging platform in 2026 `[ps=-1]` — [[study-aberdeen-1995-commercial-messaging]]
+- Sapiens, Seer Technologies, Cognos, and other ISVs are integrating their products with IBM technologies including Lotus, Tivoli, and MQSeries. — [[study-making-windows-nt-enterprise-ready-ibms-b64ac2]]

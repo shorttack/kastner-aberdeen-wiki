@@ -26,6 +26,11 @@ prescience_obs_count: 32
 
 # The 2006 CPO’s Summit: Technology and Services Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 3 scored claims, scored against searched sources
+
 > This study analyzes The 2006 CPO’s Summit: Technology and Services Benchmark Report using Aberdeen Group research material and prepared extraction artifacts.
 
 

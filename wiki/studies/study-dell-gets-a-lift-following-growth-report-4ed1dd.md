@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell gets a lift following growth report
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell reported fiscal second-quarter profit of $621 million ($621M), or 24 cents a share, on sales of $9.78 billion, meeting Wall Street forecasts, with growth driven by servers, storage systems, and global markets. The stock rose 95 cents to close at $32.34. Analysts generally praised the results but noted potential pressure from lower component costs, while Dell projected third-quarter profit of 26 cents a share on sales of $10.5 billion.
 
 

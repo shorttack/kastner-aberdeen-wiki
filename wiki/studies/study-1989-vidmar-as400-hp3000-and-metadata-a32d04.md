@@ -27,6 +27,11 @@ prescience_obs_count: 20
 # IBM AS/400 vs. HP 3000 Marketplace Analysis for Stanley-Vidmar
 
 
+## Overall prescience
+
+- **Overall verdict:** low, average 2.50 of 5 on 4 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.61 over 18 usable obs (0 prefiltered, 2 pending) -> high; 2 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

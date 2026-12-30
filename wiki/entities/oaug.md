@@ -11,10 +11,10 @@ sector: "enterprise-software"
 status: "active"
 successor: "Quest (merged with IOUG)"
 years_active: "1990-present"
-occurrence_count: 3
-prescience_max: 0.0
+occurrence_count: 2
+prescience_max: null
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 0
 ---
 
 # Oracle Applications Users Group (OAUG)
@@ -24,4 +24,3 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- San Diego `[ps=0]` — [[study-2002-a-kinder-gentler-larry-ellison-oracle-presents-new-cb69fb]]

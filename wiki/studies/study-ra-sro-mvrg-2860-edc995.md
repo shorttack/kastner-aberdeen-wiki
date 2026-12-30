@@ -26,6 +26,11 @@ prescience_obs_count: 22
 
 # The Field Service Scheduling & Routing Optimization Solution Selection Report
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.70 of 5 on 10 scored claims, scored by the earlier method
+
 > This study analyzes The Field Service Scheduling & Routing Optimization Solution Selection Report using Aberdeen Group research material and prepared extraction artifacts.
 
 

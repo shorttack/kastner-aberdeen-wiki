@@ -27,6 +27,11 @@ prescience_obs_count: 10
 # PCs, NCs, and NetPCs — Where Do We Go From Here? (CA Acapulco CIO Conference 1997)
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 5.00 of 5 on 3 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.43 over 7 usable obs (0 prefiltered, 3 pending) -> high; 3 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

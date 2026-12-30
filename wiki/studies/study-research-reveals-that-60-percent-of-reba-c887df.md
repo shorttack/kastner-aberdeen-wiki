@@ -27,6 +27,11 @@ prescience_obs_count: 7
 # Research Reveals That 60 Percent of Rebates Are Not Redeemed
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, set by hand
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.71 over 7 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

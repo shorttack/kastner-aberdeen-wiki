@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Category Spend Management: Services Procurement Trends and Strategies in Europe
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Thin, forward-looking research preview for a planned Q4 2004 Aberdeen study on services procurement trends and strategies in Europe, led by analyst Christa Degnan. Describes intended research approach rather than completed findings.
 
 

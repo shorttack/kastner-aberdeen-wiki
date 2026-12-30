@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # E-Procurement Success Strategies: A Benchmark Study
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Thin, forward-looking research preview for a planned Q4 2004 Aberdeen study on e-procurement success strategies, led by analyst Tim Minahan. Describes the intended benchmark methodology and objectives rather than presenting completed findings.
 
 

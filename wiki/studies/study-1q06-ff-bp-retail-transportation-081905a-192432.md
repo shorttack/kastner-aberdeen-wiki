@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Best Practices in Retail Transportation
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This case-study-based best-practices report, led by analyst Beth Enslow in 1Q06, is a companion to Aberdeen's 'New Strategies for Transportation Management' report. It profiles retail organizations' transportation management practices to identify best-in-class approaches.
 
 

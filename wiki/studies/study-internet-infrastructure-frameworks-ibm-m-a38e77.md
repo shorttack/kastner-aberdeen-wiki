@@ -26,6 +26,11 @@ prescience_obs_count: 16
 
 # Internet Infrastructure Frameworks: IBM, Microsoft, Netscape & Sun
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.97 of 5 on 16 scored claims, scored against searched sources
+
 > Aberdeen Group presentation slide deck examining the business need for internet infrastructure in the enterprise, proposing a model for virtual corporate structures connected via extranets using LDAP and SSL. It reviews competing vendor implementations from IBM, Microsoft, Netscape, and Sun, discussing Java-based offerings, Enterprise JavaBeans portability, and the gap between portable applications and true interoperability between applications across vendor platforms.
 
 

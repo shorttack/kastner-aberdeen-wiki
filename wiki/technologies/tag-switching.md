@@ -11,7 +11,7 @@ vendor: "Cisco Systems"
 era: "1997-1999"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 6
@@ -30,3 +30,4 @@ prescience_obs_count: 6
 - Cisco's Tag Switching evolved into MPLS (Multi-Protocol Label Switching); MPLS RFC 3031 ratified January 2001; MPLS became the dominant carrier backbone and VPN protocol; still fundamental to carrier networks as of 2026 `[ps=-1]` — [[study-1997-cabletron-and-ipsilon--linking-secu-adba48]]
 - Combines Layer 2 switching performance with Layer 3 routing scalability; eliminates connection set-up congestion; pre-establishes accelerated paths; enables ATM switch participation in Layer 3 routing `[ps=-1]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
 - Tag Switching evolved into MPLS (RFC 3031, January 2001); MPLS became fundamental to carrier backbone networks and VPNs; still essential to carrier infrastructure as of 2026; Tag Switching itself obsolete but its successor dominant `[ps=-1]` — [[study-1997-cisco-s-core-products-business-inte-bd8697]]
+- Cisco's introduction of Tag Switching is described as part of the first true integration of Cisco and StrataCom technologies. — [[study-abstracts-august-september-1996-0ce36d]]

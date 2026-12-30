@@ -11,7 +11,7 @@ sector: "applications"
 status: "public-then-decline"
 successor: "Deferred Review"
 years_active: "1985-2010s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,6 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- TenFold Corporation uses its own project-management methodology and in-house tools and utilities to help customers build and deploy applications rapidly. — [[study-tenfolds-radical-approach-to-rapid-appli-0effc1]]
+- TenFold may hold application rights and the right to resell resulting products in broad vertical markets. — [[study-tenfolds-radical-approach-to-rapid-appli-0effc1]]
+- TenFold created a management team described as a “billion-dollar” team, comprising industry luminaries and successful business leaders with track records in company development, sales, and marketing. — [[study-tenfolds-radical-approach-to-rapid-appli-0effc1]]

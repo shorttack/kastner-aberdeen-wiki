@@ -11,7 +11,7 @@ sector: "Market Research / IT Consulting"
 status: "Deferred Review"
 successor: "Deferred Review"
 years_active: "1990s-present"
-occurrence_count: 19
+occurrence_count: 21
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
@@ -24,6 +24,12 @@ prescience_obs_count: 2
 > [merged from ENT-HILL-001] Aberdeen Group storage analyst and author of this viewpoint.
 >
 > [merged from david-hill-aberdeen] Research Director, Storage, Aberdeen Group; 30+ years IT experience, former EMC
+>
+> [Aberdeen biography, from its web pages of 1997-1999] At Aberdeen, David G. Hill was Senior Analyst, Advanced Analytical Software in 1997, then Senior Analyst, Storage & Storage Management in 1998 and 1999. His 1997 work covered data warehouse transformation and storage utilization, multidimensional databases, data mining, data visualization and online analytical processing. In 1998–1999, he focused on storage management and enterprise storage networking, including Fibre Channel, storage area networks (SANs), network-attached storage (NAS), and storage management software for backup, mirroring, copying and service-level management. He had 30 years in information technology, emphasizing storage management, decision support systems and internal IT management. His research included a review of storage suppliers, advice to a Top 10 software supplier on markets and channels for backup/restore software, and guidance to storage suppliers on enterprise needs. His listed research publications were “Technology Viewpoint - Network Storage: Obtaining the Payoff for Your Enterprise” and “Profile - DataReach: Finding Business Value in Extracting Data.” He held a BS in Physics from the South Dakota School of Mines and Technology and a MS in Industrial Management from the Sloan School at the Massachusetts Institute of Technology. Source: https://web.archive.org/web/19970604114751/http://www.aberdeen.com:80/webbios/davidh.htm ; https://web.archive.org/web/19980131054906/http://www.aberdeen.com:80/webbios/davidh.htm ; https://web.archive.org/web/19991002010103/http://aberdeen.com:80/ab_company/bios/hill.htm
+>
+> [merged from analyst-hill-david] ata Systems: Turbocharging Disk Storage System Performance|Hill, David|Impact|| |Dec-98|Siebel Systems Announces Siebel 99|Fletche
+>
+> [merged from dave-hill] Aberdeen Group analyst contributing to the Platform Infrastructure (PI) practice under Wayne Kernochan; storage and storage management coverage; January 2000 practice definition
 
 
 ## Summary

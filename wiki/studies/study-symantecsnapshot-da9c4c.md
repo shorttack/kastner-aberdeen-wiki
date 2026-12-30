@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Symantec, Incorporated
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A one-page Aberdeen Group vendor snapshot on Symantec, describing it as the largest security-solutions supplier at the time, with roughly $944 million in FY2000 revenue and 4,000+ employees. It summarizes Symantec's antivirus, firewall, VPN, and enterprise security management product lines, recent acquisitions (Axent Technologies, L-3 Network Security, URLabs), and leadership team.
 
 

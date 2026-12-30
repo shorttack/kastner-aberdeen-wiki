@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Setting PACE in Treasury and Cash Management: Benchmark Study
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This benchmark study, led by analyst Jeff Pikulik in 1Q06, is the first of a three-part 2006 series examining treasury and cash management practices. It benchmarks organizational performance and technology adoption in treasury operations.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Enterprise Integration Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This document outlines Aberdeen's 2006 Enterprise Integration research agenda, previewing planned studies on maximizing value from enterprise applications, Enterprise Service Bus (ESB) and SOA middleware, real-time business process performance management, extending legacy applications with SOA, and a benchmark report on developing service-oriented applications, each scheduled to a 2006 month.
 
 

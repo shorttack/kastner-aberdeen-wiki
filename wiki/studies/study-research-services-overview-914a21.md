@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Technology Answers for the Global Value Chain: Aberdeen Research Services Overview
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is a corporate overview describing Aberdeen Group's fact-based, end-user-validated research services for both technology solution providers and enterprises. It lists Aberdeen's service offerings — driving market awareness, creating demand, accelerating sales, growing customers, educating teams, aligning for action, and benchmarking performance — without presenting original survey data or findings.
 
 

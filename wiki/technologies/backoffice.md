@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "1994-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 7
+occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 3.89
-prescience_obs_count: 16
+prescience_mean: 3.88
+prescience_obs_count: 15
 ---
 
 # Microsoft BackOffice
@@ -29,7 +29,6 @@ prescience_obs_count: 16
 - Microsoft has not shown AS/400 users economic advantage for 18-24 month multi-million dollar migration to NT `[ps=4]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - Still needs solving `[ps=4]` — [[study-aberdeen-1996-risc-unix-market]]
 - Kastner endorsement predicts that the simplified bundled install/admin model will succeed with non-IT-staffed SMBs. `[ps=4]` — [[study-microsoft-launches-backoffice-small-busi-d0afdc]]
-- Use Microsoft partners for enterprise-class software and services; beware all-Microsoft solutions `[ps=4]` — [[study-ntscaling-07177f]]
 - NT and BackOffice require capable partner help for enterprise-class: high transaction rates, high availability, fault tolerance, mainframe connectivity, systems management `[ps=3]` — [[study-1997-microsoft-nt-scalability-day--the-e-6460e2]]
 - Microsoft's AS/400 attack program will be relegated to back-burner by 1997; viewed as the 1995 challenge that was not `[ps=3]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - Businesses without a full-time IT department should 'run, not walk' to BackOffice SBS; installation and administration are ingeniously easy, price attractive, Internet access commendable. `[ps=3]` — [[study-microsoft-launches-backoffice-small-busi-d0afdc]]
@@ -40,3 +39,7 @@ prescience_obs_count: 16
 - Three-fold: 1) lower cost hardware/software platform, 2) more open, 3) direct path to client-server with PC interface `[ps=-1]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - Fewer than 10,000 BackOffice installations running business-critical OLTP applications `[ps=-1]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - Microsoft shifted focus to Internet strategy (consistent with Gates' 'Road Ahead' and .NET pivot); BackOffice as AS/400 replacement faded from priority by 1997-1998 `[ps=-1]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
+- Microsoft has not been able to show AS/400 users an economic benefit to recreating production applications on NT Server with BackOffice. — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
+- Microsoft backed away from marketing NT Server and BackOffice as replacements for UNIX, OpenVMS, and AS/400 after the products proved too fragile for production applications. — [[study-microsoft-the-joker-of-enterprise-is-com-368ed6]]
+- Aberdeen judges that NT 4.0 and BackOffice still lacked attributes professional IS managers needed for enterprise-wide production applications in the fourth quarter of 1997. — [[study-microsoft-the-joker-of-enterprise-is-com-368ed6]]
+- Aberdeen advises decision makers to compare BackOffice server offerings with leading alternatives and not select them solely because of the Microsoft logo. — [[study-microsoft-the-joker-of-enterprise-is-com-368ed6]]

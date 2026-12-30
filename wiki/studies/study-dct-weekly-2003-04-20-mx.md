@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: April 20, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell Direct Deals email coupon program introduced: $50 off Dell Home System over $999. Dell wins PC Deals 'Value $600' category for first time in one year with a $559 P4 2.4 GHz system with 17-inch monitor (after $150 rebate). Dell also pushing P4 HT 3.06 GHz with $200 off mail-in rebate on 4550/8250/8300 Dimension lines. BestBuy and Best Buy matched some hpshopping.com Compaq prices this week.
 
 

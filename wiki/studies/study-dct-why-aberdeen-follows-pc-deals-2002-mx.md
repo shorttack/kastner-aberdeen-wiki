@@ -26,6 +26,11 @@ prescience_obs_count: 14
 
 # Why Aberdeen Is Following Consumer PC Deals — DCT Practice Methodology
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, set by hand
+
 > Foundational methodology paper for Aberdeen's Digital Consumer Technology practice. Defines six tracked brands (Compaq, Dell, eMachines, Gateway, HP, Sony), an 8-factor price-value hierarchy (CPU speed/cache, memory, modem/NIC, HDD, monitor, OS, printer, software), and notes rebate complexity observations after 90 days of tracking. Explicitly excludes Apple (no head-to-head competition). Raises HP dual-brand strategy as open research question post-Compaq merger.
 
 

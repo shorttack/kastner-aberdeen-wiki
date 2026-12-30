@@ -27,6 +27,11 @@ prescience_obs_count: 16
 # DynaFlo Systems: E-Mail For The Business Masses
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.25 of 5 on 4 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.69 over 16 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].
@@ -69,3 +74,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-010] Confirmed: massive ISP consolidation occurred by 2000 `[ps=-1]`
 - [OBS-012] Confirmed: telcos and portals dominated by 2000 `[ps=-1]`
 - [OBS-016] Dial-up superseded by broadband from early 2000s `[ps=-1]`
+- [OBS-017] The profile reports that only 10% of North American businesses with access to Internet services were on the Web and had e-mail access.
+- [OBS-018] The profile describes the remaining 90% of North American businesses as unconnected to the Internet.
+- [OBS-019] The profile says the unconnected businesses it describes average less than $5 Million in annual sales and employ fewer than 100 employees.
+- [OBS-020] Aberdeen reports that dedicated connections cost over $2,000 per month and that firewall software, its server, and integration cost at least $10,000 to install.
+- [OBS-021] Aberdeen research found that a typical business user checked their mailbox five or more times a day.
+- [OBS-022] Aberdeen research found that over a third of incoming calls used server and modem-pool resources to report that there was no new mail.
+- [OBS-023] PushMail delivers e-mail to a subscriber’s e-mail server over a modem connection and has the Service Provider call only when mail is ready to deliver.
+- [OBS-024] Aberdeen says PushMail reduces Service Provider fixed costs for lines, modems, and servers while improving customer service.
+- [OBS-025] Aberdeen judges PushMail’s price/performance to be second to none for Internet e-mail applications.

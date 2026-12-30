@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Good CFOs Count Contracts More Than Beans
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This September 2006 Research Brief argues that effective contract management is now central to the CFO's agenda, covering both sales contracts (revenue) and supply contracts (cost/risk). It discusses how contract rules, negotiated terms, and full-term deliverable management help enterprises improve revenue recognition and forecasting reliability, manage compliance and supply risk, and capture financial rewards.
 
 

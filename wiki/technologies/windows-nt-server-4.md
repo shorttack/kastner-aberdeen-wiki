@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "1996-2000"
 lifecycle_at_study: "current"
 lifecycle_current: "end-of-life"
-occurrence_count: 5
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 3.88
-prescience_obs_count: 33
+prescience_mean: 4.16
+prescience_obs_count: 49
 ---
 
 # Windows NT Server 4.0
@@ -29,20 +29,20 @@ prescience_obs_count: 33
 - Aberdeen has not yet found a company or agency not in some stage of implementing NT Server; all interviews over past year indicate major increase in installations in 1997 `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
 - Microsoft has become the IBM of the 1990s — a 'safe' bet because of marketing clout, ability to attract key ISVs, and persistence in improving core products `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
 - Within a year of its introduction, Aberdeen expects NT 4.0 to be seen as a heavy workhorse as a database and application server at the workgroup and departmental level `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- Windows NT Server 4.0 is likely to accelerate the trend toward choosing Microsoft for networking. `[ps=5]` — [[study-abstracts-august-september-1996-0ce36d]]
+- Aberdeen judges that Windows NT Server can be effective and efficient as an application, database, or communications server for workgroups or departments. `[ps=5]` — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]
+- Aberdeen judges that overselling Windows NT Server and using it as an enterprise platform has led to failed implementations. `[ps=5]` — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]
+- Aberdeen expects Windows NT Server to take a good share of the server market over time. `[ps=5]` — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]
+- Aberdeen judges that NT’s separate network domains can require maintenance activities to be duplicated. `[ps=5]` — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]
+- Aberdeen cautions that choosing one operating system for simplicity can compromise company operations if it means choosing a mediocre option instead of best-of-breed systems. `[ps=5]` — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]
+- Aberdeen expects NT Server to have a strong enterprise story, especially as future enterprise versions ship. `[ps=5]` — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]
+- Aberdeen recommends considering NT Server for workgroup or departmental application, database, or Web server deployments. `[ps=5]` — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]
+- Aberdeen advises IS departments under pressure to consider NT Server to conduct meticulous testing and document cost justifications. `[ps=5]` — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]
+- Digital Equipment Corporation is positioned to become a leading supplier of enterprise-wide NT products and services. `[ps=4]` — [[study-abstracts-august-september-1996-0ce36d]]
 - Microsoft is mindshare leader; leveraging desktop dominance to push NT Server; massive ISV/channel recruitment `[ps=4]` — [[study-nospra~1-bd7d6a]]
 - NT has 5 critical weaknesses: scalability `[ps=4]` — [[study-ntpspr~1-728dc3]]
 - 50% annual growth for next 4 years; hardware market to grow to $9 billion by 2000 `[ps=4]` — [[study-ntserv~1-56bd94]]
 - Windows NT servers part of strategic plans for more than 90% of Fortune 1000 IS executives `[ps=4]` — [[study-ntserv~1-56bd94]]
 - NT deployments increasingly require professional services; IS without staff NT experience common `[ps=4]` — [[study-ntserv~1-56bd94]]
 - NT remains less robust/scalable/enterprise-ready than mature Unix platforms; second choice for larger mission-critical apps `[ps=4]` — [[study-ntserv~1-56bd94]]
-- NT Server has almost non-existent security at Windows desktop level vs. very adequate Unix and IBM/Novell NOS `[ps=3.5]` — [[study-nospra~1-bd7d6a]]
-- Until NT Server 5.0 with LDAP and Exchange integration ships, NT missing essential interoperability; then single directory will overcome biggest obstacle to enterprise-wide deployment `[ps=3]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- NT Server 4.0 being overused for enterprise-scale implementations it cannot support; NOS use mostly workgroup `[ps=3]` — [[study-nospra~1-bd7d6a]]
-- NT Server OS shipments to increase 88% in 1998; over 100% in 1999 `[ps=2]` — [[study-ntserv~1-56bd94]]
-- More than 5,000 ISVs attended Microsoft's initial NT Server software developers' conference in 1992; ~60,000 developer toolkits shipped by end of 1992 `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Up to 40,000 users in a single domain; up to 500 trusted domains depending on server configuration `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- Versions for Intel, MIPS, Digital Alpha, PowerPC (IBM, Motorola, Groupe Bull); SMP support up to 32 processors `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- NT 4.0 vs. 3.51: network frames -32%, bytes written to disk -27%, interrupts -50%, server code path -33%, improved cache flushing `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- ~30% reduction in resource contention; 35% fewer resource allocations; new Pentium/PentiumPro optimizations; new MP communication protocol `[ps=0]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- ~$110 billion by 2001 based on 8x platform cost multiplier; platform revenues growing at astounding rate `[ps=0]` — [[study-ntpspr~1-728dc3]]
-- NT application revenues ~$2B in 1997; will grow to ~$13 billion by 2001 `[ps=0]` — [[study-ntserv~1-56bd94]]
+- Aberdeen judges NT networking suitable for smaller and mid-sized groups but potentially prone to spectacular failure in very large installations. `[ps=4]` — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]

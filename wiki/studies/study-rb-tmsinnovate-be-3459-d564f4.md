@@ -26,6 +26,11 @@ prescience_obs_count: 10
 
 # Transportation Management: TMS Innovations to Meet Today's Fresh Priorities
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 5 scored claims, scored by the earlier method
+
 > This September 2006 Research Brief assesses five transportation management technology trends — advanced shipment visibility, carrier collaboration support, on-demand software, international freight management, and private fleet/common carrier coordination — drawing on Aberdeen's Supply Chain Innovator's Technology Footprint study. It discusses vendor advances for each trend as companies seek to control freight budgets and improve customer satisfaction.
 
 

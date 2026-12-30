@@ -27,6 +27,11 @@ prescience_obs_count: 28
 # Universal Servers: RDBMS Technology for the Next Decade
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.32 of 5 on 11 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.74 over 27 usable obs (1 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

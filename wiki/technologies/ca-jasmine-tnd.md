@@ -11,7 +11,7 @@ vendor: "Computer Associates"
 era: "1999-2002"
 lifecycle_at_study: "active-product"
 lifecycle_current: "discontinued"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 3
@@ -27,3 +27,12 @@ prescience_obs_count: 3
 - intelligence-everywhere-makes-CA-one-stop-shop `[ps=3]` — [[study-ca-jasmine-ii-brochure-kastner-endorseme-6588be]]
 - MP78610799 `[ps=0]` — [[study-ca-jasmine-ii-brochure-kastner-endorseme-6588be]]
 - Internet-as-ultimate-platform-for-customer-focused-e-commerce `[ps=-1]` — [[study-ca-jasmine-ii-brochure-kastner-endorseme-6588be]]
+- Jasmineii includes distributed services that support peer-to-peer operation of distributed business-process applications. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Jasmineii includes an application server for distributed application components in an n-tier environment. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Jasmineii supports XML, EJB, COM+, and CORBA and is described as flexible across development environments and business architectures. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Jasmineii can link transactions and analytics in real time across B-to-B, CRM, and Business Intelligence for customer and partner servicing. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Aberdeen judges that Jasmineii can extend business processes across company boundaries, allowing firms to choose which functions to keep in-house and which to outsource, thereby reducing costs. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Aberdeen judges that Jasmineii can consolidate business metrics and broaden access to data mining. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Aberdeen judges that Jasmineii’s alert-gathering can help organizations react quickly and semi-automatically to environmental changes, with reaction times measured in seconds potentially affecting millions of dollars. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Aberdeen judges that personalized portals can align an organization strategically and empower employees. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Aberdeen recommends that Jasmineii receive a high position on enterprise buying lists. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]

@@ -11,10 +11,10 @@ sector: "Database / Development Tools"
 status: "acquired"
 successor: "SAP AG (2010, $5.8B)"
 years_active: "1910-present"
-occurrence_count: 62
+occurrence_count: 66
 prescience_max: 5.0
 prescience_mean: 3.62
-prescience_obs_count: 74
+prescience_obs_count: 76
 ---
 
 # Sybase Inc

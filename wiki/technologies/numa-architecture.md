@@ -11,7 +11,7 @@ vendor: "Multiple (Sequent, NCR, DEC)"
 era: "1990s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mainstream"
-occurrence_count: 13
+occurrence_count: 14
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 5
@@ -44,3 +44,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - version_1_watch_and_monitor `[ps=0]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - 1999 `[ps=0]` — [[study-1997-hewlett-packard-v-class--providing--897f7a]]
 - Sequent scaled NT to 28 processors; sold multiple 14-processor NT/SMP systems `[ps=0]` — [[study-aberdeen-1996-digital-debunks-ntsmp-scalability-myth]]
+- SGI had quietly sold about 25,000 NUMA servers. — [[study-sgi-and-ccnuma-exceptionally-scalable-so-822559]]
+- At least half of SGI's NUMA systems were sold into the commercial market. — [[study-sgi-and-ccnuma-exceptionally-scalable-so-822559]]
+- NUMA extends an SMP architecture by binding several SMP systems together and speeding access between their main memories through a high-speed interconnect switch. — [[study-sgi-and-ccnuma-exceptionally-scalable-so-822559]]
+- Aberdeen calls NUMA's combination of scalability techniques “fusion technology.” — [[study-sgi-and-ccnuma-exceptionally-scalable-so-822559]]

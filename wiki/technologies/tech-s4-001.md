@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "1996-2000s"
 lifecycle_at_study: "growth"
 lifecycle_current: "evolved"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -25,3 +25,4 @@ prescience_obs_count: 1
 ## Top observations
 
 - BI identified as core network computing value proposition; data warehousing and analytics `[ps=-1]` — [[study-1997-ibm’s-network-computing-solution----e74e8a]]
+- IBM's Business Intelligence Family includes an enterprise warehouse, data-mart tools, OLAP, data mining, DB2, and supporting data-quality and access solutions. — [[study-february-march-1997-abstracts-01c9e3]]

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Secure Computing Corporation
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling Secure Computing Corporation, a publicly traded security products supplier with over 9,000 customers and $52.5 million in fiscal year 2001 revenue. It covers products such as SafeWord Premier Access, Sidewinder, and SmartFilter, the acquisition of the Gauntlet Firewall/VPN business from Network Associates, leadership team, and an extensive partner list.
 
 

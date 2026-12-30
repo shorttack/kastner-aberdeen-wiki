@@ -27,6 +27,11 @@ prescience_obs_count: 12
 # Compaq Tru64 Unix and Oracle9i Clusters Combine to Reduce Costs: Can SAP Resist This Fit?
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.33 of 5 on 3 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.25 over 12 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # EMC-Aberdeen Workshop: Accelerating the Process at Every Step
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an internal sales/marketing presentation deck prepared for an EMC-Aberdeen workshop, covering information lifecycle management (ILM) discussion points and Q1 storage research findings for sales-enablement purposes. It is a presentation deck rather than a standard published research report.
 
 

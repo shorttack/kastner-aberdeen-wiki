@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Total Telecom Cost Management: Optimizing Wireless Costs and Performance
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This focused report, led by analyst Sudy Bharadwaj in 1Q06, examines strategies for managing and optimizing wireless telecom costs and performance within a total telecom cost management (TTCM) framework.
 
 

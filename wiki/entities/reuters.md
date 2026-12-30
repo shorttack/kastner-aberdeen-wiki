@@ -11,7 +11,7 @@ sector: "news-wire"
 status: "active"
 successor: "Thomson Reuters (merged 2008)"
 years_active: "1851-present"
-occurrence_count: 4
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0

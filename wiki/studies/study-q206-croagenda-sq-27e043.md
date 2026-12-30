@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # The Chief Risk Officer's Strategic Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 2Q06 Aberdeen benchmark study, led by analyst Stacey Quandt, identifying the priorities, actions, and technology enablers used by Chief Risk Officers (CROs) as the role expands beyond financial services into healthcare, transportation, and telecommunications.
 
 

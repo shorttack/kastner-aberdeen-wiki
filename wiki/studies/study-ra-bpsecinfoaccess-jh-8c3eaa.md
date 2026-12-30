@@ -26,6 +26,11 @@ prescience_obs_count: 50
 
 # Best Practices in Security: Information and Access
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.82 of 5 on 11 scored claims, scored against searched sources
+
 > This June 2005 best-practices report identifies six primary business pressures driving electronic security investment, including agile information access, data leakage risk, financial losses from disrupted operations, and regulatory/audit demands. It finds about 40% of firms perform at sub-par levels on information access automation and discusses the challenges of maintaining auditable control over outsourced and partner-connected network and data resources.
 
 

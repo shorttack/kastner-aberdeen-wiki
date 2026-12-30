@@ -27,6 +27,11 @@ prescience_obs_count: 25
 # IBM's OS/2 Warp Server: The Whole is Greater Than the Sum of the Parts
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.25 of 5 on 8 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.12 over 25 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

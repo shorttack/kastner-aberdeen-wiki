@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Warehouse Without Walls: Managing the Transparent Supply Chain
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 1Q06 Aberdeen benchmark study, led by Sr. VP John Fontanella, examining how companies are becoming more agile and responsive in deploying inventory across the supply chain, including the role of service-oriented architecture and logistics service providers in enabling supply chain transparency.
 
 

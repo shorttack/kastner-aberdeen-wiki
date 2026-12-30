@@ -11,10 +11,10 @@ sector: "enterprise-business-applications"
 status: "dissolved"
 successor: "Infor (acquired 2012 for $2B by Golden Gate Capital + Infor)"
 years_active: "1975-2011"
-occurrence_count: 10
+occurrence_count: 15
 prescience_max: 5.0
-prescience_mean: 3.86
-prescience_obs_count: 35
+prescience_mean: 4.09
+prescience_obs_count: 40
 ---
 
 # Lawson Software, Inc.
@@ -37,8 +37,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - Lawson will escalate the client-server fray and could redefine the CSS value-added technology model; potential for significant competitive market advantage `[ps=5]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
 - When OED with Java is delivered, Lawson could find itself in the vanguard of CSS suppliers able to fully exploit the Internet's business potential `[ps=5]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
+- Aberdeen judged that Lawson had again led its competitors by anticipating major technology trends and delivering business-benefiting Self-Evident Applications. `[ps=5]` — [[study-lawson-software-asks-is-your-internet-ap-a14cd8]]
+- Aberdeen judged Lawson Insight ideally suited to enterprise-extending Internet or Intranet implementations because of its distributable layered architecture. `[ps=5]` — [[study-lawson-software-asks-is-your-internet-ap-a14cd8]]
 - Multi-tier product/market strategy combining best-of-breed workflow with integrated process-oriented GUI desktop `[ps=4]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
 - R&D working on OED release with Java-based Internet deployment; Aberdeen expects Lawson in CSS Internet vanguard `[ps=4]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
+- Aberdeen judged that comparable functionality from Lawson's competitors was limited to marketing presentations and future availability at the time. `[ps=4]` — [[study-lawson-software-asks-is-your-internet-ap-a14cd8]]
+- Aberdeen believed Lawson Software and Lawson Insight measured up well against evolving enterprise requirements and advanced-technology criteria. `[ps=4]` — [[study-lawson-software-asks-is-your-internet-ap-a14cd8]]
 - OED's business-process perspective 'stands unique among CSS' and represents 'distinct market advantage' `[ps=3]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
 - Lawson should be on any prospective customer's evaluation list; uniquely qualified to compete across multiple market segments `[ps=3]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
 - Lawson is leading its competitors in anticipating the Internet watershed event and delivering products allowing enterprises to gain advantage through advanced technology + flexible process orientation `[ps=3]` — [[study-aberdeen-1997-lawson-insight-process-orientation-business-management]]
@@ -51,7 +55,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Over 800 employees `[ps=0]` — [[study-aberdeen-1997-lawson-insight-process-orientation-business-management]]
 - Second release; full BMS functionality from browser; Insight screens as JAVA forms; supports JavaScript and Microsoft Office integration `[ps=0]` — [[study-aberdeen-1997-lawson-insight-process-orientation-business-management]]
 - Activity Repository as intelligent data warehouse: synchronized with GL yet unconstrained by GL metadata model; avoids GL performance degradation `[ps=0]` — [[study-aberdeen-1997-lawson-insight-process-orientation-business-management]]
-- 46% YoY revenue growth to $101.8M in FY1996; crossed $100M threshold ahead of most midrange peers `[ps=0]` — [[study-aberdeen-1997-lawson-insight-process-orientation-business-management]]
-- Process-oriented GUI with Lawson Toolbar and Intelligent Folder Tabs; C/C++ Win32; supports Windows 95 and NT `[ps=-1]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
-- Three levels: Personal (OED agents), Departmental/Workgroup (OED + Departmental Workflow Engine), Enterprise (OED + Process Suites) `[ps=-1]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
-- MAPI-compliant email with embedded active/passive application objects; future VIM support in v7.0 `[ps=-1]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]

@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # Top 5 Pitfalls to Avoid with Supply Chain Visibility
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This December 2006 Research Brief identifies five common pitfalls companies encounter when pursuing supply chain visibility into orders, shipments, and inventory. Drawing on a 2006 Aberdeen evaluation of 524 manufacturers, distributors, and retailers, it finds visibility technology users are 2.4 times as likely to have reduced inventory levels since 2004 and three times as likely to have faster order-to-delivery times than peers relying on spreadsheets and disconnected tracking systems.
 
 

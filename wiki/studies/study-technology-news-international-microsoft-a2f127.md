@@ -27,6 +27,11 @@ prescience_obs_count: 11
 # Microsoft Vows To Appeal EU Ruling
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.30 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.80 over 10 usable obs (0 prefiltered, 1 pending) -> high; 1 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

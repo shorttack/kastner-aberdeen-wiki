@@ -11,7 +11,7 @@ vendor: "Intel"
 era: "2002-2017"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'discontinued', 'notes': 'Intel discontinued Itanium shipments July 29, 2021. HPE ended Itanium/Integrity server support December 31, 2025. Architecture is fully discontinued.', 'source': 'https://www.theregister.com/2019/02/01/intel_kills_itanium_again/'}"
-occurrence_count: 3
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 20

@@ -26,6 +26,11 @@ prescience_obs_count: 84
 
 # The Next-Generation Product Documentation Report: Getting Past the "Throw It over the Wall" Approach
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.29 of 5 on 7 scored claims, scored against searched sources
+
 > This December 2006 benchmark report finds Best-in-Class product documentation performers hit documentation targets 92% of the time and experience half the translation gap of laggards, while executing two-thirds fewer post-launch changes. It attributes this performance to integrating documentation into the engineering process, using structured authoring, content management systems, translation memory technology, and 3D visualization tools.
 
 

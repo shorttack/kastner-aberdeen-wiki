@@ -11,10 +11,10 @@ sector: "Intrusion Detection / Security"
 status: "acquired"
 successor: "IBM Security (2006)"
 years_active: "1994-2006"
-occurrence_count: 5
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 4.21
-prescience_obs_count: 16
+prescience_mean: 4.31
+prescience_obs_count: 17
 ---
 
 # Internet Security Systems Inc. (ISS)
@@ -38,6 +38,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - ISS's technology appears to be leading the industry; continuously developing new capabilities; security is ongoing arms race `[ps=5]` — [[study-aberdeen-1996-iss-internet-security-systems]]
+- Aberdeen recommends that organizations building web-based commerce and internal business applications evaluate ISS's SAFEsuite as a security-program foundation. `[ps=5]` — [[study-abstracts-august-september-1996-0ce36d]]
 - Leading supplier of third-generation detection and assessment tools; pole position ahead of several other suppliers `[ps=5]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
 - ISS in pole position as leading vulnerability assessment vendor; SAFESuite merits serious enterprise evaluation `[ps=5]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
 - Commercial packaged security scanner vs SATAN's free Unix-based approach; ready-to-install; no Unix expertise required `[ps=4]` — [[study-aberdeen-1996-iss-internet-security-systems]]
@@ -54,3 +55,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Real-time intrusion monitoring; monitors packet flow; recognizes attack patterns; responds from email notification to connection termination `[ps=-1]` — [[study-aberdeen-1996-iss-internet-security-systems]]
 - Acquired by IBM for $1.36 billion in October 2006; confirmed market leadership `[ps=-1]` — [[study-vulnerability-assessment-empowering-is-754d9a]]
 - Some suppliers emerge as new category leaders, including Internet Security Systems and VeriSign. — [[study-information-security-market-and-supplier-f4b9e1]]
+- ISS’s managed services let IS managers use a service with solutions already deployed. — [[study-isss-managed-intrusion-detection-service-6880fb]]
+- ISS built operations centers serving North America, South America, and Europe to provide round-the-clock access to technical support and expertise. — [[study-isss-managed-intrusion-detection-service-6880fb]]

@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: November 3, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 3 scored claims, scored against searched sources
+
 > AMD ruled the retail ads this week with an abundance of Athlon machines at great prices. AMD Athlon PCs offer competitive machines that cost less than their Intel counterparts. Winning the $600, $750, and $900 category with processors that far exceed their Intel Celeron competitors, consider an AMD machine when looking for a great basic home PC.
 
 

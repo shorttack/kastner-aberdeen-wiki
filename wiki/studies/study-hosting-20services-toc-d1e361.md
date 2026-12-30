@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Hosting Services: Outsourcing e-Business Delivery
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Hosting Services: Outsourcing e-Business Delivery using Aberdeen Group research material and prepared extraction artifacts.
 
 

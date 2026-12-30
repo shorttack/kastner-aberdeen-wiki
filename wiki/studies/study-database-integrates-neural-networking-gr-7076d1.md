@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Database integrates neural networking, graphics capabilities
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Computer Associates is updating its Jasmine database to version TND (The Next Dimension) for Windows NT, adding decision-support functions based on neural networking technology and 3-D graphics capabilities. The beta version includes Neugents neural networking software, which can predict future outcomes by analyzing historical and current data, and a developers' kit for building applications. About 40 customer sites are testing the product, with general availability planned for the summer.
 
 

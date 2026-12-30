@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell's second-quarter profit rises 24%
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell reported a 24 percent rise in second-quarter 2004 profit to $621 million, or 24 cents a share, on sales of $9.78 billion, driven by strong growth in servers, storage systems, and desktop computers. CEO Michael Dell attributed growth to global markets and the business-product segment, while CFO Jim Schneider forecast third-quarter profit of 26 cents a share and sales of $10.5 billion. The article also notes Dell's response to Hewlett-Packard's recent consumer product launch.
 
 

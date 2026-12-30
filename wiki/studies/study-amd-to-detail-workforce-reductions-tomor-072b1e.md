@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # AMD to detail workforce reductions tomorrow
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Advanced Micro Devices Inc. announced plans to reveal workforce reductions during its quarterly analyst call, with the company aiming to lower its break-even point by cutting operating expenses. Industry analysts expected layoffs of 10% to 15% of AMD's 13,000 employees, while the company confirmed it would affirm its fourth-quarter revenue guidance of 20% growth. AMD stated it had no plans to sell off its main business units and that its product road map, including Hammer processors, would remain unaffected.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # SOA Is Key to Scaling RFID Deployments
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This March 2006 Research Brief discusses how companies are scaling RFID pilots from single-site 'slap and ship' deployments to broad enterprise-wide programs, drawing on discussions from the RFID World 2006 conference. It argues that Service-Oriented Architecture (SOA) based infrastructure and platforms are necessary for RFID source tagging and enhanced supply chain applications to move beyond manually intensive compliance-only approaches.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Shavlik Technologies, LLC
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling Shavlik Technologies, LLC, founded in 1993 to deliver automated security assessment and patch management for Microsoft environments. It covers the company's customer base (Raytheon/NASA, MCI WorldCom, Harvard, Fidelity Investments, Microsoft), Gold Certified Microsoft Partner status, professional services offerings, and leadership team.
 
 

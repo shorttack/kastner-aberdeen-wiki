@@ -11,10 +11,10 @@ vendor: "DynaSoft AB"
 era: "1990s"
 lifecycle_at_study: "Mature (for vendor)"
 lifecycle_current: "Superseded/Absorbed"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 3
+prescience_obs_count: 4
 ---
 
 # BoKS (family)
@@ -25,5 +25,7 @@ prescience_obs_count: 3
 ## Top observations
 
 - Full project deployments from start to finish in less than 60 days `[ps=0]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- BoKS's architecture could support out-of-the-box deployment across distributed information-systems operations and multiple client-server environments. `[ps=0]` — [[study-june-1997-abstracts-22a544]]
 - Moderate-skilled admins managing hundreds to thousands of nodes and tens of thousands of users `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
 - No impact on existing applications and networks `[ps=-1]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
+- Hewlett Packard and Sun Microsystems incorporated DynaSoft technology and products into their single sign-on offerings. — [[study-june-1997-abstracts-22a544]]

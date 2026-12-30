@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # What's Happening in High-Tech Supply Chains
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > Purchasing Magazine reviews late-2003 high-tech supply chain recovery. Government reports show 15.4% Q3-2003 annualized growth in software/equipment spending — the biggest jump since the 2000 bubble peak. Analyst Peter Kastner of Aberdeen Research rejects the figure, noting it isn't reflected in IT budgets or vendor revenues (single-digit growth at most). The piece also covers Intel's new Centrino bundle (Pentium M + wireless module) driving laptops past desktops.
 
 

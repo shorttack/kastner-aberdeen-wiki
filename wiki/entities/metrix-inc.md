@@ -11,10 +11,10 @@ sector: "Field Service Management Software"
 status: "dissolved"
 successor: "unknown"
 years_active: "1990-2000s"
-occurrence_count: 2
-prescience_max: null
+occurrence_count: 3
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Metrix Inc.
@@ -26,3 +26,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen expects Metrix to become increasingly popular with companies focused on meeting customer needs. `[ps=0]` — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]
+- Aberdeen reports that Metrix had developed field-service applications for over 14 years and was positioned to benefit from the market. — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]

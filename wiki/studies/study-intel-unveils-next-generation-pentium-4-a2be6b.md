@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel Unveils Next-Generation Pentium 4
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel launched the first Pentium 4 processor based on its 90-nanometer manufacturing process, code-named Prescott, with prices starting at $178 for a 2.8-GHz chip in quantities of 1,000. The article discusses Intel's cost advantage from 300-mm wafer production, a 30% price advantage over previous-generation wafers, and Intel's competitive positioning against AMD, which was not expected to move to 300-mm production until 2005. Analysts commented on the unprecedented introductory pricing and the chip's ability to reach speeds up to 4 GHz by year's end.
 
 

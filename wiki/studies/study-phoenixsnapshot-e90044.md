@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Phoenix Technologies, Limited: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Phoenix Technologies, Limited, a publicly traded leader in device-enabled management and BIOS software, including products such as FirstBIOS, FirstAuthority, and Server BIOS GRID Edition. It covers company facts, markets, products, executives, and related Aberdeen research on identity and access management.
 
 

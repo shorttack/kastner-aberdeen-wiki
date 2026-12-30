@@ -11,10 +11,10 @@ sector: "application-development-software"
 status: "active"
 successor: "Deferred Review"
 years_active: "1981-present"
-occurrence_count: 15
+occurrence_count: 17
 prescience_max: 5.0
-prescience_mean: 4.29
-prescience_obs_count: 56
+prescience_mean: 4.17
+prescience_obs_count: 60
 ---
 
 # Progress Software Corporation
@@ -47,15 +47,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen recommends enterprises focus on suppliers tackling broad Internet challenges like Progress `[ps=4.5]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
 - scalable toolsets will displace first-generation CADEs `[ps=4]` — [[study-aberdeen-1995-progress-software-profile]]
 - Proven technology; adds data-intensive application scalability via state/TP-monitor support plus CADE productivity `[ps=4]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
+- Aberdeen describes Progress Version 8.0 as a scalable, flexible, database-independent development toolset with broad capabilities. `[ps=4]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
+- Technology buyers should consider Apptivity’s stated support for minimal maintenance, collaboration, and multi-tier distributed networks. `[ps=4]` — [[study-apptivity-tools-for-building-java-busine-8dca59]]
 - Progress 8.2 positioned to exploit Java and Web for new application building `[ps=4]` — [[study-progress-version-8-2-development-environment-3cadac]]
 - Recommended — brings new performance and scalability improvements to enterprise users `[ps=4]` — [[study-progress-version-8-2-development-environment-3cadac]]
 - Progress 8.0 edge for complex client-server via DataServer performance `[ps=3]` — [[study-aberdeen-1995-progress-software-profile]]
 - foreign-language translation support as competitive differentiator `[ps=3]` — [[study-aberdeen-1995-progress-software-profile]]
+- Aberdeen judges Apptivity 2.0 to be establishing itself as a strategic tool for rapidly delivering thin-client Java business applications. `[ps=3]` — [[study-apptivity-tools-for-building-java-busine-8dca59]]
 - first-generation limitations becoming visible `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
 - object classes, encapsulation, inheritance via SMARTOBJECT `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
 - OLE2, VBX, Browser, Combo-box, Print dialog, 3-D support `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
 - scalability, database-independence, lifecycle support, legacy migration `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
 - Bedford, MA; phone 617-280-4000 `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
-- SmartFolder, SmartBrowse, SmartViewer, SmartPanel, SmartQuery, SmartWindow, SmartDialog `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
-- team-programming features added in v8.0 `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]
-- $753 million USD `[ps=0]` — [[study-aberdeen-1995-progress-software-profile]]

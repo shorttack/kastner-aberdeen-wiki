@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # PC Deals Weekly Analysis: October 6, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.40 of 5 on 5 scored claims, scored against searched sources
+
 > After two slow weeks after the end of the school buying season, this week sees a major rotation in the retail channel. As a result, caveat emptor! Buyers will want to make sure they get the latest technology at a good price, and not last summer's leftover inventory clearance.
 
 

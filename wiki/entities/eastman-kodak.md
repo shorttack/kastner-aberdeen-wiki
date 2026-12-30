@@ -11,7 +11,7 @@ sector: "imaging"
 status: "active"
 successor: "Deferred Review"
 years_active: "1888-present"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 5
@@ -31,3 +31,5 @@ prescience_obs_count: 5
 - 20000 customers in Kodak BIS installed base `[ps=0]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
 - Kodak has nine customer-focused business units; customer-centric rather than product-oriented view of market `[ps=-1]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
 - Kodak filed for Chapter 11 bankruptcy in January 2012; digital photography disrupted core film business; emerged in 2013 as much smaller commercial printing company `[ps=-1]` — [[study-1997-kodak-completes-wang-software-acqui-e78bb4]]
+- Kodak completed the acquisition of Wang Software. — [[study-aberdeen-group-profiles-profiles-1997-932839]]
+- Eastman Kodak Company announced that its acquisition of Wang Laboratories' Software division had been finalized. — [[study-february-march-1997-abstracts-01c9e3]]

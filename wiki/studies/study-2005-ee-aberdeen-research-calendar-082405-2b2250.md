@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # 2005 Aberdeen Research Calendar
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.80 of 5 on 10 scored claims, scored by the earlier method
+
 > This document is a full-year calendar listing Aberdeen's planned Enterprise Strategy research topics across 1Q05 through 4Q05, including Enterprise Talent Management, SOX Compliance, Internet Security, RFID, Agile IT, the CIO Agenda, and Enterprise Information Management, along with some Design-to-Procure topics reprised at the end.
 
 

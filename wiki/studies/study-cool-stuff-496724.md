@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Cool Stuff
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An article examining Apple's growing presence in the enterprise server and storage market, featuring interviews with IT managers at National Semiconductor, Applica Inc., and analysts from Aberdeen Group and IDC. The piece highlights Apple's competitive pricing and performance advantages with Xserve and Xserve RAID products, including a case study where Applica Inc. obtained double the storage for half the price compared to HP and Dell/EMC bids. It also discusses Apple's strategy of targeting selected markets and small-to-medium businesses rather than the entire global enterprise market.
 
 

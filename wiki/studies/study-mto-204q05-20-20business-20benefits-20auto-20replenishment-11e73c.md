@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The Business Benefits of Automated Planning and Replenishment
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned Aberdeen study identifying the business benefits retailers achieve from SKU/store-level planning, allocation, and replenishment applications, addressing adoption barriers around scalability, usability, and quantifying ROI (GMROII, turns, incremental sales). It describes the planned survey-based research approach (100+ retailers), target audience, and time frame (4Q05), led by analyst Paula Rosenblum.
 
 

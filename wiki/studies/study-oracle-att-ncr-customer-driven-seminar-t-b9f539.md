@@ -27,6 +27,11 @@ prescience_obs_count: 7
 # Oracle / AT&T-NCR 'Transitioning to Customer-Driven Information Solutions' 8-City Seminar Tour, Fall 1993 — Kastner Keynote
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.00 over 7 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

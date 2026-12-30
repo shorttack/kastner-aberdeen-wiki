@@ -26,6 +26,11 @@ prescience_obs_count: 25
 
 # 2006 Aberdeen Research Calendar
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.83 of 5 on 6 scored claims, scored against searched sources
+
 > This document is Aberdeen's 2006 research calendar for Human Resources and Information Technology topics, listing planned studies such as Retention and Succession, Compensation, Hiring Management Best Practices, Human Resource Outsourcing, IT Outsourcing benchmarking, SOA implementations, data warehousing, IT cost structures, and security topics including identity management and insider threats, each with a target publication quarter.
 
 

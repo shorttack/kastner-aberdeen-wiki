@@ -11,10 +11,10 @@ sector: "financial-software"
 status: "active"
 successor: ""
 years_active: "1991-present"
-occurrence_count: 2
-prescience_max: 3.0
-prescience_mean: null
-prescience_obs_count: 21
+occurrence_count: 4
+prescience_max: 5.0
+prescience_mean: 3.0
+prescience_obs_count: 24
 ---
 
 # FlexiInternational Software, Inc.
@@ -26,8 +26,11 @@ prescience_obs_count: 21
 
 ## Top observations
 
+- Aberdeen judges FlexiInternational well positioned technologically and through business alliances to challenge for financial client-server market leadership. `[ps=5]` — [[study-abstracts-june-july-1996-f1ef46]]
 - Unique deep IBM integration via DRDA, CAE, DDCS, DARIs; optimized DB2 access on all hardware platforms `[ps=3]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
 - OOT-based CSS suppliers best positioned for Internet/Intranet distributed component deployment; Flexi among best-prepared for web commerce transition `[ps=3]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
+- Aberdeen judges that FlexiInternational brings financial acumen and advanced technology together. `[ps=3]` — [[study-flexi-plays-its-trump-card-flexiace-230fd8]]
+- Aberdeen expects FlexiInternational to be ready to compete with enterprise-market rivals, with accelerated market-share gains and continued company growth. `[ps=1]` — [[study-flexi-plays-its-trump-card-flexiace-230fd8]]
 - Direct sales through 8 US offices plus 1 UK office; ~30% of personnel in sales/marketing; pursuing international distributors `[ps=0]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
 - ~100% year-over-year in 1995; projected to continue at 100% through FY 1996 `[ps=0]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
 - 50% MS SQL Server, 30% Sybase, 10% IBM DB2, 5% Oracle (+ 5% other) `[ps=0]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
@@ -43,6 +46,3 @@ prescience_obs_count: 21
 - Survived as profitable niche insurance/financial-sector accounting vendor; not a broad CSS market leader. Still active in 2025 as Flexi Software after strategic investment from Quality Standard. `[ps=-1]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
 - Company went public (OTC) and focused on insurance/financial vertical; alternate channel strategy remained limited in scope relative to main competitors `[ps=-1]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
 - Screen field add/move/delete, cursor navigation mapping, image inclusion, process flow modification `[ps=-1]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
-- Database Definition Repository: table/column/datatype definitions, column-level security, audit trail control `[ps=-1]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
-- OO Foundation Class Toolkit: CASE-driven design, FlexiFinancials class libraries, source-level mods, new application development `[ps=-1]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
-- Proactive on-site baseline installation for comparative/diagnostic support; dial-in remote access; Aberdeen calls it a support precedent competitors must follow `[ps=-1]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]

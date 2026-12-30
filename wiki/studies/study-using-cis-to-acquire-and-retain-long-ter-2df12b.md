@@ -26,6 +26,11 @@ prescience_obs_count: 10
 
 # Using CIS to Acquire and Retain Long-term, Profitable Customers
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.20 of 5 on 10 scored claims, scored against searched sources
+
 > Aberdeen Group presentation slide deck defining Customer Interaction Software (CIS) as a group of interrelated applications for acquiring and retaining customers, covering sales and marketing and customer management categories. The deck outlines core CIS applications including SFA, marketing automation, call centers, sales configuration, and field service management, and discusses integration with enterprise business applications. It also surveys CIS suppliers across enterprise-class, mid-market, point product, and web start-up categories, and presents a phased migration path and strategies for implementation.
 
 

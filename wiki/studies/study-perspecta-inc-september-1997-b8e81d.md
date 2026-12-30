@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # Perspecta Inc. — September 1997
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.50 of 5 on 4 scored claims, scored against searched sources
+
 > Aberdeen Group profiles Perspecta Inc., a San Francisco startup that developed OLAP-I (OLAP for Information) — a server-based technology applying OLAP-style analytics to non-numeric content. The SmartContent system dynamically reorganizes information in real-time based on user behavior. Aberdeen endorsed Perspecta as a strong candidate for applications requiring more effective information navigation interfaces.
 
 

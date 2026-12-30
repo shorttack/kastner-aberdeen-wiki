@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The Growth of an Industry: Enterprise Talent Management Buyer's Guide 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes The Growth of an Industry: Enterprise Talent Management Buyer's Guide 2003 using Aberdeen Group research material and prepared extraction artifacts.
 
 

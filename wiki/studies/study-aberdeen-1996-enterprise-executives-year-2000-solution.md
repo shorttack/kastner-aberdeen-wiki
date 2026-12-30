@@ -27,6 +27,11 @@ prescience_obs_count: 15
 # How Enterprise Executives Play a Pivotal Role in the Year 2000 Solution
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.33 over 15 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].
@@ -66,3 +71,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-013] Contrary to fears, few major errors occurred in 2000; limited outages attributed to pre-emptive remediation spending `[ps=-1]`
 - [OBS-014] Major retailers including Wal-Mart did enforce Y2K compliance requirements on suppliers; supply chain compliance became industry standard `[ps=-1]`
 - [OBS-015] Start now; establish urgency; get external help; ensure business continuity during remediation `[ps=-1]`
+- [OBS-016] Aberdeen judges that the Year 2000 problem can affect both competitive advantage and corporate viability.
+- [OBS-017] Aberdeen expects compromised information flows to compromise businesses that depend on integrated technology infrastructures.
+- [OBS-018] Aberdeen advises enterprises to begin Year 2000 transition work to minimize the risk of business disruption.
+- [OBS-019] Aberdeen expects companies that are not Year 2000 safe before the millennium to lose competitive strength to better-prepared industry players.
+- [OBS-020] Aberdeen expects the Year 2000 problem to disrupt technology-enabled enterprises and industries.
+- [OBS-021] Aberdeen advises executives to require a comprehensive, proactive Year 2000 plan, secure trusted outside help, and minimize disruption to daily operations.
+- [OBS-022] Aberdeen advises senior executives to make the Year 2000 effort an urgent corporate priority and treat the deadline as non-negotiable.
+- [OBS-023] Programmers used two-digit year representations to save memory, leaving date fields that could cause systems to interpret 00 as 1900.
+- [OBS-024] Aberdeen judges that finding all transactions potentially corrupted by bad-date calculations is an immense challenge in integrated information systems.
+- [OBS-025] Aberdeen expects business disruptions if bad date fields are not found and corrected.

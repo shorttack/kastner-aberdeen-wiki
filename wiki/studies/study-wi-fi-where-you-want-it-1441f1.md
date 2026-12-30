@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Wi-Fi Where You Want It
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An article discussing the growing proliferation of Wi-Fi hot spots and the emergence of wireless roaming services, led by companies like Boingo Wireless. It notes that Lufthansa Airways and Boeing planned to offer Wi-Fi on long-haul jets, and that Intel announced chips supporting the 802.16 WiMax standard, which could cover up to 30 miles and address the 'last mile' broadband problem.
 
 

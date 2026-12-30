@@ -11,10 +11,10 @@ sector: "network-attached-storage"
 status: "active"
 successor: "NetApp Inc. (NASDAQ: NTAP)"
 years_active: "1992-present"
-occurrence_count: 6
+occurrence_count: 7
 prescience_max: 5.0
-prescience_mean: 4.33
-prescience_obs_count: 20
+prescience_mean: 4.14
+prescience_obs_count: 21
 ---
 
 # Network Appliance, Inc. (NetApp)
@@ -45,6 +45,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - IS decision makers responsible for networked computing 'ought to look at and closely evaluate NetApp — for an already proven solution' `[ps=5]` — [[study-aberdeen-1996-network-appliance-data-appliances]]
 - WAFL provides faster reads and writes over network than local storage attached to general-purpose servers `[ps=3]` — [[study-aberdeen-1996-network-appliance-data-appliances]]
 - NetApp's focus on advanced OS software features (vs. hardware) will keep it in the lead against competitors `[ps=3]` — [[study-aberdeen-1996-network-appliance-data-appliances]]
+- Aberdeen judges that NetApp is unusually positioned to address budget and time-to-market pressures through its support for NFS, CIFS, and HTTP. `[ps=3]` — [[study-abstracts-october-november-1996-ca9eaf]]
 - $2 million `[ps=0]` — [[study-aberdeen-1996-network-appliance-data-appliances]]
 - $14.5 million `[ps=0]` — [[study-aberdeen-1996-network-appliance-data-appliances]]
 - $47 million `[ps=0]` — [[study-aberdeen-1996-network-appliance-data-appliances]]
@@ -58,4 +59,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Application response time degrades as more users share networked data; IS forced to upgrade application servers repeatedly `[ps=-1]` — [[study-aberdeen-1996-network-appliance-data-appliances]]
 - Data scattered across workstations and servers; expensive to maintain availability and backup `[ps=-1]` — [[study-aberdeen-1996-network-appliance-data-appliances]]
 - NetApp plans HTML/Java-based administrative front-end across multiple workstations for lower operational costs `[ps=-1]` — [[study-aberdeen-1996-network-appliance-data-appliances]]
-- NetApp delivered web-based management interfaces for ONTAP by late 1990s; became standard feature of NAS management `[ps=-1]` — [[study-aberdeen-1996-network-appliance-data-appliances]]

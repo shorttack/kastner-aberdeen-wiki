@@ -11,7 +11,7 @@ vendor: "Multi-vendor"
 era: "1980s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "unknown"
-occurrence_count: 12
+occurrence_count: 13
 prescience_max: 5.0
 prescience_mean: 4.5
 prescience_obs_count: 15
@@ -55,3 +55,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - IBM RS/6000 SMP models became mainstream by 1997-98; AIX 4's SMP support proved essential for enterprise adoption `[ps=-1]` — [[study-aberdeen-1996-ibm-aix-4-not-your-fathers-325]]
 - SMP scalability declines as processors are added due to parasitic resource contention. `[ps=-1]` — [[study-dell-sap-v6-d08820]]
 - HP used a few very fast processors and Sun used many slower ones. In 1996 HP delivered about three times Sun's transactions per processor, but system price/performance was within 3%. — [[study-2026-kastner-hp-after-minicomputer]]
+- The benchmark results show 6-way and 8-way SMP systems at 70% and 60% of single-processor performance, respectively. — [[study-aberdeen-1996-ibm-aix-4-not-your-fathers-325]]
+- Aberdeen judges that Web-enabled decision support could lead to quick prototype applications and architectures that scale from small SMP systems to MPP systems. — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]

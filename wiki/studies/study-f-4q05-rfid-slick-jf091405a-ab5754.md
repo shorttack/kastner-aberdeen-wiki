@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Finding the RFID Tipping Point
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned Aberdeen report identifying which market forces — tag/reader pricing, global standards, regulatory mandates, and emerging value sources — will accelerate RFID adoption beyond the Walmart EPC pilot. It describes the planned interview-based research approach with enterprises, academia, and regulators, led by John Fontanella, Sr. VP Supply Chain Research, for 4Q05.
 
 

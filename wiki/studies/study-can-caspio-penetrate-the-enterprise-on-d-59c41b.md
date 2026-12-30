@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Can Caspio Penetrate the Enterprise On Demand?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Caspio, a Sunnyvale-based web application provider, launches Caspio Bridge Corporate, an enterprise-level version of its form-driven database tool aimed at large organizations. The article discusses the challenges of on-demand service providers penetrating the enterprise market and quotes venture capitalist Mark Hilderbrand and analyst Peter Kastner on the viability of the approach. Caspio Bridge Corporate offers unlimited users, guaranteed SLAs, and pricing starting at $500 per month.
 
 

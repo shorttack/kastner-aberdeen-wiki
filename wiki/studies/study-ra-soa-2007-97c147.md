@@ -27,6 +27,11 @@ prescience_obs_count: 100
 # SOA and Web Services Testing: How Different Can It Be? (Full Unabridged Version)
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.99 over 100 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

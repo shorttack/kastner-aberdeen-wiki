@@ -26,6 +26,11 @@ prescience_obs_count: 10
 
 # 2007 Information Management Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This is Aberdeen's 2007 Information Management research calendar, focused on security, compliance, and risk topics including secure content management, virtualization, identity and access management (IAM), security information management (SIM), and endpoint security. It previews planned benchmark studies rather than reporting findings.
 
 

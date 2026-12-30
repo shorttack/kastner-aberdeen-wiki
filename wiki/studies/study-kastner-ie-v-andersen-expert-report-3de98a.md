@@ -27,6 +27,11 @@ prescience_obs_count: 45
 # Report of Peter S. Kastner: Intelligent Electronics Inc. v. Andersen Consulting LLP
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.19 of 5 on 8 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.70 over 43 usable obs (0 prefiltered, 2 pending) -> high; 2 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

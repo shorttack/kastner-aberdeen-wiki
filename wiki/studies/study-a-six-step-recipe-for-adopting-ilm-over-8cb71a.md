@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # A six-step recipe for adopting ILM over time
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Describes a six-step approach for organizations to adopt information life-cycle management (ILM) incrementally rather than waiting for integrated cross-application software to mature. The first two steps covered are centralizing each data center's storage using a four-pool model (online dynamic, midline, near-line buffered, and off-line data) and creating pools of storage on three axes through data classification.
 
 

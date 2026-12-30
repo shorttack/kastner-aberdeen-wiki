@@ -11,10 +11,10 @@ sector: "ERP-software"
 status: "acquired"
 successor: "Geac Computer Corporation"
 years_active: "1987-1998"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 23
+prescience_obs_count: 24
 ---
 
 # Dun & Bradstreet Software
@@ -41,8 +41,8 @@ prescience_obs_count: 23
 - mainframe_commitment_and_enhancement `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
 - windows_win95_windowsnt_unix_aix_solaris_hp_ux_dg_ux `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
 - support_as_long_as_demand_exists `[ps=0]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- Aberdeen judges that SmartStream Distributed Enterprise could distinguish Dun & Bradstreet Software and help it enter broader high-end client-server opportunities. `[ps=0]` — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]
 - cooperative_client_server_server_centric `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
 - dun_bradstreet_corp_preparing_spinoff `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
 - acquired_by_geac `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
 - not_fulfilled_acquired_and_product_abandoned `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
-- data_and_processing_across_multiple_servers `[ps=-1]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]

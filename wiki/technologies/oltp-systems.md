@@ -11,10 +11,10 @@ vendor: "Industry Standard"
 era: "1960s-present"
 lifecycle_at_study: "dominant"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Online Transaction Processing (OLTP) systems are the backbone of transactional business applications. Modern OLTP runs on relational databases (Oracle, SQL Server, PostgreSQL) and cloud-native databases. Actively used and developed.', 'source': 'General knowledge'}"
-occurrence_count: 12
+occurrence_count: 15
 prescience_max: 5.0
-prescience_mean: 3.56
-prescience_obs_count: 47
+prescience_mean: 3.5
+prescience_obs_count: 48
 ---
 
 # OLTP (Online Transaction Processing)
@@ -45,6 +45,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - broaden-beyond-unix-oltp `[ps=4]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
 - High-availability TP market forecast: $6.4B (1981) → $27B (1986) — 4.2x in 5 years `[ps=4]` — [[study-stratus-corporate-overview-1982-11-a7e367]]
 - Kastner: DEC has less than 5% of the TP market; 'everyone projects' it will more than triple its size in TP in the next several years `[ps=3]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+- The document advises buyers to consider Magic for mission- and business-critical OLTP, large-scale decision support and data mining, and long-term value. `[ps=3]` — [[study-magic-8-enterprise-edition-a-client-serv-41897d]]
 -  `[ps=2]` — [[study-bbn1989-1e6838]]
 -  `[ps=2]` — [[study-bbn1989-1e6838]]
 - Logan (Aberdeen), as quoted by Kastner: 'Digital may well become the vendor of choice for TP in the 1990s' `[ps=2]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
@@ -56,6 +57,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [DEFERRED] `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Rick Case (DEC): DEC TP revenue ~$1B/year, equal to Tandem's TP revenue `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Eligible after transaction closure (shipped orders etc.) `[ps=0]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
--  `[ps=-1]` — [[study-bbn1989-1e6838]]
 -  `[ps=-1]` — [[study-bbn1989-1e6838]]
 -  `[ps=-1]` — [[study-bbn1989-1e6838]]

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: April 6, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > PC Deals displays 20 desktops under $900 (9 under $600). eMachines, HP and Compaq dominate lower price points. Key insight: AMD Athlon 2600+ in Compaq 6430NX at $800 outperforms P4 2.53 GHz Compaq 6450NX at $900. Best Buy consistently leads on Sony PC prices. Compaq 8000 series more expensive than HP equivalent at hpshopping.com despite same 3.06 GHz P4 HT specs.
 
 

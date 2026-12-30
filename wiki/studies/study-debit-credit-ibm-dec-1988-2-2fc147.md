@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # The 1988 DEC DECtp Benchmark Tests: IBM 3090 DB2 Performance Controversy
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > AI-generated analysis (system unknown, likely ChatGPT) of the 1988 DEC-IBM Debit/Credit benchmark controversy. Covers DEC's July 1988 test results showing price/performance advantage over IBM, IBM's counter-claims of 3x faster performance, key technical differences in methodology (1000 vs 100 terminals), the formation of the TPC on August 10 1988, and industry commentary. Includes verbatim Computerworld October 24 1988 text providing contemporaneous reporting on the benchmark battle.
 
 

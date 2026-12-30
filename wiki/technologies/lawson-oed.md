@@ -11,10 +11,10 @@ vendor: "Lawson Software"
 era: "1995-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 6
+prescience_obs_count: 7
 ---
 
 # Lawson Open Enterprise Desktop (OED)
@@ -28,5 +28,6 @@ prescience_obs_count: 6
 - Multi-tier product/market strategy combining best-of-breed workflow with integrated process-oriented GUI desktop `[ps=4]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
 - OED's business-process perspective 'stands unique among CSS' and represents 'distinct market advantage' `[ps=3]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
 - OED and Lawson Workflow available on AS/400 (OS/400 V3R6) in addition to Windows 95/NT `[ps=0]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
+- Aberdeen judges that Lawson's Open Enterprise Desktop and forthcoming integrated Workflow capabilities could redefine the prevailing client-server value-added technology model. `[ps=0]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
 - Process-oriented GUI with Lawson Toolbar and Intelligent Folder Tabs; C/C++ Win32; supports Windows 95 and NT `[ps=-1]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
 - MAPI-compliant email with embedded active/passive application objects; future VIM support in v7.0 `[ps=-1]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]

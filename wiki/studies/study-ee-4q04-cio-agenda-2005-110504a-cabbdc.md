@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Setting the CIO Agenda — 2005: Competing for the CIO's Customer Base
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Research preview for a planned Q4 2004 Aberdeen study assessing CIOs' 2005 priorities around cost control, customer satisfaction, and new business opportunities, framing the CIO as head of an internal IT service bureau facing non-traditional competitive pressures. Lead analyst: Bill Malik.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # NET2S, Incorporated — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Net2S, a publicly held professional services firm focused on security, identity, privacy, and enterprise data services consulting. It covers company facts, markets served, partnerships (BEA Systems, Cisco, IBM, Microsoft), and management team.
 
 

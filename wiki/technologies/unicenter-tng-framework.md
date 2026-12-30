@@ -11,10 +11,10 @@ vendor: "Computer Associates"
 era: "1997-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 13
+prescience_obs_count: 15
 ---
 
 # Unicenter TNG Framework
@@ -25,6 +25,8 @@ prescience_obs_count: 13
 ## Top observations
 
 - Framework will become de facto enterprise management standard; Unicenter TNG will earn industry leadership position and competitors' respect `[ps=5]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
+- Aberdeen expects Computer Associates' Framework move to put enormous pressure on IBM's Tivoli. `[ps=4]` — [[study-july-1997-abstracts-244f1c]]
+- Aberdeen calls the Unicenter TNG Framework a bold and visionary move and its best choice for enterprise management. `[ps=3.5]` — [[study-july-1997-abstracts-244f1c]]
 - Those deploying distributed systems at 1000 bank branches will 'cry for joy' at Framework's easy installation and self-discovery `[ps=3]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
 - Identifies all network devices including IP devices for virtual network connections `[ps=0]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
 - More than 1.5 million copies of Framework to ship with systems in next year per CA estimates `[ps=0]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
@@ -37,3 +39,4 @@ prescience_obs_count: 13
 - CA revenues grew to $6.1B by 2000; Unicenter reached one-quarter of overall revenue; however CA faced major accounting fraud scandal 2004-2006; HP OpenView not permanently displaced; Tivoli remained competitive; CA acquired by Broadcom 2018 for $18.9B `[ps=-1]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
 - CA actively lining up SAP AG to use Framework as application management base `[ps=-1]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
 - CA Framework enables typical IS administrators to configure enterprise management in minutes from CD; vs. Tivoli's days for network and asset evaluation `[ps=-1]` — [[study-1997-ca-s-unicenter-tng-framework-pk-apr-50d15f]]
+- Computer Associates had nine server hardware partners that would ship the Unicenter TNG Framework with Unix and NT server hardware. — [[study-july-1997-abstracts-244f1c]]

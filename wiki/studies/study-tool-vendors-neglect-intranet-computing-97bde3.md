@@ -27,6 +27,11 @@ prescience_obs_count: 9
 # Tool vendors neglect intranet needs (Kastner three-year IT predictions)
 
 
+## Overall prescience
+
+- **Overall verdict:** low, average 2.80 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.44 over 9 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

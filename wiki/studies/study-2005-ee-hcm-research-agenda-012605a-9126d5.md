@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Human Capital Management Research Themes: 2005
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This document is a quarterly listing of Aberdeen's planned Human Capital Management research topics from Q1 2005 through Q1 2006, covering Enterprise Talent Management, Workforce Optimization in Retail, the HR Executive's Agenda, Retention, and Enterprise Information Management.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 72
 
 # Technology Answers for the Global Value Chain
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > This study analyzes Technology Answers for the Global Value Chain using Aberdeen Group research material and prepared extraction artifacts.
 
 

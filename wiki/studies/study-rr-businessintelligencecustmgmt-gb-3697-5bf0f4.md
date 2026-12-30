@@ -26,6 +26,11 @@ prescience_obs_count: 53
 
 # Business Intelligence in Retail Customer Management: Bringing Information Together to Build the Accurate Customer Profile
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 5 scored claims, scored against searched sources
+
 > This November 2006 Aberdeen Group benchmark report examines how retailers use business intelligence (BI) to understand and manage customer behavior. Based on a survey of more than 175 respondents, it finds that Best-in-Class retailers are far more likely to track product adoption, promotion participation, and product preference/affinity, and that 82% of respondents use BI enterprise-wide though only 16% use real-time BI data. The report applies Aberdeen's PACE (Pressures, Actions, Capabilities, Enablers) framework and offers recommendations such as moving to real-time BI measurement and prioritizing formal customer behavior analytics.
 
 

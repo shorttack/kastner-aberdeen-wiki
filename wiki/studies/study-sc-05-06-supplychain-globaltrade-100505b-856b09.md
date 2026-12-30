@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The Supply Chain Management and Global Trade Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This 2005 Aberdeen Group document is a research agenda/calendar listing planned Supply Chain Management and Global Trade studies from 3Q05 through 4Q06, spanning Benchmarks and Best Practice Reports, Business Value Research Reports, Mid-Market, Perspective, Technology Advisor, Enterprise Advisor, and Research Briefs categories. It lists upcoming topics such as RFID adoption, global trade compliance, and transportation management rather than presenting completed research findings.
 
 

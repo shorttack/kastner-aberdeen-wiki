@@ -11,10 +11,10 @@ vendor: "SQA Inc."
 era: "1994-1997"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 13
+prescience_obs_count: 14
 ---
 
 # SQA Suite 5.0
@@ -26,6 +26,7 @@ prescience_obs_count: 13
 
 - Support for testing very large applications and load testing capacity `[ps=5]` — [[study-aberdeen-1996-sqa-suite-50-automated-testing]]
 - Aberdeen strongly suggests IS managers serious about delivering robust client-server applications evaluate SQA Suite `[ps=5]` — [[study-aberdeen-1996-sqa-suite-50-automated-testing]]
+- Aberdeen advises technology buyers to seriously consider automated testing tools. `[ps=5]` — [[study-abstracts-august-september-1996-0ce36d]]
 - Aberdeen predicts every technology buyer will consider automated testing tools within two years `[ps=4]` — [[study-aberdeen-1996-sqa-suite-50-automated-testing]]
 - Tool must withstand rigorous trials with immature code to gather maximum information during development `[ps=0]` — [[study-aberdeen-1996-sqa-suite-50-automated-testing]]
 - Ability to handle changes in test scripts during execution and leverage existing scripts `[ps=0]` — [[study-aberdeen-1996-sqa-suite-50-automated-testing]]

@@ -27,6 +27,11 @@ prescience_obs_count: 6
 # Just A Thought: A Matter of Style
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 4 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.33 over 6 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

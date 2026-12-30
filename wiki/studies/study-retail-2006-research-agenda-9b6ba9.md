@@ -26,6 +26,11 @@ prescience_obs_count: 9
 
 # Retail 2006: Managing Creativity, Customers and Costs
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > This is Aberdeen's 2006 retail research agenda, outlining planned research themes including an Extended Point of Service Solution Selection Guide (Q1) and Workforce Management Strategies for Retailers (Q2). It frames the year's research around helping retailers manage global supply/demand chains, multichannel competition, and workforce scheduling, noting that 42% of retailers still use manual systems to schedule their workforces.
 
 

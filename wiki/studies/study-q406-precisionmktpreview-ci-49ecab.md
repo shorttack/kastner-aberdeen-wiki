@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Real-Time Customer Interactions Through Precision Marketing
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This research preview describes Aberdeen's planned benchmark on precision marketing techniques such as real-time customer interactions, predictive analytics, segmented campaigns, multi-channel marketing, and closed-loop processes. It explains the survey-based research approach to identify how Best-in-Class companies differ in strategy, execution, and results when using customer intelligence to drive profitable growth.
 
 

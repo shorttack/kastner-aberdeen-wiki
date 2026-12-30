@@ -11,10 +11,10 @@ sector: "Software / Operating Systems"
 status: "active"
 successor: ""
 years_active: "1975-present"
-occurrence_count: 321
+occurrence_count: 348
 prescience_max: 5.0
-prescience_mean: 3.69
-prescience_obs_count: 411
+prescience_mean: 3.76
+prescience_obs_count: 449
 ---
 
 # Microsoft Corporation
@@ -76,7 +76,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - NetPC will have little change on PC direction over 18 months `[ps=5]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]
-- Microsoft's historical desktop orientation is not directly transferable to enterprise IS computing `[ps=5]` — [[study-1997-microsoft--the-joker-of-enterprise--158636]]
 - Smaller orgs unaffected; mid- and large-sized organizations will need major effort to deploy NT beyond workgroup and across the enterprise via Active Directory `[ps=5]` — [[study-1998-microsoft-windows-nt-5-0-a-planning-guide-cd9d08]]
 - Benefits will be slow to arrive and unevenly distributed across enterprise types; careful planning is mandatory `[ps=5]` — [[study-1998-microsoft-windows-nt-5-0-a-planning-guide-cd9d08]]
 - Active Directory problems mean mid- and large-sized organizations will need major effort to deploy NT beyond the workgroup `[ps=5]` — [[study-1998-microsoft-windows-nt-5-0-a-planning-guide-cd9d08]]
@@ -91,7 +90,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen has not yet found a company or agency not in some stage of implementing NT Server; all interviews over past year indicate major increase in installations in 1997 `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
 - Microsoft has become the IBM of the 1990s — a 'safe' bet because of marketing clout, ability to attract key ISVs, and persistence in improving core products `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
 - Within a year of its introduction, Aberdeen expects NT 4.0 to be seen as a heavy workhorse as a database and application server at the workgroup and departmental level `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
+- Aberdeen warns that Microsoft customers risk missing the Java opportunity. `[ps=5]` — [[study-aberdeen-group-viewpoints-1cf86c]]
+- Aberdeen judges Microsoft the joker of enterprise IS computing. `[ps=5]` — [[study-aberdeen-group-viewpoints-e46d63]]
 - Microsoft is an emerging gorilla on PC servers, owns the department/workgroup market, and is pushing further into enterprise with Windows NT using a volume product strategy. `[ps=5]` — [[study-aberdeen-strategic-database-management-s-fd5914]]
-- Great for PC apps; OLE; ODBC `[ps=5]` — [[study-cab199-1-2-0cb163]]
-- Highly aggressive pricing `[ps=5]` — [[study-cab199-1-2-0cb163]]
-- Microsoft shipped Windows XP Professional x64 Edition on April 25, 2005 — approximately 19 months after Athlon 64 launch `[ps=5]` — [[study-dct-memoir-athlon-64-prescience-2003]]
+- Windows NT Server 4.0 is likely to accelerate the trend toward choosing Microsoft for networking. `[ps=5]` — [[study-abstracts-august-september-1996-0ce36d]]
+- Aberdeen judges that Microsoft NT Workstation is driving a shift toward mainstream visual computing and taking share from the Unix-based advanced visual computing market. `[ps=5]` — [[study-abstracts-june-july-1996-f1ef46]]

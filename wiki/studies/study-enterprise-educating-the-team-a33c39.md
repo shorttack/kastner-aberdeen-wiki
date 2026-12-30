@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Educating the Team: Enterprise Solutions & Licensing Options
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Brief promotional description of Aberdeen's Research Education Access programs (Team Access, Group Access, Enterprise Access, and Customized Education Workshops) for enrolling teams or companies in research subscription and training services. Not a research study; it is services/licensing collateral.
 
 

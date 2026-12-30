@@ -11,7 +11,7 @@ sector: "industry-analyst"
 status: "unknown"
 successor: ""
 years_active: "1980s-present"
-occurrence_count: 8
+occurrence_count: 9
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 3
@@ -22,6 +22,8 @@ prescience_obs_count: 3
 > Aberdeen Group analyst; SARS report co-author with Kastner (Deferred Review)
 >
 > [merged from russ-craig] measures fail in the PRC and other affected countries. _~ Russ Craig and Peter Kastner_ ||To provide us with your feedback on
+>
+> [merged from analyst-craig-russ] Aberdeen Group analyst; lead analyst on 11 publications in 2002. (Deferred Review)
 
 
 ## Summary

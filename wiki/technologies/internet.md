@@ -11,10 +11,10 @@ vendor: "IETF/W3C"
 era: "1990s-present"
 lifecycle_at_study: "emerging-dominant"
 lifecycle_current: "dominant"
-occurrence_count: 11
+occurrence_count: 24
 prescience_max: 5.0
-prescience_mean: 4.25
-prescience_obs_count: 16
+prescience_mean: 4.09
+prescience_obs_count: 39
 ---
 
 # Internet / World Wide Web
@@ -41,17 +41,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - The Internet will expand collaboration outside the enterprise and become the backbone for worldwide collaboration. `[ps=5]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
 - OEMs eroding reseller margins via internet-based direct sales; VARs/resellers turning to professional services as growth strategy `[ps=5]` — [[study-1999pr~1-c5516b]]
+- Aberdeen judges that WWW-enabled information-driven computing is a natural evolution toward on-demand enterprise information access and reporting. `[ps=5]` — [[study-abstracts-june-july-1996-f1ef46]]
+- Internet advertising plays a crucial role in developing and extending electronic commerce and is a vehicle for Web sites to increase traffic and gain exposure. `[ps=5]` — [[study-advertising-on-the-internet-leveraging-t-eaa05f]]
+- Internet advertising is still in its adolescence. `[ps=5]` — [[study-advertising-on-the-internet-leveraging-t-eaa05f]]
+- The Internet offers advertisers a global marketing opportunity, and local or regional businesses can go global if a distribution model is in place. `[ps=5]` — [[study-advertising-on-the-internet-leveraging-t-eaa05f]]
+- Internet advertising is a dynamic market that changes with every business day. `[ps=5]` — [[study-advertising-on-the-internet-leveraging-t-eaa05f]]
+- Aberdeen expects the Internet to become a major retail sales channel and to facilitate tighter coordination between retailers and product suppliers. `[ps=5]` — [[study-information-technology-in-the-retail-sec-110142]]
 - Internet transitioning from research network to commercial business platform; growth and opportunity are primary themes `[ps=5]` — [[study-psk-misc-speech-agendas-5965a3]]
 - Business on the Internet tomorrow identified as major opportunity area `[ps=5]` — [[study-psk-misc-speech-agendas-5965a3]]
 - Confirmed — Internet became primary business platform; e-commerce, cloud computing, SaaS transformed all industries `[ps=5]` — [[study-psk-misc-speech-agendas-5965a3]]
 - The U.S. business Internet services market — nearly $58 billion in 2003 — will rival business long-distance phone spending in size. Having grown from virtually nothing to $2.8 billion in just 3 years, the Internet services market will continue to post stellar growth rates. `[ps=5]` — [[study-real-time-billing-for-internet-protocol--5ef746]]
+- SPS Commerce's Internet-based services could remove barriers by enabling trading partners to exchange information and conduct business electronically. `[ps=5]` — [[study-sps-commerce-provides-leverage-to-electr-60918b]]
 - Electronic commerce will proliferate across supplier-to-consumer, business-to-business, and supplier-to-intermediary channels `[ps=4]` — [[study-199x-us-insurance-industry-overview-saga-6ce857]]
 - An electronic insurance supply chain is inevitable but gradual, and software linking insurers, agencies, and reinsurers should be high value `[ps=4]` — [[study-199x-us-insurance-industry-overview-saga-6ce857]]
+- Aberdeen believes the Internet's long-term impact will radically change the customer-supplier relationship. `[ps=4]` — [[study-abstracts-june-july-1996-f1ef46]]
+- Internet advertising should be seen as particularly attractive to traditional hard and soft goods retailers because it can distribute product information, build brand awareness and equity, and provide feedback. `[ps=4]` — [[study-advertising-on-the-internet-leveraging-t-eaa05f]]
+- Internet advertising space is considerably less expensive than advertising space in other channels, and creatives can be prepared without substantial up-front cost. `[ps=4]` — [[study-advertising-on-the-internet-leveraging-t-eaa05f]]
 - Current Internet tools are a primary area of assessment for business developers; Blyth Software audience evaluating how to build on Internet `[ps=4]` — [[study-psk-misc-speech-agendas-5965a3]]
 - Internet growth and opportunity cited alongside 'fear' — balanced view of Internet's business potential and risks in 1996 `[ps=4]` — [[study-psk-misc-speech-agendas-5965a3]]
-- Within 12-18 months, forward-looking health plans will provide online functionality for claims processing and payment `[ps=3.5]` — [[study-health~1-056358]]
-- Insurance distribution is moving toward banks and internet-based low-cost channels `[ps=1.5]` — [[study-199x-us-insurance-industry-overview-saga-6ce857]]
-- 15 million users `[ps=0]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
-- Cloud computing (AWS launched 2006; Azure 2010; GCP 2011) fulfilled and vastly exceeded Aberdeen's 1997 prediction that all organizations should consider IT outsourcing `[ps=-1]` — [[study-1997-the-business-value-of-applications-hosting-e92e09]]
-- Internet enabling supply chain integration for smaller enterprises `[ps=-1]` — [[study-erppsp~1-31f088]]
-- Aberdeen estimates over 70% of all physicians use the Internet for research `[ps=-1]` — [[study-health~1-056358]]

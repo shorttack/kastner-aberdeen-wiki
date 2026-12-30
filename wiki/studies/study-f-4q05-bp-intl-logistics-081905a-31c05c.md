@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Best Practices in International Logistics
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > A research preview for a planned Aberdeen best-practices report on international logistics, examining how companies are reducing cycle times, landed cost, and inventory investment amid globalized sourcing and manufacturing. It outlines targeted case-study areas (network design, inventory optimization, customs clearance, postponement, etc.) and the research approach, led by Beth Enslow, VP of Enterprise Research, for 4Q05.
 
 

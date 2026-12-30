@@ -11,10 +11,10 @@ sector: "telecommunications"
 status: "active"
 successor: "Mitel Networks -> acquired by Searchlight Capital"
 years_active: "1972-present"
-occurrence_count: 3
+occurrence_count: 6
 prescience_max: 5.0
 prescience_mean: 3.86
-prescience_obs_count: 18
+prescience_obs_count: 21
 ---
 
 # Mitel Corporation
@@ -34,6 +34,9 @@ prescience_obs_count: 18
 - No `[ps=0]` — [[study-1997-dialogic-ct-media-sets-the-pace-for-440d5e]]
 - Up to 192 voice ports per peripheral node `[ps=0]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - T1/E1 DSU links and PRI gateways via SX-2000 LIGHT DSU nodes `[ps=0]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
+- Aberdeen says Mitel's CT Platform could be the CTI answer that workgroups and small business users are seeking. `[ps=0]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
+- Aberdeen cites Mitel as a leader in open-platform development of desktop CTI. `[ps=0]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
+- Aberdeen judges that Mitel made an unusually thorough effort in distributor and dealer skills development and product testing. `[ps=0]` — [[study-new-computer-telephony-integration-does-3e6603]]
 - OC-3 fiber optic (155 Mbps) backbone integrating voice and LAN packet data; ATM cells for voice+data multiplexing `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - Ethernet, Token Ring, FDDI, and 100 Base-T in switched or shared media modes `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - Managed from UNIX workstation running HP OpenView; unified management interface for end-to-end control `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
@@ -41,4 +44,3 @@ prescience_obs_count: 18
 - Eliminates wiring redundancies by combining voice and data on single OC-3 backbone `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - Adding ports does not affect existing ones (Madge Networks LAN switching characteristic) `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
 - Initial distrust of telecom vendors in IT community; perception of lacking integration/software skills `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]
-- Survived via multiple restructurings; became significant UC vendor; acquired Aastra (2013), ShoreTel (2017); filed Ch.11 Mar 2025, exited Jun 2025 `[ps=-1]` — [[study-aberdeen-1996-mitels-nevadanetworked-voice-data-speeding-toward]]

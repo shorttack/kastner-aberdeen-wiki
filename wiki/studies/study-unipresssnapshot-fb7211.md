@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # UniPress Software
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A one-page Aberdeen Group vendor snapshot on UniPress Software, maker of the FootPrints Web-based service desk and customer problem management application. It covers the company's products, target markets, customer base (including BHP Petroleum, Charles Schwab, IBM), and leadership as of 2003.
 
 

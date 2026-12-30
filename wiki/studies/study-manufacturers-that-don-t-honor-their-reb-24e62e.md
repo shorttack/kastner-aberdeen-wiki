@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Manufacturers That Don't honor Their Rebates? [EggXpert/Newegg community thread citing Consumer Reports citing Kastner]
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Newegg EggXpert community thread (Sep 11 - Oct 16, 2008) complaining about manufacturers failing to honor rebates. Tracer76 quotes a Consumer Reports article that in turn cites Peter Kastner of Aberdeen Group on why rebates go uncollected (consumers forget, miss deadlines, submit incomplete paperwork). Other commenters (Capt. Insane) dispute Aberdeen's characterization as a 'technology research firm.' Shows Kastner's reach into tertiary consumer-commentary through quote chains.
 
 

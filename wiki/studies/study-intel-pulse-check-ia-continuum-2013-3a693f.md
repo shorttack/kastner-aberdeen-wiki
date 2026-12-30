@@ -27,6 +27,11 @@ prescience_obs_count: 24
 # Pulse Check: How Intel is Scaling to Meet the Decade's Opportunities
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.80 of 5 on 20 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.95 over 22 usable obs (2 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

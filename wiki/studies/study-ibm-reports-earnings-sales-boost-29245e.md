@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # IBM reports earnings, sales boost
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > IBM reported second-quarter earnings of $1.7 billion ($0.97 per share), more than tripling year-ago results from continuing operations, while sales rose only 3 percent at constant currency to $21.6 billion. Global services revenue grew 23 percent to $10.6 billion, aided by the PWC Consulting acquisition, while hardware and software sales showed modest gains or declines. CFO John Joyce told analysts IBM would meet Wall Street consensus estimates for 2003 and accelerate its stock buyback program in the second half.
 
 

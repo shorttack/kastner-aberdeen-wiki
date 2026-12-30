@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Digital Reliance, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor spotlight profiling Digital Reliance, Inc., a privately held wireless telecom expense management (TTCM) provider founded in 2000. It covers the company's ASAP and MobileManager rate-optimization products, revenue growth (exceeding 300% annually since 2000), leadership team, and an Aberdeen analyst conclusion on the company's competitive positioning.
 
 

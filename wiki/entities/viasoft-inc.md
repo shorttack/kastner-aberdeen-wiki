@@ -11,7 +11,7 @@ sector: "company"
 status: "Y2K-remediation-software"
 successor: "acquired"
 years_active: "Allen Systems Group (2000)"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 11
@@ -37,3 +37,4 @@ prescience_obs_count: 11
 - Core technology tying process steps and technologies together; IT asset warehouse for programs/applications/enterprise information `[ps=-1]` — [[study-1997-viasoft-y2k-c2e540]]
 - After Y2K deadline passed revenues collapsed; Viasoft acquired by Allen Systems Group for $152M in April 2000 ($8.40/share) — stock had traded at much higher levels in 1997-1998 `[ps=-1]` — [[study-1997-viasoft-y2k-c2e540]]
 - Designed for large-scale complex Y2K efforts; particularly for unique or industry-specific problems; banking/finance/securities/telecom/aerospace/government/insurance named `[ps=-1]` — [[study-1997-viasoft-y2k-c2e540]]
+- Aberdeen research says the Year 2000 problem has no single-supplier panacea and that resources are scarce. — [[study-april-march-1997-abstracts-9eb157]]

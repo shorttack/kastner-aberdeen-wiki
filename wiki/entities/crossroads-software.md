@@ -11,10 +11,10 @@ sector: "enterprise-software"
 status: "dissolved"
 successor: "unknown"
 years_active: "1990s"
-occurrence_count: 8
+occurrence_count: 10
 prescience_max: 5.0
-prescience_mean: null
-prescience_obs_count: 7
+prescience_mean: 4.07
+prescience_obs_count: 11
 ---
 
 # Crossroads Software, Inc.
@@ -39,6 +39,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - Crossroads positioned as enabler for customers to mix Oracle apps + SAP financials + Vantive customer rather than locked-in single suite `[ps=5]` — [[study-crossroads-ad-buy-vs-make-integration-fc4acd]]
 - Crossroads claims long-term maintenance savings translate into competitive advantage via faster business-process and tech adoption `[ps=5]` — [[study-crossroads-ad-buy-vs-make-integration-fc4acd]]
+- Aberdeen believes a readily accessible, full-featured CrossRoads solution will be welcomed and acquired by Fortune-class enterprises. `[ps=4]` — [[study-customer-management-comes-together-at-th-c2e3ff]]
+- Aberdeen expects CrossRoads' technology and business base should extend to other potential integration combinations. `[ps=4]` — [[study-customer-management-comes-together-at-th-c2e3ff]]
+- Aberdeen judges that serious business-system integration could lead enterprises to CrossRoads. `[ps=4]` — [[study-customer-management-comes-together-at-th-c2e3ff]]
+- Aberdeen judges that CrossRoads Software's object-technology solution provides an impressive, near-effortless environment for enterprise application collaboration. `[ps=3.5]` — [[study-june-1997-abstracts-22a544]]
 - Crossroads positioned to CIOs as 'complete end-to-end solution that wasn't possible before' `[ps=3]` — [[study-crossroads-ad-process-wear-enterprise-apps-9c8527]]
 - Great idea — after market validation `[ps=0]` — [[study-crossroads-launch-front-back-office-integration-508c58]]
 - Plaintiff alleged trademark infringement on 'crossroads' name conflicting with plaintiff's technology conference name; demanded preliminary injunction `[ps=0]` — [[study-psk-litigate98-72601c]]
@@ -53,5 +57,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Three people in a phone booth a year ago — now launching a category — [[study-crossroads-launch-front-back-office-integration-508c58]]
 - No other company doing exactly what Crossroads is doing in plug-and-play integration — [[study-crossroads-launch-front-back-office-integration-508c58]]
 - Crossroads' plug-and-play integration category will succeed — [[study-crossroads-launch-front-back-office-integration-508c58]]
-- [DEFERRED] — [[study-crossroads-launch-front-back-office-integration-508c58]]
-- Kastner supported defense counsel Fish & Richardson for defendant Crossroads Software; trademark infringement claim on 'crossroads' name; judge denied preliminary injunction citing Kastner's affidavit; case settled out of court — [[study-psk-litigation-b452e6]]

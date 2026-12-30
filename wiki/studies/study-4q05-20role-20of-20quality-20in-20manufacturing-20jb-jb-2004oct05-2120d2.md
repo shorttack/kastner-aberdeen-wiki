@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The Role of Quality in Global Manufacturing
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This research preview introduces an upcoming Aberdeen benchmark study examining the role of quality practices in global manufacturing operations. Jane Biddle and Jim Brown are named as lead analysts for the study.
 
 

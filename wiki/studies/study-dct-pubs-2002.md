@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group DCT Publications Catalog, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Catalog of 434 Aberdeen Group DCT (Digital Consumer Technology) publications issued during calendar year 2002, indexed by publication number, date, title, publication type (Profile, OnSite, Report, Impact, Perspective, InSight, Snapshot, etc.), and lead analyst. The catalog documents the productivity and editorial mix of the Aberdeen DCT practice during a peak year of PC industry transition and provides bibliographic provenance for any referenced Aberdeen publication from 2002.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # New Best Practices Help Firms Master Transportation Challenges
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This July 2005 Research Brief summarizes findings from Aberdeen's Best Practices in Transportation Management report, highlighting three emerging best practices — carrier collaboration, universal information access, and 360-degree scorecarding — alongside established practices like centralized transportation management and self-invoicing. It profiles seven best-practice winners (including Ford, Goodyear, and Unilever) who achieved multi-million-dollar freight savings and improved on-time delivery performance.
 
 

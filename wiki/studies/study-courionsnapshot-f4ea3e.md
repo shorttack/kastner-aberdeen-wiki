@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Courion Corporation
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling Courion Corporation, an identity management software provider, covering company facts, markets, products, partnerships, and executives.
 
 

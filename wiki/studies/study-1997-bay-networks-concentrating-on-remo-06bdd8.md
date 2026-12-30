@@ -27,6 +27,11 @@ prescience_obs_count: 15
 # Bay Networks: Concentrating on Remote Access
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.07 over 15 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

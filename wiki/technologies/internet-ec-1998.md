@@ -11,7 +11,7 @@ vendor: "multiple"
 era: "1996-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 9
@@ -33,3 +33,5 @@ prescience_obs_count: 9
 - Business process functionality as primary EC capability dimension `[ps=-1]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
 - Ariba acquired by SAP AG for $4.3 billion in 2012 as cloud procurement leader `[ps=-1]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
 - Internet-based B2B commerce (XML/AS2/web services) became dominant; EDI persists only in legacy healthcare/retail `[ps=-1]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
+- Internet-based electronic commerce has the ability to reinvent the enterprise application environment to support new sales and procurement processes. — [[study-spaceworks-ordermanager-provides-support-72b820]]
+- Most existing Internet-based solutions focus on either buy-side or sell-side automation. — [[study-spaceworks-ordermanager-provides-support-72b820]]

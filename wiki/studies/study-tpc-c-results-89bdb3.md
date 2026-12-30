@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # TPC-C BENCHMARK RESULTS
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes TPC-C BENCHMARK RESULTS using Aberdeen Group research material and prepared extraction artifacts.
 
 

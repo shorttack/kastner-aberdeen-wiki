@@ -11,7 +11,7 @@ sector: "analyst-services"
 status: "active"
 successor: "Yankee Group (2003) -> Interarbor Solutions (founder, 2005-present)"
 years_active: "1990s-present"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 2.5
 prescience_mean: null
 prescience_obs_count: 1
@@ -20,6 +20,8 @@ prescience_obs_count: 1
 # Dana Gardner
 
 > Aberdeen analyst; attributed on Critical Path, BoldFish, Link Software, Axiom8 engagements
+>
+> [merged from analyst-gardner-dana] Aberdeen Group analyst; lead analyst on 2 publications in 2002. (Deferred Review)
 
 
 ## Top observations

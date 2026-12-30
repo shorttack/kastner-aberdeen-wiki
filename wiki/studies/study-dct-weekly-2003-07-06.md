@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: July 6, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > EMachines has released a new line-up of desktops in time for the opening of the "back-to-school" shopping season. As we've come to expect from eMachines, these PCs offer lots of features for not a lot of cash. The entry-level model, the T2341, costs only $399 (unbundled) and comes with a CD-RW.
 
 

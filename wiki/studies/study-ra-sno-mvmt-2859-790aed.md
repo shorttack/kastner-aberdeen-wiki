@@ -26,6 +26,11 @@ prescience_obs_count: 48
 
 # The Service Network Optimization Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.08 of 5 on 6 scored claims, scored against searched sources
+
 > This study analyzes The Service Network Optimization Benchmark Report using Aberdeen Group research material and prepared extraction artifacts.
 
 

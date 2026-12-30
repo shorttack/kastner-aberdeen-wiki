@@ -11,7 +11,7 @@ vendor: "Sybase/SAP"
 era: ""
 lifecycle_at_study: "active"
 lifecycle_current: "legacy"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Telecom New Zealand LTD.'s MIS kept each merchant database separate on the centralized Sybase server to manage merchant risk. — [[study-successfully-deploying-internet-merchant-19db6c]]

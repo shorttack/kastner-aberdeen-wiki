@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group Consulting Agreement — Telelogic (February 2004)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Standard Aberdeen Group Client Service Agreement with Telelogic (Irvine, CA) for a 12-month Development Solutions program at the Gold service level. Contract dated February 26, 2004 for $25,000. Includes ad hoc phone inquiry (2 hrs/month), quarterly briefings, market visibility services (2 webinars with replay rights), access to publications library, survey research, and IT Access community. Also includes Schedule B: Executive White Paper on UML (Unified Modeling Language), 5-6 pages, based on interviews with 5 Telelogic users. Analyst assigned: Wayne Kernochan (VP Development Solutions). Sales Executive: Jim Schaffer.
 
 

@@ -11,10 +11,10 @@ vendor: "SAP AG"
 era: "1992-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "evolved-to-SAP-S4HANA"
-occurrence_count: 41
+occurrence_count: 58
 prescience_max: 5.0
-prescience_mean: 4.19
-prescience_obs_count: 120
+prescience_mean: 4.11
+prescience_obs_count: 134
 ---
 
 # SAP R/3 (mixed applications)
@@ -46,6 +46,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Strategic R/3 change requires: explicit business objective consensus; evaluation of all critical processes; coordination of reengineering with R/3 functionality; aggressive change management `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - Aberdeen implies R/3 will be implemented broadly; professional services for R/3 will be a major industry `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - End-user project control is critical; questions raised by R/3 implementation must be answered at senior levels quickly and decisively `[ps=5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
+- Aberdeen advises organizations to assess business-change needs, readiness for R/3 best practices, and internal skills early and honestly. `[ps=5]` — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]
 - Partial — if read/write data can be clearly segregated; best for new implementations `[ps=5]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
 - SAP SD benchmarks reflect only OLTP; real world mixes OLTP/reporting/DSS `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
 - Slow to make no-holds-barred commitment to NT; AS/400 roots create competitive risk `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
@@ -58,4 +59,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - SAP America near-100% YoY growth; R/3 at 85% of North American revenues; first vendor to $1B; high R&D spend signals continued innovation `[ps=4]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - Implementing SAP R/3 throughout an enterprise is a once-in-twenty-year project transforming operational infrastructure `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - SAP customers tell Aberdeen R/3 has more functionality than any other client-server integrated business process application `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
-- Organization must honestly evaluate corporate need and desire for fundamental enterprise change before implementing R/3 `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]

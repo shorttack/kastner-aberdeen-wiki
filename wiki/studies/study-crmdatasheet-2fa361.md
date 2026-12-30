@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Aberdeen’s Sixth Annual CRM Market Research Re ort p
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Aberdeen’s Sixth Annual CRM Market Research Re ort p using Aberdeen Group research material and prepared extraction artifacts.
 
 

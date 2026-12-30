@@ -27,6 +27,11 @@ prescience_obs_count: 101
 # Chapter 1: Waiting for Automation (1960-1969)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.97 of 5 on 36 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.69 over 96 usable obs (1 prefiltered, 4 pending) -> high; 4 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

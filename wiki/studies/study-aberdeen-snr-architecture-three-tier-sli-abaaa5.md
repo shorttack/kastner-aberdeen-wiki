@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # Aberdeen Group SNR Architecture Slide Set: Critical Technology Planning Areas, Three-Tier Plus Topology, Client-Server Hype vs Implementation (1992)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > 1992 Aberdeen Group 'SNR Architecture' slide deck (sparse OCR; original was a graphics-heavy presentation deck) outlining four 'Critical Technology Planning Areas' — Systems Software, Application Development, Acquisition, and Enterprise Topology — and presenting a 'Three-tier Plus' enterprise-topology model with 'state-of-the-art downsizing': enterprise server plus decision support; analytical system; replicated/departmental systems; PCs, Workstations, Macs, and Terminals at the edge. Also documents Aberdeen's 1992 stance that client-server has 'much hype but minimal application implementation' with at least six common definitions in use, and presents an 'enterprise spoke' interface set — Product Look-Up, Pricing Information, Order Entry, Master Database, and Current Inventory — bridging Production Systems to the enterprise edge. The deck is fragmentary in OCR but consistent with Aberdeen's 1991-1993 distributed-systems / Open OLTP analytical posture (Batches 22-24).
 
 

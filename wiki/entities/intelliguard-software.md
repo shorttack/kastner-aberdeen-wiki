@@ -11,7 +11,7 @@ sector: "Storage Management Software"
 status: "unknown"
 successor: "unknown"
 years_active: "1990s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Intelliguard Software developed packaged data-protection software designed to ease data-protection concerns and the burden of managing the process. — [[study-intelliguard-software-this-bud-tool-s-fo-738308]]
+- Intelliguard's BudTool suite presents five intended benefits: file restoration, support for multiple Unix and Windows NT platforms, scalability, enterprise service fulfillment, and planning. — [[study-intelliguard-software-this-bud-tool-s-fo-738308]]

@@ -11,7 +11,7 @@ sector: "industry-analyst"
 status: "unknown"
 successor: "Deferred Review"
 years_active: "2000s-present"
-occurrence_count: 8
+occurrence_count: 9
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 5
@@ -20,6 +20,8 @@ prescience_obs_count: 5
 # Isaac Ro
 
 > .........................................................13 Isaac Ro ...........................................................
+>
+> [merged from analyst-ro-isaac] Aberdeen Group analyst; lead analyst on 7 publications in 2002. (Deferred Review)
 
 
 ## Summary

@@ -11,7 +11,7 @@ sector: "CRM Software"
 status: "dissolved"
 successor: "PeopleSoft (acquired 1999)"
 years_active: "1992-1999"
-occurrence_count: 7
+occurrence_count: 8
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 6
@@ -45,3 +45,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Vantive positioned as integrated CRM vendor; expected to grow as market consolidates `[ps=-1]` — [[study-1997-cis-report-ba825e]]
 - Acquired by PeopleSoft in $433M stock-for-stock deal (December 1999); PeopleSoft then acquired by Oracle ($10.3B, 2004); Vantive brand dissolved `[ps=-1]` — [[study-1997-cis-report-ba825e]]
 - Acquired by PeopleSoft for $433M (October 1999) `[ps=-1]` — [[study-1999-managing-customers-with-next-generation-software-a-a5adc4]]
+- Vantive's initiative put it in direct competition with Remedy and expanded choices for organizations seeking internal helpdesk solutions for 5-50 seats. — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]

@@ -11,7 +11,7 @@ vendor: "various standards bodies"
 era: "1960s-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'EDI remains in widespread use in B2B supply chain and retail, but is a mature/legacy standard. Still actively used in 95%+ of large-company supply chains, particularly in retail and healthcare, though newer standards (APIs, XML) are growing.', 'source': 'General knowledge / industry consensus'}"
-occurrence_count: 15
+occurrence_count: 16
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 9
@@ -54,3 +54,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - EDI will be supplemented and eventually replaced by Internet-based EC `[ps=-1]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
 - Partially confirmed: EDI persists in legacy supply chains but internet-based B2B dominant `[ps=-1]` — [[study-1997-electronic-commerce-to-internet-com-b26a35]]
 - as2_ietf_standard_2002 `[ps=-1]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- Traditional e-commerce technologies such as EDI have so far limited electronic interactions with a supply base through high costs and unique requirements. — [[study-sps-commerce-provides-leverage-to-electr-60918b]]

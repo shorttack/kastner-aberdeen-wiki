@@ -11,7 +11,7 @@ sector: "Software / Java Development"
 status: "dissolved"
 successor: "Sun Microsystems"
 years_active: "1990-1999"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 3.0
 prescience_mean: null
 prescience_obs_count: 2
@@ -28,3 +28,5 @@ prescience_obs_count: 2
 
 - Java Workshop and Java language ownership gives immense market credibility; needs Windows marketplace partnerships; database vendors announcing Java VM inclusion signals Java's growing enterprise importance `[ps=3]` — [[study-develo~1-d25652]]
 - NDS single sign-on spanning multiple servers and applications with unified object-based user profile `[ps=-1]` — [[study-1997-novell-directory-to-the-network-str-048b05]]
+- Solaris’s success as an Intel alternative to NT may hinge on persuading IS executives that Sun will coexist peacefully with Microsoft and Intel. — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
+- Aberdeen judges that NCR’s Solaris adoption provides a platform for tuning Solaris on Intel and a launchpad for SunSoft’s effort to make it the Unix-Intel standard and prevailing 64-bit environment for Merced. — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Worldwide IT Spending 2001-2005: Forecast and Analysis for Hardware, Software, and Services
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Worldwide IT Spending 2001-2005: Forecast and Analysis for Hardware, Software, and Services using Aberdeen Group research material and prepared extraction artifacts.
 
 

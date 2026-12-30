@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # IBM-Aberdeen: Storage Change Brings Opportunities (Sales Team Workshop)
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.88 of 5 on 4 scored claims, scored against searched sources
+
 > Aberdeen Group sales team workshop deck prepared for IBM on Storage Pools and Information Lifecycle Management (ILM). Introduces Aberdeen's DSET C-level framework (Drivers, Strategies, Enablers, Technology) and demonstrates how research agenda sponsorship, value assessment tools, and installed base assessments accelerate IBM storage sales through Aberdeen's ~150,000 registered user research community. Flag: Aberdeen-Confidential / internal IBM enablement.
 
 

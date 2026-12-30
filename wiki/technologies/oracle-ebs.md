@@ -14,7 +14,7 @@ lifecycle_current: "legacy-supported"
 occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 8
+prescience_obs_count: 7
 ---
 
 # Oracle E-Business Suite
@@ -31,4 +31,3 @@ prescience_obs_count: 8
 - Must deliver modular or component-based solutions `[ps=-1]` — [[study-2000-oracle-the-e-business-supply-chain-meeting-cu-r-re-1a72ef]]
 - Oracle positioned as comprehensive e-Business supply chain leader over next 5 years `[ps=-1]` — [[study-2000-oracle-the-e-business-supply-chain-meeting-cu-r-re-1a72ef]]
 - Oracle E-Business Suite 12.2.15 released 2025; support extended through 2035; still widely deployed enterprise platform `[ps=-1]` — [[study-2000-oracle-the-e-business-supply-chain-meeting-cu-r-re-1a72ef]]
-- Continued installed-base retention through EBS 12.2 with support through 2030+ `[ps=-1]` — [[study-2002-a-kinder-gentler-larry-ellison-oracle-presents-new-cb69fb]]

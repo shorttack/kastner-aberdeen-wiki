@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Leopard — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Leopard, a marketing communications agency offering the Leopard em product suite for creating, managing, and distributing marketing content across an organization. It describes a case study of IBM Global Services' use of Leopard em to reduce repository sprawl and printing costs, along with company facts and management.
 
 

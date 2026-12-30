@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group Overview — Mercury One-2-One
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This nine-slide deck is a corporate and capabilities overview for Aberdeen Group that was customized for Mercury One-2-One. It summarizes Aberdeen's charter, research practices, technology-practice taxonomy, solution focus areas, and custom consulting offerings rather than presenting a deep analytic study. As an employer-record for Aberdeen Group, it functions as a capabilities-overview and records Peter S. Kastner in the Vice President role context supplied for this ingest.
 
 

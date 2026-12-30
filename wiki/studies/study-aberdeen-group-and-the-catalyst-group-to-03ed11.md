@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group and The Catalyst Group to Provide M&A Services in IT Markets; Strategic Alliance Fills Mid-Market M&A Void
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen Group and The Catalyst Group announced a strategic alliance to provide merger and acquisition services targeted at mid-market technology companies in the $5 million to $100 million range. The partnership combines Catalyst's international M&A transaction expertise with Aberdeen's knowledge of technology markets, offering advisory, consulting, and financial services to new economy companies. The alliance covers sectors including telecommunications, wireless, Internet infrastructure, e-Commerce, enterprise storage, and enterprise applications.
 
 

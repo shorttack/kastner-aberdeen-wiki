@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Valicert, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor spotlight (dated December 31, 2002) profiling Valicert, Inc. (Nasdaq: VLCT), a publicly held company headquartered in Mountain View, CA, that reported $12.2 million in fiscal year 2002 revenue with 105 employees worldwide. It covers the company's secure, encrypted large-file/data transfer offerings and its international sales office footprint.
 
 

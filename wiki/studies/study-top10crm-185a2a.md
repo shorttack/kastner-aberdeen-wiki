@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # What Works: Ten Significant CRM Implementations of 2000
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes What Works: Ten Significant CRM Implementations of 2000 using Aberdeen Group research material and prepared extraction artifacts.
 
 

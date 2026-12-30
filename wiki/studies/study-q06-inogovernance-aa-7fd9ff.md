@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Information Governance: A Much Needed Framework
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned Aberdeen Group study on Information Governance (IG), examining IT-business leadership linkage, data and records policy, compliance and legal technology, information security and risk management, and supporting technologies. The study, led by analyst Alex Adamopoulos, will survey Chief Compliance, Risk, Marketing, and Information Officers, IT executives, and storage/data managers.
 
 

@@ -27,6 +27,11 @@ prescience_obs_count: 18
 # Aberdeen Group Assessment of Unicenter and Jasmine for Computer Associates
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.56 of 5 on 9 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.94 over 18 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

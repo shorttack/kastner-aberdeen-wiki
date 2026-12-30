@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Hardware stocks eke out gain after Dell report
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Computer hardware stocks rose slightly on a Friday, outperforming software, semiconductor, and networking-equipment shares, led by Dell Computer which gained 3 percent after reporting fiscal second-quarter net income up 24 percent on stronger small-business and home computer sales. A.G. Edwards analysts upgraded Dell to 'buy' from 'hold,' and Merrill Lynch reinstated a 'buy' rating on Xilinx. Trading was light as electric power slowly returned to the Northeast following a massive power outage.
 
 

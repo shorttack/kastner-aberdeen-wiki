@@ -11,10 +11,10 @@ sector: "technology research / industry analysis"
 status: "acquired-by-harte-hanks"
 successor: "Harte-Hanks (Sep 2006) -> Halyard Capital (Apr 2015) -> Spiceworks Ziff Davis (Dec 2020)"
 years_active: "1988-2001 (original); rebranded multiple times"
-occurrence_count: 801
+occurrence_count: 833
 prescience_max: 5.0
-prescience_mean: 3.85
-prescience_obs_count: 2157
+prescience_mean: 3.88
+prescience_obs_count: 2195
 ---
 
 # Aberdeen Group / Aberdeen Laboratories
@@ -106,12 +106,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen predicts that manufacturing executives will demand CPC tools to enable their organizations to respond to commercial market pressures. `[ps=5]` — [[study-10991290-4e6131]]
 - Full-service professional services firms that combine their expertise in both product management planning and the relatively new areas of designing and implementing extranets and enterprise portals will be in an excellent position to transfer these skills to the CPC market. `[ps=5]` — [[study-10991290-4e6131]]
 - Why won't existing categories evolve to fill the supposed role of the new category? (SCSI capacity increases and good enough ATA filling middle must be addressed) `[ps=5]` — [[study-12-steps-to-category-creation-0abd5a]]
-- Under public review; expected approval summer 1992 `[ps=5]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
-- Mandate TPC-A results in RFPs; use independent auditor for large acquisitions `[ps=5]` — [[study-1992-tpc-benchmarks-vp-ed0e0d]]
 - New and distinct market in early stages of formation `[ps=5]` — [[study-1998-enterprise-application-integration-advanced-techno-71496c]]
 - $1 billion `[ps=5]` — [[study-1998-enterprise-application-integration-advanced-techno-71496c]]
-- combines-cost-savings-with-customer-focus `[ps=5]` — [[study-2006-unisyswipro-rs-3747-a7e31e]]
-- high-potential `[ps=5]` — [[study-2006-unisyswipro-rs-3747-a7e31e]]
 - Analysts must understand the role of the supplier's PR representative before the briefing `[ps=5]` — [[study-aas-operational-playbooks-aug-2001-b5a001]]
 - Aberdeen predicts RDBMS vendors will incorporate OLAP capabilities, leading to convergence of relational and multidimensional analysis `[ps=5]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - simple_data_viewing_printing_email `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
@@ -123,3 +119,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - internet_info_services_becoming_imperative `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - ideal_for_catalogs_product_literature `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - look_anew_at_best_cs_tool_suppliers `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
+- synchronized_production_flow `[ps=5]` — [[study-aberdeen-1996-advanced-planning-engines-white-paper]]
+- top_tier_css_application_supplier `[ps=5]` — [[study-aberdeen-1996-app-dun-bradstreet-software-smartstrtogether-better]]
+- requires_senior_executive_and_mis_management `[ps=5]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]
+- continuously_surfacing_problems `[ps=5]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]

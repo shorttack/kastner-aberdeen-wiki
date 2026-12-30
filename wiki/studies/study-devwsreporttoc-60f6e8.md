@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Web Services Development Solutions Buying Guide
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Web Services Development Solutions Buying Guide using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Research Points to SOA's Suite Spot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A 2006 report from Aberdeen Group titled 'Enterprise Service Bus and SOA Middleware' finds that 90 percent of surveyed IT and business professionals say their companies are adopting service-oriented architectures. The report indicates that enterprises pursuing SOA prefer full-function application suites that include ESBs, with larger companies leading adoption. Redesigning business processes and high IT integration costs consume roughly 40 percent of IT budgets in integration expenditures.
 
 

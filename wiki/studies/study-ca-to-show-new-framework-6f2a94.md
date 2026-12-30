@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # CA To Show New Framework
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Computer Associates International is expected to announce a scaled-down version of its Unicenter TNG enterprise management framework at its CA-World '97 conference, with a dozen Unix and Windows NT systems vendors planning to bundle it with their products at no extra charge. CA also plans to distribute a single-user copy of Jasmine, an object-oriented database and development environment, to conference attendees, with a production version to ship within 90 days. Analysts offer mixed reactions to the strategy, with some calling it a show-stopper and others questioning whether the framework will be fully open.
 
 

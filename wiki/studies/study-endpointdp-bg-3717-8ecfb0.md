@@ -26,6 +26,11 @@ prescience_obs_count: 107
 
 # The Endpoint Data Protection Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 5 scored claims, scored against searched sources
+
 > This study analyzes The Endpoint Data Protection Benchmark Report using Aberdeen Group research material and prepared extraction artifacts.
 
 

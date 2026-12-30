@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # New Market Winners
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An article examining the challenges of selling products in new or unfamiliar market categories, drawing on the history of Lotus Notes, word processors, and relational databases as precedents. It discusses BMC Software's Patrol application management product and the Aberdeen Group's view that co-operative enterprise management solutions and Internet commerce are areas to watch, while network computers are overhyped. The piece explores marketing strategies such as reference sites, direct mail, and horizontal approaches for gaining market traction.
 
 

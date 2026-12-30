@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # Sales Contract Management = Revenue Retention
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > February 2007 research brief on sales contract management as a lever for revenue retention, comparing capabilities of vendors including Oracle, SAP, and Upside Software with supporting KPI tables. Authored by Vishal Patel, Research Analyst, Global Supply Management.
 
 

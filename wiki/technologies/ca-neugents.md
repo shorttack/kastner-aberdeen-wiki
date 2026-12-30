@@ -11,10 +11,10 @@ vendor: "Computer Associates"
 era: "1996-2003"
 lifecycle_at_study: "active-product"
 lifecycle_current: "discontinued"
-occurrence_count: 2
-prescience_max: -1.0
+occurrence_count: 4
+prescience_max: null
 prescience_mean: null
-prescience_obs_count: 2
+prescience_obs_count: 0
 ---
 
 # CA Neugents
@@ -24,5 +24,10 @@ prescience_obs_count: 2
 
 ## Top observations
 
-- Neugents analyze business-data conditions over time and optimize knowledge-worker analysis and decision-making; alert on unusual patterns; predict future conditions. `[ps=-1]` — [[study-ca-interbiz-bizworks-profile-054f3c]]
-- Neugents remained a niche pattern-recognition technology within CA's systems-management stack; did not become the pervasive 'predictive agents' layer the 1999 profile implied, but the intellectual thread (predictive analytics on telemetry data) later matured into mainstream AIOps. `[ps=-1]` — [[study-ca-interbiz-bizworks-profile-054f3c]]
+- Computer Associates International, Inc. uses Neugents to predict and uncover bottlenecks and other problems in its database and system management products. — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]
+- A Neugent could warn technologists that changed ODS usage may require or benefit from downstream data-warehouse and data-mart changes. — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]
+- Neugents could provide value-based predictions about aggregation strategies in data stores. — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]
+- Aberdeen judges that applying pattern-recognition and predictive agents to Computer Associates International, Inc.’s tools could refresh the definition of business intelligence. — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]
+- Neugents allow users to detect or predict data such as market trends and individual customer buying preferences. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Aberdeen judges that using Neugents to anticipate demand or market trends and adjust processes proactively can give businesses a major and lasting competitive advantage. — [[study-cas-jasmineii-enabling-the-intelligent-e-bfbb88]]
+- Neugents can identify unusual data conditions and predict future conditions in real time from past experience. — [[study-interbiz-bizworks-ebusiness-intelligence-103582]]

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Sage Systems
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling Sage Systems, a provider of narrowband home networking and home automation hardware, firmware, and software for the North American market. It describes the company's Aladn operating system and gateway technology, target markets, financial status, founding date (1996), leadership team, and partnerships with Cisco, Urbana, and MTC.
 
 

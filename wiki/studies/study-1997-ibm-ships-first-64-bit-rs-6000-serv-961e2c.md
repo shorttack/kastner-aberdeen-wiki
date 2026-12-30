@@ -27,6 +27,11 @@ prescience_obs_count: 15
 # IBM Ships First 64-bit RS/6000 Server
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.86 of 5 on 7 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.29 over 14 usable obs (0 prefiltered, 1 pending) -> high; 1 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

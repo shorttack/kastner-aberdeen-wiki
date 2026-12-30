@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: December 30, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > You may have already read that this year's holiday season's sales yielded the lowest rate of growth in decades. Frankly, PC Deals is not surprised. As we've been reporting, the holiday PC deals have been disappointing, especially from usual deal winners like Dell.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The 2005 CIO Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Quarterly research calendar for 1Q05–4Q05 outlining planned Aberdeen CIO-focused studies covering topics including RFID integration, storage trends, IT budget trends, and the CIO agenda for 2006.
 
 

@@ -11,7 +11,7 @@ vendor: "Informix"
 era: "1994-2000s"
 lifecycle_at_study: "growth"
 lifecycle_current: "absorbed-into-IBM-Informix"
-occurrence_count: 6
+occurrence_count: 7
 prescience_max: 5.0
 prescience_mean: 4.0
 prescience_obs_count: 10
@@ -38,4 +38,5 @@ prescience_obs_count: 10
 - DSA enables intelligent sharing of resource-intensive tasks between RDBMS and OLAP `[ps=-1]` — [[study-1997-informix-metacube-4.0--relational-o-23491d]]
 - Informix will deliver parallel DB via Dynamic Scalable Architecture (DSA) — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
 - [DEFERRED] — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
+- Informix says its architecture can place frequently used applications and data on a second-tier cache while moving less-used applications and larger or legacy databases to a third tier. — [[study-informix-smart-data-foundation-dfcbe6]]
 - Phil White: 1994 DSA shared-nothing/shared-everything parallelism -> 1996 Universal Server with typed extensions — [[study-informix-universal-server-launch-object-relational-fb2cd4]]

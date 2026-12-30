@@ -27,6 +27,11 @@ prescience_obs_count: 25
 # Sun Microsystems Computer Company: Sun Emerges as a Top-Tier Commercial Systems Supplier
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.25 of 5 on 4 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.20 over 25 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

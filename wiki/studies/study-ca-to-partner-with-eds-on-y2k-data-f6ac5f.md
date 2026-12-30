@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # CA To Partner With EDS On Y2K Data
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Computer Associates International Inc. will partner with EDS Corp. to combine EDS' database of Y2K information with a special version of CA's AimIT Enterprise software. The AimIT Y2K edition is being distributed to select customers and will be offered to the general public via CA's website, remaining fully active until January 30. The EDS Vendor 2000 database contains information on 250,000 hardware and software products from more than 5,000 suppliers, identifying which assets are Y2K-ready and which need replacement or upgrade.
 
 

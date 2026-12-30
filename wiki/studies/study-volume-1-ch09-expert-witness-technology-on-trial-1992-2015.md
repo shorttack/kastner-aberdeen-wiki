@@ -27,6 +27,11 @@ prescience_obs_count: 70
 # Chapter 9: Expert Witness — Technology on Trial (1988–2015)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.03 of 5 on 35 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.56 over 66 usable obs (0 prefiltered, 4 pending) -> high; 4 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

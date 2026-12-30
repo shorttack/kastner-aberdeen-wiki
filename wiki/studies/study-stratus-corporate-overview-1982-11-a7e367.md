@@ -27,6 +27,11 @@ prescience_obs_count: 12
 # Stratus Computer Corporate Overview, November 1982
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.33 of 5 on 9 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.17 over 12 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

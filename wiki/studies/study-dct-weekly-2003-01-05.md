@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # PC Deals Weekly Update: January 5, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 3 scored claims, scored against searched sources
+
 > If you thought that Gateway's strategy of adding computer peripherals and electronics products to its PC and notebook line just applies to the 200+ Gateway stores, guess again. The Gateway logo is showing up more and more at online storefronts as PC Deals searches for deals and best prices. First, you'll find Gateway brand monitors for sale from several online stores we recognize.
 
 

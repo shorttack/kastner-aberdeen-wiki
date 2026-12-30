@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel Decision Support Market Research Proposal
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This Aberdeen Group proposal for Intel's Enterprise Server Group outlines a market research engagement to assess the decision support (DSS/OLAP/data mining) marketplace, specifically investigating where CPU power demand is located—server, workstation, or desktop—and testing IT manager perceptions of Intel as a strategic player in decision support. The proposed methodology combines telephone and face-to-face interviews with senior executives using analytical tools, delivering findings as a market characteristics report, market positioning analysis, and actionable marketing recommendations for Intel.
 
 

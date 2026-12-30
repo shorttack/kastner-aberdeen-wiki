@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Management Skills Learned 1969–1979
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Peter S. Kastner reflects on the five core professional skills forged during his first decade in computing (1969–1979): defensive professionalism, pragmatic adaptation, fiduciary forensics, high-volume systems logistics, and resilience under chaos. Drawing on engagements at firms including ADL, Chase Manhattan, Houghton Mifflin, and Continental Forest Industries, he argues these 'foxhole' experiences created the analytical and personal temperament that drove his later career as an industry strategist.
 
 

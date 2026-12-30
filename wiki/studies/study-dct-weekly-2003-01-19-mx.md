@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # PC Deals Weekly Update: January 19, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.00 of 5 on 3 scored claims, scored against searched sources
+
 > Intel has not changed microprocessor prices since November; high-end machines stagnant; Kastner expects Intel price reduction next month. HP, Gateway, ViewSonic, and Alienware now offer Windows XP Media Center PCs. BestBuy's new VPR Matrix FT3110 (P4 2.8 GHz, 15-inch LCD) under $1,400 is impressive. Circuit City no longer sells Sony PCs online. Walmart enters PC Deals coverage.
 
 

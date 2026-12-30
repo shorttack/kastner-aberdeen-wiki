@@ -11,7 +11,7 @@ sector: "CRM Software"
 status: "dissolved"
 successor: "unknown"
 years_active: "1991-2003"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Pivotal's Pivotal Relationship 99 and Pivotal eRelationship applications provide out-of-the-box functionality for the Mid-Enterprise Business Unit. — [[study-pivotal-software-inc-customer-interactio-8ffcd3]]
+- Pivotal's solutions support widely distributed sales, marketing, support, and channel partner organizations over the Internet and client-server networks. — [[study-pivotal-software-inc-customer-interactio-8ffcd3]]

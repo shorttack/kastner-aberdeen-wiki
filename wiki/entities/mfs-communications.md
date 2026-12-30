@@ -11,7 +11,7 @@ sector: "telecommunications"
 status: "acquired"
 successor: "WorldCom / MCI / Verizon Business"
 years_active: "1988-1996"
-occurrence_count: 1
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 14
@@ -38,3 +38,5 @@ prescience_obs_count: 14
 - MFS will deploy in all 65 US metro centers by end of 1998 (accelerated from year 2000) `[ps=-1]` — [[study-aberdeen-1996-vpns-business-mfs-success-strategy]]
 - MFS will expand into 25 financial centers internationally, primarily Western Europe (15 new metros beyond original 10) `[ps=-1]` — [[study-aberdeen-1996-vpns-business-mfs-success-strategy]]
 - WorldCom acquired MFS for ~$14B in August 1996 stock deal; created first US bundled local+long-distance+internet company `[ps=-1]` — [[study-aberdeen-1996-vpns-business-mfs-success-strategy]]
+- MFS built one of the first national SONET/ATM fiber networks. — [[study-aberdeen-abstracts-2-96-3-96-42cd49]]
+- MFS Communications, Inc. reported ATM/SONET network availability of 99.98% for year long periods. — [[study-new-computer-telephony-integration-does-3e6603]]

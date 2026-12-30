@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Arzoon: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This vendor snapshot profiles Arzoon, a Logistics Resource Management (LRM) solutions provider offering a Web-based platform for global inventory, fulfillment, and transportation management. It describes the company's Arzoon LIFE product, target markets, and key partnerships and acquisitions, including its 2001 acquisition of From2.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # 2006 Data Management Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This document outlines Aberdeen's 2006 Data Management research agenda, previewing a series of planned survey-based benchmark studies on data management strategy, including Information Governance, Data Protection (covering continuous data protection, virtualization, and disaster recovery/business continuity), Business Policy & Process, Information Value, and Information Outsourcing, each targeted to a 2006 quarter.
 
 

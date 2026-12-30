@@ -27,6 +27,11 @@ prescience_obs_count: 6
 # CNBC: SARS Impact on Global Electronics Supply Chain (Kastner as Chief Research Officer, Aberdeen Group)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.08 of 5 on 6 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.97 over 32 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

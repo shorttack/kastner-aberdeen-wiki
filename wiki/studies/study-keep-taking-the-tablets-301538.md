@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Keep taking the tablets
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Jack Schofield investigates the launch of Microsoft's Tablet PC and Windows XP Tablet PC Edition, examining whether the £1,500 devices with pen-and-ink input can find a mass market. The article discusses potential applications in business meetings, specialised niches such as policing and healthcare, and the current lack of third-party software. Analysts quoted suggest the Tablet PC may succeed in niche markets before achieving broader adoption.
 
 

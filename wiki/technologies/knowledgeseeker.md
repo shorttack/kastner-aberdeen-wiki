@@ -11,7 +11,7 @@ vendor: "Angoss Software"
 era: "1993-2018"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Compaq’s Claims Analysis solution combines claims, policy, and premium information with Hummingbird query and reporting software and Angoss data mining software. — [[study-compaqs-decision-support-leadership-stra-923772]]

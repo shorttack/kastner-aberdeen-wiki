@@ -26,6 +26,11 @@ prescience_obs_count: 11
 
 # Cutting EDGE: The 3G Alternative
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.17 of 5 on 3 scored claims, scored against searched sources
+
 > November 2000 Executive White Paper analyzing the effect of emerging wireless data technologies (WAP, GPRS, i-mode, EDGE) on European cellular service providers in countries with awarded UMTS/3G licenses (Finland, Germany, the Netherlands, Spain, UK). Argues that GPRS will be a short-lived bridge technology, contrasts Europe's WAP/GPRS struggles with the commercial success of Japan's i-mode, and projects EDGE as a more durable step toward 3G.
 
 

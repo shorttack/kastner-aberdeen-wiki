@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: October 27, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > The retail ad circulars are back after a two-week hiatus! No notable price cuts emerged this week, although many price increases appeared. Retailers and manufacturers should be gearing up for the holiday season soon, so look for better deals in the future.
 
 

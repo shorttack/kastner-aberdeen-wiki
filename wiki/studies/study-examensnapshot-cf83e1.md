@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Examen, Inc. — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Examen, Inc., a legal industry electronic invoice presentment and B-to-B legal services marketplace provider. It describes Examen's LegalPath procurement marketplace, LegalPrecision electronic invoicing service, and LegalCheck bill review/audit outsourcing offering, along with company facts, management, and clients such as Allstate and Wells Fargo.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Professional Services Automation: End-User Research Study
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > The front matter and table of contents of a November 2001 Aberdeen Group end-user research study on Professional Services Automation (PSA), covering executive summary, survey findings, participant demographics, PSA vendor comparisons, an Aberdeen ROI model for PSA, and conclusions on the PSA market. The recovered text is primarily the document's terms, usage tips, and detailed table of contents/figures/tables listing rather than the study's substantive findings.
 
 

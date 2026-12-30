@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # 2006 Service Chain Management Research Overview
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This Aberdeen Group document is a 2006 research agenda outlining planned service chain management studies across six focus areas: Integrated Service Strategy, Mobile and Wireless Field Service, Field Service Schedule/Route Optimization, Service Parts Management, Service Contract/Warranty Management, and Intelligent Asset Diagnostics/Repair. It previews specific benchmark and sector-insight reports (e.g., Service Network Optimization, Design for Serviceability) with brief descriptions, rather than presenting completed research findings.
 
 

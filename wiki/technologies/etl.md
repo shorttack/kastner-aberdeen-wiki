@@ -11,7 +11,7 @@ vendor: "multiple"
 era: "1970s-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "active"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 8
@@ -34,3 +34,5 @@ prescience_obs_count: 8
 - etl_evolved_to_elt_in_cloud_era `[ps=-1]` — [[study-1997-data-integration-management-in-hete-de2429]]
 - 'Factory ready' data infrastructure requires: parallel-scalable hardware, RDBMS, ETL tools, and data quality/transformation capabilities before data mart build `[ps=-1]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
 - Data transformation specialists (Prism Solutions et al.) provide critical ETL capabilities; short-term consulting engagements with suppliers a viable jump-start strategy `[ps=-1]` — [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts]]
+- Computer Associates International, Inc. offers visual and code-based ETL products through the PLATINUM acquisition. — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]
+- Computer Associates International, Inc. plans to integrate its ETL tools with multi-platform scheduling to reduce reliance on written job procedures. — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]

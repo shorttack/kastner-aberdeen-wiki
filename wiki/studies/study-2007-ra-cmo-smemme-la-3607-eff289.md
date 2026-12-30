@@ -26,6 +26,11 @@ prescience_obs_count: 80
 
 # The CMO's Strategic Agenda: Creating a Customer-Centric Marketing Organization (SME & MME Benchmark Report)
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.12 of 5 on 17 scored claims, scored against searched sources
+
 > This November 2006 benchmark report, part of Aberdeen's CMO Strategic Agenda series, benchmarks roughly 500 small/medium and midmarket enterprises (SME & MME) on building customer-centric marketing organizations. It presents findings on customer retention, return on marketing investment (ROMI), and revenue growth performance.
 
 

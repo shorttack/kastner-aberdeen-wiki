@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # Re-THINKing the IBM Mainframe
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > This May 2006 Research Brief reassesses the role of the IBM mainframe, revisiting Aberdeen's 1992 prediction that the mainframe would become obsolete. It examines IBM's System z9 value proposition — including innovative technology, creative offload-engine pricing, investment protection, ISV support, and lower labor costs — and concludes the mainframe retains an important role in enterprise SOA infrastructure, especially for consolidating Java, DB2, Linux, and SOA workloads.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Aberdeen Access: Actionable, End-User Focused Research
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is promotional collateral describing the 'Aberdeen Access' membership program, which offers subscribers actionable research, KPI/benchmark data, business value frameworks, and direct analyst access for a membership fee. It is marketing material for a subscription offering, not a research study.
 
 

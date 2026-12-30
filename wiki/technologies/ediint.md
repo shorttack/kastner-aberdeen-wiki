@@ -11,7 +11,7 @@ vendor: "IETF"
 era: "1997-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- ECXpert supports the EDIINT standard for exchanging EDI documents over the Internet. — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]

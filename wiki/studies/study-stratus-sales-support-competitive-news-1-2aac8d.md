@@ -27,6 +27,11 @@ prescience_obs_count: 16
 # Stratus Sales Support Competitive News, Vol 6 No 3, May 1987 — Tandem Competitive Update (CLX/LXN, VLX, EXT/TXP price cuts)
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.50 of 5 on 3 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.62 over 16 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

@@ -27,6 +27,11 @@ prescience_obs_count: 45
 # Sun AS/400 RAMP Supporting Data: IBM Revenue, iSeries Pricing Benchmarks, Installed Base, and US Business Size Statistics
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.00 of 5 on 3 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.85 over 26 usable obs (19 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

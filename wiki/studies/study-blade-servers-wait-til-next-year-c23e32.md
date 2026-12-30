@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Blade Servers: Wait 'Til Next Year
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Discusses the emerging blade server market, profiling early adopters such as America Online and Dollar Rent A Car Systems and their cost-saving experiences with blade technology. The article covers market projections from IDC, vendor plans from IBM, HP, Dell, and Sun Microsystems, and Gartner's cautionary advice to wait for backplane standards before investing. It highlights expected advances in higher-density, multi-processor blade servers planned for 2003.
 
 

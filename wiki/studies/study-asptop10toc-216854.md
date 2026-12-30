@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # What Works: Ten Significant ASP Implementations
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A market analysis report examining ten significant ASP (Application Service Provider) implementations, summarizing findings on how ASPs fulfill their value proposition, the critical role of specialization, the importance of partnerships, process improvements, and measurable benefits. The report includes an executive summary, methodology section, and research summary based on Aberdeen Group's proprietary analytical framework. It presents both quantitative findings and anecdotal commentary on future trends in the ASP market.
 
 

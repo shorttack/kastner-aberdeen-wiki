@@ -26,6 +26,11 @@ prescience_obs_count: 14
 
 # PC Deals Weekly Analysis: November 17, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Weekly analysis for November 17, 2002 covering HyperThreading arrival, buying tips for HT vs. prior-gen machines, Costco vs. Dell Online comparison for Dimension 2300, eMachines return, and pricing from Best Buy, Circuit City, Dell, Gateway, and Sony.
 
 

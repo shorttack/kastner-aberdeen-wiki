@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # Internet Application Architecture Creates New Playing Field
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This Executive Viewpoint from Aberdeen Group introduces the concept of Internet Application Architecture (IAA) as the successor to client-server application models, arguing that the future belongs to Web-architected applications with best-of-breed functionality that aggregate resources both inside and outside the corporate firewall. The report identifies three drivers of IAA adoption—user demand, supplier investment, and investor capital—and forecasts a dramatic market transition using CRM as an illustrative example. It advocates XML as the enabling technology for incorporating third-party data and functionality into IAA-based solutions.
 
 

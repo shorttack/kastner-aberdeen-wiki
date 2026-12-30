@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Applied Innovation Management (AIM): Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This vendor snapshot profiles Applied Innovation Management (AIM), a developer of Web-based enterprise help desk, sales management, bug-tracking, asset-tracking, and change management software. It describes AIM's products, markets served (including customers such as AT&T, Bank of America, and Hewlett-Packard), and leadership as of the early-2000s.
 
 

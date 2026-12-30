@@ -26,6 +26,11 @@ prescience_obs_count: 11
 
 # Open Source and Linux: 2002 Poster Children for Security Problems
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.25 of 5 on 4 scored claims, scored against searched sources
+
 > Aberdeen Group analyzed CERT security advisories for the first 10 months of 2002 and found that open source and Linux software accounted for more than half of all advisories, surpassing Microsoft as the leading source of elevated security vulnerabilities. The study argues that the 'poster child' for security glitches had shifted from Microsoft to open source and Linux suppliers, reversing a common perception of that era.
 
 

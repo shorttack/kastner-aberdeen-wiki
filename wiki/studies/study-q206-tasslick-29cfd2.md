@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Talent Acquisition Strategies: Sourcing and Assessing the Best of the Best
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned June 2006 Aberdeen survey-based benchmark study, led by analyst Madeline Tarquinio, examining how companies source and assess job candidates, including emerging use of social computing tools like blogs and automated pre-hire assessment platforms.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # webwasher.com AG
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A one-page Aberdeen Group vendor snapshot on WebWasher, a German content-security vendor whose enterprise products combine antivirus, e-mail management, Web access control, and content filtering. It covers company facts, partnerships (including its acquisition of Network Appliance's Content Reporter business), and leadership as of 2002.
 
 

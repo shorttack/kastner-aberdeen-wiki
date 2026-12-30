@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Working towards productivity paradise
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.67 of 5 on 3 scored claims, scored against searched sources
+
 > An article examining the costs and benefits of upgrading aging corporate PCs, citing studies from Meta Group, Forrester Research, Intel IT, and Aberdeen Group. It argues that replacing older desktop systems with newer Pentium 4-based machines running Windows XP can yield approximately US$3,000 in annual productivity gains per employee and reduce help desk and operational costs. The piece also discusses the Intel 865 chipset and Hyper-Threading technology as enablers of improved performance.
 
 

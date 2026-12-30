@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # Comparing the Mac OS and Linux markets just doesn't work
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > Macsimum News opinion piece by Dennis Sellers arguing that Mac OS vs. Linux market-share comparisons are fundamentally apples-to-oranges. Draws on Peter Kastner's Wired-quoted ~3% Mac share / lower Linux share figure as a key datapoint; notes that Linux desktop installed-base counts often include PCs on which Windows is subsequently pirate-installed, distorting comparisons.
 
 

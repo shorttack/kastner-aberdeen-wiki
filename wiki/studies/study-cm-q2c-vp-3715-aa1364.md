@@ -26,6 +26,11 @@ prescience_obs_count: 48
 
 # Contract Management: The Quote-to-Cash Cycle: More Revenue, Less Leakage
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > December 2006 benchmark report based on a survey of 189 enterprises examining contract management across the quote-to-cash cycle, identifying practices that increase revenue capture and reduce revenue leakage.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # Volume 2, Number 1
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This study analyzes Volume 2, Number 1 using Aberdeen Group research material and prepared extraction artifacts.
 
 

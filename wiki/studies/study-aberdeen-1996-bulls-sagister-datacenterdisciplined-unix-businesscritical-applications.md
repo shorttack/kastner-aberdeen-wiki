@@ -27,6 +27,11 @@ prescience_obs_count: 25
 # Bull's Sagister: Datacenter-Disciplined UNIX for Business-Critical Applications
 
 
+## Overall prescience
+
+- **Overall verdict:** low, average 2.70 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.76 over 25 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

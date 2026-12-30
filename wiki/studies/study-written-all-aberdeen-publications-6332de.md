@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # |Dec-98|Xacct: Mediation for IP: Provisioning and Billing for IP-Based Services|Taylor, Bart|Profile||
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dec-98 Xacct: Mediation for IP: Provisioning and Billing for IP-Based Services Taylor, Bart Profile --- --- --- --- --- Dec-98 Webmethods, Tightening the Links in the Extended Supply Chain: The Extraordinary<br>Potential of XML Peabody, Mark White Paper Dec-98 The Unisys Metamorphosis Clabby, Joe Profile - Strategy Dec-98 Sun Connect Enterprise Architecture Sakakeeny, Bob White Paper Dec-98 Solid Data Systems: Turbocharging Disk Storage System Performance Hill, David Impact Dec-98 Siebel Systems Announces Siebel 99 Fletcher, Chris Profile - Annoucement Dec-98 SCT Adage Gets a GRIP on Supply Chain Functionality Jones, Katherine Impact Dec-98 Production Material Sourcing: In Search of Automati
 
 

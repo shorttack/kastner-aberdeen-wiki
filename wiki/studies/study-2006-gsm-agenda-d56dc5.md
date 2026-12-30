@@ -26,6 +26,11 @@ prescience_obs_count: 17
 
 # 2006 Global Supply Management Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.33 of 5 on 3 scored claims, scored against searched sources
+
 > This document is Aberdeen's 2006 research calendar for Global Supply Management, previewing planned studies on strategic sourcing, procurement operations and outsourcing, and category management. It describes the scope and goals of each forthcoming study rather than reporting results.
 
 

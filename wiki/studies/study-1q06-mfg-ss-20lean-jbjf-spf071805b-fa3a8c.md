@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Solution Selection: Getting Lean Initiatives Ready for Prime Time
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study, led by analyst Jane Biddle in 1Q06, is based on in-depth interviews examining how organizations select technology solutions to support Lean manufacturing initiatives. It follows Aberdeen's earlier Lean research and focuses on solution-selection criteria and readiness.
 
 

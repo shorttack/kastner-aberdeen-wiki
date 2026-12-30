@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Businesses Merge Old with New in Their Information Systems, According to New Aberdeen Report
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen Group press release announcing a benchmark report on how businesses are modernizing legacy applications by integrating them into service-oriented architectures (SOA). The report surveys companies on mainframe, Series i/AS/400, and UNIX platforms, finding that most choose to modernize or reengineer legacy systems rather than replace them outright. The report is sponsored by ATERAS, IBM, Clerity, Micro Focus, and Nexaweb.
 
 

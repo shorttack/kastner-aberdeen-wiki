@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # CMO/Market Analytics
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes CMO/Market Analytics using Aberdeen Group research material and prepared extraction artifacts.
 
 

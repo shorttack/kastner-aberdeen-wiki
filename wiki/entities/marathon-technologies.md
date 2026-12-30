@@ -11,10 +11,10 @@ sector: "fault-tolerant computing / high availability"
 status: "acquired"
 successor: "Stratus Technologies (acquired assets Sept 2012) -> Siris Capital (2014) -> SGH/Penguin Solutions (2022)"
 years_active: "1911-present"
-occurrence_count: 5
+occurrence_count: 8
 prescience_max: 5.0
 prescience_mean: 3.83
-prescience_obs_count: 33
+prescience_obs_count: 35
 ---
 
 # Marathon Technologies Corporation
@@ -56,4 +56,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Compaq, Dell, HP, IBM, Micron — major Pentium Pro server platforms tested `[ps=0]` — [[study-1997-marathon's-endurance-4000--imp-psk-f83368]]
 - Endurance 4000 includes port to alert external alarm system upon failure `[ps=0]` — [[study-1997-marathon's-endurance-4000--imp-psk-f83368]]
 - did-not-occur `[ps=0]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
-- 99.9% availability arithmetic `[ps=0]` — [[study-marathon-d186ab]]
+- Marathon's Endurance® 4000 Array delivers fault tolerance on NT servers. `[ps=0]` — [[study-aberdeen-group-impacts-eb984a]]

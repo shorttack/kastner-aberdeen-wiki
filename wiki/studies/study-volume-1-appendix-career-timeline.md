@@ -27,6 +27,11 @@ prescience_obs_count: 90
 # Appendix: Career Timeline
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, set by hand
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.43 over 87 usable obs (0 prefiltered, 3 pending) -> medium; 3 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

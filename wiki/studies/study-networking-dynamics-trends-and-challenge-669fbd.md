@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # Networking Dynamics, Trends and Challenges
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.94 of 5 on 8 scored claims, scored against searched sources
+
 > A slide deck from Aberdeen Group surveying the networking market in 1998, covering market dynamics such as rapidly growing LAN traffic, supplier consolidation, and end-user challenges including IT expertise shortages. It discusses technology trends including the transition from shared to switched media, the rise of routing switches, and the debate between Gigabit Ethernet and ATM for backbone deployment. The deck also segments the $26 billion market by customer size and includes a sampling of major, diversified, specialized, and emerging networking suppliers.
 
 

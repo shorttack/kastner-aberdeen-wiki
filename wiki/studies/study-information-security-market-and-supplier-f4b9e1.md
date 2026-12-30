@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # Information Security: Market and Supplier Dynamics
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.40 of 5 on 5 scored claims, scored against searched sources
+
 > Aberdeen Group slide deck analyzing the information security market and supplier dynamics, covering solution categories, spending projections from $4,285 million in 1997 to $10,005 million in 2000, spending drivers, and the roles of IS executives, business unit executives, and financial officers in security purchasing decisions. The presentation also addresses supplier consolidation trends and the shift toward managing risk rather than technology.
 
 

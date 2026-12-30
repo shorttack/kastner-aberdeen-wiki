@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Network-1 Security Solutions, Inc. — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Network-1 Security Solutions, a publicly traded supplier of Cyberwall software solutions for intrusion prevention on Windows-based desktops, application servers, and firewalls. It covers company facts, markets served, partnerships, management, and related Aberdeen white papers on network security.
 
 

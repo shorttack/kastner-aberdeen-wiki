@@ -11,10 +11,10 @@ vendor: "Computer Corporation of America"
 era: "1972-2010"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
-occurrence_count: 1
-prescience_max: -1.0
+occurrence_count: 2
+prescience_max: null
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 0
 ---
 
 # Model 204
@@ -24,4 +24,4 @@ prescience_obs_count: 1
 
 ## Top observations
 
-- Computer Corporation of America acquired by Rocket Software in March 2010; Model 204 rebranded as Rocket M204 `[ps=-1]` — [[study-sirius-web-enablement-b81ea8]]
+- Aberdeen reports that migration of some Model 204 and similarly integrated application environments tends to require moving all associated applications if their data is moved. — [[study-mainframe-software-upgrade-evolution-not-b33b03]]

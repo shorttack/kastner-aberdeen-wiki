@@ -11,10 +11,10 @@ sector: "network-computing"
 status: "dissolved"
 successor: "Dissolved (network computer concept failed)"
 years_active: "1996-2000"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
-prescience_mean: null
-prescience_obs_count: 25
+prescience_mean: 4.5
+prescience_obs_count: 28
 ---
 
 # Network Computer, Inc. (NCI)
@@ -25,6 +25,9 @@ prescience_obs_count: 25
 ## Top observations
 
 - Low-cost centrally administered alternative to traditional PC infrastructure; targets SOHO, Education, Community, Enterprise `[ps=5]` — [[study-netcompute-e6c378]]
+- Aberdeen says Network Solutions needs to review its procedures for terminating registration rights. `[ps=5]` — [[study-network-solutions-dog-bites-aberdeen-gro-2e24af]]
+- Aberdeen judges that Network Solutions' monopoly status carries substantial potential for abuse and is a matter for regulatory oversight. `[ps=5]` — [[study-network-solutions-dog-bites-aberdeen-gro-2e24af]]
+- Aberdeen says competition for Network Solutions is approaching. `[ps=5]` — [[study-network-solutions-dog-bites-aberdeen-gro-2e24af]]
 - Network computing is next step in evolution of computing; everything stored on network `[ps=4]` — [[study-netcompute-e6c378]]
 - Key values: low cost of operation, security, scalability to accommodate several thousands of users `[ps=3]` — [[study-netcompute-e6c378]]
 - Most comprehensive NC software suite in industry `[ps=0]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]
@@ -41,6 +44,3 @@ prescience_obs_count: 25
 - Three-tier: NC OS Substrate + NC Required System Services + NC Applications `[ps=-1]` — [[study-netcompute-e6c378]]
 - DEC Unix, HP/UX 10, IBM AIX, Sun SPARC Solaris, Windows NT; plus low-cost NCI-branded substrate `[ps=-1]` — [[study-netcompute-e6c378]]
 - BOOTP-based; provides IP address and software images to NC Clients `[ps=-1]` — [[study-netcompute-e6c378]]
-- DHCP -- more flexible IP allocation; important scalability for large deployments `[ps=-1]` — [[study-netcompute-e6c378]]
-- Smart card (NC Card) + password/PIN; higher security than magnetic stripe; enables VPN `[ps=-1]` — [[study-netcompute-e6c378]]
-- Based on LDAP; models user/resource mappings; supports charging for resource access `[ps=-1]` — [[study-netcompute-e6c378]]

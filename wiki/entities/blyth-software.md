@@ -11,7 +11,7 @@ sector: "application-development-tools"
 status: "acquired"
 successor: "Omnis Technology Corp (1997) -> Raining Data Corp (2000) -> TigerLogic Corp (2008) -> Cliftech Solutions (2017)"
 years_active: "1987-present"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
 prescience_mean: 4.17
 prescience_obs_count: 23

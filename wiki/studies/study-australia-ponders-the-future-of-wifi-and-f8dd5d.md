@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Australia Ponders the Future of WiFi and 3G
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > The article examines the state of WiFi and 3G wireless broadband in Australia, profiling two competing deployments: Personal Broadband's iBurst 3G-based service in Sydney and the citilan public WiFi network in Adelaide. It discusses the technical challenges of each technology, including data rates, coverage, infrastructure costs, and radio frequency interference, and includes commentary from industry figures and analyst predictions of a potential 'urban WiFi crash.'
 
 

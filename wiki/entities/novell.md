@@ -11,10 +11,10 @@ sector: "information-technology"
 status: "acquired"
 successor: "Attachmate (2011 for $2.2B) -> Micro Focus (2014) -> OpenText (2023)"
 years_active: "1983-present"
-occurrence_count: 44
+occurrence_count: 52
 prescience_max: 5.0
-prescience_mean: 4.0
-prescience_obs_count: 66
+prescience_mean: 3.78
+prescience_obs_count: 87
 ---
 
 # Novell, Inc.
@@ -57,6 +57,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - enviable marketshare, strong worldwide service/support, established indirect channel, fast file/print servers `[ps=5]` — [[study-aberdeen-1995-novell-predicament]]
 - Main competitor; NT Server now provides NTDS that manages NetWare 2.x and 3.x servers (not 4.x); NT encroaching on NetWare territory via wizard tools and departmental deployment model `[ps=5]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
 - NT Server with NetWare interconnect services beginning to dominate new LAN server shipments over Novell NetWare `[ps=5]` — [[study-aberdeen-1996-object-oriented-three-tier-plus-computing]]
+- Aberdeen judges NDS the most powerful directory available at the time of publication. `[ps=5]` — [[study-novells-netware-5-an-elegant-interoperab-086484]]
+- Aberdeen recommends NetWare 4.x users consider NetWare 5 to broaden the effectiveness of installed NDS, while cautioning that an IPX upgrade may take effort. `[ps=5]` — [[study-novells-netware-5-an-elegant-interoperab-086484]]
+- Aberdeen recommends that organizations adding multiple NT Server 4.0 application servers consider NetWare 5 and NDS for NT for centralized management. `[ps=5]` — [[study-novells-netware-5-an-elegant-interoperab-086484]]
+- Aberdeen recommends NetWare 5, NDS, and Z.E.N.works to NT Server 4.0 users seeking to reduce IT management costs and better use available IT resources. `[ps=5]` — [[study-novells-netware-5-an-elegant-interoperab-086484]]
+- Aberdeen recommends that organizations with older NetWare on standalone departmental servers consider moving into network computing. `[ps=5]` — [[study-novells-netware-5-an-elegant-interoperab-086484]]
 - Aberdeen's 1996 Viewpoint called Novell's impending implosion, stating that lack of applications capture equals disaster. `[ps=5]` — [[study-nt-professional-services-market-services-2a3241]]
 - dominant `[ps=5]` — [[study-nti-2-open-systems-1dd3af]]
 - De facto enterprise meta-directory candidate `[ps=4]` — [[study-1997-novell-directory-to-the-network-str-048b05]]
@@ -64,8 +69,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Active Directory positioned as credible NDS replacement for new deployments `[ps=4]` — [[study-2000-is-windows-nt-windows-2000-enterprise-ready-91f2cb]]
 - IT managers standardizing on Windows NT Workstation as desktop; expect NT Server to replace NetWare file/print `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
 - 3 principal failures: annual tactic changes, technical execution failures, ISV attrition `[ps=4]` — [[study-aberdeen-1995-novell-predicament]]
-- Most new NT Server sales will be into new environments or at expense of OS/2, NetWare, and SCO competitors; NT staying in the race for long-haul keeping pressure on all competitors `[ps=4]` — [[study-aberdeen-1996-microsoft-windows-nt-server-40]]
-- IntranetWare maintaining NOS dominance; EJB as infrastructure strategy; must prevent NT 5.0 erosion; Eric Schmidt-led Java/Internet plan; execution remains to be seen `[ps=4]` — [[study-intern~1-45df51]]
-- IntranetWare provides extensive improvements to platform/print/file/application/security; good Internet integration `[ps=4]` — [[study-nospra~1-bd7d6a]]
-- Many suppliers, including Novell, lack a clear vision of future collaboration requirements. `[ps=3]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
-- NDS to embrace LDAP as standards-based front-end to meta-directory `[ps=3]` — [[study-1997-novell-directory-to-the-network-str-048b05]]

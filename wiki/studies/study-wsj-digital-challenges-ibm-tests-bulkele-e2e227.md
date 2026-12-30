@@ -27,6 +27,11 @@ prescience_obs_count: 11
 # WSJ — Digital Challenges Tests by IBM Of Firms' Midrange Computers (Bulkeley, 17-Jun-1988)
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.55 over 11 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

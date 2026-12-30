@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Manufacturing Research Channel 2007 Calendar
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research-agenda document previewing Aberdeen's Manufacturing Research Practice publication calendar for 2007, describing upcoming benchmark reports such as Benchmarking Manufacturing Flexibility, Shop Floor Data Integration, Benchmarking Manufacturing Execution Systems, and The Lean Benchmark Report, each with challenge, focus, and expected outcome summaries.
 
 

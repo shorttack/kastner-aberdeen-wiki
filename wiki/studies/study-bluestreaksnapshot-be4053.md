@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Bluestreak, Inc.: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This vendor snapshot profiles Bluestreak, Inc., a provider of online direct marketing and e-mail marketing solutions including the IonMail Center and Ion Ad Management platforms. It describes the company's leadership, key acquisitions (AdKnowledge, E2 Comm, Takira), and customer base including AAA, Allstate, and Microsoft.
 
 

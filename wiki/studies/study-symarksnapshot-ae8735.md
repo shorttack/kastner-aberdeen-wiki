@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Symark, Incorporated
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A one-page Aberdeen Group vendor snapshot on Symark Software, a privately held maker of Unix/Linux security software, highlighting its PowerBroker privilege-delegation product and PowerPassword password-management system. It covers company facts, global markets, partnerships, and leadership as of 2002.
 
 

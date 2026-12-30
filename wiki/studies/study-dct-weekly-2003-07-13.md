@@ -26,6 +26,11 @@ prescience_obs_count: 9
 
 # PC Deals Weekly Update: July 13, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.88 of 5 on 4 scored claims, scored against searched sources
+
 > Nothing very exciting happening in desktop deals this week. Dell has replaced its Dimension 2350 with the newer 2400, but we have yet to notice any difference in these models other than a price drop. EMachines' and HP's newest desktops dominate the weekly deals flyers from Best Buy and Circuit City this week.
 
 

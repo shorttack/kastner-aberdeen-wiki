@@ -11,7 +11,7 @@ sector: "infosec-research"
 status: "operating"
 successor: ""
 years_active: "1988-present"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 6
@@ -30,3 +30,4 @@ prescience_obs_count: 6
 - 56% increase 2001 to 2002 `[ps=0]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
 - 86% increase 2002 to 2003 if pace continues `[ps=0]` — [[study-topic-iia-pc-management-best-practices-2003-10]]
 - CERT/CC security advisory count as vulnerability proxy `[ps=-1]` — [[study-2002-open-source-and-linux-2002-poster-children-for-sec-587674]]
+- CERT advisories during the preceding two years attributed over 50% to buffer overflow attacks. — [[study-memco-blazes-the-trail-to-intrusion-prev-9851c7]]

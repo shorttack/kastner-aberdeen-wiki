@@ -11,7 +11,7 @@ vendor: "IBM"
 era: "1990-2000"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy-supported"
-occurrence_count: 3
+occurrence_count: 5
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 8
@@ -32,3 +32,7 @@ prescience_obs_count: 8
 - After a period of decline, mainframe business is recovering `[ps=-1]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
 - Mainframe availability metrics (five-nines and above) remain superior to clustered UNIX alternatives `[ps=-1]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
 - IBM mainframe line evolved through zSeries (2000), System z9/z10 (2005-2008), z13/z14/z15/z16 (2015-2022); still dominant for OLTP/batch in 2026; IBM Z generates billions in annual revenue `[ps=-1]` — [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term]]
+- IS executives would prefer augmenting firewalls with mainframe access controls they already trust when bringing production systems and data to the Web. — [[study-ibms-system-390-exchange-central-for-e-b-632667]]
+- Aberdeen advises IS decision makers to favor an integrated mainframe approach over assembling complex, costly components. — [[study-ibms-system-390-exchange-central-for-e-b-632667]]
+- IBM's mainframe had become the System/390 (S/390) Enterprise Server. — [[study-walker-financial-solutions-perseverance-c64ed1]]
+- IBM's resultant platform was the hub of its initiative to make network-centric computing a reality for customers. — [[study-walker-financial-solutions-perseverance-c64ed1]]

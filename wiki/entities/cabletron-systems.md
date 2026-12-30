@@ -11,7 +11,7 @@ sector: "Network Hardware / Management"
 status: "dissolved"
 successor: "Enterasys Networks (acquired by Extreme Networks 2013)"
 years_active: "1983-2000s"
-occurrence_count: 6
+occurrence_count: 8
 prescience_max: 3.0
 prescience_mean: 3.0
 prescience_obs_count: 20

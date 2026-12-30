@@ -27,6 +27,11 @@ prescience_obs_count: 25
 # Are Hypergrowth P&Ls Real? — Or Are You Seeing More Than You Paid For
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.72 over 25 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

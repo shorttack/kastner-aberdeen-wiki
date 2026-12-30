@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # What Works :TM Sell-Side/Demand Chain Best Practices
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes What Works :TM Sell-Side/Demand Chain Best Practices using Aberdeen Group research material and prepared extraction artifacts.
 
 

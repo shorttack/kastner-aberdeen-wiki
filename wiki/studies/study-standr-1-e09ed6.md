@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Fax Cover Sheet — Kastner to Michael Lindgren
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A Microsoft Word fax cover sheet template populated with Peter S. Kastner's contact information at St. Andrew's Episcopal in Wellesley MA. The recipient is Michael Lindgren (fax 212-592-9426) and the subject is 'Claim' (5 pages total). The document appears to be a personal/administrative artifact with template boilerplate text instructing the user to replace it. Date field shows 4/11/2026 which likely reflects a system date artifact rather than actual transmission date.
 
 

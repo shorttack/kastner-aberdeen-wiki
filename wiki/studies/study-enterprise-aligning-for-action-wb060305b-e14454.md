@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Aligning for Action: Enterprise Solutions & Licensing Options
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Brief promotional description of Aberdeen's fee-based enterprise advisory services, specifically a Jumpstart/Mobilization Workshop offering aimed at helping clients prioritize actions and build alignment using research-based frameworks. Not a research study; it is a services/licensing collateral piece.
 
 

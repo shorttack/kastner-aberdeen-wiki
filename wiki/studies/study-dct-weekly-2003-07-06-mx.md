@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # PC Deals Weekly Update: July 6, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.12 of 5 on 4 scored claims, scored against searched sources
+
 > eMachines launches new back-to-school desktop lineup; Gateway 700XL upgraded to Pentium 4 HT 3.2 GHz; Dell Dimension 2350 loses competitiveness in sub-$1000 range. Kastner recommends eMachines, HP, or Compaq for sub-$1000 buyers.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # edocs, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling edocs, Inc., a billing and account management software provider, covering company facts, markets, products, partnerships, and executives.
 
 

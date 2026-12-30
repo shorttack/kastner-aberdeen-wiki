@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Fujitsu Notebook Product Lineup Snapshot, Late 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Complete Fujitsu notebook product lineup snapshot circa late 2002, covering CELSIUS Mobile H Workstation, LifeBook C/E/S/B/P Series. Each entry captures MSRP, Mobile Pentium 4/Pentium III-M/Crusoe CPU, memory (DDR266), optical drives, HDD, networking, display, weight, OS (XP Home/Pro/Win2k), and warranty.
 
 

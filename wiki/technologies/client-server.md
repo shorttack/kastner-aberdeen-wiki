@@ -11,10 +11,10 @@ vendor: "industry-wide"
 era: "early-to-mid 1990s"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "legacy-end-of-life"
-occurrence_count: 40
+occurrence_count: 41
 prescience_max: 5.0
-prescience_mean: 4.11
-prescience_obs_count: 60
+prescience_mean: 4.1
+prescience_obs_count: 62
 ---
 
 # Client-Server Application Framework
@@ -48,6 +48,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen partnership years (1990-1997) coincided with client-server, RDBMS dominance, and x86 architecture rise. `[ps=5]` — [[study-volume-1-appendix-career-timeline]]
 - Client-server was not a temporary fad; separating presentation, business logic, and data management was correct system design. Technologies would change but logical separation persisted. `[ps=5]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
 - Architectural principle persisted across implementation generations: terminals → PCs → browsers → mobile. Web apps, mobile apps, cloud services all follow client-server patterns. `[ps=5]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
+- Performance management was staging a resurgence across heterogeneous distributed environments for business reasons. `[ps=4]` — [[study-beyond-availability-performance-manageme-b968c8]]
 - Client-server architecture was largely displaced by Web/web-services architecture across enterprise app development by 2005. Kastner's 1996 contrast framing was prescient. `[ps=4]` — [[study-ca-internet-app-dev-sales-training-1996-48db9c]]
 - Client-server computing will consume enormous amounts of network capacity; multimedia, video conferencing, high data volumes will overwhelm current capacity `[ps=4]` — [[study-nti-12-client-server-goals-1993-15a519]]
 - Many new and innovative client types will emerge: miniaturized hand-held devices, scanners, pen-based, voice-actuated systems `[ps=4]` — [[study-nti-12-client-server-goals-1993-15a519]]
@@ -56,4 +57,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - 12-18 month semiconductor cycles require stable yet flexible platform `[ps=4]` — [[study-nti-3-pc-and-ws-1993-17d49b]]
 - No universally satisfactory client; organizations dealing with Windows, OS/2, Mac, Unix `[ps=4]` — [[study-nti-5-development-toolsets-0e71c5]]
 - Client-server computing and internet convergence identified as major business computing trend `[ps=4]` — [[study-psk-misc-speech-agendas-5965a3]]
-- Client-server will evolve to a distributed computing model by year 2000 `[ps=4]` — [[study-software-market-safegu~1-ea7453]]

@@ -27,6 +27,11 @@ prescience_obs_count: 91
 # Oracle Corporation Across Four Decades of the Kastner Archive: RDBMS Dominance, Office Futures, Applications Conquest, and the Cloud Pivot
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.75 of 5 on 69 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.41 over 68 usable obs (0 prefiltered, 23 pending) -> medium; 23 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # Procuri-CMSI Deal Signals Market Shift and Convergence
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > A Market Alert analyzing Procuri's acquisition of contract management vendor CMSI, describing how the deal reflects convergence of sourcing, procurement, and contract management markets driven by spend compliance, regulatory compliance (e.g., Sarbanes-Oxley), and risk mitigation trends. It covers implementation timelines, competitive responses (Ariba, Emptoris, Oracle), and recommendations for Procuri and CMSI customers and prospects.
 
 

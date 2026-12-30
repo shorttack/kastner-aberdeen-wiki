@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # PC Deals Weekly Update: August 3, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > Back-to-school buying frenzy begins; Best Buy and Circuit City lead with bundled deals. Walmart Supercenter reviewed for PC deals, found competitive on Sony, HP, and Compaq pricing but poor monitor selection. CompUSA exclusively carries HP A290n. Dell prices still not competitive.
 
 

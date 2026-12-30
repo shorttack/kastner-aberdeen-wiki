@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # 2007 Calendar
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes 2007 Calendar using Aberdeen Group research material and prepared extraction artifacts.
 
 

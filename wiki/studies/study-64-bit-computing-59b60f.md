@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # 64-Bit Computing
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An editorial discussing the benefits and limitations of 64-bit processors for small and medium-sized businesses, comparing Intel Itanium and AMD Opteron architectures. It explains how 64-bit systems overcome the 4GB memory ceiling of 32-bit processors and are advantageous for database-intensive, ERP/CRM, and digital video/CAD workloads. The piece also covers operating system support, server consolidation savings, and market predictions through 2005.
 
 

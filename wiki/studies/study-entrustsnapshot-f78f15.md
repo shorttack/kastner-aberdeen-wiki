@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Entrust, Incorporated
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling Entrust, Incorporated, a security and identity management software provider with over 700 employees and $117.9 million in fiscal 2001 revenue. Covers markets, products (Entrust Authority, Entelligence, GetAccess, TruePass, etc.), partnerships, and executives led by CEO Bill Conner.
 
 

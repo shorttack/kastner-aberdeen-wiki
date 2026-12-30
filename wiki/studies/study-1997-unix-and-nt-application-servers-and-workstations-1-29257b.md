@@ -27,6 +27,11 @@ prescience_obs_count: 12
 # Unix and NT Application Servers and Workstations: 1997-2000 Projections
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.25 over 12 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

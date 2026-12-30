@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Purchasing and Expense Card Benchmark Report: Optimizing Compliance and Data Management to Reach New Level of Value
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This benchmark report examines cross-industry adoption of purchasing and expense (P-card) programs, focusing on how organizations optimize compliance and data management practices to extract greater value. Led by analyst Jeff Pikulik in 1Q05, the study benchmarks program maturity across surveyed organizations.
 
 

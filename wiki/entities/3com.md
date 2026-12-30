@@ -11,7 +11,7 @@ sector: "networking / computing"
 status: "dissolved"
 successor: "Hewlett-Packard (2010) -> HPE Aruba Networks"
 years_active: "1979-2010"
-occurrence_count: 9
+occurrence_count: 10
 prescience_max: 5.0
 prescience_mean: 3.71
 prescience_obs_count: 47

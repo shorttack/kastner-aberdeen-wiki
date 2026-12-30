@@ -11,7 +11,7 @@ sector: "IT-research"
 status: "active"
 successor: ""
 years_active: "2003-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -20,6 +20,8 @@ prescience_obs_count: 0
 # Alex Veytsel
 
 > Aberdeen Group analyst; author of this Sarbanes-Oxley insight
+>
+> [merged from analyst-veytsel-alex] Aberdeen Group analyst; lead analyst on 3 publications in 2002. (Deferred Review)
 
 
 ## Top observations

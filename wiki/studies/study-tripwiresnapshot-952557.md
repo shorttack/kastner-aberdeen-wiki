@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Tripwire, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A one-page Aberdeen Group vendor snapshot on Tripwire, Inc., a privately held provider of data and configuration integrity software (Tripwire for Servers, Tripwire Manager, Tripwire for Routers and Switches) with customers in 92 countries. It summarizes company financing, partnerships, and leadership as of 2002.
 
 

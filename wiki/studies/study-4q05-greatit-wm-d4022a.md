@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # From Great Companies to Great IT: Architecting or Retrofitting?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This research preview introduces an upcoming Aberdeen study asking whether great companies achieve great IT through deliberate architecture or through retrofitting existing systems. William Mougayar is named as lead analyst.
 
 

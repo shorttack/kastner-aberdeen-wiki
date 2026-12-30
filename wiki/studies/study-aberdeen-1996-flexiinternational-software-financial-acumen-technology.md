@@ -27,6 +27,11 @@ prescience_obs_count: 24
 # FlexiInternational Software: Where Financial Acumen and Advanced Technology Converge
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.09 over 23 usable obs (0 prefiltered, 1 pending) -> medium; 1 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

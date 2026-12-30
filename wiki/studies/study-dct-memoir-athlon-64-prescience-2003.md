@@ -27,6 +27,11 @@ prescience_obs_count: 16
 # Memoir: Prescience Call on the AMD Athlon 64 — Reassessing the Aug 2003 PC Deals Commentary
 
 
+## Overall prescience
+
+- **Overall verdict:** high, set by hand
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.50 over 12 usable obs (0 prefiltered, 4 pending) -> high; 4 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

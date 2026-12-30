@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Translating Early Skills and Experiences into Marketing and Industry Analysis
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Peter S. Kastner traces his professional arc from Machine Architect (1969–1979) through Market Planner (1979–1988) to Industry Strategist at Aberdeen Group (1988–2007), arguing that each phase translated technical 'scars' into progressively higher-level analytical tools. The memoir identifies the forensic foundation, capitalist's perspective, and 'Simple Physics' mindset as the three compounding assets that enabled cross-industry prediction at scale.
 
 

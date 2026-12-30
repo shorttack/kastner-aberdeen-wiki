@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # PC Deals Weekly Analysis: November 17, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 4 scored claims, scored against searched sources
+
 > Intel's Pentium 4 at 3.06 GHz with Hyper-Threading (HT) technology arrived November 14th. HT adds a trivial number of transitors that add a measurable amount of performance boost for most users. Thus, P4 machines with HT will perform much more crisply than the implied boost from a 200 MHz speed-bump over yesterday's king of the chips, the 2.8 GHz P4.
 
 

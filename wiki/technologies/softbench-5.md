@@ -11,10 +11,10 @@ vendor: "Hewlett-Packard"
 era: ""
 lifecycle_at_study: "active"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
-prescience_mean: null
-prescience_obs_count: 24
+prescience_mean: 3.6
+prescience_obs_count: 25
 ---
 
 # HP C++ SoftBench 5.0
@@ -26,6 +26,7 @@ prescience_obs_count: 24
 
 - Aberdeen believes SoftBench's team development features and ability to encapsulate third-party tools result in an excellent environment for professional developers building mission-critical applications `[ps=5]` — [[study-aberdeen-1995-hp-softbench]]
 - Aberdeen believes C++ SoftBench deserves serious attention from organizations contemplating a transition to object-oriented software development `[ps=5]` — [[study-aberdeen-1995-hp-softbench]]
+- Aberdeen regards Hewlett-Packard's C++ SoftBench as an industrial-strength option for software development teams. `[ps=4]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
 - Aberdeen believes organizations that realize the impact of the change in application development and take advantage of SoftBench's advanced features will be the first to turn information systems from a cost center into a revenue engine `[ps=3]` — [[study-aberdeen-1995-hp-softbench]]
 - Aberdeen believes more object-adept SoftBench users will soon want to use CommonPoint to build collaborative desktop applications running on a wide range of hardware platforms `[ps=1]` — [[study-aberdeen-1995-hp-softbench]]
 - SoftBench has 80-plus third-party tools encapsulated into HP's development environment covering the entire software development lifecycle from analysis and design to testing and maintenance `[ps=0]` — [[study-aberdeen-1995-hp-softbench]]
@@ -43,4 +44,3 @@ prescience_obs_count: 24
 - SoftBench graphically depicts application structure and object inheritance, shortening the time needed for new developers to learn object technology `[ps=-1]` — [[study-aberdeen-1995-hp-softbench]]
 - New SoftBench 5.0 Graphical Class Editor allows developers to visually edit objects with changes automatically reflected in underlying C++ code by making static analysis database read-write `[ps=-1]` — [[study-aberdeen-1995-hp-softbench]]
 - For systems mixing C++, C and COBOL, HP offers COBOL SoftBench and COBOL/C++ SoftBench enabling incremental migration from procedural to OO programming `[ps=-1]` — [[study-aberdeen-1995-hp-softbench]]
-- HP's experience shows customers first inventory existing applications to determine what should be encapsulated and linked to new OO applications using C++ SoftBench and UIM/X `[ps=-1]` — [[study-aberdeen-1995-hp-softbench]]

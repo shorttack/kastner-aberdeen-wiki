@@ -11,10 +11,10 @@ vendor: "Multiple vendors"
 era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 5
+occurrence_count: 17
 prescience_max: 5.0
-prescience_mean: 3.77
-prescience_obs_count: 40
+prescience_mean: 3.98
+prescience_obs_count: 50
 ---
 
 # Customer Interaction Software (CIS)
@@ -34,6 +34,10 @@ prescience_obs_count: 40
 
 - full-service systems supplier with right products services and partnerships `[ps=5]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - Vertical industry focus growing in importance as new markets targeted `[ps=5]` — [[study-cispra~1-23a333]]
+- Aberdeen describes Netgain as one of the first truly web-based customer interaction software suppliers in the market. `[ps=5]` — [[study-july-1997-abstracts-244f1c]]
+- Aberdeen judges the mid-market to be a significant opportunity for customer interaction software. `[ps=5]` — [[study-mid-market-cis-solutions-demanding-a-dif-a9b35c]]
+- Aberdeen judges that Platinum Software's Clientele Division crafted a solution that targets the mid-market well. `[ps=5]` — [[study-mid-market-cis-solutions-demanding-a-dif-a9b35c]]
+- Aberdeen judges that rapid deployment, ease of customization, and lower cost take higher priority in the mid-market than scalability and highly individualized implementations. `[ps=4.5]` — [[study-mid-market-cis-solutions-demanding-a-dif-a9b35c]]
 - High implementation risk, cost, and complexity without vendor partnership `[ps=4]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
 - Companies rushing to install CIS systems cannot afford to make mistakes. Market filled with hundreds of suppliers — only a few will be around over the long term `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
 - Growth and profit-oriented companies gaining market share through coordinated sales tactics and superior customer service via CIS `[ps=4]` — [[study-aberdeen-1996-managing-customers-next-gen-helpdesk]]
@@ -41,14 +45,10 @@ prescience_obs_count: 40
 - CIS suppliers will announce decision support alliances or capabilities within 18 months `[ps=4]` — [[study-cispra~1-23a333]]
 - Smaller suppliers will exit or be acquired; users will buy only from market leaders `[ps=4]` — [[study-cispra~1-23a333]]
 - Start single module, get executive consensus, emphasize call quality over quantity, ensure legacy integration `[ps=4]` — [[study-cispra~1-23a333]]
+- Aberdeen judges Silknet Software to be the first viable independent software vendor to introduce a true Internet-based customer service application. `[ps=4]` — [[study-july-1997-abstracts-244f1c]]
+- Aberdeen believes Silknet is positioned to radically redefine the customer service software market. `[ps=4]` — [[study-july-1997-abstracts-244f1c]]
+- Aberdeen judges that advanced call management alone no longer differentiates customer-support software, while sophisticated support knowledge management affects purchasing decisions and long-term solution effectiveness. `[ps=4]` — [[study-serviceware-inc-acdf14]]
 - CIS clearly demonstrated ability to raise revenues; user organizations using CIS pulling ahead of rivals in customer satisfaction, retention, new business development, and profitability `[ps=3]` — [[study-1997-cis-report-ba825e]]
 - industry implementation capacity `[ps=3]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
 - CIS generates revenues; ERP/financials reduce costs — CIS impact is order-of-magnitude greater `[ps=3]` — [[study-cispra~1-23a333]]
-- Aberdeen predicts HP's partnerships with leading CIS ISVs (Clarify, Remedy, Scopus, Siebel, Vantive) will create a dominant ecosystem for enterprise CIS delivery `[ps=2]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- Multi-hundred million dollar market; report priced at $895 for 246-page analysis `[ps=0]` — [[study-1997-cis-report-ba825e]]
-- Over 60 CIS software suppliers profiled; 7 systems integrators; 3 systems suppliers `[ps=0]` — [[study-1997-cis-report-ba825e]]
-- Large-scale enterprise organizations `[ps=0]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
-- Fortune 1000 companies `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- new ISV applications and information technologies `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- several new ISVs entered market in last few years `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
-- profitable practices helping clients design develop and deploy CIS `[ps=0]` — [[study-aberdeen-1995-hp-customer-interaction-software]]
+- Aberdeen judges that customer interaction software solutions are the killer applications for the emerging enterprise PDA market. `[ps=3]` — [[study-microsoft-poised-to-dominate-enterprise-10d60d]]

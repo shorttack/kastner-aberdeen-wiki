@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # 2006 Manufacturing Research Calendar
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This document previews Aberdeen's 2006 manufacturing research agenda, covering planned studies on lean benchmarking, asset management, manufacturing execution systems (MES), and ERP in manufacturing. It outlines study scope and themes rather than reporting completed benchmark results.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # 2006 Supply Chain & Logistics Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This document previews Aberdeen's 2006 Supply Chain & Logistics research calendar, including planned studies such as the On-Demand Tipping Point and a Transportation Management Systems (TMS) benchmark. It describes the scope of forthcoming research rather than reporting results.
 
 

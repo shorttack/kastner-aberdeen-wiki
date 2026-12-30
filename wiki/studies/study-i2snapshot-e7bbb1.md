@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # i2 Technologies — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling i2 Technologies, a supply chain management and e-business solutions provider originally founded as an Advanced Planning System vendor. It covers the company's Transportation module functionality, key partnerships (Vastera, EXE, Kewill), customers (Best Buy, The Home Depot, Compaq), and management team.
 
 

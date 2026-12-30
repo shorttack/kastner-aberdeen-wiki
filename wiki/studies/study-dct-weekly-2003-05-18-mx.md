@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: May 18, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > PC Deals eliminates separate HT category as P4 HT prices fall to mainstream levels; HT machines now listed alongside standard P4 machines. Kastner provides consumer perspective on PC value: sub-$600 machines meet most consumer needs. eMachines consistently impressive value but bundled deals often price below CPU-alone retail price. CompUSA.com introduces in-store pickup. Gateway includes free Sims software this week. Dell Direct Deals coupon now offers only free shipping — same as current site deal.
 
 

@@ -27,6 +27,11 @@ prescience_obs_count: 25
 # Microsoft Windows NT 5.0: A Planning Guide
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.03 of 5 on 16 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.88 over 25 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Switching channels
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An analysis of the trend among IT manufacturers to shift sales of most products through indirect channels such as resellers, VARs, and distributors, dealing directly only with the largest customers. The article examines the impact on end users, including case studies of Prospero Direct being moved from HP to reseller Hamilton Rentals, and Oracle's plans to push 60% of UK business through the channel. It raises concerns about service levels and accountability as more tiers are inserted between manufacturer and customer.
 
 

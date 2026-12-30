@@ -27,6 +27,11 @@ prescience_obs_count: 31
 # AberdeenGroup SnapShot: Snap Appliance Inc.
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 6 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.48 over 31 usable obs -> medium [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

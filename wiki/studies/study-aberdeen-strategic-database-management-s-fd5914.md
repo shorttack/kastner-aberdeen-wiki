@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # Aberdeen Strategic Database Management Systems Practice
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.36 of 5 on 7 scored claims, scored against searched sources
+
 > Aberdeen Group presentation slide deck surveying the DBMS market circa 1998, covering major DBMS types (relational, object-relational, object, hierarchical, network, desktop), key technologies (scalability, Internet, Windows NT, distributed databases, object-relational), and market trends including commoditization and the rise of packaged applications. It profiles key suppliers—Oracle, IBM, Microsoft, Informix, Sybase, and Computer Associates—and identifies hot segments such as enterprise decision support, mobile users, and web/content management. The deck also outlines user success factors and Aberdeen's criteria for DBMS selection.
 
 

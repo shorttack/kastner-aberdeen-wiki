@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Server Survival: HP After the Minicomputer, 1989-2006
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A first-person longitudinal study of Hewlett-Packard from the Aberdeen Group archive, with a 2027 coda. HP escaped the minicomputer business by winning Unix with fast processors, breadth, stable software and customer trust, then gambled on Compaq as corporate PC buying stalled and Dell took share. It also covers the HP 3000, the Hercules SAP decision, Itanium, OpenView and the message HP never delivered, and separates what Kastner said in public from what he told HP.
 
 

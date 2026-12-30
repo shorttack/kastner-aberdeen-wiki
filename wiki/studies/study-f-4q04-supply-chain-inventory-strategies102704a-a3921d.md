@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Supply Chain Inventory Strategies
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned Aberdeen benchmark study examining inventory flow strategies such as postponement, supplier drop-shipping, inventory risk pooling, and supplier-managed inventory, citing examples from Gillette and Gateway. It describes the research approach, target audience, and time frame (4Q04), led by analyst Beth Enslow.
 
 

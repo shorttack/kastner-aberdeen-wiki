@@ -26,6 +26,11 @@ prescience_obs_count: 14
 
 # Electronic Commerce to Internet Commerce: The Evolution of The InterNetworked Enterprise
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.67 of 5 on 3 scored claims, scored against searched sources
+
 > Aberdeen Group Executive White Paper concluding that organizations are 'on the threshold of a revolution in Electronic Commerce (EC).' Focuses on the convergence of EC and Internet technologies into 'Internet Commerce (IC).' Explores benefits of Internet Commerce, its relationship to EDI, and impacts on internal and external business processes. Provides analytical framework for understanding virtual channel impacts on business equilibrium and for assessing EC/IC supplier technologies.
 
 

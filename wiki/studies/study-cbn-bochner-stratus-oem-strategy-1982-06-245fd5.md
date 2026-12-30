@@ -27,6 +27,11 @@ prescience_obs_count: 9
 # Computer Business News: Stratus Banks on Fault-Tolerant Systems' Success — Pete Kastner on OEM Strategy and Second-Generation Roadmap (June 7, 1982)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.38 of 5 on 4 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.89 over 9 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

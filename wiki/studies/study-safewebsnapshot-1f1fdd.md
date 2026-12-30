@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # SafeWeb, Inc.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling SafeWeb, Inc., a privately held supplier of secure extranet appliance solutions. It covers the company's SEA Tsunami secure remote access appliance, target markets, funding (Chilton Investments, In-Q-Tel, Kingdon Capital), leadership team, and partnership activity as of 2002.
 
 

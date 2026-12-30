@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel Pushes Pentium 4 Past 3 GHz
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel announced plans to release its fastest Pentium 4 processor on November 14, pushing the clock speed past 3 GHz to 3.06 GHz. The chip will be Intel's first desktop model to feature hyperthreading technology, already present in its Xeon server processors, allowing multiple software threads to run more efficiently. Peter Kastner of Aberdeen Group commented on the expected performance gains and the benefits of hyperthreading for multithreaded applications such as Photoshop and video-rendering software.
 
 

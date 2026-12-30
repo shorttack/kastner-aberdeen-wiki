@@ -26,6 +26,11 @@ prescience_obs_count: 4
 
 # PC Deals Weekly Update: August 10, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Peak back-to-school deals week; ads from Best Buy, Circuit City, Staples, CompUSA, and HP in Boston Globe. Dell and Compaq drop prices noticeably. Dimension 4600 with P4 2.8 GHz HT, 512MB DDR, 120GB falls from $1418 to $1229. Linksys 802.11b WiFi at $89.99 after rebates at Best Buy.
 
 

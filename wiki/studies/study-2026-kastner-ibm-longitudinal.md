@@ -27,6 +27,11 @@ prescience_obs_count: 117
 # IBM Corporation Across Six Decades of the Kastner Archive: Mainframe Survival, Platform Pivots, and the Services Transformation
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.05 of 5 on 81 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.03 over 62 usable obs (0 prefiltered, 55 pending) -> high; 55 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

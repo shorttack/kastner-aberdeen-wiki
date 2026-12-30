@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Service Network Optimization: Driving Service Chain Excellence with Effective Channel Relationships
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > A research preview (published March 2006) for an Aberdeen survey-based benchmark study, led by VP Mark Vigoroso, examining how companies use third-party logistics providers, contract field service firms, and value-added resellers to outsource or hybridize post-sales service delivery, including critical success factors and partner selection criteria.
 
 

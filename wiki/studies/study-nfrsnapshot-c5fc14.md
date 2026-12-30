@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # NFR Security, Incorporated: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling NFR Security, Incorporated, a privately held supplier of integrated intrusion detection systems for networks, gateways, and application systems. It covers the company's markets, products (including NFR Network Intrusion Detection and NFR Host Intrusion Detection), partnerships and acquisitions (Anzen Computing, Centrax, EventData), key executives, and related Aberdeen research.
 
 

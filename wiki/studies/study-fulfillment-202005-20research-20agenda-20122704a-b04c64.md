@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # Supply Chain Research
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This study analyzes Supply Chain Research using Aberdeen Group research material and prepared extraction artifacts.
 
 

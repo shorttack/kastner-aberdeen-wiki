@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # 2004 In the IT Channel: Rewriting the Rules All Over Again
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An analysis of the IT channel market outlook for 2004, arguing that the IT market will be bifurcated between cost-reduction solutions and high-value business-enabling technologies. The article discusses shifting business models from licensing to variable-cost structures, the rise of time-to-business-value (TBV) as a replacement for ROI and TCO methodologies, and the pressures facing VARs including price deflation and channel overabundance. It also touches on the political and economic environment expected to influence the channel through 2005.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # News Factor: Corporate Users Abandoning Their Desktop PCs
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A blog post discussing the trend of corporate users moving away from desktop PCs toward notebook and mobile computing devices. The author argues that notebook PCs are sufficient for mobile workers and cites Aberdeen Group's Peter Kastner on the growing divide between companies that can invest in wireless infrastructure and those that cannot. The post references a News Factor article about the predicted decline of the desktop computer.
 
 

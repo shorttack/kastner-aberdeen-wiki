@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: January 12, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Weekly Kastner PC Deals commentary for 2003-01-12, covering retail PC pricing trends across major U.S. retailers and manufacturers.
 
 

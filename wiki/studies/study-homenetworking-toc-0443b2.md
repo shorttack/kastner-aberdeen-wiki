@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The Network Comes Home: Connectivity, Access, and Control
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes The Network Comes Home: Connectivity, Access, and Control using Aberdeen Group research material and prepared extraction artifacts.
 
 

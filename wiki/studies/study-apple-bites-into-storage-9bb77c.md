@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Apple Bites Into Storage
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Apple Computer Inc. began shipping its Xsan SAN file system, a 64-bit cluster file system priced at $999 designed primarily for digital video post-production and low-cost storage on XServe RAID arrays. The article discusses Apple's efforts to expand beyond Mac-only shops into enterprise storage, noting challenges including perception barriers among CIOs and the need for ADIC's StorNext for heterogeneous networks. Beta customers include Bunim/Murray Productions, and Apple was named among Oracle's Resilient Low-Cost Storage Initiative partners.
 
 

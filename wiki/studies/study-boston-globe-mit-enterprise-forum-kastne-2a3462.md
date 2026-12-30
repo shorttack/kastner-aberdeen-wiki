@@ -27,6 +27,11 @@ prescience_obs_count: 5
 # MIT Enterprise Forum Listing — 'Who Cares if the Computer Breaks' (Peter S. Kastner, Aberdeen Group)
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** low — 3y Rule A: mean=1.20 over 5 usable obs (0 prefiltered, 0 pending) -> low [high>=3.5, medium>=2.0].

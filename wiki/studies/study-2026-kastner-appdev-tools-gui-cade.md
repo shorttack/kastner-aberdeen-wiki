@@ -27,6 +27,11 @@ prescience_obs_count: 26
 # Client GUI Application Development Tools, 1988-2005: From Character 4GLs to CADEs to the Java/.NET Displacement
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.95 of 5 on 21 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** [DEFERRED] — SH pending

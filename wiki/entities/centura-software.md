@@ -11,7 +11,7 @@ sector: "Embedded DBMS / Dev Tools"
 status: "dissolved"
 successor: "unknown"
 years_active: "1984-2000s"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Centura's ForeSite combines an application server and transaction-aware middleware with component-based development and conversion tools for Web deployment. — [[study-february-march-1997-abstracts-01c9e3]]

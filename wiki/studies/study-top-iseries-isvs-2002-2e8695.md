@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Top iSeries ISVs — IBM Business Partner Directory Appendix
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Appendix B from the Sun AS/400 RAMP engagement: a directory of top-tier IBM iSeries ISV partners, their classification (Developer Business Partner vs Premier Level vs Advanced Level), locations (US, Canada, UK, Malaysia), and their flagship iSeries-compatible solutions. Named partners include Alltel Information Services (Horizon Banking), DWL Incorporated (DWL Customer/Unifi), e-Business Exchange Pte, E3 Corporation (E3 Marketplace, E3CRISP), EFA Software Services (Equator), Geac Enterprise Solutions (System21), and Hyperion Solutions. Used to shortlist Sun's counter-partner targets.
 
 

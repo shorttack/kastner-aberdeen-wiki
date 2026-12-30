@@ -11,10 +11,10 @@ sector: "telecommunications-equipment"
 status: "dissolved"
 successor: "Various patent buyers; Ericsson; Ciena"
 years_active: "1895-2009"
-occurrence_count: 6
-prescience_max: 4.0
-prescience_mean: null
-prescience_obs_count: 15
+occurrence_count: 7
+prescience_max: 5.0
+prescience_mean: 3.67
+prescience_obs_count: 18
 ---
 
 # Nortel Networks (Northern Telecom)
@@ -39,8 +39,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Aberdeen judges CallPilot a sensible and attractive PBX-based unified-messaging platform, emphasizing end-user ease of use and support for Internet messaging standards. `[ps=5]` — [[study-a-switch-vendor-gets-the-message-on-stan-0ac999]]
+- CallPilot will enable end-users to use the Internet and private IP networks for fax and voice messages as well as e-mail. `[ps=5]` — [[study-a-switch-vendor-gets-the-message-on-stan-0ac999]]
 - Magellan ATM/Frame Relay switches #1 in multimedia networking `[ps=4]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - World leader in end-to-end multimedia network solutions in the Integrated Enterprise `[ps=3]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
+- Aberdeen judges that CallPilot offers voice commands and support for multiple e-mail clients, features sorely missing from nearly all other systems from major switch suppliers. `[ps=3]` — [[study-a-switch-vendor-gets-the-message-on-stan-0ac999]]
 - Nortel well-positioned as market leader; best-of-breed benchmark for networking industry `[ps=2]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - 2,000 professionals (80% engineers) in 100 countries `[ps=0]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - $435,000 per year in reduced line costs for 1,600-user 10-county frame relay network `[ps=0]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
@@ -54,4 +57,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Nortel Magellan Passport enables true multimedia network carrying voice, data, and video for telemedicine `[ps=-1]` — [[study-1997-nortel--transforming-business-by-po-3edae6]]
 - Nortel filed for bankruptcy January 2009; patents sold `[ps=-1]` — [[study-1998-communicating-business-intelligence-through-comput-0290b1]]
 - Annual CO software upgrades disappearing; replaced by third-vendor OSS on open platforms `[ps=-1]` — [[study-teleco~1-c01702]]
-- IBM 370/158 with CICS and TOTAL database for Nortel North American order processing — [[study-adl-commercial-engagements-kastner-1972-1979-b8b001]]
+- CallPilot is offered as either a Pentium II-class Windows NT-based adjunct server for Meridian 1 or a single-board Pentium-class server that plugs into a Meridian 1 IPE shelf. — [[study-a-switch-vendor-gets-the-message-on-stan-0ac999]]
+- CallPilot implements IMAP and LDAP, enabling most end-users to keep familiar e-mail applications while integrating multimedia messaging capabilities. — [[study-a-switch-vendor-gets-the-message-on-stan-0ac999]]

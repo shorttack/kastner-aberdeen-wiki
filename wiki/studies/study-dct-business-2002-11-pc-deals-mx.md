@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # Business PC Deals: November 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 6 scored claims, scored against searched sources
+
 > Inaugural issue of Aberdeen's Business PC Deals series (November 6, 2002). Introduces Aberdeen corporate desktop spec: 2.0 GHz P4 minimum (AMD Athlon 2000+ considered equivalent), 256 MB DDR, 40 GB 7200 RPM HDD, CD-ROM, Windows XP Pro SP1, 3-year NBD warranty, Office XP SBE, AV. Recommends small form factor; argues big-box tower days are over. Prices Dell Optiplex GX60 $1,141; Gateway E4000 Deluxe $1,184; HP Compaq Evo D310 $977; IBM NetVista M42 8305 $1,245 (small business, November 6). Large enterprise prices: Dell Optiplex 260 $875, HP Evo D510 $964 (up to 50,000 units). Microsoft Office XP volume $234 (Standard upgrade) to $465 (new).
 
 

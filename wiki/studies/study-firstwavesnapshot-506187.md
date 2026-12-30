@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Firstwave Technologies — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Firstwave Technologies, a CRM software provider offering a Web-based eCRM Suite for sales, marketing, and customer service. It covers company facts, products (eCRM Suite, eSales, eMarketing, eService), target markets, key customers (British Airways, BMW of North America), and management team.
 
 

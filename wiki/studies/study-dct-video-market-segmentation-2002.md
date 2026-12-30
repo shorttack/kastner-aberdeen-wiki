@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Video Product Segmentation — Aberdeen DCT Market Map
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen DCT market-segmentation map of consumer PC video products across four feature categories: (1) digital/analog video capture, (2) TV-input to PC monitor, (3) TV-output to TV/stereo, and (4) combined TV + graphics card. Lists hardware and software suppliers per category with indicative pricing ($80 ATI TV Wonder up to $500 Radeon 8500DV) and captures the 2002 state of PC/TV convergence peripherals.
 
 

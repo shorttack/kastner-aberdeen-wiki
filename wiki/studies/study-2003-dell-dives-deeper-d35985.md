@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen: Dell dives deeper, wider into enterprise
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Kastner-authored analyst column 'special to SearchCIO.com' (published on searchdatamanagement.techtarget.com). Reviews Dell's enterprise push via its partnerships with Oracle, EMC, Intel, and Microsoft following Dell's FY2003 $35.4B in sales. Details Dell's Oracle 9i reseller program extension to Europe and Asia, Dell/EMC CX200/CX400/CX600 storage program with petabytes sold to 2,500 new customers, and Dell's 46-70% TCO advantage running Intel+Windows vs Unix servers. Concludes Dell will gain share in OLTP, messaging, data warehouse, and file/print markets as the IT megatrend favors standards-based computing.
 
 

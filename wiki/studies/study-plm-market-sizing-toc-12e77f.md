@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Worldwide PLM Spending (From the Engineering Perspective)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Worldwide PLM Spending (From the Engineering Perspective) using Aberdeen Group research material and prepared extraction artifacts.
 
 

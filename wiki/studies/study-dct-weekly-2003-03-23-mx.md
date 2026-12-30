@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # PC Deals Weekly Update: March 23, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > PC Deals market analysis for week of March 23, 2003. The $1200-$1400 price categories have thinned out while over-$1600 systems boom, targeting media and gaming users. HP launches second-generation media center desktop (Pavilion 864n) at $1,700. Dell SMB deal advantage fades. Gateway.com permanently adopts free shipping. Sony PCV-RS220 replaces RS100.
 
 

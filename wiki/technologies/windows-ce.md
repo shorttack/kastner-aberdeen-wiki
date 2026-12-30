@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "1996-2013"
 lifecycle_at_study: "emerging"
 lifecycle_current: "end-of-life"
-occurrence_count: 3
-prescience_max: null
+occurrence_count: 6
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # Microsoft Windows CE
@@ -24,3 +24,6 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges Microsoft Windows CE to be the odds-on favorite to win the PDA platform contest. `[ps=4]` — [[study-microsoft-poised-to-dominate-enterprise-10d60d]]
+- Aberdeen expects strong growth in demand for highly distributed CIS solutions and support for Windows CE-based clients. `[ps=0]` — [[study-moss-micro-inc-a-new-generation-of-enter-2570e1]]
+- MIPS Group was selected as a high-performance platform for emerging client devices running Windows CE, with Java support expected shortly. — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]

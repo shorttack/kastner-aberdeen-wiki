@@ -27,6 +27,11 @@ prescience_obs_count: 15
 # Telechips' Access — the New Benchmark for Personal Computer Telephony Interaction
 
 
+## Overall prescience
+
+- **Overall verdict:** low, average 2.83 of 5 on 3 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** low — 3y Rule A: mean=1.93 over 15 usable obs (0 prefiltered, 0 pending) -> low [high>=3.5, medium>=2.0].

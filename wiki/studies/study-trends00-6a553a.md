@@ -27,6 +27,11 @@ prescience_obs_count: 12
 # Assessing the Damage: Will Fourth Quarter Technology Spending Fall? (Post-9/11 IT Recession Letter)
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.20 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.67 over 12 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

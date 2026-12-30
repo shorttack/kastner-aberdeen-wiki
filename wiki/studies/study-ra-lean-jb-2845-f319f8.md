@@ -26,6 +26,11 @@ prescience_obs_count: 76
 
 # The Lean Benchmark Report: Closing the Reality Gap
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > This March 2006 benchmark report surveys nearly 300 manufacturers on Lean manufacturing adoption, finding 90% report commitment to Lean but fewer than 20% qualify as best-in-class. It identifies three shared characteristics of companies achieving operational excellence through Lean: dedication to basics and continuous improvement, streamlined/standardized processes, and Lean principles embedded in corporate strategy and leadership.
 
 

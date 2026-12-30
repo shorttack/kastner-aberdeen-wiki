@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Software Management Solutions from Linux Suppliers: A Competitive Analysis
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Software Management Solutions from Linux Suppliers: A Competitive Analysis using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # iPolicy Networks — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling iPolicy Networks, a privately held supplier of high-bandwidth integrated network security solutions (the ipEnforcer product family covering firewall, IDS, DDoS mitigation, and VPN capabilities). It covers company facts, markets served, partnerships, and management team.
 
 

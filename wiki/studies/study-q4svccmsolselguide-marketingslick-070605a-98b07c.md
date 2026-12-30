@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # The Service Chain Management Solution Selection Series: Evaluating and Selecting Technology to Drive Business Value
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This marketing/research preview describes Aberdeen's Service Chain Management Solution Selection Series, a planned set of reports covering service parts planning, mobile field service, field service optimization, and intelligent asset diagnostics/repair (M2M) through 2005-2006. It outlines the tactical framework for evaluating and selecting service technology, led by analyst Mark Vigoroso, aimed at VPs of customer/field service, operations, and finance executives.
 
 

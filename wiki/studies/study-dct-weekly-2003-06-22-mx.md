@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: June 22, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > HP announces m200 Media Center PC series with Intel Hyper-Threading up to 3.2 GHz; Dell Dimension 4600 prices drop over $100; Kastner notes desktop deals drought prediction was premature.
 
 

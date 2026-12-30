@@ -11,10 +11,10 @@ sector: "semiconductor / microprocessor"
 status: "active"
 successor: ""
 years_active: "1968-present"
-occurrence_count: 213
+occurrence_count: 220
 prescience_max: 5.0
-prescience_mean: 3.94
-prescience_obs_count: 401
+prescience_mean: 3.93
+prescience_obs_count: 403
 ---
 
 # Intel Corporation

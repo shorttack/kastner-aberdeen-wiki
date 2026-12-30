@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Personal Information Technology (PIT) Service Offering — Tiered Pricing
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Internal/sales-facing tiered service offering for Aberdeen's Personal Information Technology practice. Defines target company classes (CE, computer, cable equipment, WiFi-x, HomePNA, retail, ILECs), five core category slides (Gateways, Media Servers/PC-CE convergence, Networks, Displays/UI/Usability, Internet/Cable enablement), and three pricing tiers: $19,500 Basic, $24,500 Basic+Contenders, and $24,500 + $4,000/diem Custom Consulting.
 
 

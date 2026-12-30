@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Gateway gets in the digital camera picture
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Gateway unveils four digital cameras priced from $129.99 to $399, offering two-, four-, and five-megapixel versions as part of its strategy to become a 'branded integrator' of digital products. The company has released 45 new digital devices that year and plans 50 by year's end, mirroring moves by Dell and HP into non-PC product lines. Gateway's shares rose 22 cents to $5.71, their highest level since May 2002.
 
 

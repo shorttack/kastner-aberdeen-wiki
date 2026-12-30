@@ -11,7 +11,7 @@ vendor: "Microsoft"
 era: "1991-present"
 lifecycle_at_study: "evolved"
 lifecycle_current: "legacy-supported"
-occurrence_count: 9
+occurrence_count: 10
 prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 9
@@ -44,3 +44,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - TI-Microsoft initiative shows no signs of finishing; only fruit is TI's administrator-intensive departmental Arranger; Microsoft shows no intention of targeting fully-featured high-end development `[ps=-1]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
 - Complex/data-intensive applications require reversion to 4GL or 3GL scripting; most productivity gains lost for large applications `[ps=-1]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
 - PowerBuilder adopted by Sybase but never achieved full-featured repository; Visual Basic evolved to VB.NET (2002) with significant breaking changes; both tools lost significant market share to Java and C# as Aberdeen predicted `[ps=-1]` — [[study-aberdeen-1996-moving-effectively-next-gen-client-server]]
+- SalesLogix’s scripting language is compatible with Visual Basic and can be used to build links to other enterprise applications. — [[study-saleslogix-corp-53fd19]]

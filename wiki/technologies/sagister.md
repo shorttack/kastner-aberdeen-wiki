@@ -11,7 +11,7 @@ vendor: "Bull Enterprise Information Systems"
 era: "1996-2005"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 3.5
 prescience_mean: null
 prescience_obs_count: 17
@@ -41,3 +41,4 @@ prescience_obs_count: 17
 - Bull acquired by Atos SE in October 2014 for €620M; Sagister product discontinued well before acquisition as UNIX midrange market consolidated around IBM, HP, Sun `[ps=-1]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - Packaging proven best-of-class technology components (not inventing proprietary tech) with deep mainframe-discipline integration; positioning as 'UNIX Multiframe' `[ps=-1]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
 - The broader need for mainframe-discipline UNIX management proved correct; met by ITIL frameworks, HP OpenView, IBM Tivoli, and eventually cloud-native ops practices `[ps=-1]` — [[study-aberdeen-1996-bulls-sagister-datacenterdisciplined-unix-businesscritical-applications]]
+- Aberdeen reports that Sagister's Operations Base provides an integrated datacenter-level operating environment, with optional function sets for added applications. — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]

@@ -27,6 +27,11 @@ prescience_obs_count: 19
 # The PC Clones Split: How Dell's Direct Model Beat Compaq's Dealer Channel Before the Acquisitions Ever Choked It
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 17 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** [DEFERRED] — SH pending

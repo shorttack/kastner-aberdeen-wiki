@@ -11,7 +11,7 @@ vendor: "Intel"
 era: "1997-1999"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 9
@@ -33,3 +33,4 @@ prescience_obs_count: 9
 - obsolete `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]
 - Pentium II up to 450 MHz `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]
 - Microsoft-Intel 1999 PC Standard: min 300 MHz, 32 MB `[ps=0]` — [[study-1998-pc-impact-and-metadata-e2a169]]
+- The AP 400 could support up to two 350 or 400 MHz Pentium II processors, and AP configurations could expand to 1 GB of ECC SDRAM. — [[study-compaqs-nt-workstations-making-a-bid-in-ab7f7a]]

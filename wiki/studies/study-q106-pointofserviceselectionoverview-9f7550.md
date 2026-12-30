@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # The Extended Point of Service Solution Selection Guide: Identifying Technologies to Drive Current and Future Business Value
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 1Q06 Aberdeen guide, authored by analyst Paula Rosenblum, helping retailers evaluate and select technologies for the 'Extended Point of Service' -- retail service channels spanning the store, internet, handhelds, and kiosks -- including a framework for building solution-selection RFPs/RFIs.
 
 

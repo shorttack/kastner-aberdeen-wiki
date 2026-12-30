@@ -27,6 +27,11 @@ prescience_obs_count: 127
 # Chapter 4: Prime Computer (1979-1981)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 63 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.41 over 124 usable obs (0 prefiltered, 3 pending) -> medium; 3 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

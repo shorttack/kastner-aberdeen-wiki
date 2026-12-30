@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Service Chain Management Research Agenda
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This 2005 Aberdeen Group document is a research agenda/calendar listing planned Service Chain Management studies from 4Q05 through 4Q06, organized by topic area (Integrated Service Strategy, Mobile Workforce/Resource Management, Service Parts Planning & Execution, Field Service Optimization, Service Contract/Warranty Management, Intelligent Asset Diagnostics). Contact is listed as Mark W. Vigoroso, VP of Service Chain Management Research. It lists upcoming report topics rather than presenting study findings.
 
 

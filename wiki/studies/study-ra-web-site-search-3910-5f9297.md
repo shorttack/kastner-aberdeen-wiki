@@ -26,6 +26,11 @@ prescience_obs_count: 72
 
 # The Web Site Search Benchmark Report: Revenue in the Results
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.00 of 5 on 3 scored claims, scored against searched sources
+
 > This February 2007 benchmark report finds eCommerce-focused search vendors are helping 91% of leading online retailers improve conversion rates and 60% increase average order value, with 100% reporting year-over-year gains in customer satisfaction from web site search applications. It shows 86% of top performers make moderate to extensive customizations to their search tools and recommends leveraging natural language processing, analytics, and continuous tuning.
 
 

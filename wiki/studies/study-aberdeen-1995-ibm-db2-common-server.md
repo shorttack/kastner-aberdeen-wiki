@@ -27,6 +27,11 @@ prescience_obs_count: 58
 # DB2 Common Server Relational Database Management System
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.67 of 5 on 12 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.86 over 58 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Aberdeen's Role-Based Enterprise Research and Advisory Services
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Promotional overview introducing Aberdeen's enterprise research and advisory services — Educating the Team, Aligning for Action, and Benchmarking Performance — including client testimonials from Alcoa, PPG, and Koch Industries. Not a research study; it is services marketing collateral.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # A Profitable and Logical Move: Oracle Acquires ProfitLogic
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A Market Alert analyzing Oracle's acquisition of merchandise price-optimization vendor ProfitLogic, following Oracle's earlier acquisition of Retek. It assesses implications for ProfitLogic and Retek customers and prospects, other retail suite vendors (SAP, JDA), and competing optimization vendors (SAS/Marketmax, Khimetrics, Demandtec, i2), with recommendations for action.
 
 

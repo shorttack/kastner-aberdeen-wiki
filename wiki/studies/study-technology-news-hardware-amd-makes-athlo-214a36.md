@@ -27,6 +27,11 @@ prescience_obs_count: 6
 # AMD Makes Athlon 64 Thinner, Lighter
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.33 of 5 on 3 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.33 over 6 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

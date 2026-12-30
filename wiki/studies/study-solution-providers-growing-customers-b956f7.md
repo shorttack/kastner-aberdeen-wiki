@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Growing Customers: Aberdeen Solutions & Licensing Options
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group sales collateral document (dated 2006 in the source) describing licensing/service options for solution providers seeking to grow customers, including a Customer Personal Benchmarking Program, Installed Base Workshop, Sponsored License to AberdeenAccess, and Custom Research on Installed Base, each with service descriptions and deliverables.
 
 

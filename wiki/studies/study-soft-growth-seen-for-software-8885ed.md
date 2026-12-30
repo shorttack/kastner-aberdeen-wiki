@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Soft growth seen for software
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen Group predicts worldwide IT spending will increase 4 percent in 2003, up from 1 percent growth the previous year, with long-term growth forecast at 4 to 5 percent. U.S. IT purchases are expected to rise 3.6 percent in 2003, with annual increases of 5 to 6 percent from 2004 to 2006. The article also notes expectations that hybrid supply chain vendors offering both integration services and applications software will outperform those focused solely on applications.
 
 

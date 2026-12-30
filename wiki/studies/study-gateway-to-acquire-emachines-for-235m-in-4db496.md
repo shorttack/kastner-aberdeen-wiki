@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Gateway to acquire eMachines for $235m in shares and cash
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Gateway agreed to acquire rival PC maker eMachines for $235m in a mix of 50m shares and $30m in cash, sending Gateway shares up 10 per cent. The combined company would have revenue of $4.5bn and nearly 7 per cent of the US market, making it the third-largest PC maker behind Dell and Hewlett-Packard. Gateway founder Ted Waitt would hand the CEO role to eMachines' Wayne Inouye while remaining chairman.
 
 

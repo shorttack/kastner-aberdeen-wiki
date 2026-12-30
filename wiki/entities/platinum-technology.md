@@ -11,10 +11,10 @@ sector: "Enterprise Software / Systems Management"
 status: "acquired"
 successor: "Computer Associates International"
 years_active: "1987-1999"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 4.5
 prescience_mean: null
-prescience_obs_count: 18
+prescience_obs_count: 19
 ---
 
 # PLATINUM technology inc.
@@ -41,6 +41,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - Aberdeen encourages enterprises to introduce RiskAdvisor as point of comparison when evaluating insurance data warehousing; PLATINUM well established in insurance `[ps=4.5]` — [[study-platinum-riskadvisor-ec30de]]
 - RiskAdvisor embodies what should become the prevailing trend in data warehousing: deep industry-specific content delivered via strong technology backbone to different user classes `[ps=4]` — [[study-platinum-riskadvisor-ec30de]]
+- Aberdeen believes RiskAdvisor can help insurers start data-warehousing initiatives while reducing the drain on time and resources. `[ps=0]` — [[study-december-1996-january-1997-abstracts-a52163]]
 - 20+ client-side modules covering most premium- and loss-related tasks `[ps=0]` — [[study-platinum-riskadvisor-ec30de]]
 - 500 consultants `[ps=0]` — [[study-platinum-riskadvisor-ec30de]]
 - RiskAdvisor desktop modules based on PLATINUM Forest & Trees decision-support software; Windows 3.1+; approx 300 different views of information `[ps=0]` — [[study-platinum-riskadvisor-ec30de]]

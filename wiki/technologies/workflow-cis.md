@@ -11,7 +11,7 @@ vendor: "Multiple"
 era: "1994-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen reports that Lawson Software delivers a desktop and workflow combination. — [[study-aberdeen-group-viewpoints-1cf86c]]

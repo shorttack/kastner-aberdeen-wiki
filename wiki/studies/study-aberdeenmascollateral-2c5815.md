@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Aberdeen Market Analysis Service (MAS)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This document describes Aberdeen's Market Analysis Service (MAS), a subscription-based research offering, in a 2002 timeframe. It is promotional collateral describing Aberdeen's own service rather than a market analysis of an external market.
 
 

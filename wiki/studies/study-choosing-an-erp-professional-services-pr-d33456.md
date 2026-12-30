@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # Choosing an ERP Professional Services Provider: The Market, the Services, the Suppliers
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.40 of 5 on 5 scored claims, scored against searched sources
+
 > A slide deck from Aberdeen Group presenting an overview of the ERP professional services market circa 1998, covering market projections, service categories (planning, implementation, project management, lifecycle management), and supplier types including OEMs, ISVs, and independent professional services providers. It includes revenue and growth projections for ERP professional services from 1998 to 2001, comparative methodologies and tools from major ERP vendors (SAP, Oracle, PeopleSoft, J.D. Edwards, Baan), and key findings such as the saturation of the Fortune 500 market and the push into the middle market. The deck also discusses the evolution of ERP toward supply chain management and the impact of Year 2000 concerns on ERP adoption.
 
 

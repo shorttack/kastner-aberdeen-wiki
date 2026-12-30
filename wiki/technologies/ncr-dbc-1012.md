@@ -11,7 +11,7 @@ vendor: "NCR/Teradata"
 era: "1984-1990s"
 lifecycle_at_study: "mature"
 lifecycle_current: "evolved-into-Teradata-Vantage"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen reports that AT&TINCR's DBC/1012 had $250 million in revenues and an 80% share of the commercial supercomputing market. — [[study-can-parallel-scalable-rdbmss-break-the-d-c7ad7c]]

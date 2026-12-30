@@ -11,7 +11,7 @@ sector: "Analytics / Statistics Software"
 status: "active"
 successor: "Deferred Review"
 years_active: "1976-present"
-occurrence_count: 6
+occurrence_count: 5
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2

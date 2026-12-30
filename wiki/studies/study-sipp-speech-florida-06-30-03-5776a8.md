@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # How do you analyze and control your desktop/laptop TCO?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This study analyzes How do you analyze and control your desktop/laptop TCO? using Aberdeen Group research material and prepared extraction artifacts.
 
 

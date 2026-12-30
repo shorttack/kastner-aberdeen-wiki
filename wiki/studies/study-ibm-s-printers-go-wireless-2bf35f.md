@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # IBM's Printers Go Wireless
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > IBM introduced a plug-and-print wireless LAN adapter priced at $212 to support enterprise network printing on high-volume machines, positioning its printer line as offering more choices than Dell's entry-level consumer-focused models. The article contrasts IBM's enterprise printer pricing and output speeds with Dell's Lexmark-manufactured workgroup printers and includes analyst commentary on Dell's prospects in a printer market dominated by Hewlett-Packard.
 
 

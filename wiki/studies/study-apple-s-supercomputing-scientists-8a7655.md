@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Apple's Supercomputing Scientists
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > The article examines Apple Computer's growing presence in scientific supercomputing and genomics research, highlighting the third-fastest supercomputer cluster in the world at Virginia Tech, built from 1,100 PowerMac G5s at a fraction of the cost of competing systems. It discusses how biologists such as David Botstein at Princeton and David Adelson at Texas A&M have adopted Apple hardware and Xserve clusters for genetics work, citing significant cost savings and performance gains. Analysts caution that biology and supercomputing are unlikely to be major revenue drivers for Apple and that the company has yet to make significant inroads into the pharmaceutical industry.
 
 

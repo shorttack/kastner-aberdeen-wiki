@@ -26,6 +26,11 @@ prescience_obs_count: 51
 
 # The Wireless Costs and Performance Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.10 of 5 on 5 scored claims, scored against searched sources
+
 > This study analyzes The Wireless Costs and Performance Benchmark Report using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Microsoft Corporation — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Microsoft's identity management and security products, including .Net Passport, Windows-integrated security controls, and Internet Security and Acceleration Server. It covers company facts, markets, partnerships, management (Bill Gates, Steve Ballmer), and related Aberdeen research on identity and access management.
 
 

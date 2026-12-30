@@ -11,10 +11,10 @@ sector: "software-development-tools"
 status: "dissolved"
 successor: "Merged with Daegis (2010); acquired Gupta Technologies; then OpenText acquired (2015)"
 years_active: "1980-present"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 12
+prescience_obs_count: 13
 ---
 
 # Unify Corporation
@@ -26,6 +26,7 @@ prescience_obs_count: 12
 
 - VISION positioned to compete as top-tier enterprise development platform if Java roadmap executed `[ps=4]` — [[study-1997-unify-vision-8fcfc3]]
 - Partial — Java embedding planned but not yet fully implemented at time of study `[ps=0]` — [[study-1997-unify-vision-8fcfc3]]
+- Aberdeen judges that enterprise competitive advantage depends on high-end development toolsets that can deliver faster implementation and customization of robust, scalable applications. `[ps=0]` — [[study-april-march-1997-abstracts-9eb157]]
 - High-end 4GL with mature client-server and emerging internet capability `[ps=-1]` — [[study-1997-unify-vision-8fcfc3]]
 - Capable of thousands-of-users deployments; 911 CAD systems cited as example `[ps=-1]` — [[study-1997-unify-vision-8fcfc3]]
 - Reduced deployment costs vs. traditional methods `[ps=-1]` — [[study-1997-unify-vision-8fcfc3]]
@@ -36,3 +37,4 @@ prescience_obs_count: 12
 - Supports client-server and beginning to support three-tier; internet architecture transitional `[ps=-1]` — [[study-1997-unify-vision-8fcfc3]]
 - Cross-platform: Windows; Linux; Unix — broad OS coverage `[ps=-1]` — [[study-1997-unify-vision-8fcfc3]]
 - Mature 4GL RAD capabilities; forms/report generation; workflow; proven in production `[ps=-1]` — [[study-1997-unify-vision-8fcfc3]]
+- VISION/Web generates CORBA IIOP-based Java applets for developing sophisticated, transaction-oriented Web client software. — [[study-april-march-1997-abstracts-9eb157]]

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # SOA or a kit car? Am I nuts?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A columnist uses the analogy of building a kit car versus buying a completed automobile to question the hasty adoption of service-oriented architectures (SOA). Citing an Aberdeen Group study, the piece notes that 90% of companies are adopting or have adopted SOA, driven by high IT integration costs consuming 40% of budgets. The author expresses skepticism about organizations rushing into SOA without sufficient deliberation.
 
 

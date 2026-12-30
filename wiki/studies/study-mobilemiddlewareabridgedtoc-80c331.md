@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # Mobile Middleware: Adding Business Value to Handheld Devices (Abridged Edition)
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.20 of 5 on 5 scored claims, scored against searched sources
+
 > This abridged report by Aberdeen Group profiles the mobile middleware market for handheld devices as of July 2002. It presents key findings, major industry trends, and market opportunities and challenges, including the importance of domain expertise, building industry credibility, and offering clear business value. The report is structured with an executive summary and a summary of findings covering early implementations and end-user considerations.
 
 

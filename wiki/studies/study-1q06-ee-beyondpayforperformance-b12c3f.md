@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Compensation: Beyond Pay-for-Performance to Performance-for-Profit
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This benchmark study, conducted with the Human Capital Institute in 1Q06, examines enterprise compensation and performance management strategies, arguing that organizations should move beyond simple pay-for-performance models toward aligning compensation with profitability outcomes. Analyst Dr. Katherine Jones is referenced as lead researcher on the underlying research theme.
 
 

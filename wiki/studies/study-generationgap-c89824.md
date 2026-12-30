@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The Generation Gap 3G U.S. Market Forecast and Carrier Activities
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes The Generation Gap 3G U.S. Market Forecast and Carrier Activities using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -27,6 +27,11 @@ prescience_obs_count: 45
 # Prime Computer — Industry Product Requirements Plan (Five-Year Plan, July 1981, COMPANY CONFIDENTIAL)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.37 of 5 on 27 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=2.78 over 45 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

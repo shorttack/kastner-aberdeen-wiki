@@ -27,6 +27,11 @@ prescience_obs_count: 22
 # On the Impact of Paul Otellini's CEO Years at Intel (Tech.pinions, Published Version)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, set by hand
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.90 over 20 usable obs (2 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

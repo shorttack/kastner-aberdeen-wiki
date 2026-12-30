@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Cookies and other technologies can capture online user actions, providing information about interests, preferences, and past purchasing behavior. — [[study-advertising-on-the-internet-leveraging-t-eaa05f]]

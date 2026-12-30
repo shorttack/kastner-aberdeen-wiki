@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: March 2, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Weekly PC deals tracking for March 2, 2003. Highlights Dell price volatility and a fleeting P4 2.8 GHz deal at $928, rapid decline in LCD flat panel monitor prices (15-inch under $200, 17-inch under $500), HP new all-in-one printer lineup, and per-retailer promotions. CompUSA.com returns to one-cent shipping.
 
 

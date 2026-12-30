@@ -11,10 +11,10 @@ vendor: "Computer Associates"
 era: "1997-present"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy"
-occurrence_count: 1
-prescience_max: null
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # CA Ingres/DBMS (formerly OpenIngres)
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges that Ingres/DBMS establishes a robust and scalable data-management foundation for the Ingres II family. `[ps=5]` — [[study-computer-associates-ingres-ii-the-platfo-5dad43]]

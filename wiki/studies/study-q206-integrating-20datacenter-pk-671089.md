@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Integrating the Data Center: New Architectures and Opportunities
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 2Q06 Aberdeen benchmark study, led by analyst Peter S. Kastner, examining how storage area networks, server consolidation/virtualization, SOA traffic, and edge devices like RFID are reshaping data center architecture, capacity planning, and outsourced/on-demand computing.
 
 

@@ -11,7 +11,7 @@ sector: "thin-client-software"
 status: "acquired"
 successor: "Vista/Evergreen → Cloud Software Group (2022)"
 years_active: "1989-present"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 12
@@ -38,3 +38,4 @@ prescience_obs_count: 12
 - 1,900 employees; CTXS on Nasdaq; HQ Fort Lauderdale `[ps=0]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - Recently spent $55M on two new buildings to consolidate workers from four scattered sites `[ps=0]` — [[study-sun-sentinel-citrix-templeton-staying-20-b645c7]]
 - Citrix identified as leading thin-client enabling software solutions provider for NT `[ps=-1]` — [[study-1998-microsoft-nt-windows-2000-multi-user-computing-5f91e4]]
+- Aberdeen says newer 32-bit Windows applications on an OS/2 client require Citrix WinFrame/Enterprise running on an NT Server. — [[study-os-2-warp-gateway-to-a-new-network-compu-dcb715]]

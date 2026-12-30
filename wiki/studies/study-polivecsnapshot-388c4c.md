@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # PoliVec, Incorporated: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling PoliVec, Incorporated, a privately held supplier of security policy automation software with products including PoliVec Builder, PoliVec Scanner, and PoliVec Enforcer. It covers company facts, markets, partnerships, executives, and related Aberdeen research on security policy automation.
 
 

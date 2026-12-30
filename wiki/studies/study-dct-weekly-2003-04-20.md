@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: April 20, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Last week, while gathering data for PC Deals, a window popped open at Dell's site inviting us to join "Dell Direct Deals." We begrudgingly entered our email, expecting for Dell to hound us with advertisements. But we were pleasantly wrong on that account. This past Thursday Dell emailed us an virtual coupon for $50 off any Dell Home System over $999, redeemable by typing the appropriate code in at checkout.
 
 

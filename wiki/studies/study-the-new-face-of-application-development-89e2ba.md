@@ -26,6 +26,11 @@ prescience_obs_count: 9
 
 # The New Face of Application Development: Components, Internet, and Distributed Deployment
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.17 of 5 on 9 scored claims, scored against searched sources
+
 > Aberdeen Group presentation by Karen D. Moser examining the evolving landscape of application development in the late 1990s, covering the transition from host-based to client-server and browser-based architectures, the role of Java and component-based development, and the growing importance of Internet application deployment. The deck outlines key market trends including distributed-application deployment, application partitioning, and the need for modeling tools and repositories, and identifies criteria for evaluating suppliers such as modular code capabilities, legacy integration, and standards support.
 
 

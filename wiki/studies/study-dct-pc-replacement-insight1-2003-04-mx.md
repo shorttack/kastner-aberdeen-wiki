@@ -26,6 +26,11 @@ prescience_obs_count: 11
 
 # PC Replacements: Lawyers, Auditors, and Common Sense Rules
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.75 of 5 on 6 scored claims, scored against searched sources
+
 > Aberdeen InSight arguing that the roughly 50 million Windows 98/NT 4 corporate PCs still in service by mid-2003 should be replaced. Windows NT 4.x end-of-support (June 30 2003) and Windows 98/SE (January 16 2004) expose enterprises to unpatched security risk, auditor scrutiny, and potential negligence claims. Mid-2003 is framed as an auspicious PC replacement window anchored by Windows XP Pro SP1, Server 2003, Office 2003, Intel Springdale, P4 Hyper-Threading, and Centrino notebooks.
 
 

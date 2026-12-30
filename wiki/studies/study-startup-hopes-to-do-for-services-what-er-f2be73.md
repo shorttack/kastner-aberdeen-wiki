@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Startup hopes to do for services what ERP apps did for manufacturing
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Silicon Valley startup Niku, founded by Farzad Dibachi, has launched a family of web-based applications for large enterprises in the Professional Services Automation (PSA) market. The company's first two products, Niku for IT Consulting and Niku for Internal IT, offer modules for resource management, engagement management, knowledge management, and problem tracking. Niku has raised $4 million from Venrock Partners and plans a second round of about $20 million.
 
 

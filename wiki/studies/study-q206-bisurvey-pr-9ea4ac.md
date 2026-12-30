@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # The Retail Business Intelligence Benchmark Study
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > A research preview for a planned 2Q06 Aberdeen supplementary survey study on Retail Business Intelligence, building on prior 2004-2005 Aberdeen research (The Proactive Merchant, The Empowered Store, The Empowered Point of Service) to examine how best-in-class retailers use analytics and business process management for merchandise, location, and customer decisions.
 
 

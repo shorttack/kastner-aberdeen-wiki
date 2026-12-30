@@ -27,6 +27,11 @@ prescience_obs_count: 30
 # DataFocus' NuTCRACKER: Enterprise-Class Unix Applications for NT
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.83 of 5 on 6 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.63 over 30 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

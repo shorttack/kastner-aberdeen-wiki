@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # IBM Tivoli Software
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A one-page Aberdeen Group vendor snapshot on IBM Tivoli Software, covering its identity and security management product line (Tivoli Access Manager, Identity Manager, Privacy Manager) and its 2003 acquisition of Access360. It also lists related Aberdeen research on identity management and provisioning systems.
 
 

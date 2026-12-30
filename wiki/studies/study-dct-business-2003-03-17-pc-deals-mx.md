@@ -26,6 +26,11 @@ prescience_obs_count: 17
 
 # Business PC Deals: March 17, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.00 of 5 on 4 scored claims, scored against searched sources
+
 > March 2003 edition covering two topics: (1) business desktop pricing update and (2) Intel Centrino notebook platform analysis. Desktop prices Mar 17: Dell GX260 $1,167 (+$78); Gateway E-4000 $1,359 (+$155); HP Compaq Evo D510SB $1,310 (+$24); IBM NetVista $1,268 (-$20). Large enterprise prices: Dell $884, IBM $900, HP $914 (50,000 units; $50 lower than Sep and includes 2.4 GHz upgrade). Prices generally higher over prior 3 months but Intel price cuts expected to flow through next quarter. Centrino = Intel Pentium M + chipset + 802.11 radio; built for 5+ hour battery life. Kastner predicts Centrino-class Dothan + convertible + Tablet PC + Office 11/OneNote notebook under $2,500 by autumn 2003; >10% of corporate clients in 2004.
 
 

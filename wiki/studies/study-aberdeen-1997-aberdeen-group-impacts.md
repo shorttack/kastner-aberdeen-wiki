@@ -26,6 +26,11 @@ prescience_obs_count: 7
 
 # Aberdeen Group Impacts: Technology Briefings 1997
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 5.00 of 5 on 4 scored claims, scored against searched sources
+
 > This document is an index and abstract listing of Aberdeen Group's 'Impacts' research briefings published across 1997, covering networking, telecommunications, ERP, and IT-infrastructure vendors. Each entry summarizes a one-to-two page rapid-analysis product assessing specific vendor announcements or technology developments. The listing spans approximately 35 individual impact reports from February through January 1998.
 
 

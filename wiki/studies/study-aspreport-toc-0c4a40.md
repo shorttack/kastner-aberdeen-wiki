@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Evolution of a Revolution: The State of the ASP Industry
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Evolution of a Revolution: The State of the ASP Industry using Aberdeen Group research material and prepared extraction artifacts.
 
 

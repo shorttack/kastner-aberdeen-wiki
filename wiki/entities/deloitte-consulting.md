@@ -11,10 +11,10 @@ sector: "it-professional-services"
 status: "active"
 successor: "Deloitte Consulting"
 years_active: "1845-present"
-occurrence_count: 3
-prescience_max: null
+occurrence_count: 4
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Deloitte & Touche Consulting
@@ -24,6 +24,7 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges that ICS's IndustryPrints offering represents a major advance in accelerated SAP R/3 implementation. `[ps=4]` — [[study-abstracts-august-september-1996-0ce36d]]
 - Deloitte separates Risk Management (corporate function with National Partner) and QA/QC (practice-level Senior Partner) into entirely separate functions — [[study-ie-appendix-lane-qa-research-e594cb]]
 - Deloitte rarely engages in projects where employees are wholly responsible for end product; project teams work with client staff and are jointly managed — [[study-ie-appendix-lane-qa-research-e594cb]]
 - European and Canadian practices ISO 9000 certified; some Asia/Pacific (notably Australia); US practices not ISO 9000 but evaluating SEI CMMs and PMI certification — [[study-ie-appendix-lane-qa-research-e594cb]]

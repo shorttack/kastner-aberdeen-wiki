@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Ballmer: State want to Destroy Windows
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A news item sourced from NewsFactor reporting on Microsoft CEO Steve Ballmer's deposition testimony, in which he argued that sanctions sought by nine remaining plaintiff states would force Microsoft to remove Windows from the marketplace entirely. The article also includes commentary from Peter Kastner of Aberdeen Group, who warned that dismembering Windows would cause significant disruption and cost to consumers. The piece was posted on the WinInsider website with user comments.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Kabellos: Keyboard und Maus von Microsoft
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Microsoft's Hardware Group has completed a first cordless keyboard and mouse set using Bluetooth technology, including a matching PC adapter, priced at 160 US dollars and intended for Windows XP. The article includes commentary from Michel W. Foley of the Bluetooth SIG and Peter Kastner of Aberdeen Group on the state of Bluetooth adoption. Apple's integration of Bluetooth support in Mac OS X 10.2 is also noted as a competing push for the technology.
 
 

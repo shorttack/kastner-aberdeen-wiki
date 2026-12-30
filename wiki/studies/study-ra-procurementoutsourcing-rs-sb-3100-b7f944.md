@@ -26,6 +26,11 @@ prescience_obs_count: 48
 
 # The Procurement Outsourcing Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.25 of 5 on 6 scored claims, scored against searched sources
+
 > This study analyzes The Procurement Outsourcing Benchmark Report using Aberdeen Group research material and prepared extraction artifacts.
 
 

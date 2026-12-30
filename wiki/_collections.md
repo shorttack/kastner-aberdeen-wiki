@@ -7,6 +7,8 @@ page_type: index
 # Collections
 
 - [[collection-Aberdeen-Outbound-Marketing|Aberdeen Outbound Marketing]]
+- [[collection-Computer-History-Museum|Computer History Museum]]
+- [[collection-Internet-Archive|Internet Archive]]
 - [[collection-Kastner-Memoir|Kastner Memoir]]
 - [[collection-Project-Examples|Project Examples]]
 - [[collection-aberdeen-group-inc|aberdeen-group-inc]]

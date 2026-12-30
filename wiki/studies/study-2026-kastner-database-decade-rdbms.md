@@ -27,6 +27,11 @@ prescience_obs_count: 34
 # The Database Decade: How Relational Databases, and the Stopwatch I Held to Them, Became the Best Work of My Aberdeen Years
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.80 of 5 on 25 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** [DEFERRED] — SH pending

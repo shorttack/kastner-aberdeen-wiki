@@ -11,7 +11,7 @@ sector: "Smart Card / Identity"
 status: "unknown"
 successor: "Gemalto (now Thales)"
 years_active: "1988-2006"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Gemplus's GemSAFE development kit is described as new. — [[study-gemsafe-enhancing-it-security-with-smart-20e1f2]]

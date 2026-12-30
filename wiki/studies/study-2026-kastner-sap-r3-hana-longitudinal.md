@@ -27,6 +27,11 @@ prescience_obs_count: 24
 # SAP R/3 to S/4HANA and the Platforms Beneath It: An Aberdeen Longitudinal, 1991-2026
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.90 of 5 on 20 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** [DEFERRED] — SH pending

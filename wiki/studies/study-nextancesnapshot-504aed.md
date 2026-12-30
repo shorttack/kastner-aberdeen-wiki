@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Nextance Inc. — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Nextance, a developer of contract life cycle management solutions for Global 2000 companies, covering its NexContract, NexIP, and NexProcure application suites built on the NeXML platform. It includes company facts, financial highlights, management team, key customers (Boeing, Hewlett-Packard, Sun Microsystems), and Aberdeen's concluding assessment of the company's differentiation.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # America Online agrees under pressure to offer refunds
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > America Online agreed to offer refunds to customers who could not log on due to overwhelming demand from its flat $19.95-a-month rate plan, settling with 37 state attorneys general. The settlement covers all 8 million AOL customers nationwide and offers either cash refunds scaled by usage hours or a month of free service. AOL also agreed to suspend most advertising in February and to make it easier for customers to cancel service.
 
 

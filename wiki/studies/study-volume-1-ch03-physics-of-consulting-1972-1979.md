@@ -27,6 +27,11 @@ prescience_obs_count: 78
 # Chapter 3: Eight Years in the Physics of Consulting (1972–1979)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.06 of 5 on 36 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.24 over 75 usable obs (0 prefiltered, 3 pending) -> medium; 3 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

@@ -27,6 +27,11 @@ prescience_obs_count: 3
 # Stratus 'The Computer is Down' Manufacturing Plant-Floor Ad, 1985 — PSK as named contact
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.00 over 3 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group and Atre Associates Among Four More Firms to Join Client/Server Labs' Testing Services Network
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Client/Server Labs LLC announced the addition of four firms—Aberdeen Group, Atre Associates, Client/Server Technologies, and TEAM International—to its Testing Services Network, an international network focused on life cycle testing for client/server environments. The press release includes statements from each new member and describes CSL's custom testing services and industry-standard benchmarks including RPMark95, RPM/dbs, and intraMARK 1.0.
 
 

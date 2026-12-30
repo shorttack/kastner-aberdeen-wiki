@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # HP Shares Sink On Revenue Shortfall, Cautious Outlook
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Hewlett-Packard shares fell more than 15 percent after the company reported disappointing fiscal first-quarter revenue of $17.9 billion, though earnings of $721 million beat Wall Street expectations. The report highlighted strong post-merger cost cutting and PC sales gains but noted weakness in the Americas and Japan, and caution about corporate spending on servers and high-tech equipment. HP reaffirmed its fiscal second-quarter profit guidance of 27 cents per share.
 
 

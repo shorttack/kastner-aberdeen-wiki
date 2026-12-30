@@ -27,6 +27,11 @@ prescience_obs_count: 35
 # Commercial RISC/Unix 1996: HP Achieves Over 50% Share In 28% Growth Market
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.15 of 5 on 10 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.65 over 34 usable obs (0 prefiltered, 1 pending) -> high; 1 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

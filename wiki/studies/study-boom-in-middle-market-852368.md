@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Boom in "middle market"
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Technology vendors including Microsoft, IBM, and Cisco are targeting the estimated 8–10 million small businesses in the 'middle market' segment with simpler, cheaper software and hardware bundles. The article discusses why the Fortune 500 market is saturated and how vendors like Microsoft plan to capture small-business customers with products such as Small Business Server, a downsized version of BackOffice. Analysts from Forrester Research, Aberdeen Group, and Giga Information Group comment on the market opportunity and the waning influence of earlier entrants like Novell.
 
 

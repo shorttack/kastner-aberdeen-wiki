@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Intel bets big on making wireless computing easier
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel launches its Centrino wireless chip set, a $150 million investment in Wi-Fi start-ups and a $300 million advertising campaign aimed at making mobile wireless Internet access mainstream. The article covers the growth of Wi-Fi hot spots in the United States, Intel's strategy of integrating processor and wireless access into a single package for laptops, and industry reactions from IBM, Cisco, and analysts. It notes that despite growing interest, commercial Wi-Fi adoption remains limited, with only 60,000 paying users in the U.S. the previous year.
 
 

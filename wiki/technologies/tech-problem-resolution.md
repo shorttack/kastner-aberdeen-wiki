@@ -11,7 +11,7 @@ vendor: "multiple"
 era: "1993-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- An effective problem resolution system improves customer service quality and reduces service-delivery costs by diagnosing problems and retrieving existing solutions more accurately and rapidly. — [[study-june-1997-abstracts-22a544]]

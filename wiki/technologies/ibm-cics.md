@@ -11,7 +11,7 @@ vendor: "IBM Corporation"
 era: "1968-present"
 lifecycle_at_study: "industry-standard"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'IBM CICS Transaction Server for z/OS is actively developed (v6.2 released June 2024 with continuous delivery updates). CICS for IBM i is being sunsetted (defect support until Oct 2025), but CICS TS for z/OS remains active.', 'source': 'https://www.ibm.com/support/pages/ibm-cics-transaction-server-zos-56-61-and-62-are-updated-october-2024'}"
-occurrence_count: 17
+occurrence_count: 16
 prescience_max: 4.0
 prescience_mean: null
 prescience_obs_count: 7

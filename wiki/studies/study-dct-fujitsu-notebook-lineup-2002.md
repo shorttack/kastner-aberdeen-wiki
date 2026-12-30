@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Fujitsu Notebook Product Lineup Snapshot, Late 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Complete Fujitsu notebook product lineup snapshot circa late 2002, covering CELSIUS Mobile H Workstation variants (FPCM60101/60102), LifeBook C Series (C2210 variants), LifeBook E Series (E7110/E2010), LifeBook P Series ultra-portables, LifeBook S Series (S6010), and LifeBook T Series (T3010 tablet). Each entry captures MSRP, Mobile Pentium 4/Pentium III-M CPU, memory (DDR266), optical drives, HDD, networking (modem/LAN, optional 802.11b WLAN), display size, weight, OS (XP Home/Pro), warranty, and marketing positioning. Provides competitive baseline for Fujitsu's U.S. notebook presence during the HP Compaq / IBM ThinkPad duopoly era.
 
 

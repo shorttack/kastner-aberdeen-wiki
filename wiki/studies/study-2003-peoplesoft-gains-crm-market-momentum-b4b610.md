@@ -27,6 +27,11 @@ prescience_obs_count: 15
 # PeopleSoft Gains CRM Market Momentum
 
 
+## Overall prescience
+
+- **Overall verdict:** low, set by hand
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.40 over 15 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

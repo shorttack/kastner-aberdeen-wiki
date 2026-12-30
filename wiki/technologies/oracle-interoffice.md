@@ -11,10 +11,10 @@ vendor: "Oracle Corporation"
 era: "1.0 (initial release, code-named Pegasus)"
 lifecycle_at_study: "declining"
 lifecycle_current: "discontinued"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 4.0
-prescience_mean: 2.61
-prescience_obs_count: 56
+prescience_mean: 2.5
+prescience_obs_count: 57
 ---
 
 # Oracle InterOffice (Pegasus)
@@ -38,9 +38,9 @@ prescience_obs_count: 56
 - Integration leads the market by 6-12 months. `[ps=1]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
 - Aberdeen predicted Oracle had 6–12 month competitive lead over nearest competitors with InterOffice `[ps=1]` — [[study-2026-kastner-oracle-longitudinal]]
 - Aberdeen believes Oracle has a 6–12 month lead over its nearest competitors with Oracle InterOffice `[ps=1]` — [[study-aberdeen-1995-oracle-interoffice]]
+- The profile suggests Oracle InterOffice gives Oracle a 12 month lead on many competitors. `[ps=1]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
 - InterOffice offers a full set of messaging, scheduling, document-management, workflow, and internet-enablement features. `[ps=0]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
 - [DEFERRED] `[ps=0]` — [[study-1996-oracle-interoffice-workgroup-collab-4e68a3]]
 - 39 observations in aberdeen-1995-oracle-interoffice alone; 37 office-keyword obs total `[ps=0]` — [[study-2026-kastner-oracle-longitudinal]]
 - Oracle InterOffice included automated document summarization — first such feature documented in the Kastner archive `[ps=0]` — [[study-2026-kastner-oracle-longitudinal]]
 - Oracle InterOffice (1995) is the earliest product in the 73-study Kastner Oracle archive to offer an AI-adjacent feature (document summarization) `[ps=0]` — [[study-2026-kastner-oracle-longitudinal]]
-- Oracle InterOffice was originally code-named Pegasus prior to its December 13, 1995 announcement `[ps=0]` — [[study-aberdeen-1995-oracle-interoffice]]

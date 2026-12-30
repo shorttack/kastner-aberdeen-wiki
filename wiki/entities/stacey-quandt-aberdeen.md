@@ -11,7 +11,7 @@ sector: "industry-analyst"
 status: "active"
 successor: "Deferred Review"
 years_active: "2000s-present"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -20,6 +20,8 @@ prescience_obs_count: 1
 # Stacey Quandt
 
 > Aberdeen Research Director, Security Solutions/Services; moved to OSDL as first principal analyst Sep 2003; covers Linux/open-source/mobile security; based Santa Clara CA (verified 2026-04 via LinkedIn + Computerworld 2003 coverage)
+>
+> [merged from stacy-quandt] Aberdeen Research Director, Security Solutions and Services. Listed as core IT Practice team member in webinar.
 
 
 ## Top observations

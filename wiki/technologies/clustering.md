@@ -11,7 +11,7 @@ vendor: "multiple"
 era: "1980s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'High-availability and performance clustering remains fundamental to enterprise computing. Technologies like Kubernetes, Pacemaker, and proprietary HA clustering are actively used and developed.', 'source': 'General IT infrastructure'}"
-occurrence_count: 5
+occurrence_count: 6
 prescience_max: 5.0
 prescience_mean: 4.17
 prescience_obs_count: 13
@@ -37,3 +37,4 @@ prescience_obs_count: 13
 - Today's system software and customer applications are not cluster-enabled; require re-engineering `[ps=-1]` — [[study-1996-sequent-38f0b1]]
 - Oracle Parallel Server cited as example of cluster software complexity; requires special versions and careful architecture `[ps=-1]` — [[study-1996-sequent-38f0b1]]
 - near-linear scaling of transaction processing `[ps=-1]` — [[study-infiniband-data-center-wp-2002]]
+- Clustering has long demonstrated value for high system availability. — [[study-tandems-nonstop-clusters-for-sco-unixwar-da7148]]

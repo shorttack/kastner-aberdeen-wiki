@@ -26,6 +26,11 @@ prescience_obs_count: 44
 
 # The Supplier Enablement Benchmark Report Enterprises Shift Their Procurement Activities to the Web
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.92 of 5 on 6 scored claims, scored against searched sources
+
 > This study analyzes The Supplier Enablement Benchmark Report Enterprises Shift Their Procurement Activities to the Web using Aberdeen Group research material and prepared extraction artifacts.
 
 

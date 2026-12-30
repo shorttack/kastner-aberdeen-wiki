@@ -27,6 +27,11 @@ prescience_obs_count: 95
 # Chapter 6: Digital Equipment Corporation — The Mainframe's Last Stand (1987–1988)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.58 of 5 on 45 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.61 over 92 usable obs (0 prefiltered, 3 pending) -> high; 3 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Direct Materials Sourcing Benchmark
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 1Q06 Aberdeen benchmark study on direct materials strategic sourcing, led by analyst Sudy Bharadwaj. The study will examine sourcing and commodity expertise, costing analytics, specification management, and supplier assessment practices across discrete, industrial, consumer products, high-tech, and pharmaceutical manufacturers.
 
 

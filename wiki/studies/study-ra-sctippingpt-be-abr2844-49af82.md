@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # The On-Demand Tipping Point in Supply Chain
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This study analyzes The On-Demand Tipping Point in Supply Chain using Aberdeen Group research material and prepared extraction artifacts.
 
 

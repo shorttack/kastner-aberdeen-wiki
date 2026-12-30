@@ -508,8 +508,10 @@ SORT pub_year ASC
 
 ## 6. Cookbook: semantic search (bge-m3)
 
-The wiki ships with `data/embeddings.parquet` — 1024-dim bge-m3 embeddings
-for every page. Use it for conceptual queries.
+`data/embeddings.parquet` holds 1024-dim bge-m3 embeddings for every page. Use
+it for conceptual queries. The file is not in the repository (since December
+30, 2026, to keep the repository small). Build it once after cloning with
+`kw rebuild-embeddings`.
 
 ### Setup
 
@@ -710,9 +712,8 @@ python3 scripts/reembed.py --model BAAI/bge-m3
 kw rebuild-embeddings
 ```
 
-After a rebuild, commit `data/embeddings.parquet` so other clones can pull
-the same index without re-embedding (the parquet is ~56 MB and well within
-git's comfort zone).
+Do not commit `data/embeddings.parquet`. It is about 69 MB, it changes on every
+rebuild, and each clone can rebuild it.
 
 ### Why the launcher exists
 
@@ -901,8 +902,7 @@ kw rebuild-embeddings    # ~12 min on M4 Pro for ~10k pages
 
 After re-embed, the note's `page_type: note` is written into the parquet
 (by `reembed.py`), and `--no-notes` / `--only-notes` filters work
-correctly. Commit `data/embeddings.parquet` after a rebuild so other
-clones pick up the index without re-embedding locally.
+correctly. The index stays local; do not commit it.
 
 > Incremental re-embed (write just one row to the parquet instead of the
 > whole index) is on the v1.7 backlog. Until then, expect to run

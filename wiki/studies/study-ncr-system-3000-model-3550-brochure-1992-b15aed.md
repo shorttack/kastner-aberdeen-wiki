@@ -27,6 +27,11 @@ prescience_obs_count: 6
 # NCR System 3000 / Model 3550 Open Cooperative Computing Brochure (1992)
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.00 over 6 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

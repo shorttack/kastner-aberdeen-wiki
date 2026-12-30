@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # BigFix, Inc.: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This vendor snapshot profiles BigFix, Inc., a privately held provider of enterprise security patch automation and configuration management software. It describes the company's products, markets served (financial services, technology, construction, and government sectors), leadership, and relevant Aberdeen research from 2002.
 
 

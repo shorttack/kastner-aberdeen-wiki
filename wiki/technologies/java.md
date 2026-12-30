@@ -11,10 +11,10 @@ vendor: "Sun Microsystems"
 era: "mid-1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
-occurrence_count: 33
+occurrence_count: 51
 prescience_max: 5.0
-prescience_mean: 3.92
-prescience_obs_count: 61
+prescience_mean: 4.11
+prescience_obs_count: 84
 ---
 
 # Java Programming Language
@@ -42,20 +42,20 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - IBM porting each new Java release to AS/400e as soon as possible; object-based OS/400 highly complementary `[ps=5]` — [[study-1997-the-new-as-400e-series-aa9cac]]
 - not_suited_for_complex_transactions `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - When OED with Java is delivered, Lawson could find itself in the vanguard of CSS suppliers able to fully exploit the Internet's business potential `[ps=5]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
+- Aberdeen warns that Microsoft customers risk missing the Java opportunity. `[ps=5]` — [[study-aberdeen-group-viewpoints-1cf86c]]
+- Aberdeen advises developers to use an effective, supplier-neutral method for judging and measuring competing Java-development solutions for scalability. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-6b566b]]
+- Aberdeen advises developers to choose a Java implementation that addresses users' scalability, robustness, and flexibility concerns. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-6b566b]]
+- Aberdeen advises developers to use an integrated development and implementation solution combining strong Java with a scalable, robust, and flexible platform. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-6b566b]]
 - Overall Java market will be significant; market share cannot yet be predicted due to bifurcation caused by Microsoft's alternative approach `[ps=5]` — [[study-intern~1-45df51]]
+- Aberdeen advised Microsoft-community developers to embrace open standards for cross-enterprise applications. `[ps=5]` — [[study-microsoft-customers-risk-missing-the-jav-f212bc]]
+- Aberdeen firmly believed that the industry was moving to the Java model promoted by IBM, Netscape, Sun, and Oracle. `[ps=5]` — [[study-microsoft-customers-risk-missing-the-jav-f212bc]]
+- Aberdeen judges that Java's promise of developing once and deploying everywhere could bring enormous productivity increases for ISVs and customers. `[ps=5]` — [[study-os-2-warp-gateway-to-a-new-network-compu-dcb715]]
 - Java provides flexibility to combine legacy infrastructure with new application deployment; suitable for telecom integration `[ps=5]` — [[study-soft-mountain-java-a396b5]]
+- Java development, performance, and tools needed attention for Java and its division to meet Sun’s quality standards. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
+- Aberdeen expects the Java environment ultimately to challenge proprietary application servers being deployed at the time. `[ps=5]` — [[study-websphere-proves-ibm-is-in-touch-with-th-7d9fc4]]
 - web_champion_java_pioneer `[ps=4]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - 6_to_12_months `[ps=4]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Sufficient headroom for 5-year depreciation including video/Internet telephony `[ps=4]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]
 - Aberdeen surveys indicate Java will become very popular development environment `[ps=4]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]
 - Java delivering enterprise integration and performance enhancements; platform for robust scalable mission-critical web solutions `[ps=4]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
 - Component development/assembly and Internet application deployment are two thorniest IT issues over next five years; will drive fully distributed multi-tiered environment `[ps=4]` — [[study-1999pr~2-cd0049]]
-- Java is overhyped; lacks 4GL/VPE extensions; applets too large for 28.8K baud; 'C++ for the Internet' near-term `[ps=4]` — [[study-aberdeen-1996-computer-telephony-integration]]
-- R&D working on OED release with Java-based Internet deployment; Aberdeen expects Lawson in CSS Internet vanguard `[ps=4]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
-- Next-gen Internet/intranet applications will be OO; Java (de facto standard for internet apps) is an object language; multimedia mandate objects `[ps=4]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
-- Aberdeen expects additional partnerships for Persistence; Java support planned by end 1996 seen as important `[ps=4]` — [[study-aberdeen-1996-live-object-caching-high-performance]]
-- As Java increasingly becomes the focus of Web development, NetDynamics Java integration represents significant opportunity `[ps=4]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
-- Aberdeen opinion: Sun has again set industry vision for important emerging IS opportunity with Java internet/intranet applications `[ps=4]` — [[study-aberdeen-1996-sun-microsystems-ultracomputing-business]]
-- Java will not replace C++ as primary language within next 2-3 years; will be used for new-application development especially server-side `[ps=4]` — [[study-develo~1-d25652]]
-- Substantial Java mindshare; Certificate, Mail and Directory Servers offered as components not integrated; need to integrate development tools/middleware/Java into scaleable offering `[ps=4]` — [[study-intern~1-45df51]]
-- Progress 8.2 positioned to exploit Java and Web for new application building `[ps=4]` — [[study-progress-version-8-2-development-environment-3cadac]]

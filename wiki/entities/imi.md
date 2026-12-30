@@ -11,10 +11,10 @@ sector: "enterprise-software"
 status: "unknown"
 successor: "unknown"
 years_active: "1964-2006"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 14
+prescience_obs_count: 15
 ---
 
 # Industri-Matematik International (IMI)
@@ -39,4 +39,5 @@ prescience_obs_count: 14
 - Priveq became majority owner of IMI January 2021; enabled acquisition-driven growth `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
 - IMI celebrates 60 years in 2026; six acquisitions since 2021; offices in four countries; doubled revenue and headcount `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
 - Significant Fortune 500 customer wins; consistent high scores in CPG demand-chain evaluations `[ps=0]` — [[study-1997-industry-matematik-international-co-c398bc]]
+- Aberdeen observes that System ESS uses a pull-driven model to manage information flow from customers back through manufacturing. `[ps=0]` — [[study-december-1996-january-1997-abstracts-a52163]]
 - Current: read-only browser integration; roadmap: order entry/update, Java interactivity, security `[ps=-1]` — [[study-1997-industry-matematik-international-co-c398bc]]

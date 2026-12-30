@@ -11,7 +11,7 @@ vendor: "DEC/HP/Sun/Sequent/IBM"
 era: "1990-present"
 lifecycle_at_study: "mainstream-rising"
 lifecycle_current: "ubiquitous"
-occurrence_count: 8
+occurrence_count: 10
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 8
@@ -49,3 +49,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Evaluating Options in Microprocessor Multiprocessing `[ps=0]` — [[study-aberdeen-open-online-transaction-process-ea272f]]
 - Confirmed: modern OLTP systems routinely handle 100K+ concurrent users; prediction was conservative `[ps=-1]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
 - workgroup (SPARCserver 4/5/20), departmental (1000E), enterprise (SPARCcenter 2000E) `[ps=-1]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
+- Aberdeen reports that NCR was the first major supplier to offer an 8-way NT SMP server. — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
+- Aberdeen reports that IBM lacked greater-than-four-way NT SMP capability and direct NT clustering capabilities at the time of the profile. — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
+- Aberdeen reports that real-world SMP hardware tends to scale less effectively beyond 30 processors. — [[study-sequents-architecture-led-data-warehouse-67bfa1]]

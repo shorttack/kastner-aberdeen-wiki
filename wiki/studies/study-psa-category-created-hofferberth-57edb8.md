@@ -27,6 +27,11 @@ prescience_obs_count: 25
 # How PSA Was Codified: The Evolution of Professional Services Automation
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.18 of 5 on 11 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=4.30 over 23 usable obs (0 prefiltered, 2 pending) -> high; 2 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

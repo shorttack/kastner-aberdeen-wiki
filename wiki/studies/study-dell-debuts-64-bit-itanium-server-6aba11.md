@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell Debuts 64-bit Itanium Server
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell announces the PowerEdge 7250, a 64-bit server based on Intel's Itanium architecture, starting at $12,499. The 4U rack server supports up to four Itanium 2 processors, 32 GB of memory, and 8 PCI-X slots, targeting database, CRM, ERP, and high-performance computing workloads. Dell and analyst Peter Kastner of Aberdeen Group discuss the growing market acceptance of Itanium-based systems as an alternative to proprietary RISC platforms.
 
 

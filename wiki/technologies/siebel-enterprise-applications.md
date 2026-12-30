@@ -11,10 +11,10 @@ vendor: "Siebel Systems"
 era: "1995-2006"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: 3.5
-prescience_obs_count: 11
+prescience_obs_count: 12
 ---
 
 # Siebel Enterprise Applications
@@ -36,4 +36,5 @@ prescience_obs_count: 11
 - 45% CRM market share at peak `[ps=1]` — [[study-1997-the-compaq-siebel-global-alliance-an-e-roach-to-cu-458c35]]
 - Siebel announced Version 3.0 in January 1997 with enhanced customization via Siebel Tools; remote software distribution; Application Upgrader; CTI integration `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
 - In March 1997, Siebel and Compaq announced alliance under which they mutually recognize each other as preferred provider in CIS market `[ps=0]` — [[study-1997-crm-siebel-systems-pr-569e52]]
+- Aberdeen attributes Siebel's rapid growth and market acceptance to its products, business model, and rapid application-development methodology. `[ps=0]` — [[study-february-march-1997-abstracts-01c9e3]]
 - Siebel uses a virtual professional services organization through partners (Andersen Consulting, KPMG, Cambridge Technology Partners, Price Waterhouse) rather than building its own services capacity `[ps=-1]` — [[study-1997-crm-siebel-systems-pr-569e52]]

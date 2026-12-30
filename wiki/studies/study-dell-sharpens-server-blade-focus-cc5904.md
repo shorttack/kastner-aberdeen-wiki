@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell sharpens server blade focus
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell announces its first server blade, the PowerEdge 1655MC, to be released in the third quarter of 2002, joining competitors such as Hewlett-Packard and Compaq in the emerging server-blade market. The 1655MC hosts six dual-processor Intel Pentium III blades in a 5.25-inch rack and serves as a precursor to Dell's future modular 'brick' servers. Dell also announces a partnership with Microsoft to develop InfiniBand technology.
 
 

@@ -11,10 +11,10 @@ sector: "Enterprise IT Hardware/Software"
 status: "Acquired by Oracle"
 successor: "Harte-Hanks (2008); Spiceworks Ziff Davis (later)"
 years_active: "1911-present"
-occurrence_count: 146
+occurrence_count: 155
 prescience_max: 5.0
-prescience_mean: 3.79
-prescience_obs_count: 213
+prescience_mean: 3.89
+prescience_obs_count: 240
 ---
 
 # Sun Microsystems Computer Corporation (SMCC)
@@ -65,11 +65,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - SMP support will be key to growing mission-critical deployments `[ps=5]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
 - Established credibility in 1995 `[ps=5]` — [[study-aberdeen-1996-risc-unix-market]]
 - Aberdeen believes SMCC has requisite pieces to differentiate in data warehousing; expects Decision Warehouse customers to be 'spared the pain' of inadequate scalability `[ps=5]` — [[study-aberdeen-1996-sun-microsystems-decision-warehouse]]
+- Aberdeen gives Sun the edge over Microsoft for application development and deployment in heterogeneous environments. `[ps=5]` — [[study-interoperability-possibility-or-elusive-4604cd]]
+- Aberdeen advises executives to believe Sun Microsystems is capable of leading in enterprise interoperability products, support, and services. `[ps=5]` — [[study-interoperability-possibility-or-elusive-4604cd]]
 - Regatta transition will unleash ISV camp conflicts between AIX and OS/400 partners `[ps=5]` — [[study-sun-as400-main-report-2002-c37e2a]]
-- 1996 will be an important product year for Sun because of the UltraSPARC 64-bit rollout. `[ps=4.5]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
-- Aberdeen forecasts another significant increase in Sun's revenues from commercial accounts for 1996 `[ps=4.5]` — [[study-aberdeen-1996-sun-microsystems-ultracomputing-business]]
-- Sun is cast as the open-systems client/server originator with strong innovation, broad application availability, favorable reseller economics, and unusually strong ISV relationships. `[ps=4]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
-- web_champion_java_pioneer `[ps=4]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
-- HP and Sun endorsements consolidate support, widen distribution, add professional services `[ps=4]` — [[study-1997-dynasoft's-boks-family--a-pragmatic-e6df7d]]
-- Active development to reduce data center costs and complexity `[ps=4]` — [[study-2003-a-view-of-sun-s-2003-worldwide-analyst-conference-206a10]]
-- Sun most credible open systems vendor; 12+ standards org contributions vs IBM and HP proprietary histories `[ps=4]` — [[study-aberdeen-1995-sun-microsystems-computer-company]]
+- Aberdeen expects Cascade plus Sun interoperability products and services should provide investment protection as users move toward NT 5 in the longer term. `[ps=5]` — [[study-sun-microsystems-project-cascade-nt-inte-6a06df]]
+- Sun Microsystems’ senior managers visibly demonstrated commitment to quality initiatives, helping establish quality as a culture rather than a project or program. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
+- Sun’s transition from Sun OS to Solaris in the early 1990s drew customer complaints about migration and initially had poor operating-system quality. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
+- Java development, performance, and tools needed attention for Java and its division to meet Sun’s quality standards. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
+- Aberdeen judged that Sun’s top-down, company-wide focus on quality had taken hold as a cultural value, although perfection had not been attained. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]

@@ -11,10 +11,10 @@ sector: "Object DBMS Software"
 status: "dissolved"
 successor: "unknown"
 years_active: "1988-2004"
-occurrence_count: 1
-prescience_max: null
+occurrence_count: 2
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Versant Object Technology Corporation
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges that Versant Object Technology is well positioned to become a major supplier of building-block software for complex transactional applications in distributed environments. `[ps=4]` — [[study-april-march-1997-abstracts-9eb157]]

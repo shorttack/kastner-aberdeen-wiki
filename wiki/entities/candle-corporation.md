@@ -11,7 +11,7 @@ sector: "Application Performance Management"
 status: "unknown"
 successor: "unknown"
 years_active: "1975-2004"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -25,3 +25,4 @@ prescience_obs_count: 1
 ## Top observations
 
 - OMEGAMON application performance management; Best-of-Breed `[ps=-1]` — [[study-system~1-36ba8c]]
+- Candle combines management across a broad range of platforms with a scalable solution that can support thousands of systems. — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # "OnDemand" Supply Management is "In Demand": Filling Infrastructure Gaps for the Short or Long-Term
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This research preview outlines a planned Aberdeen benchmark study examining adoption of on-demand (SaaS-style) supply management solutions as a way to fill infrastructure gaps. Led by analyst Richard Waugh in 1Q05, the study looks at how organizations use on-demand tools for short- or long-term supply management needs.
 
 

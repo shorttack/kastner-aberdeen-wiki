@@ -11,7 +11,7 @@ vendor: "TPC"
 era: "1995-"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -29,3 +29,4 @@ prescience_obs_count: 1
 ## Top observations
 
 - TPC-D equals decision support — industry theme `[ps=-1]` — [[study-cab199-1-2-0cb163]]
+- The TPC-D decision-support benchmark specification was just being finalized. — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]

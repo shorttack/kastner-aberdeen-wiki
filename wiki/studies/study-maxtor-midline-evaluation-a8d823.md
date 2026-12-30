@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # The Maxtor Midline Storage Project: A Historical Evaluation
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > AI-generated historical evaluation of the Aberdeen Group–Maxtor Corporation midline storage engagement (2002–2004), synthesized from 38 archived studies and 1,042 observations. Assesses the project's significance as the most complete surviving record of analyst-led IT category creation, evaluates the accuracy of its predictions about tiered storage, ILM, SATA adoption, and regulatory compliance drivers, and documents both the successes and the limitations of the category-creation model.
 
 

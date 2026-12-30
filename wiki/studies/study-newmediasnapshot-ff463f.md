@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # New Media Solutions, Inc. — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling New Media Solutions (Avitage), a provider of selling content management and Web conferencing tools that let sales organizations plan, assemble, and deliver multimedia sales programs. It covers company facts, the four Avitage! product components, key partnerships, and target markets.
 
 

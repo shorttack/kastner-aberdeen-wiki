@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Nation's Building News Online for July 21, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A compilation of news briefs covering trends in the digital home, second-home purchasing patterns, young first-time homebuyers, senior housing demand, Douglas County Colorado's housing growth, and political disputes over new building and fire codes in California. Articles are sourced from BusinessWeek, USA Today, Wall Street Journal, Kiplinger's Personal Finance, and the Casper Star-Tribune.
 
 

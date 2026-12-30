@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Gilian Technologies, Incorporated — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Gilian Technologies, a privately held supplier of website content and transaction security solutions. It describes the company's G-Server product using an 'exit-control' approach to prevent website defacement, along with markets served, partnerships, and management team.
 
 

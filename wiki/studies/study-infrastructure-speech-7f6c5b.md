@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # IT Infrastructure: Are We Building Chaos or Cosmos?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 3 scored claims and at least 5 are needed
+
 > This study analyzes IT Infrastructure: Are We Building Chaos or Cosmos? using Aberdeen Group research material and prepared extraction artifacts.
 
 

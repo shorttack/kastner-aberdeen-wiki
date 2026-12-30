@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Biz Travel Flies at Net Speed
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > In the wake of the September 11 terrorist attacks, U.S. companies are turning en masse to video conferencing, teleconferencing, and online meeting technologies as alternatives to business air travel. Stocks of teleconferencing and web-meeting companies such as WebEx, Polycom, and PictureTel surged in the days following the attacks. The article also notes that virtual conferencing was already gaining interest before the attacks as a cost-cutting measure during an economic downturn.
 
 

@@ -11,10 +11,10 @@ sector: "Sales Configuration Software"
 status: "dissolved"
 successor: "unknown"
 years_active: "1990s-2000s"
-occurrence_count: 2
-prescience_max: null
+occurrence_count: 3
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Calico Technology Inc.
@@ -26,3 +26,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Calico Technology's solutions represent some of the best-known electronic commerce solutions in the marketplace. `[ps=4]` — [[study-engaging-customers-the-power-of-electron-ea7e2a]]
+- Calico Technology has pioneered electronic sales solutions for complex products across multiple sales environments, including information to facilitate customer decisions. — [[study-engaging-customers-the-power-of-electron-ea7e2a]]

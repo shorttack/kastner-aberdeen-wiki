@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # CA adds Customs Service pact to services portfolio
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Computer Associates International Inc. won an estimated $37 million five-year services contract with the Customs Service to support CA products including CA-Datacom/DB, CA-Top Secret, and systems management software. The contract, a recompete of a 1991 award, was won competitively. CA's federal services group employs about 200 consultants and the company's support business focuses on its systems management and database product lines.
 
 

@@ -11,10 +11,10 @@ sector: "enterprise-networking"
 status: "acquired"
 successor: "Nortel Networks (1998) -> Avaya (2009, enterprise business)"
 years_active: "1994-1998"
-occurrence_count: 7
+occurrence_count: 10
 prescience_max: 5.0
 prescience_mean: 4.67
-prescience_obs_count: 24
+prescience_obs_count: 25
 ---
 
 # Bay Networks, Inc.
@@ -51,7 +51,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - 5-slot chassis; 16-port 10Base-T; 8-port 10Base-FL; 2-port 100Base-TX switching modules; RISC processors for wire-speed forwarding `[ps=0]` — [[study-1997-bay-networks--switch-node-routing-s-4d9885]]
 - Non-disruptive integration strategy: fits existing network architecture, no reconfiguration of routers or clients required `[ps=0]` — [[study-1997-bay-networks--switch-node-routing-s-4d9885]]
 - Tackles routing performance bottlenecks head-on `[ps=0]` — [[study-aberdeen-1997-aberdeen-group-impacts]]
+- Aberdeen expects StackProbe to be part of a new class of cost-effective solutions using RMON groups and emerging RMON2 application-monitoring capabilities. `[ps=0]` — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]
 - Bay Networks profiled as major internetworking supplier; acquired by Nortel Networks `[ps=0]` — [[study-networ~1-96462b]]
 - High-density access for service providers, telcos, carriers, enterprise networks; modular form in Bay 5000 MSX `[ps=-1]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
 - Stand-alone box for smaller ISPs and enterprise users `[ps=-1]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]
-- Bay Networks positioned to address high-density remote access market with 5399 against Ascend and others `[ps=-1]` — [[study-1997-bay-networks--concentrating-on-remo-06bdd8]]

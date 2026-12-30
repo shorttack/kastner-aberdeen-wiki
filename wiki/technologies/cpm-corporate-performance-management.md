@@ -11,7 +11,7 @@ vendor: "various"
 era: "2000-present"
 lifecycle_at_study: "current"
 lifecycle_current: "active"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges Cognos a logical contender for the leading position in corporate performance management software. — [[study-cognos-charting-the-future-of-analytic-a-efd14b]]

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # alterna Technologies Group: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This vendor snapshot profiles alterna Technologies Group, a provider of financial value chain management (FVCM) solutions for global cash, liquidity, and payment management at multinational companies. It describes alterna's auros and abix products, client base (including GE Capital and Merck & Co.), and key partnerships with firms such as Accenture and KPMG.
 
 

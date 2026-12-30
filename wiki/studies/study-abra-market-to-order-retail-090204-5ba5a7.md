@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Next-Generation Retail — The Post Wal-Mart World
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 5 are needed
+
 > This 2004 retail research agenda describes Aberdeen's planned studies on retail strategy after Wal-Mart's market dominance, covering proactive merchandising, retailer-supplier collaboration, next-generation strategic sourcing, the empowered store, and integrated multichannel selling. It outlines forthcoming research themes rather than presenting results.
 
 

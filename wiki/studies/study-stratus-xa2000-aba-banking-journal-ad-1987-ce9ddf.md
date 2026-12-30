@@ -27,6 +27,11 @@ prescience_obs_count: 3
 # Stratus XA2000 'Once Again, Stratus Catches the Competition With Their Computers Down' — ABA Banking Journal Ad, 1987 (PSK as named contact)
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.33 over 3 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

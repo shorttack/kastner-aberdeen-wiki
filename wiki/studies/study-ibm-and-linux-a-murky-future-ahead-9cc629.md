@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # IBM and Linux: A Murky Future Ahead?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Analysts at the Aberdeen Group question whether IBM can sustain its strategy of promoting Linux across all its eServer platforms over the long term. The report identifies weaknesses including high cross-platform support costs, inconsistent availability of Linux distributions and middleware, and uncertainty for independent software vendors about which platforms to target. The analysis concludes that consistency across platforms is lacking and that IBM's ability to deliver depends heavily on its Linux OS and ISV partners.
 
 

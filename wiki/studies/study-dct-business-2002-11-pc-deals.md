@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Business PC Deals: November 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > For six months, Aberdeen has been publishing our research on consumer desktop PC price-values - the bang for the buck - at www.Aberdeen.com/PCDeals. Now, we are focusing our years of PC research on corporate PCs. Here are our current recommendations for small-medium business desktop PC buyers.
 
 

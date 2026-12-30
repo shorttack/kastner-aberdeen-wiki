@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Gateway Debuts Industry's Only Wireless Connected DVD With Media Center Support
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Gateway announces the ADC-320 Wireless Connected DVD player, the first to support Microsoft Windows XP Media Center Edition 2004 for streaming TV content and digital media over a wireless network. The company also introduces the Gateway Connected Home Theater system (KAS-303), priced at $999.99, which pairs the wireless DVD player with a 6.1 receiver, speakers, and subwoofer for streamed audio and video from a nearby PC. Gateway Power Line networking adapters are also offered at $49.99 for consumers without an existing wireless network.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Compaq Computer Corporation
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling Compaq Computer Corporation's storage business, covering company facts, markets, product lines, partnerships, and key executives.
 
 

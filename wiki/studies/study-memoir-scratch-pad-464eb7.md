@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Memoir Scratch Pad
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Memoir Scratch Pad using Aberdeen Group research material and prepared extraction artifacts.
 
 

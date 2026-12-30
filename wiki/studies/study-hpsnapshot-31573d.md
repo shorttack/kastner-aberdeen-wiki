@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Hewlett-Packard — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Hewlett-Packard's computing and imaging platform business, covering workstations, desktops, notebooks, and Intel-based servers. It includes company facts, markets served, the pending Compaq merger, partnerships, and management (Carleton S. Fiorina, Robert P. Wayman, Richard A. DeMillo).
 
 

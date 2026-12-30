@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Aberdeen Group Company Profile
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This document is a corporate profile of Aberdeen Group itself, describing its leadership team including CEO James Bedard, Tim Minahan, and David Southwick, along with board membership. It is an organizational profile rather than a market or technology research study.
 
 

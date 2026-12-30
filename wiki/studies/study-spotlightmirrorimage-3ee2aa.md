@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Mirror Image Internet
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor spotlight profiling Mirror Image Internet, a privately held managed content delivery and e-commerce services company founded in 1997 and majority-owned by Xcelera (AMEX: XLA). It covers the company's technology partnerships (Cisco Systems, HP, IBM Canada, Microsoft, Oracle, Sun Microsystems, and others), its 2002 acquisition of Buyonet (rebranded RapidBuy Global Commerce), and leadership team.
 
 

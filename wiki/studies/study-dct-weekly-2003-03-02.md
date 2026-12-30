@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # PC Deals Weekly Update: March 2, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Here Today, Gone Tomorrow We do a lot of online shopping in order to bring our PC Deals to you. Unfortunately, we can't be at the console 24x7, which is what really is necessary to keep tabs on this industry. Think airline ticket prices.
 
 

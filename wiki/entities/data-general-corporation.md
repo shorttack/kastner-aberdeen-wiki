@@ -11,10 +11,10 @@ sector: "enterprise-computing"
 status: "acquired"
 successor: "EMC Corporation"
 years_active: "1968-1999"
-occurrence_count: 39
+occurrence_count: 43
 prescience_max: 5.0
 prescience_mean: 3.4
-prescience_obs_count: 62
+prescience_obs_count: 63
 ---
 
 # Data General Corporation
@@ -30,7 +30,7 @@ Data General Corporation, a minicomputer vendor active from 1968 until its acqui
 
 The company faced significant strategic risks regarding its hardware platform, particularly concerning the Motorola 88K chipset, which was identified as approaching end of life in 1994 ([[study-sequent-592620|OBS-023]]). This situation created serious platform continuity risks, forcing Data General to transition to Intel processors ([[study-sequent-592620|OBS-024]]) ([[study-sequent-592620|OBS-025]]). The Motorola 88K was officially declared end of life in January 1998 ([[study-sequent-592620|OBS-025]]). In its competitive approach, Data General utilized a cc-NUMA architecture with Intel quad processors, focusing on buyers in the workstation-to-midrange segment ([[study-sequent-s-numa-q-2000-solutions-77a77c|OBS-014]]).
 
-Data General’s product portfolio included the AViiON line and the CLARiiON storage subsystem. The AViiON 5225 briefly led TPC-A benchmarks but failed to break the $10,000 price-performance barrier ([[study-1992-tpc-benchmarks-vp-745fa1|OBS-012]]) ([[study-tpc2-92-c2a45c|OBS-006]]). The AViiON 4600 achieved a TPC-B result of approximately $102,000 at 39.7-46 tps-B ([[study-aberdeen-dops-tpc-1992-deck-bbe78e|OBS-011]]). Performance benchmarks for other systems included an Intel PentiumPro 200MHz system achieving 1,900-2,000 tpm in TPC-C tests ([[study-aberdeen-1996-hp-9000-enterprise-server-64bit-pa8000|OBS-009]]), and an AViiON 4900 running Oracle7 and WinNT 3.51 supporting 936 users with 4,717 SAPS in an SAP SD benchmark ([[study-sap-r-3-on-wintel-servers-712986|OBS-003]]).
+Data General’s product portfolio included the AViiON line and the CLARiiON storage subsystem. The AViiON 5225 briefly led TPC-A benchmarks but failed to break the $10,000 price-performance barrier ([[study-1992-tpc-benchmarks-vp-745fa1|OBS-012]]) ([[study-1992-tpc-benchmarks-vp-745fa1|OBS-006]]). The AViiON 4600 achieved a TPC-B result of approximately $102,000 at 39.7-46 tps-B ([[study-aberdeen-dops-tpc-1992-deck-bbe78e|OBS-011]]). Performance benchmarks for other systems included an Intel PentiumPro 200MHz system achieving 1,900-2,000 tpm in TPC-C tests ([[study-aberdeen-1996-hp-9000-enterprise-server-64bit-pa8000|OBS-009]]), and an AViiON 4900 running Oracle7 and WinNT 3.51 supporting 936 users with 4,717 SAPS in an SAP SD benchmark ([[study-sap-r-3-on-wintel-servers-712986|OBS-003]]).
 
 The company emphasized high-availability storage solutions for UNIX and NT environments, with CLARiiON integration providing significant high-availability features ([[study-aberdeen-1996-data-general-corporation|OBS-008]]) ([[study-aberdeen-1996-data-general-corporation|OBS-021]]). Data General also promoted a B2SO security architecture featuring three-region compartmentalization for network, administration, and application/data, along with mandatory and role-based access controls ([[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing|OBS-005]]). This integrated platform strategy aimed to offer one-stop shopping for intranet and e-commerce security rather than component assembly ([[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing|OBS-008]]). The admin region specifically prevented administrators from accessing production applications and data ([[study-aberdeen-1996-data-generals-cybershield-security-solutions-advancing|OBS-013]]).
 

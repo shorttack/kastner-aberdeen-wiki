@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # CRYPTOCard Corp.
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Vendor snapshot profiling CRYPTOCard Corp., a two-factor authentication technology provider, covering company facts, markets, products, partnerships, and executives.
 
 

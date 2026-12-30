@@ -11,10 +11,10 @@ vendor: "PeopleSoft"
 era: "1989-"
 lifecycle_at_study: "mature"
 lifecycle_current: "unknown"
-occurrence_count: 1
-prescience_max: 0.0
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 2
 ---
 
 # PeopleSoft HRMS
@@ -24,4 +24,6 @@ prescience_obs_count: 1
 
 ## Top observations
 
+- Aberdeen proposes an Enterprise Solutions Framework that integrates horizontal HRMS and Financials with added point solutions. `[ps=5]` — [[study-abstracts-october-november-1996-ca9eaf]]
 - Surpassed industry expectations in manufacturing; acquired Red Pepper `[ps=0]` — [[study-erppsp~1-31f088]]
+- PeopleSoft had delivered enterprise-capable Finance and Distribution solutions after achieving prominence with its HRMS solution. — [[study-abstracts-october-november-1996-ca9eaf]]

@@ -11,10 +11,10 @@ sector: "information technology hardware"
 status: "operating"
 successor: "Dell Technologies (went private 2013; re-listed 2018 via VMware tracking stock)"
 years_active: "1984-present"
-occurrence_count: 195
+occurrence_count: 197
 prescience_max: 5.0
-prescience_mean: 3.89
-prescience_obs_count: 224
+prescience_mean: 3.88
+prescience_obs_count: 233
 ---
 
 # Dell Computer Corporation
@@ -57,6 +57,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - not core competency `[ps=5]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - Dell's negative cash-conversion-cycle was a late-1990s achievement (41 days 1994 -> negative 18 by FY2000), NOT a 1984 design feature — the legend gets this wrong. `[ps=5]` — [[study-2026-kastner-compaq-dell-pc-clones-split]]
 - powerful Pocket PC 'without breaking the bank' `[ps=5]` — [[study-dct-kastner-wish-list-2002-12]]
+- Aberdeen judges that alliances with Dell’s strategic technology and marketing partners may be key to Dell’s progress. `[ps=5]` — [[study-dell-and-sap-bringing-the-effectiveness-833b11]]
+- Aberdeen advised Dell to continue cultivating ISV relationships so its NT platform would support desired customer applications. `[ps=5]` — [[study-dell-computer-corporation-moving-to-be-a-6c13e5]]
+- Aberdeen expects Dell to remain among the top three NT workstation suppliers to the enterprise, and possibly number one, for many years. `[ps=5]` — [[study-dell-computer-corporation-moving-to-be-a-6c13e5]]
 - Drive a standards-based, low-risk transition to 64-bit via Intel-based ecosystem (DDR2 + PCIe + SATA RAID + EM64T). `[ps=5]` — [[study-dell-precision-workstations-3-581e89]]
 - Three fundamental Dell storage strategies: (1) deliver industry-leading value, (2) drive standards, (3) move high-end functionality downstream `[ps=5]` — [[study-dell-storage-profile-2004]]
 - Superior SCM techniques and ability to quickly pass cost reductions to customer are Dell's key ongoing advantages `[ps=5]` — [[study-dell-storage-profile-2004]]
@@ -64,6 +67,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen research shows obtaining satisfactory performance at less cost is emerging as a major buyer trend — satisfied by new midline products `[ps=5]` — [[study-dell-storage-profile-2004]]
 - Viewing Dell as storage integrator (not OEM) explains its efforts to simplify disk array, tape, and software selection `[ps=5]` — [[study-dell-storage-profile-2004]]
 - Dell chose Windows Storage Server 2003 over proprietary NAS OS to eliminate IT administrator learning curve `[ps=5]` — [[study-dell-storage-profile-2004]]
-- Kastner cites Dell as the canonical example: unit shipments up almost 30% year-over-year, but revenues up only 18% — the revenue treadmill deflation compels hardware vendors onto. `[ps=5]` — [[study-tech-investor-deflation-the-dropping-dol-c85a61]]
-- OptiPlex desktop and Latitude notebook lines retain three-year warranties with NBD on-site service `[ps=5]` — [[study-warranty-week-dell-warranty-policies-kas-0c084d]]
-- Dell is the only vendor capable of thwarting the new HP's total domination of the Wintel marketplace. `[ps=4]` — [[study-09010007-2a8be4]]

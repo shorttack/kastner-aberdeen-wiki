@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group Launches PC Deals, a Free Consumer Guide to the Latest and Best PC Prices
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen Group announces the launch of PC Deals, a free weekly consumer guide providing comparative pricing data and analysis for desktop PCs from six major Intel-architecture brands sold through U.S. retail and online channels. The service covers nine price categories from $550 to above $1,550, applying a price-value methodology to compare processor speed, memory, and hard-disk specifications. PC Deals is an outgrowth of Aberdeen's Digital Consumer Technology practice and is updated each Tuesday.
 
 

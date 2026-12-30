@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # PLM for Small to Mid-Sized Manufacturers: Increasing Product Innovation Value in Smaller Businesses
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > A research preview for a planned 1Q06 Aberdeen survey-based benchmark study, led by analyst Jim Brown, examining how small to mid-sized manufacturers use product lifecycle management (PLM) technology to improve product innovation despite limited resources, citing that best-in-class companies are four times more likely to use PLM technology.
 
 

@@ -27,6 +27,11 @@ prescience_obs_count: 105
 # Chapter 7: Founding Aberdeen Group (1988-1997)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.85 of 5 on 61 scored claims, scored by the earlier method
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.56 over 98 usable obs (4 prefiltered, 3 pending) -> high; 3 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

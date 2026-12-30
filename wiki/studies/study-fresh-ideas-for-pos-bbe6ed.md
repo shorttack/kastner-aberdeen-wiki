@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Fresh Ideas for POS
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > The article profiles Garden Fresh Restaurant Corporation's adoption of Linux across its IT systems, including its search for a Linux-compatible point-of-sale solution. It discusses the broader slow adoption of Linux in the hospitality industry, the SCO Group litigation against Linux, and Linux's growing share of the retail POS market from 6 to 9 percent according to Aberdeen Group. Rich Thomson, executive director of MIS at Garden Fresh, recounts the company's motivations of cost reduction and IT automation.
 
 

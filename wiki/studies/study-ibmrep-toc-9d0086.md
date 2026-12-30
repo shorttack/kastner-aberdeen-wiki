@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # IBM’s Windows 2000 Products and Services: Putting Muscle Behind Enterprise-Ready
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes IBM’s Windows 2000 Products and Services: Putting Muscle Behind Enterprise-Ready using Aberdeen Group research material and prepared extraction artifacts.
 
 

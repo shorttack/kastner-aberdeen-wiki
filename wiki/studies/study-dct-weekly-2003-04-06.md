@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # PC Deals Weekly Update: April 6, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.67 of 5 on 3 scored claims, scored against searched sources
+
 > Feeling like your wallet is lighter than it used to be? Don't rule out being able to afford a new PC. This week, PC Deals displays 20 desktops that are all under $900, and 9 of these come in at under $600.
 
 

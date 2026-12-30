@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # NCR Extends LifeKeeper Clustering to 16 Nodes
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > NCR Corp. releases version 2.0 of its LifeKeeper clustering software for Windows NT, supporting up to 16 nodes and 128 processors across NCR OctaScale boxes. New features include Cascading Recovery for withstanding multiple failures and N-way Failover for flexible server-to-server application failover. The $500-per-server package is compatible with all MSCS APIs and does not require Windows NT Server Enterprise Edition.
 
 

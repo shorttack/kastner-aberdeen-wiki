@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group Sees IT Purchasing Recovery; Research Indicates Spending Decline Has Bottomed Out; CIOs Expected to Regain Power in Purchasing Process
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Aberdeen Group reports that IT spending is showing signs of rebounding, with a survey indicating IT executives plan to increase spending by 3.7% over the next six months, compared to a forecasted decline of 1.4% earlier in the year. The firm expects IT purchasing to gradually recover but not return to double-digit hypergrowth, and anticipates a shift back toward centralized IT decision-making under stronger CIOs. Two Aberdeen InSight reports, IT Purchasing Shows Signs of Stabilizing and IT Purchasing: The View from the End of the Tunnel, are cited as sources.
 
 

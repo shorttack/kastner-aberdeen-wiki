@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Product Lifecycle Collaboration Benchmark: Is PLM Collaboration Delivering on Its Promise?
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned June 2006 Aberdeen survey-based benchmark study, led by VP Jim Brown, examining whether collaboration in product design, supply chain, and project management is improving product innovation and development performance for best-in-class companies.
 
 

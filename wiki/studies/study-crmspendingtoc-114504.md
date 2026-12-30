@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Worldwide CRM Spending: Forecast and Analysis 2001-2005 (November 2001 edition)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A market analysis report from Aberdeen Group providing a forecast and analysis of worldwide customer relationship management (CRM) spending from 2001 through 2005. The report covers key findings including CRM growth trends, the impact of the September 11th tragedies on short-term growth, cultural and legal factors driving or hindering adoption, early adopters abroad, the U.S. as the largest market, the dominance of large ISVs, and the split between license and service-derived CRM revenues. It also includes methodology, assumptions, and definitions.
 
 

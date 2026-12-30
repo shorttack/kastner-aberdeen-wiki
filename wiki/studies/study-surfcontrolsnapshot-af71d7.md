@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # SurfControl, Incorporated
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot profiling SurfControl, Incorporated, a publicly owned security software supplier with more than 400 employees and over 350,000 customers. It covers the company's SuperScout and CyberPatrol Internet content-filtering products, partnerships (Cisco Systems, Check Point, IBM, Microsoft, Trend Micro, Tumbleweed, and others), and leadership team.
 
 

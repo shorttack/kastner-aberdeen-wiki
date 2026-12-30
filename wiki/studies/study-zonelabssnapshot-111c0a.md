@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Zone Labs Incorporated
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A 2003 Aberdeen Group vendor snapshot on Zone Labs Incorporated, maker of the ZoneAlarm Pro and Zone Labs Integrity Internet security products combining distributed firewall, intrusion blocking, and malware protection. It covers the company's markets, extensive list of technology and carrier partnerships (AT&T, Cisco, IBM, Verizon, and others), and executive team.
 
 

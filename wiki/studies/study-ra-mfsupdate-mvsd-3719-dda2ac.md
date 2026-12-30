@@ -26,6 +26,11 @@ prescience_obs_count: 57
 
 # The Mobile Field Service Update: 2007 and Beyond
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > This December 2006 benchmark report finds Best-in-Class field service organizations achieve 17.2% service-driven profit margins, 91.2% SLA compliance, and faster mean time to repair (6.3 hours) compared to industry average and laggard firms. It shows field service automation drove a 9% reduction in mean time to repair and an 18% increase in service revenues, with location-based services topping Best-in-Class technology purchasing intentions.
 
 

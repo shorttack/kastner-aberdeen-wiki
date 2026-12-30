@@ -11,10 +11,10 @@ sector: "enterprise-software-security"
 status: "dissolved"
 successor: "Broadcom Inc. (November 2018); rebranded as CA Technologies then Broadcom Software"
 years_active: "1976-present"
-occurrence_count: 75
+occurrence_count: 90
 prescience_max: 5.0
-prescience_mean: 3.58
-prescience_obs_count: 134
+prescience_mean: 3.68
+prescience_obs_count: 149
 ---
 
 # Computer Associates International (CA Inc.)
@@ -59,7 +59,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - CA ITRM is positioned as the solution for IT-as-business; implies CA will be dominant ITSM vendor `[ps=5]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
 - New CA identity will be validated by customer satisfaction improvement `[ps=5]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
 - CA-Unicenter Internet Commerce Enabled (ICE) exemplifies trend toward enterprise-class systems management of internet computing `[ps=5]` — [[study-aberdeen-1996-computer-telephony-integration]]
+- Aberdeen judges that Ingres provides a complete and flexible platform for developing multi-tier enterprise applications. `[ps=5]` — [[study-computer-associates-ingres-ii-the-platfo-5dad43]]
+- Aberdeen judges that Ingres/DBMS establishes a robust and scalable data-management foundation for the Ingres II family. `[ps=5]` — [[study-computer-associates-ingres-ii-the-platfo-5dad43]]
 - CA Technologies acquired by Broadcom in 2018 for USD 18.9B; systems-management brands dispersed or retired `[ps=5]` — [[study-management-heavies-seek-broader-base-8-723197]]
+- CA users will gain infrastructure support for new applications using the listed Internet, Java, and object standards. `[ps=5]` — [[study-the-music-in-harmony-is-the-synergy-a670b1]]
 - Running IT as unified business is difficult due to diversity of objectives and systems across IT operations, Help Desk, and Accounting `[ps=4]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
 - CA-Ingres is number four in RDBMS and trailing `[ps=4]` — [[study-cab199-1-2-0cb163]]
 - 'Ask for the #1 product by name' branding stage `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
@@ -71,7 +74,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 -  `[ps=4]` — [[study-caunic-ltr98-80140d]]
 -  `[ps=4]` — [[study-caunic-ltr98-80140d]]
 - Customer Lane: 'I've seen they're a little more willing to negotiate contracts. And I've got no complaints about CA support.' `[ps=4]` — [[study-eweek-ca-team-victorious-proxy-fight-200-c424f4]]
-- Long-standing CA reputation problem with customers was substantially reduced by mid-2001. `[ps=4]` — [[study-letter-to-sanjay-kumar-ca-world-2001-d60b1b]]
-- Uninformed press still operating from 'old, bad CA' mindset; Kastner recommends quietly focused PR campaign to mitigate over time. `[ps=4]` — [[study-letter-to-sanjay-kumar-ca-world-2001-d60b1b]]
-- Behind Oracle, Sybase, and Informix; not much of market factor outside installed base; hard to sell as number four `[ps=4]` — [[study-rdbms-for-ibm-powera~1-7a44be]]
-- Unlike Computer Associates and Informix (later Aberdeen clients), no one from Prime ever went to jail for cooking the books. `[ps=4]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
+- Aberdeen expects Computer Associates' Framework move to put enormous pressure on IBM's Tivoli. `[ps=4]` — [[study-july-1997-abstracts-244f1c]]

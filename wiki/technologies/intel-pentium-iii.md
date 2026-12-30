@@ -11,7 +11,7 @@ vendor: "Intel Corporation"
 era: "1999-2003"
 lifecycle_at_study: "production-shipping"
 lifecycle_current: "unknown [REVIEW]"
-occurrence_count: 4
+occurrence_count: 5
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 2
@@ -27,3 +27,4 @@ prescience_obs_count: 2
 - 9.6%/month `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - $368/year `[ps=0]` — [[study-2003-dell-ars-white-paper-53d13d]]
 - These machines include the price cuts and processors from Intel's August announcements, albeit nine weeks after the announcement leaked. — [[study-dct-weekly-2002-10-06]]
+- Intel announced that it planned to embed a unique Processor Serial Number in each Pentium III processor it planned to ship starting in 1999. — [[study-intels-ps-not-personal-enough-36b122]]

@@ -26,6 +26,11 @@ prescience_obs_count: 82
 
 # Endpoint Security Strategies Part I: The Network Access Control Benchmark
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.58 of 5 on 6 scored claims, scored against searched sources
+
 > This November 2006 benchmark report finds most IT organizations have limited or no visibility into the compliance or malware infection state of non-managed PCs connecting to their networks, while Best-in-Class companies maintain high or complete visibility both pre- and post-admission. It outlines a three-stage maturity model for managing endpoint access (visibility, policy definition, and guest access) illustrated by a case example (Canaras Capital Management).
 
 

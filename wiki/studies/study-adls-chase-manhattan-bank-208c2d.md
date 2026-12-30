@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # ADLS Chase Manhattan bank
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes ADLS Chase Manhattan bank using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # AT&T To Reorganize GIS Unit
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > AT&T Global Information Solutions is preparing a restructuring and cost-cutting campaign, including possible layoffs affecting up to 8,000 of its 45,000 workers, after two consecutive quarters of operating losses exceeding $330 million. New chairman and CEO Lars Nyberg is considering several options including exiting some businesses, though AT&T reportedly has no plans to divest the computer company. The unit had eked out only $2 million in operating income in 1994 on revenue of $8.46 billion and posted a $189 million loss in the second quarter of 1995.
 
 

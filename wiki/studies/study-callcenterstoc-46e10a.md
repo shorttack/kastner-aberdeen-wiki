@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # What Works: Ten Significant Implementations in CRM: Customer Call and Contact Centers
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes What Works: Ten Significant Implementations in CRM: Customer Call and Contact Centers using Aberdeen Group research material and prepared extraction artifacts.
 
 

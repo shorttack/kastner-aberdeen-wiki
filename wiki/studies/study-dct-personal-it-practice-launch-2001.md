@@ -27,6 +27,11 @@ prescience_obs_count: 23
 # Personal Information Technology — Aberdeen Practice Launch
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.38 of 5 on 8 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.87 over 23 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].

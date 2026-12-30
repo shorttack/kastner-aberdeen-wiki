@@ -11,10 +11,10 @@ vendor: "Various"
 era: "1990s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "dominant"
-occurrence_count: 1
-prescience_max: -1.0
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 2
+prescience_obs_count: 3
 ---
 
 # Enterprise Business Application (EBA)
@@ -24,5 +24,7 @@ prescience_obs_count: 2
 
 ## Top observations
 
+- Aberdeen finds that competition among leading EBA suppliers is becoming more intense. `[ps=5]` — [[study-july-1997-abstracts-244f1c]]
 - Enterprise Business Application systems will facilitate inter-operation of businesses and creation of virtual enterprises `[ps=-1]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
 - SAP Oracle i2 Manugistics and others dominated; supply chain management became standard enterprise application category `[ps=-1]` — [[study-1997-object-technology-meets-demand-mana-551c84]]
+- Aberdeen judges that Baan leads the leading enterprise application suppliers in vertical-industry innovation. — [[study-july-1997-abstracts-244f1c]]

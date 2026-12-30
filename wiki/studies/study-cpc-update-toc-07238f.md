@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Beating the Competition with Collaborative Product Commerce
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Beating the Competition with Collaborative Product Commerce using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Cheaper PDAs tempt buyers
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > An analysis of how Dell and ViewSonic are driving down the cost of Pocket PC devices, with Dell expected to release two models at $199 and $299. The article notes that slow PDA shipment growth of nine percent is partly due to high prices and economic conditions, and that lower pricing could re-energise the enterprise PDA market. It also discusses barriers to adoption such as device management, security, and the choice between PDAs, hybrid devices, and Tablet PCs.
 
 

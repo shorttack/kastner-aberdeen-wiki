@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # PC Deals Weekly Update: August 10, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.17 of 5 on 3 scored claims, scored against searched sources
+
 > This week launched the back-to-school season deals we've been expecting. Ads from Best Buy, Circuit City, Staples, CompUSA, and HP appeared in the Boston Globe. Not surprisingly, Best Buy and Circuit City led the pack with the most numerous and best priced offers.
 
 

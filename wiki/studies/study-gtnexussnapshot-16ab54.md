@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # GT Nexus — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling GT Nexus, a provider of global logistics and supply chain management solutions with emphasis on ocean transportation. It describes the GT Nexus Network and Private Logistics Network models, financial highlights, management, key partnerships, and core functionality across planning, orders, and execution.
 
 

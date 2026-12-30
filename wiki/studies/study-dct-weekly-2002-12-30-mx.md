@@ -26,6 +26,11 @@ prescience_obs_count: 6
 
 # PC Deals Weekly Update: December 30, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** low, average 2.83 of 5 on 3 scored claims, scored against searched sources
+
 > Holiday 2002 PC sales yield lowest rate of growth in decades. Post-Christmas price cuts did not materialize as expected. HP 573n price jumped from $900 at Staples last week to $1,418 at HP Online. PCs are not flying off the shelves; retailers resist price decreases. Dell, eMachines, and Compaq are the best deals of the week. Gateway prices stagnant but impressive flat-screen monitor pricing.
 
 

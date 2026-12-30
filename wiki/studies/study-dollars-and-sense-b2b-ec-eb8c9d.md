@@ -27,6 +27,11 @@ prescience_obs_count: 25
 # The Dollars and Sense of the New Electronic Commerce: Business-to-Business Electronic Commerce in Transition
 
 
+## Overall prescience
+
+- **Overall verdict:** high, average 4.43 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.40 over 25 usable obs (0 prefiltered, 0 pending) -> medium [high>=3.5, medium>=2.0].

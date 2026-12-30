@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # PC Deals Weekly Update: May 11, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Drastic price reductions on high-end Intel P4 processors. Dell 4550 with P4 2.8 GHz and monitor under $1,200. Best Buy HP bundle with P4 HT 3.06 GHz, 17-inch monitor, and printer for $1,280 — triple-checked as exceptional value. Dell Dimension 8300 with new P4 3.0 GHz (faster than 3.06 GHz HT) just under $1,600 with 15-inch LCD. Most manufacturers have not yet dropped 3.06 GHz below $1,600.
 
 

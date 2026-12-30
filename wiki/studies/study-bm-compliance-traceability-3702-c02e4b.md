@@ -26,6 +26,11 @@ prescience_obs_count: 37
 
 # Compliance and Traceability in Regulated Industries Benchmark Report
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.38 of 5 on 4 scored claims, scored against searched sources
+
 > This December 2006 benchmark report examines how manufacturers in regulated industries use compliance and traceability programs as a competitive advantage rather than merely a cost of doing business. Key findings show 93% of manufacturers relying on manual processes failed to achieve Best-in-Class status, while 73% of Best-in-Class manufacturers integrated compliance and traceability solutions with other enterprise applications.
 
 

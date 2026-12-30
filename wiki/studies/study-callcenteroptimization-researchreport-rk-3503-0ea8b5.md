@@ -26,6 +26,11 @@ prescience_obs_count: 52
 
 # The Contact Center as a Profit Center: Optimizing a Self-Service Contact Center With Speech, VoIP, Data Integration and Performance Analytics
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.12 of 5 on 8 scored claims, scored against searched sources
+
 > September 2006 benchmark report examining how contact centers use speech technology, VoIP, data integration, and performance analytics to shift from a cost center to a profit center. Uses Aberdeen's PACE framework with survey-based findings on best-in-class self-service practices.
 
 

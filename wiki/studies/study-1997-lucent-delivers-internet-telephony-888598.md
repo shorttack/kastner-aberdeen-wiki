@@ -26,6 +26,11 @@ prescience_obs_count: 18
 
 # Lucent Delivers Internet Telephony and Carrier-Grade Scale with Internet Telephony Server SP
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.88 of 5 on 8 scored claims, scored against searched sources
+
 > Aberdeen evaluates Lucent's Internet Telephony Server SP as first scalable carrier-grade turnkey VoIP gateway platform. Study covers elemedia voice compression POTS-to-POTS capability service provider market opportunity and Lucent's advantage in large-scale implementation over competitors.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Apple Makes Its Case for Security
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Apple executives respond to criticism over poor communication about OS X security updates, with director of Mac OS X product marketing Ken Bereskin acknowledging feedback and describing improvements to update descriptions. Bereskin cites that only 3 percent of Apple's 44 security updates since 2001 were classified critical, compared to 65 percent of Microsoft's 78 updates in the same period. Independent analysts and a government systems administrator are quoted agreeing that OS X's Unix BSD core makes it more secure than Windows.
 
 

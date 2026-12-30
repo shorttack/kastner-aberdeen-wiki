@@ -26,6 +26,11 @@ prescience_obs_count: 57
 
 # The Real Cost of Enterprise Wireless Mobility
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.30 of 5 on 10 scored claims, scored against searched sources
+
 > A benchmark report finding that managing wireless services and devices costs enterprises nearly ten times more than managing wireline, based on an Aberdeen survey. It covers key findings on wireless program maturity, proactive expense management, and device growth, and provides recommendations such as migrating to corporate-liable contracts, gaining specialized expertise, and implementing lifecycle management technology.
 
 

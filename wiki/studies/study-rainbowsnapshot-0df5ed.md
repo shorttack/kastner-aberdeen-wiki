@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Rainbow Technologies — Company and Product Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This vendor snapshot profiles Rainbow Technologies, a publicly held eSecurity company with 550 employees and Q1 2002 revenue of $33.0 million, describing its business segments (eSecurity products, Secure Communications, Spectria) and products such as CryptoSwift, iKey, NetSwift, and Sentinel. It lists key executives (Walter Straub, Patrick Fevery, and others) and references related Aberdeen research on Rainbow's e-commerce transaction acceleration.
 
 

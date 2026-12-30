@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Pragmatech Software, Inc.: Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling Pragmatech Software, Inc., a proposal automation and RFP-response software provider founded in 1994 and based in Amherst, NH, with more than 1,800 active customers. It covers company facts, markets served, products (including The RFP Machine and Proposal Express), key partnerships, and executive team.
 
 

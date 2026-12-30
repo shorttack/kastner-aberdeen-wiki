@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: June 15, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Post-Father's Day lull analysis: deals dwindling as back-to-school season approaches. Kastner recommends circuitcity.com for clearance HP, Sony, and eMachines models; notes HP's new flat-panel monitors and compact peripherals under $300.
 
 

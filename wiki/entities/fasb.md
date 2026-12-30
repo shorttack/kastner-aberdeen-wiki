@@ -11,7 +11,7 @@ sector: "accounting / finance"
 status: "active"
 successor: ""
 years_active: "1973-present"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: -1.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -25,3 +25,4 @@ prescience_obs_count: 1
 ## Top observations
 
 - y2k_costs_must_be_expensed_not_capitalized `[ps=-1]` — [[study-aberdeen-1996-as400-year-2000-ibm-leading-users]]
+- Aberdeen reports that FASB is likely to require publicly traded companies to expense Year 2000 modification and repair costs, while replacement systems may be treated as capital expenses. — [[study-aberdeen-1996-enterprise-executives-year-2000-solution]]

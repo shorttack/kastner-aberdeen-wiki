@@ -27,6 +27,11 @@ prescience_obs_count: 77
 # Chapter 2: The Physics of the Machine (1969–1972)
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, set by hand
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** medium — 3y Rule A: mean=3.44 over 73 usable obs (0 prefiltered, 4 pending) -> medium; 4 obs still pending (verdict may shift) [high>=3.5, medium>=2.0].

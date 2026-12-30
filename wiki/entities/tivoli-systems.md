@@ -11,10 +11,10 @@ sector: "Enterprise Systems Management"
 status: "Deferred Review"
 successor: "IBM (1996, brand retired 2013)"
 years_active: "1988-present"
-occurrence_count: 14
+occurrence_count: 17
 prescience_max: 5.0
-prescience_mean: 3.94
-prescience_obs_count: 34
+prescience_mean: 3.9
+prescience_obs_count: 35
 ---
 
 # Tivoli Systems Inc. (formerly Software Artistry)
@@ -50,6 +50,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Tivoli has minds and hearts of ISVs, system platform suppliers, packaged application suppliers; where ISVs go, so goes the enterprise `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
 - Parallel Tivoli move toward simpler variants `[ps=4]` — [[study-management-heavies-seek-broader-base-8-723197]]
 - IBM retired Tivoli brand ~2013; products merged into IBM portfolio `[ps=4]` — [[study-management-heavies-seek-broader-base-8-723197]]
+- Aberdeen advises IS executives responsible for protecting enterprise information assets to evaluate TME 10 Security Management. `[ps=3.5]` — [[study-february-march-1997-abstracts-01c9e3]]
 - Aberdeen highly recommends TME 10 NetView for managers evaluating cost-effective robust scalable NT management options; leadership role in market `[ps=3.5]` — [[study-powerful-network-management-4cb125]]
 - TME 10 SM will serve as cornerstone for integrating security components; IS decision makers can depend on it for managing security through IT transitions `[ps=3]` — [[study-1997-tme-10-security-management-8178c6]]
 - Partner Exchange (TPE) program with 12+ security ISV partners to integrate point solutions: Axent; Cybersafe; Checkpoint Software; Cygnus; Dynasoft; Haystack Labs; IBM; ICL; ISS; Mergent; Memco; Trusted Information Systems `[ps=0]` — [[study-1997-tme-10-security-management-8178c6]]
@@ -62,4 +63,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Informix-OnLine 8.0 merges admin with Tivoli network management via SNMP `[ps=-1]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - Plans to add ACF2/TOP SECRET on mainframe; Oracle/Informix/Sybase databases; OS/2; DCE; web servers; smart card/public-key authentication; SSO; secure commerce `[ps=-1]` — [[study-1997-tme-10-security-management-8178c6]]
 - TMF manages 18+ platform operating environments including Unix variants, Windows NT, NetWare, MVS, OS/400, OS/2, DOS `[ps=-1]` — [[study-aberdeen-1996-ibm-tivoli]]
-- IBM Tivoli became a multi-billion dollar franchise; Tivoli brand active 20+ years after acquisition; IBM Tivoli Monitoring still referenced in IBM bulletins as of 2024-2026 `[ps=-1]` — [[study-aberdeen-1996-ibm-tivoli]]

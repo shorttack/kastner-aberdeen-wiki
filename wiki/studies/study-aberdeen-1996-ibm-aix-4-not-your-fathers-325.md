@@ -27,6 +27,11 @@ prescience_obs_count: 22
 # The New IBM AIX 4: Not Your Father's 3.2.5
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.40 of 5 on 5 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.82 over 22 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].
@@ -75,3 +80,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-016] AIX 4 became the dominant AIX version through the late 1990s; IBM released AIX 5L in 2001 evolving the platform further `[ps=-1]`
 - [OBS-018] IBM RS/6000 SMP models became mainstream by 1997-98; AIX 4's SMP support proved essential for enterprise adoption `[ps=-1]`
 - [OBS-022] 1996 RDBMS vendors expect SMP and AIX 4 compatibility as table-stakes for enterprise deployments `[ps=-1]`
+- [OBS-023] IBM froze AIX 3.2.5 in 1995, ending its ongoing stream of fixes.
+- [OBS-024] Aberdeen judges that upgrading hardware and systems software simultaneously is a high-risk way to manage a production environment.
+- [OBS-025] IS managers should not introduce new platforms and systems software simultaneously into production environments.

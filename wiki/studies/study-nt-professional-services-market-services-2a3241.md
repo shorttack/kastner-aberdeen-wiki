@@ -26,6 +26,11 @@ prescience_obs_count: 10
 
 # NT Professional Services: Market, Services and Suppliers
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.31 of 5 on 8 scored claims, scored against searched sources
+
 > An Aberdeen Group slide deck surveying the Microsoft NT marketplace circa 1998, covering NT strengths and weaknesses (scalability, stability, systems management, storage management, security), market projections through 2001, and the landscape of professional services suppliers. It categorizes suppliers into four groups—OEMs, Independent Professional Services Providers, Software Solutions Providers, and Resellers—and evaluates each by capability and market role. The deck concludes that NT has enterprise-level shortcomings but that intimate NT knowledge is essential and typically must be sourced externally.
 
 

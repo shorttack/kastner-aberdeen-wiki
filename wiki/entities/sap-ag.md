@@ -11,10 +11,10 @@ sector: "enterprise-resource-planning"
 status: "active (renamed SAP SE)"
 successor: "SAP SE (2014 rebranding)"
 years_active: "1972-present"
-occurrence_count: 105
+occurrence_count: 119
 prescience_max: 5.0
-prescience_mean: 4.2
-prescience_obs_count: 167
+prescience_mean: 4.07
+prescience_obs_count: 179
 ---
 
 # SAP AG (later SAP SE)
@@ -62,10 +62,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Kastner read SAP's database dependency on Oracle as a convenience to optimize; SAP read the same dependency as a strategic vulnerability to eliminate — he underweighted how badly SAP wanted independence. `[ps=5]` — [[study-2026-kastner-sap-r3-hana-longitudinal]]
 - Common ASAP methodology enables parallel implementations across geographic/LOB boundaries `[ps=5]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - Companies completing ASAP Phase 1 will need far fewer external resources for subsequent ASAP phases `[ps=5]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
+- Aberdeen advises organizations to assess business-change needs, readiness for R/3 best practices, and internal skills early and honestly. `[ps=5]` — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]
 - NetWeaver eliminates much of the EAI cost that accompanied the predecessor architecture. `[ps=5]` — [[study-dell-sap-v6-d08820]]
 - Wintel confirmed as viable enterprise platform for mid-range SAP; organizations should evaluate for deployments under 500 users `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
 - SAP AG acquired Sybase in 2010 for approximately $5.8 billion, integrating Sybase ASE / IQ / Replication Server / mobile platform into SAP's product line — ironic outcome to the 1996 database-certification feud. `[ps=5]` — [[study-sap-sybase-face-off-f2612e]]
 - Barriers to entry for Financials, HR, and high-end manufacturing (SAP) are huge `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
 - Distribute SAP R/3 to $100M manufacturers; high barrier but large opportunity `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
 - Inert model of re-engineer-then-implement being replaced by smaller continuous technology-enabled changes `[ps=4]` — [[study-1997-teamsap-a3591b]]
-- SAP is 'Once and Future King' — not ready to cede ERP market hegemony `[ps=4]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]

@@ -27,6 +27,11 @@ prescience_obs_count: 11
 # Silicon Graphics Origin Servers: A Highly Scalable Product With Potential For The Enterprise
 
 
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.73 over 11 usable obs (0 prefiltered, 0 pending) -> high [high>=3.5, medium>=2.0].
@@ -64,3 +69,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [OBS-007] SGI filed Chapter 11 bankruptcy in May 2006; failed to overcome workstation-culture and enterprise support barriers; commodity Linux/Intel clusters displaced high-end Unix workstations `[ps=-1]`
 - [OBS-009] Recent barnburner TPC-C benchmark result cited as proof of commercial-scale performance `[ps=-1]`
 - [OBS-011] SGI recognizing increasing shift from technical/workstation revenues to commercial revenues; beginning enterprise push `[ps=-1]`
+- [OBS-012] Aberdeen estimates that Fortune-1000 enterprises implemented hundreds of databases of at least 100 gigabytes over the preceding 2 ½ years, with many growing 6-7 times every 18 months.
+- [OBS-013] Aberdeen expects a few enterprise databases to exceed 10 terabytes by the end of 1997.
+- [OBS-014] Initial testing of servers with VLM added suggests a 20-40 times overall performance increase in some situations, depending on the applications.
+- [OBS-015] Tests of high-end VLM/NUMA servers show they can handle 10,000 connected users on one server and backup speeds approaching or surpassing one terabyte per hour.
+- [OBS-016] Aberdeen expects VLM technology to deliver one or even two orders of magnitude of performance increase in some cases, at the cost only of adding main memory.
+- [OBS-017] Silicon Graphics says Origin2000 servers can scale to 128 CPUs and 256 gigabytes of memory, with attached RAID storage up to 74 terabytes overall.
+- [OBS-018] Silicon Graphics reports that a full Origin2000 configuration with Fibre Channel connections can provide sustained I/O and interconnect bandwidth up to 80 gigabytes per second and sustained memory bandwidth up to 40 gigabytes per second.
+- [OBS-019] Silicon Graphics achieved 25,309.20 tpmC on an Origin2000 with Informix-OnLine Dynamic Server 7.3, at a price-performance of $139.04 per tpmC.
+- [OBS-020] As of April 30, 1997, Silicon Graphics’ TPC-C OLTP result was the highest among non-clustered solutions and ranked second among all TPC-C results.
+- [OBS-021] A benchmark on a 1.0265 terabyte Oracle database reported 1.5 terabytes per hour offline backup and 1.1 terabytes per hour online backup while running 4500 transactions per minute.
+- [OBS-022] Users report that Silicon Graphics servers are not highly visible to IS, and that commercial database applications are scarce.
+- [OBS-023] Users report that when performance is the key criterion and IS buyers consider Silicon Graphics, its servers have an excellent chance of selection.
+- [OBS-024] Aberdeen judges that Silicon Graphics’ commercial packaging, ease of use, and administrative tools are not yet leaders, despite the possibility of assembling solutions with third-party software.
+- [OBS-025] Users describe Silicon Graphics service and support staff as intelligent, enthusiastic, and responsive, while noting that they lack adequate knowledge of business users and issues.

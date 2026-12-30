@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # PC Deals Weekly Update: March 16, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.67 of 5 on 3 scored claims, scored against searched sources
+
 > Intel Centrino wireless notebook platform launches as hot industry topic. Kastner recommends consumers wait for supply to build before expecting deals. Dell SMB site offers Dimension 4550 with P4 2.66 GHz and 17-inch CRT for $888 including shipping — Dell's first winning configuration at $900 price point in months. CompUSA features wireless networking bundle add-on deal and Viewsonic 19-inch LCD monitor at $699.97.
 
 

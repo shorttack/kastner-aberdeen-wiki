@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Silverpop
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This is an Aberdeen Group vendor snapshot (dated December 10, 2002) profiling Silverpop, a provider of permission-based e-mail marketing and customer communication management solutions. It covers the Silverpop Dynamic Messaging (SDM) platform, leadership team (including CEO Bill Nussey), customers (The Bombay Company, Internet Security Systems, Kimberly-Clark, McKesson, MoMA, Weather.com), and company financial/founding details.
 
 

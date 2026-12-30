@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # E-Procurement Head-to-Head: Oracle & SAP vs. Ariba vs. BIC
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.20 of 5 on 5 scored claims, scored by the earlier method
+
 > December 22, 2006 research brief comparing e-procurement offerings from Oracle and SAP versus Ariba and BIC, with supporting data and comparison tables. Authored by Vance Checketts, Channel Director, Global Supply Management.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell Mixes Business with Pleasure
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell, then the world's largest computer manufacturer by revenue at $38.2 billion, announces its expansion into consumer electronics with a line of roughly 30 home-electronics products including high-definition TVs, gaming systems, and software. The article covers the launch of the Dell Music Store, a 32-page Dell Beyond catalog, and Dell's integrated marketing strategy that positions the PC as the center of the digital home. Industry analysts and competitors including Crutchfield offer commentary on the strategic implications of Dell's entry into the consumer electronics market.
 
 

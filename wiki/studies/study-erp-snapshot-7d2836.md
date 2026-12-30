@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # ERP Research Channel 2007 Calendar
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Research agenda outlining Aberdeen's 2007 ERP research calendar, previewing planned studies including benchmarking the financial value of ERP, ERP's role in globalization, the order-to-cash cycle, intelligent CPM, ERP in manufacturing, ERP in the mid-market, and integration of back-office applications with desktop productivity tools.
 
 

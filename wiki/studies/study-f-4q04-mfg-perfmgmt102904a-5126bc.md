@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Manufacturing Performance Management Strategies
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview outlining a planned Aberdeen benchmark study assessing manufacturing technology usage — including constraint-based planning/scheduling, plant profit maximization tools, and RFID — against a manufacturing maturity model. It describes the research approach, target audience, and time frame (4Q04), led by analyst Chris Jones.
 
 

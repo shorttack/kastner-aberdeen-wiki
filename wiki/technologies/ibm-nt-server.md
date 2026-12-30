@@ -24,4 +24,3 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- IBM sold x86/Netfinity server business to Lenovo in 2005 for $1.75 billion; IBM exited commodity server market — [[study-ncr-bringing-highly-available-nt-ecb055]]

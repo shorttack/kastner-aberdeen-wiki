@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # HP Reinvented
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Discusses Hewlett-Packard's strategy and challenges following its $18.67 billion acquisition of Compaq, including plans to integrate Compaq's Tru64 clustering into HP-UX, shift toward Intel Itanium chips, and expand in storage and services. The article covers the eight-month proxy fight, the product road map issued on day one, and reactions from analysts and customers including the Pittsburgh Supercomputing Center and Fox Broadcasting. It also examines HP's competitive position against Dell in the commodity PC market and against EMC and IBM in storage.
 
 

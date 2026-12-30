@@ -11,7 +11,7 @@ sector: "technology research and advisory"
 status: "unknown"
 successor: "unknown"
 years_active: "1990s-present"
-occurrence_count: 9
+occurrence_count: 10
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 4
@@ -20,6 +20,10 @@ prescience_obs_count: 4
 # Wayne Kernochan
 
 > Aberdeen Group Category Creator: Platform Infrastructure (PI) — credited by Peter S. Kastner. Coordinator, Platform Infrastructure practice, Aberdeen Group January 2000. Authored the two surviving versions of the Platform Infrastructure practice definition. PI thesis articulates that infrastructure must deliver scalability, flexibility, Web robustness, ever-increasing workloads, and rapid online upgradeability for 'Internet time' — a 2000-vintage statement of cloud-native principles
+>
+> [Aberdeen biography, from its web pages of 1997-1999] Wayne Kernochan was Vice President, Commercial Systems Research at Aberdeen in 1997 and Senior Vice President in 1998 and 1999. He focused on distributed, open relational database systems (DORSs), client-server application development environments (CADEs), middleware, operating system technologies including clustering and symmetric multiprocessing, and related areas. His work included competitive analyses, marketing and channel strategy advice, and identifying market opportunities. He examined Internet architecture and Universal Servers, high-end and Internet development toolsets, network computing architectures, and NUMA-Q server architectures. He helped a major insurance company reduce the costs of its desktop-environment strategy and assisted major computer companies with the visibility and marketing coordination of network computing initiatives. He produced updated DORS and CADE Buying Guides annually. His listed publications included “Internet Architecture: Prescription For Success,” “Universal Servers: RDBMS Technology For The Next Decade,” “Moving Effectively To Next-Generation Client-Server Development,” and “Silicon Graphics And Oracle’s New Backup/Restore Technology.” He earned a BA cum laude in Government from Harvard University, an MS in Computer Science from Cornell University, and an MBA from Sloan School of Management at Massachusetts Institute of Technology. Source: https://web.archive.org/web/19970112013120/http://www.aberdeen.com:80/webbios/wayne.htm ; https://web.archive.org/web/19980131060435/http://www.aberdeen.com:80/company/webbios/wayne.htm ; https://web.archive.org/web/19991002044338/http://aberdeen.com:80/ab_company/bios/kernochan.htm
+>
+> [merged from analyst-kernochan-wayne] Memory Database Technology: a Catalyst for 64-bit Computing|Kernochan, Wayne|Profile|| |Nov-98|Sun Enters Applications Service Market Su
 
 
 ## Summary

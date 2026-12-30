@@ -11,10 +11,10 @@ sector: "Enterprise Software / e-Procurement"
 status: "dissolved"
 successor: "Perfect Commerce (acquired 2006) → Proactis (2017)"
 years_active: "1994-2004"
-occurrence_count: 7
-prescience_max: 3.0
+occurrence_count: 8
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 7
+prescience_obs_count: 8
 ---
 
 # Commerce One Inc.
@@ -35,6 +35,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Aberdeen finds that Commerce One has set an early pace for suppliers in the business-to-business e-commerce market. `[ps=5]` — [[study-july-1997-abstracts-244f1c]]
 - Commerce One identified as new internet EC marketplace entrant with high growth potential `[ps=3]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
 - Commerce One filed for bankruptcy October 2004; acquired by Perfect Commerce 2006; failed to sustain despite IPO success `[ps=-1]` — [[study-1998-internet-procurement-cdc4a6]]
 - B2B e-marketplace and catalog software provider; launched 5M-product catalog; targeted indirect procurement `[ps=-1]` — [[study-1998-internet-procurement-cdc4a6]]
@@ -42,3 +43,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Commerce One filed for bankruptcy in 2004; BayanTrade model did not scale `[ps=-1]` — [[study-2001-aberdeen-group-recent-publications-psk-2be54d]]
 - Filed for bankruptcy 2004; dissolved — SAP's B2B exchange approach outlasted it `[ps=-1]` — [[study-2001-sap-the-once-and-future-king-fe2827]]
 - Commerce One filed for bankruptcy October 6 2004; patents auctioned for $15.5M `[ps=-1]` — [[study-dollars-and-sense-b2b-ec-eb8c9d]]
+- Commerce Chain supports catalogue search, product configuration, pricing management, and transaction interoperability with enterprise systems. — [[study-july-1997-abstracts-244f1c]]

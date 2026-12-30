@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Letter to Peter Blackmore (Compaq EVP Sales & Services) — Post-9/11 HP-Compaq Merger Follow-up
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
+
 > Short business letter from Peter Kastner to Peter Blackmore at Compaq, written in the immediate aftermath of the September 11, 2001 attacks and the HP-Compaq merger announcement. Follows up on a May 2001 Cambridge meeting on customer communications; transmits seven Aberdeen position papers on the HP-Compaq merger integration and proposes field-sales preparation and education program work for Aberdeen. Captures tone and relationship-management style of the Aberdeen era. Aberdeen-internal employer record.
 
 

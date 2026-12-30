@@ -11,10 +11,10 @@ vendor: "NCSA/IETF standard"
 era: "mid-1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'legacy-supported', 'notes': 'CGI (Common Gateway Interface) is technically functional and still used on some legacy servers, but has largely been replaced by FastCGI, WSGI, and modern server-side frameworks. Still supported by Apache/Nginx but not recommended for new development.', 'source': 'https://blog.apolocloud.net/cgi-common-gateway-interface-the-power/'}"
-occurrence_count: 8
+occurrence_count: 11
 prescience_max: 5.0
-prescience_mean: 4.21
-prescience_obs_count: 12
+prescience_mean: 4.22
+prescience_obs_count: 14
 ---
 
 # Common Gateway Interface (CGI)
@@ -42,12 +42,18 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - moving_to_app_server_partitioning `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - CGI lacks robust transaction processing features necessary to scale without help `[ps=5]` — [[study-aberdeen-1996-progress-software-webspeed-internet]]
 - CGI was displaced by application servers (Java EE, PHP, Rails, Node, etc.) within a decade; Kastner's implicit pointer to limitations of raw CGI was correct. `[ps=5]` — [[study-ca-internet-app-dev-sales-training-1996-48db9c]]
+- Aberdeen advises against using CGI to build scalable, robust applications. `[ps=5]` — [[study-mainframe-software-upgrade-evolution-not-b33b03]]
 - CGI's single-threaded limitations prevent session optimization; browser/server paradigm becomes bottleneck as traffic increases `[ps=4]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - CGI positioned as current server-side scripting standard; implicitly foreshadows need for richer application servers. `[ps=4]` — [[study-ca-internet-app-dev-sales-training-1996-48db9c]]
 - CGI is a single-threaded bottleneck for communicating from web server to applications; must be replaced by multi-threaded alternatives for enterprise BI `[ps=3.5]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
+- Aberdeen judges that CGI-based and proprietary application environments hinder Web sites’ efforts to create a common shared environment across internal and external sites. `[ps=3.5]` — [[study-websphere-proves-ibm-is-in-touch-with-th-7d9fc4]]
 - CGI single-threaded bottleneck must be replaced by multi-threaded alternative for enterprise-scale web BI `[ps=3]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
 - CGI being replaced by ORBs and gateways `[ps=-1]` — [[study-1996-electronic-commerce-25d31b]]
 - CGI is standard mechanism for web servers to communicate with applications; used for on-the-fly HTML translation and report presentation `[ps=-1]` — [[study-aberdeen-1996-iq-software-www-reporting]]
 - CGI single-threaded model will become increasingly inadequate as web traffic grows; bypass architectures required `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - CGI rendered obsolete for high-traffic applications by 2000; FastCGI, mod_perl, servlet containers all bypassed CGI model `[ps=-1]` — [[study-aberdeen-1996-spider-technologies-netdynamics]]
 - SSL security became standard by 1997; CGI replaced by ISAPI/NSAPI and FastCGI by 1997-1998; DHTML/JavaScript addressed browser limitations; all major obstacles resolved within Aberdeen's 1-2 year timeline `[ps=-1]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
+- Netscape and Microsoft offer their own multi-threaded alternatives to CGI. — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
+- Aberdeen judges that CGI uses more CPU time than necessary and adds overhead because it handles transactions as separate request-reply interactions without state between them. — [[study-sirius-the-case-for-web-enablement-by-ma-5b692e]]
+- Aberdeen judges that CGI lacks data-aware interfaces and established TP-monitor scaling features, leaving developers with substantial implementation work. — [[study-sirius-the-case-for-web-enablement-by-ma-5b692e]]
+- Aberdeen reports that ISVs developing Web solutions describe CGI-based applications as server scalability bottlenecks, especially for data access. — [[study-sirius-the-case-for-web-enablement-by-ma-5b692e]]

@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # LURHQ Corporation — Company Snapshot
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A vendor snapshot profiling LURHQ, a privately held provider of 24x7 managed enterprise security monitoring, intrusion detection, and firewall services delivered via its Sherlock Enterprise Security Portal. It covers company facts, markets served, acquisitions (MSSP Knowledge Sentry), and management team.
 
 

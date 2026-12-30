@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Chip Makers No Longer 'Drowning'
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel and AMD report that fourth-quarter 2002 sales are expected to exceed earlier projections, with Intel anticipating revenue of $6.8–7 billion and AMD projecting up to $700 million. Analyst Peter Kastner of Aberdeen Group notes the chipmakers are no longer 'drowning,' though consumer demand for PCs and servers remains uncertain. The revenue improvement is attributed primarily to strong Intel Architecture sales in Asia.
 
 

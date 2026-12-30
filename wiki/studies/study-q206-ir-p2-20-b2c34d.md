@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The Second Annual Invoice Reconciliation and Payment Benchmark Study
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for the second installment of Aberdeen's Invoice Reconciliation and Payment Benchmark series (2Q06), building on prior research from over 700 organizations showing accounts payable process cost reductions of 30-60% through automation. It outlines planned topics including imaging vs. XML approaches, dispute resolution collaboration, and outsourcing's impact on AP process innovation.
 
 

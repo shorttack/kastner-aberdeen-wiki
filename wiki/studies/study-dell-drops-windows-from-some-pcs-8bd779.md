@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Dell Drops Windows From Some PCs
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Dell has begun selling business PCs without Microsoft Windows to certain high-volume business clients, offering the Optiplex GX260, Precision 530, and Precision 340 with a clean hard drive and FreeDOS instead. The move complies with Microsoft's licensing policies requiring an OS to be shipped while meeting customer demand for machines without Windows. Dell also announced it will discontinue its entry-level SmartStep desktop, replacing it with a preconfigured Dimension 2300 LE.
 
 

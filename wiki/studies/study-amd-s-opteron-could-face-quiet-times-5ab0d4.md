@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # AMD's Opteron could face quiet times
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Analysts assess the early prospects of AMD's newly launched Opteron 64-bit chip, noting that its payoff may take years based on the history of previous 64-bit architectures. At the product launch, only IBM offered support among major server manufacturers, while smaller firms Einux and RackSaver announced plans to use the chip. Hewlett-Packard indicated it sees no compelling reason to move from Intel's Itanium to Opteron.
 
 

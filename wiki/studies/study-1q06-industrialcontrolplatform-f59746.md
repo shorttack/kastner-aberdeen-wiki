@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Industrial Control Platforms: Real-Time Foundation for Manufacturing and the Enterprise
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This survey-based benchmark study, led by analysts Mark O'Hearne and Jane Biddle in 1Q06, examines industrial control platforms as real-time infrastructure connecting manufacturing operations with enterprise systems. It benchmarks adoption and integration practices across surveyed organizations.
 
 

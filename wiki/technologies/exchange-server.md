@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "1996-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "active"
-occurrence_count: 8
-prescience_max: 4.0
+occurrence_count: 10
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 6
+prescience_obs_count: 9
 ---
 
 # Microsoft Exchange Server
@@ -43,9 +43,15 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- Aberdeen predicts that companies beginning Exchange migrations will encounter resource and technological roadblocks. `[ps=5]` — [[study-june-1997-abstracts-22a544]]
 - Cannot afford staff time to clean up; new disk cheaper than cleanup labor `[ps=4]` — [[study-timex-ramp-interview-for-maxtor-project-8c1b71]]
 - Endorse Exchange; OpenMail as migration bridge `[ps=3]` — [[study-1997-hewlett-packard’s-strategy-to-surpa-905013]]
 - Exchange Server benchmark; all Internet POP3 and SMTP; workload spread over 24 hours; product not shipping until Q1-1998 `[ps=0]` — [[study-1997-microsoft-nt-scalability-day--the-e-6460e2]]
+- Aberdeen judged that the e-mail system itself did not seem to be the cause of the Organization’s current problems. `[ps=0]` — [[study-case-study-horns-of-a-dilemma-3827d1]]
+- Aberdeen judges Digital Equipment Corporation to have a commanding lead in meeting Fortune 1000 companies' Exchange migration needs. `[ps=0]` — [[study-june-1997-abstracts-22a544]]
 - ~1 TB `[ps=0]` — [[study-timex-ramp-interview-for-maxtor-project-8c1b71]]
 - Microsoft Exchange gradually dominated enterprise email/collaboration; Notes declined to niche `[ps=-1]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]
 - Exchange 2000/2003 substantially improved scalability beyond hundreds-of-user limitation; became dominant enterprise email platform with 400M+ seats; Kastner's scalability concern proved temporary `[ps=-1]` — [[study-1997-microsoft-nt-scalability-day--the-e-6460e2]]
+- Microsoft persuaded key LOB and IS managers to choose Exchange for new desktop users. — [[study-case-study-horns-of-a-dilemma-3827d1]]
+- The Organization had spent $3 million and completed more than half of its migration to Exchange before senior managers halted it for reassessment. — [[study-case-study-horns-of-a-dilemma-3827d1]]
+- Aberdeen reports that a majority of Fortune 1000 companies are testing or have selected Microsoft Exchange. — [[study-june-1997-abstracts-22a544]]

@@ -26,6 +26,11 @@ prescience_obs_count: 8
 
 # PC Deals Weekly Update: July 26, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > As of this week, PC Deals no longer follows pricing on old eMachines, HP, and Compaq desktops because these manufacturers have released new line-ups at prices that compete with the older models. Excellent deals can still be found on these clearance models at websites like www.hpshopping.com, www.pcconnection.com, and www.pcdeals.com. While desktop deals haven't been overly impressive for the past few weeks, we've noticed that prices on computer accessories have been excell...
 
 

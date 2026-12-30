@@ -26,6 +26,11 @@ prescience_obs_count: 2
 
 # Aberdeen Group newsletter, Volume 2, Number 2: June 2000
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Aberdeen Group newsletter, Volume 2, Number 2: June 2000 using Aberdeen Group research material and prepared extraction artifacts.
 
 

@@ -26,6 +26,11 @@ prescience_obs_count: 42
 
 # If Workgroup Collaboration is a Problem, How Are We Going to Collaborate With the World?
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.46 of 5 on 13 scored claims, scored against searched sources
+
 > This Aberdeen Group presentation frames mid-1990s groupware as a rapidly growing market that is about to expand beyond departmental messaging into enterprise, intranet, and internet-enabled collaboration. It mixes market sizing and adoption data with Peter Kastner's guidance on strategy, requirements, best practices, and ROI. The deck also serves as a vendor-facing assessment of Oracle InterOffice as an extensible, server-centric collaboration platform positioned for that transition.
 
 

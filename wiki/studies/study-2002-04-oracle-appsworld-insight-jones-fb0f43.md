@@ -27,6 +27,11 @@ prescience_obs_count: 20
 # A Kinder, Gentler Larry Ellison? Oracle Turns New Face to Its User Community
 
 
+## Overall prescience
+
+- **Overall verdict:** medium, average 4.14 of 5 on 7 scored claims, scored against searched sources
+
+
 ## Short-horizon prescience (3-year / 5-year)
 
 - **3-year verdict:** high — 3y Rule A: mean=3.50 over 20 usable obs -> high [high>=3.5, medium>=2.0]. Recomputed 2026-12-24 after merging copies of this study.

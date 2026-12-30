@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Sun and AMD announce alliance
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Sun Microsystems and Advanced Micro Devices announced a strategic alliance on November 17, under which Sun will begin selling servers using AMD's new Opteron chip as a cheaper alternative to Intel Xeon processors. The alliance is seen as a risky move for Sun, which risks cannibalizing its higher-margin Sparc-based systems, but provides AMD with a significant ally to gain market share. Analysts note the deal could pressure Dell and Hewlett-Packard to offer Opteron-based systems, representing a major shift in the server market.
 
 

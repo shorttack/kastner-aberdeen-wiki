@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: March 16, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Intel's Centrino wireless notebook launch was the hot topic in the industry this week. We covered the launch from the corporate buyer's prospective in a Hot Topic. First, can you help us out?
 
 

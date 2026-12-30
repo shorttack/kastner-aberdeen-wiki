@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # Customer and Private Data Protection Strategies: The Application Security Benchmark
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This research preview/sponsor prospectus (dated September 2006) previews an Aberdeen benchmark study on application security, examining how organizations protect business systems as they become more exposed via SOA and AJAX-based architectures. It outlines the business/security drivers behind application security adoption and describes sponsor benefits (demand creation, market validation, sales acceleration) rather than presenting completed survey results.
 
 

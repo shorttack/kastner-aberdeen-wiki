@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # PC Deals Weekly Update: December 15, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Our secret shoppers say eMachine's and Sony PC are the hot ticket at retail this week. EMachines, a consistent performer in the under-$1000 PC Deals prices bands, wins on - ta, dah - low price, according to store managers. No need for a lot of analysis on that observation, but we'll point out again that PC demand is price elastic, just like the economists tells us.
 
 

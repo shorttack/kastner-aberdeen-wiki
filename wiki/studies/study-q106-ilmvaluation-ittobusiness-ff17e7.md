@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # ILM Valuation & Reality Check: Validating the Alignment Between IT and Business
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 1Q06 Aberdeen survey of IT executives and data managers, led by analyst Alex Adamopoulos, examining how information lifecycle management (ILM) and data management strategies drive alignment between IT and business objectives.
 
 

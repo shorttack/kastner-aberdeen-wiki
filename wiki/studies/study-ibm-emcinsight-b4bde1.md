@@ -26,6 +26,11 @@ prescience_obs_count: 12
 
 # An IBM/EMC Merger Would Be a Win-Win for IBM Customers
 
+
+## Overall prescience
+
+- **Overall verdict:** high, average 4.38 of 5 on 8 scored claims, scored against searched sources
+
 > Aberdeen Group analyzes the potential benefits of a hypothetical merger between IBM and EMC, arguing that combining IBM's broad IT infrastructure integration capabilities with EMC's leading enterprise storage products (Symmetrix) and world-class service would be advantageous for IBM server customers. The report outlines the competitive landscape of the server/storage market, including HP/Compaq, IBM, Sun, and storage-only companies like EMC and HDS, and identifies specific areas where a merged entity could add value, such as DB2 integration with storage, virtualization with network management, and content management. Aberdeen notes it has no evidence a merger is imminent but considers the timing economically realistic given current market valuations.
 
 

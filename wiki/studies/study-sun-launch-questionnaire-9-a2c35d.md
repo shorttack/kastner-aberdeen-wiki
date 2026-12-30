@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # Aberdeen Group Launch Process Questionnaire (Template for Sun Best Practices Study)
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Template questionnaire used by Aberdeen to interview the 5 companies whose responses form Study 8 ('Best Practices in Hardware and Software Industry Product Launch Process'). Contains prompts on launch organization, reporting, lead times (12 task categories), and materials delivery methods (7 methods across 7 material categories). Explicitly names 'Peter Kastner, Executive Vice President, Research at 617 854-5221' as contact of record — significant biographical confirmation of Kastner's Aberdeen title and direct line during 2002.
 
 

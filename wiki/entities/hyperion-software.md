@@ -11,10 +11,10 @@ sector: "enterprise-performance-management"
 status: "acquired"
 successor: "Hyperion Solutions (1998)"
 years_active: "1991-1998"
-occurrence_count: 2
-prescience_max: 3.0
+occurrence_count: 3
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 2
 ---
 
 # Hyperion Software Corporation
@@ -24,4 +24,5 @@ prescience_obs_count: 1
 
 ## Top observations
 
+- Aberdeen believes Hyperion is poised to challenge client-server financial-software competitors for new accounting-management opportunities. `[ps=4]` — [[study-aberdeen-abstracts-2-96-3-96-42cd49]]
 - Strong loyal user base; numerous years of experience; layered architecture using proprietary multidimensional DB for reporting plus RDBMS for accounting/transactional `[ps=3]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]

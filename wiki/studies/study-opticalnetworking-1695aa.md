@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # Shining the Light on Intelligent Optical Networking
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This study analyzes Shining the Light on Intelligent Optical Networking using Aberdeen Group research material and prepared extraction artifacts.
 
 

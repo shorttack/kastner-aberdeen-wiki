@@ -26,6 +26,11 @@ prescience_obs_count: 5
 
 # PC Deals Weekly Update: June 15, 2003
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 2 scored claims and at least 3 are needed
+
 > Not all that much to comment on this week. With Father's Day past, the best deals are dwindling in number. We're not sure whether the normal lull in sales until back-to-school season starts in a month will mean retailers will lower prices or whether there will be fewer deals.
 
 

@@ -11,7 +11,7 @@ vendor: "Microsoft/IODBC"
 era: "1992-present"
 lifecycle_at_study: "active"
 lifecycle_current: "ODBC remains a widely used database connectivity standard"
-occurrence_count: 8
+occurrence_count: 9
 prescience_max: 0.0
 prescience_mean: null
 prescience_obs_count: 3
@@ -42,3 +42,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - standard interface for report-writer connectivity `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - IQ/LiveWeb supports ODBC access to all major RDBMSs including Oracle, Sybase, Informix, DB2 family, Red Brick, Progress `[ps=0]` — [[study-aberdeen-1996-iq-software-www-reporting]]
 - Gateways to data sources vs. ODBC as competing approaches `[ps=-1]` — [[study-software-market-safegu~1-ea7453]]
+- Template Software applications can access data stored in Oracle, Sybase, DB2, Informix, and ODBC-compliant databases. — [[study-template-software-enabling-business-empo-f74233]]

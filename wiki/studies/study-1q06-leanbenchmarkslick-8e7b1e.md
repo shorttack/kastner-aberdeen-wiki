@@ -26,6 +26,11 @@ prescience_obs_count: 3
 
 # 2006 Lean Benchmark Study: The Fast Track to Improving Operational Performance
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, only 1 scored claim and at least 5 are needed
+
 > This benchmark study, led by analyst Jane Biddle in 1Q06, is a follow-up to Aberdeen's 2004 and 2005 Lean studies. It examines Lean manufacturing adoption, citing that 93% of surveyed operations remained paper-based, and benchmarks paths to improved operational performance.
 
 

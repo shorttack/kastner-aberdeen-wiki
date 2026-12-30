@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # iSCSI: What It Will Take to Make It Into the Data Center
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > A research preview for a planned 3Q06 Aberdeen benchmark study, led by analyst Sonia Lelii, examining adoption of the iSCSI storage protocol (ratified as a standard in February 2003) as a lower-cost, less complex alternative to Fibre Channel SANs, and what barriers still impede broader enterprise deployment.
 
 

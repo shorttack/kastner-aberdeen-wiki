@@ -11,10 +11,10 @@ vendor: "Microsoft Corporation"
 era: "1988-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Microsoft SQL Server is actively developed and supported. SQL Server 2022 is the current major release. Mainstream support continues through 2028.', 'source': 'https://learn.microsoft.com/en-us/sql/sql-server/end-of-support/sql-server-end-of-life-overview'}"
-occurrence_count: 20
+occurrence_count: 22
 prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 13
+prescience_obs_count: 16
 ---
 
 # Microsoft SQL Server (Sybase SQLServer)
@@ -43,6 +43,9 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - 6,671 tpmC at $90/tpmC (NT, 4-way, Microsoft SQL Server) `[ps=0]` — [[study-aberdeen-1996-digital-debunks-ntsmp-scalability-myth]]
 - Emerging enterprise RDBMS supplier; included in buying guide `[ps=0]` — [[study-aberdeen-1996-distributed-open-rdbms-buying-guide]]
 - 50% MS SQL Server, 30% Sybase, 10% IBM DB2, 5% Oracle (+ 5% other) `[ps=0]` — [[study-aberdeen-1996-flexiinternational-software-financial-acumen-technology]]
+- Aberdeen judges that the Microsoft solution provided major cost advantages in product licensing and ongoing support. `[ps=0]` — [[study-adps-customer-service-solution-timing-an-b809b4]]
+- Aberdeen identifies administration cost as a major factor in ADP's decision. `[ps=0]` — [[study-adps-customer-service-solution-timing-an-b809b4]]
+- Aberdeen judges that SQL Server, as part of Microsoft BackOffice, had advantages over Oracle given ADP's existing staff and estimates of the effort needed to manage each solution. `[ps=0]` — [[study-adps-customer-service-solution-timing-an-b809b4]]
 - >50% annual revenue growth `[ps=0]` — [[study-dbmspr~1-7c854e]]
 - unknown `[ps=0]` — [[study-informix-dsa-presentation-2-8d5fa3]]
 - Excellent performance on DEC Alpha @ 2,800 tpm_C `[ps=0]` — [[study-inforx95-3-9a45fe]]
@@ -52,3 +55,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Steadily picking up steam at workgroup/department level `[ps=-1]` — [[study-informix-dsa-presentation-2-8d5fa3]]
 - Microsoft entered the database market by inheriting Sybase's product through a 1988 partnership, not by building its own. — [[study-2026-kastner-microsoft-accidental-empire]]
 - By 1994-1995 Microsoft led database suppliers in unit sales, not revenue. Units predicted the later outcome better than revenue did. — [[study-2026-kastner-microsoft-accidental-empire]]
+- ADP chose Microsoft SQL Server rather than Oracle as the database engine for ACCESS. — [[study-adps-customer-service-solution-timing-an-b809b4]]
+- Implementation timing, distributed architecture, platform choices, and application choices influenced ADP's database decision. — [[study-adps-customer-service-solution-timing-an-b809b4]]

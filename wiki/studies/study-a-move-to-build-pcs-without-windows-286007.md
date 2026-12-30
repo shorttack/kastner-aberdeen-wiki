@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # A move to build PCs without Windows
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > The article examines the growing movement to sell personal computers running the open-source Linux operating system instead of Microsoft Windows, led by companies such as Lindows, Dell, and IBM. Michael Robertson of Lindows predicts Linux could capture 10 to 20 percent of the desktop market within a year by offering low-cost or free computers that avoid the cost of Microsoft software. Analysts offer more conservative estimates, and the article notes that Microsoft's brand dominance and consumer switching costs remain significant barriers.
 
 

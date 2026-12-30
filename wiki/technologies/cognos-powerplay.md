@@ -11,7 +11,7 @@ vendor: "Cognos"
 era: "mid-1990s"
 lifecycle_at_study: "mature"
 lifecycle_current: "legacy"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Cognos’s PowerPlay applications server runs on many Unix platforms as well as Windows NT. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Cognos officials said most PowerPlay results are returned in under two seconds. — [[study-cognos-an-architecture-for-business-inte-1243f6]]

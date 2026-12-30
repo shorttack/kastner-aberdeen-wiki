@@ -26,6 +26,11 @@ prescience_obs_count: 11
 
 # PC Deals Weekly Update: December 22, 2002
 
+
+## Overall prescience
+
+- **Overall verdict:** low, average 2.88 of 5 on 4 scored claims, scored against searched sources
+
 > Dell partially reduces recent price hikes but remains far from pre-Thanksgiving levels; pitiful number of retail deals the week before Christmas. Sony's Memory Stick lock-in strategy continues to drive strong sales. Kastner advises waiting until December 26 for post-Christmas bargains. Specific deals from Circuit City, Dell, Best Buy, and Staples covered.
 
 

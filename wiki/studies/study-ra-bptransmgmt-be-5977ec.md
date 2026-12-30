@@ -26,6 +26,11 @@ prescience_obs_count: 34
 
 # Best Practices in Transportation Management: How Companies Are Driving Cost and Service Improvements
 
+
+## Overall prescience
+
+- **Overall verdict:** medium, average 3.80 of 5 on 5 scored claims, scored by the earlier method
+
 > This June 2005 benchmark report profiles seven best-practice leaders (including Ford, Goodyear, LifeWay, Orange Glo, PPG Industries, and Unilever) on their transportation management strategies, technology deployments, and results. It highlights emerging best practices such as carrier collaboration, universal information access, and 360-degree scorecarding alongside established practices like centralized transportation management and self-invoicing.
 
 

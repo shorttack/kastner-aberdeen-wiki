@@ -26,6 +26,11 @@ prescience_obs_count: 0
 
 # H-P plunges on Q1 revenue miss
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > Hewlett-Packard shares fell 15.5 percent to close at their lowest point of the year after the company reported first-quarter revenue of $17.9 billion, missing Wall Street's forecast of $18.47 billion by nearly $600 million. Despite the revenue shortfall, H-P posted a 49 percent increase in net profit to $721 million, aided by cost cutting and the addition of Compaq Computer. CEO Carly Fiorina and CFO Bob O'Connell addressed the weak results, citing a challenging IT spending environment while reaffirming second-quarter profit guidance.
 
 

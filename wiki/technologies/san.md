@@ -11,10 +11,10 @@ vendor: "Industry Standard"
 era: "1990s-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Storage Area Networks remain active in enterprise data centers. Fibre Channel SANs (Gen 7, 64GFC) and iSCSI SANs widely deployed. Market still active though Ethernet-based storage gaining share.', 'source': 'General knowledge'}"
-occurrence_count: 22
+occurrence_count: 24
 prescience_max: 5.0
-prescience_mean: 4.78
-prescience_obs_count: 16
+prescience_mean: 4.8
+prescience_obs_count: 18
 ---
 
 # Storage Area Network (SAN)
@@ -50,10 +50,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen research identifies fabric topology as preferred architecture for storage networking `[ps=5]` — [[study-infiniband-data-center-wp-2002]]
 - Progress continues but much storage remains DAS; IT moves slower than vendors want `[ps=5]` — [[study-maxtor-survey-report-5-20c-0f458e]]
 - SAN consolidation may complicate multi-OS purchasing decisions if IT not operating as utility `[ps=5]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
+- Aberdeen expects business users to move toward accessing most storage over a network. `[ps=5]` — [[study-storagetek-putting-intelligence-and-mana-ba7f76]]
 - Storage integrator not OEM; direct model enables value pass-through `[ps=4]` — [[study-dell-storage-profile-2004]]
 - 1998 is not the year of Fibre Channel or SANs; adoption common by 1999 `[ps=4]` — [[study-storag~1-262bc7]]
 - 31.2% revenue share in open SAN market `[ps=0]` — [[study-2003-storage-trends-what-will-be-hot-in-2003-and-beyond-cd0aeb]]
 - 15.7% year-over-year growth `[ps=0]` — [[study-2003-storage-trends-what-will-be-hot-in-2003-and-beyond-cd0aeb]]
+- StorageTek is putting intelligence and manageability in the storage area network. `[ps=0]` — [[study-aberdeen-group-impacts-eb984a]]
 - 100% SAN (Unix) `[ps=0]` — [[study-state-street-ramp-interview-for-maxtor-p-fa94f8]]
 - Compaq FC SAN for Windows workloads; DAS for Unix/Oracle `[ps=0]` — [[study-timex-ramp-interview-for-maxtor-project-8c1b71]]
 - Surveyed companies (banking finance insurance) have greatest adoption of SAN networks and largest data centers `[ps=-1]` — [[study-01-difranco-report-on-aberdeen-group-res-444a19]]

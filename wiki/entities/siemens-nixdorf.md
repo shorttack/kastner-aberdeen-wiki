@@ -11,10 +11,10 @@ sector: "computer-hardware"
 status: "merged"
 successor: "Fujitsu Siemens Computers (later Fujitsu)"
 years_active: "1990-1999"
-occurrence_count: 2
-prescience_max: null
+occurrence_count: 3
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Siemens Nixdorf Information Systems (SNI)
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen recommends that buyers facing many technology choices strongly consider ComUnity Enterprise Architecture for application development across technologies. `[ps=0]` — [[study-april-march-1997-abstracts-9eb157]]

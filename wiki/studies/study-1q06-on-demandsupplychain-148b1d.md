@@ -26,6 +26,11 @@ prescience_obs_count: 1
 
 # The On-Demand Tipping Point in Supply Chain
 
+
+## Overall prescience
+
+- **Overall verdict:** no rating, no scored claims
+
 > This benchmark report, led by analyst Beth Enslow in 1Q06, examines the growing adoption of on-demand (SaaS-style) supply chain solutions, referencing vendors such as Salesforce.com as examples of the on-demand model reaching a tipping point in supply chain technology.
 
 

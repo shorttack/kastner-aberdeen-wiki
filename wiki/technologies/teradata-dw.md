@@ -11,10 +11,10 @@ vendor: ""
 era: ""
 lifecycle_at_study: "mature"
 lifecycle_current: "active"
-occurrence_count: 7
+occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 2.8
-prescience_obs_count: 17
+prescience_mean: 3.21
+prescience_obs_count: 19
 ---
 
 # Teradata Data Warehouse
@@ -31,7 +31,9 @@ prescience_obs_count: 17
 ## Top observations
 
 - Part of opinion rests on deep strategic use of Teradata by industry-leading companies betting their business on NCR Teradata. `[ps=5]` — [[study-on-computers-tips-good-news-for-ncr-dell-1943c5]]
+- Aberdeen judges Teradata to be a leading high-end database running on Unix. `[ps=5]` — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]
 - Teradata platform expected to remain the leading purpose-built data warehouse for large-scale retail analytics `[ps=4]` — [[study-safeway-damages-report-draft-b502f4]]
+- AT&T GIS was the market leader with the Teradata-based data warehouse. `[ps=3.5]` — [[study-tandems-proven-scalable-data-warehouse-f5da68]]
 - AT&T GIS is the strongest company-wide on DSS issues and has especially deep retail and banking experience, but it is weak elsewhere. `[ps=3]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
 - Mark Hurd courted Randy Mott when Hurd was CEO of NCR; now as HP CEO he enticed Mott to HP — which is why HP will (quietly) become a major Teradata customer. `[ps=1]` — [[study-on-computers-tips-good-news-for-ncr-dell-1943c5]]
 - Prediction: HP will quietly become a major Teradata customer under Hurd/Mott. `[ps=1]` — [[study-on-computers-tips-good-news-for-ncr-dell-1943c5]]
@@ -48,4 +50,3 @@ prescience_obs_count: 17
 - Walmart operated the world's largest Teradata system — Safeway benchmarked its DW ambitions against Walmart and Kroger `[ps=-1]` — [[study-safeway-damages-report-draft-b502f4]]
 - Teradata remains active as independent company in 2025; shifted to cloud (Teradata Vantage) but faces competition from Snowflake and Databricks `[ps=-1]` — [[study-safeway-damages-report-draft-b502f4]]
 - NCR Teradata is a scalable data warehouse engine designed for decision support. — [[study-ncr-deepening-customer-relationships-wit-7ddaa2]]
-- Aberdeen judges Teradata to be a leading high-end database running on Unix. — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]

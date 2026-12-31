@@ -11,10 +11,10 @@ sector: "PC and Enterprise Hardware"
 status: "dissolved"
 successor: "HP (May 2002 merger); brand retired 2013"
 years_active: "1982-2002"
-occurrence_count: 158
+occurrence_count: 161
 prescience_max: 5.0
-prescience_mean: 3.99
-prescience_obs_count: 133
+prescience_mean: 3.97
+prescience_obs_count: 137
 ---
 
 # Compaq Computer Corporation

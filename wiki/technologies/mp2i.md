@@ -12,9 +12,9 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # MP2i
@@ -24,5 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Aberdeen judges MP2i's underlying architecture puts Datastream in a good position to shift to component-based solutions. — [[study-distributed-components-building-blocks-f-35a04b]]
-- Aberdeen judges that Datastream still needs to divide its applications into individual, maintainable, reusable components. — [[study-distributed-components-building-blocks-f-35a04b]]
+- Aberdeen judges MP2i's underlying architecture puts Datastream in a good position to shift to component-based solutions. `[ps=5]` — [[study-distributed-components-building-blocks-f-35a04b]]
+- Aberdeen judges that Datastream still needs to divide its applications into individual, maintainable, reusable components. `[ps=0]` — [[study-distributed-components-building-blocks-f-35a04b]]

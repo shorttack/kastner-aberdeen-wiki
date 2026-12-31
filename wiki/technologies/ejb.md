@@ -13,8 +13,8 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-active"
 occurrence_count: 6
 prescience_max: 5.0
-prescience_mean: 4.33
-prescience_obs_count: 9
+prescience_mean: 4.29
+prescience_obs_count: 10
 ---
 
 # Enterprise JavaBeans (EJB)
@@ -28,6 +28,7 @@ prescience_obs_count: 9
 
 - EJB extends Java with enterprise capabilities for transaction processing, security, robustness, and legacy-system integration. `[ps=5]` — [[study-enterprise-javabeans-a-shark-in-the-prop-6b2330]]
 - Companies evaluating EJB should ensure that it fully leverages open standards and embraces the realities of computing-market convergence. `[ps=5]` — [[study-enterprise-javabeans-a-shark-in-the-prop-6b2330]]
+- Aberdeen judges the emerging EJB/CORBA model less expensive to support and more portable than the straight-CORBA model. `[ps=4]` — [[study-distributed-components-building-blocks-f-35a04b]]
 - Broad initial support from platform suppliers is expected to make EJB a major environment and market for many applications. `[ps=4]` — [[study-enterprise-javabeans-a-shark-in-the-prop-6b2330]]
 - The promise of interoperability between applications from different vendors' EJB systems has not yet been fulfilled. `[ps=4]` — [[study-internet-infrastructure-frameworks-ibm-m-a38e77]]
 - EJB extremely immature but rare supplier alliance forming; Microsoft has large installed base of COM-based apps; developer community clearly favors Microsoft in 1998 `[ps=4]` — [[study-intern~1-45df51]]
@@ -37,7 +38,6 @@ prescience_obs_count: 9
 - Deferred verification. `[ps=0]` — [[study-intern~1-45df51]]
 - The newsletter reports that the latest Java and Enterprise JavaBeans release delivered integration and performance enhancements that dramatically increased Java's use as a platform for mission-critical Web solutions. — [[study-aberdeen-group-newsletter-july-1999-ccce74]]
 - Indus plans to establish business objects wrapped in EJB/CORBA or CORBA for remote access and execution. — [[study-distributed-components-building-blocks-f-35a04b]]
-- Aberdeen judges the emerging EJB/CORBA model less expensive to support and more portable than the straight-CORBA model. — [[study-distributed-components-building-blocks-f-35a04b]]
 - EJB is a distributed, cross-platform, server-side component architecture for the Java platform. — [[study-enterprise-javabeans-a-shark-in-the-prop-6b2330]]
 - EJB enables developers to use enterprise-class services for applications described as scalable, multi-tier, transactional, secure, robust, extensible, and portable. — [[study-enterprise-javabeans-a-shark-in-the-prop-6b2330]]
 - EJB's component architecture supports reusable application systems, faster function development, extensibility, and lower maintenance costs. — [[study-enterprise-javabeans-a-shark-in-the-prop-6b2330]]

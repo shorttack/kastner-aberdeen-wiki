@@ -12,9 +12,9 @@ status: "unknown"
 successor: ""
 years_active: ""
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # RiverSoft Technologies
@@ -24,6 +24,9 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges that RiverSoft’s accurate, current discovery provides the basis for its claim to superior network root-cause analysis. `[ps=5]` — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
+- Aberdeen judges that RiverSoft’s ongoing Dynamic Discovery keeps its network model current and avoids event correlation against an outdated model. `[ps=4]` — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
+- Aberdeen anticipates that Version 3 will make RiverSoft a network-management must-evaluate and merit serious consideration and increased market share. `[ps=2]` — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
 - RiverSoft Technologies designed its solutions for IP networks from its 1997 inception. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
 - RiverSoft Technologies drew on firsthand experience across networks of more than 50 customers when recalibrating its solutions. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
 - RiverSoft Technologies had customers including Band-X, British Airways, Deutsche Bank, Level 3, Sema Corp, Sun, ViaWest, and XO Communications, and OEM agreements with Hewlett-Packard, Intel, and Cisco. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
@@ -39,7 +42,4 @@ prescience_obs_count: 0
 - RiverSoft Technologies says that supporting a new technology or device requires adding a new class rather than reconstructing an application. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
 - RiverSoft Technologies’ discovery process continues after encountering an unidentified device by treating it as a black box. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
 - RiverSoft Technologies bases root-cause analysis on network connectivity rather than signature- and probability-based approaches. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
-- Aberdeen judges that RiverSoft’s accurate, current discovery provides the basis for its claim to superior network root-cause analysis. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
-- Aberdeen judges that RiverSoft’s ongoing Dynamic Discovery keeps its network model current and avoids event correlation against an outdated model. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
 - Aberdeen reports that RiverSoft customers appreciated the solutions’ functionality and ease of use and implementation, as well as the company’s hands-on customer partnership. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]
-- Aberdeen anticipates that Version 3 will make RiverSoft a network-management must-evaluate and merit serious consideration and increased market share. — [[study-riversoft-version-3-a-quiet-revolution-5a9550]]

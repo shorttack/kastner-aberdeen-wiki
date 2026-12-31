@@ -12,9 +12,9 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Impromptu Web Query
@@ -24,5 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges Cognos’s Query-then-Navigate feature a highwater mark for using the Web in query and reporting software. `[ps=3]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
 - Cognos’s browser-based Impromptu Web Query lets users query in business language and navigate related information through automatically created hyperlinks. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
-- Aberdeen judges Cognos’s Query-then-Navigate feature a highwater mark for using the Web in query and reporting software. — [[study-cognos-an-architecture-for-business-inte-1243f6]]

@@ -3,14 +3,14 @@ title: "Internet Archive"
 slug: "collection-Internet-Archive"
 page_type: collection
 tier: 1
-study_count: 346
+study_count: 352
 ---
 
 
 # Internet Archive
 
 
-**346** studies, ~627 entity refs, ~918 tech refs, ~3898 observations.
+**352** studies, ~646 entity refs, ~958 tech refs, ~4085 observations.
 
 
 ```dataview

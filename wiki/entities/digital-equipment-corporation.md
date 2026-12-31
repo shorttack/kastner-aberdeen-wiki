@@ -11,10 +11,10 @@ sector: "computer-hardware-software-services"
 status: "dissolved"
 successor: "Compaq (1998); HP (2002)"
 years_active: "1957-1998"
-occurrence_count: 161
+occurrence_count: 167
 prescience_max: 5.0
-prescience_mean: 3.63
-prescience_obs_count: 535
+prescience_mean: 3.61
+prescience_obs_count: 564
 ---
 
 # Digital Equipment Corporation (DEC)

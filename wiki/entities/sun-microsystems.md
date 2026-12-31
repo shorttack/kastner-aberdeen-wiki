@@ -13,8 +13,8 @@ successor: "Harte-Hanks (2008); Spiceworks Ziff Davis (later)"
 years_active: "1911-present"
 occurrence_count: 155
 prescience_max: 5.0
-prescience_mean: 3.89
-prescience_obs_count: 240
+prescience_mean: 3.9
+prescience_obs_count: 243
 ---
 
 # Sun Microsystems Computer Corporation (SMCC)

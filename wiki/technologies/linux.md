@@ -14,7 +14,7 @@ lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Linux kernel and o
 occurrence_count: 43
 prescience_max: 5.0
 prescience_mean: 4.05
-prescience_obs_count: 81
+prescience_obs_count: 83
 ---
 
 # Linux (Red Hat Advanced Server)
@@ -43,6 +43,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Linux/x86 displaced Solaris/SPARC as enterprise standard; Oracle continued strong Linux support `[ps=5]` — [[study-2003-a-view-of-sun-s-2003-worldwide-analyst-conference-206a10]]
 - Linux will join IBM z/OS and Windows as primary server OSs before end of decade `[ps=5]` — [[study-2003-aberdeen-group-free-research-aberdeen-insights-1-968e18]]
 - Aberdeen says Linux may have a future in the enterprise as a robust, low-cost operating system alternative to Windows NT and Unix. `[ps=5]` — [[study-aberdeengroup-newsletter-june-1999-8159ff]]
+- Linux was described as an operating system primed to become a force in the enterprise. `[ps=5]` — [[study-arcserveit-for-linux-native-information-7abea0]]
 - Rise of Linux as services market driver. `[ps=5]` — [[study-dell-services-kastner-051904-4-87b363]]
 - Growing use of Linux by European government bodies as a 2004 trend `[ps=5]` — [[study-linux-news-software-microsoft-asked-to-c-1a8dc3]]
 - Likely front-runner for e-commerce solutions for small businesses `[ps=5]` — [[study-linuxsme99-574d39]]
@@ -56,4 +57,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - About 80% of these ISVs have migrated their WebSphere Application Server (e.g., Java) applications to System z9. `[ps=4]` — [[study-rb-re-thinking-ibm-mainframe-psk-3052-cec46c]]
 - Linux is the lever for iSeries upgrades `[ps=4]` — [[study-sun-as400-presentation-2002-9d925e]]
 - Aberdeen hired a Linux analyst as soon as Red Hat took off, reflecting the firm’s open-architecture conviction. `[ps=4]` — [[study-volume-1-ch07-founding-aberdeen-1988-1997]]
-- Unix was not technically inferior to Linux; Linux won on licensing economics and community development. `[ps=4]` — [[study-volume-1-ch10-the-long-view-1966-2026]]

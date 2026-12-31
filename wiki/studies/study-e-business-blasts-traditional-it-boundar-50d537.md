@@ -16,12 +16,12 @@ source_file: "https://web.archive.org/web/20000619032243/http://www.cai.com:80/a
 license: "Metadata: CC-BY-4.0. Document: Internet Archive terms of use, research only; copyright remains with its owner"
 importance: "medium"
 relevance: "medium"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "medium"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 5.0
+prescience_mean: 4.14
+prescience_obs_count: 8
 ---
 
 # e-Business Blasts Traditional IT Boundaries: CA Solutions Bridge Network and Web Services Management
@@ -29,7 +29,7 @@ prescience_obs_count: 0
 
 ## Overall prescience
 
-- **Overall verdict:** no rating, no scored claims
+- **Overall verdict:** medium, average 4.14 of 5 on 7 scored claims, scored against searched sources
 
 > The brief argues that e-business makes unified management of networks, applications, and web services essential. It assesses Computer Associates’ Unicenter framework and NetworkIT and MasterIT products, describing their capabilities and concluding that they offer value and efficiencies across heterogeneous environments.
 
@@ -39,11 +39,14 @@ _Published 2000, author **Valerie O’Connell**, type **impact-brief**._
 
 ## Top observations
 
-- [OBS-001] Aberdeen judges that the old idea of the network as the computer had become an outdated way to frame enterprise computing.
-- [OBS-002] Aberdeen expects e-business-driven technology complexity to increase as new technology is introduced.
-- [OBS-003] Aberdeen judges that e-business success requires technology to operate as a cohesive whole at high speed and with reliable availability.
-- [OBS-004] Aberdeen judges that a collection of management point products cannot meet the full challenge of unified e-business management.
-- [OBS-005] Aberdeen judges that a single management approach rarely suits every environment well.
+- [OBS-002] Aberdeen expects e-business-driven technology complexity to increase as new technology is introduced. `[ps=5]`
+- [OBS-003] Aberdeen judges that e-business success requires technology to operate as a cohesive whole at high speed and with reliable availability. `[ps=5]`
+- [OBS-004] Aberdeen judges that a collection of management point products cannot meet the full challenge of unified e-business management. `[ps=5]`
+- [OBS-005] Aberdeen judges that a single management approach rarely suits every environment well. `[ps=5]`
+- [OBS-018] Aberdeen judges that Computer Associates’ experience managing complex, distributed, heterogeneous environments supports its competitive pedigree. `[ps=5]`
+- [OBS-017] Aberdeen judges that the unified management model enabled by the products produces efficiencies across platforms and operating systems. `[ps=3]`
+- [OBS-001] Aberdeen judges that the old idea of the network as the computer had become an outdated way to frame enterprise computing. `[ps=1]`
+- [OBS-016] Aberdeen judges that NetworkIT and MasterIT offer solid value at their price-performance point. `[ps=0]`
 - [OBS-006] Computer Associates’ Unicenter TNG and Unicenter TND bring management of distributed systems, sites, and technologies under one framework.
 - [OBS-007] Computer Associates’ Unicenter TNG and NetworkIT manage network resources according to business priorities while treating new and old technologies as one operation.
 - [OBS-008] Computer Associates’ NetworkIT provides automatic discovery and updated mapping of network devices.
@@ -54,6 +57,3 @@ _Published 2000, author **Valerie O’Connell**, type **impact-brief**._
 - [OBS-013] Computer Associates’ MasterIT includes content verification and management.
 - [OBS-014] Computer Associates’ MasterIT monitors web response from the site visitor’s perspective.
 - [OBS-015] Computer Associates’ NetworkIT and MasterIT manage core e-business infrastructure together or independently of Unicenter TNG.
-- [OBS-016] Aberdeen judges that NetworkIT and MasterIT offer solid value at their price-performance point.
-- [OBS-017] Aberdeen judges that the unified management model enabled by the products produces efficiencies across platforms and operating systems.
-- [OBS-018] Aberdeen judges that Computer Associates’ experience managing complex, distributed, heterogeneous environments supports its competitive pedigree.

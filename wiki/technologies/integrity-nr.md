@@ -11,7 +11,7 @@ vendor: "tandem-computers"
 era: "1990s"
 lifecycle_at_study: "mature"
 lifecycle_current: "[DEFERRED]"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Tandem’s Integrity FT is a fully fault-tolerant SVR4 UNIX server used widely in telecommunications where UNIX and continuous processing are mandatory. — [[study-tandem-launches-new-himalayas-for-1995-dc76f1]]
+- Tandem’s Integrity NR supports merchant RDBMS products from Oracle, Informix, and Sybase. — [[study-tandem-launches-new-himalayas-for-1995-dc76f1]]

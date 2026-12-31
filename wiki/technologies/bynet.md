@@ -12,9 +12,9 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 0.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Bynet
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Aberdeen describes Bynet as a fault-tolerant hardware-and-software interconnect that combines MPP power with SMP simplicity. — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]
+- Aberdeen describes Bynet as a fault-tolerant hardware-and-software interconnect that combines MPP power with SMP simplicity. `[ps=0]` — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]

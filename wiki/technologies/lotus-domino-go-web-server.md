@@ -12,9 +12,9 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 4.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Lotus Domino GO Web Server
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- IBM's Lotus Domino GO Web-application server on System/390 is presented as a way to avoid the clutter and cost of separate, dispersed Web servers. — [[study-ibms-system-390-exchange-central-for-e-b-632667]]
+- IBM's Lotus Domino GO Web-application server on System/390 is presented as a way to avoid the clutter and cost of separate, dispersed Web servers. `[ps=4]` — [[study-ibms-system-390-exchange-central-for-e-b-632667]]

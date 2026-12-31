@@ -12,9 +12,9 @@ era: "1997-1998"
 lifecycle_at_study: "emerging"
 lifecycle_current: "obsolete"
 occurrence_count: 2
-prescience_max: -1.0
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 2
 ---
 
 # BuyerXpert
@@ -24,6 +24,6 @@ prescience_obs_count: 1
 
 ## Top observations
 
+- Aberdeen describes the business-rules processor as separating process rules from underlying software, allowing customer-specific customization and faster response to changing requirements. `[ps=5]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
 - Delivered to early customers; best-of-breed candidate in procurement automation `[ps=-1]` — [[study-aberdeen-1997-actra-commercexpert-internet-commerce]]
 - BuyerXpert enables multi-vendor procurement, while SellerXpert enables a single-vendor online sales channel. — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
-- Aberdeen describes the business-rules processor as separating process rules from underlying software, allowing customer-specific customization and faster response to changing requirements. — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]

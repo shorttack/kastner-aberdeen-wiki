@@ -11,7 +11,7 @@ vendor: ""
 era: ""
 lifecycle_at_study: "evolved"
 lifecycle_current: ""
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: 3.75
 prescience_obs_count: 6
@@ -30,4 +30,5 @@ prescience_obs_count: 6
 - Aurum’s COM-supported component architecture is expected to allow parts of AurumFrontOffice applications and data to be distributed beyond the immediate enterprise. `[ps=3.5]` — [[study-aurum-software-releases-fully-internet-e-c05931]]
 - Aberdeen judges that ActiveSales’ COM-based architecture should provide a scalable, easily deployed SFA environment and support custom applications and third-party solutions built in varied development environments. `[ps=3]` — [[study-moss-micro-inc-a-new-generation-of-enter-2570e1]]
 - Aberdeen expects industry-wide support for Microsoft COM and DCOM to continue to grow, enhancing ActiveSales’ ability to integrate with more products and suppliers. `[ps=1]` — [[study-moss-micro-inc-a-new-generation-of-enter-2570e1]]
+- Affinity Wave 6 supports Microsoft's Component Object Model API natively on OpenVMS to help developers integrate NT and OpenVMS applications using COM communication features. — [[study-affinity-wave-6-riding-the-nt-interopera-8efd3a]]
 - Microsoft COM is a software architectural standard for building distributed applications from discrete software modules or objects and supporting component interoperability. — [[study-moss-micro-inc-a-new-generation-of-enter-2570e1]]

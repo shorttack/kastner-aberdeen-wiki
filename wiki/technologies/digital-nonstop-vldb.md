@@ -11,7 +11,7 @@ vendor: "Digital Equipment Corporation"
 era: ""
 lifecycle_at_study: ""
 lifecycle_current: ""
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 8
@@ -34,3 +34,4 @@ prescience_obs_count: 8
 - Compaq's acquisition of DEC in June 1998 effectively ended NonStop VLDB product development and marketing as predicted. `[ps=-1]` — [[study-1997-digital-s-terabyte-hour-nonstop-vld-ce92ca]]
 - Digital's NonStop VLDB is characterized by terabyte-per-hour capacity. — [[study-aberdeen-group-viewpoints-e46d63]]
 - Digital Equipment's NonStop VLDB tested at 400-500 gigabytes per hour for backup and restore and should be able to scale to one terabyte per hour in many situations. — [[study-april-march-1997-abstracts-9eb157]]
+- Compaq's NonStop VLDB presently delivers a backup and restore rate of 1.1 terabyte per hour. — [[study-compaq-and-oracle-clustering-technology-8cb338]]

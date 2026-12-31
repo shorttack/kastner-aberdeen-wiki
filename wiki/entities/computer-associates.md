@@ -13,8 +13,8 @@ successor: "Broadcom Inc. (November 2018); rebranded as CA Technologies then Bro
 years_active: "1976-present"
 occurrence_count: 90
 prescience_max: 5.0
-prescience_mean: 3.68
-prescience_obs_count: 149
+prescience_mean: 3.73
+prescience_obs_count: 207
 ---
 
 # Computer Associates International (CA Inc.)
@@ -59,19 +59,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - CA ITRM is positioned as the solution for IT-as-business; implies CA will be dominant ITSM vendor `[ps=5]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
 - New CA identity will be validated by customer satisfaction improvement `[ps=5]` — [[study-2002-ca-does-the-right-thing-customers-say-cro-rocks-1fc1d7]]
 - CA-Unicenter Internet Commerce Enabled (ICE) exemplifies trend toward enterprise-class systems management of internet computing `[ps=5]` — [[study-aberdeen-1996-computer-telephony-integration]]
+- ARCserveIT for Linux addresses the need for enterprise-quality administration and management tools for Linux. `[ps=5]` — [[study-arcserveit-for-linux-native-information-7abea0]]
+- ARCserveIT for Linux can provide backup and restore for Linux-powered Web, file, and mail servers as they begin to support mission-critical applications. `[ps=5]` — [[study-arcserveit-for-linux-native-information-7abea0]]
+- Aberdeen recommends prompt investigation of ARCserveIT for Linux whenever Linux is under consideration. `[ps=5]` — [[study-arcserveit-for-linux-native-information-7abea0]]
+- Computer Associates International, Inc. is positioned to introduce intelligent monitoring and management capabilities after the PLATINUM acquisition. `[ps=5]` — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]
+- Aberdeen forecasts that combining Aion and Neugents will let enterprises observe patterns with data-mining clarity and respond proactively. `[ps=5]` — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]
+- Aberdeen judges that Computer Associates International, Inc.’s acquisition of PLATINUM technology demonstrates true business intelligence. `[ps=5]` — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]
+- Aberdeen says LAN-free operation permits economical sharing of tape devices with ARCserveIT serverless backup and SAN-based file restore. `[ps=5]` — [[study-cas-arcserveit-delivers-serverless-lan-f-c51490]]
+- Aberdeen advises enterprises not to overlook ARCserveIT serverless backup given backup’s importance to safeguarding business. `[ps=5]` — [[study-cas-arcserveit-delivers-serverless-lan-f-c51490]]
+- Aberdeen judges that Computer Associates is pursuing integration of best-of-breed security components with management applications to reduce security complexity and cost. `[ps=5]` — [[study-cas-etrust-security-and-risk-management-8ae38e]]
+- Aberdeen judges that policy-based management lets eTrust Intrusion Detection turn employee-handbook rules into an active electronic guardian. `[ps=5]` — [[study-cas-etrust-security-and-risk-management-8ae38e]]
+- Aberdeen expects Computer Associates' eTrust Audit to become a boon for IS, loss prevention specialists, and auditors by reducing the need to run reports against separate audit logs. `[ps=5]` — [[study-cas-etrust-security-and-risk-management-8ae38e]]
+- Aberdeen advises IS decision-makers responsible for protecting enterprise networks from Internet-based threats to consider Computer Associates' eTrust. `[ps=5]` — [[study-cas-etrust-security-and-risk-management-8ae38e]]
+- Aberdeen judges that Opal addresses the needs of IS organizations that must meet end-user requirements but cannot replace everything and start from scratch. `[ps=5]` — [[study-cas-opal-jewel-in-the-legacy-crown-8d0c1e]]
 - Aberdeen judges that Ingres provides a complete and flexible platform for developing multi-tier enterprise applications. `[ps=5]` — [[study-computer-associates-ingres-ii-the-platfo-5dad43]]
 - Aberdeen judges that Ingres/DBMS establishes a robust and scalable data-management foundation for the Ingres II family. `[ps=5]` — [[study-computer-associates-ingres-ii-the-platfo-5dad43]]
-- CA Technologies acquired by Broadcom in 2018 for USD 18.9B; systems-management brands dispersed or retired `[ps=5]` — [[study-management-heavies-seek-broader-base-8-723197]]
-- CA users will gain infrastructure support for new applications using the listed Internet, Java, and object standards. `[ps=5]` — [[study-the-music-in-harmony-is-the-synergy-a670b1]]
-- Running IT as unified business is difficult due to diversity of objectives and systems across IT operations, Help Desk, and Accounting `[ps=4]` — [[study-2001-ca-s-it-resource-management-solutions-p-ing-it-ope-0855b8]]
-- CA-Ingres is number four in RDBMS and trailing `[ps=4]` — [[study-cab199-1-2-0cb163]]
-- 'Ask for the #1 product by name' branding stage `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
-- instrument name-brand first-tier business apps for Unicenter management `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
-- aggressive worldwide VAR program for lower/middle-tier markets `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
-- can tie computing resources together — past, present, and future `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
-- CIOs hold service contracts with user orgs; Unicenter can raise service levels, scale, cut costs `[ps=4]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
--  `[ps=4]` — [[study-caunic-ltr98-80140d]]
--  `[ps=4]` — [[study-caunic-ltr98-80140d]]
--  `[ps=4]` — [[study-caunic-ltr98-80140d]]
-- Customer Lane: 'I've seen they're a little more willing to negotiate contracts. And I've got no complaints about CA support.' `[ps=4]` — [[study-eweek-ca-team-victorious-proxy-fight-200-c424f4]]
-- Aberdeen expects Computer Associates' Framework move to put enormous pressure on IBM's Tivoli. `[ps=4]` — [[study-july-1997-abstracts-244f1c]]
+- Aberdeen judges that Computer Associates’ experience managing complex, distributed, heterogeneous environments supports its competitive pedigree. `[ps=5]` — [[study-e-business-blasts-traditional-it-boundar-50d537]]

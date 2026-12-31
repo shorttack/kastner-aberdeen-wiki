@@ -1041,6 +1041,7 @@ page_type: "index"
 | `ca-customer-focused-selling-curriculum-38c507` | [[study-cacustsell98-3b53c6]] |
 | `ca-interbiz-bizworks-profile-054f3c` | [[study-interbiz-bizworks-ebusiness-intelligence-103582]] |
 | `collaborative-product-commerce-deliverin-2b52a6` | [[study-10991290-4e6131]] |
+| `compaq-and-oracle-clustering-technology-a8628f` | [[study-compaq-and-oracle-clustering-technology-8cb338]] |
 | `contract-aberdeen-engaglementltr-rev1-02-d5e80a` | [[study-maxtor-engagement-letter-nov2003]] |
 | `copy-of-hp-camera-lab-journal-prod-c103f6` | [[study-2001-hp-camera-lab-journal-prod-d90f3f]] |
 | `dectp92-0ca51c` | [[study-1992-tpc-benchmarks-vp-745fa1]] |

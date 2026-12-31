@@ -11,10 +11,10 @@ sector: "enterprise-resource-planning"
 status: "active (renamed SAP SE)"
 successor: "SAP SE (2014 rebranding)"
 years_active: "1972-present"
-occurrence_count: 119
+occurrence_count: 120
 prescience_max: 5.0
-prescience_mean: 4.07
-prescience_obs_count: 179
+prescience_mean: 4.09
+prescience_obs_count: 180
 ---
 
 # SAP AG (later SAP SE)
@@ -64,8 +64,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Companies completing ASAP Phase 1 will need far fewer external resources for subsequent ASAP phases `[ps=5]` — [[study-aberdeen-1997-acceleratedsap-strategy]]
 - Aberdeen advises organizations to assess business-change needs, readiness for R/3 best practices, and internal skills early and honestly. `[ps=5]` — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]
 - NetWeaver eliminates much of the EAI cost that accompanied the predecessor architecture. `[ps=5]` — [[study-dell-sap-v6-d08820]]
+- Aberdeen judges Windows NT to be the preferred platform for new R/3 licensees, with SAP’s actions reinforcing that preference. `[ps=5]` — [[study-digital-stakes-out-the-high-ground-for-s-bea0d4]]
 - Wintel confirmed as viable enterprise platform for mid-range SAP; organizations should evaluate for deployments under 500 users `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
 - SAP AG acquired Sybase in 2010 for approximately $5.8 billion, integrating Sybase ASE / IQ / Replication Server / mobile platform into SAP's product line — ironic outcome to the 1996 database-certification feud. `[ps=5]` — [[study-sap-sybase-face-off-f2612e]]
 - Barriers to entry for Financials, HR, and high-end manufacturing (SAP) are huge `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
 - Distribute SAP R/3 to $100M manufacturers; high barrier but large opportunity `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
-- Inert model of re-engineer-then-implement being replaced by smaller continuous technology-enabled changes `[ps=4]` — [[study-1997-teamsap-a3591b]]

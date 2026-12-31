@@ -13,8 +13,8 @@ successor: "IBM (acquired 2008 for $5B)"
 years_active: "1969-present"
 occurrence_count: 17
 prescience_max: 5.0
-prescience_mean: null
-prescience_obs_count: 12
+prescience_mean: 4.17
+prescience_obs_count: 24
 ---
 
 # Cognos Incorporated
@@ -46,22 +46,22 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Cognos Impromptu cited as leading query/reporting competitor `[ps=5]` — [[study-1997-oracle-data-mart-suite-for-nt-926845]]
+- Aberdeen expects Cognos to strengthen the links among its modules over time through a stronger metadata layer and a common user interface. `[ps=5]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Aberdeen judges that Cognos’s modular business intelligence suite can arguably satisfy decision support requirements in organizations of any size. `[ps=5]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Aberdeen judges Cognos particularly effective in larger organizations because it provides integration, platform flexibility, reliability, and scalability for business-critical applications. `[ps=5]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Aberdeen judges Cognos a logical contender for the leading position in corporate performance management software. `[ps=5]` — [[study-cognos-charting-the-future-of-analytic-a-efd14b]]
+- Aberdeen says enterprises would do well to consider the differentiators of Cognos Analytic Applications and CPM for Finance when evaluating an analytic solution. `[ps=5]` — [[study-cognos-charting-the-future-of-analytic-a-efd14b]]
+- Cognos’s forthcoming interaction between PowerPlay Server Web Edition 5.5 and Impromptu Web Query 2.0 will let browser-based OLAP users move from summary to detail information. `[ps=4]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Aberdeen judges Cognos to be one of the few vendors to drive a performance-management culture across an organization. `[ps=4]` — [[study-cognos-charting-the-future-of-analytic-a-efd14b]]
+- Aberdeen judges that the resource-sharing links among Impromptu, PowerPlay, and Scenario uniquely position Cognos to offer economical decision support across varied user populations. `[ps=3]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Aberdeen judges that Cognos satisfied its criteria for market position and financial strength, and that its market share leadership continued to solidify its financial position. `[ps=3]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Aberdeen judges Cognos’s Query-then-Navigate feature a highwater mark for using the Web in query and reporting software. `[ps=3]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
+- Aberdeen expects Cognos to continue solidifying its business intelligence leadership if it extends its architecture with intelligent metadata and best-practices data models. `[ps=3]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
 - third-party basic querying tool for IDS `[ps=0]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
 - high-end report writer `[ps=0]` — [[study-aberdeen-1995-data-warehouse-olap]]
 - Aberdeen maintains that Cognos Impromptu, in its present mature release, has stronger features for allowing administrators to disseminate metadata changes throughout the enterprise compared to the Virtual Data Warehouse. `[ps=0]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
 - Cognos is retooling Impromptu and its Powerplay desktop multidimensional database into a single tool and must undergo the usual stress testing of a first release. `[ps=0]` — [[study-aberdeen-1995-intersolv-virtual-data-warehouse]]
 - Top-notch frame-based reporter; can give multiple views of a query within single report but lacks three-tier architecture `[ps=0]` — [[study-aberdeen-1996-iq-software-www-reporting]]
+- Cognos’s current Impromptu version did not support stored procedures, which could increase administration costs and query load times. `[ps=0]` — [[study-cognos-an-architecture-for-business-inte-1243f6]]
 - Revenue $301M (FY1999); Q3 revenue $83.7M; 50% of new BI licenses for e-business `[ps=0]` — [[study-data-know-69ab04]]
 - Cognos has installed more than 700000 seats of Impromptu and PowerPlay; tight resource-sharing linkage between client-server and web versions `[ps=0]` — [[study-dssune~1-cbf6e3]]
-- IBM acquired Cognos for ~$5B (closed Jan 2008) `[ps=-1]` — [[study-1997-ibm-business-intelligence-family-pr-43c37e]]
-- Successfully competing with frame-based Impromptu and Powerplay against IQ Software; has not yet delivered three-tier WWW architecture `[ps=-1]` — [[study-aberdeen-1996-iq-software-www-reporting]]
-- Cognos listed as Longview strategic partner; leader in query and reporting market `[ps=-1]` — [[study-aberdeen-1996-khalix-financial-awareness-competitive-advantage]]
-- Traditional strength in DEC and HP installed base `[ps=-1]` — [[study-nti-5-development-toolsets-0e71c5]]
-- Cognos had installed more than 700,000 seats of Impromptu and PowerPlay. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
-- Cognos booked fiscal 1997 revenues of $198.2 million, including $122.5 million from business intelligence software. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
-- Cognos invested approximately 20 percent of revenue in R&D, with approximately $26 million dedicated to R&D in 1997. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
-- Aberdeen judges that the resource-sharing links among Impromptu, PowerPlay, and Scenario uniquely position Cognos to offer economical decision support across varied user populations. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
-- Cognos’s browser-based Impromptu Web Query lets users query in business language and navigate related information through automatically created hyperlinks. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
-- Cognos developed DataMerchant to securely package, distribute, and merchandise data over the Web to internal and external users. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
-- Cognos’s forthcoming interaction between PowerPlay Server Web Edition 5.5 and Impromptu Web Query 2.0 will let browser-based OLAP users move from summary to detail information. — [[study-cognos-an-architecture-for-business-inte-1243f6]]
-- Aberdeen expects Cognos to strengthen the links among its modules over time through a stronger metadata layer and a common user interface. — [[study-cognos-an-architecture-for-business-inte-1243f6]]

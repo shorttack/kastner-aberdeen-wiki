@@ -13,8 +13,8 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
 occurrence_count: 51
 prescience_max: 5.0
-prescience_mean: 4.11
-prescience_obs_count: 84
+prescience_mean: 4.13
+prescience_obs_count: 85
 ---
 
 # Java Programming Language
@@ -52,10 +52,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen judges that Java's promise of developing once and deploying everywhere could bring enormous productivity increases for ISVs and customers. `[ps=5]` — [[study-os-2-warp-gateway-to-a-new-network-compu-dcb715]]
 - Java provides flexibility to combine legacy infrastructure with new application deployment; suitable for telecom integration `[ps=5]` — [[study-soft-mountain-java-a396b5]]
 - Java development, performance, and tools needed attention for Java and its division to meet Sun’s quality standards. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
+- NCR users are to receive access to Sun’s Java-based development technology and Internet technology. `[ps=5]` — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
 - Aberdeen expects the Java environment ultimately to challenge proprietary application servers being deployed at the time. `[ps=5]` — [[study-websphere-proves-ibm-is-in-touch-with-th-7d9fc4]]
 - web_champion_java_pioneer `[ps=4]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - 6_to_12_months `[ps=4]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Sufficient headroom for 5-year depreciation including video/Internet telephony `[ps=4]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]
 - Aberdeen surveys indicate Java will become very popular development environment `[ps=4]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]
 - Java delivering enterprise integration and performance enhancements; platform for robust scalable mission-critical web solutions `[ps=4]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]
-- Component development/assembly and Internet application deployment are two thorniest IT issues over next five years; will drive fully distributed multi-tiered environment `[ps=4]` — [[study-1999pr~2-cd0049]]

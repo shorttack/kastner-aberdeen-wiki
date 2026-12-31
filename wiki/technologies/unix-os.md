@@ -13,8 +13,8 @@ lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
 occurrence_count: 16
 prescience_max: 5.0
-prescience_mean: null
-prescience_obs_count: 8
+prescience_mean: 3.67
+prescience_obs_count: 10
 ---
 
 # Unix (commercial variants)
@@ -26,8 +26,10 @@ prescience_obs_count: 8
 
 - Aberdeen concludes that Unix remains the choice of IS planners for applications essential to company operations. `[ps=5]` — [[study-february-march-1997-abstracts-01c9e3]]
 - Aberdeen advises organizations to feel more comfortable trusting top-tier Unix suppliers to provide more interoperability features and functions over time. `[ps=5]` — [[study-interoperability-possibility-or-elusive-4604cd]]
+- Sun must provide Unix-NT coexistence and interoperability to be trusted as an enterprise supplier. `[ps=5]` — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
 - Aberdeen judges large Unix networks easier to manage than large NT Server networks and says all suppliers need substantial third-party help for multi-supplier management. `[ps=3]` — [[study-interoperability-possibility-or-elusive-4604cd]]
 - Scalability and clustering; Wider RDBMS and client-server application selection; Greater media coverage `[ps=2]` — [[study-1998as400-1-146289]]
+- NCR’s Intel-based servers are expected to eventually provide access to Unix 64-bit applications, which Aberdeen says data warehousing and Internet applications will ultimately need for effective performance with large databases. `[ps=2]` — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
 - Aberdeen judges that blending Unix power and scalability with the lower cost of NT may be the most prudent technical-computing approach. `[ps=0]` — [[study-july-1997-abstracts-244f1c]]
 - R&D project underway to port Sapiens to Unix; requires rewriting runtime kernel from IBM assembler to C/C++ `[ps=-1]` — [[study-1992-sapiens-and-metadata-0608b6]]
 - Successfully ported to Unix and then to client-server; eventually to web-based and SaaS delivery `[ps=-1]` — [[study-1992-sapiens-and-metadata-0608b6]]
@@ -40,6 +42,4 @@ prescience_obs_count: 8
 - The publication reports that doubling a Unix system's processors usually yields a 1.8 to 1.9 times increase in processing power. — [[study-novells-netware-5-an-elegant-interoperab-086484]]
 - XTRA rejected a Microsoft-centric solution because Telecom was a UNIX shop. — [[study-successfully-deploying-internet-merchant-19db6c]]
 - Sun Microsystems remained committed solely to Unix and offered systems ranging from low-cost workstations to 64-way SMP servers. — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
-- NCR’s Intel-based servers are expected to eventually provide access to Unix 64-bit applications, which Aberdeen says data warehousing and Internet applications will ultimately need for effective performance with large databases. — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
-- Sun must provide Unix-NT coexistence and interoperability to be trusted as an enterprise supplier. — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
 - A large ISP used NT 4.0 for internal networking among a few hundred employees, while its Web sites and Internet access largely ran on Unix servers. — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]

@@ -13,8 +13,8 @@ successor: ""
 years_active: "1968-present"
 occurrence_count: 220
 prescience_max: 5.0
-prescience_mean: 3.93
-prescience_obs_count: 403
+prescience_mean: 3.91
+prescience_obs_count: 404
 ---
 
 # Intel Corporation

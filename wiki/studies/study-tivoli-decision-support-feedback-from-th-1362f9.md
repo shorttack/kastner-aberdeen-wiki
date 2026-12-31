@@ -16,12 +16,12 @@ source_file: "https://web.archive.org/web/19990222120231/http://www2.tivoli.com:
 license: "Metadata: CC-BY-4.0. Document: Internet Archive terms of use, research only; copyright remains with its owner"
 importance: "high"
 relevance: "high"
-study_prescience_enum: "not-applicable"
+study_prescience_enum: "low"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
-prescience_mean: null
-prescience_obs_count: 0
+prescience_max: 2.0
+prescience_mean: 1.67
+prescience_obs_count: 7
 ---
 
 # Tivoli Decision Support: Feedback from the Field
@@ -29,7 +29,7 @@ prescience_obs_count: 0
 
 ## Overall prescience
 
-- **Overall verdict:** no rating, no scored claims
+- **Overall verdict:** low, average 1.67 of 5 on 3 scored claims, scored against searched sources
 
 > Based on interviews with early users, the white paper examines Tivoli Decision Support’s value, implementation experiences, and use of multidimensional analysis and reporting for help desk and customer support operations. It reports user benefits and requested product improvements, and presents Aberdeen’s judgments and forecasts about the product’s market position and future influence.
 
@@ -39,12 +39,17 @@ _Published 1998, author **Hugh Bishop**, type **white-paper**._
 
 ## Top observations
 
+- [OBS-031] Aberdeen judged that Tivoli Decision Support was defining a rapidly emerging customer-interaction-software and decision-support market and giving Tivoli a leadership position. `[ps=2]`
+- [OBS-033] Aberdeen expected Tivoli to use the next six to twelve months to strengthen its position as the dominant force in a new market segment. `[ps=2]`
+- [OBS-002] Aberdeen predicts that user endorsement and cooperative product refinement will quickly move Tivoli Decision Support to the market’s standard-setting forefront. `[ps=1]`
+- [OBS-006] Aberdeen advises most users to involve Tivoli consultants in implementation, except organizations already highly skilled in decision-support technologies. `[ps=0]`
+- [OBS-023] Experienced users judged Tivoli Decision Support more powerful than anticipated and considered its function-specific Decision Support Guides a differentiator from horizontal tools. `[ps=0]`
+- [OBS-032] Aberdeen judged that Tivoli Decision Support’s first release combined multidimensional technology with help desk processes, while entering new terrain for Tivoli and most end-user organizations. `[ps=0]`
+- [OBS-035] Aberdeen anticipated that Tivoli Decision Support would trigger organizational change beginning at the support desk. `[ps=0]`
 - [OBS-001] Aberdeen found that all interviewed Tivoli Decision Support users realized immediate value and were aggressively seeking new applications for the product.
-- [OBS-002] Aberdeen predicts that user endorsement and cooperative product refinement will quickly move Tivoli Decision Support to the market’s standard-setting forefront.
 - [OBS-003] Tivoli Decision Support became generally available in October 1997.
 - [OBS-004] Most deploying organizations had five to fifteen ongoing Tivoli Decision Support users.
 - [OBS-005] Most interviewed users planned to expand Tivoli Decision Support to a wider audience within 3-12 months.
-- [OBS-006] Aberdeen advises most users to involve Tivoli consultants in implementation, except organizations already highly skilled in decision-support technologies.
 - [OBS-007] Tivoli Systems increased Tivoli Decision Support’s visibility after acquiring Software Artistry in December 1997 and treated the product as critical to its enterprise support management strategy.
 - [OBS-008] Software Artistry had more than ten years of experience and 600 customers when Tivoli Systems acquired its Service Management Business Unit.
 - [OBS-009] Tivoli Decision Support combines multidimensional analysis and reporting tools from Cognos and Seagate with best-practice templates.
@@ -59,8 +64,3 @@ _Published 1998, author **Hugh Bishop**, type **white-paper**._
 - [OBS-018] Users captured telephony metrics, caller and support-representative profiles, problem root causes, performance measures, and role-specific views using Tivoli Decision Support.
 - [OBS-019] Organizations that coordinated implementation with Tivoli consultants said the consultants’ on-site visits were critical to successful deployment.
 - [OBS-020] Users without prior multidimensional database experience were often perplexed by Tivoli Decision Support’s choices, and some encountered issues requiring Tivoli’s help.
-- [OBS-021] A go-it-alone user found a conflict between Kanji and ASCII character codes during implementation.
-- [OBS-022] Nearly all interviewed users considered a full day of training for each end-user necessary to use Tivoli Decision Support fully.
-- [OBS-023] Experienced users judged Tivoli Decision Support more powerful than anticipated and considered its function-specific Decision Support Guides a differentiator from horizontal tools.
-- [OBS-024] Tivoli had unveiled plans for real-time decision support for support-center activities such as cross-selling and for improved visualization capabilities.
-- [OBS-025] Users recommended a simplified Tivoli Decision Support version with functionality and views tailored to busy executives and specific job roles.

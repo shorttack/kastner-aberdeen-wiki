@@ -12,9 +12,9 @@ status: "unknown"
 successor: ""
 years_active: ""
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 4
 ---
 
 # Network ICE Corporation
@@ -24,6 +24,10 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges that Network ICE raised the intrusion-detection benchmark by combining high capacity with traffic analysis intended to minimize false alarms and improve visibility. `[ps=5]` — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
+- Aberdeen judges that Network ICE gives users deployment choice through agents for servers and desktops and both passive and active network listeners. `[ps=5]` — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
+- Aberdeen judges that Network ICE extends intrusion-detection coverage to PCs and laptops and adds active response capabilities it characterizes as in-band firewalling. `[ps=5]` — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
+- Aberdeen recommends that IS decision-makers evaluate Network ICE as an emerging supplier. `[ps=5]` — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
 - Network ICE says its network-based intrusion-detection solutions can handle Gigabit and Fast Ethernet traffic and help users avoid disguised attacks. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
 - Network ICE designs its products to monitor exceptionally high traffic volumes in Faster Ethernet and Gigabit environments without being overloaded. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
 - Network ICE uses proprietary algorithms to analyze network traffic for packets with malicious intent. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
@@ -33,7 +37,3 @@ prescience_obs_count: 0
 - Network ICE says BlackICE Guard intercepts traffic crossing its server and terminates or allows it according to preconfigured policies. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
 - Network ICE describes BlackICE Sentry as a passive listener that monitors traffic and can monitor up to four network segments at once. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
 - Network ICE says ICEcap runs on Windows NT and 2000 and consolidates alerts and data from agents and network listeners. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
-- Aberdeen judges that Network ICE raised the intrusion-detection benchmark by combining high capacity with traffic analysis intended to minimize false alarms and improve visibility. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
-- Aberdeen judges that Network ICE gives users deployment choice through agents for servers and desktops and both passive and active network listeners. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
-- Aberdeen judges that Network ICE extends intrusion-detection coverage to PCs and laptops and adds active response capabilities it characterizes as in-band firewalling. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
-- Aberdeen recommends that IS decision-makers evaluate Network ICE as an emerging supplier. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]

@@ -11,10 +11,10 @@ sector: "enterprise-computing"
 status: "dissolved"
 successor: "NCR Corporation (1997)"
 years_active: "1991-1996"
-occurrence_count: 7
-prescience_max: 3.0
+occurrence_count: 8
+prescience_max: 3.5
 prescience_mean: null
-prescience_obs_count: 10
+prescience_obs_count: 11
 ---
 
 # AT&T Global Information Solutions (formerly NCR)
@@ -39,6 +39,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 ## Top observations
 
+- AT&T GIS was the market leader with the Teradata-based data warehouse. `[ps=3.5]` — [[study-tandems-proven-scalable-data-warehouse-f5da68]]
 - AT&T GIS is the strongest company-wide on DSS issues and has especially deep retail and banking experience, but it is weak elsewhere. `[ps=3]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
 - AT&T GIS controls a Teradata installed base of roughly 400 large sites. `[ps=0]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
 - ~$7.0 billion `[ps=0]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]

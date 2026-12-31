@@ -11,10 +11,10 @@ sector: "computing"
 status: "acquired"
 successor: "Silicon Graphics (1992)"
 years_active: "1984-1992"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 4
+prescience_obs_count: 5
 ---
 
 # MIPS Computer Systems
@@ -30,6 +30,7 @@ prescience_obs_count: 4
 - Aberdeen Group judges that MIPS Group has built a solid and profitable business for itself and its partners. `[ps=3]` — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]
 - Aberdeen Group is highly encouraged by MIPS Group's business prospects into the foreseeable future. `[ps=3]` — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]
 - MIPS 3330: ~$110K at 39.7-46 tps-B `[ps=0]` — [[study-aberdeen-dops-tpc-1992-deck-bbe78e]]
+- Aberdeen judged that MIPS Technologies was a good and sustainable performance bet for Tandem. `[ps=0]` — [[study-tandem-launches-new-himalayas-for-1995-dc76f1]]
 - MIPS Group shipped over 19 million microprocessors based on its 32-bit and 64-bit designs in 1996, with shipments tripling for two successive years and increasing ten-fold from 1994 to year-end 1996. — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]
 - MIPS Group's R10000 reached volume production in March at fabrication partners NEC and Toshiba. — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]
 - MIPS Group introduced the R5000 as a low-cost 3D graphics microprocessor in January. — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]
@@ -45,4 +46,3 @@ prescience_obs_count: 4
 - MIPS Group expected the H1 family to reach volume production in the first half of 1999. — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]
 - MIPS Group expected H1 to deliver 5 GB/s sustained main memory bandwidth, a 600% increase over the current family of microprocessors. — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]
 - MIPS Group planned the H2 family with an on-processor memory interface for multiprocessing systems scalable to as many as 1000 processors. — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]
-- Aberdeen Group says MIPS Group moved to the number one position in the RISC microprocessor market. — [[study-sgis-mips-group-defines-business-strateg-13d9c2]]

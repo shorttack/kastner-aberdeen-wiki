@@ -12,9 +12,9 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # MIMS Open Enterprise
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Aberdeen judges MIMS Open Enterprise a strong Phase Two offering because it lacks a distributed component architecture and relies on COBOL. — [[study-distributed-components-building-blocks-f-35a04b]]
+- Aberdeen judges MIMS Open Enterprise a strong Phase Two offering because it lacks a distributed component architecture and relies on COBOL. `[ps=5]` — [[study-distributed-components-building-blocks-f-35a04b]]

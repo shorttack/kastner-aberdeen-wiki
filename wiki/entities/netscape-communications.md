@@ -13,8 +13,8 @@ successor: "AOL (acquired 1999); Netscape browser discontinued 2008"
 years_active: "1837-present"
 occurrence_count: 24
 prescience_max: 5.0
-prescience_mean: 3.77
-prescience_obs_count: 36
+prescience_mean: 3.95
+prescience_obs_count: 50
 ---
 
 # Netscape Communications Corporation
@@ -47,6 +47,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen states Netscape is a leader in leveraging standards for open integrated environments. `[ps=5]` — [[study-internet-infrastructure-frameworks-ibm-m-a38e77]]
 - Aberdeen judged Netscape’s business model to be under attack in August 1997. `[ps=5]` — [[study-netscape-riding-the-net-economy-2b5304]]
 - Aberdeen judged that Netscape was targeting three of the fastest-growing markets: Internet software, business services outsourcing, and Internet portal sites. `[ps=5]` — [[study-netscape-riding-the-net-economy-2b5304]]
+- Aberdeen judges CommerceXpert to be one of the most functionally complete Internet commerce product families then available. `[ps=5]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
+- Aberdeen judges CommerceXpert distinctive for its breadth of supported processes, integrated application infrastructure, and support for multiple trading-partner interaction models. `[ps=5]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
+- Aberdeen judges that Netscape's application plan may leverage its underlying technology to deliver significantly differentiated value-add if it markets the products successfully. `[ps=5]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
+- Aberdeen describes the business-rules processor as separating process rules from underlying software, allowing customer-specific customization and faster response to changing requirements. `[ps=5]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
+- Aberdeen says Netscape must complete BuyerXpert's move to full GA, deliver the new MerchantXpert, and complete product-line delivery on Unix and NT. `[ps=5]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
+- Aberdeen expects CommerceXpert products to scale effectively and judges them well suited to hosted environments. `[ps=5]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
+- Aberdeen advises customers to expect some growing pains because much of Netscape's software is Release 1.0. `[ps=5]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
 - 6_to_12_months `[ps=4]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Commodity HTTP server focus; not a comprehensive e-commerce infrastructure `[ps=4]` — [[study-aberdeen-1996-open-market-web-based-commerce]]
 - Aberdeen Group states that Netscape ONE is THE platform for integrating multiple datasources and application servers to the Web. `[ps=4]` — [[study-internet-development-frameworks-ibm-micr-b89f05]]
@@ -54,12 +61,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen Group judges that Netscape's resources are spread too thin. `[ps=4]` — [[study-internet-development-frameworks-ibm-micr-b89f05]]
 - Aberdeen states Netscape is slow in recognizing the EJB threat to Kiva. `[ps=4]` — [[study-internet-infrastructure-frameworks-ibm-m-a38e77]]
 - Aberdeen expected Netscape to find it increasingly difficult to establish a presence in large corporate accounts. `[ps=4]` — [[study-netscapes-diminishing-role-as-an-interne-05181a]]
-- Aberdeen judged that Netscape’s strategy leveraged changes in buying behavior and emerging technology trends observed in its field research. `[ps=3.5]` — [[study-netscape-riding-the-net-economy-2b5304]]
-- Leading browser and e-commerce enabler competing with Microsoft IE; strategic asset in internet commerce ecosystem `[ps=3]` — [[study-1998-internet-sales-report-4cde3f]]
-- Aberdeen judged Netscape’s strategy bold and said it preserved the company’s status as an Internet visionary. `[ps=3]` — [[study-netscape-riding-the-net-economy-2b5304]]
-- Netscape’s strategy would put it in direct competition with other Internet portal sites while offering a richer set of products and services. `[ps=3]` — [[study-netscape-riding-the-net-economy-2b5304]]
-- If executed properly, Netscape’s strategy would place it at the center of a new market based on companies outsourcing more services through the Internet. `[ps=3]` — [[study-netscape-riding-the-net-economy-2b5304]]
-- Aberdeen judged Netcenter well positioned to become the preeminent Internet business portal for its listed audiences and activities. `[ps=3]` — [[study-netscape-riding-the-net-economy-2b5304]]
-- The strategy’s success depended on how quickly Netcenter could win enterprise professionals and SOHO users and become a distribution center for Enterprise Service Providers. `[ps=3]` — [[study-netscape-riding-the-net-economy-2b5304]]
-- Netscape might force the industry to react or risk being left behind. `[ps=3]` — [[study-netscape-riding-the-net-economy-2b5304]]
-- Aberdeen judged that Netscape had failed to create effective outbound programs for independent software developers and CIO and MIS professionals. `[ps=3]` — [[study-netscapes-diminishing-role-as-an-interne-05181a]]
+- Aberdeen judges that Netscape's underlying infrastructure provides the scalability needed for high-volume sites and large hosted environments. `[ps=4]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]
+- Aberdeen cautions that most CommerceXpert products were at first-release status and advises proceeding with care. `[ps=4]` — [[study-no-longer-an-internet-commerce-paper-tig-8d896c]]

@@ -13,8 +13,8 @@ successor: "Spun out of AT&T 1996; later split NCR/NCR Voyix 2023"
 years_active: "1884-present"
 occurrence_count: 69
 prescience_max: 5.0
-prescience_mean: 3.38
-prescience_obs_count: 72
+prescience_mean: 3.5
+prescience_obs_count: 92
 ---
 
 # NCR Corporation
@@ -45,21 +45,21 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - NCR is an 'experienced, fail-safe choice for NT-based OLTP application deployments' `[ps=5]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
 - NCR (infrastructure + consulting + industry templates) + MicroStrategy (ROLAP toolset) = 'warehouse-supplier synergy' model for enterprise Web DSS `[ps=5]` — [[study-aberdeen-1996-web-warehouses-dss-for-masses]]
+- Aberdeen recommends that customers seeking high-availability clusters evaluate LifeKeeper closely. `[ps=5]` — [[study-ncrs-lifekeeper-keeping-enterprises-busi-9a2ef3]]
+- Aberdeen judges Teradata to be a leading high-end database running on Unix. `[ps=5]` — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]
+- Aberdeen advises new decision support customers worried about outgrowing a single SMP to consider a single-node 4700. `[ps=5]` — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]
+- NCR users are to receive access to Sun’s Java-based development technology and Internet technology. `[ps=5]` — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
+- Aberdeen expects NCR’s installed base to grow. `[ps=4.5]` — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]
 - Intel is depending on NCR to be the premier supplier of P6-based servers for enterprise computing. `[ps=4]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
 - Many NT servers ostensibly look alike (same fundamental hardware running Windows NT Server); IS decision makers finding tremendous differences in robustness `[ps=4]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
 - IS decision makers looking for leading-edge HATP servers would be well-served to evaluate NCR's NT services for transaction-intensive NT applications `[ps=4]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
+- Aberdeen judges that NCR has answered the communications providers’ need for individualized, event-based customer interaction with CRM for Communications. `[ps=4]` — [[study-ncr-deepening-customer-relationships-wit-7ddaa2]]
 - Hot-pluggable disks; RAID; dual-port memory; fault-resilient design `[ps=4]` — [[study-ncr-system-3000-model-3550-brochure-1992-b15aed]]
 - Several times mainframe performance for less cost `[ps=4]` — [[study-ncr-system-3000-model-3550-brochure-1992-b15aed]]
 - NCR smartly positioned for High Availability Transaction Processing NT market; largest installed NT site running Exchange `[ps=4]` — [[study-ntpspr~1-728dc3]]
+- Aberdeen judges that NCR’s Solaris license is a major advance for enterprise customers seeking Intel platforms that can run Solaris and Windows NT. `[ps=4]` — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
 - IS decision makers sought single standard OS platform across hardware; reduced management complexity `[ps=3.5]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
+- Aberdeen expects many small- and medium-size installation wins to grow into high-end installations. `[ps=3.5]` — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]
 - NCR offers broad compatible server coverage, strong TPC price/performance, a stable UNIX implementation, and strong vertical-market presence in retail and banking. `[ps=3]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
 - NCR is losing ground to RISC vendors and Compaq, lacks high-end OLTP performance leadership, may see erosion from financial uncertainty and market pullback, and has mishandled some Teradata accounts. `[ps=3]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
 - Aberdeen concludes that NCR can deliver enterprise-grade operations, management, reliability, availability, and serviceability for NT-based OLTP applications. `[ps=3]` — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]
-- Processing power — NCR distinguishable from Compaq HP and IBM `[ps=3]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
-- Applications focus — NCR distinguishable in transaction-intensive application support `[ps=3]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
-- Service/support availability — NCR distinguishable from competitors `[ps=3]` — [[study-ncr-bringing-highly-available-nt-to-tran-4886ed]]
-- UNIX V.4 multiprocessor; up to 8 i486-50MHz; ~320 MIPS; 1000+ workstations `[ps=3]` — [[study-ncr-norge-open-oltp-rdbms-seminar-1992-0-7f5414]]
-- CICS interoperability for migrating mainframe TP workloads `[ps=3]` — [[study-ncr-topend-tp-monitor-brochure-1992-eeea31]]
-- 525MB QIC tape standard `[ps=2]` — [[study-ncr-3000-cabinet-engineering-diagram-199-fa564f]]
-- NCR-Independence Technologies TopEND port a milestone `[ps=2]` — [[study-ncr-norge-open-oltp-rdbms-seminar-1992-0-7f5414]]
-- AT&T-NCR + Oracle financial stability to partner for years to come; jointly forming SBUs `[ps=2]` — [[study-oracle-att-ncr-pittsburgh-seminar-letter-98b0a4]]

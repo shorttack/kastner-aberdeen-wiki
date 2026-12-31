@@ -12,9 +12,9 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # Aion
@@ -24,4 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
-- Aberdeen forecasts that combining Aion and Neugents will let enterprises observe patterns with data-mining clarity and respond proactively. — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]
+- Aberdeen forecasts that combining Aion and Neugents will let enterprises observe patterns with data-mining clarity and respond proactively. `[ps=5]` — [[study-cas-acquisition-of-platinum-technology-s-6f2269]]

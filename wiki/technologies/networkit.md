@@ -12,9 +12,9 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 2
 ---
 
 # NetworkIT
@@ -24,10 +24,10 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges that the unified management model enabled by the products produces efficiencies across platforms and operating systems. `[ps=3]` — [[study-e-business-blasts-traditional-it-boundar-50d537]]
+- Aberdeen judges that NetworkIT and MasterIT offer solid value at their price-performance point. `[ps=0]` — [[study-e-business-blasts-traditional-it-boundar-50d537]]
 - Computer Associates’ Unicenter TNG and NetworkIT manage network resources according to business priorities while treating new and old technologies as one operation. — [[study-e-business-blasts-traditional-it-boundar-50d537]]
 - Computer Associates’ NetworkIT provides automatic discovery and updated mapping of network devices. — [[study-e-business-blasts-traditional-it-boundar-50d537]]
 - Computer Associates’ NetworkIT prioritizes traffic by user or application to support QoS goals. — [[study-e-business-blasts-traditional-it-boundar-50d537]]
 - Computer Associates’ NetworkIT includes Neugents for predictive performance management. — [[study-e-business-blasts-traditional-it-boundar-50d537]]
 - Computer Associates’ NetworkIT and MasterIT manage core e-business infrastructure together or independently of Unicenter TNG. — [[study-e-business-blasts-traditional-it-boundar-50d537]]
-- Aberdeen judges that NetworkIT and MasterIT offer solid value at their price-performance point. — [[study-e-business-blasts-traditional-it-boundar-50d537]]
-- Aberdeen judges that the unified management model enabled by the products produces efficiencies across platforms and operating systems. — [[study-e-business-blasts-traditional-it-boundar-50d537]]

@@ -11,10 +11,10 @@ vendor: "SAP AG"
 era: "1992-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "evolved-to-SAP-S4HANA"
-occurrence_count: 58
+occurrence_count: 59
 prescience_max: 5.0
-prescience_mean: 4.11
-prescience_obs_count: 134
+prescience_mean: 4.09
+prescience_obs_count: 136
 ---
 
 # SAP R/3 (mixed applications)

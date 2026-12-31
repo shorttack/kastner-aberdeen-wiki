@@ -19,9 +19,9 @@ relevance: "high"
 study_prescience_enum: "not-applicable"
 prescience_3y_enum: ""
 prescience_5y_enum: ""
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 3
 ---
 
 # NCR's LifeKeeper: Keeping Enterprises, Business-Critical Applications Highly Available
@@ -29,7 +29,7 @@ prescience_obs_count: 0
 
 ## Overall prescience
 
-- **Overall verdict:** no rating, no scored claims
+- **Overall verdict:** no rating, only 1 scored claim and at least 3 are needed
 
 > This profile describes NCR's LifeKeeper high-availability clustering software for Unix and Windows NT environments, including supported applications, recovery features, and server-failover options. Aberdeen highlights its shared capabilities across Unix and NT and recommends that customers seeking high-availability clusters evaluate LifeKeeper closely.
 
@@ -39,8 +39,10 @@ _Published 1999, author **James Gruener**, type **product-profile**._
 
 ## Top observations
 
+- [OBS-014] Aberdeen recommends that customers seeking high-availability clusters evaluate LifeKeeper closely. `[ps=5]`
+- [OBS-002] Aberdeen judges that NCR is the only hardware vendor offering common high-availability cluster features in Unix and NT versions. `[ps=0]`
+- [OBS-015] Aberdeen judges that few other solutions offer LifeKeeper's scope of application recovery kits across both NT and Solaris. `[ps=0]`
 - [OBS-001] NCR's LifeKeeper can help boost Intel server reliability for applications in both Sun Solaris and Windows NT environments.
-- [OBS-002] Aberdeen judges that NCR is the only hardware vendor offering common high-availability cluster features in Unix and NT versions.
 - [OBS-003] LifeKeeper's Unix and NT options allow buyers to configure monitoring for applications across as many as 16 Intel servers.
 - [OBS-004] NCR offers LifeKeeper application-environment support for UNIX SVR4 MP-RAS and Sun Solaris.
 - [OBS-005] Aberdeen reports that LifeKeeper provides custom recovery kits and maintains compatibility with earlier release kits to ease customer migrations.
@@ -52,5 +54,3 @@ _Published 1999, author **James Gruener**, type **product-profile**._
 - [OBS-011] LifeKeeper provides a single point of cluster administration and supports manual and automatic application recovery.
 - [OBS-012] LifeKeeper's listed features include multidirectional failover, geographical dispersion, N-Way Migration, and cascading failover.
 - [OBS-013] NCR enabled compatibility between LifeKeeper and the recovery API subset of Microsoft's Cluster Server, allowing customers to choose between LifeKeeper and MSCS.
-- [OBS-014] Aberdeen recommends that customers seeking high-availability clusters evaluate LifeKeeper closely.
-- [OBS-015] Aberdeen judges that few other solutions offer LifeKeeper's scope of application recovery kits across both NT and Solaris.

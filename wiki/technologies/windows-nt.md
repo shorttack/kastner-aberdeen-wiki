@@ -11,10 +11,10 @@ vendor: "Digital Equipment Corporation"
 era: "Windows NT 3.51"
 lifecycle_at_study: "mature-EOL-approaching"
 lifecycle_current: "Windows NT 3.5 end of life 2001; NT kernel architecture evolved through Windows 2000, XP, and into all modern Windows versions."
-occurrence_count: 98
+occurrence_count: 101
 prescience_max: 5.0
-prescience_mean: 3.85
-prescience_obs_count: 159
+prescience_mean: 3.91
+prescience_obs_count: 163
 ---
 
 # Windows NT Server/Workstation
@@ -45,17 +45,17 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - programs and devices that worked with prior Windows may not work with XP `[ps=5]` — [[study-2001-hp-camera-lab-journal-prod-d90f3f]]
 - Premier client/server environment: Intel for commercial desktop/low-end servers; Alpha for high-performance technical and commercial desktops and application servers `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
 - Meets product breadth/depth requirements but lacks enterprise-level systems integration and deployment experience necessary for mission-critical NT `[ps=5]` — [[study-aberdeen-1996-digital-leading-nt-across-enterprise-charge]]
+- Aberdeen expects NT will not take over the typical enterprise anytime soon. `[ps=5]` — [[study-affinity-wave-6-riding-the-nt-interopera-8efd3a]]
+- IS executives need to leverage their existing environments and integrate them with NT as effectively as possible. `[ps=5]` — [[study-affinity-wave-6-riding-the-nt-interopera-8efd3a]]
 - Aberdeen concludes that SAP R/3 benchmarks confirm rapidly evolving Wintel and database-management maturity and that Windows NT can manage medium-sized organizations. `[ps=5]` — [[study-april-march-1997-abstracts-9eb157]]
 - Aberdeen expects Digital Equipment Corporation to be a strong competitor in the NT market. `[ps=5]` — [[study-bringing-nt-and-exchange-to-the-enterpri-746e85]]
 - Aberdeen advised Dell to continue cultivating ISV relationships so its NT platform would support desired customer applications. `[ps=5]` — [[study-dell-computer-corporation-moving-to-be-a-6c13e5]]
 - Aberdeen expects Dell to remain among the top three NT workstation suppliers to the enterprise, and possibly number one, for many years. `[ps=5]` — [[study-dell-computer-corporation-moving-to-be-a-6c13e5]]
+- Aberdeen judges Windows NT to be the preferred platform for new R/3 licensees, with SAP’s actions reinforcing that preference. `[ps=5]` — [[study-digital-stakes-out-the-high-ground-for-s-bea0d4]]
+- Digital’s R/3 offering combines hardware performance and scalability across NT platforms with a large worldwide services organization. `[ps=5]` — [[study-digital-stakes-out-the-high-ground-for-s-bea0d4]]
 - _**“95% of Fortune 1000 Will Have Intranets By 2000” -- Forrester**_ `[ps=5]` — [[study-infrastructure-speech-7f6c5b]]
 - Not before 1995 `[ps=5]` — [[study-nti-2-open-systems-1dd3af]]
 - No tidal wave transition until 1995 `[ps=5]` — [[study-nti-4-nextgen-os-timing-1993-a45049]]
 - Aberdeen judges that NT can deliver better price-performance within certain ranges of absolute performance, but NT systems do not yet meet high-end R/3 performance requirements. `[ps=5]` — [[study-price-performance-of-unix-and-nt-systems-1cef98]]
 - Aberdeen judges that NT hardware platforms cost less than UNIX platforms and provide absolute performance satisfactory for most medium-size ($250M-$1B) organizations. `[ps=5]` — [[study-price-performance-of-unix-and-nt-systems-1cef98]]
 - Microsoft SQL Server has gained sufficient scalability into mid-range; viable alternative for many medium-sized R/3 NT implementations `[ps=5]` — [[study-sap-r-3-on-wintel-servers-712986]]
-- As people move to Baan, Oracle, and SAP applications, there is a clear separation of tasks between the database and the application, causing increasing demand for NT servers around our own high-end servers. `[ps=5]` — [[study-server-deal-turns-rivals-into-allies-seq-bdc3af]]
-- Aberdeen judges that Windows NT on typical server hardware is not sufficiently scalable or robust. `[ps=5]` — [[study-unisys-aquanta-es5000-solutions-value-ad-6119d3]]
-- Aberdeen judges that Unisys solutions can support NT server consolidation that may cut costs and decrease administrative complexity. `[ps=5]` — [[study-unisys-aquanta-es5000-solutions-value-ad-6119d3]]
-- Aberdeen judges that rising acceptance of Windows NT for enterprise use and SAP’s focus on NT align with Unisys’s strengths to create a major opportunity for Unisys. `[ps=5]` — [[study-unisys-technology-and-services-for-enter-324b47]]

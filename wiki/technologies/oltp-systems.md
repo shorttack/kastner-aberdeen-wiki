@@ -13,8 +13,8 @@ lifecycle_at_study: "dominant"
 lifecycle_current: "{'lifecycle_current': 'active', 'notes': 'Online Transaction Processing (OLTP) systems are the backbone of transactional business applications. Modern OLTP runs on relational databases (Oracle, SQL Server, PostgreSQL) and cloud-native databases. Actively used and developed.', 'source': 'General knowledge'}"
 occurrence_count: 15
 prescience_max: 5.0
-prescience_mean: 3.5
-prescience_obs_count: 48
+prescience_mean: 3.64
+prescience_obs_count: 49
 ---
 
 # OLTP (Online Transaction Processing)
@@ -41,6 +41,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 
 - Kastner: Tandem retains fault-tolerant TP niche; DEC plays middle ground between IBM scale and Tandem availability `[ps=5]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Kastner presents three-axis TP buyer framework: throughput, availability, cost-per-transaction `[ps=5]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
+- Aberdeen judges that databases suited to the changing Web workload need OLTP, complex-logic, and complex-data-type capabilities. `[ps=5]` — [[study-informix-internet-foundation-2000-the-in-dea0da]]
 - OLTP applications in distributed/networked environments where high availability is paramount `[ps=5]` — [[study-stratus-corporate-overview-1982-11-a7e367]]
 - broaden-beyond-unix-oltp `[ps=4]` — [[study-1998-hp-high-availability-and-metadata-7d1276]]
 - High-availability TP market forecast: $6.4B (1981) → $27B (1986) — 4.2x in 5 years `[ps=4]` — [[study-stratus-corporate-overview-1982-11-a7e367]]
@@ -57,5 +58,4 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - [DEFERRED] `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Rick Case (DEC): DEC TP revenue ~$1B/year, equal to Tandem's TP revenue `[ps=0]` — [[study-dec-blue-monday-internal-sales-training-dectp-vs-ibm-0021cc]]
 - Eligible after transaction closure (shipped orders etc.) `[ps=0]` — [[study-mid-line-storage-white-paper-06-13-03-3-7a2c62]]
--  `[ps=-1]` — [[study-bbn1989-1e6838]]
 -  `[ps=-1]` — [[study-bbn1989-1e6838]]

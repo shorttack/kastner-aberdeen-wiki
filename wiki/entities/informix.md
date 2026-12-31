@@ -13,8 +13,8 @@ successor: "IBM Corporation (2001)"
 years_active: "1980-2001"
 occurrence_count: 75
 prescience_max: 5.0
-prescience_mean: 3.54
-prescience_obs_count: 86
+prescience_mean: 3.9
+prescience_obs_count: 120
 ---
 
 # Informix Software Corp.
@@ -63,19 +63,19 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Ingres's fate is the clearest lesson of the jungle: in enterprise software, technical superiority is necessary but nowhere near sufficient to survive; the market rewarded Oracle's salesforce over Ingres's engineering. `[ps=5]` — [[study-2026-kastner-database-decade-rdbms]]
 - Illustra+Informix-OnLine combination leads in Universal Server; 25 DataBlade modules expected by end of 1995 `[ps=5]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
 - Informix = Aerostar van — practical, profitable, room to grow `[ps=5]` — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
-- Partially right on category, wrong on Informix specifically — Informix continued to lose ground post-1996, declared accounting issues 1997, acquired by IBM 2001 for $1B in database assets only (as IBM Informix). `[ps=5]` — [[study-upgrades-boost-database-market-iweek-fol-f19804]]
-- Named alongside Computer Associates as Aberdeen clients where executives faced legal consequences for revenue manipulation; contrasted with Prime’s compliance. `[ps=5]` — [[study-volume-1-ch04-prime-computer-1979-1981]]
-- More performance-increasing benchmarks expected from Informix and SGI `[ps=4]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
-- Informix attractive to Internet providers as web database server `[ps=4]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- Informix still the leader that others must follow in Universal Server technology `[ps=4]` — [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade]]
-- Informix + Illustra DataBlades object-relational solution to be merged by 1997 `[ps=4]` — [[study-aberdeen-1996-computer-telephony-integration]]
-- Revenue restatement and lowering in 1997; refocused strategy `[ps=4]` — [[study-dbmspr~1-7c854e]]
-- Informix stock to reach $44/share `[ps=4]` — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
-- Informix will catch up to Sybase Replication Server by late 1994 `[ps=4]` — [[study-informix-competitive-update-kastner-rdbms-jungle-25604a]]
-- Universal Server claimed 10x to 1000x faster than equivalent middleware approaches across workloads `[ps=3.5]` — [[study-informix-universal-server-launch-object-relational-fb2cd4]]
-- Informix is betting the company on parallel RDBMS; the technology is good, but the company lacks board-room visibility. `[ps=3]` — [[study-1994-surfing-the-parallel-architectures--c52d66]]
-- Continues to deliver outstanding benchmark results; 28-way SMP efficiency demonstrated `[ps=3]` — [[study-1997-informix-and-silicon-graphics-reach-98e6ea]]
-- Strong candidate to be a long-term RDBMS market player `[ps=3]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- Described Informix as 'an Aerostar van — practical, profitable, room to grow' in sales-audience talks. `[ps=3]` — [[study-2026-kastner-database-decade-rdbms]]
-- Best ORDBMS framework in DataBlades; same searchable data types as IBM `[ps=3]` — [[study-cab199-1-2-0cb163]]
-- Shipped to 20-30 customers Sept 30 1996; general availability today (Dec 1996); 'twelve to eighteen months ahead of anybody in the industry' `[ps=3]` — [[study-informix-universal-server-launch-object-relational-fb2cd4]]
+- Aberdeen recommends that users take another look at Informix and Informix Internet Foundation.2000. `[ps=5]` — [[study-informix-internet-foundation-2000-the-in-dea0da]]
+- Aberdeen judges Informix Internet Foundation.2000’s object-relational technology, integration capabilities, and flexibility, scalability, availability, and development support as addressing Web-user requirements. `[ps=5]` — [[study-informix-internet-foundation-2000-the-in-dea0da]]
+- Aberdeen judges that Informix Internet Foundation.2000 extends Informix’s experience supporting high-end, mission-critical databases to the Web. `[ps=5]` — [[study-informix-internet-foundation-2000-the-in-dea0da]]
+- Aberdeen recommends that information-systems buyers consider Informix Internet Foundation.2000. `[ps=5]` — [[study-informix-internet-foundation-2000-the-in-dea0da]]
+- Informix’s partner technologies offer options for customizing enterprise content management solutions to industry needs. `[ps=5]` — [[study-informix-media360-enterprise-content-man-94c751]]
+- Aberdeen judges that Media360 differentiates itself through broad media support, lifecycle and workflow functions, and Web integration. `[ps=5]` — [[study-informix-media360-enterprise-content-man-94c751]]
+- Aberdeen judges that Informix Media360 takes a leadership role in providing an end-to-end solution for managing media and content assets. `[ps=5]` — [[study-informix-media360-enterprise-content-man-94c751]]
+- Aberdeen judges Informix Media360 to be a comprehensive media asset management solution with strong database, workflow, media-support, and Web-integration capabilities. `[ps=5]` — [[study-informix-media360-strategic-media-manage-38c4e5]]
+- Aberdeen judges that Informix Media360 differentiates itself through multimedia database support, lifecycle and workflow capabilities, integrations, and a broad range of add-ons and partners. `[ps=5]` — [[study-informix-media360-strategic-media-manage-38c4e5]]
+- Aberdeen judges that Informix Media360 can complement other media solutions by indexing, integrating, or leveraging their multimedia data. `[ps=5]` — [[study-informix-media360-strategic-media-manage-38c4e5]]
+- Aberdeen judges that Informix Media360 provides a comprehensive set of tools for multimedia-data management and customization. `[ps=5]` — [[study-informix-media360-strategic-media-manage-38c4e5]]
+- Aberdeen judges that integrating Informix’s traditional OLTP engine with object-relational technology can benefit second-generation Internet deployments. `[ps=5]` — [[study-informix-smart-data-foundation-dfcbe6]]
+- Aberdeen judges that running transactions inside the database can have a major impact on application performance. `[ps=5]` — [[study-informix-smart-data-foundation-dfcbe6]]
+- Users seeking to rapidly bring applications to the Web while integrating existing data and applications should consider Smart Data Foundation. `[ps=5]` — [[study-informix-smart-data-foundation-dfcbe6]]
+- Aberdeen expects Informix Smart Data Foundation to decrease complexity and improve scalability and flexibility in component-based applications. `[ps=5]` — [[study-informix-smart-data-foundation-dfcbe6]]
+- Aberdeen advises IS organizations to integrate components into development efforts, potentially using Smart Data Foundation. `[ps=5]` — [[study-informix-smart-data-foundation-dfcbe6]]

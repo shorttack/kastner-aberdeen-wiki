@@ -11,7 +11,7 @@ sector: "networking"
 status: "acquired"
 successor: "Newbridge Networks (1998)"
 years_active: "1979-1998"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- UB Networks’ GeoRim gateway translates data from multiple ATM channels into Ethernet connections at 10 MB/sec for distribution across K20000 processors. — [[study-tandem-launches-new-himalayas-for-1995-dc76f1]]

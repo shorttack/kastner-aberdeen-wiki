@@ -12,9 +12,9 @@ era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
 occurrence_count: 1
-prescience_max: null
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # BlackICE
@@ -24,6 +24,6 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- Aberdeen judges that Network ICE gives users deployment choice through agents for servers and desktops and both passive and active network listeners. `[ps=5]` — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
 - Network ICE includes active response capabilities in its product suite rather than relying solely on passive monitoring and alerting. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
 - Network ICE describes BlackICE as a product line comprising endpoint agents, network listeners, and a management console. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]
-- Aberdeen judges that Network ICE gives users deployment choice through agents for servers and desktops and both passive and active network listeners. — [[study-network-ice-gets-traction-with-intrusion-a5f5be]]

@@ -14,7 +14,7 @@ years_active: "1988-present"
 occurrence_count: 11
 prescience_max: 5.0
 prescience_mean: 4.38
-prescience_obs_count: 20
+prescience_obs_count: 21
 ---
 
 # Transaction Processing Performance Council (TPC)
@@ -54,6 +54,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - No vendor wanted to step into a ring where they couldn't control the rules; result before TPC founding was industry paralysis on benchmark standards. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - TPC-C era required 'certified' auditors with formal examinations operating under authorized firms; ended informal benchmark auditing practice. `[ps=3]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - >40 member companies `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- Aberdeen expects continuing buyer benefits from better performance at lower prices as a result of TPC efforts. `[ps=0]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
 - 8 `[ps=0]` — [[study-dec-debit-credit-guidelines-kohler-hsu-1-e228b4]]
 - TPC announced a proposed Web-service benchmark with database interactions and durable message-queue operations displaying ACID properties against a commercial application server. `[ps=0]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - TPC announced a proposed decision-support benchmark measuring a randomized set of transactions. `[ps=0]` — [[study-open-tpc-database-benchmarks-9-058487]]
@@ -64,4 +65,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - TPC announced an OLTP benchmark — TPC-E — with expanded workload modeled on brokerage houses, reflecting more contemporary workloads than TPC-C. `[ps=-1]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - Founded 1988 with Aberdeen principal help; independent supplier-sponsored benchmarking standards body `[ps=-1]` — [[study-tpcbench92-139998]]
 - TPC-A (TP), TPC-B (database), TPC-C (coming - WIC) `[ps=-1]` — [[study-tpcbench92-139998]]
-- 5-year LCS; 10 user terminals per TPS; costs grow as users grow (terminals + history storage); FDC required `[ps=-1]` — [[study-tpcbench92-139998]]

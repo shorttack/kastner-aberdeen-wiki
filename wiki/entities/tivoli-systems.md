@@ -13,8 +13,8 @@ successor: "IBM (1996, brand retired 2013)"
 years_active: "1988-present"
 occurrence_count: 17
 prescience_max: 5.0
-prescience_mean: 3.9
-prescience_obs_count: 35
+prescience_mean: 3.5
+prescience_obs_count: 43
 ---
 
 # Tivoli Systems Inc. (formerly Software Artistry)
@@ -44,6 +44,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - TMF employs managers and agents as smart objects carrying out enterprise policies/procedures; well designed to scale as IT environment grows `[ps=5]` — [[study-aberdeen-1996-ibm-tivoli]]
+- Tivoli User Administration services make routine System/390 administration more feasible for lower-skilled administrators. `[ps=5]` — [[study-ibms-system-390-exchange-central-for-e-b-632667]]
 - Tivoli had competitive disadvantage because it could not deliver production-grade security services that competitors already provided `[ps=4]` — [[study-1997-tme-10-security-management-8178c6]]
 - TME 10 SM fills a glaring void in Tivoli's product portfolio by adding enterprise-class security management `[ps=4]` — [[study-1997-tme-10-security-management-8178c6]]
 - IBM has done an about-face and charged ahead with Tivoli; business-line executives, IT executives and IS managers will find their needs realized `[ps=4]` — [[study-aberdeen-1996-ibm-tivoli]]
@@ -53,13 +54,12 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen advises IS executives responsible for protecting enterprise information assets to evaluate TME 10 Security Management. `[ps=3.5]` — [[study-february-march-1997-abstracts-01c9e3]]
 - Aberdeen highly recommends TME 10 NetView for managers evaluating cost-effective robust scalable NT management options; leadership role in market `[ps=3.5]` — [[study-powerful-network-management-4cb125]]
 - TME 10 SM will serve as cornerstone for integrating security components; IS decision makers can depend on it for managing security through IT transitions `[ps=3]` — [[study-1997-tme-10-security-management-8178c6]]
+- Aberdeen judged that Tivoli Decision Support was defining a rapidly emerging customer-interaction-software and decision-support market and giving Tivoli a leadership position. `[ps=2]` — [[study-tivoli-decision-support-feedback-from-th-1362f9]]
+- Aberdeen expected Tivoli to use the next six to twelve months to strengthen its position as the dominant force in a new market segment. `[ps=2]` — [[study-tivoli-decision-support-feedback-from-th-1362f9]]
+- Aberdeen predicts that user endorsement and cooperative product refinement will quickly move Tivoli Decision Support to the market’s standard-setting forefront. `[ps=1]` — [[study-tivoli-decision-support-feedback-from-th-1362f9]]
 - Partner Exchange (TPE) program with 12+ security ISV partners to integrate point solutions: Axent; Cybersafe; Checkpoint Software; Cygnus; Dynasoft; Haystack Labs; IBM; ICL; ISS; Mergent; Memco; Trusted Information Systems `[ps=0]` — [[study-1997-tme-10-security-management-8178c6]]
 - Tivoli Systems acquired by IBM for $743M in 1996 before this study was published; study written under IBM ownership `[ps=0]` — [[study-1997-tme-10-security-management-8178c6]]
 - TMF framework allows plug-in of best-in-class ISV management applications; 45+ ISV partners in 10/Plus association `[ps=0]` — [[study-aberdeen-1996-ibm-tivoli]]
 - CA has no competitive white paper to hand to analysts `[ps=0]` — [[study-carepo-kastner-unicenter-jasmine-1996-1d5ffe]]
 - Tivoli completely rewrote TME 10 NetView 5.0 to fully exploit Windows APIs; designed for branch office NT environments with Mid-Level Manager agent architecture `[ps=0]` — [[study-powerful-network-management-4cb125]]
 - Released September 1997 `[ps=0]` — [[study-powerful-network-management-4cb125]]
-- Tivoli suffers from inadequate support staff due to substantial recent growth in demand for TME 10 NetView; neither company has strong advantage in sales/support `[ps=0]` — [[study-powerful-network-management-4cb125]]
-- Informix-OnLine 8.0 merges admin with Tivoli network management via SNMP `[ps=-1]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- Plans to add ACF2/TOP SECRET on mainframe; Oracle/Informix/Sybase databases; OS/2; DCE; web servers; smart card/public-key authentication; SSO; secure commerce `[ps=-1]` — [[study-1997-tme-10-security-management-8178c6]]
-- TMF manages 18+ platform operating environments including Unix variants, Windows NT, NetWare, MVS, OS/400, OS/2, DOS `[ps=-1]` — [[study-aberdeen-1996-ibm-tivoli]]

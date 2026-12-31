@@ -14,7 +14,7 @@ lifecycle_current: "Legacy (IBM Informix)"
 occurrence_count: 3
 prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 7
+prescience_obs_count: 8
 ---
 
 # Informix-OnLine
@@ -27,8 +27,8 @@ prescience_obs_count: 7
 - RDBMS market will support only 2-3 major players long-term `[ps=5]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - Informix attractive to Internet providers as web database server `[ps=4]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - Informix-OnLine supports three asynchronous replication types: high-availability, discrete, continuous `[ps=0]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
+- Aberdeen judges Informix's competence on TPC-C a major step toward industry recognition for performance and data-integrity functionality. `[ps=0]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
 - Aberdeen recommends that Sybase SQL Server 4.9 users carefully weigh Informix-OnLine as an upgrade alternative. `[ps=0]` — [[study-february-march-1997-abstracts-01c9e3]]
 - Informix migration requires few changes due to compatibility tooling `[ps=-1]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - Oracle, Microsoft SQL Server, IBM DB2/PostgreSQL dominate; Informix and Sybase acquired `[ps=-1]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
 - Informix-OnLine 8.0 merges admin with Tivoli network management via SNMP `[ps=-1]` — [[study-1997-migrating-from-sybase-sql-server-4.-d7b1d0]]
-- Aberdeen judges Informix's competence on TPC-C a major step toward industry recognition for performance and data-integrity functionality. — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]

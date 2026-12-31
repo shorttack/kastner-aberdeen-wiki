@@ -13,8 +13,8 @@ lifecycle_at_study: "dominant"
 lifecycle_current: "TPC-C benchmark still used for OLTP performance measurement"
 occurrence_count: 35
 prescience_max: 5.0
-prescience_mean: 3.7
-prescience_obs_count: 28
+prescience_mean: 4.03
+prescience_obs_count: 36
 ---
 
 # TPC-C OLTP benchmark
@@ -50,7 +50,13 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Will become very important and closely watched `[ps=5]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- Aberdeen judges TPC-C the best available standardized commercial benchmark for most user-OLTP environments. `[ps=5]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
+- Aberdeen recommends TPC-C results replace TPC-A and TPC-B as the commercial benchmark of choice for buyer evaluations. `[ps=5]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
+- Aberdeen recommends that buyers examine potential suppliers' full-disclosure reports and compare tested configurations and topologies with planned applications. `[ps=5]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
+- Aberdeen recommends that new IS Requests for Proposals require bidders to supply TPC-C benchmark results. `[ps=5]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
+- Aberdeen recommends that buyers in large or important acquisitions may use an independent TPC-C auditor to verify supplier claims or compare proposed and tested environments. `[ps=5]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
 - TPC-C became the definitive OLTP server benchmark through the 1990s and into the 2000s; results published in trade press quarterly and tracked like stock prices in the server market. `[ps=5]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
+- Aberdeen recommends obtaining the latest TPC summary results before making comparisons. `[ps=4.5]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
 - Informix-OnLine frequently highest performing midrange-server database on TPC-C benchmarks `[ps=4]` — [[study-inforx95-3-9a45fe]]
 - The secret to the success of TPC benchmarks is that the specifications are set by a committee of benchmark-jaded engineers from Dell, HP, IBM, Sun, Oracle, and Microsoft. These men and women fight competitively every day — and lots of nights. `[ps=4]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - DEC, which showed the industry how to use objective benchmarks to displace the mainframe, was itself displaced by x86 vendors using those same TPC benchmarks against proprietary minicomputers. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
@@ -58,14 +64,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - The combination of detailed benchmark standards, an independent audit, and in-the-sunlight peer review makes the TPC benchmarks the gold standard of commercial benchmarks. `[ps=3]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - Auditing practice ended with TPC-C, when council began requiring certified auditors with formal examinations under authorized firms. Described as 'a productive and pleasantly remunerative sideline.' `[ps=3]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - TPC-C era required 'certified' auditors with formal examinations operating under authorized firms; ended informal benchmark auditing practice. `[ps=3]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
+- Aberdeen judges TPC-C the best-yet benchmark technology for predicting real-world application performance in most real-world IS production environments. `[ps=2]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
 - The TPC is a place where business IT seekers can go with greater confidence for numbers without fear of stacked configuration decks and misleading numbers. `[ps=2]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - TPC benchmarks used to demonstrate S70 performance; estimated 18000 TPM competitive benchmark `[ps=0]` — [[study-1997-ibm-ships-first-64-bit-rs-6000-serv-961e2c]]
 - high-end server performance breakthrough `[ps=0]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
 - 1300 tpmC-per-GB `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
-- 10000 tpmC `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
-- 12000 tpmC `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
-- 11456 tpmC `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
-- 286 USD-per-tpmC `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
-- 2 x-times `[ps=0]` — [[study-aberdeen-1995-limd-technology]]
-- 2,500-15,000 tpmC; HP 9000, DEC AlphaServer, IBM RS/6000, AS/400, Sun Ultra `[ps=0]` — [[study-aberdeen-1996-debunking-ntsmp-scalability-myth]]
-- 11,000+ tpmC `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]

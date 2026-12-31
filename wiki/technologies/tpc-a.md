@@ -13,8 +13,8 @@ lifecycle_at_study: "production"
 lifecycle_current: "legacy-end-of-life"
 occurrence_count: 8
 prescience_max: 5.0
-prescience_mean: 4.2
-prescience_obs_count: 25
+prescience_mean: 4.29
+prescience_obs_count: 28
 ---
 
 # TPC-A Benchmark
@@ -29,9 +29,11 @@ prescience_obs_count: 25
 ## Top observations
 
 - Continuing buyer benefit at least through 1993 `[ps=5]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
+- Aberdeen judges TPC-A valid for comparisons across hardware suppliers when the RDBMS variant is held equal. `[ps=5]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
 - TPC-A represents limited class of applications; additional benchmarks representing broader range of commercial applications expected to be standardized by TPC in coming years `[ps=5]` — [[study-dtj-v03-01-tp-and-fault-tolerant-1991-cf078c]]
 - Transaction Processing Performance Council formed 1988; TPC-A standardized DebitCredit-style benchmark published 1989 `[ps=5]` — [[study-tandem-tr-85-2-debitcredit-1985-ca207a]]
 - TPC required full system pricing (hardware + software + maintenance), independent certified audit, and full public disclosure of configuration and methodology. `[ps=5]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
+- Aberdeen recommends that buyers comparing TPC-A results compare the identical database on different hardware platforms. `[ps=4]` — [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36]]
 - ~$6.5K/TPS-A `[ps=1]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - 36.5 K$/TPS-A `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - 7.7 K$/TPS-A `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
@@ -46,5 +48,3 @@ prescience_obs_count: 25
 - Failed to crack $10K barrier `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - >40 member companies `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
 - $2.5K per TPS-A minimum from terminals at $250 each `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
-- Independent auditor recommended; TPC rejected several non-compliant submittals `[ps=0]` — [[study-1992-tpc-benchmarks-vp-745fa1]]
-- HP 890-400 has more throughput capability than Hercules' current IBM 3090-200 mainframe `[ps=0]` — [[study-1993-hercules-sap-28344a]]

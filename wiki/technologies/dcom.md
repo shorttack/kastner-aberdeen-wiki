@@ -14,7 +14,7 @@ lifecycle_current: "legacy-supported"
 occurrence_count: 10
 prescience_max: 3.0
 prescience_mean: null
-prescience_obs_count: 1
+prescience_obs_count: 3
 ---
 
 # DCOM (Distributed Component Object Model)
@@ -38,5 +38,5 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 ## Top observations
 
 - Limited/Contested `[ps=3]` — [[study-1997-distributed-object-technology--dead-3cf2d1]]
-- Aberdeen judges that wrapping existing code in DCOM or CORBA does not provide the object granularity needed for fully componentized benefits. — [[study-distributed-components-building-blocks-f-35a04b]]
-- Aberdeen expects Marcam will likely transition to a DCOM-based infrastructure. — [[study-distributed-components-building-blocks-f-35a04b]]
+- Aberdeen judges that wrapping existing code in DCOM or CORBA does not provide the object granularity needed for fully componentized benefits. `[ps=0]` — [[study-distributed-components-building-blocks-f-35a04b]]
+- Aberdeen expects Marcam will likely transition to a DCOM-based infrastructure. `[ps=0]` — [[study-distributed-components-building-blocks-f-35a04b]]

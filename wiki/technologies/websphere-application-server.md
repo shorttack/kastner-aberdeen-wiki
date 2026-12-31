@@ -11,7 +11,7 @@ vendor: "IBM"
 era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,4 +24,5 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- IBM’s WebSphere Application Server was listed at $8,000 per processor, or $12,000 per processor for network deployment. — [[study-sun-fire-v480-and-v880-servers-offer-sig-3de2a2]]
 - WebSphere’s Java Class Library includes state-capture and session-management utilities, and its database connection manager supports high-performance connectivity to JDBC-compliant databases. — [[study-websphere-proves-ibm-is-in-touch-with-th-7d9fc4]]

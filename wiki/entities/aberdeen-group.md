@@ -11,10 +11,10 @@ sector: "technology research / industry analysis"
 status: "acquired-by-harte-hanks"
 successor: "Harte-Hanks (Sep 2006) -> Halyard Capital (Apr 2015) -> Spiceworks Ziff Davis (Dec 2020)"
 years_active: "1988-2001 (original); rebranded multiple times"
-occurrence_count: 834
+occurrence_count: 838
 prescience_max: 5.0
-prescience_mean: 3.89
-prescience_obs_count: 2213
+prescience_mean: 3.9
+prescience_obs_count: 2226
 ---
 
 # Aberdeen Group / Aberdeen Laboratories

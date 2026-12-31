@@ -11,10 +11,10 @@ sector: "Enterprise IT Hardware/Software"
 status: "Acquired by Oracle"
 successor: "Harte-Hanks (2008); Spiceworks Ziff Davis (later)"
 years_active: "1911-present"
-occurrence_count: 155
+occurrence_count: 158
 prescience_max: 5.0
-prescience_mean: 3.9
-prescience_obs_count: 243
+prescience_mean: 3.94
+prescience_obs_count: 249
 ---
 
 # Sun Microsystems Computer Corporation (SMCC)
@@ -68,8 +68,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen gives Sun the edge over Microsoft for application development and deployment in heterogeneous environments. `[ps=5]` — [[study-interoperability-possibility-or-elusive-4604cd]]
 - Aberdeen advises executives to believe Sun Microsystems is capable of leading in enterprise interoperability products, support, and services. `[ps=5]` — [[study-interoperability-possibility-or-elusive-4604cd]]
 - Regatta transition will unleash ISV camp conflicts between AIX and OS/400 partners `[ps=5]` — [[study-sun-as400-main-report-2002-c37e2a]]
+- Sun’s database server CPU utilization was 82%, compared with HP’s 99%, which Aberdeen judged left Sun room for growth while HP had none. `[ps=5]` — [[study-sun-eclipses-the-competition-with-sap-r-de8bfd]]
 - Aberdeen expects Cascade plus Sun interoperability products and services should provide investment protection as users move toward NT 5 in the longer term. `[ps=5]` — [[study-sun-microsystems-project-cascade-nt-inte-6a06df]]
 - Sun Microsystems’ senior managers visibly demonstrated commitment to quality initiatives, helping establish quality as a culture rather than a project or program. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
 - Sun’s transition from Sun OS to Solaris in the early 1990s drew customer complaints about migration and initially had poor operating-system quality. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
 - Java development, performance, and tools needed attention for Java and its division to meet Sun’s quality standards. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
-- Aberdeen judged that Sun’s top-down, company-wide focus on quality had taken hold as a cultural value, although perfection had not been attained. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]

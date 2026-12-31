@@ -1060,6 +1060,8 @@ page_type: "index"
 | `hp-mercury-soa-2006-pdf-80785e` | [[study-hp-can-boost-soa-offerings-with-acquisit-48e07e]] |
 | `hptpc92-2fd423` | [[study-1992-tpc-benchmarks-vp-745fa1]] |
 | `ibm-+-webify-=-industry-soa-application--97733a` | [[study-ma-ibm-webify-5e0d4b]] |
+| `ibm-as-400-java-strategy-three-keys-to-t-6b566b` | [[study-ibm-as-400-java-strategy-three-keys-to-t-9064ef]] |
+| `ibm-as-400e-the-power-of-an-integrated-a-11f0a6` | [[study-ibm-as-400e-the-power-of-an-integrated-a-e7497f]] |
 | `ibms-system-390-exchange-central-for-e-b-352735` | [[study-ibms-system-390-exchange-central-for-e-b-632667]] |
 | `intel-2010-vpro-daily-globe-42697e` | [[study-2010-intel-vpro-daily-globe-6f615e]] |
 | `intel-consumer-lt-10-5-03-580af7` | [[study-2003-intel-consumer-lt-10-5-8c346e]] |
@@ -1101,6 +1103,7 @@ page_type: "index"
 | `ra-compositeapps-rs-pk-3716-05cbff` | [[study-ra-composite-apps-289c2f]] |
 | `ra-web-site-search-3910-sli-16eb05` | [[study-ra-web-site-search-3910-5f9297]] |
 | `research-services-overview-wb061005a-6994ac` | [[study-research-services-overview-914a21]] |
+| `server-consolidation-its-about-rationali-d7cffb` | [[study-server-consolidation-its-about-rationali-76f884]] |
 | `sirius-web-enablement-b81ea8` | [[study-sirius-the-case-for-web-enablement-by-ma-5b692e]] |
 | `small-is-huge-in-pcs-these-days-blog-arc-655851` | [[study-usatoday-reuters-small-pcs-form-factor-2-5ffca5]] |
 | `snap-appliances-snapshot-10-15pk-f183fe` | [[study-snap-appliance-snapshot-2003]] |

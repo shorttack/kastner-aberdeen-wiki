@@ -11,7 +11,7 @@ sector: "Information technology / enterprise computing"
 status: "active"
 successor: "[none]"
 years_active: "1986-present"
-occurrence_count: 38
+occurrence_count: 39
 prescience_max: 5.0
 prescience_mean: 4.06
 prescience_obs_count: 86

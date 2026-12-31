@@ -11,10 +11,10 @@ vendor: "ibm-as400-division"
 era: "1995-2000"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 9
+occurrence_count: 10
 prescience_max: 5.0
-prescience_mean: 3.86
-prescience_obs_count: 84
+prescience_mean: 3.88
+prescience_obs_count: 86
 ---
 
 # IBM AS/400 Advanced Series
@@ -31,6 +31,7 @@ prescience_obs_count: 84
 - Integrated client-server solution via AS/400 Advanced Servers + FSIOP + CA/400 + ODBC; evolutionary not revolutionary `[ps=4]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - In 1997 the industry will view the great AS/400-NT Server debate as the challenge-that-was-not `[ps=4]` — [[study-aberdeen-1996-ibm-as400-vs-microsoft-nt-server]]
 - Aberdeen judges the 64-bit RISC-powered AS/400 Advanced Series with OS/400 Version 3 to be a more pragmatic evolutionary path to distributed client-server computing than conversion to NT Server. `[ps=4]` — [[study-aberdeen-abstracts-12-95-1-96-1ade0f]]
+- Aberdeen attributed the AS/400 30S's result in part to its FSIOP offloading more than 90% of CPU cycles for file serving. `[ps=4]` — [[study-client-server-benchmarks-ibm-sets-the-st-9a5a38]]
 - Study positioned AS/400 Advanced Series as a long-term enterprise platform due to simplicity, integration, and 64-bit RISC advantages `[ps=3]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - Aberdeen judges the contest between IBM AS/400 and Microsoft's NT Server to be no real challenge. `[ps=3]` — [[study-aberdeen-group-viewpoints-e46d63]]
 - Aberdeen judges that PeopleSoft EBA solutions on IBM AS/400 may be the right answer to enterprises' need for business advantage with less complexity. `[ps=3]` — [[study-peoplesoft-and-the-as-400-when-leading-t-7460cb]]
@@ -43,4 +44,3 @@ prescience_obs_count: 84
 - 224 MB `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - 2 GB `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - 24 GB `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
-- 400 TPm `[ps=0]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]

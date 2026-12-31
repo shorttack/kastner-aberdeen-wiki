@@ -11,7 +11,7 @@ vendor: "Lotus Development Corporation"
 era: "1989-present"
 lifecycle_at_study: "evolved"
 lifecycle_current: "Acquired by IBM 1995; evolved through IBM Lotus Notes to HCL Notes after HCL Technologies acquired the product line from IBM in 2019."
-occurrence_count: 19
+occurrence_count: 20
 prescience_max: 5.0
 prescience_mean: 4.5
 prescience_obs_count: 21

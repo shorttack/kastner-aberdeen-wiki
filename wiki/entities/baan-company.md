@@ -11,7 +11,7 @@ sector: "enterprise-software"
 status: "acquired"
 successor: "Invensys (2000) -> SSA Global (2003) -> Infor Global Solutions (2006)"
 years_active: "1978-2000"
-occurrence_count: 37
+occurrence_count: 38
 prescience_max: 5.0
 prescience_mean: 3.9
 prescience_obs_count: 48

@@ -11,7 +11,7 @@ vendor: "multiple (HP, IBM, Sun, Compaq)"
 era: "1969-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 16
+occurrence_count: 17
 prescience_max: 5.0
 prescience_mean: 3.67
 prescience_obs_count: 10
@@ -42,4 +42,5 @@ prescience_obs_count: 10
 - The publication reports that doubling a Unix system's processors usually yields a 1.8 to 1.9 times increase in processing power. — [[study-novells-netware-5-an-elegant-interoperab-086484]]
 - XTRA rejected a Microsoft-centric solution because Telecom was a UNIX shop. — [[study-successfully-deploying-internet-merchant-19db6c]]
 - Sun Microsystems remained committed solely to Unix and offered systems ranging from low-cost workstations to 64-way SMP servers. — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
-- A large ISP used NT 4.0 for internal networking among a few hundred employees, while its Web sites and Internet access largely ran on Unix servers. — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]
+- Sun Microsystems was SAP’s fastest-growing UNIX platform, with worldwide revenues up 74%. — [[study-suns-erp-momentum-strengthened-by-midran-e467c4]]
+- Sun Microsystems was PeopleSoft’s fastest-growing UNIX platform, with revenues up 152% in 1997. — [[study-suns-erp-momentum-strengthened-by-midran-e467c4]]

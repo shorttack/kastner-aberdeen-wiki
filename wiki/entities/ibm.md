@@ -11,10 +11,10 @@ sector: "Enterprise IT Hardware/Software/Services"
 status: "active"
 successor: ""
 years_active: "1911-present"
-occurrence_count: 381
+occurrence_count: 386
 prescience_max: 5.0
 prescience_mean: 3.78
-prescience_obs_count: 922
+prescience_obs_count: 957
 ---
 
 # IBM (International Business Machines)

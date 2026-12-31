@@ -11,7 +11,7 @@ sector: "database & enterprise software"
 status: "active"
 successor: ""
 years_active: "1977-present"
-occurrence_count: 201
+occurrence_count: 202
 prescience_max: 5.0
 prescience_mean: 3.67
 prescience_obs_count: 394

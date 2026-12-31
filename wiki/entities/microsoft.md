@@ -11,10 +11,10 @@ sector: "Software / Operating Systems"
 status: "active"
 successor: ""
 years_active: "1975-present"
-occurrence_count: 348
+occurrence_count: 350
 prescience_max: 5.0
 prescience_mean: 3.76
-prescience_obs_count: 449
+prescience_obs_count: 452
 ---
 
 # Microsoft Corporation

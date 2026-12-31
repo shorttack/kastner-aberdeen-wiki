@@ -11,10 +11,10 @@ vendor: "Sun Microsystems -> Oracle"
 era: "1992-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy-supported"
-occurrence_count: 13
+occurrence_count: 14
 prescience_max: 5.0
-prescience_mean: 3.4
-prescience_obs_count: 24
+prescience_mean: 3.47
+prescience_obs_count: 25
 ---
 
 # Sun Solaris OS
@@ -40,6 +40,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Sun fighting Microsoft on Windows NT in workgroup market while pursuing coexistence with Intel/Windows clients `[ps=5]` — [[study-1997-sun-workgroup-servers-balancing-competition-and-co-cc57b7]]
 - Sun’s transition from Sun OS to Solaris in the early 1990s drew customer complaints about migration and initially had poor operating-system quality. `[ps=5]` — [[study-sun-quality-at-the-top-of-the-charts-f9e403]]
 - Aberdeen judges that Sun’s recently announced Solaris offerings and the products needed for Unix-NT platform integration are available. `[ps=5]` — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
+- Aberdeen judges that Sun has the best binary-compatibility story among large systems vendors. `[ps=4.5]` — [[study-sun-fire-v480-and-v880-servers-offer-sig-3de2a2]]
 - Pure Unix play with Solaris 2.5 at center stage; no OS identity crisis unlike multi-platform competitors `[ps=4]` — [[study-aberdeen-1996-sun-microsystems-ultracomputing-business]]
 - Aberdeen concludes users are better off using a solution like Solaris to bridge NT and Unix platforms than using today's NT. `[ps=4]` — [[study-sun-microsystems-project-cascade-nt-inte-6a06df]]
 - Aberdeen judges that NCR’s Solaris license is a major advance for enterprise customers seeking Intel platforms that can run Solaris and Windows NT. `[ps=4]` — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
@@ -56,4 +57,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - $1.3 billion `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]
 - 35% `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]
 - 9% `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]
-- Established as production-ready in 1995 `[ps=0]` — [[study-aberdeen-1996-risc-unix-market]]

@@ -11,10 +11,10 @@ vendor: "Sun Microsystems"
 era: "mid-1990s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "mature"
-occurrence_count: 51
+occurrence_count: 53
 prescience_max: 5.0
-prescience_mean: 4.13
-prescience_obs_count: 85
+prescience_mean: 4.17
+prescience_obs_count: 88
 ---
 
 # Java Programming Language
@@ -43,9 +43,11 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - not_suited_for_complex_transactions `[ps=5]` — [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet]]
 - When OED with Java is delivered, Lawson could find itself in the vanguard of CSS suppliers able to fully exploit the Internet's business potential `[ps=5]` — [[study-aberdeen-1996-lawson-software-desktop-workflow]]
 - Aberdeen warns that Microsoft customers risk missing the Java opportunity. `[ps=5]` — [[study-aberdeen-group-viewpoints-1cf86c]]
-- Aberdeen advises developers to use an effective, supplier-neutral method for judging and measuring competing Java-development solutions for scalability. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-6b566b]]
-- Aberdeen advises developers to choose a Java implementation that addresses users' scalability, robustness, and flexibility concerns. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-6b566b]]
-- Aberdeen advises developers to use an integrated development and implementation solution combining strong Java with a scalable, robust, and flexible platform. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-6b566b]]
+- Aberdeen judges that IBM's static compilation approach can yield significant performance gains for complex, large-scale e-business applications when effectively used. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-9064ef]]
+- Aberdeen says users need hardware and an operating system that are scalable, highly available, and support Java effectively to get the most from Java applications. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-9064ef]]
+- Aberdeen advises developers to use an effective, supplier-neutral method for judging and measuring competing Java-development solutions for scalability. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-9064ef]]
+- Aberdeen advises developers to choose a Java implementation that addresses users' scalability, robustness, and flexibility concerns. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-9064ef]]
+- Aberdeen advises developers to use an integrated development and implementation solution combining strong Java with a scalable, robust, and flexible platform. `[ps=5]` — [[study-ibm-as-400-java-strategy-three-keys-to-t-9064ef]]
 - Overall Java market will be significant; market share cannot yet be predicted due to bifurcation caused by Microsoft's alternative approach `[ps=5]` — [[study-intern~1-45df51]]
 - Aberdeen advised Microsoft-community developers to embrace open standards for cross-enterprise applications. `[ps=5]` — [[study-microsoft-customers-risk-missing-the-jav-f212bc]]
 - Aberdeen firmly believed that the industry was moving to the Java model promoted by IBM, Netscape, Sun, and Oracle. `[ps=5]` — [[study-microsoft-customers-risk-missing-the-jav-f212bc]]
@@ -57,5 +59,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - web_champion_java_pioneer `[ps=4]` — [[study-1997-commercial-risc-unix-1996-mvp-711569]]
 - 6_to_12_months `[ps=4]` — [[study-1997-dec-linkworks-webworker---an-object-db2d2a]]
 - Sufficient headroom for 5-year depreciation including video/Internet telephony `[ps=4]` — [[study-1997-digital-&-oracle-s-nci--partners-in-2d680c]]
-- Aberdeen surveys indicate Java will become very popular development environment `[ps=4]` — [[study-1997-ibm’s-nt-strategy-strat-pr-b93817]]
-- Java delivering enterprise integration and performance enhancements; platform for robust scalable mission-critical web solutions `[ps=4]` — [[study-1999-aberdeengroup-newsletter-april-1999-d157ec]]

@@ -11,7 +11,7 @@ vendor: "IBM/Microsoft"
 era: "1987-2006"
 lifecycle_at_study: "shipping"
 lifecycle_current: "legacy"
-occurrence_count: 2
+occurrence_count: 3
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- The benchmark's client workload uses 10 PCs plus a control PC to simulate 80-140 users. — [[study-client-server-benchmarks-ibm-sets-the-st-9a5a38]]

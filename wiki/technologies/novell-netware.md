@@ -11,7 +11,7 @@ vendor: "Novell"
 era: "1983-present"
 lifecycle_at_study: "dominant-lan"
 lifecycle_current: "legacy-unsupported"
-occurrence_count: 23
+occurrence_count: 24
 prescience_max: 5.0
 prescience_mean: 4.0
 prescience_obs_count: 14
@@ -56,5 +56,6 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Interviews with senior network managers in North America and Europe found NetWare firmly entrenched as their enterprise network operating system of choice. — [[study-december-1996-january-1997-abstracts-a52163]]
 - Windows NT Server was gaining quickly as a network operating system while Novell's NetWare still held the major NOS market share. — [[study-desktop-os-plans-rubenesque-ae1bf5]]
 - Many companies viewed Windows NT Server as a possible enterprise NOS replacement for NetWare, while IS saw the change as a major drain on budget and staff resources. — [[study-desktop-os-plans-rubenesque-ae1bf5]]
+- Aberdeen reports that Novell NetWare was the most commonly installed NOS at AS/400 sites at the time. — [[study-ibm-as-400-integrated-pc-server-intellig-d94fc6]]
 - Interviews with senior network managers in North America and Europe found that Novell’s NetWare was firmly entrenched as their enterprise network operating system of choice. — [[study-novells-intranetware-look-what-youve-got-90e657]]
 - A Fortune 500 firm switching from Novell NetWare reported a ping test message returned approximately 100 times slower than under NetWare. — [[study-windows-nt-server-4-0-first-anniversary-b3d292]]

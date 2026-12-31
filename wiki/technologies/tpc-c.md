@@ -11,10 +11,10 @@ vendor: "Transaction Processing Performance Council"
 era: "1992-present"
 lifecycle_at_study: "dominant"
 lifecycle_current: "TPC-C benchmark still used for OLTP performance measurement"
-occurrence_count: 35
+occurrence_count: 36
 prescience_max: 5.0
-prescience_mean: 4.03
-prescience_obs_count: 36
+prescience_mean: 3.97
+prescience_obs_count: 37
 ---
 
 # TPC-C OLTP benchmark
@@ -61,6 +61,7 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - The secret to the success of TPC benchmarks is that the specifications are set by a committee of benchmark-jaded engineers from Dell, HP, IBM, Sun, Oracle, and Microsoft. These men and women fight competitively every day — and lots of nights. `[ps=4]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - DEC, which showed the industry how to use objective benchmarks to displace the mainframe, was itself displaced by x86 vendors using those same TPC benchmarks against proprietary minicomputers. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - Compaq and other x86 server vendors used TPC benchmarks (created with DEC's leadership) to displace DEC VAX and other proprietary minicomputer architectures — same methodology DEC used against IBM mainframe. `[ps=4]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
+- Aberdeen judged that available commercial benchmarks did not measure mixed fat-client/integrated-server workloads, leaving server buyers without a relevant standardized comparison. `[ps=3]` — [[study-client-server-benchmarks-ibm-sets-the-st-9a5a38]]
 - The combination of detailed benchmark standards, an independent audit, and in-the-sunlight peer review makes the TPC benchmarks the gold standard of commercial benchmarks. `[ps=3]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - Auditing practice ended with TPC-C, when council began requiring certified auditors with formal examinations under authorized firms. Described as 'a productive and pleasantly remunerative sideline.' `[ps=3]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
 - TPC-C era required 'certified' auditors with formal examinations operating under authorized firms; ended informal benchmark auditing practice. `[ps=3]` — [[study-volume-1-ch06-dec-mainframes-last-stand-1987-1988]]
@@ -68,4 +69,3 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - The TPC is a place where business IT seekers can go with greater confidence for numbers without fear of stacked configuration decks and misleading numbers. `[ps=2]` — [[study-open-tpc-database-benchmarks-9-058487]]
 - TPC benchmarks used to demonstrate S70 performance; estimated 18000 TPM competitive benchmark `[ps=0]` — [[study-1997-ibm-ships-first-64-bit-rs-6000-serv-961e2c]]
 - high-end server performance breakthrough `[ps=0]` — [[study-2002-performance-breakthroughs-the-benchmarking-fanatic-6d41fa]]
-- 1300 tpmC-per-GB `[ps=0]` — [[study-aberdeen-1995-limd-technology]]

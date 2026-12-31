@@ -11,7 +11,7 @@ sector: "information-technology"
 status: "acquired"
 successor: "Attachmate (2011 for $2.2B) -> Micro Focus (2014) -> OpenText (2023)"
 years_active: "1983-present"
-occurrence_count: 52
+occurrence_count: 53
 prescience_max: 5.0
 prescience_mean: 3.78
 prescience_obs_count: 87

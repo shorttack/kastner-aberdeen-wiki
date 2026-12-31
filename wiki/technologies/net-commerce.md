@@ -11,10 +11,10 @@ vendor: "IBM"
 era: "1997-present"
 lifecycle_at_study: "emerging"
 lifecycle_current: "legacy"
-occurrence_count: 1
-prescience_max: null
+occurrence_count: 2
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 0
+prescience_obs_count: 1
 ---
 
 # IBM Net.Commerce
@@ -24,3 +24,4 @@ prescience_obs_count: 0
 
 ## Top observations
 
+- The document describes IBM's e-Commerce software as exceptionally comprehensive. `[ps=5]` — [[study-the-power-of-an-end-to-end-integrated-ar-cace05]]

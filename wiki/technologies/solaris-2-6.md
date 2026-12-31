@@ -11,7 +11,7 @@ vendor: "Sun Microsystems"
 era: ""
 lifecycle_at_study: ""
 lifecycle_current: "unknown"
-occurrence_count: 1
+occurrence_count: 2
 prescience_max: 5.0
 prescience_mean: null
 prescience_obs_count: 1
@@ -27,3 +27,4 @@ prescience_obs_count: 1
 - Aberdeen gives Sun the edge over Microsoft for application development and deployment in heterogeneous environments. `[ps=5]` — [[study-interoperability-possibility-or-elusive-4604cd]]
 - Aberdeen rates Sun's server-to-desktop interoperability 4 overall and Microsoft's NT Server 4.0 3 overall. — [[study-interoperability-possibility-or-elusive-4604cd]]
 - Aberdeen rates Sun's server-to-server interoperability 4 overall and Microsoft's NT Server 4.0 2 overall. — [[study-interoperability-possibility-or-elusive-4604cd]]
+- Sun’s server line runs a single operating environment that is described as 100% compatible, and Solaris 2.6 received a 1998 product award. — [[study-suns-erp-momentum-strengthened-by-midran-e467c4]]

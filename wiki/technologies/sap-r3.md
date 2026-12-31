@@ -11,10 +11,10 @@ vendor: "SAP AG"
 era: "1992-present"
 lifecycle_at_study: "mainstream"
 lifecycle_current: "evolved-to-SAP-S4HANA"
-occurrence_count: 59
+occurrence_count: 60
 prescience_max: 5.0
-prescience_mean: 4.09
-prescience_obs_count: 136
+prescience_mean: 4.1
+prescience_obs_count: 138
 ---
 
 # SAP R/3 (mixed applications)
@@ -54,8 +54,8 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - SAP R/3 ASE support eventually arrived but Sybase was never a major share-holder of the SAP database installed base. SAP customers continued to split between Oracle, IBM DB2, SQL Server, and later SAP HANA. `[ps=5]` — [[study-sap-sybase-face-off-f2612e]]
 - Barriers to entry for Financials, HR, and high-end manufacturing (SAP) are huge `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
 - Distribute SAP R/3 to $100M manufacturers; high barrier but large opportunity `[ps=5]` — [[study-software-market-safegu~1-ea7453]]
+- Sun’s database server CPU utilization was 82%, compared with HP’s 99%, which Aberdeen judged left Sun room for growth while HP had none. `[ps=5]` — [[study-sun-eclipses-the-competition-with-sap-r-de8bfd]]
 - Enterprise must assess both strategic need for change AND desire for change; executives and managers may differ on both dimensions `[ps=4.5]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
 - Inert model of re-engineer-then-implement being replaced by smaller continuous technology-enabled changes `[ps=4]` — [[study-1997-teamsap-a3591b]]
 - SAP America near-100% YoY growth; R/3 at 85% of North American revenues; first vendor to $1B; high R&D spend signals continued innovation `[ps=4]` — [[study-aberdeen-1995-ibm-as400-sap-r3]]
 - Implementing SAP R/3 throughout an enterprise is a once-in-twenty-year project transforming operational infrastructure `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]
-- SAP customers tell Aberdeen R/3 has more functionality than any other client-server integrated business process application `[ps=4]` — [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection]]

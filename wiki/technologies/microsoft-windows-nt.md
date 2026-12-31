@@ -11,10 +11,10 @@ vendor: "Microsoft"
 era: "1993-2000"
 lifecycle_at_study: "scaling-challenged"
 lifecycle_current: "legacy-superseded"
-occurrence_count: 5
-prescience_max: 4.0
+occurrence_count: 6
+prescience_max: 5.0
 prescience_mean: null
-prescience_obs_count: 3
+prescience_obs_count: 4
 ---
 
 # Microsoft Windows NT
@@ -26,6 +26,7 @@ prescience_obs_count: 3
 
 ## Top observations
 
+- Aberdeen judges physical consolidation appropriate for many NT implementations where application-on-NT solutions are proliferating servers and costs. `[ps=5]` — [[study-server-consolidation-its-about-rationali-76f884]]
 - Aberdeen judges that taking NT beyond the workgroup and department generally requires many servers and a complicated architecture that makes key administrative goals exceptionally difficult. `[ps=4]` — [[study-sun-microsystems-project-cascade-nt-inte-6a06df]]
 - Aberdeen argues that NT alone will be limited in its ability to handle large-scale enterprise architectures in the next few years. `[ps=4]` — [[study-sun-microsystems-project-cascade-nt-inte-6a06df]]
 - By 1994: MS-NT, IBM Big Pink, Solaris replace 1991's MS-DOS/OS/2/Unix triad on desktop `[ps=2]` — [[study-aberdeen-trends-90s-logan-1991-648c68]]

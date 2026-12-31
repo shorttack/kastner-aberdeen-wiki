@@ -11,7 +11,7 @@ sector: "benchmarking"
 status: "unknown"
 successor: "Deferred Review"
 years_active: "1990s"
-occurrence_count: 3
+occurrence_count: 4
 prescience_max: null
 prescience_mean: null
 prescience_obs_count: 0
@@ -29,3 +29,4 @@ prescience_obs_count: 0
 - Client/Server Labs owns and manages industry standard benchmarks: RPMark95, RPM/dbs and intraMARK 1.0. — [[study-aberdeen-group-and-atre-associates-among-b36481]]
 - Members of CSL's Testing Services Network will become part of an international network focused on life cycle testing which provides test design, development, execution and consulting to vendors and end-users around the world. — [[study-aberdeen-group-and-atre-associates-among-b36481]]
 - Bill Wallet, vice president of sales and marketing at Client/Server Labs, states that members of the Network are expanding their own range of service offerings, enhancing their ability to fully meet the needs of a diverse range of clients. — [[study-aberdeen-group-and-atre-associates-among-b36481]]
+- Client/Server Labs planned to publish results from untuned out-of-the-box configurations and also allow suppliers to tune systems at their own expense. — [[study-client-server-benchmarks-ibm-sets-the-st-9a5a38]]

@@ -11,7 +11,7 @@ vendor: "various (webMethods/TIBCO/Vitria/SeeBeyond)"
 era: "1990s-2000s"
 lifecycle_at_study: "emerging"
 lifecycle_current: "displaced-by-api-economy"
-occurrence_count: 23
+occurrence_count: 24
 prescience_max: 5.0
 prescience_mean: 4.62
 prescience_obs_count: 35

@@ -11,7 +11,7 @@ sector: "ERP-enterprise-applications"
 status: "dissolved"
 successor: "PeopleSoft -> Oracle (hostile acquisition 2004)"
 years_active: "1884-present"
-occurrence_count: 52
+occurrence_count: 53
 prescience_max: 5.0
 prescience_mean: 3.67
 prescience_obs_count: 60

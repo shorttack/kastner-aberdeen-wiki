@@ -11,10 +11,10 @@ sector: "Enterprise IT Hardware/Data Warehousing"
 status: "active (split)"
 successor: "Spun out of AT&T 1996; later split NCR/NCR Voyix 2023"
 years_active: "1884-present"
-occurrence_count: 69
+occurrence_count: 70
 prescience_max: 5.0
-prescience_mean: 3.5
-prescience_obs_count: 92
+prescience_mean: 3.46
+prescience_obs_count: 101
 ---
 
 # NCR Corporation
@@ -56,10 +56,10 @@ _Summary written by qwen3.6:27b-mlx from the cited observations._
 - Aberdeen judges that NCR has answered the communications providers’ need for individualized, event-based customer interaction with CRM for Communications. `[ps=4]` — [[study-ncr-deepening-customer-relationships-wit-7ddaa2]]
 - Hot-pluggable disks; RAID; dual-port memory; fault-resilient design `[ps=4]` — [[study-ncr-system-3000-model-3550-brochure-1992-b15aed]]
 - Several times mainframe performance for less cost `[ps=4]` — [[study-ncr-system-3000-model-3550-brochure-1992-b15aed]]
+- Aberdeen predicts board-swap upgrades for installed 3400- and 3500-class machines later in 1993 as NCR transitions to Pentium. `[ps=4]` — [[study-ncr-system-3000-the-champion-of-intel-un-c6b44c]]
 - NCR smartly positioned for High Availability Transaction Processing NT market; largest installed NT site running Exchange `[ps=4]` — [[study-ntpspr~1-728dc3]]
 - Aberdeen judges that NCR’s Solaris license is a major advance for enterprise customers seeking Intel platforms that can run Solaris and Windows NT. `[ps=4]` — [[study-the-ncr-solaris-deal-everyone-under-the-0f8f98]]
 - IS decision makers sought single standard OS platform across hardware; reduced management complexity `[ps=3.5]` — [[study-aberdeen-1996-ncr-fail-safe-enterprise-nt]]
 - Aberdeen expects many small- and medium-size installation wins to grow into high-end installations. `[ps=3.5]` — [[study-the-ncr-4700-and-5150-announcing-a-new-p-75dd85]]
 - NCR offers broad compatible server coverage, strong TPC price/performance, a stable UNIX implementation, and strong vertical-market presence in retail and banking. `[ps=3]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
 - NCR is losing ground to RISC vendors and Compaq, lacks high-end OLTP performance leadership, may see erosion from financial uncertainty and market pullback, and has mishandled some Teradata accounts. `[ps=3]` — [[study-1995-midrange-oltp-platform-overview-pyr-44c8e4]]
-- Aberdeen concludes that NCR can deliver enterprise-grade operations, management, reliability, availability, and serviceability for NT-based OLTP applications. `[ps=3]` — [[study-aberdeen-group-abstracts-april-may-1996-a4b6bb]]

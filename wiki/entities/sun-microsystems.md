@@ -11,10 +11,10 @@ sector: "Enterprise IT Hardware/Software"
 status: "Acquired by Oracle"
 successor: "Harte-Hanks (2008); Spiceworks Ziff Davis (later)"
 years_active: "1911-present"
-occurrence_count: 158
+occurrence_count: 159
 prescience_max: 5.0
-prescience_mean: 3.94
-prescience_obs_count: 249
+prescience_mean: 3.92
+prescience_obs_count: 254
 ---
 
 # Sun Microsystems Computer Corporation (SMCC)

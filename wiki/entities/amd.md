@@ -11,7 +11,7 @@ sector: "Semiconductors"
 status: "active"
 successor: ""
 years_active: "1969-present"
-occurrence_count: 81
+occurrence_count: 82
 prescience_max: 5.0
 prescience_mean: 3.73
 prescience_obs_count: 61

@@ -9,7 +9,7 @@ tier: 1
 
 ## Obs-level (searched-evidence scoring by GPT-6 Luna, MiniMax M3.1 Flash, Muse Ember and GPT-6.2 Sol, December 2026; sonar-reasoning-pro for studies not yet rescored)
 
-**Total: 1123 studies with prescience_max ≥ 4** (top 50 shown below; sorted by `prescience_max` then `prescience_mean`).
+**Total: 1126 studies with prescience_max ≥ 4** (top 50 shown below; sorted by `prescience_max` then `prescience_mean`).
 
 | Study | P_max | P_mean | Year |
 |---|---:|---:|---:|
@@ -66,7 +66,7 @@ tier: 1
 
 ## Study-level (holistic enum = `high`)
 
-**Total: 356 studies with holistic rating `high`** (top 50 shown below; sorted by `pub_year`). The rating is the mean of the study's usable scores.
+**Total: 357 studies with holistic rating `high`** (top 50 shown below; sorted by `pub_year`). The rating is the mean of the study's usable scores.
 
 | Study | Year | Type |
 |---|---:|---|
@@ -81,42 +81,42 @@ tier: 1
 | [[study-aberdeen-open-oltp-enterprise-managers-k-3fc536|Open Online Transaction Processing: An Enterprise Manager's Guide — Korean (Hangul) Translation, c. 1991/1992]] | 1991 | translated-white-paper |
 | [[study-10ibmiss-f66945|Ten Issues for IBM Mainframe MIS Executives]] | 1991 | white-paper |
 | [[study-1992-sapiens-and-metadata-0608b6|Sapiens International Corporation Technology Review]] | 1992 | technology-review |
-| [[study-can-parallel-scalable-rdbmss-break-the-d-c7ad7c|Can Parallel-Scalable RDBMSs Break The Downsizing Logjam?]] | 1993 | market-study |
-| [[study-nti-4-nextgen-os-timing-1993-a45049|Timing Your Move to Next Generation Operating Systems]] | 1993 | market-study |
-| [[study-nti-5-development-toolsets-0e71c5|Selecting and Using Advanced Software Toolsets]] | 1993 | market-study |
-| [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36|Commercial Benchmarks 1993: As Easy as TPC-A, -B, -C]] | 1993 | white-paper |
 | [[study-aberdeen-managing-is-amidst-it-chaos-lan-05ea75|Managing IS Amidst IT Chaos: A May 1993 Seminar for Land O'Lakes]] | 1993 | client-seminar-deck |
+| [[study-commercial-benchmarks-1993-as-easy-as-tp-0b7f36|Commercial Benchmarks 1993: As Easy as TPC-A, -B, -C]] | 1993 | white-paper |
+| [[study-can-parallel-scalable-rdbmss-break-the-d-c7ad7c|Can Parallel-Scalable RDBMSs Break The Downsizing Logjam?]] | 1993 | market-study |
+| [[study-nti-5-development-toolsets-0e71c5|Selecting and Using Advanced Software Toolsets]] | 1993 | market-study |
+| [[study-nti-4-nextgen-os-timing-1993-a45049|Timing Your Move to Next Generation Operating Systems]] | 1993 | market-study |
 | [[study-nti-2-open-systems-1dd3af|Open Systems: A Technology Status Report]] | 1993 | market-study |
 | [[study-datamation-informix-dsa-ad-aberdeen-cite-a9f18d|Technology That's As Dynamic As Your Organization (Informix Dynamic Scalable Architecture full-page ad)]] | 1994 | vendor-advertisement |
-| [[study-att-worldmark-wsj-ad-aberdeen-quote-1995-ec56fb|AT&T WorldMark Servers WSJ Ad Featuring Aberdeen Group Endorsement (November 1995)]] | 1995 | full-page-print-ad |
-| [[study-itthar-1-4-32f824|Making the Corporate Platform Decision (ITT Hartford)]] | 1995 | consulting-report |
+| [[study-aberdeen-1995-ibm-db2-common-server|DB2 Common Server Relational Database Management System]] | 1995 | product-profile |
 | [[study-aberdeen-1995-sun-microsystems-computer-company|Sun Microsystems Computer Company: Sun Emerges as a Top-Tier Commercial Systems Supplier]] | 1995 | product-profile |
-| [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade|Universal Servers: RDBMS Technology for the Next Decade]] | 1995 | technology-viewpoint |
-| [[study-aberdeen-1995-novell-predicament|The Novell Predicament]] | 1995 | market-viewpoint |
 | [[study-sequents-architecture-led-data-warehouse-67bfa1|Sequent's Architecture-Led Data-Warehouse Solutions: Experience Counts]] | 1995 | product-profile |
 | [[study-tandem-launches-new-himalayas-for-1995-dc76f1|Tandem Launches New Himalayas for 1995]] | 1995 | product-profile |
-| [[study-aberdeen-1995-ibm-db2-common-server|DB2 Common Server Relational Database Management System]] | 1995 | product-profile |
-| [[study-aberdeen-1996-object-oriented-three-tier-plus-computing|Object-Oriented Three-Tier-Plus Computing: Client-Server for Adults]] | 1996 | white-paper |
-| [[study-psk-misc-speech-agendas-5965a3|An Overview of Internet Application Development]] | 1996 | white-paper |
-| [[study-aberdeen-1996-managing-customers-next-gen-helpdesk|Managing Customers with Next-Generation Software Applications: 1996 Edition]] | 1996 | market-study |
-| [[study-sybase-xi-launch-boats-analogy-multiple-databases-79c9ee|Sybase XI Launch: Kastner Boats-Analogy Endorsement of Multi-DB Strategy]] | 1996 | transcript |
-| [[study-aberdeen-1996-unisys-clears-path-a-series-os2200|Unisys Clears the Path Ahead for A & OS 2200 Series Customers]] | 1996 | market-study |
-| [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection|Taming SAP R/3 With Consultant-Led Enterprise Introspection]] | 1996 | white-paper |
-| [[study-abstracts-june-july-1996-f1ef46|Abstracts: June - July 1996]] | 1996 | market-study |
-| [[study-aberdeen-1996-sqa-suite-50-automated-testing|SQA Suite 5.0: Innovative, Integrated, Automated Testing Tools]] | 1996 | market-study |
-| [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet|Reconciling Client/Server Development and the Internet]] | 1996 | impact-report |
-| [[study-aberdeen-1996-computer-telephony-integration|Internet Architecture: Prescription For Success]] | 1996 | white-paper |
-| [[study-aberdeen-1996-distributed-open-rdbms-buying-guide|The Distributed, Open Relational Database Management Systems Buying Guide: 1996 Edition]] | 1996 | market-study |
-| [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts|True Enterprise Data Knowledge Through Integrated Data Marts]] | 1996 | market-study |
-| [[study-aberdeen-1996-frame-relay-access-devices|Frame Relay Access Devices]] | 1996 | market-study |
-| [[study-aberdeen-1996-live-object-caching-high-performance|Live Object Caching: High-Performance for Object/Relational Applications]] | 1996 | market-study |
-| [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term|The Mainframe Revival: Short Lived or Long Term?]] | 1996 | market-study |
-| [[study-aberdeen-1996-remote-access-cisco-untold-story|Remote Access: Cisco's Untold Story]] | 1996 | market-study |
-| [[study-aberdeen-1996-microsoft-windows-nt-server-40|Windows NT Server 4.0 — A Giant Step Forward]] | 1996 | market-study |
+| [[study-itthar-1-4-32f824|Making the Corporate Platform Decision (ITT Hartford)]] | 1995 | consulting-report |
+| [[study-aberdeen-1995-universal-servers-rdbms-technology-next-decade|Universal Servers: RDBMS Technology for the Next Decade]] | 1995 | technology-viewpoint |
+| [[study-att-worldmark-wsj-ad-aberdeen-quote-1995-ec56fb|AT&T WorldMark Servers WSJ Ad Featuring Aberdeen Group Endorsement (November 1995)]] | 1995 | full-page-print-ad |
+| [[study-aberdeen-1995-novell-predicament|The Novell Predicament]] | 1995 | market-viewpoint |
 | [[study-aberdeen-1996-network-appliance-data-appliances|Network Appliance: Data Appliances for Commercial Network Computing]] | 1996 | market-study |
-| [[study-aberdeen-1996-vpns-business-mfs-success-strategy|VPNs for Business: The MFS Success Strategy]] | 1996 | market-study |
-| [[study-siebel-systems-internet-strategy-transla-fe85a3|Siebel Systems’ Internet Strategy Translates into Higher Revenues and More Profits for Clients]] | 1996 | product-profile |
+| [[study-psk-misc-speech-agendas-5965a3|An Overview of Internet Application Development]] | 1996 | white-paper |
+| [[study-aberdeen-1996-microsoft-windows-nt-server-40|Windows NT Server 4.0 — A Giant Step Forward]] | 1996 | market-study |
+| [[study-aberdeen-1996-unisys-clears-path-a-series-os2200|Unisys Clears the Path Ahead for A & OS 2200 Series Customers]] | 1996 | market-study |
 | [[study-aberdeen-1996-progress-software-webspeed-internet|Progress Software's WebSpeed: Business Transaction Processing On The Internet]] | 1996 | market-study |
-| [[study-aberdeen-abstracts-2-96-3-96-42cd49|Aberdeen Abstracts 2/96 - 3/96]] | 1996 | web-page |
+| [[study-aberdeen-1996-managing-customers-next-gen-helpdesk|Managing Customers with Next-Generation Software Applications: 1996 Edition]] | 1996 | market-study |
+| [[study-aberdeen-1996-mainframe-revival-short-lived-or-long-term|The Mainframe Revival: Short Lived or Long Term?]] | 1996 | market-study |
+| [[study-aberdeen-1996-live-object-caching-high-performance|Live Object Caching: High-Performance for Object/Relational Applications]] | 1996 | market-study |
+| [[study-aberdeen-1996-frame-relay-access-devices|Frame Relay Access Devices]] | 1996 | market-study |
+| [[study-aberdeen-1996-enterprise-data-knowledge-integrated-data-marts|True Enterprise Data Knowledge Through Integrated Data Marts]] | 1996 | market-study |
+| [[study-aberdeen-1996-vpns-business-mfs-success-strategy|VPNs for Business: The MFS Success Strategy]] | 1996 | market-study |
+| [[study-aberdeen-1996-distributed-open-rdbms-buying-guide|The Distributed, Open Relational Database Management Systems Buying Guide: 1996 Edition]] | 1996 | market-study |
+| [[study-aberdeen-1996-3com-reconciling-clientserver-development-internet|Reconciling Client/Server Development and the Internet]] | 1996 | impact-report |
+| [[study-aberdeen-1996-remote-access-cisco-untold-story|Remote Access: Cisco's Untold Story]] | 1996 | market-study |
+| [[study-abstracts-june-july-1996-f1ef46|Abstracts: June - July 1996]] | 1996 | market-study |
+| [[study-sybase-xi-launch-boats-analogy-multiple-databases-79c9ee|Sybase XI Launch: Kastner Boats-Analogy Endorsement of Multi-DB Strategy]] | 1996 | transcript |
+| [[study-aberdeen-1996-sqa-suite-50-automated-testing|SQA Suite 5.0: Innovative, Integrated, Automated Testing Tools]] | 1996 | market-study |
+| [[study-aberdeen-1996-taming-sap-r3-consultant-led-introspection|Taming SAP R/3 With Consultant-Led Enterprise Introspection]] | 1996 | white-paper |
+| [[study-aberdeen-1996-computer-telephony-integration|Internet Architecture: Prescription For Success]] | 1996 | white-paper |
+| [[study-siebel-systems-internet-strategy-transla-fe85a3|Siebel Systems’ Internet Strategy Translates into Higher Revenues and More Profits for Clients]] | 1996 | product-profile |
+| [[study-aberdeen-1996-object-oriented-three-tier-plus-computing|Object-Oriented Three-Tier-Plus Computing: Client-Server for Adults]] | 1996 | white-paper |
 | [[study-profiles-1996-6fcaf9|Profiles 1996]] | 1996 | web-page |
-| [[study-abstracts-october-november-1996-ca9eaf|Abstracts: October - November 1996]] | 1996 | web-page |
+| [[study-abstracts-august-september-1996-0ce36d|Abstracts: August - September 1996]] | 1996 | web-page |
+| [[study-1996-electronic-commerce-25d31b|Electronic Commerce: Virtual Corporations Selling to a Virtual Marketplace]] | 1996 | white-paper |

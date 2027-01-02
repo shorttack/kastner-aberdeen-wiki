@@ -18,13 +18,15 @@ Observations that state a forecast, judgment or advice may have a prescience
 score. Two methods are in use, and `scorer_version` in
 `_master_prescience_scores.csv` tells them apart.
 
-**`evidence_v1` (December 2026, most rated studies).** Scored only from quoted
+**`evidence_v1` (since December 2026, most rated studies).** Scored only from quoted
 passages found by searching. The score is the median of GPT-6 Luna, MiniMax
 M3.1 Flash and Muse Ember, or GPT-6.2 Sol's score for studies near the "high"
 line, so half points occur. 5 = held up as stated, 4 = right in direction,
 3 = mixed, 2 = mostly wrong, 1 = contradicted, 0 = not enough evidence,
 -1 = not scored. A study needs 3 scored claims for a rating, and its
-`study_prescience_rationale` starts "Evidence rule over".
+`study_prescience_rationale` starts "Evidence rule over". In batches after
+January 1, 2027, a claim Sol finds too little evidence for gets a second search
+by Claude Haiku and one more look by Sol.
 
 **Older scores (May to December 2026)** came from `sonar-reasoning-pro` and use
 the scale below. A study needs 5 usable scores.

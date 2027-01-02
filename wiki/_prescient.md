@@ -7,7 +7,7 @@ tier: 1
 
 # Prescient studies
 
-## Obs-level (searched-evidence scoring by GPT-6 Luna, MiniMax M3.1 Flash, Muse Ember and GPT-6.2 Sol, December 2026; sonar-reasoning-pro for studies not yet rescored)
+## Obs-level (searched-evidence scoring by GPT-6 Luna, MiniMax M3.1 Flash, Muse Ember and GPT-6.2 Sol, since December 2026; sonar-reasoning-pro for studies not yet rescored)
 
 **Total: 1126 studies with prescience_max ≥ 4** (top 50 shown below; sorted by `prescience_max` then `prescience_mean`).
 

@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """kw ask — RAG over the Kastner Aberdeen Wiki.
 
+v8 changes (2027-01-01):
+  * --cloud now calls the Claude API (Opus), not Perplexity. The key is read
+    from the Mac Keychain (item "claude-api"). Each --cloud question is paid.
+  * The last line names the model that answered, --cloud included.
+
 v7 changes (2026-05-28, post-think-budget bug):
   * Pass "think": false to Ollama by default. Newer qwen3.5-mlx Ollama
     builds split output into `thinking` (chain-of-thought) and `response`
@@ -21,7 +26,7 @@ v6 changes carried forward:
 from __future__ import annotations
 import argparse
 import json
-import re
+import os
 import subprocess
 import sys
 import time
@@ -41,15 +46,13 @@ DEFAULT_LLM = "qwen3.6:27b-mlx"
 OLLAMA_HOST = "http://localhost:11434"
 PAGE_CHARS = 4000
 
-# --cloud path: call the Perplexity API directly (mirrors run_prescience_pass_c_v7.py).
-# The legacy implementation shelled out to a `pplx` CLI binary that does not exist
-# on this Mac; this replaces it with a direct HTTPS call using the same API key file.
-CLOUD_API_URL = "https://api.perplexity.ai/chat/completions"
-CLOUD_MODEL = "sonar-reasoning-pro"
-CLOUD_KEY_PATHS = [
-    Path.home() / ".config" / "adoptex" / "perplexity.env",
-    Path("/tmp/perplexity.env"),
-]
+# --cloud path: the Claude API, model Opus (Pete's decision, 2027-01-01).
+# A paid call each time. Plain HTTPS through `requests`, so nothing extra to install.
+CLOUD_API_URL = "https://api.anthropic.com/v1/messages"
+CLOUD_MODEL = "claude-opus-5-6"
+CLOUD_EFFORT = "medium"
+CLOUD_MIN_TOKENS = 16000  # the cap covers the model's thinking as well as the answer
+CLOUD_KEYCHAIN_ITEM = "claude-api"
 
 
 def embed_query(q: str) -> np.ndarray:
@@ -210,59 +213,102 @@ def stream_ollama(prompt: str, model: str, temperature: float, max_tokens: int,
             )
 
 
-def _load_cloud_key() -> str:
-    for pth in CLOUD_KEY_PATHS:
-        if pth.exists():
-            for line in pth.read_text().splitlines():
-                if line.startswith("PERPLEXITY_API_KEY="):
-                    return line.split("=", 1)[1].strip()
-    sys.stderr.write(
-        "[kw ask --cloud] PERPLEXITY_API_KEY not found in "
-        + " or ".join(str(p) for p in CLOUD_KEY_PATHS)
-        + "\n"
-    )
+def _cloud_fail(msg: str) -> None:
+    sys.stdout.flush()
+    sys.stderr.write(f"\n[kw ask --cloud] {msg}\n")
     sys.exit(2)
 
 
-def call_cloud(prompt: str) -> None:
-    """Synthesize via the Perplexity cloud API (sonar-reasoning-pro).
+def _load_cloud_key() -> str:
+    """Key from the Mac Keychain, else ANTHROPIC_API_KEY. Never printed."""
+    try:
+        r = subprocess.run(
+            ["security", "find-generic-password", "-s", CLOUD_KEYCHAIN_ITEM, "-w"],
+            capture_output=True, text=True, timeout=60,
+        )
+        if r.returncode == 0 and r.stdout.strip():
+            return r.stdout.strip()
+    except (OSError, subprocess.TimeoutExpired):
+        pass
+    key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
+    if not key:
+        _cloud_fail(
+            f"no Claude API key: nothing in the Keychain under '{CLOUD_KEYCHAIN_ITEM}', "
+            "and ANTHROPIC_API_KEY is not set."
+        )
+    return key
 
-    Direct HTTPS call — no external CLI. Strips any <think>...</think> reasoning
-    block so the user sees clean synthesis, matching the local-model behavior.
-    """
-    api_key = _load_cloud_key()
+
+def call_cloud(prompt: str, max_tokens: int) -> str:
+    """Stream an answer from the Claude API. Returns the model that answered."""
+    headers = {
+        "x-api-key": _load_cloud_key(),
+        "anthropic-version": "2026-10-21",
+        # If a safety check declines the question, the API retries on another Claude model.
+        "anthropic-beta": "server-side-fallback-2026-07-01",
+        "content-type": "application/json",
+    }
+    body = {
+        "model": CLOUD_MODEL,
+        "max_tokens": max(max_tokens, CLOUD_MIN_TOKENS),
+        "stream": True,
+        "output_config": {"effort": CLOUD_EFFORT},
+        "fallbacks": "default",
+        "messages": [{"role": "user", "content": prompt}],
+    }
+    served, stop, finished, wrote = CLOUD_MODEL, None, False, False
+    tok_in = tok_out = 0
     try:
-        r = requests.post(
-            CLOUD_API_URL,
-            headers={
-                "Authorization": f"Bearer {api_key}",
-                "Content-Type": "application/json",
-            },
-            json={
-                "model": CLOUD_MODEL,
-                "messages": [{"role": "user", "content": prompt}],
-            },
-            timeout=600,
-        )
-    except requests.RequestException as e:
-        sys.stderr.write(f"[kw ask --cloud] request failed: {e}\n")
-        sys.exit(2)
-    if r.status_code != 200:
-        sys.stderr.write(
-            f"[kw ask --cloud] API {r.status_code}: {r.text[:400]}\n"
-        )
-        sys.exit(2)
-    try:
-        content = r.json()["choices"][0]["message"]["content"]
-    except (KeyError, IndexError, ValueError) as e:
-        sys.stderr.write(f"[kw ask --cloud] unexpected response shape: {e}\n")
-        sys.exit(2)
-    # sonar-reasoning-pro emits a <think>...</think> preamble; drop it.
-    content = re.sub(r"<think>.*?</think>", "", content, flags=re.DOTALL).strip()
-    sys.stdout.write(content)
-    if not content.endswith("\n"):
-        sys.stdout.write("\n")
-    sys.stderr.write(f"[kw ask --cloud] model={CLOUD_MODEL}\n")
+        with requests.post(CLOUD_API_URL, headers=headers, json=body,
+                           stream=True, timeout=(30, 600)) as r:
+            if r.status_code != 200:
+                try:
+                    detail = r.json()["error"]["message"]
+                except (ValueError, KeyError, TypeError):
+                    detail = r.text[:400]
+                _cloud_fail(f"API {r.status_code}: {detail}")
+            for line in r.iter_lines():
+                if not line.startswith(b"data:"):
+                    continue
+                ev = json.loads(line[5:])
+                kind = ev.get("type")
+                if kind == "message_start":
+                    m = ev.get("message", {})
+                    served = m.get("model", served)
+                    tok_in = m.get("usage", {}).get("input_tokens", 0)
+                elif kind == "content_block_start":
+                    b = ev.get("content_block", {})
+                    if b.get("type") == "fallback":
+                        served = b.get("to", {}).get("model", served)
+                elif kind == "content_block_delta":
+                    d = ev.get("delta", {})
+                    if d.get("type") == "text_delta":
+                        wrote = True
+                        sys.stdout.write(d.get("text", ""))
+                        sys.stdout.flush()
+                elif kind == "message_delta":
+                    stop = ev.get("delta", {}).get("stop_reason") or stop
+                    u = ev.get("usage") or {}
+                    tok_in = u.get("input_tokens") or tok_in
+                    tok_out = u.get("output_tokens") or tok_out
+                elif kind == "message_stop":
+                    finished = True
+                elif kind == "error":
+                    _cloud_fail(f"API error: {ev.get('error', {}).get('message', 'unknown')}")
+    except (requests.RequestException, ValueError) as e:
+        _cloud_fail(f"request failed: {e}")
+    sys.stdout.write("\n")
+    if not finished:
+        _cloud_fail("the connection closed early; the answer above is incomplete.")
+    if stop == "refusal":
+        _cloud_fail("Claude declined this question; ignore any text above.")
+    if stop == "max_tokens":
+        sys.stderr.write("[kw ask --cloud] WARNING: answer cut off at the token limit; "
+                         "raise it with --max-tokens.\n")
+    elif not wrote:
+        _cloud_fail(f"empty answer (stop_reason={stop!r}).")
+    sys.stderr.write(f"[kw ask --cloud] model={served}, tokens in={tok_in} out={tok_out}\n")
+    return served
 
 
 def main():
@@ -274,7 +320,8 @@ def main():
     p.add_argument("question", nargs="+")
     p.add_argument("--k", type=int, default=6)
     p.add_argument("--model", default=DEFAULT_LLM)
-    p.add_argument("--cloud", action="store_true")
+    p.add_argument("--cloud", action="store_true",
+                   help="Answer with Claude Opus through the Claude API (paid)")
     p.add_argument("--no-stream", action="store_true")
     p.add_argument("--no-llm", action="store_true")
     p.add_argument("--temperature", type=float, default=0.3)
@@ -323,8 +370,9 @@ def main():
     prompt = build_prompt(question, hits)
     sys.stderr.write(f"[kw ask] retrieve: {t_ret*1000:.0f} ms — synthesizing…\n")
 
+    answered_by = args.model
     if args.cloud:
-        call_cloud(prompt)
+        answered_by = call_cloud(prompt, args.max_tokens)
     else:
         # --show-think implies --think
         enable_think = args.think or args.show_think
@@ -350,9 +398,9 @@ def main():
         mode = "only-notes (interpretive)"
     elif args.type:
         mode = f"type={args.type}"
-    think_mode = "off" if not (args.think or args.show_think) else "on"
+    think_mode = "on" if (args.cloud or args.think or args.show_think) else "off"
     sys.stderr.write(
-        f"[kw ask] filter: {mode}, k={args.k}, model={args.model}, think={think_mode}\n"
+        f"[kw ask] filter: {mode}, k={args.k}, model={answered_by}, think={think_mode}\n"
     )
 
 

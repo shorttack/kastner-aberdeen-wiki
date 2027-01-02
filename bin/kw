@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # kw — wiki tool launcher. Single dispatcher for kastner-aberdeen-wiki ops.
 #
+# v4 (2027-01-01): `kw ask --cloud` uses Claude Opus through the Claude API (paid).
 # v3 (2026-06-13): add `kw console` subcommand (annotation web UI).
 #
 # Install: copy this file to ~/bin/kw or /usr/local/bin/kw, chmod +x.
@@ -8,7 +9,7 @@
 #
 # Usage:
 #   kw ask "your question"              # RAG chatbox via bge-m3 + qwen3.6:27b-mlx
-#   kw ask "..." --cloud                # use Claude Sonnet for synthesis
+#   kw ask "..." --cloud                # use Claude Opus (paid) for synthesis
 #   kw ask "..." --no-llm               # retrieval only (semantic search)
 #   kw ask "..." --type study           # restrict to one page type
 #   kw ask "..." --no-notes             # exclude permanent notes (pure archive)
@@ -99,7 +100,7 @@ case "$cmd" in
     ;;
   help|--help|-h|"")
     cat <<EOF
-kw — Kastner Aberdeen Wiki launcher (v3)
+kw — Kastner Aberdeen Wiki launcher (v4)
 
 Subcommands:
   ask QUESTION              RAG chatbox: bge-m3 retrieval + qwen3.6:27b synthesis
@@ -114,7 +115,7 @@ Subcommands:
 Common flags for 'ask':
   --k N                     Sources to retrieve (default 6)
   --model NAME              Local Ollama model (default qwen3.6:27b-mlx)
-  --cloud                   Use Claude Sonnet via pplx ask
+  --cloud                   Answer with Claude Opus, Claude API (paid)
   --type TYPE               study|entity|technology|theme|chapter|note|...
   --no-notes                Exclude permanent notes (pure archive research)
   --only-notes              Only permanent notes (Pete's interpretive layer)

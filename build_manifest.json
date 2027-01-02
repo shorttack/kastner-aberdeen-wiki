@@ -1,5 +1,5 @@
 {
-  "build_completed_at": "2027-01-01T18:00:11.953880+00:00",
+  "build_completed_at": "2027-01-01T18:08:29.595035+00:00",
   "phase_1": {
     "archive_masters": "/Users/scott/Archive/aberdeen-group-archive",
     "derived": {
@@ -224,11 +224,11 @@
     },
     "phase": 4,
     "phase_name": "generate_indices",
-    "ran_at": "2027-01-01T18:00:06.284925+00:00",
+    "ran_at": "2027-01-01T18:08:27.541356+00:00",
     "version": "v2"
   },
   "phase_5": {
-    "elapsed_sec": 0.8,
+    "elapsed_sec": 1.4,
     "model": "bge-m3",
     "pages_embedded": 10970,
     "pages_reused": 10969,
@@ -237,7 +237,7 @@
     "pages_with_vector": 10970,
     "phase": 5,
     "phase_name": "embeddings",
-    "ran_at": "2027-01-01T18:01:59.119004+00:00",
+    "ran_at": "2027-01-01T18:08:29.468877+00:00",
     "schema_columns": [
       "page_path",
       "page_type",
@@ -260,6 +260,6 @@
     ],
     "phase": 6,
     "phase_name": "emit_scaffolding",
-    "ran_at": "2027-01-01T18:00:11.953749+00:00"
+    "ran_at": "2027-01-01T18:08:29.594893+00:00"
   }
 }
